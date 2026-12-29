@@ -8,10 +8,10 @@ Authorities: [Комисия за защита на личните данни (�
 
 - Consent for online services from 14; full capacity at 18; 14 to 17 year olds act with parental consent.
 - A fixed-term consumer contract renews only with express written consent; otherwise it becomes open-ended, cancellable with one month's notice.
-- General terms bind a consumer only with signature and a signed copy.
-- No national extra case for appointing a DPO was found; designated DPOs must be notified to КЗЛД.
+- General terms bind a consumer only if accepted; the statute speaks of a signature and a signed copy.
+- Face recognition for gym entry is rejected by the data protection authority; the national identity number cannot be the only online identifier.
 - Cookie statute reads as information plus refusal; the regulator demands prior consent.
-- Under-16 social media ban is only a bill.
+- Since September 2026: withdrawal button and green-claim bans; temporary ban on unjustified price rises until August 2027. Under-16 social media ban and AI law are only bills.
 
 ## authorities
 
@@ -20,7 +20,7 @@ Authorities: [Комисия за защита на личните данни (�
   - Law: Закон за защита на личните данни (Personal Data Protection Act), чл. 6(1) · [private copy of the text](https://lex.bg/laws/ldoc/2135426048), read 2026-12-29
   - «Комисията за защита на личните данни, наричана по-нататък "комисията", е постоянно действащ независим надзорен орган»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
-- The Commission for Consumer Protection (КЗП), a collegial body under the Minister of Economy, is the consumer enforcement authority. `europe/bg/consumer-protection-act/чл.-165(1)`
+- The Commission for Consumer Protection (КЗП), a collegial body under the Minister of Economy, Investment and Industry, is the consumer enforcement authority. `europe/bg/consumer-protection-act/чл.-165(1)`
   - Who: traders selling to consumers
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 165(1) · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «Комисията за защита на потребителите е юридическо лице на бюджетна издръжка, със седалище София. Тя е колегиален орган към министъра на икономиката»
@@ -59,31 +59,32 @@ Authorities: [Комисия за защита на личните данни (�
 
 ## minors-online
 
-- Platform protection measures may include age verification and end-user parental controls for content that can harm children, as appropriate. `europe/bg/radio-and-television-act/чл.-19д(8)`
-  - Who: video-sharing platforms established in Bulgaria
+- Video-sharing platforms must take appropriate, proportionate measures to protect children from harmful videos and ads; depending on the case these may include age verification and parental controls run by end users. `europe/bg/radio-and-television-act/чл.-19д(8)`
+  - Who: video-sharing platform providers
   - Law: Закон за радиото и телевизията (Radio and Television Act), чл. 19д(8) · [private copy of the text](https://lex.bg/laws/ldoc/2134447616), read 2026-12-29
   - «системи за проверка на възрастта на потребителите на платформи за споделяне на видеоклипове по отношение на съдържание, което може да увреди физическото, умственото или моралното развитие на децата»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
 - Children's data collected for age verification or parental control must not be used commercially, including direct marketing, profiling and behavioural advertising. `europe/bg/radio-and-television-act/чл.-19д(9)`
-  - Who: video-sharing platforms
+  - Who: video-sharing platform providers, for data collected through age checks or parental controls
   - Law: Закон за радиото и телевизията (Radio and Television Act), чл. 19д(9) · [private copy of the text](https://lex.bg/laws/ldoc/2134447616), read 2026-12-29
   - «Личните данни на деца, събрани или получени по друг начин от доставчиците на платформи за споделяне на видеоклипове съгласно ал. 8, т. 4 и 6, не се обработват за търговски цели»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
 - Commercial communications must not directly urge children to buy or rent by exploiting their inexperience, or encourage them to pester parents or others to buy. `europe/bg/radio-and-television-act/чл.-75(9)`
-  - Who: advertising in audiovisual media and video platforms
+  - Who: media service providers, and video-sharing platforms for the ads they sell or arrange (чл. 19д(2))
   - Law: Закон за радиото и телевизията (Radio and Television Act), чл. 75(9) · [private copy of the text](https://lex.bg/laws/ldoc/2134447616), read 2026-12-29
   - «убеждават пряко децата да закупят или да вземат под наем продукт или услуга, използвайки тяхната неопитност или доверчивост; 3. насърчават децата пряко да убедят родителите си»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
-- Information and data about a child may not be disclosed without the parents' or legal representatives' consent, save legal exceptions; from 14 the child's own consent is also needed. `europe/bg/child-protection-act/чл.-11а`
+- Information and data about a child may not be disclosed without the parents' or legal representatives' consent, save legal exceptions; from 14 the child's consent is also needed. A child under a protection measure also needs the protection authority's written opinion. `europe/bg/child-protection-act/чл.-11а`
   - Who: anyone publishing information about a child
   - Law: Закон за закрила на детето (Child Protection Act), чл. 11а · [private copy of the text](https://justice.government.bg/home/normdoc/2134925825), read 2026-12-29
   - «Сведения и данни за дете не се разгласяват без съгласието на неговите родители или законни представители … Когато детето е навършило 14 години, се взема и неговото съгласие за разгласяване на сведения и данни.»
   - Note: Consolidated copy shown on the Ministry of Justice site, not the State Gazette.
-- Proposed, not law: no personal profiles or social media use under 16, with a parental-permission exception from 13; a second bill would block 16 to 18 year olds from 23:00 to 06:00. **[proposal]** `europe/bg/bills-amending-the-child/first-reading-in-the-Education-Committee-only`
+- Proposed, not law: no profiles or social media use under 16, with a parental-permission exception from 13; another bill would block 16 to 18 year olds from 23:00 to 06:00. The education committee backed the bills at first reading in December 2026. **[proposal]** `europe/bg/bills-amending-the-child/first-reading-in-the-Education-Committee-only`
   - Who: social networks and audio/video sharing platforms
   - Law: Bills amending the Child Protection Act (Закон за закрила на детето), first reading in the Education Committee only · [**secondary source, law not read**](https://shumenonline.bg/2026/12/03/tri-zakonoproekta-za-ogranichavane-na-telefonite-i-sotsialnite-mrezhi-ot-detsa-minaha-na-parvo-chetene-v-komisiya/), read 2026-12-29
   - «забрана за регистрация на лични профили и използване на социални мрежи и платформи за споделяне на аудио- и видеосъдържание от деца под 16 години. Изключение се допуска след навършване на 13-годишна възраст»
-  - Note: Local news report of 3 December 2026; no plenary vote found by 29 December 2026.
+  - Note: Local news report of 3 December 2026. The labour and social policy committee had rejected a full under-16 ban (bill of Kostadin Angelov) at first reading: https://nakratko.bg/%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8/%D0%BE%D0%B1%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE/367703/. No plenary vote found by 29 December 2026.
+- **Not read.** Bill texts were not read (news site refused with 403; parliament pages need a browser). Check any second reading.
 
 ## dpo
 
@@ -100,20 +101,30 @@ Authorities: [Комисия за защита на личните данни (�
   - Law: Закон за защита на личните данни (Personal Data Protection Act), чл. 25г · [private copy of the text](https://lex.bg/laws/ldoc/2135426048), read 2026-12-29
   - «Администратор или обработващ лични данни може да копира документ за самоличност, свидетелство за управление на моторно превозно средство или документ за пребиваване само ако това е предвидено със закон.»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
-- There must be no free public access to the national identity or foreigner number, and online services must not make it the only way to identify a user. `europe/bg/personal-data-protection-act/чл.-25ж`
+- No free public access to the national identity number (EGN) or foreigner number unless a law allows it. Providers of electronic services must take measures so that this number is never the only way to identify a user for remote access. `europe/bg/personal-data-protection-act/чл.-25ж`
   - Who: all controllers, online services
   - Law: Закон за защита на личните данни (Personal Data Protection Act), чл. 25ж · [private copy of the text](https://lex.bg/laws/ldoc/2135426048), read 2026-12-29
   - «Свободен публичен достъп до информация, съдържаща единен граждански номер или личен номер на чужденец, не се допуска»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette. Paragraph 2 sets the online-identification rule.
-- Health information may be given to third parties only in the listed cases, such as continued treatment elsewhere, threat to others' health, or insurers. `europe/bg/health-act/чл.-28(1)`
-  - Who: holders of health information, health apps of medical providers
+- Medical providers may give a patient's health information to third parties only in listed cases, such as continued treatment elsewhere, a threat to others' health or life, epidemic control, social insurance, or licensed life and accident insurers. `europe/bg/health-act/чл.-28(1)`
+  - Who: medical and health establishments and professionals holding health information
   - Law: Закон за здравето (Health Act), чл. 28(1) · [private copy of the text](https://lex.bg/laws/ldoc/2135489147), read 2026-12-29
   - «Здравна информация може да бъде предоставяна на трети лица, когато: 1. лечението на лицето продължава в друго лечебно заведение»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+- Controllers doing large-scale processing or systematic large-scale monitoring of public areas, including CCTV, must adopt written rules; for video monitoring these state legal basis, purposes, coverage, means, retention and deletion, access and public notice. `europe/bg/personal-data-protection-act/чл.-25д(1)`
+  - Who: controllers and processors with large-scale processing or CCTV of public areas
+  - Law: Закон за защита на личните данни (Personal Data Protection Act), чл. 25д(1) · [private copy of the text](https://lex.bg/laws/ldoc/2135426048), read 2026-12-29
+  - «приема и прилага правила при мащабно обработване на лични данни или при систематично мащабно наблюдение на публично достъпни зони, включително чрез видеонаблюдение»
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+- The data protection authority holds that face recognition by video for access control at sports centres is not lawful, necessary or proportionate under the GDPR; use other means, such as personal cards with a photo. `europe/bg/01-24-2024-authority-opinion/opinion-of-24-April-2024`
+  - Who: gyms and sports centres
+  - Law: Становище на КЗЛД ПНМД-01-24/2024 г. (authority opinion), opinion of 24 April 2024 · [authority](https://cpdp.bg/%D0%B8%D1%81%D0%BA%D0%B0%D0%BD%D0%B5-%D0%B7%D0%B0-%D0%BF%D1%80%D0%B5%D0%B4%D0%B2%D0%B0%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D0%BD%D0%B0-%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%82%D0%B0%D1%86%D0%B8%D1%8F/), read 2026-12-29
+  - «за целите на контрола на достъпа до спортни центрове, не отговаря на изискванията на Регламент (ЕС) 2016/679 за законосъобразност, необходимост и пропорционалност»
+  - Note: Opinion on a consultation request, not a statute. It also says consent is unlikely to be free where entry depends on biometrics.
 
 ## dpia-list
 
-- A DPIA is required for, among others, large-scale biometric identification, genetic or location profiling with legal effects, and data migration to new technologies at large scale. The list is not exhaustive. `europe/bg/list-under-art-35-4-gdpr/items-1-to-8-(list-13.02.2019)`
+- A DPIA is required for, among others: large-scale, non-occasional biometric identification; genetic or location profiling with legal or similarly significant effects; and large-scale data migration to new technologies. The list is not exhaustive. `europe/bg/list-under-art-35-4-gdpr/items-1-to-8-(list-13.02.2019)`
   - Who: controllers mainly established in Bulgaria
   - Law: КЗЛД list under Art. 35(4) GDPR, items 1 to 8 (list, 13.02.2019) · [authority](https://cpdp.bg/%D0%BA%D0%B7%D0%BB%D0%B4-%D0%BF%D1%80%D0%B8%D0%B5-%D1%81%D0%BF%D0%B8%D1%81%D1%8A%D0%BA-%D0%BD%D0%B0-%D0%B2%D0%B8%D0%B4%D0%BE%D0%B2%D0%B5%D1%82%D0%B5-%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8), read 2026-12-29
   - «Мащабно обработване на биометрични данни за целите на уникалната идентификация на физическо лице, което не е спорадично.»
@@ -121,6 +132,10 @@ Authorities: [Комисия за защита на личните данни (�
   - Who: apps and online services for children
   - Law: КЗЛД list under Art. 35(4) GDPR, item 7 · [authority](https://cpdp.bg/%D0%BA%D0%B7%D0%BB%D0%B4-%D0%BF%D1%80%D0%B8%D0%B5-%D1%81%D0%BF%D0%B8%D1%81%D1%8A%D0%BA-%D0%BD%D0%B0-%D0%B2%D0%B8%D0%B4%D0%BE%D0%B2%D0%B5%D1%82%D0%B5-%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8), read 2026-12-29
   - «Обработване на лични данни на деца при пряко предлагане на услуги на информационното общество.»
+- A DPIA is also required where the controller's main establishment is outside the EU and its EU representative is in Bulgaria. `europe/bg/list-under-gdpr-art-35-4/item-5-(list-13.02.2019)`
+  - Who: non-EU controllers with a representative in Bulgaria
+  - Law: КЗЛД list under GDPR Art. 35(4), item 5 (list, 13.02.2019) · [authority](https://cpdp.bg/%D0%BA%D0%B7%D0%BB%D0%B4-%D0%BF%D1%80%D0%B8%D0%B5-%D1%81%D0%BF%D0%B8%D1%81%D1%8A%D0%BA-%D0%BD%D0%B0-%D0%B2%D0%B8%D0%B4%D0%BE%D0%B2%D0%B5%D1%82%D0%B5-%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8), read 2026-12-29
+  - «Обработване на лични данни, осъществявано от администратор с основно място на установяване извън ЕС, когато определеният за негов представител в ЕС е разположен на територията на Република България.»
 
 ## employees
 
@@ -128,12 +143,13 @@ Authorities: [Комисия за защита на личните данни (�
   - Who: employers
   - Law: Закон за защита на личните данни (Personal Data Protection Act), чл. 25и · [private copy of the text](https://lex.bg/laws/ldoc/2135426048), read 2026-12-29
   - «приема правила и процедури при: 1. използване на система за докладване на нарушения; 2. ограничения при използване на вътрешнофирмени ресурси; 3. въвеждане на системи за контрол на достъпа, работното време и трудовата дисциплина.»
-  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
-- Job applicants' data may be kept at most 6 months unless the candidate consents to longer, then must be erased unless a special law says otherwise. `europe/bg/personal-data-protection-act/чл.-25к(1)`
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette. The rules must set out their scope, duties and methods and may not limit GDPR rights.
+- Job applicants' data may be kept at most 6 months unless the candidate consents to longer, then must be erased unless a special law says otherwise. Original or notarised documents the employer asked for must be returned to rejected candidates within 6 months. `europe/bg/personal-data-protection-act/чл.-25к(1)`
   - Who: employers and recruiters
   - Law: Закон за защита на личните данни (Personal Data Protection Act), чл. 25к(1) · [private copy of the text](https://lex.bg/laws/ldoc/2135426048), read 2026-12-29
   - «определя срок за съхранение на лични данни на участници в процедури по набиране и подбор на персонала, който не може да е по-дълъг от 6 месеца, освен ако кандидатът е дал своето съгласие»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+- **Not read.** Labour Code rules on monitoring and staff data were not opened; only the data protection act was read.
 
 ## deceased
 
@@ -141,7 +157,7 @@ Authorities: [Комисия за защита на личните данни (�
   - Who: all controllers
   - Law: Закон за защита на личните данни (Personal Data Protection Act), чл. 25е · [private copy of the text](https://lex.bg/laws/ldoc/2135426048), read 2026-12-29
   - «Администраторът осигурява при поискване достъп до лични данни на починало лице, включително предоставя копие от тях, на наследниците му или на други лица с правен интерес»
-  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette. Heirs' access applies unless a law provides otherwise; appropriate measures must protect others' rights.
 
 ## privacy-sanctions
 
@@ -154,11 +170,16 @@ Authorities: [Комисия за защита на личните данни (�
   - Who: controllers and processors
   - Law: Закон за защита на личните данни (Personal Data Protection Act), чл. 85(2) · [private copy of the text](https://lex.bg/laws/ldoc/2135426048), read 2026-12-29
   - «За нарушения по чл. 12а, ал. 1, чл. 25г, чл. 25е, ал. 2, чл. 25ж, ал. 1 и 2, чл. 25з, ал. 1 и 2, чл. 25и, чл. 25к и чл. 25н»
-  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette. Under чл. 85(6) the amounts follow the criteria of GDPR Art. 83(2). Other breaches of the national act: up to 5000 lev, doubled on repetition (чл. 86). Amounts are still written in lev; since 1 January 2026 they apply converted to euro at 1.95583 lev per euro (see the euro-conversion entry).
 - A data subject may complain to КЗЛД within 6 months of learning of the breach and no later than two years after it happened. `europe/bg/personal-data-protection-act/чл.-38(1)`
   - Who: complaints by individuals
   - Law: Закон за защита на личните данни (Personal Data Protection Act), чл. 38(1) · [private copy of the text](https://lex.bg/laws/ldoc/2135426048), read 2026-12-29
   - «субектът на данни има право да сезира комисията в срок 6 месеца от узнаване на нарушението, но не по-късно от две години от извършването му.»
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette. The two limits run together: 6 months from learning, never later than 2 years.
+- Personal data received from the person without a legal basis, or against GDPR principles, must be returned within one month of learning of it, or, if impossible or disproportionate, erased; document the erasure. `europe/bg/personal-data-protection-act/чл.-25а`
+  - Who: controllers and processors
+  - Law: Закон за защита на личните данни (Personal Data Protection Act), чл. 25а · [private copy of the text](https://lex.bg/laws/ldoc/2135426048), read 2026-12-29
+  - «в срок един месец от узнаването администраторът или обработващият лични данни ги връща, а ако това е невъзможно или изисква несъразмерно големи усилия, ги изтрива»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
 
 ## cookies
@@ -167,7 +188,7 @@ Authorities: [Комисия за защита на личните данни (�
   - Who: websites and apps
   - Law: Закон за електронната търговия (Electronic Commerce Act), чл. 4а(1) · [private copy of the text](https://lex.bg/laws/ldoc/2135530547), read 2026-12-29
   - «на получателя на услуга на информационното общество е предоставена възможност да откаже съхраняването или достъпа до информацията.»
-  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette. Users must be able to get information on the stored data at any time (чл. 4а(2)).
 - No information or refusal option is needed where storage is necessary to transmit a communication or to provide a service the user expressly asked for. `europe/bg/electronic-commerce-act/чл.-4а(4)`
   - Who: websites and apps
   - Law: Закон за електронната търговия (Electronic Commerce Act), чл. 4а(4) · [private copy of the text](https://lex.bg/laws/ldoc/2135530547), read 2026-12-29
@@ -182,7 +203,7 @@ Authorities: [Комисия за защита на личните данни (�
   - Who: information society service providers
   - Law: Закон за електронната търговия (Electronic Commerce Act), чл. 24 · [private copy of the text](https://lex.bg/laws/ldoc/2135530547), read 2026-12-29
   - «Доставчик на услуги, който извърши или допусне извършването на нарушение по чл. 4а, чл. 6, ал. 1, 3 или 4, се наказва с глоба в размер от 250 до 1500 лв.»
-  - Note: Consolidated text on a private site (lex.bg), not the State Gazette. Amounts are still printed in leva (BGN); since the euro changeover they apply converted to euro.
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette. Amounts are still printed in leva (BGN); since the euro changeover they apply converted to euro. Amounts are still written in lev; since 1 January 2026 they apply converted to euro at 1.95583 lev per euro (see the euro-conversion entry).
 - *Opinion, not law.* Does Bulgaria require consent for cookies, given that чл. 4а ЗЕТ only mentions information and refusal? Siyanna Lilova (Gospodinov & Genchev Law Firm, 2020-04-22): The E-Commerce Act transposed the cookie directive inaccurately, setting an opt-out regime; cookies processing personal data still need GDPR consent, given actively and beforehand, as CJEU Planet49 confirms. Against: The literal opt-out reading of чл. 4а ЗЕТ. [Има ли разлика в уредбата на бисквитките в България и ЕС?](https://gglaw.bg/biskvitki-bulgaria-eu/)
 
 ## marketing
@@ -206,12 +227,12 @@ Authorities: [Комисия за защита на личните данни (�
   - Who: marketing senders who ignore opt-outs
   - Law: Закон за електронните съобщения (Electronic Communications Act), чл. 340 · [private copy of the text](https://lex.bg/laws/ldoc/2135553187), read 2026-12-29
   - «За нарушения по чл. 261, ал. 4 се налага глоба от 5000 до 10 000 лв.»
-  - Note: Consolidated text on a private site (lex.bg), not the State Gazette. Amounts are still printed in leva (BGN); since the euro changeover they apply converted to euro.
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette. Amounts are still printed in leva (BGN); since the euro changeover they apply converted to euro. Amounts are still written in lev; since 1 January 2026 they apply converted to euro at 1.95583 lev per euro (see the euro-conversion entry).
 - КЗП keeps a register of e-mail addresses of legal persons that refuse unsolicited commercial e-mail; sending to registered addresses is banned. `europe/bg/electronic-commerce-act/чл.-6(2)-(3)`
   - Who: e-mail marketing to companies
   - Law: Закон за електронната търговия (Electronic Commerce Act), чл. 6(2)-(3) · [private copy of the text](https://lex.bg/laws/ldoc/2135530547), read 2026-12-29
   - «Комисията за защита на потребителите води електронен регистър на електронните адреси на юридическите лица, които не желаят да получават непоискани търговски съобщения»
-  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+  - Note: Ban on sending to registered addresses: чл. 6(3). Lex.bg consolidated text.
 - Unsolicited commercial e-mail to consumers without their prior consent is banned. `europe/bg/electronic-commerce-act/чл.-6(4)`
   - Who: e-mail to consumers
   - Law: Закон за електронната търговия (Electronic Commerce Act), чл. 6(4) · [private copy of the text](https://lex.bg/laws/ldoc/2135530547), read 2026-12-29
@@ -221,6 +242,16 @@ Authorities: [Комисия за защита на личните данни (�
   - Who: commercial communications online
   - Law: Закон за електронната търговия (Electronic Commerce Act), чл. 5(3) · [private copy of the text](https://lex.bg/laws/ldoc/2135530547), read 2026-12-29
   - «да бъдат лесно разпознавани като търговски; 2. да позволяват ясна индентификация на физическите или юридическите лица, от името на които са направени»
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+- Other breaches of the Electronic Communications Act with no specific penalty, such as direct marketing without consent under чл. 261(1), are fined 500 to 5000 lev; companies and sole traders pay the same amounts. `europe/bg/electronic-communications-act/чл.-335-336`
+  - Who: senders of direct marketing
+  - Law: Закон за електронните съобщения (Electronic Communications Act), чл. 335-336 · [private copy of the text](https://lex.bg/laws/ldoc/2135553187), read 2026-12-29
+  - «За нарушение на този закон и на издадените въз основа на него актове, за което не е предвидено друго наказание, се налага глоба в размер»
+  - Note: That чл. 261(1) falls under this residual penalty follows from no other penalty naming it; no decision confirming this was read. Amounts are still written in lev; since 1 January 2026 they apply converted to euro at 1.95583 lev per euro (see the euro-conversion entry).
+- Unsolicited commercial e-mail sent without the recipient's prior consent (only possible outside consumers and the refusal register) must be clearly recognisable as unsolicited as soon as it arrives. `europe/bg/electronic-commerce-act/чл.-6(1)`
+  - Who: senders of commercial e-mail to businesses
+  - Law: Закон за електронната търговия (Electronic Commerce Act), чл. 6(1) · [private copy of the text](https://lex.bg/laws/ldoc/2135530547), read 2026-12-29
+  - «е длъжен да осигури ясното и недвусмислено разпознаване на търговското съобщение като непоискано още с постъпването му»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
 
 ## consumer-definition
@@ -243,8 +274,8 @@ Authorities: [Комисия за защита на личните данни (�
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 47(1), т. 15 · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «срока на договора, когато е приложимо, или в случай че договорът е безсрочен или в него е предвидена клауза за автоматично подновяване - условията за неговото прекратяване»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
-- Key information must appear next to the order button, which must read only "order with obligation to pay" or an equally clear phrase. `europe/bg/consumer-protection-act/чл.-49(2)`
-  - Who: online orders with payment
+- On websites, next to the order button show the main characteristics, total price, duration and ending terms, minimum commitment and any durability guarantee. The button must read only "order with obligation to pay" or an equally clear phrase. `europe/bg/consumer-protection-act/чл.-49(2)`
+  - Who: distance contracts concluded electronically through a website that oblige the consumer to pay
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 49(2) · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «върху бутона или върху тази подобна функция се изписват четливо само думите "поръчка със задължение за плащане" или друга съответна недвусмислена формулировка»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
@@ -268,6 +299,26 @@ Authorities: [Комисия за защита на личните данни (�
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 62в · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «Забранява се начисляването от страна на търговците на такси, дължими от потребителите за използване на платежно средство, които превишават направените от търговеца разходи»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+- Before the consumer is bound, say when a price was personalised by automated decision-making. `europe/bg/consumer-protection-act/чл.-47(1)-т.-21`
+  - Who: traders in distance and off-premises contracts
+  - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 47(1), т. 21 · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
+  - «когато е приложимо, се посочва, че цената е била индивидуализирана въз основа на автоматизирано вземане на решение»
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+- Since 27 September 2026, show the EU harmonised notice reminding of the legal guarantee for goods, and remind that a legal guarantee also covers digital content and services. `europe/bg/consumer-protection-act/чл.-47(1)-т.-12б`
+  - Who: traders selling to consumers, online and in shops
+  - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 47(1), т. 12б · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
+  - «напомняне за наличието на законова гаранция за съответствие за цифровото съдържание и цифровите услуги»
+  - Note: The goods notice is чл. 47(1) т. 12 (distance) and чл. 4(1) т. 5 (other contracts). Added by State Gazette 87/2026. Lex.bg consolidated text.
+- Since 27 September 2026, when the producer or provider tells the trader, state the minimum period of software updates for goods with digital elements, digital content and digital services. `europe/bg/consumer-protection-act/чл.-47(1)-т.-12в`
+  - Who: traders selling to consumers
+  - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 47(1), т. 12в · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
+  - «за стоките, съдържащи цифрови елементи, за цифровото съдържание и цифровите услуги, когато производителят или доставчикът предоставя информация на търговеца, той посочва минималния срок»
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+- Advertised selling prices must include VAT and all other taxes, and the price of anything the consumer is obliged to buy with the product. `europe/bg/consumer-protection-act/чл.-19(4)`
+  - Who: traders selling goods to consumers
+  - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 19(4) · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
+  - «Продажната цена и цената за единица мярка трябва да включват: 1.»
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
 
 ## withdrawal
 
@@ -275,17 +326,17 @@ Authorities: [Комисия за защита на личните данни (�
   - Who: distance and off-premises contracts
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 50 · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «без да посочва причина, без да дължи обезщетение или неустойка и без да заплаща каквито и да е разходи, с изключение на разходите, предвидени в чл. 54, ал. 3 и чл. 55, в 14-дневен срок»
-  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
-- Without information on the right of withdrawal the period runs one year and 14 days. `europe/bg/consumer-protection-act/чл.-51(1)`
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette. Exclusions from the whole distance-selling section (чл. 46) include health care by medical professionals, gambling, social services and most passenger transport.
+- Without information on the right of withdrawal the period is one year and 14 days. If the information is given within that year, the consumer has 14 days from receiving it. `europe/bg/consumer-protection-act/чл.-51(1)`
   - Who: traders who did not inform of the right
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 51(1) · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «потребителят има право да се откаже от договора от разстояние или от договора извън търговския обект в срок една година и 14 дни»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
 - The trader must offer a withdrawal function labelled "withdraw from the contract here" or similarly unambiguous, available throughout the withdrawal period and easily accessible. `europe/bg/consumer-protection-act/чл.-52а(1)-(2)`
-  - Who: distance contracts concluded through an online interface
+  - Who: traders concluding distance contracts through an online interface (website or app)
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 52а(1)-(2) · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «Функцията за отказ по ал. 1 се обозначава с думите "откажете се от договора тук" или с подобен недвусмислен израз»
-  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette. In force since 24 September 2026 (State Gazette 87/2026); it also covers distance financial services.
 - A confirmation button reading "confirm withdrawal" must follow; the trader sends an acknowledgement on a durable medium with content, date and time by the end of the working day at the latest. `europe/bg/consumer-protection-act/чл.-52а(4)-(5)`
   - Who: online withdrawal function
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 52а(4)-(5) · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
@@ -295,7 +346,7 @@ Authorities: [Комисия за защита на личните данни (�
   - Who: refunds
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 54(1) · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «търговецът възстановява всички суми, получени от потребителя, включително разходите за доставка, без неоправдано забавяне и не по-късно от 14 дни»
-  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette. For goods the trader may hold the refund until the goods or proof of sending arrive, unless it offered to collect them (чл. 54(4)).
 - No withdrawal once a paid service is fully performed, if it began with the consumer's express prior consent and acknowledgement that the right would be lost. `europe/bg/consumer-protection-act/чл.-57-т.-1`
   - Who: services, courses, sessions
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 57, т. 1 · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
@@ -306,10 +357,20 @@ Authorities: [Комисия за защита на личните данни (�
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 57, т. 12 · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «предоставяне на услуги, свързани с развлекателни дейности, ако договорът предвижда конкретна дата или срок за изпълнение»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
-- A consumer who asked for early performance and withdraws pays the proportionate amount of what was provided. `europe/bg/consumer-protection-act/чл.-55(5)`
+- A consumer who withdraws pays a proportionate amount for services already provided only if they expressly asked on a durable medium to start during the withdrawal period. Without that request, or without the required information, they pay nothing (чл. 55(5), (7)). `europe/bg/consumer-protection-act/чл.-55(5)`
   - Who: services started during the withdrawal period
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 55(5) · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «той заплаща на търговеца пропорционалната сума на това, което действително му е било предоставено до момента, в който потребителят е уведомил търговеца»
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+- No withdrawal from paid digital content not on a physical medium once supply starts, only if the consumer expressly agreed to start early, acknowledged losing the right, and the trader confirmed both on a durable medium. `europe/bg/consumer-protection-act/чл.-57-т.-13`
+  - Who: traders selling paid downloads, streaming or app content
+  - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 57, т. 13 · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
+  - «за предоставяне на цифрово съдържание, което не се предоставя на материален носител, когато изпълнението е започнало и договорът задължава потребителя да плати»
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+- To start a paid service during the 14 days, the trader must obtain the consumer's express request on a durable medium and confirmation that the right is lost once the service is fully performed. `europe/bg/consumer-protection-act/чл.-49(9)`
+  - Who: traders selling services at a distance (e.g. online gym or course sign-up)
+  - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 49(9) · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
+  - «търговецът е длъжен да изиска от потребителя да направи изрично искане за това на траен носител и да потвърди, че след като договорът бъде изпълнен изцяло от търговеца»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
 
 ## renewal
@@ -341,7 +402,7 @@ Authorities: [Комисия за защита на личните данни (�
   - Who: contracts on standard terms
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 147б(2)-(3) · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «потребителят може да се откаже от договора, без да посочва причина и без да дължи обезщетение или неустойка, или да продължи да го изпълнява при действащите преди изменението общи условия.»
-  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette. Does not apply where an authority ordered the change.
 - A term letting the trader end an open-ended contract without notice, absent serious grounds, is unfair. `europe/bg/consumer-protection-act/чл.-143(2)-т.-7`
   - Who: open-ended contracts
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 143(2), т. 7 · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
@@ -350,7 +411,7 @@ Authorities: [Комисия за защита на личните данни (�
 
 ## price-change
 
-- The trader must notify every change to the general terms within 7 days of it, to the consumer's phone, e-mail or address. `europe/bg/consumer-protection-act/чл.-147б(1)`
+- The trader must notify every change to the general terms within 7 days, to the consumer's chosen phone, e-mail or address. A change binds the consumer only after such notice and if the consumer did not use the right to leave (чл. 147б(4)). `europe/bg/consumer-protection-act/чл.-147б(1)`
   - Who: contracts on general terms
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 147б(1) · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «Търговецът е длъжен да уведоми потребителя за всяко изменение в общите условия по сключения договор в 7-дневен срок от настъпването на това обстоятелство»
@@ -359,17 +420,17 @@ Authorities: [Комисия за защита на личните данни (�
   - Who: price increase clauses
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 143(2), т. 13 · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «дава право на търговеца или доставчика да увеличава цената, без потребителят да има право в тези случаи да се откаже от договора»
-  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette. Lawful, clearly described price-indexation clauses are excepted (чл. 144(4)).
 - Changes to the terms of a written contract are made by additional written agreements. `europe/bg/consumer-protection-act/чл.-62б`
   - Who: written contracts
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 62б · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «Когато страните са сключили договор в писмена форма, изменения на договорни условия се извършват с допълнителни писмени споразумения.»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
-- Temporary ban, 9 August 2026 to 9 August 2027: a price increase with no economic justification is prohibited, and the trader must prove the justification when asked. `europe/bg/consumer-protection-act/чл.-68н`
+- Temporary ban, 9 August 2026 to 9 August 2027: a price increase with no economic justification is prohibited, and the trader must prove the justification when asked. **[in force, changes 2027-08-09]** `europe/bg/consumer-protection-act/чл.-68н`
   - Who: all traders raising consumer prices
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 68н · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «Забранява се увеличаването на цените на стоки и услуги, предлагани на потребители, когато увеличението не е икономически обосновано.»
-  - Note: Consolidated text on a private site (lex.bg), not the State Gazette. Time-limited provision.
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette. Time-limited provision. Fines: чл. 210г.
 
 ## price-reduction
 
@@ -382,17 +443,21 @@ Authorities: [Комисия за защита на личните данни (�
   - Who: perishable and newly marketed goods
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 65(3)-(4) · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «За стоки, които се предлагат на пазара за период, по-кратък от 30 дни, срокът по ал. 2 е не по-кратък от 7 дни преди датата на намалението.»
-  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette. Until then the current чл. 65(1)-(2) apply.
 - A price reduction announcement may run no longer than one month and no shorter than one working day, with listed exceptions up to 6 months. `europe/bg/consumer-protection-act/чл.-66(1)`
   - Who: duration of sales
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 66(1) · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «Съобщението за намаление на цените не може да бъде прилагано за период, по-дълъг от един месец и по-кратък от един работен ден.»
-  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette. The new price must also be shown in one of the ways of чл. 64 (e.g. crossed-out previous price). Fines: чл. 209.
 - Prices must be stated in euro. `europe/bg/consumer-protection-act/чл.-19(1)`
   - Who: price display
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 19(1) · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «Цената на стоката трябва да бъде посочена в евро.»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+- Dual display of prices in lev and euro was mandatory only from 8 August 2025 to 8 August 2026; prices are now required in euro. **[no longer in force]** `europe/bg/euro-introduction-act/чл.-15(2)`
+  - Who: traders selling to consumers
+  - Law: Закон за въвеждане на еврото в Република България (Euro Introduction Act), чл. 15(2) · [official text](https://evroto.bg/upload/1068/ZVERB.pdf), read 2026-12-29
+  - «Периодът на двойно обозначаване на цените на стоките и услугите в евро и в левове започва на 8 август 2025 г. и приключва на 8 август 2026 г.»
 
 ## unfair-terms
 
@@ -405,7 +470,7 @@ Authorities: [Комисия за защита на личните данни (�
   - Who: general terms with consumers: apps, shops, gyms
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 147а(1)-(3) · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «Съгласието на потребителя с общите условия се удостоверява с неговия подпис. (3) Търговецът или упълномощен негов представител е длъжен да предаде подписан от него екземпляр от общите условия»
-  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette. Read literally, acceptance needs a signature and a signed copy; see the opinion on online tick boxes.
 - A term harming the consumer, contrary to good faith and creating a significant imbalance is unfair; a list follows. `europe/bg/consumer-protection-act/чл.-143(1)`
   - Who: consumer contracts
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 143(1) · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
@@ -416,6 +481,7 @@ Authorities: [Комисия за защита на личните данни (�
   - Law: Закон за задълженията и договорите (Obligations and Contracts Act), чл. 16 · [private copy of the text](https://lex.bg/laws/ldoc/2121934337), read 2026-12-29
   - «Когато предложението включва общи условия, приемането е действително, ако съдържа писмено потвърждение на общите условия.»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+- *Opinion, not law.* Can an online shop or app bind a consumer to its general terms with a tick box? Мария Петрова (Innovires Legal, 2026-03-19): Acceptance in writing includes electronic acceptance; in online commerce an active tick box that is not pre-ticked serves this purpose. She does not discuss the signature wording of чл. 147а(2). Against: The literal text of чл. 147а(2)-(3) ЗЗП, which speaks of the consumer's signature and a signed copy. [Общи условия (guide, published 19 March 2026)](https://www.innovires.com/blog/obshti-usloviq.html)
 
 ## guarantee
 
@@ -429,22 +495,22 @@ Authorities: [Комисия за защита на личните данни (�
   - Law: Закон за предоставяне на цифрово съдържание и цифрови услуги и за продажба на стоки (Digital Content and Sale of Goods Act), чл. 32(1) · [private copy of the text](https://lex.bg/bg/laws/ldoc/2137210804), read 2026-12-29
   - «Всяко несъответствие, което се появи до една година след доставянето на стоките, се счита, че е съществувало при доставянето им»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
-- The consumer may complain and require conformity, take a proportionate price reduction or terminate, in the order set by the article. `europe/bg/digital-content-and-sale-of/чл.-33(1)`
+- For non-conforming goods the consumer first asks for repair or replacement; price reduction or ending the contract follow if that fails, is refused or the defect is serious. No termination for a minor defect. `europe/bg/digital-content-and-sale-of/чл.-33(1)`
   - Who: buyers of goods
   - Law: Закон за предоставяне на цифрово съдържание и цифрови услуги и за продажба на стоки (Digital Content and Sale of Goods Act), чл. 33(1) · [private copy of the text](https://lex.bg/bg/laws/ldoc/2137210804), read 2026-12-29
   - «потребителят има право: 1. да предяви рекламация, като поиска от продавача да приведе стоката в съответствие; 2. да получи пропорционално намаляване на цената; 3. да развали договора.»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
-- Liability covers any non-conformity existing at supply or appearing within two years of supply. `europe/bg/digital-content-and-sale-of/чл.-14(2)`
-  - Who: digital content and services supplied once
+- One-off supply of digital content or services: the trader is liable for defects existing at supply or appearing within two years. Continuous supply: liable for defects appearing during the whole supply period (чл. 14(4)). `europe/bg/digital-content-and-sale-of/чл.-14(2)`
+  - Who: traders supplying digital content or digital services to consumers, including against personal data instead of money (чл. 5(2))
   - Law: Закон за предоставяне на цифрово съдържание и цифрови услуги и за продажба на стоки (Digital Content and Sale of Goods Act), чл. 14(2) · [private copy of the text](https://lex.bg/bg/laws/ldoc/2137210804), read 2026-12-29
   - «съществува при предоставяне на цифровото съдържание или цифровата услуга или която възникне или се прояви до две години от предоставяне»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
-- For one-off supply the trader must prove conformity where a defect appears within one year. `europe/bg/digital-content-and-sale-of/чл.-15(2)`
+- The trader must prove conformity: for one-off supply when the defect appears within one year; for continuous supply when it appears at any time during the supply period (чл. 15(3)). `europe/bg/digital-content-and-sale-of/чл.-15(2)`
   - Who: digital content and services
   - Law: Закон за предоставяне на цифрово съдържание и цифрови услуги и за продажба на стоки (Digital Content and Sale of Goods Act), чл. 15(2) · [private copy of the text](https://lex.bg/bg/laws/ldoc/2137210804), read 2026-12-29
   - «се носи от търговеца при несъответствие, което се появи в срок до една година от момента на предоставяне на цифровото съдържание или цифровата услуга.»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
-- If a change harms access or use more than slightly, the consumer may terminate free of charge within 30 days of the notice or the change, whichever is later. `europe/bg/digital-content-and-sale-of/чл.-21(2)`
+- If a change to a digital service harms access or use more than slightly, the consumer may end the contract free within 30 days of notice or change, unless offered to keep the unchanged, conforming version at no extra cost. `europe/bg/digital-content-and-sale-of/чл.-21(2)`
   - Who: changes to ongoing digital services, apps, subscriptions
   - Law: Закон за предоставяне на цифрово съдържание и цифрови услуги и за продажба на стоки (Digital Content and Sale of Goods Act), чл. 21(2) · [private copy of the text](https://lex.bg/bg/laws/ldoc/2137210804), read 2026-12-29
   - «потребителят има право да развали договора безплатно в рамките на 30 дни, считано от уведомяването му от търговеца за изменението»
@@ -454,10 +520,20 @@ Authorities: [Комисия за защита на личните данни (�
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 123(1) · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «Търговецът отговаря за всяка липса на съответствие на услугата, която съществува при предоставяне на услугата и се прояви до две години след предоставянето»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+- Proposed, not law: choosing repair over replacement would extend the legal guarantee by one year, and makers of certain goods would have to offer repair (Directive 2024/1799). Parliament passed it only at first reading. **[proposal]** `europe/bg/draft-amendment-to-the-goods-and/bill-first-reading`
+  - Who: sellers and producers of goods
+  - Law: Draft amendment to the goods and digital content act, bill, first reading · [**secondary source, law not read**](https://www.24chasa.bg/biznes/article/23616549), read 2026-12-29
+  - «При избор на ремонт срокът на законовата гаранция ще се удължава с една година.»
+  - Note: Press report; the bill and any later vote were not read. No adoption found by 29 December 2026; the directive's deadline was 31 July 2026.
+- The digital content and service rules also apply when the consumer pays with personal data instead of money, unless the data is processed only to supply the service or meet legal duties. `europe/bg/law/чл.-5(2)`
+  - Who: free apps and services funded by users' data
+  - Law: Закон за предоставяне на цифрово съдържание и цифрови услуги и за продажба на стоки, чл. 5(2) · [private copy of the text](https://lex.bg/bg/laws/ldoc/2137210804), read 2026-12-29
+  - «потребителят предоставя или се задължава да предостави лични данни на търговеца, освен в случаите, когато личните данни, предоставени от потребителя, се обработват»
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
 
 ## unfair-practices
 
-- Where a practice is likely to distort the behaviour of a clearly identifiable group vulnerable by age, credulity or infirmity, it is judged from that group's average member. `europe/bg/consumer-protection-act/чл.-68г(2)`
+- Where a practice is likely to distort the behaviour of a clearly identifiable group vulnerable by age, credulity or infirmity, and the trader could foresee this, it is judged from that group's average member. `europe/bg/consumer-protection-act/чл.-68г(2)`
   - Who: marketing aimed at vulnerable groups, including children
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 68г(2) · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «особено уязвими към търговската практика или към стоката или услугата, за които се отнася търговската практика, поради техен умствен или физически недостатък, тяхната възраст или доверчивост»
@@ -487,11 +563,41 @@ Authorities: [Комисия за защита на личните данни (�
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 186(1),(4) · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «квалифицираните организации може да предявят национален или трансграничен представителен иск за: 1. преустановяване или забрана на практики»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+- Banned since 27 September 2026: a general environmental claim (such as "eco" or "green") that the trader cannot back with recognised excellent environmental performance. `europe/bg/consumer-protection-act/чл.-68ж-т.-29`
+  - Who: traders advertising to consumers
+  - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 68ж, т. 29 · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
+  - «да се заявява общо твърдение за екологосъобразност, за което търговецът не е в състояние да докаже признати отлични екологични показатели»
+  - Note: Transposes Directive (EU) 2024/825. Lex.bg consolidated text.
+- Banned since 27 September 2026: claiming from carbon offsets that a product or service has a neutral, reduced or positive greenhouse-gas impact. `europe/bg/consumer-protection-act/чл.-68ж-т.-31`
+  - Who: traders advertising to consumers
+  - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 68ж, т. 31 · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
+  - «да се твърди, въз основа на компенсиране на емисиите на парникови газове, че дадена стока или услуга има неутрално, намалено или положително въздействие»
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+- Banned since 27 September 2026: showing a sustainability label that is not based on a certification scheme or set up by public authorities. `europe/bg/consumer-protection-act/чл.-68ж-т.-28`
+  - Who: traders advertising to consumers
+  - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 68ж, т. 28 · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
+  - «да се поставя маркировка за устойчивост, която не се основава на система за сертифициране или не е създадена от публични органи»
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+- Banned since 27 September 2026: not telling consumers that a software update will harm how goods or digital content work, or presenting a feature-only update as necessary. `europe/bg/consumer-protection-act/чл.-68ж-т.-33-34`
+  - Who: traders supplying software updates
+  - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 68ж, т. 33-34 · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
+  - «да се представя актуализацията на софтуера като необходима, когато тя подобрява само функционалните характеристики на стоката или услугата»
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+- Banned: showing search results without clearly disclosing paid advertising or payment for a higher ranking. `europe/bg/consumer-protection-act/чл.-68ж-т.-24`
+  - Who: traders offering online search of products
+  - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 68ж, т. 24 · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
+  - «да се предоставят резултати от търсене в отговор на онлайн търсене на потребител без ясно уведомяване на потребителя за всяка платена реклама»
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+- A trader showing product reviews must say whether it ensures they come from real buyers or users and, if so, how it checks them. `europe/bg/consumer-protection-act/чл.-68е(7)`
+  - Who: traders giving access to consumer reviews
+  - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 68е(7) · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
+  - «той предоставя информация дали търговецът гарантира, че публикуваните отзиви за продукт са на потребители, които действително са закупили продукта»
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
 
 ## complaints
 
 - A register of complaints must be kept at each acceptance point; every complaint is entered and the consumer gets a dated, numbered document. `europe/bg/consumer-protection-act/чл.-127(2)-(3)`
-  - Who: service providers
+  - Who: traders providing services to consumers (goods: the same duty under чл. 47 of the goods and digital content act)
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 127(2)-(3) · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «Търговецът е длъжен да поддържа регистър на предявените пред него и пред упълномощените от него лица рекламации»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
@@ -499,7 +605,7 @@ Authorities: [Комисия за защита на личните данни (�
   - Who: service providers, online too
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 127(4) · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «Правото на избор на място за предявяване на рекламацията принадлежи изцяло на потребителя.»
-  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette. Same rule for goods: чл. 47(3) of the goods and digital content act.
 - Traders must show the competent out-of-court dispute bodies and their web addresses, on the website and where relevant in the general terms. `europe/bg/consumer-protection-act/чл.-181н(1)-(2)`
   - Who: all traders
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 181н(1)-(2) · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
@@ -554,7 +660,7 @@ Authorities: [Комисия за защита на личните данни (�
   - Law: Закон за изискванията за достъпност на продукти и услуги (Accessibility Requirements Act), чл. 2(2) · [private copy of the text](https://lex.bg/laws/ldoc/2137249754), read 2026-12-29
   - «5. потребителски банкови услуги; 6. електронни книги и специализиран софтуер; 7. услуги за електронна търговия.»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
-- Microenterprises providing services are exempt from the accessibility requirements and related obligations. `europe/bg/accessibility-requirements-act/чл.-46(3)`
+- Microenterprises providing services (under 10 staff and annual turnover or balance sheet of at most EUR 2 million) are exempt from the accessibility requirements and related duties. `europe/bg/accessibility-requirements-act/чл.-46(3)`
   - Who: service providers with fewer than 10 staff and at most 2 million euro
   - Law: Закон за изискванията за достъпност на продукти и услуги (Accessibility Requirements Act), чл. 46(3) · [private copy of the text](https://lex.bg/laws/ldoc/2137249754), read 2026-12-29
   - «Микропредприятията, които предлагат услуги, се освобождават от спазването на изискванията за достъпност по ал. 1 и 2»
@@ -564,11 +670,11 @@ Authorities: [Комисия за защита на личните данни (�
   - Law: Закон за изискванията за достъпност на продукти и услуги (Accessibility Requirements Act), чл. 3(1),(5) · [private copy of the text](https://lex.bg/laws/ldoc/2137249754), read 2026-12-29
   - «Доставчиците на услуги, които прилагат изключения по ал. 1, т. 2, актуализират оценката си за наличието на прекомерна тежест»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
-- Breaching the duty under чл. 3 is fined 500 to 3000 BGN or 1000 to 5000 BGN, doubled on repetition. `europe/bg/accessibility-requirements-act/чл.-86`
+- Breaching the assessment duties of чл. 3: fines of 500 to 3000 lev (individuals) or 1000 to 5000 lev (companies), more if repeated. Breaching service accessibility duties: 1500 to 10 000 or 3000 to 20 000 lev (чл. 89). `europe/bg/accessibility-requirements-act/чл.-86`
   - Who: service providers
   - Law: Закон за изискванията за достъпност на продукти и услуги (Accessibility Requirements Act), чл. 86 · [private copy of the text](https://lex.bg/laws/ldoc/2137249754), read 2026-12-29
   - «За нарушение на задължение по чл. 3 на доставчика на услуги се налага глоба от 500 до 3000 лв.»
-  - Note: Consolidated text on a private site (lex.bg), not the State Gazette. Amounts are still printed in leva (BGN); since the euro changeover they apply converted to euro.
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette. Amounts are still printed in leva (BGN); since the euro changeover they apply converted to euro. Amounts are still written in lev; since 1 January 2026 they apply converted to euro at 1.95583 lev per euro (see the euro-conversion entry).
 
 ## memberships
 
@@ -581,7 +687,7 @@ Authorities: [Комисия за защита на личните данни (�
   - Law: Закон за здравето (Health Act), чл. 87(2)-(3) · [private copy of the text](https://lex.bg/laws/ldoc/2135489147), read 2026-12-29
   - «Съгласието по ал. 2 на родителя или попечителя не е необходимо при извършване на здравни консултации, профилактични прегледи и изследвания на лица, навършили 16 години.»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
-- Their terms must be agreed with the Council for Electronic Media and contain the child and audience protection measures. `europe/bg/radio-and-television-act/чл.-19д(10)`
+- Video-sharing platforms must agree their general terms with the Council for Electronic Media; the terms must contain the measures protecting children and the public and an out-of-court dispute mechanism. `europe/bg/radio-and-television-act/чл.-19д(10)`
   - Who: video-sharing platforms
   - Law: Закон за радиото и телевизията (Radio and Television Act), чл. 19д(10) · [private copy of the text](https://lex.bg/laws/ldoc/2134447616), read 2026-12-29
   - «Доставчиците на платформите за споделяне на видеоклипове изготвят общи условия, които се съгласуват със Съвета за електронни медии»
@@ -591,23 +697,44 @@ Authorities: [Комисия за защита на личните данни (�
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 24(1) · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «Всеки търговец, който предлага услуги на потребителите, е длъжен предварително да обозначи продажните цени на предлаганите от него услуги чрез ценоразпис»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+- Online marketplaces must tell the consumer the main ranking parameters, whether the seller says it is a trader, that consumer rights do not apply to non-traders, and how duties are split between seller and platform. `europe/bg/consumer-protection-act/чл.-47а(1)`
+  - Who: online marketplace providers
+  - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 47а(1) · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
+  - «обща информация за основните параметри, определящи класирането на направените предложения на потребителите в отговор на тяхното търсене»
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+- The Digital Services Act is enforced by the Communications Regulation Commission and, for its areas, the Council for Electronic Media. `europe/bg/electronic-communications-act/чл.-323в`
+  - Who: intermediary services: hosting, platforms, marketplaces
+  - Law: Закон за електронните съобщения (Electronic Communications Act), чл. 323в · [private copy of the text](https://lex.bg/laws/ldoc/2135553187), read 2026-12-29
+  - «Контролът по изпълнение на Регламент (ЕС) 2022/2065 се осъществява от комисията, съответно от Съвета за електронни медии»
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+- Intermediary service providers breaching the Digital Services Act risk fines up to 6% of annual worldwide turnover (individuals: annual income). `europe/bg/electronic-communications-act/чл.-323ф(1)`
+  - Who: intermediary services: hosting, platforms, marketplaces
+  - Law: Закон за електронните съобщения (Electronic Communications Act), чл. 323ф(1) · [private copy of the text](https://lex.bg/laws/ldoc/2135553187), read 2026-12-29
+  - «се налага глоба в размер до 6 на сто от неговия годишен доход или имуществена санкция в размер до 6 на сто от световния му годишен оборот»
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+- Proposed, not law: a new Consumer Credit Act (Directive 2023/2225) passed first reading on 23 September 2026 but had not passed second reading; the old act still applies to instalment and credit offers. **[proposal]** `europe/bg/draft-consumer-credit-act/bill-52-602-01-41`
+  - Who: traders offering credit, instalments or deferred payment to consumers
+  - Law: Draft Consumer Credit Act, bill 52-602-01-41 · [**secondary source, law not read**](https://creditarena.bg/polezno/nov-zakon-za-potrebitelskiya-kredit), read 2026-12-29
+  - «Министерският съвет го внесе на 11 септември 2026 г., а на 23 септември парламентът го прие на първо четене.»
+  - Note: Commercial site, checked by it around 5 December 2026; the bill itself was not read.
+- **Not read.** Sports, childcare, education, gambling and dating laws were not opened. Also not read: financial services at a distance (ЗЗП чл. 59б-59з).
 
 ## ai
 
-- Proposed, not law: a national AI bill was filed on 24 September 2026; no published national implementing law or designated supervisor was found as of 28 October 2026. **[proposal]** `europe/bg/draft-ai-law-national-assembly/bill`
+- Proposed, not law: a national AI bill filed on 24 September 2026 was not backed by the lead committee on 4 November 2026 and had not been voted in plenary by 9 December. No market surveillance authority for the AI Act was found. **[proposal]** `europe/bg/draft-ai-law-national-assembly/bill`
   - Who: AI providers and deployers
-  - Law: Draft AI law, National Assembly signature 52-654-01-151 (24 September 2026), bill · [**secondary source, law not read**](https://flowexai.bg/ai-act-bulgarski-nadzor/), read 2026-12-29
-  - «В регистъра на Народното събрание е вписан законопроект в областта на изкуствения интелект с номер 52-654-01-151 от 24 септември 2026 г.»
-  - Note: Commercial site; a company blog reports the innovation committee voted the bill down on 4 November 2026 (not verified).
+  - Law: Draft AI law, National Assembly signature 52-654-01-151 (24 September 2026), bill · [**secondary source, law not read**](https://www.innovires.com/ai-cybersecurity.html), read 2026-12-29
+  - «внесен в Народното събрание на 24 септември 2026 г., не беше подкрепен от водещата комисия на 4 ноември 2026 г. и не е гласуван в пленарната зала»
+  - Note: Law-firm page. A commercial site (flowexai.bg/ai-act-bulgarski-nadzor/) reports, citing the e-government ministry, that Council of Ministers Decision 398 of 18 June 2025 named seven fundamental-rights bodies under AI Act Art. 77; the decision itself was not read.
 
 ## consumer-sanctions
 
-- General unfair practices: individuals 600 to 20 000 euro, companies 1500 to 50 000 euro. `europe/bg/consumer-protection-act/чл.-210а`
+- Breaching the general ban on unfair commercial practices (чл. 68в-68г): individuals 600 to 20 000 euro, companies 1500 to 50 000 euro. `europe/bg/consumer-protection-act/чл.-210а`
   - Who: unfair commercial practices
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 210а · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «За нарушение на чл. 68в и 68г на виновните лица се налага глоба в размер от 600 до 20 000 евро»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
-- For listed practices companies pay up to 4% of the previous year's turnover in Bulgaria, or 5000 to 50 000 euro without turnover data. `europe/bg/consumer-protection-act/чл.-210б`
+- Using a banned misleading or aggressive practice (чл. 68ж, 68к): individuals 1000 to 25 000 euro; companies up to 4% of last year's turnover in Bulgaria, or 5000 to 50 000 euro without turnover data. `europe/bg/consumer-protection-act/чл.-210б`
   - Who: blacklisted misleading and aggressive practices
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 210б · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «имуществена санкция в размер до 4 на сто от реализирания от тях оборот в страната през предходната финансова година»
@@ -617,8 +744,28 @@ Authorities: [Комисия за защита на личните данни (�
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 222 · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «За неизпълнение на разпоредбата на чл. 127 на виновните лица се налага глоба в размер от 300 до 1500 евро»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
-- If required trader details are missing or false, or КЗП cannot reach the trader, a stop order follows and the court may order providers to block the website. `europe/bg/consumer-protection-act/чл.-47б`
-  - Who: websites hiding trader identity
+- On online marketplaces: if a trader gave the marketplace no or false name and contact details, or КЗП fails over three times in 10 working days to reach them, КЗП orders it stopped; if not fixed in 3 days a court may have the websites blocked. `europe/bg/consumer-protection-act/чл.-47б`
+  - Who: traders selling through online marketplaces
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 47б · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «всички предприятия, предоставящи обществени електронни съобщителни мрежи и/или услуги, да спрат достъпа до посочените в заповедта интернет страници»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+- Breaching the general-terms rules (signature, signed copy, notice of changes, чл. 147а-147б): individuals 300 to 2000 euro, companies 600 to 3000 euro. `europe/bg/consumer-protection-act/чл.-202`
+  - Who: traders using general terms with consumers
+  - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 202 · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
+  - «За нарушение на разпоредбите на чл. 147а и 147б на физическите лица се налага глоба в размер от 300 до 2000 евро»
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+- Breaching the online withdrawal function, refund, extra-payment or card-fee rules: individuals 200 to 1500 euro, companies 700 to 3000 euro, per case. Obstructing withdrawal itself costs more (чл. 207). `europe/bg/consumer-protection-act/чл.-206`
+  - Who: traders in distance contracts
+  - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 206 · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
+  - «чл. 52а, ал. 1 - 5 , чл. 54, ал. 1, 2, 6 - 7 , чл. 55, ал. 3 , чл. 62в , чл. 62г, ал. 2 и чл. 62д на физическите лица се на»
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+- Breaching the temporary ban on unjustified price increases: individuals 1000 to 10 000 euro, companies 10 000 to 100 000 euro, separately for each product, service or shop. **[in force, changes 2027-08-09]** `europe/bg/consumer-protection-act/чл.-210г`
+  - Who: traders, until 9 August 2027
+  - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 210г · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
+  - «За нарушение на чл. 68н, ал. 1 на виновните лица се налага глоба в размер от 1000 до 10 000 евро»
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+- Laws setting fines and fees in lev still apply after the euro changeover, converted to euro by the statutory rules. `europe/bg/euro-introduction-act/§-5(1)-ПЗР`
+  - Who: anyone facing a fine still written in lev
+  - Law: Закон за въвеждане на еврото в Република България (Euro Introduction Act), § 5(1) ПЗР · [official text](https://evroto.bg/upload/1068/ZVERB.pdf), read 2026-12-29
+  - «Действащите нормативни актове, които уреждат задължения за плащане на такси, санкции, глоби и други публични задължения … в български левове, продължават да се прилагат»
+  - Note: Rate: 1.95583 lev = 1 euro (conversion examples on evroto.bg). Consolidated copy published on the government euro site.

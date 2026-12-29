@@ -44,7 +44,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Portugal](../europe/pt.md) | A person can decide while alive that nobody may use those rights after their death. | All controllers | 17(3) |
 | [Portugal](../europe/pt.md) | Any heir can ask for a dead person's data to be erased, unless that person decided otherwise. Social network profiles cannot be removed by heirs if the person left the service an instruction to keep them. | Apps with accounts and profiles | 13(2) and 18(1)-(2) |
 | [Romania](../europe/ro.md) | The memory of a dead person is protected like the image and reputation of a living one. | Anyone publishing about deceased persons | 79 |
-| [Romania](../europe/ro.md) | Publishing health data or treatment images of a deceased person without consent of the family or entitled persons can breach private life. | Anyone holding health information | 74(g) |
+| [Romania](../europe/ro.md) | Spreading health data or treatment images without consent can breach private life. After death the consent of the family or entitled persons is needed. | Anyone holding health information | 74(g) |
 | [Slovakia](../europe/sk.md) | From 1 January 2027, as before, the GDPR and the national act do not apply to data of dead people. **[adopted, applies 2027-01-01]** | all controllers | § 2 ods. 2 |
 | [Slovakia](../europe/sk.md) | After death the protection of the person's personality rights can be exercised by the spouse and children, or otherwise the parents. **[in force, changes 2027-07-01]** | families, platforms | § 15 |
 | [Slovenia](../europe/si.md) | Protection of a deceased person's data applies for 20 years after death unless another law says otherwise. | All controllers. | 9(6) |

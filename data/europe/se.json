@@ -1096,7 +1096,20 @@
   },
   {
    "topic": "ai",
-   "rule": "Proposal only: a supplementary AI Act law would name market surveillance and notifying authorities; proposed date 2 August 2026 passed without adoption.",
+   "rule": "The authorities that supervise the AI Act work under a temporary government task for 2026, until the Swedish law comes: among others the post and telecom authority (PTS), the data authority (IMY), the financial supervisor and the medicines agency. IMY takes the banned uses of AI, and high-risk AI in policing, borders and justice.",
+   "applies_to": "AI providers and deployers in Sweden",
+   "law": "IMY, Frågor och svar om AI-förordningen (3 September 2026)",
+   "article": "Vilken myndighet kommer att övervaka AI-förordningen i Sverige?",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.imy.se/blogg/fragor-och-svar-om-ai-forordningen2/",
+   "quote": "Dessa myndigheten har fått regeringsuppdrag att vara marknadskontrollsmyndighet under 2026, i avvaktan på att utredningen behandlas klart.",
+   "read": "2026-12-29",
+   "note": "The task is for 2026. Who takes over in 2027 was not found: check again."
+  },
+  {
+   "topic": "ai",
+   "rule": "Proposal only: a Swedish law to go with the AI Act would name the authorities in charge and their fines. The start date it proposed, 2 August 2026, has passed: no bill to parliament was found.",
    "applies_to": "AI providers and deployers.",
    "law": "SOU 2025:101 Anpassningar till AI-förordningen",
    "article": "Sammanfattning",

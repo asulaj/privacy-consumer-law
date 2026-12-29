@@ -375,6 +375,11 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - US-NJ · Bans personalised prices for groceries based on personal data; uniform discounts and opt-in loyalty programs allowed. Reported start 1 August 2027. `us/nj/fair-price-protection-act-p-l/surveillance-pricing`
 - US-NJ · Retailers may not use personal data to set individualised grocery prices; one-year moratorium on new electronic shelf labels. `us/nj/fair-price-protection-act/signed-23-July-2026`
 
+## 2027-08-09
+
+- BG · Breaching the temporary ban on unjustified price increases: individuals 1000 to 10 000 euro, companies 10 000 to 100 000 euro, separately for each product, service or shop. `europe/bg/consumer-protection-act/чл.-210г` (a rule in force that changes)
+- BG · Temporary ban, 9 August 2026 to 9 August 2027: a price increase with no economic justification is prohibited, and the trader must prove the justification when asked. `europe/bg/consumer-protection-act/чл.-68н` (a rule in force that changes)
+
 ## 2027-09-01
 
 - US-NJ · Design code for under-18s (child under 13, minor 13-17): highest privacy by default, data minimisation, no dark patterns. Compliance reported from 1 September 2027. `us/nj/new-jersey-kids-code-act-p-l/covered-providers`
@@ -663,8 +668,10 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - AT · PROPOSAL: the government draft of 27 July 2026 targets platforms using recommendation feeds mostly from strangers, reward systems or unwanted contact by strangers; messengers such as WhatsApp are outside it. `europe/at/draft-amendment-to-the/ministry-announcement`
 - BE · Draft only: the Flemish government wants a minimum age of 13 for social networks it lists as harmful, with real age checks by the platforms. Approved in principle on 3 April 2026; not adopted. `europe/be/flemish-draft-decree-on-harmful/Flemish-draft-decree-minimum-age-13`
 - BE · Proposal only: a January 2026 resolution asks the federal government to study a ban on social media up to age 15. No federal age limit has been adopted. `europe/be/proposition-de-resolution-doc-56/DOC-56-1260/001`
-- BG · Proposed, not law: a national AI bill was filed on 24 September 2026; no published national implementing law or designated supervisor was found as of 28 October 2026. `europe/bg/draft-ai-law-national-assembly/bill`
-- BG · Proposed, not law: no personal profiles or social media use under 16, with a parental-permission exception from 13; a second bill would block 16 to 18 year olds from 23:00 to 06:00. `europe/bg/bills-amending-the-child/first-reading-in-the-Education-Committee-only`
+- BG · Proposed, not law: a national AI bill filed on 24 September 2026 was not backed by the lead committee on 4 November 2026 and had not been voted in plenary by 9 December. No market surveillance authority for the AI Act was found. `europe/bg/draft-ai-law-national-assembly/bill`
+- BG · Proposed, not law: a new Consumer Credit Act (Directive 2023/2225) passed first reading on 23 September 2026 but had not passed second reading; the old act still applies to instalment and credit offers. `europe/bg/draft-consumer-credit-act/bill-52-602-01-41`
+- BG · Proposed, not law: choosing repair over replacement would extend the legal guarantee by one year, and makers of certain goods would have to offer repair (Directive 2024/1799). Parliament passed it only at first reading. `europe/bg/draft-amendment-to-the-goods-and/bill-first-reading`
+- BG · Proposed, not law: no profiles or social media use under 16, with a parental-permission exception from 13; another bill would block 16 to 18 year olds from 23:00 to 06:00. The education committee backed the bills at first reading in December 2026. `europe/bg/bills-amending-the-child/first-reading-in-the-Education-Committee-only`
 - CY · A draft law (consultation to 17 September 2026) would set up an AI regulation directorate at the Commissioner of Communications. `europe/cy/AIAct/draft`
 - CY · Draft only: under-15s could not create or keep social media accounts, even with parental consent; platforms must verify age. `europe/cy/bill-on-a-minimum-age-for-social/draft`
 - CZ · Bill: product liability would expressly cover software, and damage would include loss of non-professional data (new EU product liability directive). Not adopted. `europe/cz/government-bill-amending-the/2939-2940`
@@ -701,12 +708,13 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - PL · Government draft in consultation (23 November 2026): no social media accounts under 15 and mandatory effective age verification by platforms, with fines. Not law. Planned fines: up to 6% of yearly worldwide turnover. `europe/pl/draft-law-on-social-media-for/draft`
 - PL · Not yet Polish law: draft UC169 would require a "withdraw from contract here" function for every distance contract. The government planned to adopt the draft in the first quarter of 2027. `europe/pl/draft-amendment-of-the-consumer/UC169-(directive-2023/2673-CRD-art.-11a)`
 - PT · Bill, not law: social networks alone only from 16; from 13 to 15 with express and verified parental consent. Approved in general, still in committee. In December 2026 the European Commission blocked it for 12 months because of its own proposal, the EU Kids Act. `europe/pt/projeto-de-lei-sobre-protecao-de/Projeto-de-Lei-398/XVII/1.ª-(PSD)-not-yet-law`
+- RO · Proposal, not law: a ban on social network accounts under 15, with platform age checks. The Senate passed it by tacit adoption on 31 October 2026; the Chamber of Deputies decides. `europe/ro/propunere-legislativa-l514-2026/2`
 - RO · Proposal, not law: a deepfake content bill passed the Senate and was sent back to Chamber of Deputies committees. No national AI Act implementing law was found. `europe/ro/pl-x-nr-471-2023-on-deepfake/bill`
-- RO · Proposal, not law: platforms would have to keep under-16s out of public social features, with age checks. `europe/ro/propunere-legislativa-pl-x-364/title-and-art.-1`
-- RO · Proposal, not law: the «online majority» bill passed the Senate and is in Chamber of Deputies committees (press reports: parental consent for under-16s). `europe/ro/pl-x-nr-356-2025-legea/bill`
-- RO · Proposal, not law: would limit access of under-16s to social platforms and involve parents in supervision. `europe/ro/propunere-legislativa-pl-x-354/object`
+- RO · Proposal, not law: the «online majority» bill passed the Senate and is still in Chamber of Deputies committees. `europe/ro/pl-x-nr-356-2025-legea/bill`
+- RO · Proposal, not law: would limit under-16s' access to social platforms and involve parents. The Senate rejected it in April 2026; it is pending in the Chamber of Deputies. `europe/ro/propunere-legislativa-pl-x-354/object`
+- RO · Proposal, not law: would require platforms to keep under-16s out, with age checks. The Senate rejected it in April 2026; the Chamber of Deputies, which decides, has it in committee. `europe/ro/propunere-legislativa-pl-x-364/title-and-art.-1`
+- SE · Proposal only: a Swedish law to go with the AI Act would name the authorities in charge and their fines. The start date it proposed, 2 August 2026, has passed: no bill to parliament was found. `europe/se/sou-2025-101-anpassningar-till/Sammanfattning`
 - SE · Proposal only: a new law would bar children from logged-in social media until the calendar year they turn 15, from 1 January 2028. It is not law. `europe/se/sou-2026-35-betankande/Sammanfattning`
-- SE · Proposal only: a supplementary AI Act law would name market surveillance and notifying authorities; proposed date 2 August 2026 passed without adoption. `europe/se/sou-2025-101-anpassningar-till/Sammanfattning`
 - SE · Proposal: from 1 March 2027 the 30-day previous-price rule would apply only to goods, no longer to services and other non-goods. Until it is passed and in force, services are covered. `europe/se/proposition-2026-27-14-andring-i/Huvudsakliga-innehåll`
 - SE · Proposal: stricter green-claim and consumer information rules (and a repair act) would enter into force on 1 May 2027. `europe/se/lagradsremiss-atgarder-for-en/Sammanfattning`
 - SE · The inquiry proposes the age limit run to the year the child turns 15. `europe/se/sou-2026-35-betankande/Sammanfattning#2`

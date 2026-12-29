@@ -467,7 +467,12 @@ Authorities: [Integritetsskyddsmyndigheten (IMY)](https://www.imy.se/) (data pro
 
 ## ai
 
-- Proposal only: a supplementary AI Act law would name market surveillance and notifying authorities; proposed date 2 August 2026 passed without adoption. **[proposal]** `europe/se/sou-2025-101-anpassningar-till/Sammanfattning`
+- The authorities that supervise the AI Act work under a temporary government task for 2026, until the Swedish law comes: among others the post and telecom authority (PTS), the data authority (IMY), the financial supervisor and the medicines agency. IMY takes the banned uses of AI, and high-risk AI in policing, borders and justice. `europe/se/imy-fragor-och-svar-om-ai/Vilken-myndighet-kommer-att-övervaka-AI-förordningen-i-Sverige?`
+  - Who: AI providers and deployers in Sweden
+  - Law: IMY, Frågor och svar om AI-förordningen (3 September 2026), Vilken myndighet kommer att övervaka AI-förordningen i Sverige? · [authority](https://www.imy.se/blogg/fragor-och-svar-om-ai-forordningen2/), read 2026-12-29
+  - «Dessa myndigheten har fått regeringsuppdrag att vara marknadskontrollsmyndighet under 2026, i avvaktan på att utredningen behandlas klart.»
+  - Note: The task is for 2026. Who takes over in 2027 was not found: check again.
+- Proposal only: a Swedish law to go with the AI Act would name the authorities in charge and their fines. The start date it proposed, 2 August 2026, has passed: no bill to parliament was found. **[proposal]** `europe/se/sou-2025-101-anpassningar-till/Sammanfattning`
   - Who: AI providers and deployers.
   - Law: SOU 2025:101 Anpassningar till AI-förordningen, Sammanfattning · [official text](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/statens-offentliga-utredningar/anpassningar-till-ai-forordningen_hdb3101/html/), read 2026-12-29
   - «övriga författningsändringar som föreslås ska träda i kraft den 2 augusti 2026.»

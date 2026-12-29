@@ -12,14 +12,20 @@
    "role": "consumer protection",
    "name": "Autoritatea Națională pentru Protecția Consumatorilor (ANPC)",
    "url": "https://anpc.ro/"
+  },
+  {
+   "role": "digital services coordinator (DSA)",
+   "name": "Autoritatea Națională pentru Administrare și Reglementare în Comunicații (ANCOM)",
+   "url": "https://www.ancom.ro/"
   }
  ],
  "summary": [
-  "Auto-renewals: consumers must be told 30 days ahead, price rises need written consent, and tacit-renewal standard terms need express written acceptance even B2B.",
-  "Cookie banners need a same-level refusal (Law 219/2026, comply by 22 March 2027, computed).",
+  "Subscriptions: notify 30 days before auto-renewal, price rises need written consent, unusual standard terms need express written acceptance, even between businesses.",
+  "Online sales: withdrawal function since 19 June 2026; green-claim and durability rules since 27 September 2026.",
+  "Cookie banners need a same-level refusal (Law 219/2026; comply by 22 March 2027, computed).",
   "Processing national ID numbers on legitimate interest makes a DPO mandatory.",
-  "Every selling or advertising site needs the ANPC SAL pictogram, company data, and Romanian-language terms.",
-  "No national digital consent age below 16 and no social-media age law yet, only bills."
+  "Selling or advertising sites need the ANPC SAL pictogram, company data and Romanian terms.",
+  "No digital consent age set (GDPR default 16) and no social-media age law yet, only bills."
  ],
  "entries": [
   {
@@ -48,7 +54,7 @@
   },
   {
    "topic": "contract-capacity",
-   "rule": "Majority and full capacity to contract start at 18 (a married minor gains full capacity earlier, art. 39).",
+   "rule": "Majority and full capacity to contract start at 18. A married minor gets it earlier (art. 39), and a court may grant it from 16 for good reasons (art. 40).",
    "applies_to": "Everyone",
    "law": "Codul civil (Legea nr. 287/2009)",
    "article": "38",
@@ -97,7 +103,7 @@
   },
   {
    "topic": "contract-capacity",
-   "rule": "Contracts made by a minor outside those exceptions are voidable even without proof of loss.",
+   "rule": "A minor's contract made without the required parent, guardian or court approval, and not one of the small everyday acts, is voidable even without proof of loss.",
    "applies_to": "Businesses dealing with minors",
    "law": "Codul civil (Legea nr. 287/2009)",
    "article": "44(1)",
@@ -145,7 +151,7 @@
   },
   {
    "topic": "minors-online",
-   "rule": "Proposal, not law: the «online majority» bill passed the Senate and is in Chamber of Deputies committees (press reports: parental consent for under-16s).",
+   "rule": "Proposal, not law: the «online majority» bill passed the Senate and is still in Chamber of Deputies committees.",
    "applies_to": "Online service providers",
    "law": "PL-x nr. 356/2025, «Legea majoratului online»",
    "article": "bill",
@@ -154,11 +160,11 @@
    "url": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?cam=2&idp=22621",
    "quote": "LEGEA majoratului online … trimis pentru raport la comisiile permanente ale Camerei Deputatilor",
    "read": "2026-12-29",
-   "note": "The Chamber decides. Content of the Senate text not read (scanned PDF)."
+   "note": "A press report says it requires parental consent below 16. The Senate text is a scanned PDF and was not read."
   },
   {
    "topic": "minors-online",
-   "rule": "Proposal, not law: platforms would have to keep under-16s out of public social features, with age checks.",
+   "rule": "Proposal, not law: would require platforms to keep under-16s out, with age checks. The Senate rejected it in April 2026; the Chamber of Deputies, which decides, has it in committee.",
    "applies_to": "Social media platforms accessible in Romania",
    "law": "Propunere legislativă PL-x 364/2026 (Senate L192/2026), text as filed",
    "article": "title and art. 1",
@@ -167,11 +173,11 @@
    "url": "https://www.senat.ro/legis/PDF/2026/26L192FG.PDF",
    "quote": "privind protectia minorilor sub 16 ani pe platformele de social media",
    "read": "2026-12-29",
-   "note": "Stage on cdep.ro: in Chamber committees. Two further bills are pending: PL-x 354/2026 (amending Legea 272/2004, under 16) and L514/2026."
+   "note": "cdep.ro PL-x 364/2026 (idp=22969). The quote is the title of the bill as filed."
   },
   {
    "topic": "minors-online",
-   "rule": "Proposal, not law: would limit access of under-16s to social platforms and involve parents in supervision.",
+   "rule": "Proposal, not law: would limit under-16s' access to social platforms and involve parents. The Senate rejected it in April 2026; it is pending in the Chamber of Deputies.",
    "applies_to": "Digital service providers",
    "law": "Propunere legislativă PL-x 354/2026 amending Legea nr. 272/2004",
    "article": "object",
@@ -364,7 +370,7 @@
   },
   {
    "topic": "deceased",
-   "rule": "Publishing health data or treatment images of a deceased person without consent of the family or entitled persons can breach private life.",
+   "rule": "Spreading health data or treatment images without consent can breach private life. After death the consent of the family or entitled persons is needed.",
    "applies_to": "Anyone holding health information",
    "law": "Codul civil (Legea nr. 287/2009)",
    "article": "74(g)",
@@ -400,7 +406,7 @@
   },
   {
    "topic": "cookies",
-   "rule": "Storing or reading information on a user's device is allowed only with consent given after clear information on purposes and how to withdraw, including third-party purposes.",
+   "rule": "Storing or reading information on a user's device needs consent given after clear, easy and complete information on purposes, how to withdraw and any third-party use.",
    "applies_to": "Websites and apps",
    "law": "Legea nr. 506/2004 (privacy in electronic communications)",
    "article": "4(5)",
@@ -607,7 +613,7 @@
   },
   {
    "topic": "withdrawal",
-   "rule": "14 days to withdraw from distance or off-premises contracts; 30 days after unsolicited home visits or organised sales trips.",
+   "rule": "14 days to withdraw from distance or off-premises contracts (30 after unsolicited home visits or sales trips), counted from the contract for services and from delivery for goods.",
    "applies_to": "Consumers",
    "law": "OUG nr. 34/2014 on consumer rights in contracts with traders",
    "article": "9(1)",
@@ -619,7 +625,7 @@
   },
   {
    "topic": "withdrawal",
-   "rule": "If withdrawal information is not given, the period is extended by 12 months.",
+   "rule": "If withdrawal information is not given, the period is extended by 12 months. If it is given during that time, the period ends 14 (or 30) days after the consumer receives it.",
    "applies_to": "Consumers",
    "law": "OUG nr. 34/2014 on consumer rights in contracts with traders",
    "article": "10(1)",
@@ -655,7 +661,7 @@
   },
   {
    "topic": "withdrawal",
-   "rule": "No withdrawal for digital content not on a physical medium once performance starts with prior express consent, acknowledgement of losing the right and, for paid contracts, a confirmation.",
+   "rule": "No withdrawal for digital content not on a physical medium once performance has started. If the consumer must pay: only with prior express consent, acknowledgement of losing the right and the trader's confirmation.",
    "applies_to": "Digital content sellers",
    "law": "OUG nr. 34/2014 on consumer rights in contracts with traders",
    "article": "16(1)(m)",
@@ -788,7 +794,7 @@
   },
   {
    "topic": "price-change",
-   "rule": "A digital service may be changed beyond conformity only if the contract allows it with a valid reason, at no extra cost and with clear notice; for more than minor negative impact the consumer may terminate free within 30 days.",
+   "rule": "A digital service may be changed beyond conformity only if the contract allows it with a valid reason, free of charge and with clear notice. If the negative impact is more than minor, the consumer may end it free within 30 days.",
    "applies_to": "Digital services supplied over time",
    "law": "OUG nr. 141/2021 on digital content and digital services",
    "article": "18(1)-(3)",
@@ -909,7 +915,7 @@
   },
   {
    "topic": "guarantee",
-   "rule": "Goods: 2 years' liability. For goods with continuous digital supply: 2 years if average use is up to 5 years, 5 years if longer.",
+   "rule": "Goods: 2 years' liability (second-hand may be agreed at 1 year minimum). Digital content supplied continuously with the goods: 2 years, or 5 if the product's average life exceeds 5 years, and longer if supply lasts longer.",
    "applies_to": "Sellers to consumers",
    "law": "OUG nr. 140/2021 on sale of goods",
    "article": "9(1), 9(3)",
@@ -1029,7 +1035,7 @@
   },
   {
    "topic": "complaints",
-   "rule": "Traders committed to ADR must name the entity and its website on their site and terms; after an unresolved complaint they must tell the consumer about ADR on a durable medium.",
+   "rule": "Traders committed to ADR must name the body and its website on their site and terms. Every trader who cannot settle a complaint must tell the consumer about ADR on paper or another durable medium.",
    "applies_to": "Traders established in Romania",
    "law": "OG nr. 38/2015 on alternative dispute resolution",
    "article": "25(2)-(3)",
@@ -1139,10 +1145,10 @@
   },
   {
    "topic": "accessibility",
-   "rule": "Service providers breaching art. 13 duties are fined about 6,000-15,000 lei depending on the duty.",
+   "rule": "Service providers breaching the accessibility duties of art. 13 are fined 5,000-15,000 lei depending on the duty.",
    "applies_to": "Service providers",
    "law": "Legea nr. 232/2022",
-   "article": "sanctions article",
+   "article": "26(1)(f)-(j)",
    "status": "in force",
    "source": "official",
    "url": "https://legislatie.just.ro/Public/DetaliiDocument/257778",
@@ -1245,6 +1251,483 @@
    "url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/277571",
    "quote": "consimțământul la nivel individual, asumat sub semnătură, de la consumatorii vizați de respectiva acțiune în reprezentare, în termen de 30 de zile de la data introducerii acestei acțiuni",
    "read": "2026-12-29"
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "The adult party cannot use the minor's lack of capacity to get out of the contract; it may only ask to keep it and adjust its own performance.",
+   "applies_to": "Businesses contracting with minors",
+   "law": "Codul civil (Legea nr. 287/2009)",
+   "article": "46(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/109884",
+   "quote": "Persoana capabilă de a contracta nu poate opune anulabilitatea contractului și nici exercita acțiunea în anulare",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Proposal, not law: a ban on social network accounts under 15, with platform age checks. The Senate passed it by tacit adoption on 31 October 2026; the Chamber of Deputies decides.",
+   "applies_to": "Social network platforms",
+   "law": "Propunere legislativă L514/2026 (protection of minors on social networks)",
+   "article": "art. 2",
+   "status": "proposal",
+   "source": "official",
+   "url": "https://www.senat.ro/legis/PDF/2026/26L514FG.PDF",
+   "quote": "Art. 2 -Interdictia de acces sub 15 ani",
+   "read": "2026-12-29",
+   "note": "Stage read on senat.ro list page for L514/2026. The quote comes from the scanned filed text (OCR drops diacritics)."
+  },
+  {
+   "topic": "employees",
+   "rule": "The data authority fined an employer 5,000 euros for using staff fingerprints for door access and timekeeping: no legal basis, and less intrusive means existed. It ordered a non-biometric system.",
+   "applies_to": "Employers using biometric access or clock-in",
+   "law": "ANSPDCP press release 25.09.2026",
+   "article": "GDPR 5(1)(c), 9",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.dataprotection.ro/?page=Comunicat_Presa_25_09_2026&lang=ro",
+   "quote": "operatorul a prelucrat date biometrice ale propriilor angajați, în scopul controlului accesului și al evidenței timpului de muncă, fără existența unui temei legal",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "dpia-list",
+   "rule": "A DPIA is mandatory for automated, systematic evaluation or profiling that drives decisions with legal or similarly significant effects.",
+   "applies_to": "Apps that score or profile people",
+   "law": "ANSPDCP Decision nr. 174/2018",
+   "article": "1(1)(a)",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/206331",
+   "quote": "realizării unei evaluări sistematice și cuprinzătoare a aspectelor personale referitoare la persoane fizice, care se bazează pe prelucrarea automată",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "dpia-list",
+   "rule": "A DPIA is mandatory for large-scale systematic monitoring of places open to the public, such as video surveillance in shopping centres or stadiums.",
+   "applies_to": "Operators of public venues",
+   "law": "ANSPDCP Decision nr. 174/2018",
+   "article": "1(1)(c)",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/206331",
+   "quote": "monitorizarea sistematică pe scară largă a unei zone accesibile publicului, cum ar fi supravegherea video în centre comerciale, stadioane",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "Just before a paid online order, show prominently the main features, total price, contract duration and ending terms, any minimum commitment and (from 27 September 2026) the legal-guarantee reminder.",
+   "applies_to": "Online sellers",
+   "law": "OUG nr. 34/2014 on consumer rights in contracts with traders",
+   "article": "8(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/307805",
+   "quote": "imediat înainte ca acesta să plaseze comanda, informațiile prevăzute la art. 6 alin. (1) lit. a) , e) , l^1) , o) și p)",
+   "read": "2026-12-29",
+   "note": "Point l^1) is the harmonised durability label added from 27 September 2026."
+  },
+  {
+   "topic": "precontract",
+   "rule": "The total price must include all taxes. For subscriptions and open-ended contracts it must show the total cost per billing period and, for a flat rate, the monthly cost.",
+   "applies_to": "Subscription sellers",
+   "law": "OUG nr. 34/2014 on consumer rights in contracts with traders",
+   "article": "6(1)(e)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/307805",
+   "quote": "În cazul unui contract pe durată nedeterminată sau al unui contract care include un abonament, prețul total va include costurile totale pe perioada de facturare.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "If the price was personalised by automated decision-making, the consumer must be told before the contract.",
+   "applies_to": "Sellers using personalised pricing",
+   "law": "OUG nr. 34/2014 on consumer rights in contracts with traders",
+   "article": "6(1)(e^1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/307805",
+   "quote": "faptul că prețul a fost personalizat pe baza unui proces decizional automatizat",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "Extra charges, delivery or return costs not disclosed before the contract cannot be charged to the consumer.",
+   "applies_to": "Distance and off-premises sellers",
+   "law": "OUG nr. 34/2014 on consumer rights in contracts with traders",
+   "article": "6(6)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/307805",
+   "quote": "conform celor menționate la alin. (1) lit. i) , consumatorul nu suportă respectivele costuri.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "After a distance contract, send confirmation on a durable medium, with all pre-contract information, at the latest at delivery or before the service starts.",
+   "applies_to": "Online sellers",
+   "law": "OUG nr. 34/2014 on consumer rights in contracts with traders",
+   "article": "8(7)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/307805",
+   "quote": "Profesionistul transmite consumatorului confirmarea încheierii contractului, pe un suport durabil, într-un termen rezonabil din momentul încheierii contractului la distanță și cel târziu la momentul livrării bunurilor",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "Shops and service premises must give, before the contract, the features, identity, total price, payment and complaint terms, legal guarantee, duration and ending terms, unless obvious from context.",
+   "applies_to": "In-person sales, such as at a gym desk",
+   "law": "OUG nr. 34/2014 on consumer rights in contracts with traders",
+   "article": "4(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/307805",
+   "quote": "Înainte ca un contract, altul decât un contract la distanță sau un contract în afara spațiilor comerciale, sau orice ofertă similară să producă efecte obligatorii asupra consumatorului, profesionistul trebuie să îi furnizeze",
+   "read": "2026-12-29",
+   "note": "Art. 4(3) exempts day-to-day transactions performed at once."
+  },
+  {
+   "topic": "precontract",
+   "rule": "Goods must be delivered without undue delay and within 30 days unless agreed otherwise; after a failed extra period the consumer may terminate and is repaid within 7 days.",
+   "applies_to": "Sellers of goods",
+   "law": "OUG nr. 34/2014 on consumer rights in contracts with traders",
+   "article": "18(1)-(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/307805",
+   "quote": "în orice caz, în decurs de cel mult 30 de zile de la încheierea contractului.",
+   "read": "2026-12-29",
+   "note": "The 7-day refund is in art. 18(4)."
+  },
+  {
+   "topic": "precontract",
+   "rule": "A surcharge for using a payment method may not exceed what it costs the trader.",
+   "applies_to": "All traders",
+   "law": "OUG nr. 34/2014 on consumer rights in contracts with traders",
+   "article": "19^1",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/307805",
+   "quote": "Se interzice profesioniștilor să perceapă de la consumatori comisioane aferente utilizării unui anumit mijloc de plată care depășesc costul suportat",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "Sale and unit prices of products in shops are shown in lei, with VAT and all extra taxes included.",
+   "applies_to": "Sellers of products",
+   "law": "HG nr. 947/2000 on price indication",
+   "article": "3(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/24730",
+   "quote": "Prețul de vânzare și prețul pe unitatea de măsură se exprimă în lei.",
+   "read": "2026-12-29",
+   "note": "Art. 2(a)-(b) defines the price as including VAT and all extra taxes."
+  },
+  {
+   "topic": "precontract",
+   "rule": "Before an online order, the provider must explain the steps to conclude the contract, whether it is stored and accessible, how to fix input errors, the language and any code of conduct; terms must be storable.",
+   "applies_to": "Online services",
+   "law": "Legea nr. 365/2002 on electronic commerce",
+   "article": "8(1), 8(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/37075",
+   "quote": "etapele tehnice care trebuie urmate pentru a încheia contractul; … b) dacă contractul, odată încheiat, este stocat sau nu de către furnizorul de servicii",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "To start a paid service during the 14 days, the trader must get the consumer's express request and acknowledgement that the right is lost once the service is fully performed.",
+   "applies_to": "Services, including gym and course subscriptions",
+   "law": "OUG nr. 34/2014 on consumer rights in contracts with traders",
+   "article": "8(8)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/307805",
+   "quote": "profesionistul solicită consumatorului să formuleze o cerere expresă și să confirme că a luat cunoștință de faptul că, odată ce contractul a fost executat integral",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "A consumer who withdraws after asking for early performance pays a pro-rata share of the contract price; without the request or the information, pays nothing.",
+   "applies_to": "Services and subscriptions",
+   "law": "OUG nr. 34/2014 on consumer rights in contracts with traders",
+   "article": "14(5)-(6)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/307805",
+   "quote": "consumatorul plătește profesionistului o sumă proporțională cu ceea ce s-a furnizat până la momentul în care consumatorul a informat profesionistul",
+   "read": "2026-12-29",
+   "note": "Art. 14(6)(a): no cost if information under 6(1)(h) or (i) was missing or there was no express request."
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "Leisure services, accommodation (not residential), car hire, catering or goods transport booked for a specific date or period have no right of withdrawal.",
+   "applies_to": "Events, classes or bookings with a fixed date",
+   "law": "OUG nr. 34/2014 on consumer rights in contracts with traders",
+   "article": "16(1)(l)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/307805",
+   "quote": "catering sau serviciile privind activitățile de agrement, în cazul în care contractul prevede o dată sau o perioadă de executare specifică",
+   "read": "2026-12-29",
+   "note": "Whether an open-ended gym membership counts was not found in any official text; do not assume it does."
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "A service fully performed after express prior consent and acknowledgement of losing the right can no longer be withdrawn from.",
+   "applies_to": "Service providers",
+   "law": "OUG nr. 34/2014 on consumer rights in contracts with traders",
+   "article": "16(1)(a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/307805",
+   "quote": "contractele de servicii, după prestarea integrală a serviciilor și, în cazul în care contractul dă naștere unei obligații de plată pentru consumator",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "Refund everything, including standard delivery, within 14 days of learning of the withdrawal, by the same means of payment and without fees.",
+   "applies_to": "All distance sellers",
+   "law": "OUG nr. 34/2014 on consumer rights in contracts with traders",
+   "article": "13(1)-(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/307805",
+   "quote": "nu mai târziu de 14 zile de la data la care este informat de decizia de retragere din contract",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "The online withdrawal statement must let the consumer give or confirm only name, contract identification and the electronic means for receiving the confirmation.",
+   "applies_to": "Online traders",
+   "law": "OUG nr. 34/2014 on consumer rights in contracts with traders",
+   "article": "11^1(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/307805",
+   "quote": "Declarația online de retragere permite consumatorului să furnizeze sau să confirme cu ușurință următoarele informații",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "Digital content or services paid for with personal data are covered too, unless the data is used only to supply them or to meet legal duties.",
+   "applies_to": "Free apps that take personal data",
+   "law": "OUG nr. 34/2014 on consumer rights in contracts with traders",
+   "article": "3(1^1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/307805",
+   "quote": "iar consumatorul furnizează sau se angajează să furnizeze profesionistului date cu caracter personal, cu următoarele excepții",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "After withdrawal the trader must not use content the user created (except narrow cases) and must give it back on request, free, in a common machine-readable format.",
+   "applies_to": "Apps and platforms with user content",
+   "law": "OUG nr. 34/2014 on consumer rights in contracts with traders",
+   "article": "13(6)-(8)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/307805",
+   "quote": "Consumatorul are dreptul de a recupera respectivul conținut digital fără costuri, într-un termen rezonabil și într-un format utilizat în mod curent",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "guarantee",
+   "rule": "For defective goods the consumer picks repair or replacement; if not done properly or the defect persists, price reduction or termination (not for minor defects).",
+   "applies_to": "Sellers of goods",
+   "law": "OUG nr. 140/2021 on sale of goods",
+   "article": "11(2)-(5)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/303291",
+   "quote": "consumatorul poate opta între reparație și înlocuire, cu excepția cazului în care măsura corectivă aleasă ar fi imposibilă",
+   "read": "2026-12-29",
+   "note": "Art. 11(7): replacement if the defect appears within 30 calendar days of delivery."
+  },
+  {
+   "topic": "guarantee",
+   "rule": "A defect in goods found shortly after delivery, at most 30 calendar days, gives the consumer a replacement.",
+   "applies_to": "Sellers of goods",
+   "law": "OUG nr. 140/2021 on sale of goods",
+   "article": "11(7)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/303291",
+   "quote": "Consumatorii beneficiază de înlocuirea bunurilor în cazul în care neconformitatea acestora este constatată la scurt timp după livrare, fără a depăși 30 de zile calendaristice.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "guarantee",
+   "rule": "The digital guarantee also covers services paid with personal data (unless used only to supply them or meet legal duties).",
+   "applies_to": "Free digital services",
+   "law": "OUG nr. 141/2021 on digital content and digital services",
+   "article": "3(1)(b)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/250054",
+   "quote": "iar consumatorul furnizează sau se angajează să furnizeze comerciantului date cu caracter personal, cu excepția cazului în care datele cu caracter personal furnizate de consumator",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "guarantee",
+   "rule": "If digital content or a service is not supplied, and not supplied after a request without undue delay or in an agreed extra time, the consumer may terminate.",
+   "applies_to": "Digital traders",
+   "law": "OUG nr. 141/2021 on digital content and digital services",
+   "article": "12(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/250054",
+   "quote": "Dacă, în aceste circumstanțe, comerciantul nu furnizează conținutul digital sau serviciul digital fără întârzieri nejustificate",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "guarantee",
+   "rule": "A service not matching what was agreed or declared must be redone, or its price refunded, at once if the consumer is not at fault.",
+   "applies_to": "Service providers, such as gyms and courses",
+   "law": "OG nr. 21/1992 on consumer protection",
+   "article": "15(1)-(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/269119",
+   "quote": "Refacerea serviciului sau, în cazul în care acest lucru nu este posibil, restituirea contravalorii serviciului prestat se face imediat",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "price-change",
+   "rule": "A consumer does not owe prices, fees, interest or penalties that were not set out at the start in the contract or its documents.",
+   "applies_to": "All consumer contracts",
+   "law": "OG nr. 21/1992 on consumer protection",
+   "article": "10(c)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/269119",
+   "quote": "care nu au fost stipulate inițial în contracte sau în alte documente aferente contractelor",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-terms",
+   "rule": "An unfair term does not bind the consumer; the rest of the contract continues, with the consumer's consent, if it can without it.",
+   "applies_to": "All consumer contracts",
+   "law": "Legea nr. 193/2000 on unfair terms",
+   "article": "6",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/158981",
+   "quote": "nu vor produce efecte asupra consumatorului, iar contractul se va derula în continuare",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-terms",
+   "rule": "Unfair: a term imposing a disproportionately high sum on a consumer who fails to perform, compared with the trader's loss.",
+   "applies_to": "Contracts with exit or no-show fees",
+   "law": "Legea nr. 193/2000 on unfair terms",
+   "article": "annex(1)(i)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/158981",
+   "quote": "obligă consumatorul la plata unor sume disproporționat de mari în cazul neîndeplinirii obligațiilor contractuale",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-terms",
+   "rule": "Unfair: keeping money when the consumer does not complete the contract without giving equal compensation when the trader does not perform.",
+   "applies_to": "Deposits and prepaid plans",
+   "law": "Legea nr. 193/2000 on unfair terms",
+   "article": "annex(1)(r)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/158981",
+   "quote": "permit profesionistului obținerea unor sume de bani de la consumator, în cazul neexecutării sau finalizării contractului de către acesta din urmă",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-terms",
+   "rule": "Unfair: excluding or limiting liability for death or injury of a consumer caused by the trader's use of products or services.",
+   "applies_to": "Gym and sport waivers",
+   "law": "Legea nr. 193/2000 on unfair terms",
+   "article": "annex(1)(k)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/158981",
+   "quote": "exclud sau limitează răspunderea legală a profesionistului în cazul vătămării sau decesului consumatorului",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Traders showing reviews must give access to all of them and say whether and how they check that reviewers really used or bought the product.",
+   "applies_to": "Sites with reviews",
+   "law": "Legea nr. 363/2007 on unfair commercial practices",
+   "article": "7(6)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/88290",
+   "quote": "Comerciantul oferă acces consumatorilor la toate recenziile privind produsele și indică dacă și modul în care acesta garantează faptul că recenziile publicate provin de la consumatorii",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Search results over many traders' products must explain the main ranking parameters and their weight, in a section linked from the results page.",
+   "applies_to": "Marketplaces and comparison apps",
+   "law": "Legea nr. 363/2007 on unfair commercial practices",
+   "article": "7(4^1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/88290",
+   "quote": "privind principalii parametri de stabilire a ierarhiei produselor prezentate consumatorului ca urmare a căutării efectuate și privind importanța relativă a acestor parametri",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "From 27 September 2026 it is banned to hide that a software update will harm the goods or digital service, or to present a mere feature update as necessary.",
+   "applies_to": "App and software publishers",
+   "law": "OUG nr. 18/2026",
+   "article": "I (annex 1 of Legea 363/2007, points 33-34)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/308474",
+   "quote": "A nu informa consumatorul cu privire la faptul că o actualizare de software va avea un impact negativ",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "accessibility",
+   "rule": "Service providers must publish, in writing and orally and accessibly, how the service meets the accessibility requirements, and tell the authorities at once if it does not.",
+   "applies_to": "Covered service providers",
+   "law": "Legea nr. 232/2022 (accessibility of products and services)",
+   "article": "13(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/257778",
+   "quote": "explică modul în care serviciile îndeplinesc cerințele de accesibilitate aplicabile",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "ANCOM is the Digital Services Coordinator under the DSA. A Romanian intermediary breaching the DSA is fined from 5,000 lei to 6% of worldwide annual turnover.",
+   "applies_to": "Hosting services, platforms and marketplaces",
+   "law": "Legea nr. 50/2024 implementing Regulation (EU) 2022/2065",
+   "article": "14(1), 34(1)(a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/280106",
+   "quote": "se sancționează cu amendă de la 5.000 lei la maximum 6% din cifra de afaceri anuală la nivel mondial",
+   "read": "2026-12-29",
+   "note": "Point 54 offences: up to 1%; in the first year of activity: 5,000-100,000 lei."
+  },
+  {
+   "topic": "consumer-sanctions",
+   "rule": "Repeating an OUG 34/2014 offence in two separate acts is fined 5,000-200,000 lei.",
+   "applies_to": "All traders",
+   "law": "OUG nr. 34/2014 on consumer rights in contracts with traders",
+   "article": "28(5^3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/307805",
+   "quote": "dacă fapta a fost săvârșită în mod repetat în două acțiuni distincte, se sancționează cu amendă de la 5.000 lei la 200.000 lei.",
+   "read": "2026-12-29"
   }
  ],
  "opinions": [
@@ -1280,5 +1763,34 @@
    "note": "No gym, club or course-specific subscription statute found in the consumer texts read; general rules apply (renewal notice, art. 1.203 and 1.277 Civil Code). Sports legislation was not read."
   }
  ],
- "not_read": []
+ "not_read": [
+  {
+   "topic": "sector-duties",
+   "tried": [
+    "https://www.anpc.ro/uploads/article-attachments/OUG%20CREDIT%20final%202026_%20(002).docx"
+   ],
+   "why": "Consumer credit (directive 2023/2225, due 20 November 2026): only an ANPC draft ordinance found by search, not opened; no adopted act found. Also not read: sports, childcare, education, gambling and dating laws."
+  },
+  {
+   "topic": "guarantee",
+   "tried": [
+    "https://legislatie.just.ro/Public/DetaliiDocument/303291"
+   ],
+   "why": "Right to repair (directive 2024/1799, due 31 July 2026): press says Romania has not transposed it (ANPC drafts of January 2026). No adopted act found; drafts not opened."
+  },
+  {
+   "topic": "employees",
+   "tried": [
+    "https://legislatie.just.ro/Public/DetaliiDocument/203151"
+   ],
+   "why": "The Labour Code (Law 53/2003) rules on staff data and monitoring were not opened."
+  },
+  {
+   "topic": "ai",
+   "tried": [
+    "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?cam=2&idp=20853"
+   ],
+   "why": "Press reports a March 2026 government memorandum giving ANCOM the AI Act market-surveillance role; no law found, memorandum not opened."
+  }
+ ]
 }
