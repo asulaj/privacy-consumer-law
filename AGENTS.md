@@ -11,7 +11,8 @@ For people and agents who change the skill. To **use** the skill, read [README.m
 | `tools/official.py` | takes the official forms and button words from the directive, in 24 languages |
 | `skills/privacy-consumer-law/` | what people install: `SKILL.md`, pages, scripts, DPO, documents |
 | `agents/` | the DPO as an agent for Claude Code |
-| `tests/` | tests of the DPO and of the document checker |
+| `tests/` | tests of the DPO, of the document checker and of the rules a company sees for its countries |
+| `examples/` | what the skill wrote for an invented shop |
 
 1. Never edit a generated page: change the JSON, then run `tools/build.py`. Written by hand in `references/`: `documents.md` and `dpo.md`.
 2. A rule enters only after somebody read it at the official source. It carries a word-for-word quote, the link and the date.

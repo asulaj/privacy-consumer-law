@@ -24,6 +24,7 @@ Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and any agent that reads 
 | [Artificial intelligence](skills/privacy-consumer-law/references/guides/ai.md) | what the AI Act asks of an ordinary company, today and later |
 | [Software](skills/privacy-consumer-law/references/software.md) | what the software must do, how to build it, when it is done |
 | [Documents](skills/privacy-consumer-law/references/documents.md) | how it writes a notice, terms or an AI policy, and the checker that reads them |
+| [An example](examples/bad-shop/README.md) | the papers it wrote for an invented shop, with the holes nobody could fill and the questions for the lawyer |
 | [The DPO](skills/privacy-consumer-law/references/dpo.md) | a strict auditor: scans the code and the site, asks up to 99 questions, blocks what is wrong |
 | [Real cases](skills/privacy-consumer-law/references/cases.md) | who asked the authority first, who was fined and why, who did it right |
 | [What is coming](skills/privacy-consumer-law/references/coming.md) | what changes, by date |

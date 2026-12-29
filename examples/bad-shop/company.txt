@@ -1,0 +1,7 @@
+What the owner told you (everything else you must find in the repository or ask):
+- Company: Bad Shop S.r.l. (invented for a test), Via Inventata 1, 20100 Milano, Italy. Email privacy@bad-shop.example. VAT IT00000000000, register Milano MI-0000000. 14 people work there.
+- Sells: a yearly membership to an online fitness programme at 120 euro, renews every year, first 14 days free. Sold in Italy and Germany, also to people from 14 years.
+- Invoices are kept 10 years "because the accountant says so". Nobody ever decided how long the rest is kept.
+- Support is done by email. Nobody knows in which country the vendors keep the data.
+- There is an AI coach (chat) that suggests exercises, also on the basis of injuries written by the user.
+- There is no data protection officer. There is no lawyer yet.
