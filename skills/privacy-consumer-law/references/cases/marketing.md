@@ -18,21 +18,14 @@ Generated from the data files: do not edit.
   - Do: Do not scrape published addresses into a campaign: record a legal basis and the electronic-marketing consent rule for each list.
   - Informacijski pooblaščenec, 07121-1/2026/1009 · GDPR; ZEKom-2 · [source](https://www.ip-rs.si/mnenja-zvop-2/uporaba-javno-objavljenih-e-naslovov-zobozdravnikov-za-obveščanje-o-storitvah-digitalne-gospodarske-družbe-1794296387), read 2026-12-29
   - «Javna objava elektronskega naslova sama po sebi še ne pomeni, da je njegova nadaljnja uporaba dopustna za katerikoli namen»
-- not named by the authority (energy supply, DK, 2025) [unknown] `cases/north/65`
+- not named by the authority (energy supply, DK, 2025) [unknown] `cases/north/55`
   - Asked: May a company email all customers about an app included in their contract without marketing consent?
   - What: An electricity company could email customers about its free app for usage, prices and bills: a service message, not marketing.
   - Why: The service was already part of the customers' agreement.
   - Do: Keep onboarding emails about features already paid for free of offers, so they stay service messages.
   - Forbrugerombudsmanden, 25/09323, Årsberetning 2025 · Markedsføringsloven § 10 · [source](https://forbrugerombudsmanden.dk/media/l3xbby3o/20260813-forbrugerombudsmandens-aarsberetning-2025.pdf), read 2026-12-29
   - «da henvendelsen var en servicemeddelelse. Forbrugerombudsmanden lagde i vurderingen vægt på, at elselskabet orienterede kunderne om en tjeneste, som allerede var inkluderet i kundernes aftale.»
-- not named by the authority (beauty retail, DK, 2025) [unknown] `cases/north/66`
-  - Asked: Are all beauty products similar products for marketing to existing customers?
-  - What: Unsolicited email about beauty products to a past customer was not covered by the similar-products exception.
-  - Why: The range held categories too different to count as similar.
-  - Do: Scope the existing-customer exception to the product category actually bought, not the whole shop.
-  - Forbrugerombudsmanden, 25/06966, Årsberetning 2025 · Markedsføringsloven § 10(2) · [source](https://forbrugerombudsmanden.dk/media/l3xbby3o/20260813-forbrugerombudsmandens-aarsberetning-2025.pdf), read 2026-12-29
-  - «da skønhedsprodukter som samlet kategori ikke kan anses for at være tilsvarende produkter»
-- not named by the authority (online business, DK, 2025) [unknown] `cases/north/67`
+- not named by the authority (online business, DK, 2025) [unknown] `cases/north/56`
   - Asked: Is it enough to mention newsletters and unsubscribing in the welcome email?
   - What: Announcing newsletters and the opt-out in the first welcome email did not make later newsletters lawful.
   - Why: That procedure does not meet the conditions of the existing-customer exception.
@@ -46,13 +39,27 @@ Generated from the data files: do not edit.
   - Do: Enforce objections in the system, with a suppression list checked by every campaign tool, instead of relying on staff to remember.
   - Court of Justice of the EU, C-741/21 · GDPR Art. 21, 29 and 82 · [source](https://publications.europa.eu/resource/cellar/bf026a15-f7e2-11ee-a251-01aa75ed71a1.0010.05/DOC_1), read 2026-12-29
   - «it is not sufficient for the controller, in order to be exempted from liability under paragraph 3 of that article, to claim that the damage in question was caused by the failure of a person acting under his or her authority»
-- not named by the authority (social media competitions, DK, 2024) [unknown] `cases/north/74`
+- not named by the authority (social media competitions, DK, 2024) [unknown] `cases/north/63`
   - Asked: May a social media competition require participants to tag friends?
   - What: Competitions that required entrants to tag friends, or to tell them in comments, fell under the spam ban.
   - Why: A tag sends a notification, which is electronic mail to someone who did not ask for it.
   - Do: Do not build contests or referral features that require users to tag or message others.
   - Forbrugerombudsmanden, Årsberetning 2024 · Markedsføringsloven § 10 · [source](https://forbrugerombudsmanden.dk/media/bltmetpg/forbrugerombudsmandens-aarsberetning-2024-wa.pdf), read 2026-12-29
   - «Konkurrencer på sociale medier med krav om tagging er derfor omfattet af spamforbuddet.»
+- P2P Alliance (messaging platforms, US, 2020-06-25) [unknown] `cases/us/84`
+  - Asked: Are texts sent one by one from a peer-to-peer platform covered by the autodialer rules?
+  - What: The FCC bureau clarified that a texting platform which needs a person to send each message one by one is not an autodialer.
+  - Why: The volume sent does not matter; what matters is whether the equipment can dial without a person acting for each message.
+  - Do: Do not treat a manual-send tool as free of consent duties elsewhere: check the current autodialer definition and state laws before texting.
+  - FCC, DA 20-670 · TCPA (47 U.S.C. § 227) · [source](https://docs.fcc.gov/public/attachments/DA-20-670A1.pdf), read 2026-12-29
+  - «if a calling platform is not capable of originating a call or sending a text without a person actively and affirmatively manually dialing each one, that platform is not an autodialer»
+- SoundBite Communications, Inc. (messaging platforms, US, 2012-11-29) `cases/us/87`
+  - Asked: May a sender text a confirmation after someone opts out?
+  - What: The FCC confirmed that one text confirming an opt-out is lawful when the person had consented before and the message has the described limits.
+  - Why: A bare confirmation is part of the opt-out, not a new unwanted message.
+  - Do: After STOP send at most one short confirmation with no marketing, then nothing.
+  - FCC, FCC 12-143 · TCPA (47 U.S.C. § 227) · [source](https://docs.fcc.gov/public/attachments/FCC-12-143A1.pdf), read 2026-12-29
+  - «sending a one-time text message confirming a consumer’s request that no further text messages be sent does not violate the Telephone Consumer Protection Act»
 
 ## Done right
 
@@ -74,6 +81,12 @@ Generated from the data files: do not edit.
   - Do: You may email customers about your own similar services, but put the opt-out box on the sign-up form and in every message.
   - ÚOOÚ, UOOU-01091/25 · Act 480/2004, § 7(3)-(4) · [source](https://uoou.gov.cz/cinnost/ochrana-osobnich-udaju/ukoncene-kontroly/kontroly-za-rok-2025/kontroly-za-rok-2025/obchodni-spolecnost-uoou-0109125), read 2026-12-29
   - «v případě vybraných hodnocených kampaních kontrolovaná osoba dodržela všechny podmínky uvedené v § 7 odst. 4»
+- FTC (all businesses, US, 2024) [unknown] `cases/us/89`
+  - What: FTC staff show how to keep a star average honest when some reviewers got free products.
+  - Why: Disclosure on single reviews is not enough if the average is inflated by incentives.
+  - Do: Flag incentivised reviews and label every summary rating that includes them, or leave them out of the average.
+  - FTC staff guidance · FTC Act § 5; 16 CFR Part 255 · [source](https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking), read 2026-12-29
+  - «you should disclose next to every overall or other summary rating that it includes reviewers who were given free products»
 - TikTok (video social network, EU, 2022-06-21) `cases/eu/55`
   - What: TikTok added reporting of pushy ads and undisclosed branded content, a disclosure toggle, local-currency price for coins and 14-day withdrawal for coin purchases.
   - Why: Users, especially children, must be able to recognise advertising and understand what virtual coins cost.
@@ -119,12 +132,6 @@ Generated from the data files: do not edit.
   - Do: Give every sponsored or self-promotional post in your app an automatic, visible 'advertising' label that the author cannot remove.
   - GVH, VJ/14/2024 · Hungarian Unfair Commercial Practices Act · [source](https://www.gvh.hu/en/press_room/press_releases/press-releases-2025/prominent-influencer-collaborates-with-the-gvh-in-compliance-decision), read 2026-12-29
   - «disclosure remains mandatory even when influencers promote their own businesses, products, or services»
-- not named by the authority (retail, DE, 2025-09-30), **EUR 195 000** [unknown] `cases/north/37`
-  - What: After postal advertising sent by service providers, a retailer failed to meet recipients' data rights requests on time, in several cases and over a long period.
-  - Why: Outsourcing a mailing does not move the deadlines.
-  - Do: Before a campaign goes out, have a working intake and deadline tracking for the objections and access requests it will trigger.
-  - HmbBfDI, Zwischenbilanz 2025 · GDPR Art. 12, 15, 21 · [source](https://datenschutz-hamburg.de/news/zwischenbilanz-2025-hmbbfdi-verhaengt-bussgelder-von-insgesamt-775000-euro), read 2026-12-29
-  - «Die nach Erhalt des Werbeschreibens von den Empfänger:innen geltend gemachten Betroffenenrechte erfüllte das Unternehmen in mehreren Fällen und über einen längeren Zeitraum nicht fristgerecht.»
 - Google (email and accounts, FR, 2025-09-01), **EUR 325 000 000** [unknown] `cases/west/13`
   - What: Ads shaped like emails appeared between Gmail messages without consent, and the account creation flow set cookies without valid consent.
   - Why: Ads that look like messages are direct marketing needing consent.

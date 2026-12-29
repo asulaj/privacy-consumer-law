@@ -29,7 +29,7 @@ Generated from the data files: do not edit.
   - Do: Never suspend or ban a paying user or worker automatically: queue it for a human who can overturn it, and explain it.
   - AP (lead) with CNIL · Art. 22 GDPR · [source](https://www.autoriteitpersoonsgegevens.nl/en/current/uber-fined-nearly-825-million-euros-for-automated-driver-blocking), read 2026-12-29
   - «There was no human assessment here.»
-- not named by the authority (finance, DE, 2025-09-30), **EUR 492 000** `cases/north/36`
+- not named by the authority (finance, DE, 2025-09-30), **EUR 492 000** `cases/north/30`
   - What: Credit card applications were rejected automatically despite good credit, and applicants who asked were not properly told why. The company accepted the fine.
   - Why: People subject to automated decisions have a right to an explanation.
   - Do: For every automatic rejection, store the reasons and be able to give them to the person on request.

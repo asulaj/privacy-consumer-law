@@ -4,7 +4,7 @@ Generated from the data files: do not edit.
 
 ## Companies asked first: what the authority answered
 
-- not named by the authority (rental, DK, 2023) [unknown] `cases/north/77`
+- not named by the authority (rental, DK, 2023) [unknown] `cases/north/65`
   - Asked: May terms forbid customers from posting negative reviews?
   - What: A rental firm asked for a prior opinion, and the Ombudsman noticed a term barring customers from writing negative reviews. It found the term unfair.
   - Why: It took away consumers' freedom to express dissatisfaction, for instance on Trustpilot.
@@ -28,12 +28,18 @@ Generated from the data files: do not edit.
 
 ## Done right
 
-- not named by the authority (online advertising of ratings, DE, 2024-07-25) `cases/north/72`
+- not named by the authority (online advertising of ratings, DE, 2024-07-25) `cases/north/61`
   - What: A competition association wanted average star ratings in advertising to be broken down by number of stars. The court rejected that demand.
   - Why: With the total number of ratings and the period, the reader can judge how meaningful the average is.
   - Do: Next to an average rating, show how many ratings it covers and over what period; a per-star breakdown is not required.
   - Bundesgerichtshof, I ZR 143/23 · § 5a UWG · [source](https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2024/2024154.html), read 2026-12-29
   - «Anhand der Gesamtzahl und des Zeitraums der berücksichtigten Bewertungen kann er abschätzen, wie aussagekräftig die angegebene Durchschnittsbewertung ist.»
+- FTC (all businesses, US, 2024) [unknown] `cases/us/88`
+  - What: FTC staff say a business may contact unhappy reviewers to fix problems and may ask satisfied customers to update their reviews.
+  - Why: Asking is not suppressing or buying a sentiment.
+  - Do: Allow a support follow-up and a neutral request to update a review; never tie money to removing or changing it.
+  - FTC staff guidance · 16 CFR Part 465 · [source](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers), read 2026-12-29
+  - «No. It also does not prohibit simply asking satisfied customers to update their reviews.»
 - Booking.com (accommodation booking, EU, 2019-12-20) `cases/eu/60`
   - What: Booking committed to stop presenting offers as time-limited when they are not, explain paid influence on ranking, show only genuine discounts and the total price, and mark private hosts.
   - Why: Pressure messages, hidden sponsorship and misleading rebates distort choices.

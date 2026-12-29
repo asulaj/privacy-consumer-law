@@ -21,7 +21,7 @@ Generated from the data files: do not edit.
 
 ## Done right
 
-- Wolt (food delivery, FI, 2026) [settled] `cases/north/28`
+- Wolt (food delivery, FI, 2026) [settled] `cases/north/23`
   - What: Wolt committed to show the total price more clearly, after the cart bar left out costs such as the service fee until checkout, and to change contract terms and practices.
   - Why: A total that grows at the end misleads people who have already invested effort.
   - Do: Include service and other unavoidable fees in the running total from the first item added.

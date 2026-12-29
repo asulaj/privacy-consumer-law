@@ -33,7 +33,7 @@ Generated from the data files: do not edit.
   - Do: When a price display is challenged, propose a concrete fix with a deadline; better, show the reference price and the real reduction from the start.
   - GVH · Hungarian Unfair Commercial Practices Act · [source](https://www.gvh.hu/en/press_room/press_releases/press-releases-2025/about-you-to-pay-more-than-one-billion-forints-to-hungarians), read 2026-12-29
   - «Investigations into CCC and Answear concluded with accepted commitments, under which both operators pledged to enhance price display practices»
-- Fitness24Seven (gym chain, FI, 2025) [unknown] `cases/north/68`
+- Fitness24Seven (gym chain, FI, 2025) [unknown] `cases/north/57`
   - What: While its two-month notice clause went to the Market Court, the chain undertook to stop advertising open-ended memberships by a zero joining fee or one price component alone and to state the monthly fee with it.
   - Why: A highlighted part of the price gives a wrong picture without the recurring cost.
   - Do: Wherever a joining fee discount appears, show the monthly fee beside it.
@@ -66,24 +66,24 @@ Generated from the data files: do not edit.
   - Do: If a discount is capped, lead with the amount or show the cap with equal prominence; validate the minimum basket against the percentage.
   - Forbrugerombudsmanden, 25/08547 · Markedsføringsloven · [source](https://forbrugerombudsmanden.dk/find-sager/sager/markedsfoeringsloven/sager-efter-markedsfoeringsloven/prismarkedsfoering/2508547-virksomhed-vedtog-boede-paa-1-5-millioner-kroner-for-vildledende-rabat), read 2026-12-29
   - «En madleveringsplatform vedtog en bøde på 1,5 millioner kroner for vildledende markedsføring af et rabattilbud.»
-- Apuls ApS (training equipment retail, DK, 2026-09-07), **DKK 425 000** [settled] `cases/north/17`
+- Apuls ApS (training equipment retail, DK, 2026-09-07), **DKK 425 000** [settled] `cases/north/14`
   - What: Accepted a fine for offers that ran for months and referred to wrong previous prices; all ten monitored items had been on offer for months.
   - Why: A price reduced for that long is no longer an offer.
   - Do: Put an end date on every campaign and have the system stop a product from staying 'on sale' indefinitely.
   - Forbrugerombudsmanden, Press release 2026-09-07 · Markedsføringsloven; prismærkningsbekendtgørelsen · [source](https://forbrugerombudsmanden.dk/pressemeddelelser/2026/20260907-apuls-betaler-boede-paa-425000-kroner-for-misvisende-tilbud-og-forkerte-foerpriser), read 2026-12-29
   - «Virksomheden Apuls ApS har accepteret at betale en bøde på 425.000 kroner for vildledende markedsføring»
-- Brown Thomas Arnotts (department stores, IE, 2026-01-26), **EUR 1 000** `cases/north/22`
-  - What: Pleaded guilty to sales pricing breaches; ordered to pay EUR 1 000 to charity and costs, and the case was struck out on payment.
-  - Why: The prior price shown in a sale did not follow the 30-day rule.
-  - Do: Test sale labels against price history before each sale goes live.
-  - District Court (CCPC prosecution), CCPC news 2026-01-26 · Product price indication rules (30-day prior price) · [source](https://www.ccpc.ie/news-and-media/news/article/2026/01/26/brown-thomas-arnotts-pleads-guilty-to-sales-pricing-breaches), read 2026-12-29
-  - «pleaded guilty this morning in Dublin District Court to breaking sales pricing laws.»
-- Elisa Oyj (telecom, FI, 2026) [unknown] `cases/north/29`
+- Elisa Oyj (telecom, FI, 2026) [unknown] `cases/north/24`
   - What: Prohibited from discount marketing without the 30-day lowest price, under threat of a conditional fine.
   - Why: A campaign that gives the impression of lower prices is discount marketing even without saying so.
   - Do: Apply the 30-day price rule to campaign names and Black Friday framing, not only to crossed-out prices.
   - Market Court, MAO:45/2026 · Finnish Consumer Protection Act · [source](https://www.kkv.fi/en/current/press-releases/market-court-prohibits-elisa-from-circumventing-discount-sale-rules/), read 2026-12-29
   - «Elisa must comply with the prohibitions under the threat of a 50 000 € fine.»
+- Instacart (grocery delivery, US, 2025-12), **USD 60 000 000** [settled] `cases/us/93`
+  - What: The FTC alleged false free-delivery and satisfaction-guarantee claims and subscription enrolment after a free trial without informed consent. Instacart settled under a proposed order.
+  - Why: A mandatory fee makes the delivery not free, and trial terms must be disclosed.
+  - Do: Show the full mandatory price wherever you say free, and get express consent to the paid plan before a trial starts.
+  - FTC · FTC Act § 5; ROSCA · [source](https://www.ftc.gov/news-events/news/press-releases/2025/12/instacart-pay-60-million-consumer-refunds-settle-ftc-lawsuit-over-allegations-it-engaged-deceptive), read 2026-12-29
+  - «Instacart’s claims of “free delivery” are false because consumers still must pay a mandatory “service fee” to get their groceries delivered.»
 - Leen Bakker (furniture webshop, NL, 2025-11-11), **EUR 130 000** [confirmed on appeal] `cases/west/47`
   - What: Advertised discounts against a from-price that was not the real lowest price of the previous 30 days.
   - Why: The discount was fake or smaller; the court confirmed the fine and it is now final.
@@ -96,7 +96,7 @@ Generated from the data files: do not edit.
   - Do: Block publishing a strike-through price that exceeds the 30 day low.
   - ACM · Price indication rules · [source](https://www.acm.nl/nl/publicaties/rechtbank-bevestigt-boetes-acm-voor-nepkortingen-leen-bakker-en-koopjedeal), read 2026-12-29
   - «Koopjedeal kunstmatig ‘van-prijzen’ heeft opgehoogd.»
-- not named by the authority (food retail, DE, 2025-10-09) `cases/north/35`
+- not named by the authority (food retail, DE, 2025-10-09) `cases/north/29`
   - What: A food discounter advertised a price cut and gave the 30-day lowest price only in a small footnote. The court held the advertising unlawful.
   - Why: The lowest price of the previous 30 days must be unmistakable, clearly visible and easy to read.
   - Do: Show the 30-day lowest price next to the discount, in readable size, and compute the percentage from it.
@@ -114,7 +114,7 @@ Generated from the data files: do not edit.
   - Do: Show next to the price what it does not include, the minimum term and the exit fee.
   - FTC · FTC Act §5; ROSCA · [source](https://www.ftc.gov/news-events/news/press-releases/2025/07/ftc-takes-action-against-telemedicine-firm-nextmed-over-charges-it-used-misleading-prices-fake), read 2026-12-29
   - «without adequately disclosing that the price did not include the cost of the actual GLP-1 drug, the cost of the lab work»
-- Lifestyle Sports, DID Electrical and Rath Wood Home & Garden World (retail, IE, 2025-03-10), **EUR 1 000** `cases/north/50`
+- Lifestyle Sports, DID Electrical and Rath Wood Home & Garden World (retail, IE, 2025-03-10), **EUR 1 000** `cases/north/43`
   - What: Three retailers pleaded guilty to sale prices not based on the lowest price of the previous 30 days. Each was ordered to give EUR 1 000 to charity and pay costs.
   - Why: Irish law requires the earlier price shown with a discount to be the 30-day lowest.
   - Do: Store price history per product and generate the 'was' price from it, never by hand.
@@ -126,6 +126,12 @@ Generated from the data files: do not edit.
   - Do: Do not charge extra for what comes with the service, seat carers next to dependants at no cost, and show the full comparable price.
   - Ministerio de Derechos Sociales, Consumo y Agenda 2030, Ministerial order · TRLGDCU art. 47(1) j, m, ñ · [source](https://www.dsca.gob.es/es/comunicacion/notas-prensa/consumo-sanciona-179-millones-euros-cinco-aerolineas-low-cost-practicas), read 2026-12-29
   - «sanciones por prácticas abusivas contra cinco aerolíneas lowcost por un importe total cercano a los 179 millones de euros»
+- Invitation Homes (residential rentals, US, 2024-09), **USD 48 000 000** [settled] `cases/us/96`
+  - What: Proposed settlement over advertised rents that left out mandatory fees and over withheld security deposits.
+  - Why: The advertised price did not include charges every tenant had to pay.
+  - Do: Put every mandatory fee in the first price shown.
+  - FTC · FTC Act § 5 · [source](https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-takes-action-against-invitation-homes-deceiving-renters-charging-junk-fees-withholding-security), read 2026-12-29
+  - «The complaint alleges that Invitation Homes advertised monthly rental rates that failed to include mandatory junk fee»
 - eBilet (ticket sales site, PL, 2023-11-16), **PLN 1 325 880** [appeal pending] `cases/east/9`
   - What: It advertised 'price from' amounts that nobody could buy at, adding a mandatory service fee later. A separate decision fined it for telling customers it had 180 days to refund cancelled events.
   - Why: Mandatory fees must be inside the first price shown; adding them at the end is drip pricing. The fine concerned the false refund deadline; for the fees it accepted binding commitments and refunds.

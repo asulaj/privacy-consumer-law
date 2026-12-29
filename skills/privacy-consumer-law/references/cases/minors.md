@@ -25,7 +25,7 @@ Generated from the data files: do not edit.
   - Do: For age checks use an ID document or a privacy preserving proof of age, not face scanning.
   - CNIL · GDPR and loi Informatique et Libertés · [source](https://www.cnil.fr/fr/cameras-augmentees-pour-estimer-lage-dans-les-bureaux-de-tabac-la-cnil-precise-sa-position), read 2026-12-29
   - «l’utilisation de caméras « augmentées » pour estimer l’âge des clients des bureaux de tabac afin de contrôler la vente de produits interdits aux mineurs n’est ni nécessaire, ni proportionnée.»
-- not named by the authority (influencer marketing, DK, 2025) [unknown] `cases/north/63`
+- not named by the authority (influencer marketing, DK, 2025) [unknown] `cases/north/53`
   - Asked: Is alcohol content behind an age filter marketing aimed at children?
   - What: An agency asked whether an influencer could show alcohol on YouTube behind the platform's age restriction. The Ombudsman assessed that an effective age filter means the post is not aimed at children.
   - Why: Children cannot see the post, and businesses may generally trust the age users state.
@@ -54,6 +54,15 @@ Generated from the data files: do not edit.
   - FTC · COPPA Rule, 16 CFR 312.5(b), 312.12(a) · [source](https://www.ftc.gov/system/files/documents/public_statements/881633/151119riyocoppaletter.pdf), read 2026-12-29
   - «the identification information submitted by the parent is promptly deleted, within five minutes»
 
+## Done right
+
+- FTC (all businesses, US, 2024) [unknown] `cases/us/90`
+  - What: FTC staff describe a valid age screen for mixed-audience apps, such as free entry of month and year of birth.
+  - Why: A screen that nudges a child to say 13 or more does not protect the child or the operator.
+  - Do: Ask birth month and year with no default and no hint about the minimum age; block retries.
+  - FTC staff guidance · COPPA; 16 CFR Part 312 · [source](https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions), read 2026-12-29
+  - «you should ask age information in a neutral manner, making sure the data entry point allows users to enter their age accurately and does not default to an age 13 or over»
+
 ## Punished
 
 - Google (search and AI chatbot, US, 2026-12), **USD 1 000 000 000** [settled] `cases/us/1`
@@ -62,7 +71,7 @@ Generated from the data files: do not edit.
   - Do: Never ship a new AI feature switched on for child accounts. Keep it off until a parent has been told and has consented, and give a working off switch.
   - FTC · COPPA Rule, 16 CFR Part 312 · [source](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law), read 2026-12-29
   - «turned its super intelligence-powered Gemini chatbot and search services on by default without clearly notifying or obtaining the parents’ consent»
-- Sportadmin (sports club software, SE, 2026-01-28), **SEK 6 000 000** [unknown] `cases/north/21`
+- Sportadmin (sports club software, SE, 2026-01-28), **SEK 6 000 000** [unknown] `cases/north/17`
   - What: Fined after a cyberattack leaked data on over 2.1 million people, mainly children and young people, with their sport and club.
   - Why: Security was not appropriate; there was no real-time detection of intrusions.
   - Do: Data on children in clubs needs intrusion detection, tested inputs and limits on bulk reads.

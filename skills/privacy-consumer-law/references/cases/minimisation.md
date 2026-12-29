@@ -32,7 +32,7 @@ Generated from the data files: do not edit.
   - Do: Show a preview before upload and a prompt that no other person may be visible.
   - CNIL · GDPR art. 25 · [source](https://www.cnil.fr/sites/cnil/files/2023-07/bilan_bac_a_sable_edtech.pdf), read 2026-12-29
   - «insérer un message « pop-up » rappelant qu’aucune tierce personne ne doit être visible»
-- not named by the authority (online retail, DE, 2022-03-24) [unknown] `cases/north/80`
+- not named by the authority (online retail, DE, 2022-03-24) [unknown] `cases/north/68`
   - Asked: Must an online shop let customers order without creating a permanent account?
   - What: The conference of German authorities answered whether online shops may force customers to open an account: a guest checkout must normally be offered.
   - Why: A permanent account means processing more data than one order needs.
@@ -62,7 +62,7 @@ Generated from the data files: do not edit.
   - Do: Choose or build proctoring without geolocation, face templates or behaviour analysis, with a set retention time.
   - Garante per la protezione dei dati personali, Newsletter n. 546, FAQ · GDPR art. 5(1)(c) · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10239073), read 2026-12-29
   - «che non consentano la raccolta di dati non pertinenti come la posizione geografica o i dati biometrici dei candidati»
-- DR (public broadcaster, DK, 2025-10-23) [unknown] `cases/north/33`
+- DR (public broadcaster, DK, 2025-10-23) [unknown] `cases/north/27`
   - What: After being asked why a name was required for its mandatory login, DR changed the field to a profile name that need not be real. The earlier collection was criticised.
   - Why: DR itself said it did not need users' names.
   - Do: Label a display-name field as a nickname unless you truly need the legal name.
@@ -74,12 +74,6 @@ Generated from the data files: do not edit.
   - Do: Match the request to data you already hold; do not demand an ID document for an opt-out.
   - CalPrivacy Enforcement Division, Enforcement Advisory 2024-01 · CCPA; 11 CCR § 7002(d); Enforcement Advisory 2024-01 · [source](https://cppa.ca.gov/pdf/enfadvisory202401.pdf), read 2026-12-29
   - «Data minimization principles apply to the processing of consumers’ CCPA requests.»
-- Doorkeeper (video monitoring, NO, 2023-11-27) [unknown] `cases/north/75`
-  - What: A company designed camera software that blurs faces and human shapes in the feed and saves fewer recordings, and tested it in the sandbox.
-  - Why: Less identifying material is processed than in traditional monitoring.
-  - Do: Mask people by default and record only on events.
-  - Datatilsynet (Norway) regulatory sandbox, Sandbox report: doorkeeper-intelligent-video-monitoring-with-data-protection-as-a-primary-focus · GDPR Art. 5(1)(c), 25 · [source](https://www.datatilsynet.no/en/regulations-and-tools/reports-on-specific-subjects/reports/doorkeeper-intelligent-video-monitoring-with-data-protection-as-a-primary-focus/), read 2026-12-29
-  - «to censor identifying information – such as faces and human shapes – in the video feed. They also want to ensure fewer recordings are saved»
 
 ## Punished
 

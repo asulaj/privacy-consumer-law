@@ -2,14 +2,17 @@
 
 Generated from the data files: do not edit.
 
+## Done right
+
+- FTC (health and fitness apps, US, 2024) [unknown] `cases/us/91`
+  - What: FTC guidance explains that for health apps not covered by HIPAA an unauthorised share is a breach, not only a hack.
+  - Why: Sharing without authorisation is unauthorised access under the Rule.
+  - Do: Treat an SDK or pixel that sends health data without authorisation as a notifiable breach and inventory every outbound flow.
+  - FTC staff guidance · Health Breach Notification Rule, 16 CFR Part 318 · [source](https://www.ftc.gov/business-guidance/resources/complying-ftcs-health-breach-notification-rule-0), read 2026-12-29
+  - «Incidents of unauthorized access, including a company’s disclosure of covered information without a person’s authorization, triggers notification obligations under the Rule.»
+
 ## Punished
 
-- Miljödata (IT supplier, SE, 2026-10-01), **SEK 1 800 000** [unknown] `cases/north/12`
-  - What: Fined after a cyberattack in which data, including sick-leave information, was taken and published; the company put the number affected at 2.2 million.
-  - Why: Security measures for the data processed were inadequate.
-  - Do: A supplier holding many customers' staff data needs monitoring and protection sized to the total, not to one customer.
-  - IMY, Miljödata decision · GDPR Art. 32 · [source](https://www.imy.se/en/news/administrative-fine-against-miljodata/), read 2026-12-29
-  - «Miljödata has failed to implement adequate security measures for the personal data the company processed»
 - HÔPITAL PRIVÉ DE LA LOIRE (private hospital, FR, 2026-09-03), **EUR 500 000** [unknown] `cases/west/4`
   - What: External doctors could log in without VPN or multi factor authentication, any account reached all patients and nothing detected the mass extraction of 524 867 patient records.
   - Why: Security was not adapted to health data.

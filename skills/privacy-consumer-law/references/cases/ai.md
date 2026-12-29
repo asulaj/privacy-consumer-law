@@ -25,7 +25,7 @@ Generated from the data files: do not edit.
   - Do: Keep a short role-based AI training record: what the tools do, their risks and who oversees them.
   - European Commission, AI literacy Q&A · AI Act Art. 4 · [source](https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers), read 2026-12-29
   - «Article 4 of the AI Act does not entail an obligation to measure the knowledge of AI of employees»
-- Familjens Jurist (legal services, SE, 2025-12-09) [unknown] `cases/north/32`
+- Familjens Jurist (legal services, SE, 2025-12-09) [unknown] `cases/north/26`
   - Asked: May a firm reuse personal data from client cases to train an AI model?
   - What: Asked about reusing client case data to train an AI model or create synthetic data, IMY doubted it was statistics or a compatible purpose, but held it could be allowed with an added opt-out given with the information to clients.
   - Why: Data collected to handle a case is being put to a new use.
@@ -39,7 +39,7 @@ Generated from the data files: do not edit.
   - Do: Film only the checkout area, delete quickly, inform on screen, offer a way to object and test in real conditions before rollout.
   - CNIL · GDPR art. 6(1)(f) · [source](https://www.cnil.fr/fr/conformite-camera-augmentee-caisses-automatiques), read 2026-12-29
   - «Il peut être légalement mis en œuvre, mais il doit respecter les principes du RGPD»
-- not named by the authority (finance, IE, 2025) [unknown] `cases/north/61`
+- not named by the authority (finance, IE, 2025) [unknown] `cases/north/51`
   - Asked: Is it a personal data breach when an employee puts applicants' CVs into a free AI tool?
   - What: A financial firm's data-loss tool flagged an employee uploading 32 CVs to a free AI service, and the firm notified it as a breach.
   - Why: No processing agreement existed and the data left the firm's control; staff training and monitoring were lacking.
@@ -67,14 +67,14 @@ Generated from the data files: do not edit.
   - Do: Before claiming what an AI detects or how accurately, test it on confirmed cases for exactly those conditions. Do not market a guess as an answer.
   - FTC staff, Closing letter, 2024-07-11 · FTC Act §5; substantiation doctrine · [source](https://www.ftc.gov/system/files/ftc_gov/pdf/hehealth-closing-letter.pdf), read 2026-12-29
   - «the AI was trained and assessed to detect 4 STIs, but Calmara claims to detect 10 or more conditions»
-- not named by the authority (health care, SE, 2023-03-15) [unknown] `cases/north/76`
+- not named by the authority (health care, SE, 2023-03-15) [unknown] `cases/north/64`
   - Asked: Is there a legal basis to train a federated model locally on patient data?
   - What: Healthcare providers and AI Sweden asked about federated learning. IMY saw an apparent legal basis for training locally on own patients' data, and examined the sharing of model learnings separately.
   - Why: The healthcare purposes can be read dynamically and technology-neutrally.
   - Do: Federated learning is not automatically outside the GDPR: assess each flow, including the model updates.
   - IMY regulatory sandbox, Federated machine learning pilot · GDPR Art. 6, 9; Patient Data Act · [source](https://www.imy.se/globalassets/dokument/ovrigt/first-regulatory-sandbox-pilot---english-summary.pdf), read 2026-12-29
   - «IMY's assessment is that there appears to be a legal basis for the local personal data processing.»
-- Ruter (public transport, NO, 2023) [unknown] `cases/north/78`
+- Ruter (public transport, NO, 2023) [unknown] `cases/north/66`
   - Asked: How may app data collected for one service be used to develop AI, and what must users be told?
   - What: A transport company asked how to inform users and reuse app data for an AI travel service. Layered information was advised and new purposes must be defined or assessed for compatibility.
   - Why: Users must understand how suggestions arise and be able to withdraw consent.

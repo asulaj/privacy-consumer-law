@@ -71,13 +71,13 @@ Generated from the data files: do not edit.
   - Do: Treat pseudonymised health data as personal data and implement every condition of the authorisation as a tested requirement.
   - CNIL · GDPR and loi Informatique et Libertés · [source](https://www.cnil.fr/fr/donnees-sante-sanction-5-millions-iqvia), read 2026-12-29
   - «la société IQVIA OPERATIONS FRANCE a été sanctionnée d’une amende de 5 millions d’euros, notamment pour non-respect des garanties visant à limiter les risques pour les personnes»
-- Social Garden AS (dating websites, NO, 2026), **NOK 140 000** [unknown] `cases/north/25`
+- Social Garden AS (dating websites, NO, 2026), **NOK 140 000** [unknown] `cases/north/20`
   - What: Fined for showing members' photos, names, ages and places on the public home pages of dating sites for years.
   - Why: There was no valid legal basis for publishing the profiles.
   - Do: Keep member profiles behind login by default; never use real members as front-page decoration without explicit consent.
   - Datatilsynet (Norway), Social Garden decision · GDPR Art. 6, 9 · [source](https://www.datatilsynet.no/en/news/news-2026/administrative-fine-imposed-on-social-garden), read 2026-12-29
   - «published the complainant’s and other members’ photos and profile information (including names, ages and places of residence) on the homepages of its dating websites»
-- Grindr (dating app, NO, 2025-10-21), **NOK 65 000 000** [unknown] `cases/north/34`
+- Grindr (dating app, NO, 2025-10-21), **NOK 65 000 000** [unknown] `cases/north/28`
   - What: The appeal court kept the fine for disclosing user data to advertising partners without valid consent.
   - Why: The mere fact of using the app was data about sexual orientation or sex life.
   - Do: Treat app identity itself as sensitive when the app's theme reveals it: no ad SDKs receiving it without explicit consent.
@@ -89,7 +89,7 @@ Generated from the data files: do not edit.
   - Do: Let users correct their address at once and apply it to every queued letter; do not fill records from public lists.
   - IDPC · Art. 5(1)(a), 5(1)(d), 6(1), 14, 16, 37(1)(c) GDPR · [source](https://idpc.org.mt/news-latest/the-commissioner-imposed-an-administrative-fine-of-e20000-on-a-private-clinic/), read 2026-12-29
   - «the controller had collected and processed the complainant’s personal data from the Electoral Register without a legal basis»
-- not named by the authority (online pharmacy sales, DE, 2025-03-27) `cases/north/49`
+- not named by the authority (online pharmacy sales, DE, 2025-03-27) `cases/north/42`
   - What: Pharmacists sold pharmacy-only medicines through an online marketplace, collecting order data without explicit consent. The court held this breaks health data rules.
   - Why: Order data for such medicines is data about health.
   - Do: Treat orders that reveal a health condition as special-category data and get explicit consent before collecting them.

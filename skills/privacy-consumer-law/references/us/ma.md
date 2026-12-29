@@ -617,7 +617,7 @@ Authorities: [Massachusetts Attorney General](https://www.mass.gov/orgs/office-o
 - Full legal capacity starts at 18. No general statute read gives a set period for a minor to cancel a contract; that is left to case law, which was not read. `us/ma/m-g-l-c-231/s.-85P`
   - Who: Everyone
   - Law: M.G.L. c. 231, s. 85P · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-231-section-85p), read 2026-12-29
-  - «any person who has reached the age of eighteen shall with respect to any transaction governed by the law of the commonwealth, be deemed of full legal capacity»
+  - «any other person who has reached the age of eighteen shall with respect to any transaction governed by the law of the commonwealth, be deemed of full legal capacity»
   - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
 - In statutes, "minor" means under 18, and "adult" and "age of majority" mean 18. `us/ma/m-g-l-c-4/s.-7`
   - Who: All Massachusetts statutes
@@ -806,7 +806,7 @@ Authorities: [Massachusetts Attorney General](https://www.mass.gov/orgs/office-o
 - The junk fee, trial and subscription rules apply from 2 September 2025. `us/ma/940-cmr-38-00/effective-date`
   - Who: Businesses advertising or selling into Massachusetts
   - Law: 940 CMR 38.00, effective date · [**secondary source, law not read**](https://www.hinshawlaw.com/a/web/4pxziLEcdXzHntMkCzJ9dQ/law360-new-mass-junk-fee-regs-will-be-felt-across-industries.pdf), read 2026-12-29
-  - «The regulations are effective beginning September 2, 2025 for businesses engaged in advertising, marketing, solicitation, or offering»
+  - «Effective Sept. 2, the Massachusetts Office of the Attorney General implemented new regulations prohibiting»
   - Note: Law firm article; the Attorney General page was refused.
 - Show the total price, with all mandatory fees, clearly from the first time any price is shown; taxes and shipping may be left out. `us/ma/940-cmr-38-00/940-CMR-38.04`
   - Who: All consumer products, memberships and subscriptions included

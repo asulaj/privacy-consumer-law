@@ -4,7 +4,7 @@ Generated from the data files: do not edit.
 
 ## Companies asked first: what the authority answered
 
-- not named by the authority (fitness studios, DE, 2026-09-23) [unknown] `cases/north/14`
+- not named by the authority (fitness studios, DE, 2026-09-23) [unknown] `cases/north/11`
   - Asked: Can a gym base video surveillance on members' consent?
   - What: Draft guidance on gym video surveillance: walking into a marked area, a contract clause or a mandatory checkbox is not valid consent to being filmed.
   - Why: Consent must be freely given; it cannot be a condition of getting in.
@@ -18,7 +18,14 @@ Generated from the data files: do not edit.
   - Do: Store a consent record (who, what text, when, how) that you can produce at once, even if a vendor holds it.
   - Informacijski pooblaščenec, 07120-1/2026/364 · Art. 7(1) and 28 GDPR · [source](https://www.ip-rs.si/mnenja-zvop-2/dokazovanje-privolitve-in-mesto-njene-hrambe-1791373671), read 2026-12-29
   - «Bistveno je, da je upravljavec zmožen dokazati obstoj privolitve v trenutku začetka obdelave osebnih podatkov»
-- not named by the authority (businesses restructuring, DK, 2025) [unknown] `cases/north/64`
+- Edison Electric Institute (utilities, US, 2025-06-09) [unknown] `cases/us/86`
+  - Asked: Does giving a utility a phone number allow demand response calls and texts?
+  - What: The FCC bureau confirmed that utility customers who give their number consent to non-marketing calls and texts about peak demand.
+  - Why: The messages are closely related to the service for which the number was given.
+  - Do: Use a number only for messages closely related to why it was given; anything promotional needs separate written consent.
+  - FCC, DA 25-496 · TCPA (47 U.S.C. § 227) · [source](https://docs.fcc.gov/public/attachments/DA-25-496A1.pdf), read 2026-12-29
+  - «when a consumer gives a utility their phone number they give their prior express consent to receive non-telemarketing demand response calls and texts»
+- not named by the authority (businesses restructuring, DK, 2025) [unknown] `cases/north/54`
   - Asked: Can recurring payment agreements be transferred to another company without asking the consumer again?
   - What: Several firms asked to move consumers' recurring payment agreements to another company after mergers or reorganisations. A change of creditor normally needs new consent; some full mergers were treated differently.
   - Why: The payer is protected against agreements being moved one-sidedly.
@@ -39,6 +46,13 @@ Generated from the data files: do not edit.
   - Do: If your SDK, standard or platform dictates how partners collect and pass consent, plan for joint-controller duties and an arrangement under Art. 26.
   - Court of Justice of the EU, C-604/22 · GDPR Art. 4(1), 4(7) and 26(1) · [source](https://publications.europa.eu/resource/cellar/e87758fb-dc64-11ee-b9d9-01aa75ed71a1.0011.05/DOC_1), read 2026-12-29
   - «must be classified as a ‘joint controller’ for the purpose of those provisions where, in the light of the particular circumstances of the individual case, it exerts influence»
+- All About the Message, LLC (marketing technology, US, 2022-11-21) [unknown] `cases/us/85`
+  - Asked: Is a voicemail delivered without ringing the phone outside the TCPA?
+  - What: The FCC refused to declare that messages dropped straight into a mobile voicemail fall outside the TCPA, and refused a retroactive waiver.
+  - Why: Delivering a prerecorded message without ringing the phone is still a call.
+  - Do: Require prior express consent before dropping prerecorded voicemails, exactly as for robocalls.
+  - FCC, FCC 22-85 · TCPA (47 U.S.C. § 227) · [source](https://docs.fcc.gov/public/attachments/FCC-22-85A1.pdf), read 2026-12-29
+  - «“ringless voicemail” to wireless phones requires consumer consent because it is a “call” made using an artificial or prerecorded voice»
 - News Media Europe (news publishers' associations, EU, 2020-11-19) `cases/eu/33`
   - Asked: Does the French Conseil d'Etat ruling of June 2020 mean cookie walls are lawful?
   - What: Publishers asked about a French court ruling said to allow cookie walls.
@@ -53,24 +67,17 @@ Generated from the data files: do not edit.
   - Do: Store evidence of the user's own action for each consent. Leave boxes empty, make no look as easy as yes, and say that the contract can be signed without it.
   - Court of Justice of the EU, C-61/19 · GDPR Art. 4(11) and 6(1)(a) · [source](https://publications.europa.eu/resource/cellar/e0efd353-2402-11eb-b57e-01aa75ed71a1.0010.05/DOC_1), read 2026-12-29
   - «the box referring to that clause has been ticked by the data controller before the contract was signed, or … the terms of that contract are capable of misleading the data subject»
-- not named by the authority (loyalty programme, DK, 2019-06-21) [unknown] `cases/north/82`
+- not named by the authority (loyalty programme, DK, 2019-06-21) [unknown] `cases/north/70`
   - Asked: May membership of a loyalty programme be made conditional on consenting to marketing?
   - What: A company asked whether it may require marketing consent to join its benefits club. The Ombudsman said yes, but the consent box must not be pre-ticked.
   - Why: Joining was voluntary and marketing was what the club offered; consent still had to be an active act.
   - Do: If marketing is the substance of a club, say so up front and leave the box unticked.
   - Forbrugerombudsmanden, 19/07653 · Markedsføringsloven § 10 · [source](https://forbrugerombudsmanden.dk/find-sager/sager/markedsfoeringsloven/sager-efter-markedsfoeringsloven/spam/tilladt-at-betinge-indmeldelse-i-fordelsprogram-af-samtykke-til-markedsfoering), read 2026-12-29
   - «Samtykke-feltet måtte derfor ikke være forhåndsafkrydset.»
-- not named by the authority (competition website, DK, 2017-07-28) [unknown] `cases/north/83`
-  - Asked: Can a competition page collect valid consent to marketing?
-  - What: A business asked about collecting marketing consents through a competition. The site could not be used for it.
-  - Why: Visitors saw a contest and prize; that consent was being collected appeared only in the terms, and no active choice was required.
-  - Do: Do not hide marketing consent inside contest terms; ask for it on the page with its own unticked choice.
-  - Forbrugerombudsmanden, 17/07725 · Markedsføringsloven § 10 · [source](https://forbrugerombudsmanden.dk/find-sager/sager/markedsfoeringsloven/sager-efter-markedsfoeringsloven/spam/konkurrence-kunne-ikke-anvendes-til-at-indhente-samtykker), read 2026-12-29
-  - «Fokus var alene på konkurrencen og præmien, da oplysningerne om indhentelsen af samtykket ikke blev nævnt på kampagnens forside»
 
 ## Done right
 
-- not named by the authority (fitness studios, DE, 2026-09-23) [unknown] `cases/north/15`
+- not named by the authority (fitness studios, DE, 2026-09-23) [unknown] `cases/north/12`
   - What: The same draft gives one case where consent can work: a camera aimed only at one machine, switched on knowingly by the person using it.
   - Why: The member decides actively and can train without being filmed.
   - Do: Make training-analysis cameras off by default, limited to one station and started by the member.
@@ -127,7 +134,7 @@ Generated from the data files: do not edit.
   - Do: Do not treat inserting an ID card as consent; collect only the fields you need, one consent per purpose, withdrawable as easily.
   - APD/GBA · Art. 4(11), 7 and 5 GDPR · [source](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2025/12/08/dossier-freedelity-l-apd-donne-plus-de-temps-a-freedelity-et-ses-enseignes-clientes), read 2026-12-29
   - «si la Cour suit le raisonnement de l’APD sur le fond du dossier, elle estime que le délai de 4 mois accordé à Freedelity pour se mettre en conformité est trop court»
-- Posti (postal service, FI, 2024-11-15), **EUR 2 400 000** [unknown] `cases/north/69`
+- Posti (postal service, FI, 2024-11-15), **EUR 2 400 000** [unknown] `cases/north/58`
   - What: Fined for creating electronic mailboxes for customers without their asking, with settings such as a pre-ticked box.
   - Why: Services must be built from the start to process only what is necessary and what the person chose.
   - Do: Never create a second service for a customer automatically; defaults off, boxes unticked.

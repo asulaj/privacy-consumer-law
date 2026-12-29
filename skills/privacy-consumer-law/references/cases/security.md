@@ -154,7 +154,7 @@ Generated from the data files: do not edit.
   - Do: Test security-relevant changes before release, publish a way to report vulnerabilities and keep an incident plan. Claim nothing about security you do not do.
   - FTC · FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2025/12/ftc-will-require-illusory-systems-return-money-stolen-hackers-implement-information-security-program), read 2026-12-29
   - «Nomad introduced inadequately tested code that included a significant vulnerability.»
-- Vodafone GmbH (telecom, DE, 2025-06-03), **EUR 30 000 000** `cases/north/43`
+- Vodafone GmbH (telecom, DE, 2025-06-03), **EUR 30 000 000** `cases/north/36`
   - What: Fined for weak authentication between the online portal and the hotline, which let third parties reach eSIM profiles. The company accepted and paid.
   - Why: Authentication was not strong enough for what it unlocked.
   - Do: Test account takeover across all channels together, including phone support, not one channel at a time.

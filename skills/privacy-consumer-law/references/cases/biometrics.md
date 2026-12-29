@@ -18,7 +18,7 @@ Generated from the data files: do not edit.
   - Do: Do not wait for, or claim, a biometric certificate that nobody can issue; still meet every other biometric rule and record why.
   - Informacijski pooblaščenec, 07121-1/2026/887 · Art. 121 ZVOP-2 · [source](https://www.ip-rs.si/mnenja-zvop-2/potrjevanje-dejanj-biometrične-obdelave-osebnih-podatkov-1790231878), read 2026-12-29
   - «Do danes v Sloveniji ne obstaja akreditirano certifikacijsko telo»
-- Sporting Health Club (fitness studios, DK, 2024-07-03) [unknown] `cases/north/73`
+- Sporting Health Club (fitness studios, DK, 2024-07-03) [unknown] `cases/north/62`
   - Asked: Is consent to face recognition at a gym valid when there are other ways to get in?
   - What: A member complained about face recognition entry. The system with reception and round-the-clock support as alternatives could be lawful, but the consent sought from this member was criticised because they were told there was no alternative.
   - Why: Consent is not free when the person believes there is no other way in.
@@ -69,7 +69,13 @@ Generated from the data files: do not edit.
   - Do: Keep biometric templates on the user's device; if the server must hold something, make it revocable random data.
   - Datatilsynet (Norway) regulatory sandbox, Sandbox report: privacy-preserving-proxy-biometrics--biofy · GDPR Art. 4(14), 9 · [source](https://www.datatilsynet.no/en/regulations-and-tools/reports-on-specific-subjects/reports/privacy-preserving-proxy-biometrics--biofy/), read 2026-12-29
   - «The server stores only random data – so-called biometric proxies – which contain no biometric information.»
-- not named by the authority (butcher shop, DE, 2026) [unknown] `cases/north/24`
+- Surestaff, LLC and Metrostaff Inc. (staffing agencies, US-IL, 2026-01-30) [unknown] `cases/us/92`
+  - What: Staffing agencies whose workers used a client's fingerprint time clock were not liable under BIPA section 15(b): they never held, accessed or controlled the data.
+  - Why: The statute reaches those who collect or obtain the data; claims against the facility operator remain pending.
+  - Do: If you only facilitate, keep no access or control over templates; whoever does must give notice and get written consent.
+  - Illinois Appellate Court, Third District, 2026 IL App (3d) 250239 · BIPA, 740 ILCS 14/15(b) · [source](https://ilcourtsaudio.blob.core.windows.net/antilles-resources/resources/878c62e7-1be2-44bd-b67b-e3edaeabf1a9/Salinas%20v.%20Arthur%20Schuman%20Midwest%202026%20IL%20App%20(3d)%20250239.pdf), read 2026-12-29
+  - «section 15(b) regulates acquisition of biometric data; not proximity to it»
+- not named by the authority (butcher shop, DE, 2026) [unknown] `cases/north/19`
   - What: After a complaint about compulsory fingerprint time clocking at a butcher shop, the company now offers another way to record hours.
   - Why: Staff must be given at least an equivalent alternative; a legal duty to record time does not require fingerprints.
   - Do: Never make biometric clock-in the only option: ship a card, PIN or app alternative.

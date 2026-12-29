@@ -19,7 +19,7 @@ Generated from the data files: do not edit.
   - Do: Before a trial starts, state when it converts, the price, the term and the exit fee, and e-mail them after purchase.
   - New York Attorney General · New York automatic renewal law · [source](https://ag.ny.gov/press-release/2026/attorney-general-james-secures-600000-shutterstock-deceiving-new-yorkers), read 2026-12-29
   - «failed to provide consumers with the subscription acknowledgment required by New York law»
-- not named by the authority (subscription bundle, DE, 2026-10-01) `cases/north/11`
+- not named by the authority (subscription bundle, DE, 2026-10-01) `cases/north/10`
   - What: A provider of a bundled subscription used a clause that raised the membership fee unless the customer objected. The court held the clauses invalid.
   - Why: They failed the transparency requirement for standard terms.
   - Do: Do not raise a subscription price through silence-as-consent wording; state when and why the price can change, or ask for an active yes.
@@ -37,7 +37,7 @@ Generated from the data files: do not edit.
   - Do: Show renewal and cancellation terms before joining, send a reminder with the cancel-by date, announce price rises and make termination easy.
   - AGCM, PS12879 · Codice del consumo arts 20, 21, 22, 24, 25, 26(f), 65-bis · [source](https://www.agcm.it/media/comunicati-stampa/2025/6/PS12879), read 2026-12-29
   - «non ha adeguatamente informato la clientela sulle condizioni degli abbonamenti e sui termini di rinnovo»
-- not named by the authority (sports streaming, AT, 2025-03-28) `cases/north/47`
+- not named by the authority (sports streaming, AT, 2025-03-28) `cases/north/40`
   - What: A consumer association challenged the terms of a sports streaming service. The court struck down, among others, a price adjustment clause driven by total costs, including licence fees.
   - Why: A price change may not depend on factors the company itself controls, such as how much it bids for rights.
   - Do: Index price-change clauses only to factors outside your control, and make them work downwards too.

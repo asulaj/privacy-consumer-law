@@ -11,7 +11,7 @@ Generated from the data files: do not edit.
   - Do: Choosing an EU region is not the whole answer: assess the US-parent risk and security of the provider and keep the assessment.
   - Informacijski pooblaščenec, 07121-1/2026/775 · Art. 23(4) ZVOP-2; GDPR · [source](https://www.ip-rs.si/mnenja-zvop-2/prenos-zdravstvenih-podatkov-v-oblak-1786105959), read 2026-12-29
   - «da ne pomeni prepovedi vsakega prenosa podatkov o zdravju čez meje Republike Slovenije»
-- Det fælleskommunale Databehandlersekretariat (cloud services for municipalities, DK, 2026-01-23) [unknown] `cases/north/23`
+- Det fælleskommunale Databehandlersekretariat (cloud services for municipalities, DK, 2026-01-23) [unknown] `cases/north/18`
   - Asked: How should a data processing agreement treat a supplier's reserved right to transfer data outside the EU?
   - What: Asked about processor terms reserving transfers to third countries, the authority said the controller must know every sub-processor and that the exception read into the EDPB opinion is very narrow, with the proof on the controller.
   - Why: The controller is responsible along the whole supplier chain.
@@ -62,7 +62,7 @@ Generated from the data files: do not edit.
   - Do: Keep a list of every vendor with its country and transfer basis, and review it before connecting a new one.
   - AZOP · GDPR transfer, lawfulness and processor rules · [source](https://azop.hr/administrative-fine-of-eur-4-5-million-imposed-on-a-telecommunications-operator-14-november-2025/), read 2026-12-29
   - «The infringements concerned the transfer of personal data to third countries without a valid transfer instrument»
-- TikTok (social network, IE, 2025-05-02), **EUR 530 000 000** [unknown] `cases/north/45`
+- TikTok (social network, IE, 2025-05-02), **EUR 530 000 000** [unknown] `cases/north/38`
   - What: Fined and ordered to correct its transfers of European users' data to China.
   - Why: The transfers were not shown to get protection essentially equivalent to the EU's, and users were not adequately told.
   - Do: Map every country your staff or vendors access data from, assess it before access starts and name it in the notice.

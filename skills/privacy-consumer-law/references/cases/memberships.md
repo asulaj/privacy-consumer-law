@@ -29,7 +29,7 @@ Generated from the data files: do not edit.
 
 ## Punished
 
-- Elkjøp (electronics retail, NO, 2026), **NOK 20 000 000** [unknown] `cases/north/26`
+- Elkjøp (electronics retail, NO, 2026), **NOK 20 000 000** [unknown] `cases/north/21`
   - What: Fined over its customer club: consent was not valid, new uses and legitimate interest were not properly assessed, and rights requests went unanswered. It can be appealed.
   - Why: Club data was used for marketing on a consent that did not meet the law.
   - Do: Do not tie checkout discounts to broad data use; give each use its own choice and answer requests on time.
@@ -41,7 +41,7 @@ Generated from the data files: do not edit.
   - Do: Gym software must produce a written contract and accept cancellation by web, e-mail, mail, phone or in person, with the state's notice period.
   - New York Attorney General · New York Health Club Services law · [source](https://ag.ny.gov/press-release/2025/attorney-general-james-secures-refunds-and-policy-changes-queens-gym-misled), read 2026-12-29
   - «Aneva Gym required customers to cancel their memberships in writing and in person, when the law requires that customers be able to make cancellations via website, email, mail, telephone, or in person.»
-- not named by the authority (fitness chain, DK, 2025-01-07), **DKK 600 000** [appeal pending] `cases/north/52`
+- not named by the authority (fitness chain, DK, 2025-01-07), **DKK 600 000** [appeal pending] `cases/north/45`
   - What: A fitness chain advertised free or cheap training without clearly saying that taking it up also enrolled people in a paid running membership. Both sides appealed the fine.
   - Why: Consumers were misled about signing up to a membership with at least one full month to pay.
   - Do: Show that a trial becomes a paid membership, with price and earliest exit, on the same screen as the free offer.

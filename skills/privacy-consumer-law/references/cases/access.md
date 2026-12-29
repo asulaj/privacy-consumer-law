@@ -4,13 +4,6 @@ Generated from the data files: do not edit.
 
 ## Companies asked first: what the authority answered
 
-- not named by the authority (employment, DK, 2026-09-24) [unknown] `cases/north/13`
-  - Asked: May an employer refuse access to messages it used to dismiss an employee?
-  - What: An employer could refuse a dismissed employee access to material used for the dismissal, but had not given adequate reasons for refusing.
-  - Why: Access can give way to weighty private or public interests, but the refusal must be explained.
-  - Do: When you withhold data from an access reply, record and state the concrete reason.
-  - Datatilsynet (Denmark), 2025-31-2078 · GDPR Art. 12, 15; Databeskyttelsesloven § 22 · [source](https://www.datatilsynet.dk/afgoerelser/afgoerelser/2026/sep/arbejdsgiver-kunne-afslaa-anmodning-om-indsigt), read 2026-12-29
-  - «Arbejdsgiveren havde dog ikke begrundet afslaget tilstrækkeligt over for medarbejderen.»
 - not named by the authority (employer, SI, 2026-07-01) [unknown] `cases/east/31`
   - Asked: May an employer charge a fee for a copy of a pay slip asked for under the right of access?
   - What: An employer asked whether it could charge for the copy.
@@ -32,7 +25,7 @@ Generated from the data files: do not edit.
   - Do: Log which inputs and rules produced each automated decision and be able to explain them in plain words.
   - Court of Justice of the EU, C-203/22 · GDPR Art. 15(1)(h) and 22 · [source](https://publications.europa.eu/resource/cellar/44fa73b1-f4ef-11ef-b7db-01aa75ed71a1.0010.05/DOC_1), read 2026-12-29
   - «the procedure and principles actually applied in order to use, by automated means, the personal data concerning that person with a view to obtaining a specific result»
-- not named by the authority (publishing, IE, 2025) [unknown] `cases/north/53`
+- not named by the authority (publishing, IE, 2025) [unknown] `cases/north/46`
   - Asked: Can a small company refuse an access request because reviewing all the records takes too much work?
   - What: A small publisher refused a very broad access request as excessive. The authority told it to release the data in batches instead.
   - Why: A large volume and the work of reviewing it are not grounds for refusal.
@@ -76,18 +69,6 @@ Generated from the data files: do not edit.
   - Do: Offer a redacted transcript export for recorded calls instead of refusing access.
   - Garante per la protezione dei dati personali, Newsletter n. 549 · GDPR art. 15 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10272004), read 2026-12-29
   - «può essere soddisfatta anche mediante la consegna della trascrizione della conversazione»
-- not named by the authority (healthcare, IE, 2025) [unknown] `cases/north/54`
-  - What: A doctor charged an administrative fee for a repeat request for identical records made shortly after the first. The authority accepted the reason.
-  - Why: The first copy is free; a fee for a manifestly unfounded or excessive repeat must be justified.
-  - Do: Keep a log of past exports so you can show a request repeats one already answered; never charge for the first.
-  - Data Protection Commission, Case Studies 2025, Case Study 5 · GDPR Art. 12(5) · [source](https://www.dataprotection.ie/sites/default/files/uploads/2026-06/DPC-Case-Studies-Booklet-2025-Final.pdf), read 2026-12-29
-  - «as this request was a repeat request for identical information, the DPC had established that the GP was charging the fee to cover the administrative costs in handling the repeat request»
-- not named by the authority (employment, IE, 2025) [unknown] `cases/north/55`
-  - What: An employer answered a former or current employee's access request with documents redacted down to that person's own data. The authority found this consistent with the law.
-  - Why: Access covers the requester's own personal data, not that of others.
-  - Do: Give support staff a redaction step for third-party data in exports, instead of withholding whole documents.
-  - Data Protection Commission, Case Studies 2025, Case Study 8 · GDPR Art. 15 · [source](https://www.dataprotection.ie/sites/default/files/uploads/2026-06/DPC-Case-Studies-Booklet-2025-Final.pdf), read 2026-12-29
-  - «the employer had redacted the documents so that only the requester’s personal data remained visible. This approach was consistent with GDPR requirements.»
 
 ## Punished
 
@@ -103,12 +84,6 @@ Generated from the data files: do not edit.
   - Do: Detect access requests inside other messages and start a one-month clock; close accounts at exit.
   - Garante per la protezione dei dati personali, Newsletter n. 556 · GDPR arts 5, 12(3), 15 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10319176), read 2026-12-29
   - «una richiesta di accesso ai dati personali deve ricevere riscontro nei termini previsti dalla normativa anche quando è inserita in un’istanza più ampia»
-- Plastic Surgery Center Helsinki Oy (clinic, FI, 2026-10-13), **EUR 20 200** [unknown] `cases/north/9`
-  - What: Fined for not giving a customer their medical records even after the authority ordered it.
-  - Why: The customer needed them to complain about the care received.
-  - Do: An access request stays due even when the person is in dispute with you; track authority orders with a deadline.
-  - Data Protection Ombudsman Sanctions Board, Plastic Surgery Center Helsinki · GDPR Art. 15, 58(2) · [source](https://www.tietosuoja.fi/en/news/news-archive/plastic-surgery-center-helsinki-fined-for-not-complying-with-an-order-of-the-office-of-the-data-protection-ombudsman/), read 2026-12-29
-  - «did not give a customer their medical records regardless of an order from the Office of the Data Protection Ombudsman to do so»
 - Spitalul Veterinar Tineretului SRL (veterinary clinic, RO, 2026-10-07), **EUR 1000** [unknown] `cases/east/42`
   - What: A client asked for a copy of a phone call and of CCTV footage showing them; the clinic did not handle the request correctly.
   - Why: Call recordings and camera footage are personal data the person may ask for.
@@ -127,12 +102,6 @@ Generated from the data files: do not edit.
   - Do: Give every access request a due date and an alarm; for HIPAA data the limit is 30 days with one extension.
   - HHS Office for Civil Rights · 45 CFR 164.524(b) · [source](https://www.hhs.gov/hipaa/for-professionals/compliance-enforcement/agreements/ra-cap-with-azul-vision/index.html), read 2026-12-29
   - «Azul Vision did not fulfill the request for Complainant’s access to her PHI until January 6, 2025.»
-- Suomen Numerokeskus Oy (directory services, FI, 2026-03-25), **EUR 5 000** [unknown] `cases/north/20`
-  - What: Fined for systematically not giving customers recordings of their calls, and deleting recordings people had asked to hear.
-  - Why: Call recordings are personal data covered by the right of access.
-  - Do: Freeze deletion for any record under an open access request.
-  - Data Protection Ombudsman Sanctions Board, Suomen Numerokeskus · GDPR Art. 12, 15 · [source](https://www.tietosuoja.fi/en/news/news-archive/suomen-numerokeskus-fined-for-failing-to-provide-call-recordings/), read 2026-12-29
-  - «the company systematically failed to comply with customers’ right to access recordings of customer calls»
 - not named by the authority (insurance company, IT, 2026-03-12), **EUR 50 000** [unknown] `cases/south/53`
   - What: A former employee asked for his mailbox and PC files and got only strictly private messages; mail was kept 5 years and browsing 12 months.
   - Why: Access must cover the work account unless specific reasons exist; retention too long.
@@ -145,7 +114,7 @@ Generated from the data files: do not edit.
   - Do: Do not put e-mail confirmation in front of an opt-out. Process it on submit.
   - CalPrivacy (California Privacy Protection Agency) · CCPA · [source](https://privacy.ca.gov/2026/03/ford-to-change-practices-pay-fine-for-adding-unnecessary-friction-to-opt-out-process/), read 2026-12-29
   - «requiring consumers to verify their email address as part of the opt-out process, resulting in unnecessary friction»
-- Timegrip AS (time-tracking software, NO, 2026), **NOK 250 000** [unknown] `cases/north/27`
+- Timegrip AS (time-tracking software, NO, 2026), **NOK 250 000** [unknown] `cases/north/22`
   - What: A time-tracking supplier refused to release hours to employees of a bankrupt retail chain, though 80 of them had not been paid.
   - Why: Having sole control of the data it was in practice controller and had no basis to refuse.
   - Do: A SaaS processor needs a plan for a customer going bankrupt: who controls the data and how people get theirs.

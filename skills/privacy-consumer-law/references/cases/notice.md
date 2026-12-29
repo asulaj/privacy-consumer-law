@@ -44,7 +44,7 @@ Generated from the data files: do not edit.
   - Do: Test your rights forms end to end and write the notice plainly; answer a regulator's cure notice with facts.
   - Connecticut Attorney General · Connecticut Data Privacy Act · [source](https://portal.ct.gov/ag/press-releases/2025-press-releases/attorney-general-tong-announces-settlement-with-ticketnetwork), read 2026-12-29
   - «the company’s privacy notice was largely unreadable, missing key data rights, and contained rights mechanisms that were misconfigured or inoperable»
-- Facebook (social network, DE, 2025-03-27) `cases/north/48`
+- Facebook (social network, DE, 2025-03-27) `cases/north/41`
   - What: A consumer association challenged the notices in Facebook's app centre shown before playing games. The court found the information duties breached and that associations may sue for it.
   - Why: Missing information about scope and purpose of data use is also an unfair commercial practice.
   - Do: Before a button that shares data with a third-party app, say plainly what is collected, why and who receives it.

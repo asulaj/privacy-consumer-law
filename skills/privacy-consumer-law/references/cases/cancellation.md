@@ -29,7 +29,7 @@ Generated from the data files: do not edit.
 
 ## Punished
 
-- not named by the authority (fitness studios, DE, 2026-07-16) `cases/north/18`
+- not named by the authority (fitness studios, DE, 2026-07-16) `cases/north/15`
   - What: A consumer association sued a fitness studio operator whose cancellation confirmation page also offered alternatives such as pausing the membership. The court held that this breaks the rules on online cancellation.
   - Why: The confirmation page is reserved for completing the cancellation.
   - Do: On the page that confirms a cancellation, show only the cancellation form and button: no pause, discount or downgrade offers.
@@ -43,7 +43,7 @@ Generated from the data files: do not edit.
   - «failed to adequately disclose that these packs automatically renewed when the last download in the pack was used»
 - Chegg (online study help subscriptions, US, 2025-09), **USD 7 500 000** [settled] `cases/us/11`
   - What: Cancellation links were buried and confusing, and people kept being charged after asking to cancel.
-  - Why: ROSCA requires a simple way to stop recurring charges; the company knew of the difficulty and did not make the link visible.
+  - Why: ROSCA requires a simple way to stop recurring charges; the company knew of the difficulty and did not make the link visible. The 2024 FTC click-to-cancel rule was vacated in 2025; ROSCA still applies.
   - Do: Put «Cancel» in account settings, make the request stop billing at once, and test that a cancelled account is never charged again.
   - FTC · FTC Act §5; ROSCA · [source](https://www.ftc.gov/news-events/news/press-releases/2025/09/ed-tech-provider-chegg-pay-75-million-settle-ftc-allegations-concerning-unlawful-cancellation), read 2026-12-29
   - «Chegg has charged nearly 200,000 consumers after they had requested cancellation.»
@@ -53,7 +53,7 @@ Generated from the data files: do not edit.
   - Do: For memberships: show term, renewal and cancellation above the pay button, send an acknowledgement with them, and offer online cancellation.
   - New York Attorney General · New York automatic renewal law · [source](https://ag.ny.gov/press-release/2025/attorney-general-james-secures-600000-fitness-company-equinox-its-hard-cancel), read 2026-12-29
   - «Equinox’s subscription terms were not clear and appeared in fine print disclosures or within a hard-to-understand terms and conditions document»
-- OTTO (mail order, DE, 2025-05-22) `cases/north/44`
+- OTTO (mail order, DE, 2025-05-22) `cases/north/37`
   - What: A consumer association sued over a paid delivery plan bought online for a single fee that ended by itself. The court held a cancellation button is still required.
   - Why: The duty applies to continuing contracts even with a one-off price and automatic end.
   - Do: Add the cancel button to every online-bought continuing contract, including prepaid fixed-term ones.

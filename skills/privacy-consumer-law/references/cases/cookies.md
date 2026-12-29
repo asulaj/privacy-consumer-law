@@ -72,7 +72,7 @@ Generated from the data files: do not edit.
   - Do: Leave all non essential toggles off by default and put reject on the first screen.
   - AP · Art. 6 and 9 GDPR; Telecommunicatiewet · [source](https://www.autoriteitpersoonsgegevens.nl/documenten/besluit-op-bezwaar-as-watson-kruidvat), read 2026-12-29
   - «De AP heeft het bezwaar van AS Watson gegrond verklaard en de opgelegde boete verlaagd naar 50.000 euro.»
-- not named by the authority (media website, AT, 2025-01-16) [confirmed on appeal] `cases/north/51`
+- not named by the authority (media website, AT, 2025-01-16) [confirmed on appeal] `cases/north/44`
   - What: The data protection authority ordered a website to add, on the first layer of its cookie banner, an equally visible way to close it without consenting. The lower court upheld the order and the highest administrative court rejected the further appeal.
   - Why: Refusing had to be as available as accepting.
   - Do: Put a reject or close-without-consent button on the first layer, with the same visual weight as accept.

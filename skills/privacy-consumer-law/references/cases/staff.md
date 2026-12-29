@@ -11,7 +11,7 @@ Generated from the data files: do not edit.
   - Do: Map every vendor access to recordings, including remote support, before claiming data stays local.
   - Garante per la protezione dei dati personali, Newsletter n. 543 · GDPR art. 36 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10222071), read 2026-12-29
   - «Garante privacy al comune di Pescara: no alle body cam della Polizia locale»
-- Secure Practice (security training software, NO, 2022) [unknown] `cases/north/81`
+- Secure Practice (security training software, NO, 2022) [unknown] `cases/north/69`
   - Asked: Can a supplier profile employees to adapt security training, and who is responsible?
   - What: A vendor asked about profiling employees to tailor security training. It can be done lawfully; employer and vendor share responsibility in places, and more transparency than the law strictly requires was recommended.
   - Why: Who decides what at each stage determines who is controller.
@@ -66,7 +66,7 @@ Generated from the data files: do not edit.
   - Do: Do not offer hidden or audio recording of staff by default; require a documented assessment and an end date before any such feature is switched on.
   - CNIL · Art. 5 and 38 GDPR · [source](https://www.cnil.fr/fr/cameras-dissimulees-la-cnil-sanctionne-la-samaritaine), read 2026-12-29
   - «pour avoir dissimulé des caméras dans les réserves du magasin.»
-- Aktiebolaget Storstockholms Lokaltrafik (public transport, SE, 2025-07-03), **SEK 75 000** [unknown] `cases/north/39`
+- Aktiebolaget Storstockholms Lokaltrafik (public transport, SE, 2025-07-03), **SEK 75 000** [unknown] `cases/north/32`
   - What: Two companies in the group were each fined for storing ship captains' sobriety test results longer and more widely than needed.
   - Why: Testing could be justified, but storing everything for that long was not necessary.
   - Do: Store only failed or exceptional safety test results, and for a short time.

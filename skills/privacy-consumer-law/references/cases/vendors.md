@@ -78,7 +78,7 @@ Generated from the data files: do not edit.
   - Do: Keep access to the admin side of every vendor system that holds your people's data, and test that no export folder is publicly reachable.
   - UODO · Articles 5, 24, 25, 28, 32 GDPR (as described) · [source](https://uodo.gov.pl/en/553/1980), read 2026-12-29
   - «The controller did not have the powers to manage the resources and configuration of the IT system containing the employee graphics module.»
-- Vodafone GmbH (telecom, DE, 2025-06-03), **EUR 15 000 000** `cases/north/42`
+- Vodafone GmbH (telecom, DE, 2025-06-03), **EUR 15 000 000** `cases/north/35`
   - What: Fined because partner agencies selling contracts for it were not adequately checked; some of their employees committed fraud against customers.
   - Why: A controller must review and monitor its processors.
   - Do: Audit and monitor resellers and agencies that write customer data into your systems, and log who created each contract.

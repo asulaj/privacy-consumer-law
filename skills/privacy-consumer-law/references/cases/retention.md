@@ -18,13 +18,6 @@ Generated from the data files: do not edit.
   - Do: Set automatic deletion for former customers; size the risk on the group's turnover, not on the small company's.
   - Court of Justice of the EU, C-383/23 · GDPR Art. 83(4)-(6); recital 150 · [source](https://publications.europa.eu/resource/cellar/525d3ba3-e9ec-11ef-b5e9-01aa75ed71a1.0006.05/DOC_1), read 2026-12-29
   - «the maximum amount of the fine is to be determined on the basis of a percentage of the undertaking’s total worldwide annual turnover in the preceding business year»
-- not named by the authority (healthcare research, IE, 2025) [unknown] `cases/north/56`
-  - Asked: Is it enough to answer an access request if the recording was already overwritten by routine?
-  - What: A hospital could not give a study participant video that had been overwritten after two weeks, and had not told the person about that period. It was asked to be more transparent.
-  - Why: Retention periods must be told to people when data is collected.
-  - Do: State in the notice how long each recording type is kept, including short auto-overwrite cycles.
-  - Data Protection Commission, Case Studies 2025, Case Study 9 · GDPR Art. 13, 15 · [source](https://www.dataprotection.ie/sites/default/files/uploads/2026-06/DPC-Case-Studies-Booklet-2025-Final.pdf), read 2026-12-29
-  - «the hospital had not been transparent with the complainant in relation to the retention periods for the video or the audio file.»
 - Resilience (cancer care app, FR, 2023) [unknown] `cases/west/27`
   - Asked: How long may a health data warehouse keep data?
   - What: Sandbox on a health data warehouse fed by a patient app.
@@ -35,7 +28,7 @@ Generated from the data files: do not edit.
 
 ## Done right
 
-- not named by the authority (banking, IE, 2025) [unknown] `cases/north/58`
+- not named by the authority (banking, IE, 2025) [unknown] `cases/north/48`
   - What: A bank could not supply statements of an account closed 20 years earlier because they had been deleted under its retention schedule. No infringement was found.
   - Why: Deleting on schedule complies with storage limitation; data that no longer exists need not be provided.
   - Do: Write a retention schedule, run it automatically and keep proof it ran.
@@ -56,7 +49,7 @@ Generated from the data files: do not edit.
   - Do: Set a documented retention period per data type, shorter for sensitive data, and delete automatically.
   - Conseil d'État, CE 499597 · Art. 5(1)(e) and 9 GDPR · [source](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-10-16/499597), read 2026-12-29
   - «cette durée, qui s’écarte significativement de la durée de trois ans recommandée par la CNIL et s’applique notamment à des données sensibles, n’est pas justifiée»
-- Verkkokauppa.com (online retail, FI, 2026-06-12), **EUR 792 639** [reduced on appeal] `cases/north/19`
+- Verkkokauppa.com (online retail, FI, 2026-06-12), **EUR 792 639** [reduced on appeal] `cases/north/16`
   - What: The top court kept a fine, already reduced to this amount, for having no defined storage period for customer accounts; online purchases also required an account.
   - Why: Keeping accounts until the customer asks for deletion is not a storage period.
   - Do: Give every account an inactivity deadline and allow buying without one.
@@ -80,9 +73,9 @@ Generated from the data files: do not edit.
   - Do: Automate account disabling at exit and answer access requests; follow your own retention rule.
   - Garante per la protezione dei dati personali, Newsletter n. 542 · GDPR arts 5, 15 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10214064), read 2026-12-29
   - «ha inflitto una sanzione di 40mila euro a una società per violazione della segretezza dell’account email»
-- ILVA A/S (furniture retail, DK, 2025-09-02), **DKK 1 500 000** [unknown] `cases/north/38`
+- ILVA A/S (furniture retail, DK, 2025-09-02), **DKK 1 500 000** [unknown] `cases/north/31`
   - What: Fined on appeal for not following the GDPR rules on how long personal data is stored; the lower court had imposed a much smaller fine.
-  - Why: Data was kept without deletion in line with storage limitation; the fine level took account of the group.
+  - Why: An older IT system with customer data had no deletion deadlines or procedures; the fine was calculated from the group's turnover.
   - Do: Set deletion deadlines in old systems too; fines are measured against group turnover.
   - Vestre Landsret, ILVA case · GDPR Art. 5(1)(e), 83 · [source](https://www.datatilsynet.dk/presse-og-nyheder/nyhedsarkiv/2025/sep/vestre-landsret-har-afsagt-dom-i-straffesagen-mod-ilva-a/s), read 2026-12-29
   - «ILVA A/S blev idømt en bøde på 1,5 mio. kr.»

@@ -75,7 +75,7 @@ Generated from the data files: do not edit.
   - Do: Do not suspend paid access because someone disputed a charge. State every condition of a guarantee next to the offer.
   - FTC · FTC Act §5; ROSCA · [source](https://www.ftc.gov/news-events/news/press-releases/2025/08/match-group-agrees-pay-14-million-permanently-stop-deceptive-advertising-cancellation-billing), read 2026-12-29
   - «unfairly suspended the accounts of users who unsuccessfully filed billing disputes, keeping their money without providing the paid-for services»
-- not named by the authority (fitness studios, AT, 2022-10-18) `cases/north/79`
+- not named by the authority (fitness studios, AT, 2022-10-18) `cases/north/67`
   - What: Two gym operators used terms with a long minimum commitment, extra administration, chip and half-yearly service fees, and blanket consent to video. All challenged clauses were held unlawful.
   - Why: The commitment really was 16 months, the fees paid for no extra service and the video consent clause conflicted with the GDPR.
   - Do: Do not add flat fees with no matching service, do not bury consent in terms, and state the true total minimum duration.

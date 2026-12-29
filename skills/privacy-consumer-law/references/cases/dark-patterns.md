@@ -137,7 +137,7 @@ Generated from the data files: do not edit.
   - Do: Give accept and decline the same size and colour, and audit any third party form before using its leads.
   - CNIL · CPCE and art. 6 GDPR · [source](https://www.cnil.fr/fr/sanction-de-80-000-euros-societe-caloga), read 2026-12-29
   - «pour avoir démarché des prospects sans leur consentement et transmis leurs données à des partenaires sans base légale valable.»
-- Aktiebolaget Trav och Galopp (betting, SE, 2025-04-30) [unknown] `cases/north/46`
+- Aktiebolaget Trav och Galopp (betting, SE, 2025-04-30) [unknown] `cases/north/39`
   - What: Reprimanded: withdrawing cookie consent was not as easy as giving it, refusing was not possible on the first layer and the banner design misled.
   - Why: Design that favours yes undermines free and informed consent.
   - Do: Put refuse on the first layer and a permanent way to withdraw that takes as few taps as accepting.
@@ -149,7 +149,7 @@ Generated from the data files: do not edit.
   - Do: Put «Reject all» next to «Accept all» with the same weight, ask only what a request needs, and have a UX review of privacy screens.
   - CalPrivacy (California Privacy Protection Agency) · CCPA · [source](https://cppa.ca.gov/announcements/2025/20250312.html), read 2026-12-29
   - «failed to offer Californians their privacy choices in a symmetrical or equal way»
-- ORF (public broadcaster, AT, 2024-10-28) [unknown] `cases/north/70`
+- ORF (public broadcaster, AT, 2024-10-28) [unknown] `cases/north/59`
   - What: Ordered to change its cookie banner: the accept-all button stood out far more than the necessary-only one, and non-necessary cookies were set before any choice.
   - Why: With attention steered so strongly to accept, consent is not valid.
   - Do: Check the contrast of both consent buttons with a tool and set no optional cookie before the choice.

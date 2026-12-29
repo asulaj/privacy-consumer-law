@@ -4,7 +4,7 @@ Generated from the data files: do not edit.
 
 ## Companies asked first: what the authority answered
 
-- not named by the authority (schools, IE, 2025) [unknown] `cases/north/57`
+- not named by the authority (schools, IE, 2025) [unknown] `cases/north/47`
   - Asked: How should a school answer a police request for a student's personal data?
   - What: A school asked how to respond to a police request for a pupil's data. The authority said it may seek clarification, verify the officer and the legal basis, then release what is necessary and proportionate.
   - Why: The school stays responsible for justifying each disclosure.
@@ -26,7 +26,7 @@ Generated from the data files: do not edit.
   - Do: Apply an opt-out at once without asking to verify identity, and scan regularly that nothing is still sent.
   - CalPrivacy (California Privacy Protection Agency) · CCPA; Minnesota Consumer Data Privacy Act (separate settlement) · [source](https://privacy.ca.gov/2026/11/calprivacy-and-minnesota-attorney-general-collaborate-on-privacy-enforcement-against-powersports-leader-polaris/), read 2026-12-29
   - «by engaging in multiple prohibited sales and shares after consumer opt outs, and by requiring verification of opt-out requests»
-- Xandr (online advertising, NO, 2026-10-12), **NOK 92 000 000** `cases/north/10`
+- Xandr (online advertising, NO, 2026-10-12), **NOK 92 000 000** `cases/north/9`
   - What: The advertising service processed and shared sensitive personal data unlawfully. It did not appeal.
   - Why: Sensitive data was shared in the advertising chain in breach of data protection law.
   - Do: Strip or block sensitive categories before any data enters ad bidding or data marketplaces.
