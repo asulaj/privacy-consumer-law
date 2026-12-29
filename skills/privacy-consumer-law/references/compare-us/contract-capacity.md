@@ -56,6 +56,8 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Missouri](../us/mo.md) | A homeless or abused, self-supporting 16- or 17-year-old living apart with parental consent may contract for housing, employment, education, health care, banking and similar, without later disaffirmance for age. | Providers contracting with such minors | 431.056 |
 | [Montana](../us/mt.md) | Minors are persons under 18. | All persons | 41-1-101 |
 | [Montana](../us/mt.md) | A minor may disaffirm a contract before 18 or within a reasonable time after, restoring what was received; no disaffirmance for necessaries or statutory obligations, and education loans bind. | Anyone contracting with a minor | 41-1-304 |
+| [Nebraska](../us/ne.md) | The age of majority is 19; anyone under 19 is a minor unless married. | every business contracting with 13-18 year olds | 43-2101(1) |
+| [Nebraska](../us/ne.md) | An 18-year-old who is not a state ward may sign binding contracts and leases. The section gives no such power below 18. | memberships, subscriptions, purchases by 18 year olds | 43-2101(2)(a) |
 | [Nevada](../us/nv.md) | People aged 18 without legal disability, and minors declared emancipated, can contract as adults. | Anyone contracting with young people | NRS 129.010 |
 | [New Hampshire](../us/nh.md) | **not read** | | |
 | [New Jersey](../us/nj.md) | At 18 a person has full legal capacity, including to contract, unless a statute sets another age. | Everyone | N.J.S.A. 9:17B-1 |

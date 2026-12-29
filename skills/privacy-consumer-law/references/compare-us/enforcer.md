@@ -60,6 +60,9 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Mississippi](../us/ms.md) | The Attorney General, through an office of consumer protection, enforces the Consumer Protection Act and may sue to stop prohibited practices. | all businesses | Miss. Code § 75-24-9 |
 | [Missouri](../us/mo.md) | The attorney general may sue for injunctions, restitution and a civil penalty of up to $1,000 per violation. | All businesses | 407.100.6 |
 | [Montana](../us/mt.md) | Only the attorney general enforces the privacy act; no private right of action. | Controllers and processors | 30-14-2817(1) and (5) |
+| [Nebraska](../us/ne.md) | Only the Attorney General enforces the Data Privacy Act; it creates no private right of action. | any business under the Act | 87-1125 |
+| [Nebraska](../us/ne.md) | The Attorney General must give 30 days' written notice and may not sue if the business cures and gives a written statement. The text sets no end date for this cure period. | controllers and processors | 87-1122 |
+| [Nebraska](../us/ne.md) | After the cure period, or on breaking the written cure statement, the civil penalty is up to $7,500 per violation. | controllers and processors | 87-1124 |
 | [Nevada](../us/nv.md) | The Attorney General enforces the online privacy notice and sale opt-out rules; courts may impose up to $5,000 per violation or an injunction. | Website and online service operators | NRS 603A.360 |
 | [Nevada](../us/nv.md) | Wilful deceptive trade practices cost up to $5,000 per violation; breaking a court order under the act costs up to $10,000 per violation. | Any business | NRS 598.0999 |
 | [Nevada](../us/nv.md) | A breach of the health-data rules is a deceptive trade practice; the law creates no private right of action. | Regulated entities | NRS 603A.550 |

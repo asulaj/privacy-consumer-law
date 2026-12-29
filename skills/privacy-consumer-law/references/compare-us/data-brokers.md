@@ -42,6 +42,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Mississippi](../us/ms.md) | no national rule found | | |
 | [Missouri](../us/mo.md) | no national rule found | | |
 | [Montana](../us/mt.md) | no national rule found | | |
+| [Nebraska](../us/ne.md) | no national rule found | | |
 | [Nevada](../us/nv.md) | **not read** | | |
 | [New Hampshire](../us/nh.md) | **not read** | | |
 | [New Jersey](../us/nj.md) | Annual registration with the Division, fees $5,000 to $1,500,000 by number of consumers; registration duties apply from 27 March 2027. **[adopted, applies 2027-03-27]** | Data brokers and data collectors (businesses selling their own customers' data to brokers) | registration |

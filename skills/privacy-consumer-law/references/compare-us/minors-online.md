@@ -126,6 +126,16 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Montana](../us/mt.md) | The privacy act does not require age verification or age gating. | Controllers | 30-14-2816(5)(c) |
 | [Montana](../us/mt.md) | Sites with more than one third material harmful to minors must verify age and not retain identifying data; only individuals can sue for damages. | Commercial publishers | 30-14-159 |
 | [Montana](../us/mt.md) | The 2023 ban on TikTok is void: the company's U.S. divestiture met the act's sunset condition, and on 1 September 2026 the Ninth Circuit dismissed the appeal as moot and vacated the preliminary injunction. **[no longer in force]** | TikTok and app stores | 30-14-158 |
+| [Nebraska](../us/ne.md) | Covers for-profit or other entities earning most revenue from online services with over $25 million revenue or data of 50,000+ consumers, households or devices. Services knowing under 2% of users are minors are out. | large apps, platforms, online services | 87-1302(5) |
+| [Nebraska](../us/ne.md) | Give under-18s tools to limit contact, hide data, switch off unnecessary engagement features, control recommendations and purchases; default to the most protective level. | covered online services | 87-1304 |
+| [Nebraska](../us/ne.md) | No targeted advertising to a covered minor; collect and keep only the minimum data needed. | covered online services | 87-1305(1)-(4) |
+| [Nebraska](../us/ne.md) | No push alerts to a covered minor from 10 p.m. to 6 a.m., or 8 a.m. to 4 p.m. on school-year weekdays, local time. | covered online services | 87-1305(6) |
+| [Nebraska](../us/ne.md) | No advertisements for drugs, tobacco, gambling or alcohol to covered minors, and no dark patterns. | covered online services | 87-1308 |
+| [Nebraska](../us/ne.md) | Delete or unpublish a covered minor's account within 15 days of the request. | covered online services | 87-1311 |
+| [Nebraska](../us/ne.md) | Civil penalty up to $50,000 per violation from 1 July 2026; violations are also deceptive trade practices. | covered online services | 87-1309 |
+| [Nebraska](../us/ne.md) | A website with a substantial portion of material harmful to minors must verify age and keep no identifying data. | adult content sites | 87-1003 |
+| [Nebraska](../us/ne.md) | A federal court preliminarily enjoined LB 383's age check for new social media accounts and its parental consent requirement for under-18s. **[blocked by court]** | social media companies | sec. 28(1)(a), 28(2) |
+| [Nebraska](../us/ne.md) | LB 383 also requires parents of minor account holders to be able to see posts and messages, control settings and limit time. The June 2026 order leaves this enforceable. | social media companies | sec. 28(4) |
 | [Nevada](../us/nv.md) | no national rule found | | |
 | [New Hampshire](../us/nh.md) | **not read** | | |
 | [New Jersey](../us/nj.md) | Design code for under-18s (child under 13, minor 13-17): highest privacy by default, data minimisation, no dark patterns. Compliance reported from 1 September 2027. **[adopted, applies 2027-09-01]** | Over $25M revenue or data of 25,000+ consumers, with account-based interactive services likely used by minors | covered providers |

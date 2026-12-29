@@ -150,6 +150,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Missouri](../us/mo.md) | Pre-opening payments go into a restricted account until opening and attorney general release, unless a registered spa posts a $25,000 bond. | Health spas selling before opening | 407.329 |
 | [Missouri](../us/mo.md) | Discount buying club contracts: cancel within three business days with full refund in 14 days; no term over 24 months and no automatic renewal clause. | Buying clubs (discount purchase memberships), not all clubs | 407.672, 407.675 |
 | [Montana](../us/mt.md) | no national rule found | | |
+| [Nebraska](../us/ne.md) | no national rule found | | |
 | [Nevada](../us/nv.md) | Special rules apply to dance studios and health clubs when fees are paid over 3 months ahead on terms over 3 months, joining fee exceeds $75, or over $100 is taken at once. | Gyms, health clubs, dance studios | NRS 598.942 |
 | [Nevada](../us/nv.md) | Before advertising or trading, such studios and clubs must register and deposit security, starting at $10,000 for fewer than 400 members. | Gyms, health clubs, dance studios | NRS 598.946 |
 | [Nevada](../us/nv.md) | The contract must be written, complete, in the language of the sales pitch, given to the buyer, with a term not measured by the buyer life and the cancellation right stated. | Gyms, health clubs, dance studios | NRS 598.948 |

@@ -127,6 +127,8 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Montana](../us/mt.md) | Unfair or deceptive acts in trade or commerce are unlawful; since April 2025 this expressly includes fake or deceptive reviews and testimonials violating 16 CFR 465. | Every business | 30-14-103; 30-14-104(3) (Ch. 199, L. 2025) |
 | [Montana](../us/mt.md) | A consumer with an ascertainable loss may sue individually (no class action) for the loss or $500, whichever is greater, up to triple if loss is $100,000 or less; fees capped at $250 an hour. | Consumers | 30-14-133(1) and (3) |
 | [Montana](../us/mt.md) | The state may recover up to $10,000 per wilful violation. | Violators | 30-14-142(2) |
+| [Nebraska](../us/ne.md) | Unfair or deceptive acts in trade or commerce are unlawful. | every business | 59-1602 |
+| [Nebraska](../us/ne.md) | An injured person may sue for actual damages and attorney's fees; extra damages under 59-1602 are capped at $1,000. | every business | 59-1609 |
 | [Nevada](../us/nv.md) | Knowingly failing to disclose a material fact, breaking a law on the sale of goods or services, trading without licences or using coercion are deceptive practices. | Any business | NRS 598.0923 |
 | [Nevada](../us/nv.md) | An advertised scientific, clinical or quantifiable claim needs factual evidence held when made, produced within 6 working days on request. | Advertisers, including health and fitness claims | NRS 598.0925 |
 | [Nevada](../us/nv.md) | Victims of a deceptive trade practice may sue and, if they win, get damages, equitable relief, costs and attorney fees. | Any business | NRS 41.600 |

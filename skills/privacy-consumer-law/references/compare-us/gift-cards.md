@@ -58,6 +58,8 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Missouri](../us/mo.md) | no national rule found | | |
 | [Montana](../us/mt.md) | Gift cards never expire and may not be reduced by any fee, including dormancy fees. | Single-seller paid gift cards | 30-14-108(1) and (3) |
 | [Montana](../us/mt.md) | A card of more than $5 with less than $5 left must be redeemed for cash on request. | Issuers and sellers | 30-14-108(4) |
+| [Nebraska](../us/ne.md) | A card with an expiry date or post-sale fee left unredeemed for three years is presumed abandoned property; one with neither is not. | gift card issuers | 69-1305.03(a)-(b) |
+| [Nebraska](../us/ne.md) | Print fees (amount, frequency, inactivity trigger) and any expiry date clearly, visible to the buyer before purchase. | gift card issuers | 69-1305.03(e)-(f) |
 | [Nevada](../us/nv.md) | A certificate that expires must print, in 10-point type visible before purchase, the expiry date or a toll-free number for balance and expiry. | Gift certificates and cards | NRS 598.0921 |
 | [Nevada](../us/nv.md) | Service fees must be printed, inactivity fees need 3 years of nonuse, and no fees may exceed $1 a month or start within 12 months of issue. | Gift certificates and cards | NRS 598.0921 |
 | [New Hampshire](../us/nh.md) | **not read** | | |

@@ -73,6 +73,8 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Mississippi](../us/ms.md) | A health spa keeps a price list of every membership plan, shows it to each prospect, and may not sell a plan that is not on it and in its registration. | health spas | Miss. Code § 75-83-7 |
 | [Missouri](../us/mo.md) | no national rule found | | |
 | [Montana](../us/mt.md) | no national rule found | | |
+| [Nebraska](../us/ne.md) | Advertising a price in a way that tends to mislead is a deceptive trade practice. | shops, gyms, marketplaces, subscriptions | 87-302(a)(10) |
+| [Nebraska](../us/ne.md) | False statements about the reason for, existence of or amount of a price reduction are deceptive. | every seller | 87-302(a)(12) |
 | [Nevada](../us/nv.md) | Knowingly false or misleading statements about price, or reasons for or amounts of reductions, are deceptive trade practices. | Any seller | NRS 598.0915 |
 | [New Hampshire](../us/nh.md) | **not read** | | |
 | [New Jersey](../us/nj.md) | A surcharge may not exceed the seller's actual processing cost, and must be disclosed before the charge is incurred (signs, or electronic notice online). | Sellers adding card surcharges | C.56:8-156.1-2 |

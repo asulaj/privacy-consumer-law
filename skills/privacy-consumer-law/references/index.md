@@ -106,6 +106,7 @@ Compare all by question (EU and EEA countries):
 - [Mississippi](us/ms.md): 41 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Missouri](us/mo.md): 30 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Montana](us/mt.md): 44 rules, 1 opinions, 0 not read. Checked 2026-12-29
+- [Nebraska](us/ne.md): 53 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Nevada](us/nv.md): 49 rules, 2 opinions, 2 not read. Checked 2026-12-29
 - [New Hampshire](us/nh.md): 25 rules, 0 opinions, 9 not read. Checked 2026-12-29
 - [New Jersey](us/nj.md): 44 rules, 1 opinions, 0 not read. Checked 2026-12-29

@@ -288,6 +288,8 @@ def entry(item):
     lines = [f"- {mark}{cell(item['rule'])}{state(item)} `{item['id']}`", f"  - Who: {cell(item['applies_to'])}",
              f"  - Law: {cell(item['law'])}, {cell(item['article'])} · [{TRUST[item['source']]}]({item['url']}), read {item['read']}",
              f"  - «{cell(item['quote'])}»"]
+    if item.get("manual_read"):
+        lines.append("  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare")
     if item.get("note"):
         lines.append(f"  - Note: {cell(item['note'])}")
     return lines

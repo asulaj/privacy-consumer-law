@@ -30,7 +30,7 @@ Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and any agent that reads 
 
 ## Where we are
 
-Every rule carries its article, a word-for-word quote, the official link and the day it was read. A script opens the link and checks that the words are there.
+Every rule carries its article, a word-for-word quote, the official link and the day it was read. A script opens the link and checks that the words are there. A few official sites do not answer scripts: there the rule says so, and the words were copied by hand.
 A second reader then plays the opposing lawyer and tries to prove the rule wrong. Both readers are AI agents, not lawyers.
 
 | Part | Written | Second reading |
@@ -42,7 +42,7 @@ A second reader then plays the opposing lawyer and tries to prove the rule wrong
 | US federal law | yes | done |
 | Consent forms, codes and signatures | yes | done |
 | 30 European countries | yes | Austria, Belgium, Bulgaria, Czechia, Denmark, Finland, France, Germany, Hungary, Ireland, Italy, Luxembourg, Netherlands, Poland, Portugal, Romania, Slovakia, Spain, Sweden done; Croatia, Slovenia, Greece, Cyprus, Malta, Estonia, Latvia, Lithuania, Iceland, Liechtenstein, Norway in progress |
-| 50 US states and DC | 50 of 51; Nebraska missing | California, Colorado, Florida, Illinois, Texas, Washington done; Alabama, Alaska, Arizona, Arkansas, Connecticut, Delaware, District of Columbia, Georgia, Hawaii, Idaho, Indiana, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Mississippi, Montana, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, South Dakota, Tennessee, Utah, Vermont, Virginia, West Virginia, Wyoming in progress; others not started |
+| 50 US states and DC | yes | California, Colorado, Florida, Illinois, Texas, Washington done; Alabama, Alaska, Arizona, Arkansas, Connecticut, Delaware, District of Columbia, Georgia, Hawaii, Idaho, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, South Dakota, Tennessee, Utah, Vermont, Virginia, West Virginia, Wisconsin, Wyoming in progress |
 | Software duties, documents, guides | yes | done |
 | DPO, document checker | yes, with tests | |
 | Real cases: answers of authorities, fines, good examples | 479 cases | done |

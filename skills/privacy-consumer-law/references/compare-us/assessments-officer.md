@@ -55,6 +55,8 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Montana](../us/mt.md) | Since 1 October 2025, assess heightened risks to minors, mitigate them, and keep the record for 3 years after processing ends or until the service closes, whichever is longer. | Online services with known minors; no size threshold | 30-14-2819 |
 | [Montana](../us/mt.md) | Keep reasonable administrative, technical and physical data security. | Controllers within the thresholds | 30-14-2812(1)(b) |
 | [Montana](../us/mt.md) | Destroy customer records with personal information that no longer need to be kept. | Every business except Title 33 insurance industries | 30-14-1703 |
+| [Nebraska](../us/ne.md) | Document a data protection assessment for targeted advertising, sale, risky profiling, sensitive data and other heightened-risk processing. | controllers | 87-1116(1) |
+| [Nebraska](../us/ne.md) | Each covered online service must designate one or more officers responsible for Design Code compliance. | covered online services | 87-1309(2) |
 | [Nevada](../us/nv.md) | no national rule found | | |
 | [New Hampshire](../us/nh.md) | Document a data protection assessment for targeted ads, sale, risky profiling and sensitive data. | controllers over the 507-H:2 thresholds | 507-H:8 I |
 | [New Jersey](../us/nj.md) | No processing with heightened risk (targeted ads, risky profiling, sale, sensitive data) without a documented data protection assessment, given to the Division on request. No privacy officer duty found in the act. | Controllers | s 9(a)(9) |

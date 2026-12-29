@@ -115,6 +115,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Mississippi](../us/ms.md) | no national rule found | | |
 | [Missouri](../us/mo.md) | no national rule found | | |
 | [Montana](../us/mt.md) | no national rule found | | |
+| [Nebraska](../us/ne.md) | no national rule found | | |
 | [Nevada](../us/nv.md) | Covered gym and dance studio contracts must not contain any automatic renewal clause. | Gyms, health clubs, dance studios within the scope of NRS 598.942 | NRS 598.948 |
 | [New Hampshire](../us/nh.md) | **not read** | | |
 | [New Jersey](../us/nj.md) | If sold online, give an online way to start termination: a clear, prominent link or button in the account or device settings, or a termination email. | Sellers of health club service subscriptions online | s 1 |

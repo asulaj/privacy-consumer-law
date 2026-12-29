@@ -51,6 +51,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Mississippi](../us/ms.md) | no national rule found | | |
 | [Missouri](../us/mo.md) | no national rule found | | |
 | [Montana](../us/mt.md) | Biometric data used to identify someone is sensitive data needing consent; photos, audio and video are excluded unless used to identify. No standalone private biometric law found. | Controllers within the thresholds | 30-14-2802(4) |
+| [Nebraska](../us/ne.md) | no national rule found | | |
 | [Nevada](../us/nv.md) | no national rule found | | |
 | [New Hampshire](../us/nh.md) | Biometric data used to identify someone is sensitive data needing opt-in consent. No separate biometric statute covers private businesses; employee data is outside the act. | private businesses | RSA 507-H:6 I(d) |
 | [New Jersey](../us/nj.md) | Biometric data used to identify a person is sensitive data needing consent; photos and recordings count only when processed to identify. No standalone biometric law read. | Controllers under the act | s 1 and s 9(a)(4) |

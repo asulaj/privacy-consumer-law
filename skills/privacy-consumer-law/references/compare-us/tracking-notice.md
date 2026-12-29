@@ -87,6 +87,11 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Missouri](../us/mo.md) | A person unlawfully intercepted may sue: actual damages, at least $100 a day or $10,000, punitive damages and fees. | Private claimants | 542.418.2 |
 | [Montana](../us/mt.md) | Purposely intercepting an electronic communication is an offence, except where the persons were warned of the interception. | Anyone, including website and app operators | 45-8-213(3) |
 | [Montana](../us/mt.md) | Recording a conversation with a hidden device needs the knowledge of all parties; one warning lets either party record. | Anyone recording calls or conversations | 45-8-213(1)(c) and (2)(a)(iii) |
+| [Nebraska](../us/ne.md) | The privacy notice lists data categories, purposes, rights and appeal, shared categories, third parties and request methods. | controllers | 87-1113 |
+| [Nebraska](../us/ne.md) | A controller that sells data or runs targeted advertising must disclose it clearly and conspicuously and say how to opt out. | controllers | 87-1114 |
+| [Nebraska](../us/ne.md) | A knowingly false or misleading statement in a privacy policy is a deceptive trade practice, for any size of business. | every business | 87-302(a)(15) |
+| [Nebraska](../us/ne.md) | Interception needs the consent of only one party, unless done to commit a crime or tort. | call recording, session tools | 86-290(2)(c) |
+| [Nebraska](../us/ne.md) | A person unlawfully intercepted may sue for actual damages plus profits, or statutory damages of the greater of $100 a day or $10,000, with fees, within two years. | anyone who intercepts | 86-297 |
 | [Nevada](../us/nv.md) | Phone calls: the statute allows interception only with one party consent and an emergency, so in practice recording needs everyone on the call to agree (Lane v. Allstate). | Call recording, support lines, voice features | NRS 200.620 |
 | [Nevada](../us/nv.md) | The Nevada Supreme Court read the wire statute to bar one-party recording of phone calls unless a judge approves or later ratifies it. | Anyone recording calls | NRS 200.620 |
 | [Nevada](../us/nv.md) | Secretly listening to or recording a private in-person conversation needs the authorization of at least one participant. | Recording and listening features | NRS 200.650 |

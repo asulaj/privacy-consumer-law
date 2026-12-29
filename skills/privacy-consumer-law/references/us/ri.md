@@ -90,6 +90,7 @@ Authorities: [Rhode Island Office of the Attorney General](https://riag.ri.gov/)
   - Who: All ages
   - Law: R.I. age of majority, R.I.G.L. 15-12-1 · [private copy of the text](https://codes.findlaw.com/ri/title-15-domestic-relations/ri-gen-laws-sect-15-12-1/), read 2026-12-29
   - «all persons who have attained the age of eighteen (18) years shall be deemed to be persons of full legal age.»
+  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
   - Note: Private copy (FindLaw, current as of 1 Jan 2026) opened with a fetch tool; the checker cannot re-fetch it; official site unreachable.
 
 ## biometrics
@@ -118,16 +119,19 @@ Authorities: [Rhode Island Office of the Attorney General](https://riag.ri.gov/)
   - Who: Holders of personal information
   - Law: R.I. Identity Theft Protection Act, R.I.G.L. 11-49.3-4 · [private copy of the text](https://codes.findlaw.com/ri/title-11-criminal-offenses/ri-gen-laws-sect-11-49-3-4/), read 2026-12-29
   - «no later than forty-five (45) calendar days after confirmation of the breach»
+  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
   - Note: Private copy (FindLaw, current as of 1 Jan 2026) opened with a fetch tool; the checker cannot re-fetch it; official site unreachable.
 - Over 500 residents: also tell the Attorney General and major credit bureaus. `us/ri/r-i-identity-theft-protection-act/R.I.G.L.-11-49.3-4#2`
   - Who: Holders of personal information
   - Law: R.I. Identity Theft Protection Act, R.I.G.L. 11-49.3-4 · [private copy of the text](https://codes.findlaw.com/ri/title-11-criminal-offenses/ri-gen-laws-sect-11-49-3-4/), read 2026-12-29
   - «more than five hundred (500) Rhode Island residents are to be notified.»
+  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
   - Note: Private copy (FindLaw, current as of 1 Jan 2026) opened with a fetch tool; the checker cannot re-fetch it; official site unreachable.
 - Reckless violations up to $100 per record; knowing and willful up to $200. `us/ri/r-i-identity-theft-protection-act/R.I.G.L.-11-49.3-5`
   - Who: Holders of personal information
   - Law: R.I. Identity Theft Protection Act, R.I.G.L. 11-49.3-5 · [private copy of the text](https://codes.findlaw.com/ri/title-11-criminal-offenses/ri-gen-laws-sect-11-49-3-5/), read 2026-12-29
   - «a penalty of not more than two hundred dollars ($200) per record.»
+  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
   - Note: Private copy (FindLaw, current as of 1 Jan 2026) opened with a fetch tool; the checker cannot re-fetch it; official site unreachable.
 
 ## tracking-notice
@@ -136,6 +140,7 @@ Authorities: [Rhode Island Office of the Attorney General](https://riag.ri.gov/)
   - Who: Employers
   - Law: R.I. social media password law, R.I.G.L. 28-56-2 · [private copy of the text](https://codes.findlaw.com/ri/title-28-labor-and-labor-relations/ri-gen-laws-sect-28-56-2/), read 2026-12-29
   - «Require, coerce, or request an employee or applicant to disclose the password»
+  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
   - Note: Private copy (FindLaw, current as of 1 Jan 2026) opened with a fetch tool; the checker cannot re-fetch it; official site unreachable.
 - One party's consent is enough to record a telephone call or private conversation. `us/ri/r-i-interception-law/R.I.G.L.-11-35-21`
   - Who: Anyone recording
@@ -157,16 +162,19 @@ Authorities: [Rhode Island Office of the Attorney General](https://riag.ri.gov/)
   - Who: Health clubs, gyms
   - Law: R.I. health club law, R.I.G.L. 5-50-4 · [private copy of the text](https://codes.findlaw.com/ri/title-5-businesses-and-professions/ri-gen-laws-sect-5-50-4/), read 2026-12-29
   - «before midnight of the tenth (10th) business day after the date of the contract so entered into.»
+  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
   - Note: Private copy (FindLaw, current as of 1 Jan 2026) opened with a fetch tool; the checker cannot re-fetch it; official site unreachable.
 - Refund prepayments within 15 business days of the cancellation notice. `us/ri/r-i-health-club-law/R.I.G.L.-5-50-4#2`
   - Who: Health clubs
   - Law: R.I. health club law, R.I.G.L. 5-50-4 · [private copy of the text](https://codes.findlaw.com/ri/title-5-businesses-and-professions/ri-gen-laws-sect-5-50-4/), read 2026-12-29
   - «shall be refunded within fifteen (15) business days of receipt of the notice of cancellation.»
+  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
   - Note: Private copy (FindLaw, current as of 1 Jan 2026) opened with a fetch tool; the checker cannot re-fetch it; official site unreachable.
 - A contract that does not comply with the chapter is voidable by the buyer. `us/ri/r-i-health-club-law/R.I.G.L.-5-50-4#3`
   - Who: Health clubs
   - Law: R.I. health club law, R.I.G.L. 5-50-4 · [private copy of the text](https://codes.findlaw.com/ri/title-5-businesses-and-professions/ri-gen-laws-sect-5-50-4/), read 2026-12-29
   - «A health club contract that does not comply with the provisions of this chapter is voidable at the option of the buyer.»
+  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
   - Note: Private copy (FindLaw, current as of 1 Jan 2026) opened with a fetch tool; the checker cannot re-fetch it; official site unreachable.
 
 ## cooling-off
@@ -175,6 +183,7 @@ Authorities: [Rhode Island Office of the Attorney General](https://riag.ri.gov/)
   - Who: Door-to-door sellers
   - Law: R.I. door-to-door sales law, R.I.G.L. 6-28-4 · [private copy of the text](https://codes.findlaw.com/ri/title-6-commercial-law-general-regulatory-provisions/ri-gen-laws-sect-6-28-4/), read 2026-12-29
   - «You may cancel this transaction, without any penalty or obligation, within three (3) business days»
+  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
   - Note: Private copy (FindLaw, current as of 1 Jan 2026) opened with a fetch tool; the checker cannot re-fetch it; official site unreachable.
 
 ## pricing
@@ -187,6 +196,7 @@ Authorities: [Rhode Island Office of the Attorney General](https://riag.ri.gov/)
   - Who: Gift certificate sellers
   - Law: R.I. gift certificate law, R.I.G.L. 6-13-12 · [private copy of the text](https://codes.findlaw.com/ri/title-6-commercial-law-general-regulatory-provisions/ri-gen-laws-sect-6-13-12/), read 2026-12-29
   - «charge any surcharge or additional monthly or annual service or maintenance fees»
+  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
   - Note: Private copy (FindLaw, current as of 1 Jan 2026) opened with a fetch tool; the checker cannot re-fetch it; official site unreachable.
 
 ## marketing
@@ -195,6 +205,7 @@ Authorities: [Rhode Island Office of the Attorney General](https://riag.ri.gov/)
   - Who: Email senders
   - Law: R.I. unsolicited email law, R.I.G.L. 6-47-2 · [private copy of the text](https://codes.findlaw.com/ri/title-6-commercial-law-general-regulatory-provisions/ri-gen-laws-sect-6-47-2/), read 2026-12-29
   - «one hundred dollars ($100) for each such violation»
+  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
   - Note: Private copy (FindLaw, current as of 1 Jan 2026) opened with a fetch tool; the checker cannot re-fetch it; official site unreachable.
 
 ## consumer-act
@@ -203,6 +214,7 @@ Authorities: [Rhode Island Office of the Attorney General](https://riag.ri.gov/)
   - Who: All businesses
   - Law: R.I. Deceptive Trade Practices Act, R.I.G.L. 6-13.1-2 · [private copy of the text](https://codes.findlaw.com/ri/title-6-commercial-law-general-regulatory-provisions/ri-gen-laws-sect-6-13-1-2/), read 2026-12-29
   - «Unfair methods of competition and unfair or deceptive acts or practices in the conduct of any trade or commerce»
+  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
   - Note: Private copy (FindLaw, current as of 1 Jan 2026) opened with a fetch tool; the checker cannot re-fetch it; official site unreachable.
 
 ## ai
