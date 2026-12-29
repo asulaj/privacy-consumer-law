@@ -79,7 +79,7 @@ Compare all by question (EU and EEA countries):
 
 ## US states
 
-- [Alabama](us/al.md): 45 rules, 1 opinions, 1 not read. Checked 2026-12-29
+- [Alabama](us/al.md): 60 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Alaska](us/ak.md): 31 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Arizona](us/az.md): 49 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Arkansas](us/ar.md): 57 rules, 1 opinions, 0 not read. Checked 2026-12-29
@@ -96,8 +96,8 @@ Compare all by question (EU and EEA countries):
 - [Indiana](us/in.md): 22 rules, 0 opinions, 11 not read. Checked 2026-12-29
 - [Iowa](us/ia.md): 39 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Kansas](us/ks.md): 34 rules, 1 opinions, 0 not read. Checked 2026-12-29
-- [Kentucky](us/ky.md): 44 rules, 1 opinions, 0 not read. Checked 2026-12-29
-- [Louisiana](us/la.md): 56 rules, 1 opinions, 0 not read. Checked 2026-12-29
+- [Kentucky](us/ky.md): 53 rules, 1 opinions, 2 not read. Checked 2026-12-29
+- [Louisiana](us/la.md): 66 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Maine](us/me.md): 46 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Maryland](us/md.md): 58 rules, 2 opinions, 1 not read. Checked 2026-12-29
 - [Massachusetts](us/ma.md): 61 rules, 2 opinions, 0 not read. Checked 2026-12-29
@@ -119,7 +119,7 @@ Compare all by question (EU and EEA countries):
 - [Oregon](us/or.md): 63 rules, 1 opinions, 1 not read. Checked 2026-12-29
 - [Pennsylvania](us/pa.md): 39 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Rhode Island](us/ri.md): 36 rules, 1 opinions, 1 not read. Checked 2026-12-29
-- [South Carolina](us/sc.md): 52 rules, 2 opinions, 0 not read. Checked 2026-12-29
+- [South Carolina](us/sc.md): 59 rules, 2 opinions, 0 not read. Checked 2026-12-29
 - [South Dakota](us/sd.md): 39 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Tennessee](us/tn.md): 37 rules, 2 opinions, 8 not read. Checked 2026-12-29
 - [Texas](us/tx.md): 95 rules, 2 opinions, 0 not read. Checked 2026-12-29

@@ -6,7 +6,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 
 | Place | Rule | Who | Article |
 |---|---|---|---|
-| [Alabama](../us/al.md) | The opt-out section says that where a preference signal conflicts with a program or setting, the signal wins, though the business may ask the consumer to confirm. **[adopted, applies 2027-05-01]** | Controllers | Sec. 6(c)(1) |
+| [Alabama](../us/al.md) | The privacy act has no clear duty to honour browser signals such as Global Privacy Control. It only says that if an opt-out signal sent under the section conflicts with a setting or loyalty program, the signal wins, and the business may ask the consumer to confirm. **[adopted, applies 2027-05-01]** | Controllers | Sec. 6(c)(1) |
 | [Alaska](../us/ak.md) | no national rule found | | |
 | [Arizona](../us/az.md) | no national rule found | | |
 | [Arkansas](../us/ar.md) | no national rule found | | |

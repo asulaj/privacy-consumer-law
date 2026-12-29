@@ -7,7 +7,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | Place | Rule | Who | Article |
 |---|---|---|---|
 | [Alabama](../us/al.md) | A broad list of deceptive practices is unlawful, ending with any unconscionable, false, misleading or deceptive act. | Anyone in trade or commerce; some regulated sectors exempt | Ala. Code 8-19-5 |
-| [Alabama](../us/al.md) | A harmed consumer may recover actual damages or $100, whichever is greater, up to triple, with fees; a written demand comes first and no class actions. | Consumers | Ala. Code 8-19-10 |
+| [Alabama](../us/al.md) | A harmed consumer may recover actual damages or $100, whichever is greater, up to triple, with fees. A written demand 15 days before suing is needed, but not against businesses with no place of business or assets in Alabama. No private class actions. | Consumers | Ala. Code 8-19-10 |
 | [Alabama](../us/al.md) | Knowing violations carry civil penalties up to $2,000 each; breach of an injunction up to $25,000. | Violators | Ala. Code 8-19-11 |
 | [Alaska](../us/ak.md) | Unfair methods of competition and unfair or deceptive acts in trade or commerce are unlawful, with a long list of specific acts. | All businesses | 45.50.471(a) |
 | [Alaska](../us/ak.md) | Representing that an agreement gives rights or obligations it does not, or that are prohibited by law, is unlawful (relevant to terms of service). | All businesses | 45.50.471(b)(14) |
@@ -172,8 +172,8 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Pennsylvania](../us/pa.md) | Private action for actual damages or $100, whichever is greater; the court may treble, and award attorney fees. | Buyers and lessees for personal, family or household use with ascertainable loss | s.9.2(a) |
 | [Rhode Island](../us/ri.md) | Unfair methods of competition and unfair or deceptive practices in trade or commerce are unlawful. | All businesses | R.I.G.L. 6-13.1-2 |
 | [South Carolina](../us/sc.md) | Unfair or deceptive acts in trade are unlawful; courts follow FTC and federal interpretation. | Anyone in trade or commerce | 39-5-20 |
-| [South Carolina](../us/sc.md) | A person with a loss may sue individually, not as a class; wilful or knowing violations give treble damages, and fees are awarded on any violation. | Consumers and businesses | 39-5-140(a) |
-| [South Carolina](../us/sc.md) | The act does not apply to actions permitted under laws administered by state or federal regulators. | Regulated businesses | 39-5-40(a) |
+| [South Carolina](../us/sc.md) | A person with a loss may sue individually, not as a class; wilful violations (knew or should have known) give treble damages, and fees are awarded on any violation. | Consumers and businesses | 39-5-140(a) |
+| [South Carolina](../us/sc.md) | The act does not apply to actions permitted by state or federal regulators or other South Carolina law, or compliant with FTC-administered statutes; whoever claims the exemption must prove it. | Regulated businesses | 39-5-40(a) |
 | [South Dakota](../us/sd.md) | Knowingly using deception, fraud, false promises or misrepresentation, or omitting a material fact, in selling or advertising merchandise (goods, services, courses, intangibles) is deceptive, even if nobody was misled. | All businesses | 37-24-6(1) |
 | [South Dakota](../us/sd.md) | Violating 37-24-6 is also a crime: misdemeanor below $1,000 per act, felony above $1,000, higher felony above $100,000. | All businesses | 37-24-6 |
 | [South Dakota](../us/sd.md) | In an injunction action the attorney general may recover up to $2,000 per intentional violation; intentional includes should have known. | All businesses | 37-24-27 |

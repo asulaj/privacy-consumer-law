@@ -8,7 +8,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 |---|---|---|---|
 | [Alabama](../us/al.md) | The attorney general enforces the privacy act. **[adopted, applies 2027-05-01]** | Controllers | Sec. 11(a) |
 | [Alabama](../us/al.md) | Before suing, the attorney general gives notice and 45 days to correct, with no end date; penalties up to $15,000 per violation. **[adopted, applies 2027-05-01]** | Controllers | Sec. 11(b) |
-| [Alabama](../us/al.md) | Breach violations are unlawful trade practices enforced only by the attorney general, up to $5,000 per day of delay and $500,000 per breach; no private action under the act. | Covered entities | Ala. Code 8-38-9 |
+| [Alabama](../us/al.md) | Breach notice violations are unlawful trade practices enforced only by the attorney general: up to $5,000 per day of failing to comply; for knowing violations, penalties capped at $500,000 per breach. The act gives no private action. | Covered entities | Ala. Code 8-38-9 |
 | [Alaska](../us/ak.md) | The attorney general may sue to stop unlawful practices and get money restored. | Any business | 45.50.501 |
 | [Arizona](../us/az.md) | The attorney general may sue to stop deceptive or unfair practices, obtain restitution and disgorgement, and ban a violator from a trade. | Any person selling or advertising merchandise, including services | 44-1528(A) |
 | [Arkansas](../us/ar.md) | The Attorney General enforces the Deceptive Trade Practices Act in circuit court and may seek penalties up to $10,000 per violation, restitution, fees and loss of licences to do business. | all businesses | Ark. Code § 4-88-113 |
@@ -86,7 +86,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Pennsylvania](../us/pa.md) | The Attorney General or a district attorney may recover civil penalties up to $1,000 per wilful violation, $3,000 if the victim is 60 or older. | Wilful violators | s.8(b) |
 | [Rhode Island](../us/ri.md) | Only the Attorney General enforces; no private right of action. | Controllers and processors | R.I.G.L. 6-48.1-8(b)-(c) |
 | [Rhode Island](../us/ri.md) | A violation is a deceptive trade practice; intentional unlawful disclosures carry $100 to $500 each. | Controllers and processors | R.I.G.L. 6-48.1-8(a) |
-| [South Carolina](../us/sc.md) | Unfair or deceptive practices are enforced by the Attorney General, who may sue for up to $5,000 per willful violation and $15,000 for breaking an injunction; people may also sue individually. | Any person in trade or commerce | 39-5-110 |
+| [South Carolina](../us/sc.md) | The Attorney General enforces unfair or deceptive practices and may seek up to $5,000 per wilful violation (knew or should have known) and $15,000 for breaking an injunction; people may also sue individually. | Any person in trade or commerce | 39-5-110 |
 | [South Carolina](../us/sc.md) | The Department of Consumer Affairs administrator may order a telemarketer to stop and impose up to $5,000 per violation; the Attorney General may also investigate and sue. | Telephone solicitors | 37-21-90 |
 | [South Dakota](../us/sd.md) | The attorney general handles consumer complaints and may file injunction actions in any consumer protection case. | Any business | 37-23-6 |
 | [Tennessee](../us/tn.md) | Only the Attorney General and Reporter enforces the privacy act. | Controllers and processors | 47-18-3212(a) |

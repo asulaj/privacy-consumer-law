@@ -6,7 +6,8 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 
 | Place | Rule | Who | Article |
 |---|---|---|---|
-| [Alabama](../us/al.md) | No Alabama expiry or fee rule was found, but unredeemed gift certificates, unless exempt, are unclaimed property three years after the year of sale (60% if merchandise only). | Issuers of gift certificates | Ala. Code 35-12-72(a)(17) |
+| [Alabama](../us/al.md) | Unredeemed gift certificates are unclaimed property three years after June 30 of the sale year (60% of face value if merchandise only). Cards and store credits of businesses mainly selling goods at retail are exempt. No expiry or fee ban for gift cards was found. | Issuers of gift certificates | Ala. Code 35-12-72(a)(17), 35-12-73(b)(1) |
+| [Alabama](../us/al.md) | Money or credits owed to a customer from a retail transaction, left unclaimed, are presumed abandoned after one year and become unclaimed property. | Businesses holding customer credits or balances | Ala. Code 35-12-72(a)(5) |
 | [Alaska](../us/ak.md) | A gift certificate or gift card (including online accounts) unclaimed more than three years is presumed abandoned, in the price paid. | Businesses issuing gift certificates, stored value and gift cards | 34.45.240 |
 | [Arizona](../us/az.md) | Gift card balances may not expire and may not be charged fees; a card or code may expire only if the card says the money does not expire and can be replaced. | Issuers of paid gift cards; free promotional cards and some others are excluded | 44-7402(A)-(C) |
 | [Arizona](../us/az.md) | The only penalty is up to $500 per card violation. | Gift card issuers | 44-7402(E) |

@@ -36,8 +36,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Indiana](../us/in.md) | **not read** | | |
 | [Iowa](../us/ia.md) | Keep reasonable administrative, technical and physical data security. The chapter imposes no data protection assessment. | Controllers | 715D.4(1) |
 | [Kansas](../us/ks.md) | no national rule found | | |
-| [Kentucky](../us/ky.md) | Document an impact assessment for targeted advertising, sale, risky profiling, sensitive data and other heightened risks, for processing from 1 June 2026; the attorney general can demand it. | Controllers | 367.3621(1)-(3), (8) |
-| [Louisiana](../us/la.md) | Implement reasonable security procedures for personal information and destroy records no longer needed. | Any person doing business in Louisiana or owning or licensing computerized personal information | 51:3074(A)-(B) |
+| [Kentucky](../us/ky.md) | Document an impact assessment for targeted advertising, sale, risky profiling, sensitive data and other heightened risks, for processing from 1 June 2026; the attorney general can demand it. | Controllers within the privacy act | 367.3621(1)-(3), (8) |
 | [Louisiana](../us/la.md) | Document a data protection assessment for targeted advertising, sale, risky profiling, sensitive data and other heightened-risk processing, from 1 January 2027; not retroactive. **[adopted, applies 2027-01-01]** | Controllers within the privacy act | 51:1780.14(E) |
 | [Maine](../us/me.md) | no national rule found | | |
 | [Maryland](../us/md.md) | Regular data protection assessments, including for each algorithm, are required for targeted ads, sale, sensitive data and risky profiling (processing from October 1, 2025). No privacy officer is required. | Controllers | 14-4710(b), (h) |

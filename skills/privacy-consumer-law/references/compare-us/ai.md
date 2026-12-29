@@ -6,7 +6,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 
 | Place | Rule | Who | Article |
 |---|---|---|---|
-| [Alabama](../us/al.md) | Health insurers using AI for prior authorisation must base decisions on the individual's record, disclose AI use, and have a clinician make any denial, delay or change. | Health benefit plan providers | Sec. 1(b)-(c) |
+| [Alabama](../us/al.md) | Health insurers using AI for prior authorisation must base decisions on the individual's record, disclose AI use in their policies, certify compliance yearly, and have a clinician make any denial, delay or change. | Health benefit plan providers | Sec. 1(b)-(c) |
 | [Alaska](../us/ak.md) | no national rule found | | |
 | [Arizona](../us/az.md) | no national rule found | | |
 | [Arkansas](../us/ar.md) | The publicity rights act now covers AI-generated likenesses and simulated voices used commercially. | anyone using a person's likeness or voice commercially | § 4-75-1103 |

@@ -39,7 +39,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Kansas](../us/ks.md) | Minority ends at 18. A person 16 or older who is or has been married is treated as an adult for contracts, property and lawsuits. | all ages | K.S.A. 38-101 |
 | [Kansas](../us/ks.md) | A minor is bound by contracts unless they disaffirm within a reasonable time after majority and return money or property still under their control; contracts for necessaries bind them. | any contract with a person under 18 | K.S.A. 38-102 |
 | [Kansas](../us/ks.md) | A minor cannot disaffirm where their own misrepresentation of age, or their running a business as an adult, gave the other party good reason to believe them capable of contracting. | any contract with a person under 18 | K.S.A. 38-103 |
-| [Kentucky](../us/ky.md) | Majority is 18, but 21 to buy alcohol, bet on sports and, from 1 January 2027, play fantasy sports. **[in force, changes 2027-01-01]** | Everyone | KRS 2.015 |
+| [Kentucky](../us/ky.md) | Majority is 18, but 21 to buy alcohol, bet on sports, for care of children with disabilities and, from 1 January 2027, to play fantasy sports. **[in force, changes 2027-01-01]** | Everyone | KRS 2.015 |
 | [Louisiana](../us/la.md) | Majority is at 18. | Everyone | Art. 29 |
 | [Louisiana](../us/la.md) | An unemancipated minor may rescind a contract for incapacity, except one for necessaries for support or education or for a purpose related to the minor's business. | Anyone contracting with minors | Art. 1923 |
 | [Louisiana](../us/la.md) | A contract by a person lacking capacity is relatively null and only that person or the legal representative may rescind it. | Same | Art. 1919 |
@@ -79,6 +79,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [South Carolina](../us/sc.md) | References to minors in state law mean persons under 18, except alcohol laws. | Everyone | 15-1-320(a) |
 | [South Carolina](../us/sc.md) | A debt or contract made while a minor binds only if ratified in signed writing after majority, except contracts for necessaries. | Traders contracting with minors | 63-5-310 |
 | [South Carolina](../us/sc.md) | A minor aged 16 or older may consent alone to health services, except operations not essential to health or life. | Health providers; 16 and over | 63-5-340 |
+| [South Carolina](../us/sc.md) | From 2027, if a covered platform lets a child keep an account without consent sufficient for a binding contract, its terms, including arbitration and liability limits, are void. **[adopted, applies 2027-01-01]** | Same platforms | 39-5-970 |
 | [South Dakota](../us/sd.md) | Minority ends at 18. | Everyone | 26-1-1 |
 | [South Dakota](../us/sd.md) | A contract made under age 16 may be disaffirmed before majority or within one year after. One made at 16 or 17 may be disaffirmed the same way only by returning the consideration or paying its value with interest. | Contracts with minors, except necessaries and statutory contracts | 26-2-6 |
 | [South Dakota](../us/sd.md) | A minor may not make a contract on real property or on personal property not in their immediate possession or control. | Minors under 18 | 26-2-1 |
