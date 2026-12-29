@@ -41,8 +41,8 @@ A second reader then plays the opposing lawyer and tries to prove the rule wrong
 | Platforms, health, other EU acts | yes | done |
 | US federal law | yes | done |
 | Consent forms, codes and signatures | yes | done |
-| 30 European countries | yes | Austria, Belgium, Bulgaria, Czechia, Denmark, Finland, France, Germany, Hungary, Ireland, Italy, Luxembourg, Netherlands, Poland, Portugal, Romania, Slovakia, Spain, Sweden done; Croatia, Slovenia, Greece, Cyprus, Malta, Estonia, Latvia, Lithuania, Iceland, Liechtenstein, Norway in progress |
-| 50 US states and DC | yes | California, Colorado, Delaware, District of Columbia, Florida, Illinois, Maine, Maryland, Nevada, New Hampshire, Oregon, Rhode Island, Texas, Utah, Vermont, Virginia, Washington done; Alabama, Alaska, Arizona, Arkansas, Connecticut, Georgia, Hawaii, Idaho, Indiana, Iowa, Kansas, Kentucky, Louisiana, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Pennsylvania, South Carolina, South Dakota, Tennessee, West Virginia, Wisconsin, Wyoming in progress |
+| 30 European countries | yes | 27 done; Estonia, Latvia, Lithuania in progress |
+| 50 US states and DC | yes | 24 done: Arizona, California, Colorado, Delaware, District of Columbia, Florida, Idaho, Illinois, Maine, Maryland, Montana, Nevada, New Hampshire, New Mexico, New York, North Dakota, Oregon, Rhode Island, Texas, Utah, Vermont, Virginia, Washington, Wyoming; the other 27 in progress |
 | Software duties, documents, guides | yes | done |
 | DPO, document checker | yes, with tests | |
 | Real cases: answers of authorities, fines, good examples | 479 cases | done |
@@ -204,7 +204,13 @@ It sends only the law you ask for, to those sites. It reads and writes no files.
 
 ## Contribute
 
-Corrections are welcome, most of all from lawyers: open an issue with the rule, the article and the link. Rules in [AGENTS.md](AGENTS.md).
+Corrections are welcome, most of all from lawyers: [open an issue](https://github.com/asulaj/privacy-consumer-law/issues/new/choose) with the rule, the article and the link. How to change files: [CONTRIBUTING.md](CONTRIBUTING.md). Only the owner merges into `main`.
+
+## Sponsors
+
+- [Yeki](https://getyeki.com)
+
+Want to sponsor this work too? [Write in Discussions](https://github.com/asulaj/privacy-consumer-law/discussions).
 
 ## License
 

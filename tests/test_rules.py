@@ -47,6 +47,25 @@ class OnlyTheCountriesPicked(unittest.TestCase):
         for one in ("SUBS-1", "US-5"):
             self.assertNotIn("does not concern", rules(one, "--in", "it,us-ca"))
 
+    def test_a_company_in_norway_is_told_which_eu_law_does_not_bind_there(self):
+        """The Digital Services Act, the AI Act and the withdrawal button are law in the EU, not yet in the EEA."""
+        for place, country in (("no", "Norway"), ("is", "Iceland"), ("li", "Liechtenstein")):
+            for rule in ("acts/eu-ai-act/AIAct/4", "acts/eu-consumer/CRD/11a(1)", "acts/eu-consumer/UCPD/Annex-I-point-4a"):
+                self.assertIn(f"Not law in {country} yet", rules(rule, "--in", place), rule)
+            for rule in ("acts/eu-privacy/GDPR/7(2)", "acts/eu-consumer/CRD/10(1)", "acts/eu-consumer/UCPD/Annex-I-point-4"):
+                self.assertNotIn("Not law in", rules(rule, "--in", place), rule)
+        self.assertNotIn("EEA Agreement", rules("acts/eu-ai-act/AIAct/4", "--in", "it"))
+
+    def test_every_late_act_has_its_entry_in_the_three_countries(self):
+        """An act listed in rules.py without an entry would lose its warning in silence."""
+        source = RULES.read_text(encoding="utf-8")
+        numbers = set(re.findall(r'"(3\d{4}[A-Z]\d{4})"', source))
+        self.assertGreater(len(numbers), 10)
+        for place in ("no", "is", "li"):
+            page = (ROOT / f"skills/privacy-consumer-law/references/europe/{place}.md").read_text(encoding="utf-8")
+            already = {"32022L2555"} if place == "li" else set()  # NIS2 is national law in Liechtenstein, ahead of the EEA
+            self.assertEqual({one for one in numbers if f"eea-lex/{one}" not in page}, already, place)
+
 
 if __name__ == "__main__":
     unittest.main()

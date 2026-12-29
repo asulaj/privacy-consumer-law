@@ -17,14 +17,19 @@
    "role": "electronic communications; designated AI Act authority",
    "name": "Commissioner of Communications (OCECPR)",
    "url": "https://www.ocecpr.ee.cy"
+  },
+  {
+   "role": "Digital Services Coordinator",
+   "name": "Radio Television and Digital Services Authority",
+   "url": "https://rtdsa.org.cy"
   }
  ],
  "summary": [
-  "Age of digital consent is 14. A bill to bar under-15s from social media was only at public consultation (Nov-Dec 2026).",
-  "Law 125(I)/2018 makes many GDPR failures crimes, including not notifying a breach.",
-  "Consumer Protection Law 112(I)/2021: withdrawal function since 19 June 2026; administrative fines up to 5% of turnover.",
-  "Consumer representative actions are opt-out by default (Law 91(I)/2023).",
-  "Government sites and CyLaw refused automated access: data protection rules rest on law-firm sources, consumer law on a consolidated copy."
+  "Age of digital consent is 14. A bill to bar under-15s from social media was still only a proposal at the end of 2026.",
+  "Law 125(I)/2018 makes many GDPR failures crimes, and tells you to inform the Commissioner before moving sensitive data outside the EU on standard clauses.",
+  "Gyms: the data regulator says no cameras where people train, and no audio.",
+  "Consumer Protection Law 112(I)/2021: withdrawal button since 19 June 2026, green-claim bans since 27 September 2026, fines up to 5% of turnover.",
+  "CyLaw and government sites refused automated access: some rules rest on law-firm sources or hosted copies."
  ],
  "entries": [
   {
@@ -32,143 +37,221 @@
    "rule": "The Commissioner for Personal Data Protection is the GDPR supervisory authority.",
    "applies_to": "Anyone processing personal data",
    "law": "Law 125(I)/2018 (data protection)",
-   "article": "(supervisory authority)",
+   "article": "19(5)",
    "status": "in force",
-   "source": "secondary",
-   "url": "https://www.harriskyriakides.law/wp-content/uploads/2023/07/DP23-Chapter_9_Cyprus_compressed.pdf",
-   "quote": "The Commissioner for Personal Data Protection is appointed as the supervisory authority for the purposes of the GDPR",
+   "source": "official",
+   "url": "https://www.cut.ac.cy/digitalAssets/472/472580_100_____125_2018.pdf",
+   "quote": "Ο Επίτροπος ορίζεται ως εποπτική αρχή για τους σκοπούς του Κανονισμού",
    "read": "2026-12-29",
-   "note": "Official text not read: the government sites refuse automated access. Law-firm statement of the law."
+   "note": "Official Gazette No. 4670 as enacted (31 July 2018), copy hosted by Cyprus University of Technology. Amending Law 26(I)/2022 could not be opened."
+  },
+  {
+   "topic": "authorities",
+   "rule": "The Radio Television and Digital Services Authority is the Digital Services Coordinator under the EU Digital Services Act.",
+   "applies_to": "Online platforms, hosting and other intermediary services",
+   "law": "Digital Services Act implementation Law 122(I)/2025",
+   "article": "4(1)",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://rtdsa.org.cy/assets/uploads/pdfs/Law%20122(%CE%99)-2025%20Dsa.pdf",
+   "quote": "The Authority is designated as Digital Services Coordinator pursuant to paragraph (2) of article 49 of Regulation (EU) 2022/2065",
+   "read": "2026-12-29",
+   "note": "The regulator's own unofficial English translation; the Greek text is authentic."
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "Digital Services Act fines reach 6% of worldwide annual turnover; 1% for wrong or missing information or refusing an inspection.",
+   "applies_to": "Intermediary services, hosting, platforms and marketplaces",
+   "law": "Digital Services Act implementation Law 122(I)/2025",
+   "article": "19(3)",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://rtdsa.org.cy/assets/uploads/pdfs/Law%20122(%CE%99)-2025%20Dsa.pdf",
+   "quote": "The amount of the administrative fine may not exceed six percent (6%) of the annual worldwide turnover of the provider of intermediary services concerned in the preceding financial year",
+   "read": "2026-12-29",
+   "note": "Unofficial English translation published by the regulator."
   },
   {
    "topic": "consent-age",
-   "rule": "A child can consent alone to information society services from 14; below 14 a holder of parental responsibility must give or authorise consent.",
+   "rule": "A child can consent alone to online services offered directly to children from age 14; below 14 a holder of parental responsibility must give or approve the consent.",
    "applies_to": "Online services relying on consent",
    "law": "Law 125(I)/2018 (data protection)",
    "article": "8(1)-(2)",
    "status": "in force",
-   "source": "secondary",
-   "url": "https://www.kleanthousplatis.com/news-publications/data-breach-cyprus-criminal-offence",
-   "quote": "The age of consent is fourteen. Where information society services are offered directly to a child on the basis of the child’s consent, section 8(1) makes the processing lawful if the child is at least fourteen.",
+   "source": "official",
+   "url": "https://www.cut.ac.cy/digitalAssets/472/472580_100_____125_2018.pdf",
+   "quote": "Όταν η προσφορά υπηρεσιών της κοινωνίας των πληροφοριών απευθείας σε παιδί βασίζεται στη συγκατάθεση του παιδιού η επεξεργασία δεδομένων προσωπικού χαρακτήρα είναι σύννομη, εάν το παιδί είναι τουλάχιστον δεκατεσσάρων (14) ετών",
    "read": "2026-12-29",
-   "note": "Official text not read: the government sites refuse automated access. Law-firm statement of the law."
+   "note": "Official Gazette No. 4670 as enacted (31 July 2018), copy hosted by Cyprus University of Technology. Amending Law 26(I)/2022 could not be opened."
   },
   {
    "topic": "dpo",
-   "rule": "Beyond GDPR Art. 37(1), the Commissioner may publish further cases requiring a DPO; White & Case found no list published.",
+   "rule": "A DPO is required in the GDPR Art. 37(1) cases; the Commissioner may also publish a list of further cases that need one.",
    "applies_to": "Anyone processing personal data",
    "law": "Law 125(I)/2018 (data protection)",
    "article": "14",
    "status": "in force",
-   "source": "secondary",
-   "url": "https://www.whitecase.com/insight-our-thinking/gdpr-guide-national-implementation-cyprus",
-   "quote": "The DPA may establish and make public a list of additional processing operations and cases requiring the designation of a DPO. At present, no such list appears to have been published.",
+   "source": "official",
+   "url": "https://www.cut.ac.cy/digitalAssets/472/472580_100_____125_2018.pdf",
+   "quote": "14.-(1) Ο υπεύθυνος προστασίας δεδομένων ορίζεται, τηρουμένων των διατάξεων του άρθρου 37 του Κανονισμού. (2) Ο Επίτροπος δύναται να καταρτίζει και να δημοσιοποιεί κατάλογο πράξεων επεξεργασίας και περιπτώσεων στις οποίες επιβάλλεται ο ορισ",
    "read": "2026-12-29",
-   "note": "Official text not read: the government sites refuse automated access. Law-firm statement of the law."
+   "note": "Official Gazette No. 4670 as enacted (31 July 2018), copy hosted by Cyprus University of Technology. Amending Law 26(I)/2022 could not be opened. Whether such a list has been published was not verified."
   },
   {
    "topic": "special-data",
-   "rule": "Genetic and biometric data may not be processed to obtain health or life insurance, even with consent.",
-   "applies_to": "Insurers, health apps",
+   "rule": "Genetic and biometric data may not be processed for health and life insurance purposes; consent does not help.",
+   "applies_to": "Insurers, health and fitness apps feeding insurers",
    "law": "Law 125(I)/2018 (data protection)",
    "article": "9(1)",
    "status": "in force",
-   "source": "secondary",
-   "url": "https://www.whitecase.com/insight-our-thinking/gdpr-guide-national-implementation-cyprus",
-   "quote": "Genetic and biometric data cannot be processed for the purposes of obtaining medical and life insurance, even if the data subject has consented.",
+   "source": "official",
+   "url": "https://www.cut.ac.cy/digitalAssets/472/472580_100_____125_2018.pdf",
+   "quote": "Η επεξεργασία γενετικών και βιομετρικών δεδομένων για σκοπούς ασφάλισης υγείας και ζωής απαγορεύεται",
    "read": "2026-12-29",
-   "note": "Official text not read: the government sites refuse automated access. Law-firm statement of the law."
+   "note": "Official Gazette No. 4670 as enacted (31 July 2018), copy hosted by Cyprus University of Technology. Amending Law 26(I)/2022 could not be opened."
   },
   {
-   "topic": "employees",
-   "rule": "No specific national provisions on employee data.",
-   "applies_to": "Employers",
+   "topic": "special-data",
+   "rule": "Where genetic or biometric data are processed on consent, any further processing needs a separate consent.",
+   "applies_to": "Health and fitness apps, biometric access",
    "law": "Law 125(I)/2018 (data protection)",
-   "article": "(none)",
+   "article": "9(2)",
    "status": "in force",
-   "source": "secondary",
-   "url": "https://www.whitecase.com/insight-our-thinking/gdpr-guide-national-implementation-cyprus",
-   "quote": "There are no specific provisions governing the processing of employee data.",
+   "source": "official",
+   "url": "https://www.cut.ac.cy/digitalAssets/472/472580_100_____125_2018.pdf",
+   "quote": "όταν η επεξεργασία γενετικών και βιομετρικών δεδομένων βασίζεται στη συγκατάθεση του υποκειμένου των δεδομένων, για την περαιτέρω επεξεργασία των δεδομένων αυτών απαιτείται χωριστή συγκατάθεση",
    "read": "2026-12-29",
-   "note": "Official text not read: the government sites refuse automated access. Law-firm statement of the law."
+   "note": "Official Gazette No. 4670 as enacted (31 July 2018), copy hosted by Cyprus University of Technology. Amending Law 26(I)/2022 could not be opened."
+  },
+  {
+   "topic": "special-data",
+   "rule": "Before sending health, biometric or other special-category data outside the EU on standard clauses or other Art. 46 safeguards, or binding corporate rules, the controller or processor must first inform the Commissioner.",
+   "applies_to": "Anyone using non-EU providers for special-category data",
+   "law": "Law 125(I)/2018 (data protection)",
+   "article": "17(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.cut.ac.cy/digitalAssets/472/472580_100_____125_2018.pdf",
+   "quote": "17.-(1) Όταν ο υπεύθυνος επεξεργασίας ή ο εκτελών την επεξεργασία προτίθεται να διαβιβάσει ειδικές κατηγορίες δεδομέν ων προσωπικού χαρακτήρα σε τρίτη χώρα ή σε διεθνή οργανισμό, στη βάση των προβλεπόμενων στο άρθρο 46 του Κανονισμού κατάλληλων εγγυήσεων ή στη βάση των προβλεπόμενων στο άρθρο 47 του Κανονισμού δεσμευτικών εταιρικών κανόνων , ο υπεύθυνος επεξεργασίας ή ο εκ τελών την επεξεργασία ενημερώνει τον Επίτροπο για την πρόθεσή του αυτή, πριν τη διαβίβαση των δεδομένων αυτών",
+   "read": "2026-12-29",
+   "note": "Official Gazette No. 4670 as enacted (31 July 2018), copy hosted by Cyprus University of Technology. Amending Law 26(I)/2022 could not be opened."
   },
   {
    "topic": "dpia-list",
-   "rule": "DPIA plus consultation required by statute when, among others, rights in Arts. 12, 18-20 are restricted or sensitive data go abroad under Art. 49.",
-   "applies_to": "Anyone processing personal data",
+   "rule": "To send special-category data abroad under a GDPR Art. 49 derogation, a data protection impact assessment and prior consultation with the Commissioner are required.",
+   "applies_to": "Anyone transferring special-category data",
    "law": "Law 125(I)/2018 (data protection)",
-   "article": "(statutory DPIA and consultation cases)",
+   "article": "18(1)",
    "status": "in force",
-   "source": "secondary",
-   "url": "https://www.whitecase.com/insight-our-thinking/gdpr-guide-national-implementation-cyprus",
-   "quote": "where a controller or processor implements measures to restrict, wholly or partly, the rights referred to in Arts. 12, 18, 19 & 20 GDPR;",
+   "source": "official",
+   "url": "https://www.cut.ac.cy/digitalAssets/472/472580_100_____125_2018.pdf",
+   "quote": "18.-(1) Η διαβίβαση ειδικών κατηγοριών δεδομένων προσωπικού χαρακτήρα σε τρίτη χώρα ή σε διεθνή οργανισμό, η οποία πραγματοποιείται από υπεύθυνο επεξεργασίας ή εκτελούντα την επεξεργασία στη βάση των προβλεπόμενων στο άρθρο 49 του Κανονισμού παρεκκλίσεων για ειδικές καταστάσεις απαιτεί τη διενέργεια εκτίμησης αντικτύπου και προηγούμενη διαβούλευση",
    "read": "2026-12-29",
-   "note": "Official text not read: the government sites refuse automated access. Law-firm statement of the law."
+   "note": "Official Gazette No. 4670 as enacted (31 July 2018), copy hosted by Cyprus University of Technology. Amending Law 26(I)/2022 could not be opened."
+  },
+  {
+   "topic": "dpia-list",
+   "rule": "A business that restricts access, deletion, restriction or portability-related rights under this Law must first do an impact assessment and consult the Commissioner.",
+   "applies_to": "Controllers restricting data subject rights",
+   "law": "Law 125(I)/2018 (data protection)",
+   "article": "11(1)-(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.cut.ac.cy/digitalAssets/472/472580_100_____125_2018.pdf",
+   "quote": "Για την εφαρμογή των αναφερόμενων στο εδάφιο (1) μέτρων απαιτείται διενέργεια εκτίμησης αντικτύπου και προηγούμενη διαβούλευση με τον Επίτροπο",
+   "read": "2026-12-29",
+   "note": "Official Gazette No. 4670 as enacted (31 July 2018), copy hosted by Cyprus University of Technology. Amending Law 26(I)/2022 could not be opened."
+  },
+  {
+   "topic": "complaints",
+   "rule": "The Commissioner must tell a data complainant in writing, within 30 days, how the complaint is progressing or how it ended.",
+   "applies_to": "Data subjects",
+   "law": "Law 125(I)/2018 (data protection)",
+   "article": "24(b)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.cut.ac.cy/digitalAssets/472/472580_100_____125_2018.pdf",
+   "quote": "καταγγελιών και αιτήσεων· (β) εξετάζει καταγγελία και, όπου είναι δυνατό, ανάλογα με τη φύση και το είδος της καταγγελίας, ενημερώνει γραπτώς τον καταγγέλλοντα για την πρόοδο και την έκβασή της εντός τριάντα (30) ημερών από την υποβολή της καταγγελίας: Νοείται ότι, σε περίπτωση που η καταγγελία κρίνεται αβάσιμη ή δεν ε",
+   "read": "2026-12-29",
+   "note": "Official Gazette No. 4670 as enacted (31 July 2018), copy hosted by Cyprus University of Technology. Amending Law 26(I)/2022 could not be opened."
   },
   {
    "topic": "privacy-sanctions",
-   "rule": "Administrative fines on public authorities doing non-profit activities are capped at EUR 200,000.",
+   "rule": "Administrative fines on public authorities for non-profit activities are capped at EUR 200,000.",
    "applies_to": "Public authorities",
    "law": "Law 125(I)/2018 (data protection)",
-   "article": "(public authorities)",
+   "article": "32(3)",
    "status": "in force",
-   "source": "secondary",
-   "url": "https://www.whitecase.com/insight-our-thinking/gdpr-guide-national-implementation-cyprus",
-   "quote": "An administrative fine imposed on a public authority carrying out not-for-profit activities must not exceed €200,000.",
+   "source": "official",
+   "url": "https://www.cut.ac.cy/digitalAssets/472/472580_100_____125_2018.pdf",
+   "quote": "Διοικητικό πρόστιμο που επιβάλλεται σε δημόσια αρχή ή δημόσιο φορέα και αφορά σε δραστηριότητες μη κερδοσκοπικής φύσεως, δεν δύναται να υπερβαίνει τις διακόσιες χιλιάδες ευρώ (€200.000).",
    "read": "2026-12-29",
-   "note": "Official text not read: the government sites refuse automated access. Law-firm statement of the law."
+   "note": "Official Gazette No. 4670 as enacted (31 July 2018), copy hosted by Cyprus University of Technology. Amending Law 26(I)/2022 could not be opened."
   },
   {
    "topic": "privacy-sanctions",
-   "rule": "Many GDPR failures (e.g. breach notification, records, DPIA) are crimes: up to 3 years and EUR 30,000.",
-   "applies_to": "Anyone processing personal data",
+   "rule": "Listed GDPR failures (records, breach notice, informing people, impact assessment, unlawful transfer and more) are crimes: up to 3 years, EUR 30,000 or both.",
+   "applies_to": "Controllers and processors, and persons obstructing the Commissioner",
    "law": "Law 125(I)/2018 (data protection)",
    "article": "33(1)-(2)",
    "status": "in force",
-   "source": "secondary",
-   "url": "https://www.kleanthousplatis.com/news-publications/data-breach-cyprus-criminal-offence",
-   "quote": "On conviction the penalty is imprisonment not exceeding three years , a fine not exceeding €30,000 , or both.",
+   "source": "official",
+   "url": "https://www.cut.ac.cy/digitalAssets/472/472580_100_____125_2018.pdf",
+   "quote": "δεν υπερβαίνει τα τρία (3) έτη ή σε χρηματική ποινή που δεν υπερβαίνει τις τριάντα χιλιάδες ευρώ (€30.000) ή και στις δύο αυτές ποινές.",
    "read": "2026-12-29",
-   "note": "Official text not read: the government sites refuse automated access. Law-firm statement of the law."
+   "note": "Official Gazette No. 4670 as enacted (31 July 2018), copy hosted by Cyprus University of Technology. Amending Law 26(I)/2022 could not be opened."
   },
   {
    "topic": "privacy-sanctions",
-   "rule": "Any other failure to comply when processing personal data is also an offence: up to 1 year and EUR 10,000.",
+   "rule": "Any other breach of the GDPR or this Law is also a crime: up to 1 year, EUR 10,000 or both.",
    "applies_to": "Anyone processing personal data",
    "law": "Law 125(I)/2018 (data protection)",
    "article": "33(1)(m), (3)",
    "status": "in force",
-   "source": "secondary",
-   "url": "https://www.kleanthousplatis.com/news-publications/data-breach-cyprus-criminal-offence",
-   "quote": "Any other failure to comply with the Regulation and the Law when processing personal data is an offence as well, with up to one year in prison, a fine of up to €10,000, or both (section 33(1)(m) and (3)).",
+   "source": "official",
+   "url": "https://www.cut.ac.cy/digitalAssets/472/472580_100_____125_2018.pdf",
+   "quote": "αναφέρονται στις παραγράφους (ιγ) και (ιδ) του εδαφίου (1), υπόκειται σε ποινή φυλάκισης που δεν υπερβαίνει το ένα (1) έτος ή σε χρηματική ποινή που δεν υπερβαίνει τις δέκα χιλιάδες ευρώ (€10.000) ή και στις δύο αυτές ποινές.",
    "read": "2026-12-29",
-   "note": "Official text not read: the government sites refuse automated access. Law-firm statement of the law."
+   "note": "Official Gazette No. 4670 as enacted (31 July 2018), copy hosted by Cyprus University of Technology. Amending Law 26(I)/2022 could not be opened. Point (m) is the thirteenth, printed ιγ in Greek."
   },
   {
    "topic": "privacy-sanctions",
-   "rule": "For failing to notify a breach, the highest executive of the business (or head of a public authority) is the one who answers.",
-   "applies_to": "Company directors",
+   "rule": "Offences under some points that harm state interests, government operation or national security carry up to 5 years, EUR 50,000 or both.",
+   "applies_to": "Anyone processing personal data",
+   "law": "Law 125(I)/2018 (data protection)",
+   "article": "33(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.cut.ac.cy/digitalAssets/472/472580_100_____125_2018.pdf",
+   "quote": "αναφέρονται στις παραγράφους (ζ) έως (ι) του εδάφιου (1), το οποίο προσβάλλει τα συμφέροντα της Δημοκρατίας ή προκαλεί κίνδυνο για την απρόσκοπτη λειτουργία της Κυβέρνησης ή απειλεί την εθνική ασφάλεια, υπόκειται σε ποινή φυλάκισης που δεν υπερβαίνει τα πέντε (5) έτη",
+   "read": "2026-12-29",
+   "note": "Official Gazette No. 4670 as enacted (31 July 2018), copy hosted by Cyprus University of Technology. Amending Law 26(I)/2022 could not be opened."
+  },
+  {
+   "topic": "privacy-sanctions",
+   "rule": "For any of these offences by a business or group, the person named as its highest executive body answers; for a public authority, its head.",
+   "applies_to": "Company directors and heads of public bodies",
    "law": "Law 125(I)/2018 (data protection)",
    "article": "33(5)",
    "status": "in force",
-   "source": "secondary",
-   "url": "https://www.kleanthousplatis.com/news-publications/data-breach-cyprus-criminal-offence",
-   "quote": "For the criminal offence of not reporting a breach, the one who answers is the person or the body that is the highest executive of the business, and in a public authority its head (section 33(5)).",
+   "source": "official",
+   "url": "https://www.cut.ac.cy/digitalAssets/472/472580_100_____125_2018.pdf",
+   "quote": "Για σκοπούς εφαρμογής των διατάξεων του παρόντος άρθρου- (α) Εάν ο υπεύθυνος επεξεργασίας ή ο εκτελών την επεξεργασία είναι επιχείρηση ή όμιλος επιχειρήσεων, νομική ευθύνη φέρει το πρόσωπο που ορίζεται ως το ανώτατο εκτελεστικό όργανο ή σώμα της επιχείρησης ή ομίλου επιχειρήσεων,",
    "read": "2026-12-29",
-   "note": "Official text not read: the government sites refuse automated access. Law-firm statement of the law."
+   "note": "Official Gazette No. 4670 as enacted (31 July 2018), copy hosted by Cyprus University of Technology. Amending Law 26(I)/2022 could not be opened."
   },
   {
    "topic": "cookies",
-   "rule": "Storing or reading information on a device needs consent after clear information, save transmission or strictly necessary access.",
+   "rule": "Storing or reading information on a device needs consent after clear information, except for transmission alone or what is strictly necessary for a service the user asked for.",
    "applies_to": "Websites and apps",
    "law": "Law 112(I)/2004 (electronic communications)",
    "article": "99(5)",
    "status": "in force",
-   "source": "secondary",
-   "url": "https://www.inplp.com/publications/would-you-like-some-cookies",
-   "quote": "The storage of information or the acquisition of access to already stored information in the terminal equipment of a subscriber or user shall only be allowed if the subscriber or user concerned has given his consent, based on clear and comprehensive information,",
+   "source": "regulator",
+   "url": "https://ocecpr.ee.cy/images/files_uploads/agora/nomothesia/nomos/enopoiimenos_112i.2004.pdf",
+   "quote": "Η αποθήκευση πληροφοριών ή η απόκτηση πρόσβασης σε ήδη αποθηκευµένες πληροφορίες στον τερµατικό εξοπλισµό συνδροµητή ή χρήστη επιτρέπεται µόνον εάν ο συγκεκριµένος συνδροµητής ή χρήστης έχει δώσει τη συγκατάθεσή του",
    "read": "2026-12-29",
-   "note": "Official text not read: the government sites refuse automated access. Law-firm statement of the law. The firm quotes s.99(5)."
+   "note": "Consolidated text published by the communications regulator, amendments up to 2022; later amendments not checked."
   },
   {
    "topic": "cookies",
@@ -181,33 +264,85 @@
    "url": "https://www.inplp.com/publications/would-you-like-some-cookies",
    "quote": "The Commissioner explicitly clarifies that a mere notification from the website addressed to the user that it uses cookies and that by continuing to browse through the site the users accept the cookies, does not qualify as consent.",
    "read": "2026-12-29",
-   "note": "Official text not read: the government sites refuse automated access. Law-firm statement of the law."
+   "note": "The Commissioner's own page refuses automated access; a law-firm report of the statement."
   },
   {
    "topic": "marketing",
-   "rule": "Automatic calling, fax and e-mail marketing is allowed only with the subscriber's or user's prior consent.",
+   "rule": "Marketing by automated calls, fax or e-mail is allowed only with the subscriber's or user's prior consent. For calls and automated systems this protects natural persons.",
    "applies_to": "Anyone sending marketing",
    "law": "Law 112(I)/2004 (electronic communications)",
    "article": "106",
    "status": "in force",
-   "source": "secondary",
-   "url": "https://www.harriskyriakides.law/wp-content/uploads/2023/07/DP23-Chapter_9_Cyprus_compressed.pdf",
-   "quote": "facsimile devices (faxes) or e-mail for direct marketing purposes is permitted only in the case of subscribers or users who have given prior their consent.",
+   "source": "regulator",
+   "url": "https://ocecpr.ee.cy/images/files_uploads/agora/nomothesia/nomos/enopoiimenos_112i.2004.pdf",
+   "quote": "για σκοπούς απευθείας εµπορικής προώθησης επιτρέπεται µόνο στην περίπτωση συνδροµητών ή χρηστών, οι οποίοι έχουν δώσει εκ των προτέρων τη συγκατάθεσή τους.",
    "read": "2026-12-29",
-   "note": "Official text not read: the government sites refuse automated access. Law-firm statement of the law."
+   "note": "Consolidated text published by the communications regulator, amendments up to 2022; later amendments not checked. s.106(5): companies are protected under a separate decree."
   },
   {
    "topic": "marketing",
-   "rule": "Under Law 112(I)/2004 the Commissioner may impose administrative fines up to EUR 200,000.",
+   "rule": "Soft opt-in: a seller may e-mail its own similar products to customers whose address it got in a sale, if they could object free and easily then and in every message.",
+   "applies_to": "Sellers e-mailing their customers",
+   "law": "Law 112(I)/2004 (electronic communications)",
+   "article": "106(2)",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://ocecpr.ee.cy/images/files_uploads/agora/nomothesia/nomos/enopoiimenos_112i.2004.pdf",
+   "quote": "µπορεί να χρησιµοποιεί τα εν λόγω στοιχεία για την απευθείας εµπορική προώθηση των δικών του παρόµοιων προϊόντων ή υπηρεσιών, υπό την προϋπόθεση ότι οι πελάτες του έχουν σαφώς και ευδιάκριτα την ευκαιρία να αντιτάσσονται, δωρεάν και εύκολα",
+   "read": "2026-12-29",
+   "note": "Consolidated text published by the communications regulator, amendments up to 2022; later amendments not checked."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Never send marketing e-mail that hides the sender, lacks a working address to ask it to stop, or invites people to sites breaking the e-commerce identification rules.",
    "applies_to": "Anyone sending marketing",
    "law": "Law 112(I)/2004 (electronic communications)",
-   "article": "(penalties)",
+   "article": "106(4)",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://ocecpr.ee.cy/images/files_uploads/agora/nomothesia/nomos/enopoiimenos_112i.2004.pdf",
+   "quote": "απαγορεύεται η πρακτική της αποστολής µηνυµάτων ηλεκτρονικού ταχυδροµείου µε σκοπό την απευθείας εµπορική προώθηση, τα οποία συγκαλύπτουν ή αποκρύπτουν την ταυτότητα του αποστολέα … ή δίχως έγκυρη διεύθυνση στην οποία ο αποδέκτης να µπορεί να ζητεί τον τερµατισµό της επικοινωνίας αυτής",
+   "read": "2026-12-29",
+   "note": "Consolidated text published by the communications regulator, amendments up to 2022; later amendments not checked."
+  },
+  {
+   "topic": "marketing",
+   "rule": "The Data Protection Commissioner deals with breaches of the cookie and marketing rules (ss.99, 100, 101, 105, 106).",
+   "applies_to": "Websites, apps and marketers",
+   "law": "Law 112(I)/2004 (electronic communications)",
+   "article": "107(2)",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://ocecpr.ee.cy/images/files_uploads/agora/nomothesia/nomos/enopoiimenos_112i.2004.pdf",
+   "quote": "ο Επίτροπος Προστασίας ∆εδοµένων Προσωπικού Χαρακτήρα έχει αρµοδιότητα να επιλαµβάνεται πιθανών παραβάσεων των άρθρων 99, 100, 101, 105 και 106",
+   "read": "2026-12-29",
+   "note": "Consolidated text published by the communications regulator, amendments up to 2022; later amendments not checked."
+  },
+  {
+   "topic": "marketing",
+   "rule": "That Commissioner may warn, order an end, ban processing and fine up to EUR 200,000.",
+   "applies_to": "Websites, apps and marketers",
+   "law": "Law 112(I)/2004 (electronic communications)",
+   "article": "107B(1)",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://ocecpr.ee.cy/images/files_uploads/agora/nomothesia/nomos/enopoiimenos_112i.2004.pdf",
+   "quote": "διοικητικό πρόστιµο µέχρι διακόσιες χιλιάδες ευρώ (€200,000)",
+   "read": "2026-12-29",
+   "note": "Consolidated text published by the communications regulator, amendments up to 2022; later amendments not checked."
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "Gym cameras: allowed at entrance, exit, own parking, perimeter and on the till; not where people train, changing rooms, toilets, kitchen or offices; no audio; footage viewed only on the premises by the manager or an authorised person.",
+   "applies_to": "Gyms and fitness centres with CCTV",
+   "law": "Commissioner's guidance on CCTV in gyms",
+   "article": "announcement reported 15 July 2024",
    "status": "in force",
    "source": "secondary",
-   "url": "https://www.harriskyriakides.law/wp-content/uploads/2023/07/DP23-Chapter_9_Cyprus_compressed.pdf",
-   "quote": "Law No. 112(I)/2004 provides that the Commissioner may impose administrative fine up to 200,000 EUR.",
+   "url": "https://inbusinessnews.reporter.com.cy/article/409241/nea-metra-kai-katefthyntiries-gammes-ga-tis-kameres-sta-gmnastiria",
+   "quote": "η λειτουργία ΚΚΒΠ επιτρέπεται σε συγκεκριμένους χώρους όπως στην είσοδο και την έξοδο του γυμναστηρίου, στον χώρο στάθμευσης, εφόσον αυτός είναι υπό την ευθύνη του γυμναστηρίου, περιμετρικά του γυμναστηρίου, καταγράφοντας εντός των ορίων της ιδιωτικής περιουσίας και την υποδοχή, με εστίαση αποκλειστικά στο ταμείο",
    "read": "2026-12-29",
-   "note": "Official text not read: the government sites refuse automated access. Law-firm statement of the law."
+   "note": "Press report; the Commissioner's own page refused automated access, so the law itself was not read. Practical reading of GDPR, not a statute."
   },
   {
    "topic": "consumer-definition",
@@ -223,8 +358,21 @@
    "note": "Consolidated text by the Pancyprian Bar Association (CyLaw), read from the FAOLEX copy; includes amendments up to 75(I)/2026."
   },
   {
+   "topic": "consumer-definition",
+   "rule": "The distance and doorstep rules also cover digital content or services paid with personal data, unless the data are used only to supply them or meet a legal duty.",
+   "applies_to": "Apps and online services free of charge",
+   "law": "Consumer Protection Law 112(I)/2021",
+   "article": "14(1)(a1)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "http://faolex.fao.org/docs/pdf/cyp211529.pdf",
+   "quote": "και ο καταναλωτής παρέχει ή αναλαμβάνει να παράσχει δεδομένα προσωπικού χαρακτήρα στον εμπορευόμενο, εξαιρουμένης της περίπτωσης κατά την οποία τα δεδομένα προσωπικού χαρακτήρα που παρέχει ο καταναλωτής υποβάλλονται σε επεξεργασία από τον εμπορευόμενο με αποκλειστικό σκοπό την παροχή ψηφιακού περιεχομένου",
+   "read": "2026-12-29",
+   "note": "Consolidated text by the Pancyprian Bar Association (CyLaw), FAOLEX copy, amendments up to 75(I)/2026; Law 122(I)/2026 (27 September 2026) is not merged in."
+  },
+  {
    "topic": "precontract",
-   "rule": "Distance and off-premises contracts need clear pre-contract information (characteristics, identity, address, phone, email, price and more).",
+   "rule": "Before a distance or doorstep contract the trader must give clear information: identity, contacts, total price (per billing period for subscriptions), duration and ending conditions, withdrawal right and more.",
    "applies_to": "Traders selling at a distance or off-premises",
    "law": "Consumer Protection Law 112(I)/2021",
    "article": "17(1)",
@@ -233,20 +381,20 @@
    "url": "http://faolex.fao.org/docs/pdf/cyp211529.pdf",
    "quote": "17.-(1) Ο εμπορευόμενος παρέχει στον καταναλωτή πριν από τη σύναψη σύμβασης (ή άλλης αντίστοιχης προσφοράς) εξ αποστάσεως ή εκτός εμπορικού καταστήματος τις πιο κάτω πληροφορίες",
    "read": "2026-12-29",
-   "note": "Consolidated text by the Pancyprian Bar Association (CyLaw), read from the FAOLEX copy; includes amendments up to 75(I)/2026."
+   "note": "Consolidated text by the Pancyprian Bar Association (CyLaw), read from the FAOLEX copy; includes amendments up to 75(I)/2026. Personalised pricing by automated decision must be disclosed (17(1)). Law 122(I)/2026 adds guarantee and durability items from 27 September 2026."
   },
   {
    "topic": "precontract",
-   "rule": "The order button must say \"order with obligation to pay\" or equivalent, otherwise the consumer is not bound.",
+   "rule": "Keep the 'order with obligation to pay' button. Law 122(I)/2026 as printed deletes the sentence requiring it from 27 September 2026 without replacing it, apparently in error; Directive 2011/83 art 8(2) still requires it.",
    "applies_to": "Online traders",
    "law": "Consumer Protection Law 112(I)/2021",
    "article": "19(2)",
    "status": "in force",
    "source": "private-consolidated",
-   "url": "http://faolex.fao.org/docs/pdf/cyp211529.pdf",
-   "quote": "«παραγγελία με υποχρέωση πληρωμής» ή μια ανάλογη σαφή διατύπωση που να δείχνει ότι η υποβολή παραγγελίας συνεπάγεται υποχρέωση πληρωμής στον",
+   "url": "https://www.oeb.org.cy/wp-content/uploads/2026/09/SP260926EGK-%CE%9F-%CF%80%CE%B5%CF%81%CE%AF-%CE%A0%CF%81%CE%BF%CF%83%CF%84%CE%B1%CF%83%CE%AF%CE%B1%CF%82-%CF%84%CE%BF%CF%85-%CE%9A%CE%B1%CF%84%CE%B1%CE%BD%CE%B1%CE%BB%CF%89%CF%84%CE%AE-%CE%9D%CF%8C%CE%BC%CE%BF%CF%82-%CF%84%CE%BF%CF%85-2026-v02.pdf",
+   "quote": "με τη διαγραφή της φράσης «, ο εμπορευόμενος μεριμνά ώστε ο καταναλω τής, υποβάλλοντας την παραγγελία του, να αναγνωρίσει ρητώς",
    "read": "2026-12-29",
-   "note": "Consolidated text by the Pancyprian Bar Association (CyLaw), read from the FAOLEX copy; includes amendments up to 75(I)/2026."
+   "note": "Gazette text of Law 122(I)/2026 as reproduced in the employers federation (OEB) circular; consolidated text not read. Before that date s.19(2) said the consumer was not bound without the label. Check the current consolidated text before relying on either reading."
   },
   {
    "topic": "precontract",
@@ -263,6 +411,19 @@
   },
   {
    "topic": "precontract",
+   "rule": "If the customer wants a paid service to start within the withdrawal period, the trader must require an express request and an acknowledgement that the right is lost once the service is fully performed.",
+   "applies_to": "Services, courses, memberships bought at a distance",
+   "law": "Consumer Protection Law 112(I)/2021",
+   "article": "19(8)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "http://faolex.fao.org/docs/pdf/cyp211529.pdf",
+   "quote": "(8) Εφόσον- (α) ο καταναλωτής επιθυμεί όπως η εκτέλεση υπηρεσιών ή η προμήθεια νερού, φυσικού αερίου ή ηλεκτρικής ενέργειας, σε περίπτωση κατά την οποία δεν διατίθενται προς πώληση σε περιορισμένο όγκο ή σε καθορισμένη ποσότητα, ή η παροχή τηλεθέρμανσης αρχίζει στη διάρκεια",
+   "read": "2026-12-29",
+   "note": "Consolidated text by the Pancyprian Bar Association (CyLaw), FAOLEX copy, amendments up to 75(I)/2026; Law 122(I)/2026 (27 September 2026) is not merged in."
+  },
+  {
+   "topic": "precontract",
    "rule": "Extra payments need express consent; a payment inferred from default options the consumer had to reject must be refunded.",
    "applies_to": "Traders dealing with consumers",
    "law": "Consumer Protection Law 112(I)/2021",
@@ -272,20 +433,85 @@
    "url": "http://faolex.fao.org/docs/pdf/cyp211529.pdf",
    "quote": "χρησιμοποιώντας τις προκαθορισμένες επιλογές τις οποίες ο καταναλωτής απαιτείται να απορρίψει προκειμένου να αποφύγει την πρόσθετη πληρωμή, ο καταναλωτής δικαιούται την επιστροφή αυτής της πληρωμής.",
    "read": "2026-12-29",
-   "note": "Consolidated text by the Pancyprian Bar Association (CyLaw), read from the FAOLEX copy; includes amendments up to 75(I)/2026."
+   "note": "Consolidated text by the Pancyprian Bar Association (CyLaw), read from the FAOLEX copy; includes amendments up to 75(I)/2026. Section 29: applies to sales, services and utility or digital content contracts."
+  },
+  {
+   "topic": "precontract",
+   "rule": "A trader may not charge more for using a payment method than it costs the trader.",
+   "applies_to": "Traders dealing with consumers",
+   "law": "Consumer Protection Law 112(I)/2021",
+   "article": "30",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "http://faolex.fao.org/docs/pdf/cyp211529.pdf",
+   "quote": "30. Ο εμπορευόμενος απαγορεύεται να χρεώνει τους καταναλωτές για τη χρήση συγκεκριμένου μέσου πληρωμής, δαπάνη υπερβαίνουσα του κόστους χρήσης αυτού του μέσου από τον εμπορευόμενο.",
+   "read": "2026-12-29",
+   "note": "Consolidated text by the Pancyprian Bar Association (CyLaw), FAOLEX copy, amendments up to 75(I)/2026; Law 122(I)/2026 (27 September 2026) is not merged in."
+  },
+  {
+   "topic": "precontract",
+   "rule": "Goods must be delivered within 30 days of the contract unless another time is agreed.",
+   "applies_to": "Sellers of goods",
+   "law": "Consumer Protection Law 112(I)/2021",
+   "article": "28(2)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "http://faolex.fao.org/docs/pdf/cyp211529.pdf",
+   "quote": "ο εμπορευόμενος παραδίδει τα αγαθά με τη μεταβίβαση της φυσικής κατοχής ή ελέγχου των αγαθών στον καταναλωτή χωρίς αδικαιολόγητη καθυστέρηση, αλλά οπωσδήποτε εντός τριάντα (30) ημερών από τη σύναψη",
+   "read": "2026-12-29",
+   "note": "Consolidated text by the Pancyprian Bar Association (CyLaw), FAOLEX copy, amendments up to 75(I)/2026; Law 122(I)/2026 (27 September 2026) is not merged in."
+  },
+  {
+   "topic": "precontract",
+   "rule": "Since 27 September 2026, shops and online sellers must show a reminder of the two-year legal guarantee, using the harmonised EU notice, and state any free durability guarantee over two years, software update period and repair information.",
+   "applies_to": "Sellers of goods and digital content",
+   "law": "Consumer Protection (Amendment) (No. 3) Law 122(I)/2026",
+   "article": "s.6, 16(1)(ε)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://www.oeb.org.cy/wp-content/uploads/2026/09/SP260926EGK-%CE%9F-%CF%80%CE%B5%CF%81%CE%AF-%CE%A0%CF%81%CE%BF%CF%83%CF%84%CE%B1%CF%83%CE%AF%CE%B1%CF%82-%CF%84%CE%BF%CF%85-%CE%9A%CE%B1%CF%84%CE%B1%CE%BD%CE%B1%CE%BB%CF%89%CF%84%CE%AE-%CE%9D%CF%8C%CE%BC%CE%BF%CF%82-%CF%84%CE%BF%CF%85-2026-v02.pdf",
+   "quote": "(ε) υπενθύμιση περί ύπαρξης νόμιμης εγγύησης συμμόρφωσης αγαθών και των κύριων στοιχείων της, συμπεριλαμβανομένης της ελάχιστης διετούς διάρκειας, όπως καθορίζεται στον περί Ορισμένων Πτυχών που αφορούν τις Συμβάσεις για τις Πωλήσεις Αγαθών Νόμο, με ευδιάκριτο τρόπο, με χρήση της προβλεπόμενης στο άρθρο 17Α εναρμονισμένης ανακοίνωσης",
+   "read": "2026-12-29",
+   "note": "Gazette text of Law 122(I)/2026 as reproduced in the employers federation (OEB) circular; consolidated text not read."
+  },
+  {
+   "topic": "precontract",
+   "rule": "For in-store sales the trader must give the return and exchange policy, with conditions and deadlines, in writing (since 27 September 2026).",
+   "applies_to": "Physical shops",
+   "law": "Consumer Protection (Amendment) (No. 3) Law 122(I)/2026",
+   "article": "16(4)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://www.oeb.org.cy/wp-content/uploads/2026/09/SP260926EGK-%CE%9F-%CF%80%CE%B5%CF%81%CE%AF-%CE%A0%CF%81%CE%BF%CF%83%CF%84%CE%B1%CF%83%CE%AF%CE%B1%CF%82-%CF%84%CE%BF%CF%85-%CE%9A%CE%B1%CF%84%CE%B1%CE%BD%CE%B1%CE%BB%CF%89%CF%84%CE%AE-%CE%9D%CF%8C%CE%BC%CE%BF%CF%82-%CF%84%CE%BF%CF%85-2026-v02.pdf",
+   "quote": "την προσθήκη, αμέσως μετά, της φράσης «για την πολιτική επιστροφών και αλλαγών του εμπορευόμενου, μαζί με τις σχετικές προϋποθέσεις και προθεσμίες",
+   "read": "2026-12-29",
+   "note": "Gazette text of Law 122(I)/2026 as reproduced in the employers federation (OEB) circular; consolidated text not read."
   },
   {
    "topic": "language",
    "rule": "Required distance-selling information must be in at least one official language of the Republic (that is also an EU language), or one the parties agree.",
    "applies_to": "Traders selling at a distance or off-premises",
    "law": "Consumer Protection Law 112(I)/2021",
-   "article": "19(7) / 17(7)",
+   "article": "17(7)",
    "status": "in force",
    "source": "private-consolidated",
    "url": "http://faolex.fao.org/docs/pdf/cyp211529.pdf",
    "quote": "(7) Οι πληροφορίες που αναφέρονται στις διατάξεις του εδαφίου (1), συντάσσονται σε τουλάχιστον µια από τις επίσημες γλώσσες της Δημοκρατίας",
    "read": "2026-12-29",
-   "note": "Consolidated text by the Pancyprian Bar Association (CyLaw), read from the FAOLEX copy; includes amendments up to 75(I)/2026."
+   "note": "Consolidated text by the Pancyprian Bar Association (CyLaw), read from the FAOLEX copy; includes amendments up to 75(I)/2026. In-shop information (16(5)) must also be in an official language that is an EU language."
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "An online marketplace must state ranking parameters, whether the seller is a trader (on its declaration), that consumer rights do not apply if it is not, and who owes what.",
+   "applies_to": "Online marketplaces",
+   "law": "Consumer Protection Law 112(I)/2021",
+   "article": "17(6A)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "http://faolex.fao.org/docs/pdf/cyp211529.pdf",
+   "quote": "(6Α) Επιφυλασσόμενων των διατάξεων του Μέρους ΙΙ, προτού ο καταναλωτής δεσμευτεί από εξ αποστάσεως σύμβαση ή οποιαδήποτε αντίστοιχη προσφορά σε επιγραμμική αγορά, ο πάροχος της επιγραμμικής αγοράς παρέχει στον καταναλωτή τις ακόλουθες πληροφορίες με τρόπο σαφή",
+   "read": "2026-12-29",
+   "note": "Consolidated text by the Pancyprian Bar Association (CyLaw), FAOLEX copy, amendments up to 75(I)/2026; Law 122(I)/2026 (27 September 2026) is not merged in."
   },
   {
    "topic": "withdrawal",
@@ -328,7 +554,7 @@
   },
   {
    "topic": "withdrawal",
-   "rule": "Online contracts need a withdrawal button reading \"press here to withdraw\" or equivalent, continuously available for the whole period.",
+   "rule": "Contracts made online need a 'click here to withdraw' function, or equally clear wording, available for the whole period, then a 'confirmation of withdrawal' step and a dated receipt on a durable medium.",
    "applies_to": "Online traders, apps, subscriptions",
    "law": "Consumer Protection Law 112(I)/2021",
    "article": "22A(1)(b)",
@@ -337,7 +563,7 @@
    "url": "http://faolex.fao.org/docs/pdf/cyp211529.pdf",
    "quote": "(β) Η λειτουργία υπαναχώρησης φέρει την ένδειξη “Πατήστε εδώ για υπαναχώρηση” ή σαφή αντίστοιχη διατύπωση με ευανάγνωστο τρόπο, είναι συνεχώς διαθέσιμη καθ’ όλη τη διάρκεια της περιόδου υπαναχώρησης, εμφανίζεται ευδιάκριτα στην επιγραμμική διεπαφή και είναι εύκολα προσβάσιμη",
    "read": "2026-12-29",
-   "note": "Consolidated text by the Pancyprian Bar Association (CyLaw), read from the FAOLEX copy; includes amendments up to 75(I)/2026."
+   "note": "Consolidated text by the Pancyprian Bar Association (CyLaw), read from the FAOLEX copy; includes amendments up to 75(I)/2026. Steps are in s.22A(3)-(4)."
   },
   {
    "topic": "withdrawal",
@@ -354,7 +580,33 @@
   },
   {
    "topic": "withdrawal",
-   "rule": "No withdrawal for fully performed services; for paid ones only if started with express consent and acknowledgement of losing the right.",
+   "rule": "On withdrawal the trader refunds everything, including standard delivery, within 14 days, using the same payment method unless the consumer expressly agrees otherwise.",
+   "applies_to": "Distance and doorstep sellers",
+   "law": "Consumer Protection Law 112(I)/2021",
+   "article": "24(1)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "http://faolex.fao.org/docs/pdf/cyp211529.pdf",
+   "quote": "24.-(1) Ο εμπορευόμενος επιστρέφει κάθε πληρωμή που έλαβε από τον καταναλωτή, συμπεριλαμβανομένων, κατά περίπτωση, των δαπανών παράδοσης, χωρίς αδικαιολόγητη καθυστέρηση και οπωσδήποτε εντός δεκατεσσάρων (14) ημερών από την ημέρα κατά την οποία ενημερώθηκε για την απόφαση του καταναλωτή να υπαναχωρήσει από τη σύμβαση δυνάμει των διατάξεων του άρθρου 22 χρησιμοποιώντας τα ίδια μέσα πληρωμής με εκεί",
+   "read": "2026-12-29",
+   "note": "Consolidated text by the Pancyprian Bar Association (CyLaw), FAOLEX copy, amendments up to 75(I)/2026; Law 122(I)/2026 (27 September 2026) is not merged in."
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "A consumer who asked for a service to start early and then withdraws pays a proportion of the total price for what was supplied up to then.",
+   "applies_to": "Services, memberships, courses",
+   "law": "Consumer Protection Law 112(I)/2021",
+   "article": "25(3)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "http://faolex.fao.org/docs/pdf/cyp211529.pdf",
+   "quote": "(3) Σε περίπτωση που ο καταναλωτής ασκήσει το δικαίωμα υπαναχώρησης, κατόπιν αίτησης σύμφωνα με τις διατάξεις του εδαφίου (3) του άρθρου 18 ή του εδαφίου (8) του άρθρου 19, καταβάλλει στον εμπορευόμενο, σε σύγκριση με την πλήρη κάλυψη της σύμβασης, ένα ποσό ανάλογο προς τα παρασχεθέντα",
+   "read": "2026-12-29",
+   "note": "Consolidated text by the Pancyprian Bar Association (CyLaw), FAOLEX copy, amendments up to 75(I)/2026; Law 122(I)/2026 (27 September 2026) is not merged in."
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "No withdrawal once a service is fully performed; for paid services only if performance began with express consent and acknowledgement that the right would be lost.",
    "applies_to": "Services, courses",
    "law": "Consumer Protection Law 112(I)/2021",
    "article": "27(a)",
@@ -376,7 +628,7 @@
    "url": "http://faolex.fao.org/docs/pdf/cyp211529.pdf",
    "quote": "(ιβ) παροχή στέγασης πλην για σκοπούς κατοικίας, μεταφοράς αγαθών, υπηρεσιών ενοικίασης αυτοκινήτων, εστίασης ή υπηρεσιών σχετιζόμενων με δραστηριότητες αναψυχής εάν η σύμβαση προβλέπει συγκεκριμένη ημερομηνία ή προθεσμία εκτέλεσης",
    "read": "2026-12-29",
-   "note": "Consolidated text by the Pancyprian Bar Association (CyLaw), read from the FAOLEX copy; includes amendments up to 75(I)/2026."
+   "note": "Consolidated text by the Pancyprian Bar Association (CyLaw), read from the FAOLEX copy; includes amendments up to 75(I)/2026. Point (l) is printed ιβ in Greek. Whether an open-ended gym membership counts as leisure for a specific period is not settled."
   },
   {
    "topic": "withdrawal",
@@ -392,8 +644,21 @@
    "note": "Consolidated text by the Pancyprian Bar Association (CyLaw), read from the FAOLEX copy; includes amendments up to 75(I)/2026."
   },
   {
+   "topic": "price-change",
+   "rule": "A service business selling in premises must post a price list of its basic services with final prices including VAT and all taxes.",
+   "applies_to": "Gyms, studios and other services with premises",
+   "law": "Consumer Protection Law 112(I)/2021",
+   "article": "47(1)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "http://faolex.fao.org/docs/pdf/cyp211529.pdf",
+   "quote": "υποχρεούται όπως αναρτά τιμοκατάλογο στον οποίο να αναγράφονται 112(I)/2021 112(I)/2021 112(I)/2021 οι τιμές των βασικών υπηρεσιών",
+   "read": "2026-12-29",
+   "note": "Exception for sectors whose prices are regulated by special law or whose nature does not allow it (47(3)). Consolidated text by the Pancyprian Bar Association (CyLaw), FAOLEX copy, amendments up to 75(I)/2026; Law 122(I)/2026 (27 September 2026) is not merged in."
+  },
+  {
    "topic": "price-reduction",
-   "rule": "A price reduction must show the lowest price of the previous 30 days; progressive reductions keep the price before the first cut.",
+   "rule": "A price reduction must show the lowest price of the previous 30 days; for progressive cuts, the price before the first one. Goods that spoil or expire soon, or on sale under 30 days, are excepted.",
    "applies_to": "Shops selling goods",
    "law": "Consumer Protection Law 112(I)/2021",
    "article": "45(2)",
@@ -415,7 +680,7 @@
    "url": "http://faolex.fao.org/docs/pdf/cyp211529.pdf",
    "quote": "50.-(1) Για τους σκοπούς του παρόντος Μέρους και τηρουμένων των διατάξεων των εδαφίων (2) και (3), «καταχρηστική ρήτρα» θεωρείται κάθε ρήτρα η οποία, παρά την απαίτηση καλής πίστης, δημιουργεί σε",
    "read": "2026-12-29",
-   "note": "Consolidated text by the Pancyprian Bar Association (CyLaw), read from the FAOLEX copy; includes amendments up to 75(I)/2026."
+   "note": "Consolidated text by the Pancyprian Bar Association (CyLaw), read from the FAOLEX copy; includes amendments up to 75(I)/2026. Part VII does not assess the main subject matter or price adequacy if plainly written (48(2)), nor employment contracts (48(4))."
   },
   {
    "topic": "unfair-terms",
@@ -441,7 +706,7 @@
    "url": "http://faolex.fao.org/docs/pdf/cyp211529.pdf",
    "quote": "52. Ο εμπορευόμενος διασφαλίζει ότι σε περίπτωση γραπτών συμβάσεων, οι ρήτρες διατυπώνονται με σαφή και κατανοητό τρόπο και σε περίπτωση αμφιβολίας για την έννοια μιας γραπτής ρήτρας, υπερισχύει η ευνοϊκότερη για τον καταναλωτή ερμηνεία:",
    "read": "2026-12-29",
-   "note": "Consolidated text by the Pancyprian Bar Association (CyLaw), read from the FAOLEX copy; includes amendments up to 75(I)/2026."
+   "note": "Consolidated text by the Pancyprian Bar Association (CyLaw), read from the FAOLEX copy; includes amendments up to 75(I)/2026. The favourable-reading rule does not apply in the authority's Part VIII proceedings."
   },
   {
    "topic": "renewal",
@@ -522,6 +787,45 @@
    "note": "Consolidated text by the Pancyprian Bar Association (CyLaw), read from the FAOLEX copy; includes amendments up to 75(I)/2026."
   },
   {
+   "topic": "unfair-practices",
+   "rule": "A trader that shows product reviews must say whether and how it checks that they come from people who used or bought the product.",
+   "applies_to": "Shops, apps and marketplaces showing reviews",
+   "law": "Consumer Protection Law 112(I)/2021",
+   "article": "7(6)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "http://faolex.fao.org/docs/pdf/cyp211529.pdf",
+   "quote": "(6) Σε περίπτωση κατά την οποία ο εμπορευόμενος παρέχει πρόσβαση σε αξιολογήσεις προϊόντων από καταναλωτές, θεωρείται ουσιώδους σημασίας",
+   "read": "2026-12-29",
+   "note": "Consolidated text by the Pancyprian Bar Association (CyLaw), FAOLEX copy, amendments up to 75(I)/2026; Law 122(I)/2026 (27 September 2026) is not merged in."
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Banned since 27 September 2026: a sustainability label without a certification scheme or public authority behind it, and generic green claims without proven recognised excellent performance.",
+   "applies_to": "Traders making environmental claims",
+   "law": "Consumer Protection (Amendment) (No. 3) Law 122(I)/2026",
+   "article": "Annex I (2A), (4A)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://www.oeb.org.cy/wp-content/uploads/2026/09/SP260926EGK-%CE%9F-%CF%80%CE%B5%CF%81%CE%AF-%CE%A0%CF%81%CE%BF%CF%83%CF%84%CE%B1%CF%83%CE%AF%CE%B1%CF%82-%CF%84%CE%BF%CF%85-%CE%9A%CE%B1%CF%84%CE%B1%CE%BD%CE%B1%CE%BB%CF%89%CF%84%CE%AE-%CE%9D%CF%8C%CE%BC%CE%BF%CF%82-%CF%84%CE%BF%CF%85-2026-v02.pdf",
+   "quote": "(2Α) Αναγραφή σήματος βιωσιμότητας, το οποίο δεν βασίζεται σε σύστημα πιστοποίησης ή δεν έχει καθιερωθεί από δημόσιες αρχές.»· (β) με την προσθήκη, αμέσως μετά την π αράγραφο (4), των ακόλουθων νέων παραγράφων: «(4Α) Διατύπωση γενικού περιβαλλοντικού ισχυρισμού για τον οποίο ο εμπορευόμενος δεν είναι σε θέση να αποδείξει αναγνωρισμένες εξαιρετικές περιβαλλοντικές επιδόσεις σχετικές με τον ισχυρισμό.",
+   "read": "2026-12-29",
+   "note": "Gazette text of Law 122(I)/2026 as reproduced in the employers federation (OEB) circular; consolidated text not read."
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Also banned: green claims about a whole product or business when only one aspect qualifies, and claims of neutral, reduced or positive climate impact based on offsetting.",
+   "applies_to": "Traders making environmental claims",
+   "law": "Consumer Protection (Amendment) (No. 3) Law 122(I)/2026",
+   "article": "Annex I (4B), (4C)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://www.oeb.org.cy/wp-content/uploads/2026/09/SP260926EGK-%CE%9F-%CF%80%CE%B5%CF%81%CE%AF-%CE%A0%CF%81%CE%BF%CF%83%CF%84%CE%B1%CF%83%CE%AF%CE%B1%CF%82-%CF%84%CE%BF%CF%85-%CE%9A%CE%B1%CF%84%CE%B1%CE%BD%CE%B1%CE%BB%CF%89%CF%84%CE%AE-%CE%9D%CF%8C%CE%BC%CE%BF%CF%82-%CF%84%CE%BF%CF%85-2026-v02.pdf",
+   "quote": "(4Β) Διατύπωση περιβαλλοντικού ισχυρισμού για ολόκληρο το προϊόν ή ολόκληρη την επιχείρηση του εμπορευόμενου, όταν αφορά μόνο συγκεκριμένη πτυχή του προϊόντος ή ειδική δραστηριότητα της επιχείρησης του εμπορευόμενου. (4Γ) Ισχυρισμοί οι ο ποίοι βασίζονται στην αντιστάθμιση των εκπομπών αερίων του θερμοκηπίου, σύμφωνα με τους οποίους ένα προϊόν έχει ουδέτερο, μειωμένο ή θετικό αντίκτυπο στο περιβάλλον, όσον αφορά τις εκπομπές αερίων του θερμοκηπίου.»",
+   "read": "2026-12-29",
+   "note": "Gazette text of Law 122(I)/2026 as reproduced in the employers federation (OEB) circular; consolidated text not read."
+  },
+  {
    "topic": "minors-online",
    "rule": "A practice foreseeably distorting only a group vulnerable through age, credulity or disability is judged from that group's average member.",
    "applies_to": "Marketing to children",
@@ -562,7 +866,7 @@
   },
   {
    "topic": "consumer-sanctions",
-   "rule": "Obstructing or misleading the authority is an offence: up to 6 months or EUR 100,000; directors who consented are liable too.",
+   "rule": "Obstructing or misleading the authority is a crime: up to 6 months, EUR 100,000 or both; managers who consented or took part are liable too.",
    "applies_to": "Traders dealing with consumers",
    "law": "Consumer Protection Law 112(I)/2021",
    "article": "64(1)",
@@ -572,6 +876,19 @@
    "quote": "διαπράττει ποινικό αδίκημα και, σε περίπτωση καταδίκης του, τιμωρείται με ποινή φυλάκισης που δεν υπερβαίνει τους έξι (6) μήνες ή σε χρηματική ποινή που δεν υπερβαίνει τις εκατό χιλιάδες ευρώ (€100.000)",
    "read": "2026-12-29",
    "note": "Consolidated text by the Pancyprian Bar Association (CyLaw), read from the FAOLEX copy; includes amendments up to 75(I)/2026."
+  },
+  {
+   "topic": "consumer-sanctions",
+   "rule": "Where a company breaks the Law with the consent, connivance or through the neglect of a director or officer, that person is also guilty.",
+   "applies_to": "Directors and officers",
+   "law": "Consumer Protection Law 112(I)/2021",
+   "article": "65",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "http://faolex.fao.org/docs/pdf/cyp211529.pdf",
+   "quote": "65. Όταν οποιαδήποτε παράβαση του παρόντος Νόμου διαπράττεται από νομικό πρόσωπο ή από πρόσωπο που ενεργεί εκ μέρους νομικού προσώπου και αποδεικνύεται ότι αυτή έχει διαπραχθεί με τη συγκατάθεση",
+   "read": "2026-12-29",
+   "note": "Consolidated text by the Pancyprian Bar Association (CyLaw), FAOLEX copy, amendments up to 75(I)/2026; Law 122(I)/2026 (27 September 2026) is not merged in."
   },
   {
    "topic": "complaints",
@@ -588,55 +905,94 @@
   },
   {
    "topic": "complaints",
-   "rule": "Representative actions are opt-out by default (tacit consent); consumers not habitually resident in Cyprus must opt in.",
+   "rule": "Approved bodies can sue for many consumers at once; residents of Cyprus are included unless they opt out, others only if they say they want to be represented.",
    "applies_to": "Traders facing collective redress",
    "law": "Law 91(I)/2023 (representative actions)",
    "article": "representation",
    "status": "in force",
    "source": "secondary",
-   "url": "https://www.patsalides.com.cy/representative-actions-in-cyprus-bridging-the-gap-between-regulatory-enforcement-and-consumer-compensation/",
-   "quote": "A notable feature of the Cypriot legislation is its adoption of the opt-out approach as the default mechanism for representative actions.",
+   "url": "https://www.kleanthousplatis.com/news-publications/faulty-goods-cyprus",
+   "quote": "If you live in Cyprus you are in the group unless you say that you do not want to be.",
    "read": "2026-12-29",
-   "note": "Official text not read: the government sites refuse automated access. Law-firm statement of the law."
+   "note": "Law-firm statement; the law itself was not read."
   },
   {
    "topic": "guarantee",
-   "rule": "Unless the defect is insignificant, a buyer may terminate or demand replacement at once if it appears within 30 days of delivery.",
-   "applies_to": "Sellers of goods",
-   "law": "Cypriot law transposing Directive (EU) 2019/771",
-   "article": "rejection within 30 days",
+   "rule": "The seller answers for lack of conformity that exists at delivery and shows within two years; for used goods the parties may agree less, never under one year.",
+   "applies_to": "Sellers of goods to consumers",
+   "law": "Law 154(I)/2021 (sale of goods)",
+   "article": "10(1)",
    "status": "in force",
    "source": "secondary",
-   "url": "https://www.legal500.com/intelligence/european-union/consumer-protection/implementation-of-the-sale-of-goods-directive-in-eu-member-states",
-   "quote": "unless the lack of conformity is insignificant, the consumer may reject the goods and terminate the contract or request their immediate replacement if the lack of conformity becomes apparent within 30 days as of delivery;",
+   "url": "https://www.kleanthousplatis.com/news-publications/faulty-goods-cyprus",
+   "quote": "For used goods the parties may agree a shorter period, but never below one year",
    "read": "2026-12-29",
-   "note": "Law-firm comparison of the Cypriot transposition; the Cypriot statute itself was not read."
+   "note": "Law-firm account of Law 154(I)/2021, in force since 1 January 2022; the statute itself was not read."
   },
   {
    "topic": "guarantee",
-   "rule": "Repair or replacement must be done within a reasonable time of at most 25 days; extension needs the consumer's express consent.",
-   "applies_to": "Sellers of goods",
-   "law": "Cypriot law transposing Directive (EU) 2019/771",
-   "article": "repair deadline",
+   "rule": "A defect that shows within two years of delivery is presumed to have existed at delivery, unless the seller proves otherwise or the presumption does not fit.",
+   "applies_to": "Sellers of goods to consumers",
+   "law": "Law 154(I)/2021 (sale of goods)",
+   "article": "11(1)",
    "status": "in force",
    "source": "secondary",
-   "url": "https://www.legal500.com/intelligence/european-union/consumer-protection/implementation-of-the-sale-of-goods-directive-in-eu-member-states",
-   "quote": "repair or replacement must be carried out within a reasonable period of time, not exceeding 25 days from the moment",
+   "url": "https://www.kleanthousplatis.com/news-publications/faulty-goods-cyprus",
+   "quote": "a lack of conformity that becomes apparent within the two years is presumed to have existed at delivery , unless the seller proves otherwise or the presumption cannot fit",
    "read": "2026-12-29",
-   "note": "Law-firm comparison of the Cypriot transposition; the Cypriot statute itself was not read."
+   "note": "Law-firm account of Law 154(I)/2021, in force since 1 January 2022; the statute itself was not read."
   },
   {
    "topic": "guarantee",
-   "rule": "Defects appearing within two years of delivery are presumed to have existed at delivery.",
-   "applies_to": "Sellers of goods",
-   "law": "Cypriot law transposing Directive (EU) 2019/771",
-   "article": "burden of proof",
+   "rule": "The consumer must notify the defect within a period of not less than two months from discovering it.",
+   "applies_to": "Consumers claiming a defect",
+   "law": "Law 154(I)/2021 (sale of goods)",
+   "article": "12",
    "status": "in force",
    "source": "secondary",
-   "url": "https://www.legal500.com/intelligence/european-union/consumer-protection/implementation-of-the-sale-of-goods-directive-in-eu-member-states",
-   "quote": "Cyprus, Spain and France respective implementations of the Directive provide for a two-year period as of the delivery of goods.",
+   "url": "https://www.kleanthousplatis.com/news-publications/faulty-goods-cyprus",
+   "quote": "the consumer must notify the seller of the lack of conformity within a period of at least two months from discovering it",
    "read": "2026-12-29",
-   "note": "Law-firm comparison of the Cypriot transposition; the Cypriot statute itself was not read."
+   "note": "Law-firm account of Law 154(I)/2021, in force since 1 January 2022; the statute itself was not read."
+  },
+  {
+   "topic": "guarantee",
+   "rule": "If the defect shows within 30 days of delivery, the consumer may reject the goods or demand immediate replacement, unless the defect is insignificant.",
+   "applies_to": "Sellers of goods to consumers",
+   "law": "Law 154(I)/2021 (sale of goods)",
+   "article": "13(7)",
+   "status": "in force",
+   "source": "secondary",
+   "url": "https://www.kleanthousplatis.com/news-publications/faulty-goods-cyprus",
+   "quote": "where the lack of conformity becomes apparent within thirty days of delivery , the consumer may reject the goods and terminate the contract outright, or demand immediate replacement",
+   "read": "2026-12-29",
+   "note": "Law-firm account of Law 154(I)/2021, in force since 1 January 2022; the statute itself was not read."
+  },
+  {
+   "topic": "guarantee",
+   "rule": "Repair or replacement must be free and done within a reasonable time of at most 25 days from notice; longer only with the consumer's express consent.",
+   "applies_to": "Sellers of goods to consumers",
+   "law": "Law 154(I)/2021 (sale of goods)",
+   "article": "14",
+   "status": "in force",
+   "source": "secondary",
+   "url": "https://www.kleanthousplatis.com/news-publications/faulty-goods-cyprus",
+   "quote": "that repair or replacement must be free, completed within a reasonable time not exceeding twenty-five days from notification, with any extension needing the consumer’s express consent",
+   "read": "2026-12-29",
+   "note": "Law-firm account of Law 154(I)/2021, in force since 1 January 2022; the statute itself was not read."
+  },
+  {
+   "topic": "guarantee",
+   "rule": "Paid digital content and services, and those paid with personal data, must conform and be updated as agreed; the trader answers for defects at supply that show within at least two years.",
+   "applies_to": "Apps, software, streaming, online courses, social media",
+   "law": "Law transposing Directive (EU) 2019/770 (digital content)",
+   "article": "conformity and liability",
+   "status": "in force",
+   "source": "secondary",
+   "url": "https://www.mondaq.com/cyprus/consumer-law/1129732/new-rules-on-the-supply-of-digital-content-and-digital-services-in-cyprus",
+   "quote": "The trader can become liable to the consumer for failure to supply the digital content or digital service, lack of conformity of the content or service that exists at the time of supply and becomes apparent within a minimum of two years",
+   "read": "2026-12-29",
+   "note": "Law-firm summary of November 2021; the statute was not read. Continuous supply follows different rules."
   },
   {
    "topic": "imprint",
@@ -653,33 +1009,59 @@
   },
   {
    "topic": "accessibility",
-   "rule": "Administrative fines up to EUR 10,000 first offence, EUR 20,000 repeat, plus up to EUR 500 a day if it continues.",
-   "applies_to": "Providers of covered products and services, e-commerce included",
+   "rule": "E-commerce, e-books, consumer banking, electronic communications and transport apps offered to consumers from 28 June 2025 must be accessible.",
+   "applies_to": "Online shops, booking apps and other covered services",
    "law": "Law 57(I)/2024 (accessibility of products and services)",
-   "article": "36",
+   "article": "4(2)",
    "status": "in force",
-   "source": "secondary",
-   "url": "https://www.kyprianou.com/a-unified-approach-to-accessibility-eu-wide-consumer-protections-effective-from-28-june-2025/",
-   "quote": "The competent authority may impose administrative penalties under Article 36, including fines of up to €10,000 for a first offence, and up to €20,000 for repeat offences. Where non-compliance continues beyond the issuance of a fine, additional daily penalties of up to €500 may apply, depending on the gravity of the infringement.",
+   "source": "official",
+   "url": "https://iac.org.cy/easyconsole.cfm/page/downloaddocument/filename/Law_on_the_Accessibility_of_Products_and_Services.pdf/type/pdf/folder/filename",
+   "quote": "(2) Τηρουμένων των διατάξεων του άρθρο υ 45, οι διατάξεις του παρόντος Νόμου εφαρμόζονται στις ακόλουθες υπηρεσίες, οι οποίες παρέχονται στους καταναλωτές από την 28η Ιουνίου 2025",
    "read": "2026-12-29",
-   "note": "Official text not read: the government sites refuse automated access. Law-firm statement of the law."
+   "note": "Official Gazette No. 4996 (2 May 2024), copy hosted by the Internal Audit Commissioner; later amendments not checked."
   },
   {
    "topic": "accessibility",
-   "rule": "Microenterprises providing services are exempt from the accessibility requirements.",
-   "applies_to": "Services with under 10 staff and up to EUR 2m",
+   "rule": "Fines up to EUR 10,000, and EUR 20,000 for a later breach; a continuing breach adds up to EUR 500 a day.",
+   "applies_to": "Providers of covered products and services",
+   "law": "Law 57(I)/2024 (accessibility of products and services)",
+   "article": "36",
+   "status": "in force",
+   "source": "official",
+   "url": "https://iac.org.cy/easyconsole.cfm/page/downloaddocument/filename/Law_on_the_Accessibility_of_Products_and_Services.pdf/type/pdf/folder/filename",
+   "quote": "36.-(1) Η αρμόδια αρχή δύναται να επιβάλει διοικητικό πρόστιμο το οποίο δεν υπερβαίνει τις δέκα χιλιάδες ευρώ (€10.000) … δύναται να επιβάλει πρόστιμο που δεν υπερβαίνει τα πεντακόσια ευρώ (€500) για κάθε ημέρα",
+   "read": "2026-12-29",
+   "note": "Official Gazette No. 4996 (2 May 2024), copy hosted by the Internal Audit Commissioner; later amendments not checked."
+  },
+  {
+   "topic": "accessibility",
+   "rule": "Microenterprises (under 10 staff and up to EUR 2 million turnover or balance sheet) providing services are exempt from the accessibility requirements.",
+   "applies_to": "Small service providers",
    "law": "Law 57(I)/2024 (accessibility of products and services)",
    "article": "5(5)",
    "status": "in force",
-   "source": "secondary",
-   "url": "https://www.zenolegal.com/resources/cyprus-ecommerce-accessibility-act",
-   "quote": "Cyprus Article 5(5) exempts microenterprises that provide services from the accessibility requirements in Article 5(3) and associated compliance obligations.",
+   "source": "official",
+   "url": "https://iac.org.cy/easyconsole.cfm/page/downloaddocument/filename/Law_on_the_Accessibility_of_Products_and_Services.pdf/type/pdf/folder/filename",
+   "quote": "(5) Οι πολύ μικρές επιχειρήσεις που παρέχουν υπηρεσίες απαλλάσσονται",
    "read": "2026-12-29",
-   "note": "Official text not read: the government sites refuse automated access. Law-firm statement of the law."
+   "note": "Official Gazette No. 4996 (2 May 2024), copy hosted by the Internal Audit Commissioner; later amendments not checked."
+  },
+  {
+   "topic": "accessibility",
+   "rule": "Service providers may until 28 June 2030 keep using products they lawfully used before for similar services.",
+   "applies_to": "Service providers using older equipment or software",
+   "law": "Law 57(I)/2024 (accessibility of products and services)",
+   "article": "45(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://iac.org.cy/easyconsole.cfm/page/downloaddocument/filename/Law_on_the_Accessibility_of_Products_and_Services.pdf/type/pdf/folder/filename",
+   "quote": "ορίζεται μεταβατική περίοδος που λήγει την 28η Ιουνίου 2030",
+   "read": "2026-12-29",
+   "note": "Official Gazette No. 4996 (2 May 2024), copy hosted by the Internal Audit Commissioner; later amendments not checked."
   },
   {
    "topic": "minors-online",
-   "rule": "Draft only: under-15s could not create or keep social media accounts, even with parental consent; platforms must verify age.",
+   "rule": "Draft only: under-15s could not create or keep social media accounts, even with parental consent; platforms would have to verify age; the digital services coordinator would enforce it.",
    "applies_to": "Social media platforms",
    "law": "Bill on a minimum age for social media (public consultation to 11 December 2026)",
    "article": "draft",
@@ -688,7 +1070,20 @@
    "url": "https://cyprus-mail.com/2026/11/25/public-consultation-opened-on-social-media-age-limit",
    "quote": "Under the proposed regulation, children aged below 15 will not be able to create or maintain an account on social media platforms, even with the consent of their parents or guardians.",
    "read": "2026-12-29",
-   "note": "Press report of the government's consultation."
+   "note": "Press report of the public consultation that closed on 11 December 2026. Not yet law."
+  },
+  {
+   "topic": "ai",
+   "rule": "The Commissioner of Communications is designated as AI Act notifying authority, market surveillance authority and single point of contact.",
+   "applies_to": "Providers and deployers of AI",
+   "law": "Council of Ministers designation under Regulation (EU) 2024/1689",
+   "article": "designation",
+   "status": "in force",
+   "source": "secondary",
+   "url": "https://artificialintelligenceact.eu/national-implementation-plans/",
+   "quote": "Cyprus adopted a centralised model, with the Commissioner of Communications acting as the notifying authority, market surveillance authority and single point of contact.",
+   "read": "2026-12-29",
+   "note": "Non-official tracker; the decision itself was not read. Other authorities share supervision for some high-risk uses."
   },
   {
    "topic": "ai",
@@ -702,6 +1097,19 @@
    "quote": "the establishment of a Directorate for Regulation of Artificial Intelligence in the Office of the Commissioner for Communications",
    "read": "2026-12-29",
    "note": "Non-official site announcing the consultation."
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "Consumer credit: the Directive (EU) 2023/2225 rules are only a draft bill in Cyprus; the old consumer credit law of 2010 still applies.",
+   "applies_to": "Lenders and sellers offering instalment credit",
+   "law": "Draft Consumer Credit Contracts Law",
+   "article": "draft",
+   "status": "proposal",
+   "source": "secondary",
+   "url": "https://en.politis.com.cy/economy/economy-business-finance/953675/consumer-protection-service-opens-consultation-on-new-credit-contracts-law",
+   "quote": "The bill aims to harmonize Cyprus law with EU Directive 2023/2225",
+   "read": "2026-12-29",
+   "note": "Press report of the August 2025 consultation; no passed law found by 29 December 2026."
   },
   {
    "topic": "contract-capacity",
@@ -744,25 +1152,44 @@
  "none_found": [
   {
    "topic": "deceased",
-   "looked_in": "White & Case GDPR Guide to National Implementation: Cyprus, Q2",
-   "note": "That guide states there are no specific rules; the statute itself was not read."
+   "looked_in": [
+    "https://www.cut.ac.cy/digitalAssets/472/472580_100_____125_2018.pdf"
+   ],
+   "note": "Law 125(I)/2018 as enacted was read whole and has no rule on data of deceased persons; amending Law 26(I)/2022 was not read."
   },
   {
-   "topic": "sector-duties",
-   "looked_in": "Law 112(I)/2021, law-firm summaries of Law 125(I)/2018",
-   "note": "No further sector duty for gyms, clubs, courses or apps found beyond the entries above; sector statutes were not searched one by one."
+   "topic": "employees",
+   "looked_in": [
+    "https://www.cut.ac.cy/digitalAssets/472/472580_100_____125_2018.pdf"
+   ],
+   "note": "Law 125(I)/2018 as enacted has no section on employee data; GDPR applies directly. The Commissioner’s guidance on workplace monitoring and biometrics could not be opened."
   }
  ],
  "not_read": [
   {
    "topic": "authorities",
-   "tried": "www.dataprotection.gov.cy (301 to gov.cy, 403), consumer.gov.cy (403), cylaw.org (403), www.gov.cy (403)",
-   "why": "Official Cypriot sites refuse automated requests: Law 125(I)/2018, Law 112(I)/2004, Law 156(I)/2004, Law 57(I)/2024, Law 91(I)/2023 and the sale of goods laws were not read in official text."
+   "tried": [
+    "https://www.cylaw.org",
+    "https://www.dataprotection.gov.cy",
+    "https://consumer.gov.cy",
+    "https://www.gov.cy"
+   ],
+   "why": "Official sites refuse automated requests (403). Amending Law 26(I)/2022, the sale of goods, digital content, e-commerce and representative action statutes were not read in official text."
   },
   {
    "topic": "dpia-list",
-   "tried": "www.gov.cy and dataprotection.gov.cy copies of the Indicative DPIA list; WebFetch",
-   "why": "Refused (403/301). Only the EDPB opinion on the draft list is reachable, which is not the adopted list."
+   "tried": [
+    "https://www.gov.cy",
+    "https://www.dataprotection.gov.cy"
+   ],
+   "why": "The Commissioner's adopted list of processing needing a DPIA was refused; read it on the Commissioner's site."
+  },
+  {
+   "topic": "guarantee",
+   "tried": [
+    "https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32024L1799"
+   ],
+   "why": "No Cypriot law or bill transposing the repair of goods Directive (EU) 2024/1799 (due 31 July 2026) was found; the national measures page did not open. Treat as not transposed, unconfirmed."
   }
  ]
 }

@@ -6,11 +6,11 @@ Authorities: [New Mexico Department of Justice](https://www.hopb.co/new-mexico-u
 
 **What surprises here**
 
-- No comprehensive privacy, biometric, data broker or auto-renewal statute found.
+- No comprehensive privacy, consumer health data, data broker, auto-renewal or health club statute found; 2025-2026 session laws checked only by web search.
 - The broad Unfair Practices Act allows private suits (at least $100, triple damages if wilful) and fees; the state used it for a large child-safety verdict against a platform.
 - Door-to-door cancellation (3 business days, $25+) applies even to invited visits and covers courses.
-- Breach notice within 45 days; written reasonable-security and vendor-contract duties.
-- Genetic data needs written consent, with private suits.
+- Breach notice within 45 days; written reasonable-security and vendor-contract duties; limits on asking for social security numbers.
+- Genetic data needs written consent; unlawful interception and genetic misuse carry private suits.
 
 ## enforcer
 
@@ -36,23 +36,43 @@ Authorities: [New Mexico Department of Justice](https://www.hopb.co/new-mexico-u
   - Law: New Mexico Genetic Information Privacy Act, NMSA 24-21, 24-21-6 · [private copy of the text](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-24/article-21/section-24-21-6), read 2026-12-29
   - «damages of up to five thousand dollars ($5,000) in addition to any economic loss if the violation results from willful or grossly negligent conduct»
   - Note: Official NMOneSource refused automated access (403); read in a private copy of the statute.
+- Do not keep genetic information or samples without informed written consent, and destroy them promptly when the person asks, unless a legal exception applies. `us/nm/new-mexico-genetic-information/24-21-5`
+  - Who: Any person; insurers and listed exceptions excluded
+  - Law: New Mexico Genetic Information Privacy Act, NMSA 24-21, 24-21-5 · [private copy of the text](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-24/article-21/section-24-21-5), read 2026-12-29
+  - «An individual's genetic information or samples for genetic analysis shall be destroyed promptly upon the specific request by that individual»
+  - Note: Official NMOneSource refused automated access (403); read in a private copy of the statute.
+- Using genetic information in decisions on employment, recruiting, housing or lending, or in serving the public, is unlawful. `us/nm/new-mexico-genetic-information/24-21-4(D)`
+  - Who: Any person
+  - Law: New Mexico Genetic Information Privacy Act, NMSA 24-21, 24-21-4(D) · [private copy of the text](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-24/article-21/section-24-21-4), read 2026-12-29
+  - «It is unlawful for a person to use genetic information in employment, recruiting, housing or lending decisions or in extending public accommodations and services.»
+  - Note: Official NMOneSource refused automated access (403); read in a private copy of the statute.
+- A business may not require a social security number as a condition of buying or leasing, unless the law, a credit, annuity or insurance use applies or the consumer consents, and must restrict which employees can see the numbers. `us/nm/new-mexico-privacy-protection/57-12B-3`
+  - Who: Businesses selling or leasing to New Mexico consumers, and their agents
+  - Law: New Mexico Privacy Protection Act, NMSA 57-12B, 57-12B-3 · [private copy of the text](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-57/article-12b/section-57-12b-3), read 2026-12-29
+  - «no business shall require a consumer's social security number as a condition for the consumer to lease or purchase products»
+  - Note: Official NMOneSource refused automated access (403); read in a private copy of the statute.
+- Never publish a full social security number or print it on receipts, never require it over an unsecured or unencrypted connection or alone to log in, and never refuse business because someone will not allow such a use. `us/nm/new-mexico-privacy-protection/57-12B-4`
+  - Who: Businesses, with exceptions for pre-2006 documents, filings and internal or legally required uses
+  - Law: New Mexico Privacy Protection Act, NMSA 57-12B, 57-12B-4 · [private copy of the text](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-57/article-12b/section-57-12b-4), read 2026-12-29
+  - «printing a social security number on a receipt issued for the purchase of products or services»
+  - Note: Official NMOneSource refused automated access (403); read in a private copy of the statute.
 
 ## minors-privacy
 
-- No national rule found. No state children's or teens' data privacy statute found in chapter 57; federal COPPA and the Unfair Practices Act apply. Looked in: [1](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-57)
+- No national rule found. No state children's or teens' data privacy statute found in chapter 57; federal COPPA and the Unfair Practices Act apply. A 2025 and a 2026 health data or community information bill were reported as not passed (web search, not official). Looked in: [1](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-57)
 
 ## minors-online
 
-- No social media or app store age law was found, but the state used the Unfair Practices Act against a platform over child safety: a jury found wilful violations and awarded $375 million in March 2026. `us/nm/new-mexico-unfair-practices-act/57-12;-State-ex-rel.-Torrez-v.-Meta-Platforms-D-101-CV-2023-02838`
+- No social media or app store age law was found, but the state used the Unfair Practices Act over child safety: a jury found 75,000 violations at $5,000 each, $375 million, against one platform. `us/nm/new-mexico-unfair-practices-act/57-12;-State-ex-rel.-Torrez-v.-Meta-Platforms-D-101-CV-2023-02838`
   - Who: Platforms making safety claims to New Mexico users
-  - Law: New Mexico Unfair Practices Act, NMSA 57-12, 57-12; State ex rel. Torrez v. Meta Platforms, D-101-CV-2023-02838 · [**secondary source, law not read**](https://www.cnbc.com/2026/03/24/jury-reaches-verdict-in-meta-child-safety-trial-in-new-mexico.html), read 2026-12-29
-  - «jury members found that Meta willfully violated the state's unfair practices act»
-  - Note: Press report; the judgment was not read. The defendant announced an appeal.
-- On 6 August 2026 the district court added a $567 million abatement fund and limits on minors' accounts, including a 90-hour monthly ceiling, and refused algorithm redesign. `us/nm/district-court-judgment-public/D-101-CV-2023-02838`
+  - Law: New Mexico Unfair Practices Act, NMSA 57-12, 57-12; State ex rel. Torrez v. Meta Platforms, D-101-CV-2023-02838 · [court](https://nmdoj.gov/wp-content/uploads/D-101-CV-2023-02838-Meta-Judgement.pdf), read 2026-12-29
+  - «the jury concluded that Meta committed 75,000 violations of the UPA and that each of these violations warranted the highest possible penalty of $5,000.00»
+  - Note: Read in the court's judgment of 6 August 2026 (opening, findings on the verdict and the orders cited). Later appeal state not established.
+- On 6 August 2026 the district court ordered a $567 million abatement fund and measures for minors' accounts, including a 90-hour monthly ceiling, for five years; it refused changes to the recommendation algorithm. `us/nm/district-court-judgment-public/D-101-CV-2023-02838`
   - Who: The defendant in that case only
-  - Law: District court judgment (public nuisance), D-101-CV-2023-02838 · [**secondary source, law not read**](https://ppc.land/meta-faces-567-million-abatement-order-over-teen-harm-in-new-mexico/), read 2026-12-29
-  - «no more than 90 hours of use per month, cumulatively across Facebook and Instagram, for accounts belonging to users under 18»
-  - Note: Trade press report; the judgment was not read. Appeal expected; the status of any stay was not checked.
+  - Law: District court judgment (public nuisance), D-101-CV-2023-02838 · [court](https://nmdoj.gov/wp-content/uploads/D-101-CV-2023-02838-Meta-Judgement.pdf), read 2026-12-29
+  - «Meta shall restrict the usage of all such users to not more than 90 hours of use per month cumulatively across Facebook and Instagram.»
+  - Note: Read in the judgment on the attorney general's site (parts, not all 68 pages). The five years are paused during appeals if a bond is paid. Press of September 2026: post-trial motions pending; later state not established.
 - *Opinion, not law.* Can a state get past Section 230 by suing a platform for its own safety claims under a consumer protection act? Carolina Rossini (University of Massachusetts Amherst, 2026-03): Yes in this design: the case targets the company's own representations and design, with users' data-for-service exchange as commerce; she warns money awards alone change little without structural remedies. Against: Eric Goldman (Santa Clara) doubts the nuisance theory: https://www.wsls.com/business/2026/05/04/new-mexico-seeks-child-safety-restrictions-on-meta-apps-and-algorithms-in-trials-2nd-phase/. [Two verdicts in two days: How American courts are rewriting the rules for Big Tech and children](https://theconversation.com/two-verdicts-in-two-days-how-american-courts-are-rewriting-the-rules-for-big-tech-and-children-279401)
 
 ## contract-capacity
@@ -96,16 +116,16 @@ Authorities: [New Mexico Department of Justice](https://www.hopb.co/new-mexico-u
 ## breach
 
 - Notify affected residents as fast as possible and within 45 calendar days of discovering a breach. `us/nm/new-mexico-data-breach/57-12C-6(A)`
-  - Who: Anyone who owns or licenses personal identifying information; GLBA and HIPAA entities and the state are exempt
+  - Who: Anyone who owns or licenses personal identifying information: name plus SSN, licence or government ID number, account or card with its code, or biometric data (57-12C-2). GLBA and HIPAA entities are exempt (57-12C-8)
   - Law: New Mexico Data Breach Notification Act, NMSA 57-12C, 57-12C-6(A) · [private copy of the text](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-57/article-12c/section-57-12c-6), read 2026-12-29
   - «Notification shall be made in the most expedient time possible, but not later than forty-five calendar days following discovery of the security breach»
-  - Note: Official NMOneSource refused automated access (403); read in a private copy of the statute.
+  - Note: Official NMOneSource refused automated access (403); read in a private copy of the statute. Delay is allowed for law enforcement or to scope and secure the system (57-12C-9). State bodies are not covered (57-12C-12).
 - No notice is needed if an appropriate investigation finds no significant risk of identity theft or fraud. `us/nm/new-mexico-data-breach/57-12C-6(B)`
   - Who: Same
   - Law: New Mexico Data Breach Notification Act, NMSA 57-12C, 57-12C-6(B) · [private copy of the text](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-57/article-12c/section-57-12c-6), read 2026-12-29
   - «the security breach does not give rise to a significant risk of identity theft or fraud»
   - Note: Official NMOneSource refused automated access (403); read in a private copy of the statute.
-- A holder of data it does not own must tell the owner within 45 days of discovery. `us/nm/new-mexico-data-breach/57-12C-6(C)`
+- A holder of data it does not own must tell the owner within 45 days of discovery, unless an appropriate investigation finds no significant risk of identity theft or fraud. `us/nm/new-mexico-data-breach/57-12C-6(C)`
   - Who: Service providers
   - Law: New Mexico Data Breach Notification Act, NMSA 57-12C, 57-12C-6(C) · [private copy of the text](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-57/article-12c/section-57-12c-6), read 2026-12-29
   - «shall notify the owner or licensee of the information of any security breach in the most expedient time possible, but not later than forty-five calendar days»
@@ -120,7 +140,7 @@ Authorities: [New Mexico Department of Justice](https://www.hopb.co/new-mexico-u
   - Law: New Mexico Data Breach Notification Act, NMSA 57-12C, 57-12C-7 · [private copy of the text](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-57/article-12c/section-57-12c-7), read 2026-12-29
   - «advice that directs the recipient to review personal account statements and credit reports, as applicable, to detect errors resulting from the security breach»
   - Note: Official NMOneSource refused automated access (403); read in a private copy of the statute.
-- Only the attorney general sues; for knowing or reckless violations the penalty is the greater of $25,000 or, for failed notice, $10 per instance up to $150,000. `us/nm/new-mexico-data-breach/57-12C-11`
+- The attorney general may sue for an injunction and actual losses; for knowing or reckless violations the court may add a civil penalty: the greater of $25,000 or, for failed notice, $10 per instance up to $150,000. `us/nm/new-mexico-data-breach/57-12C-11`
   - Who: Violators
   - Law: New Mexico Data Breach Notification Act, NMSA 57-12C, 57-12C-11 · [private copy of the text](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-57/article-12c/section-57-12c-11), read 2026-12-29
   - «the greater of twenty-five thousand dollars ($25,000) or, in the case of failed notification, ten dollars ($10.00) per instance of failed notification up to a maximum of one hundred fifty thousand dollars»
@@ -133,6 +153,11 @@ Authorities: [New Mexico Department of Justice](https://www.hopb.co/new-mexico-u
   - Law: NMSA 30-12-1 (interference with communications), 30-12-1(C) · [private copy of the text](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-30/article-12/section-30-12-1), read 2026-12-29
   - «reading, interrupting, taking or copying any message, communication or report intended for another by telegraph or telephone without the consent of a sender or intended recipient thereof»
   - Note: Official NMOneSource refused automated access (403); read in a private copy of the statute. The text speaks only of telegraph and telephone; whether it reaches website tracking was not researched.
+- Anyone whose wire or oral communication is unlawfully intercepted, disclosed or used may sue: actual damages of at least $100 per day or $1,000, whichever is higher, plus punitive damages and fees. `us/nm/new-mexico-interception-damages/30-12-11`
+  - Who: Anyone who intercepts, discloses, uses or procures it
+  - Law: New Mexico interception damages, NMSA 30-12-11, 30-12-11 · [private copy of the text](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-30/article-12/section-30-12-11), read 2026-12-29
+  - «be entitled to recover from any such person actual damages, but not less than liquidated damages computed at the rate of one hundred dollars ($100) for each day of violation or one thousand dollars ($1,000)»
+  - Note: Official NMOneSource refused automated access (403); read in a private copy of the statute. Whether courts apply it to website tracking was not researched.
 
 ## data-brokers
 
@@ -148,12 +173,12 @@ Authorities: [New Mexico Department of Justice](https://www.hopb.co/new-mexico-u
 
 ## cooling-off
 
-- A door-to-door sale of $25 or more may be cancelled until midnight of the third business day, even if the buyer invited the seller; it includes courses and seller-initiated phone sales. `us/nm/new-mexico-unfair-practices-act/57-12-21(C)(3)`
-  - Who: Sales agreed away from the seller's place of business, with listed exceptions
+- A sale of $25 or more agreed away from the seller's place of business, after personal solicitation, may be cancelled until midnight of the third business day, even if the buyer invited the seller; it covers courses and seller-initiated phone sales. `us/nm/new-mexico-unfair-practices-act/57-12-21(C)(3)`
+  - Who: Consumer goods and services. Not: prior negotiations at the seller's shop, emergencies and other listed cases; phone sales to someone who already bought from the seller are not "seller-initiated" (57-12-2(B))
   - Law: New Mexico Unfair Practices Act, NMSA 57-12, 57-12-21(C)(3) · [private copy of the text](https://www.hopb.co/new-mexico-unfair-practices-act-chapter-57-article-12), read 2026-12-29
   - «with a purchase price of twenty-five dollars ($25.00) or more, whether under single or multiple contracts, in which the seller or the seller’s representative personally solicits the sale, including those in response to or following an invitation by the buyer»
   - Note: Official NMOneSource refused automated access (403); read in a private copy of the statute.
-- The seller must give a dated receipt or contract in the language of the sales talk, a duplicate cancellation form, and tell the buyer orally; missing steps are deceptive practices. `us/nm/new-mexico-unfair-practices-act/57-12-21(A)`
+- The seller must give a dated receipt or contract in the language of the sales talk and a duplicate cancellation form, and tell the buyer orally. For phone sales the three days start only once the buyer is informed and has the forms. `us/nm/new-mexico-unfair-practices-act/57-12-21(A)`
   - Who: Door-to-door sellers
   - Law: New Mexico Unfair Practices Act, NMSA 57-12, 57-12-21(A) · [private copy of the text](https://www.hopb.co/new-mexico-unfair-practices-act-chapter-57-article-12), read 2026-12-29
   - «fail to inform each buyer orally, at the time the buyer signs the contract or purchases the goods or services, of the right to cancel»
@@ -207,16 +232,16 @@ Authorities: [New Mexico Department of Justice](https://www.hopb.co/new-mexico-u
   - Law: New Mexico Unfair Practices Act, NMSA 57-12, 57-12-22(A) · [private copy of the text](https://www.hopb.co/new-mexico-unfair-practices-act-chapter-57-article-12), read 2026-12-29
   - «unless there is an established business relationship between the persons and the person being called consents to hear the prerecorded message»
   - Note: Official NMOneSource refused automated access (403); read in a private copy of the statute.
-- Unsolicited advertising email needs a free opt-out stated first in the body, a subject beginning "ADV:" ("ADV:ADLT" for adult-only offers), and no further mail after opt-out. `us/nm/new-mexico-unfair-practices-act/57-12-23(B)`
-  - Who: Businesses in New Mexico; recipients without a business or personal relationship or consent
+- The state text demands a free opt-out stated first, "ADV:" subjects ("ADV:ADLT" for adult-only offers) and no mail after opt-out, but federal CAN-SPAM overrides state email rules except those on falsity or deception. Follow CAN-SPAM for email. `us/nm/new-mexico-unfair-practices-act/57-12-23(B)`
+  - Who: Businesses in New Mexico sending advertising email without consent or an existing business or personal relationship
   - Law: New Mexico Unfair Practices Act, NMSA 57-12, 57-12-23(B) · [private copy of the text](https://www.hopb.co/new-mexico-unfair-practices-act-chapter-57-article-12), read 2026-12-29
   - «the subject line of the email includes “ADV:” as the first four characters»
-  - Note: Official NMOneSource refused automated access (403); read in a private copy of the statute. Whether federal CAN-SPAM preempts these labelling rules was not analysed.
-- A recipient who had opted out may sue for actual damages or the greater of $25 per message or $5,000 per day of violation, plus fees. `us/nm/new-mexico-unfair-practices-act/57-12-24(A)`
+  - Note: Official NMOneSource refused automated access (403); read in a private copy of the statute. Preemption: 15 U.S.C. 7707(b)(1), see the federal file; no New Mexico ruling on the point was searched.
+- The state text lets a recipient who opted out sue for actual damages or the greater of $25 per message or $5,000 per day, plus fees. For email, federal CAN-SPAM preemption makes this claim doubtful unless the message was false or deceptive; for fax it stands. `us/nm/new-mexico-unfair-practices-act/57-12-24(A)`
   - Who: Senders of unsolicited email or fax
   - Law: New Mexico Unfair Practices Act, NMSA 57-12, 57-12-24(A) · [private copy of the text](https://www.hopb.co/new-mexico-unfair-practices-act-chapter-57-article-12), read 2026-12-29
   - «statutory damages equal to the greater of twenty-five dollars ($25.00) for each email or facsimile received or five thousand dollars ($5,000) for each day of violation»
-  - Note: Official NMOneSource refused automated access (403); read in a private copy of the statute.
+  - Note: Official NMOneSource refused automated access (403); read in a private copy of the statute. Preemption: 15 U.S.C. 7707(b)(1). No court ruling on this section was searched.
 
 ## consumer-act
 
@@ -225,7 +250,7 @@ Authorities: [New Mexico Department of Justice](https://www.hopb.co/new-mexico-u
   - Law: New Mexico Unfair Practices Act, NMSA 57-12, 57-12-3 · [private copy of the text](https://www.hopb.co/new-mexico-unfair-practices-act-chapter-57-article-12), read 2026-12-29
   - «Unfair or deceptive trade practices and unconscionable trade practices in the conduct of any trade or commerce are unlawful.»
   - Note: Official NMOneSource refused automated access (403); read in a private copy of the statute.
-- Unconscionable means taking advantage, to a grossly unfair degree, of a person's lack of knowledge, ability, experience or capacity, or a gross disparity between value and price. `us/nm/new-mexico-unfair-practices-act/57-12-2(E)`
+- Unconscionable means, to the person's detriment, taking advantage of their lack of knowledge, ability, experience or capacity to a grossly unfair degree, or a gross disparity between value received and price; it includes credit and debt collection. `us/nm/new-mexico-unfair-practices-act/57-12-2(E)`
   - Who: Every business; relevant to children and vulnerable users
   - Law: New Mexico Unfair Practices Act, NMSA 57-12, 57-12-2(E) · [private copy of the text](https://www.hopb.co/new-mexico-unfair-practices-act-chapter-57-article-12), read 2026-12-29
   - «takes advantage of the lack of knowledge, ability, experience or capacity of a person to a grossly unfair degree»
@@ -234,7 +259,7 @@ Authorities: [New Mexico Department of Justice](https://www.hopb.co/new-mexico-u
   - Who: Consumers and others harmed
   - Law: New Mexico Unfair Practices Act, NMSA 57-12, 57-12-10(B) · [private copy of the text](https://www.hopb.co/new-mexico-unfair-practices-act-chapter-57-article-12), read 2026-12-29
   - «may bring an action to recover actual damages or the sum of one hundred dollars ($100), whichever is greater»
-  - Note: Official NMOneSource refused automated access (403); read in a private copy of the statute.
+  - Note: Official NMOneSource refused automated access (403); read in a private copy of the statute. In class actions only the named plaintiffs get the $100 or treble awards; members get actual damages (57-12-10(E)).
 - A winning complainant gets attorney fees; a defendant gets them only if the suit was groundless. An injunction needs no proof of money damage or intent. `us/nm/new-mexico-unfair-practices-act/57-12-10(A)-and-(C)`
   - Who: Parties to private suits
   - Law: New Mexico Unfair Practices Act, NMSA 57-12, 57-12-10(A) and (C) · [private copy of the text](https://www.hopb.co/new-mexico-unfair-practices-act-chapter-57-article-12), read 2026-12-29
@@ -245,7 +270,12 @@ Authorities: [New Mexico Department of Justice](https://www.hopb.co/new-mexico-u
   - Law: New Mexico Unfair Practices Act, NMSA 57-12, 57-12-11 · [private copy of the text](https://www.hopb.co/new-mexico-unfair-practices-act-chapter-57-article-12), read 2026-12-29
   - «a civil penalty of not exceeding five thousand dollars ($5,000) per violation»
   - Note: Official NMOneSource refused automated access (403); read in a private copy of the statute.
+- A false or misleading representation counts when knowingly made and it may deceive; it includes exaggeration, ambiguity or leaving out a material fact, and stating rights or obligations a deal does not involve. `us/nm/new-mexico-unfair-practices-act/57-12-2(D)`
+  - Who: Every business
+  - Law: New Mexico Unfair Practices Act, NMSA 57-12-1 et seq., 57-12-2(D) · [private copy of the text](https://www.hopb.co/new-mexico-unfair-practices-act-chapter-57-article-12), read 2026-12-29
+  - «using exaggeration, innuendo or ambiguity as to a material fact or failing to state a material fact if doing so deceives or tends to deceive»
+  - Note: Official NMOneSource refused automated access (403); read in a private copy of the statute.
 
 ## ai
 
-- No national rule found. No enacted chatbot or automated-decision law found; the official legislature site refused access, so 2025-2026 session laws could not be read. Looked in: [1](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-57)
+- No national rule found. No enacted chatbot or automated-decision law found. nmlegis.gov and NMOneSource refuse automated access; web search only: 2026 bills HB 28, HB 141 and a chatbot safety bill appear not to have passed, and new bills are announced for 2027. Not a reading of the session laws. Looked in: [1](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-57)

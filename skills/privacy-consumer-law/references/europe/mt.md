@@ -2,15 +2,16 @@
 
 Checked on 2026-12-29. Generated from the data files: do not edit.
 
-Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.org.mt) (data protection, ePrivacy, AI Act market surveillance (listed high-risk)) · [Malta Competition and Consumer Affairs Authority (MCCAA), Office for Consumer Affairs](https://mccaa.org.mt) (consumer) · [Commission for the Rights of Persons with Disability (CRPD)](https://www.crpd.org.mt) (accessibility)
+Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.org.mt) (data protection, ePrivacy, AI Act market surveillance (listed high-risk)) · [Malta Competition and Consumer Affairs Authority (MCCAA), Office for Consumer Affairs](https://mccaa.org.mt) (consumer) · [Commission for the Rights of Persons with Disability (CRPD)](https://www.crpd.org.mt) (accessibility) · [Malta Digital Innovation Authority (MDIA)](https://mdia.gov.mt) (AI Act (general) and single point of contact) · [Malta Communications Authority (MCA)](https://www.mca.org.mt) (Digital Services Act coordinator)
 
 **What surprises here**
 
-- Age of digital consent is 13 for online services, but the Civil Code treats everyone under 18 as a minor whose own obligations are generally null if under parental authority.
+- Consent age for online services is 13, but under-18s under parental authority generally cannot bind themselves to contracts.
 - Data protection damages actions must be brought within 12 months of awareness.
-- Email, fax and automated-call marketing needs prior consent in writing, also for business recipients (soft opt-in for own similar products).
-- Distance sales by phone bind the consumer only once signed or consented to in writing; online contracts need a withdrawal function since 19 June 2026.
-- No law on social media age limits, gym contracts or auto-renewal was found: unfair-terms rules apply.
+- Email, fax and automated-call marketing needs prior consent in writing, also to businesses; live calls are opt-out.
+- Phone sales bind only after written consent; online contracts need a withdrawal button since 19 June 2026.
+- Greenwashing (2024/825) and repair (2024/1799) rules were not transposed per the Commission; new trader credit rules are still a draft.
+- No gym-contract or social-media age law was found; unfair-terms rules apply to renewals and injury waivers.
 
 ## authorities
 
@@ -37,7 +38,7 @@ Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.
   - Who: Anyone contracting with young people
   - Law: Civil Code (Cap. 16), 157 · [official text](https://legislation.mt/eli/cap/16/eng/pdf), read 2026-12-29
   - «157. A minor is a person of either sex who has not yet attained the age of e ighteen years.»
-- Obligations entered into by a child under 14 are null; from age 9, what others undertake in the child's favour stays valid. `europe/mt/civil-code-cap-16/969`
+- Obligations entered into by a child under 14 are null; from age 9, what others undertake in the child's favour stays valid. Contracts by under-7s are null. `europe/mt/civil-code-cap-16/969`
   - Who: Anyone contracting with children
   - Law: Civil Code (Cap. 16), 969 · [official text](https://legislation.mt/eli/cap/16/eng/pdf), read 2026-12-29
   - «969. (1) Any obligation entered into by a child under the age of fourteen years is also null. (2) Nevertheless, where the child has attained the age of nine years, the agreement shall be valid in so far as it relates to the obligations entered into by any other person in his favour.»
@@ -65,6 +66,12 @@ Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.
   - Who: Traders dealing with consumers
   - Law: Consumer Affairs Act (Cap. 378), 51B(2) · [official text](https://legislation.mt/eli/cap/378/eng/pdf), read 2026-12-29
   - «commercial practices which are likely to materially distort the economic behaviour only of a clearly identifiable group of consumers who are particularly vulnerable to the practice or the underlying product because of their mental or physical infirmity, age or credulity in a way which the trader could r easonably be expected to foresee, shall be assessed from the perspective of the average member o f that group.»
+- The government consulted (December 2025 to February 2026) on stopping children under 13 from using social media; no law found. **[proposal]** `europe/mt/government-consultation-on/under-13-proposal`
+  - Who: Social media and apps with social features
+  - Law: Government consultation on social media reform, under-13 proposal · [**secondary source, law not read**](https://tvmnews.mt/en/news/should-malta-introduce-restrictions-for-children-on-social-media/), read 2026-12-29
+  - «The consultation, which ended in February, included a proposal for children under 13 to be prevented from accessing social media»
+  - Note: The official green paper site refused access (403); the text was not read.
+- **Not read.** 403 refused. Read the green paper for the proposed age rules and any later outcome.
 
 ## dpo
 
@@ -84,6 +91,7 @@ Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.
   - Who: Insurers, insurance intermediaries
   - Law: Processing of Data concerning Health for Insurance Purposes Regulations (S.L. 586.10), 4(1) · [official text](https://legislation.mt/eli/sl/586.10/eng/pdf), read 2026-12-29
   - «The processing of data concerning health shall be deemed to be in the substantial public interest when such processing is necessary for the purpose of the business of insu rance or insurance distribution activities.»
+- **Not read.** Health-sector secondary processing regulations (S.L. 528.10): the PDF gave no extractable text. Look for conditions on reusing health data.
 
 ## dpia-list
 
@@ -103,6 +111,14 @@ Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.
   - Who: Apps using location
   - Law: IDPC list of processing requiring a DPIA (GDPR Art. 35(4)), item 1(c) · [authority](https://idpc.org.mt/for-organisations/data-protection-impact-assessment/), read 2026-12-29
   - «c. operations concerning the use of geolocation data, including but not limited to, for the purpose of direct marketing;»
+- DPIA required for biometric identification of people in a public space or in a private area open to the public, such as a shop or gym entrance. `europe/mt/idpc-list-of-processing/item-5(a)`
+  - Who: Gyms, clubs, shops, venues using biometrics
+  - Law: IDPC list of processing requiring a DPIA (GDPR Art. 35(4)), item 5(a) · [authority](https://idpc.org.mt/for-organisations/data-protection-impact-assessment/), read 2026-12-29
+  - «a. when the data subjects are in a public space or in a private area accessible to the public;»
+- DPIA required for observing, monitoring or controlling people's behaviour, in particular online. `europe/mt/idpc-list-of-processing/item-1(a)`
+  - Who: Apps, websites, analytics, monitoring tools
+  - Law: IDPC list of processing requiring a DPIA (GDPR Art. 35(4)), item 1(a) · [authority](https://idpc.org.mt/for-organisations/data-protection-impact-assessment/), read 2026-12-29
+  - «a. observing, monitoring or controlling data subjects’ behaviour, in particular, on the online environment;»
 
 ## employees
 
@@ -110,6 +126,18 @@ Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.
   - Who: Employers
   - Law: IDPC list of processing requiring a DPIA (GDPR Art. 35(4)), item 8 · [authority](https://idpc.org.mt/for-organisations/data-protection-impact-assessment/), read 2026-12-29
   - «8. Employee monitoring – Criteria 1 & 7 of WP248: processing of personal data for the purpose of the evaluation or scoring of aspects concerning the employee’s performance at work, or when the processing increases the power imbalance between the data subjects and the data controller»
+- The IDPC says biometric attendance or working-time systems are generally hard for an employer to justify when cards or tokens would do; employee consent is unlikely to be a valid basis. `europe/mt/idpc-employment-sector-faqs/biometric-systems-Q2`
+  - Who: Employers
+  - Law: IDPC Employment Sector FAQs, biometric systems, Q2 · [authority](https://idpc.org.mt/for-organisations/employment-sector/), read 2026-12-29
+  - «Accordingly, it is generally difficult for an employer to justify that the processing of its employees’ biometric data is necessary and cannot be achieved through less intrusive alternatives»
+- Employers generally may not keep police conduct certificates; they may check one, record that conduct is clean, then return or delete it. `europe/mt/idpc-employment-sector-faqs/police-conduct-certificates-Q1`
+  - Who: Employers, including coaching and care providers
+  - Law: IDPC Employment Sector FAQs, police conduct certificates, Q1 · [authority](https://idpc.org.mt/for-organisations/employment-sector/), read 2026-12-29
+  - «the certificate itself should not be retained on file»
+- The IDPC says medical tests of candidates during recruitment have no GDPR legal basis; for chosen candidates, only where the role needs it and after the contract is signed. `europe/mt/idpc-employment-sector-faqs/pre-employment-medical-checks-Q1`
+  - Who: Employers
+  - Law: IDPC Employment Sector FAQs, pre-employment medical checks, Q1 · [authority](https://idpc.org.mt/for-organisations/employment-sector/), read 2026-12-29
+  - «requiring prospective job candidates to undergo medical examinations / testing during the recruitment process is inherently intrusive, and does not satisfy any of the legal bases for the processing of personal data under the Regulation»
 
 ## deceased
 
@@ -117,10 +145,10 @@ Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.
 
 ## privacy-sanctions
 
-- Fines on public authorities are capped, e.g. up to EUR 25,000 per Art. 83(4) violation plus EUR 25 per day. `europe/mt/data-protection-act-cap-586/21(1)`
+- Fines on public authorities are capped: EUR 25,000 per violation plus EUR 25 a day for Art. 83(4) infringements, and EUR 50,000 plus EUR 50 a day for Art. 83(5) or (6). `europe/mt/data-protection-act-cap-586/21`
   - Who: Public authorities and bodies
-  - Law: Data Protection Act (Cap. 586), 21(1) · [official text](https://legislation.mt/eli/cap/586/eng/pdf), read 2026-12-29
-  - «impose an administrative fine o n a public authority or body: Provided that such a fine s hall not exceed twenty-five thousand euro (€25,000) for each violation»
+  - Law: Data Protection Act (Cap. 586), 21 · [official text](https://legislation.mt/eli/cap/586/eng/pdf), read 2026-12-29
+  - «exceed twenty-five thousand euro (€25,000) for each violation … exceed fifty thousand euro (€50,000) for each violation»
 - Giving the Commissioner false information knowingly, or ignoring a lawful investigation request, is a crime: fine EUR 1,250 to 50,000, up to 6 months, or both. `europe/mt/data-protection-act-cap-586/22`
   - Who: Anyone processing personal data
   - Law: Data Protection Act (Cap. 586), 22 · [official text](https://legislation.mt/eli/cap/586/eng/pdf), read 2026-12-29
@@ -159,7 +187,15 @@ Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.
 - Breaches carry an administrative fine of up to EUR 23,293.73 per violation and EUR 2,329.37 per day, imposed by the Commissioner. `europe/mt/processing-of-personal-data/13`
   - Who: Anyone sending marketing or using cookies
   - Law: Processing of Personal Data (Electronic Communications Sector) Regulations (S.L. 586.01), 13 · [official text](https://legislation.mt/eli/sl/586.1/eng/pdf), read 2026-12-29
-  - «13. Any person who contravenes or fails to comply with these regulations shall be liable to an administrative fine not excee ding twenty-three thousand and two hundred and ninety-three euro and seventy-three cents (23,293.73) for each violation»
+  - «shall be liable to an administrative fine not excee ding twenty-three thousand and two hundred and ninety-three euro and seventy-three cents (23,293.73) for each violation and two thousand and three hundred and twenty-nine euro and thirty seve n cents (2,329.37) for each day»
+- Other direct marketing (for example live phone calls) by these communication means must stop, free of charge, when the person asks: an opt-out rule. `europe/mt/processing-of-personal-data/9(3)`
+  - Who: Anyone doing direct marketing, including telemarketing
+  - Law: Processing of Personal Data (Electronic Communications Sector) Regulations (S.L. 586.01), 9(3) · [official text](https://legislation.mt/eli/sl/586.1/eng/pdf), read 2026-12-29
+  - «any other means of communication other than those stated in sub-regulations (1) an d (2) for the purpose of direct marketing shall, at no charge to the subscriber or user, ensure tha t any such communications to a subscriber or user are not sent if the subscriber or user reque sts that such communications cease.»
+- Marketing email is prohibited if it disguises or hides the sender or lacks a valid address for asking to stop. `europe/mt/processing-of-personal-data/9(4)`
+  - Who: Anyone sending marketing email
+  - Law: Processing of Personal Data (Electronic Communications Sector) Regulations (S.L. 586.01), 9(4) · [official text](https://legislation.mt/eli/sl/586.1/eng/pdf), read 2026-12-29
+  - «(4) In all cases the practice of s ending electronic mail for the purposes of direct marketing dis guising or concealing the ident ity of the sender on whose behalf t he communication is made»
 
 ## consumer-definition
 
@@ -171,6 +207,10 @@ Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.
   - Who: Traders selling at a distance or off-premises
   - Law: Consumer Rights Regulations (S.L. 378.17), 2 · [official text](https://legislation.mt/eli/sl/378.17/eng/pdf), read 2026-12-29
   - «"consumer" means any natural pe rson who, in contracts covered by these regulations, is acting for purposes which are outside his trade, business, craft or profession»
+- The digital content rules also apply when the consumer gives personal data instead of paying, unless the data is used only to supply the service or meet legal duties. `europe/mt/digital-content-and-digital/3(2)`
+  - Who: Free apps and digital services
+  - Law: Digital Content and Digital Services Contracts Regulations (S.L. 378.20), 3(2) · [official text](https://legislation.mt/eli/sl/378.20/eng/pdf), read 2026-12-29
+  - «consumer provides or undertakes to provid e personal data to the trader»
 
 ## precontract
 
@@ -190,6 +230,27 @@ Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.
   - Who: Doorstep and off-premises sellers
   - Law: Consumer Rights Regulations (S.L. 378.17), 11 proviso · [official text](https://legislation.mt/eli/sl/378.17/eng/pdf), read 2026-12-29
   - «Provided that the trader may r equest a payment of a deposit not exceeding ten per cent of the price of the goods being the subject of the off-premises contract, which deposit shall not b e payable before fourteen (14) days from the date of the off-prem ises contract, without prejudice to the right of withdrawal»
+- Before an online order is placed, give effective, accessible means to identify and correct input errors (not for contracts made purely by email). `europe/mt/electronic-commerce-act-cap-426/10(2)`
+  - Who: Online shops and apps
+  - Law: Electronic Commerce Act (Cap. 426), 10(2) · [official text](https://legislation.mt/eli/cap/426/eng/pdf), read 2026-12-29
+  - «the service provider shall provide the recipient of the service with effective and accessible technical means to identify and correc t handling and input e rrors and accidental transactions prior to the conclusion of the contract»
+  - Note: Parties who are not consumers may agree otherwise.
+- Terms and conditions given to the customer must be available in a way that lets them be stored and reproduced. `europe/mt/electronic-commerce-act-cap-426/11(3)`
+  - Who: Online shops and apps
+  - Law: Electronic Commerce Act (Cap. 426), 11(3) · [official text](https://legislation.mt/eli/cap/426/eng/pdf), read 2026-12-29
+  - «provides terms and conditions applicable to the contract to the addressee, the service provid er shall make them available to the addressee in a way that allows the addressee to store and reproduce them»
+- Tell the consumer, before a distance or off-premises contract, when the price was personalised by automated decision-making. `europe/mt/consumer-rights-regulations-s-l/5(1)(ea)`
+  - Who: Online traders using personalised pricing
+  - Law: Consumer Rights Regulations (S.L. 378.17), 5(1)(ea) · [official text](https://legislation.mt/eli/sl/378.17/eng/pdf), read 2026-12-29
+  - «that the price was personalised on the basis of automated decision-making»
+- An online marketplace must say how ranking works, whether each third party is a trader, that EU consumer rights do not apply to non-traders, and who carries which obligations. `europe/mt/consumer-rights-regulations-s-l/5A(1)`
+  - Who: Online marketplaces
+  - Law: Consumer Rights Regulations (S.L. 378.17), 5A(1) · [official text](https://legislation.mt/eli/sl/378.17/eng/pdf), read 2026-12-29
+  - «whether the third party offering the goods, services or digital content is a trader or not, on the basis of the declaration of that third party to the provider of the online marketplace»
+- Any extra payment needs the consumer's express consent; one obtained by a pre-ticked or default option must be refunded. `europe/mt/consumer-rights-regulations-s-l/24`
+  - Who: Online shops, bookings, apps
+  - Law: Consumer Rights Regulations (S.L. 378.17), 24 · [official text](https://legislation.mt/eli/sl/378.17/eng/pdf), read 2026-12-29
+  - «If the trader has not obt ained the express consent of the consumer but has inferred it by usin g default options which the consumer is required to reject in ord er to avoid the additional payment»
 
 ## withdrawal
 
@@ -225,6 +286,10 @@ Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.
   - Who: Apps, downloads, streaming
   - Law: Consumer Rights Regulations (S.L. 378.17), 18(m) · [official text](https://legislation.mt/eli/sl/378.17/eng/pdf), read 2026-12-29
   - «(m) contracts for the supply of digital content which is not supplied on a tangible med ium if the performance has begun and, if the contract places the consumer under an obligation to pay, where: (i) the consumer has provided prior express consent to begin the performance during the right of withdrawal period; (ii) the consumer has provided acknowledgement that he thereby loses his right of withdrawal; and (iii) the trader has provided confirmation in»
+- Services the consumer expressly asked to start within the withdrawal period are paid pro rata on withdrawal; without that request or the required information, nothing is owed. `europe/mt/consumer-rights-regulations-s-l/16(3)-(4)`
+  - Who: Gyms, courses, subscriptions sold online
+  - Law: Consumer Rights Regulations (S.L. 378.17), 16(3)-(4) · [official text](https://legislation.mt/eli/sl/378.17/eng/pdf), read 2026-12-29
+  - «the consumer shall pay to the trader an amount which is in proportion to what has been provided until the time the consume r has informed the trader of the exercise of the right of withdra wal»
 
 ## renewal
 
@@ -243,13 +308,26 @@ Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.
   - Who: Traders dealing with consumers
   - Law: Consumer Affairs Act (Cap. 378), 44(2)(k) · [official text](https://legislation.mt/eli/cap/378/eng/pdf), read 2026-12-29
   - «(k) prohibiting the consum er from seeking the cancellation of the contract i f the trader fails to fulfil his obligations;»
+- After ending a digital contract, stop using the consumer's non-personal content except in listed cases, and give it back on request, free, in a common machine-readable format. `europe/mt/digital-content-and-digital/15(3)-(4)`
+  - Who: Apps and digital services
+  - Law: Digital Content and Digital Services Contracts Regulations (S.L. 378.20), 15(3)-(4) · [official text](https://legislation.mt/eli/sl/378.20/eng/pdf), read 2026-12-29
+  - «The consumer shall be entitled to retrieve that digital content free of charge, without hindrance from the trader, within a reasonable time and in a commonly used and machine-readable format»
+- Refunds after a price reduction or termination for faulty digital content are due within 14 days, by the same means of payment, without fees. `europe/mt/digital-content-and-digital/17(1)-(3)`
+  - Who: Apps and digital services
+  - Law: Digital Content and Digital Services Contracts Regulations (S.L. 378.20), 17(1)-(3) · [official text](https://legislation.mt/eli/sl/378.20/eng/pdf), read 2026-12-29
+  - «within fourteen (14) days of the date on which the trader is informed of the consumer’s decision to invo ke the consumer's right for a price re duction or to terminate the cont ract»
+- These regulations do not apply to off-premises contracts worth EUR 30 or less, nor to healthcare, gambling or financial services. `europe/mt/consumer-rights-regulations-s-l/3(3)-(4)`
+  - Who: Health, betting and finance services; small off-premises sales
+  - Law: Consumer Rights Regulations (S.L. 378.17), 3(3)-(4) · [official text](https://legislation.mt/eli/sl/378.17/eng/pdf), read 2026-12-29
+  - «shall not apply to off-premises contracts under which the overall price payable by the consumer does not exceed thirty euro (€30)»
 
 ## price-change
 
-- A price increase clause without a matching right to cancel when the final price is too high is prohibited. `europe/mt/consumer-affairs-act-cap-378/44(2)(p)`
-  - Who: Subscriptions, memberships, sales
+- A clause letting the price of goods be fixed at delivery, or raised without a right to cancel if the final price is too high, is prohibited. `europe/mt/consumer-affairs-act-cap-378/44(2)(p)`
+  - Who: Traders selling goods on terms that allow a later price
   - Law: Consumer Affairs Act (Cap. 378), 44(2)(p) · [official text](https://legislation.mt/eli/cap/378/eng/pdf), read 2026-12-29
   - «(p) providing for the price of goods to be determined at the time of delivery by the trader or allowing him to increase the price without in any case giving the consumer the corresponding right to cancel the contract if the final price is too high in relation to the price agreed when the c ontract was concluded;»
+  - Note: The wording speaks of goods. For services see 44(2)(q) and (n).
 - A price that varies by factors depending only on the trader's will is prohibited. `europe/mt/consumer-affairs-act-cap-378/44(2)(q)`
   - Who: Traders dealing with consumers
   - Law: Consumer Affairs Act (Cap. 378), 44(2)(q) · [official text](https://legislation.mt/eli/cap/378/eng/pdf), read 2026-12-29
@@ -258,6 +336,15 @@ Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.
   - Who: Traders dealing with consumers
   - Law: Consumer Affairs Act (Cap. 378), 44(2)(n) · [official text](https://legislation.mt/eli/cap/378/eng/pdf), read 2026-12-29
   - «(n) enabling the trader to alter the terms of a contract unilaterally, without a valid reason which is specified in the contract;»
+- A continuing digital service may be changed beyond upkeep only if the contract allows it with a valid reason, at no extra cost, with clear notice; a more than minor harm gives 30 days to terminate free. `europe/mt/digital-content-and-digital/18`
+  - Who: Subscriptions to apps and digital services
+  - Law: Digital Content and Digital Services Contracts Regulations (S.L. 378.20), 18 · [official text](https://legislation.mt/eli/sl/378.20/eng/pdf), read 2026-12-29
+  - «terminate the contract free of charge within thirty (30) days of the rece ipt of the information or of the time when the digital content or the digi tal service has been modified by th e trader, whichever is later»
+  - Note: Advance notice on a durable medium is required where the change harms access or use; no termination right if the unchanged version can be kept free.
+- For subscriptions and open-ended contracts, the total price shown before a distance contract must include total costs per billing period (the monthly cost if the rate is fixed). `europe/mt/consumer-rights-regulations-s-l/5(1)(e)`
+  - Who: Subscriptions and memberships sold at a distance
+  - Law: Consumer Rights Regulations (S.L. 378.17), 5(1)(e) · [official text](https://legislation.mt/eli/sl/378.17/eng/pdf), read 2026-12-29
+  - «In the case of a contract of indeterminate duration o r a contract containing a subscription, the total price shall include the total costs per billing period»
 
 ## price-reduction
 
@@ -280,6 +367,18 @@ Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.
   - Who: Traders dealing with consumers
   - Law: Consumer Affairs Act (Cap. 378), 44(2)(cc) · [official text](https://legislation.mt/eli/cap/378/eng/pdf), read 2026-12-29
   - «(cc) excluding or hindering the consumer’s right to take legal action or exercise any other legal remedy, particularly by requiring the consumer to take disputes to arbitration not covered by legal provisions,»
+- A term is unfair if it creates a significant imbalance, makes performance unduly detrimental or unexpectedly different, or is incompatible with good faith. `europe/mt/consumer-affairs-act-cap-378/45(1)`
+  - Who: Traders dealing with consumers
+  - Law: Consumer Affairs Act (Cap. 378), 45(1) · [official text](https://legislation.mt/eli/cap/378/eng/pdf), read 2026-12-29
+  - «(a) creates a significant imbalance between the rights and obligations of the contractin g parties to the detriment of the consumer … (d) is incompatible with the requirements of good faith»
+- Written consumer terms must be in plain, intelligible language; any doubt is read in the consumer's favour. `europe/mt/consumer-affairs-act-cap-378/47(1)-(2)`
+  - Who: Traders dealing with consumers
+  - Law: Consumer Affairs Act (Cap. 378), 47(1)-(2) · [official text](https://legislation.mt/eli/cap/378/eng/pdf), read 2026-12-29
+  - «these terms s hall be written in plain and intelligible language … Where any term is ambivalent or any doubt arises about the meaning of a term, the interpretation most favourable to the consumer shall prevail»
+- A term making a defaulting consumer pay compensation disproportionately high compared with the value of the goods or services is prohibited. `europe/mt/consumer-affairs-act-cap-378/44(2)(g)`
+  - Who: Traders using cancellation or late fees
+  - Law: Consumer Affairs Act (Cap. 378), 44(2)(g) · [official text](https://legislation.mt/eli/cap/378/eng/pdf), read 2026-12-29
+  - «(g) requiring a consumer who fails to fulfil his obligation, to pay to the trader as compensation a sum which is disproportionately high to the value of the goods or services purchased or hired»
 
 ## guarantee
 
@@ -295,6 +394,19 @@ Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.
   - Who: Sellers of goods
   - Law: Consumer Affairs Act (Cap. 378), 79 · [official text](https://legislation.mt/eli/cap/378/eng/pdf), read 2026-12-29
   - «79. In order to benefit from the remedies available under this Part, a consumer shall notify the seller on a durable medium of any lack of conformity within a period of at least two months from the date on which the consumer detec ted such lack of conformity.»
+- For faulty goods the consumer chooses repair or replacement, unless impossible or disproportionate; both are free, within a reasonable time and without significant inconvenience. `europe/mt/consumer-affairs-act-cap-378/75(1)-(2)`
+  - Who: Sellers of goods
+  - Law: Consumer Affairs Act (Cap. 378), 75(1)-(2) · [official text](https://legislation.mt/eli/cap/378/eng/pdf), read 2026-12-29
+  - «the consumer may choose between repair and replacement, unless the remedy chosen would be impossibl»
+- Updates, including security updates, must be supplied to keep a digital product in conformity for the contract period, or as long as the consumer can reasonably expect. `europe/mt/digital-content-and-digital/7(2)`
+  - Who: Apps, digital services, software
+  - Law: Digital Content and Digital Services Contracts Regulations (S.L. 378.20), 7(2) · [official text](https://legislation.mt/eli/sl/378.20/eng/pdf), read 2026-12-29
+  - «The trader shall ensure that the consumer is informed of and supplied with updates, inclu ding security updates, that are necessary to keep the digital c ontent or digital service in con formity, for the period of time»
+- For one-off digital supply, faults showing within two years count, and within one year the trader must prove conformity; for continuous supply both cover the whole contract period. `europe/mt/digital-content-and-digital/10-11`
+  - Who: Apps, digital services, software
+  - Law: Digital Content and Digital Services Contracts Regulations (S.L. 378.20), 10-11 · [official text](https://legislation.mt/eli/sl/378.20/eng/pdf), read 2026-12-29
+  - «shall only be liable for any lack of conformity that becomes apparent within two years … for a lack of conformity which becomes apparent within a period of one year»
+- **Not read.** No Maltese text transposing Directive (EU) 2024/1799 (repair) found; formal notice of 25 September 2026. Look for a longer guarantee after repair.
 
 ## unfair-practices
 
@@ -310,6 +422,19 @@ Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.
   - Who: Marketplaces, shops with reviews
   - Law: Consumer Affairs Act (Cap. 378), First Schedule, para 23b · [official text](https://legislation.mt/eli/cap/378/eng/pdf), read 2026-12-29
   - «23b. Stating that reviews of a product are submitted by consumer s who have actually used or purchased the product without taking reasonabl e and proportionate steps to check that they ori ginate from such consumers.»
+- A service that lets users search offers from different traders must show, in an easily reached section, the main ranking parameters and their relative weight. `europe/mt/consumer-affairs-act-cap-378/51D(3a)`
+  - Who: Marketplaces, booking and comparison apps
+  - Law: Consumer Affairs Act (Cap. 378), 51D(3a) · [official text](https://legislation.mt/eli/cap/378/eng/pdf), read 2026-12-29
+  - «on the main parameters determi ning the ranking of products presente d to the consumer as a result o f the search query and the relative imp ortance of those parameters, a s opposed to other parameters, sha ll be regarded as material»
+- A trader showing consumer reviews must say whether and how it checks that they come from people who used or bought the product. `europe/mt/consumer-affairs-act-cap-378/51D(5)`
+  - Who: Marketplaces, shops, apps with reviews
+  - Law: Consumer Affairs Act (Cap. 378), 51D(5) · [official text](https://legislation.mt/eli/cap/378/eng/pdf), read 2026-12-29
+  - «information about whether and how the trader ensures that the published reviews originate from consumers who have actuall y used or purchased the product»
+- Paid advertising or payment for higher ranking in search results without clear disclosure, and fake or misrepresented reviews or endorsements, are always unfair. `europe/mt/consumer-affairs-act-cap-378/First-Schedule-paras-11a-and-23c`
+  - Who: Marketplaces, apps, advertisers
+  - Law: Consumer Affairs Act (Cap. 378), First Schedule, paras 11a and 23c · [official text](https://legislation.mt/eli/cap/378/eng/pdf), read 2026-12-29
+  - «without clearly disclosing any paid advertisement or payment sp ecifically for achieving higher ranking of products w ithin the search results … 23c. Submitting or commissioning another legal or natural person to submit false consumer reviews or endorsements»
+- **Not read.** No Maltese text transposing Directive (EU) 2024/825 found; the Commission sent Malta a formal notice on 28 May 2026. Check for a later legal notice before 27 September 2026 duties are relied on.
 
 ## complaints
 
@@ -317,10 +442,10 @@ Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.
   - Who: Traders dealing with consumers
   - Law: Consumer Affairs Act (Cap. 378), 43B · [official text](https://legislation.mt/eli/cap/378/eng/pdf), read 2026-12-29
   - «43B. Consumers shall have the right to have access to ADR procedures with regard to disput es that they may have with trad ers:»
-- The Consumer Claims Tribunal hears consumer claims up to EUR 10,000; going there is at the consumer's option. `europe/mt/consumer-affairs-act-cap-378/20(1)`
+- The Consumer Claims Tribunal hears consumer claims about goods or services up to EUR 10,000; the consumer chooses between the tribunal and the ordinary courts. `europe/mt/consumer-affairs-act-cap-378/20(1)`
   - Who: Traders dealing with consumers
   - Law: Consumer Affairs Act (Cap. 378), 20(1) · [official text](https://legislation.mt/eli/cap/378/eng/pdf), read 2026-12-29
-  - «20. (1) A tribunal shall have jurisdiction to hear and determine claims made by consumers against traders where the value of the claim, exclusive of interests and costs, does not exceed ten thousand euro (€10,000)»
+  - «does not exceed ten thousand euro (€10,000) … The jurisdiction of a tribunal shall not be exclusive, and i t shall be at the option of the consumer whether to bring an acti on against a trader before a tribun al or before the ordinary court»
 - The Tribunal may award EUR 35 to 500 in moral damages for distress and inconvenience. `europe/mt/consumer-affairs-act-cap-378/21`
   - Who: Traders dealing with consumers
   - Law: Consumer Affairs Act (Cap. 378), 21 · [official text](https://legislation.mt/eli/cap/378/eng/pdf), read 2026-12-29
@@ -329,10 +454,15 @@ Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.
   - Who: Traders facing collective redress
   - Law: Representative Actions (Consumers) Act (Cap. 635), 5(3) · [official text](https://legislation.mt/eli/cap/635/eng/pdf), read 2026-12-29
   - «those consumer associatio ns registered according to Pa rt IV of the Consumer Affairs Act shall be designated as qualified entities for the purposes of this Act , upon their request.»
-- Malta chose an opt-in model for consumer representative redress actions. `europe/mt/representative-actions-consumers/mechanism`
+- Consumer representative actions for redress work by opt-in: a consumer who has not opted in by the set date can join later only with the Civil Court's permission. `europe/mt/representative-actions-consumers/8(13)(a)`
   - Who: Traders facing collective redress
-  - Law: Representative Actions (Consumers) Act 2023 (Act XVII of 2023), as described by Ganado Advocates, mechanism · [**secondary source, law not read**](https://ganado.com/representative-actions-directive-transposed-into-maltese-law/), read 2026-12-29
-  - «Malta has decided to impose an opt-in mechanism, rather than an opt-out for such representative actions.»
+  - Law: Representative Actions (Consumers) Act (Cap. 635), 8(13)(a) · [official text](https://legislation.mt/eli/cap/635/eng/pdf), read 2026-12-29
+  - «A consumer who does not opt-in in accordance with the proviso in sub-article (8) may not do so after the specifie d date, except with the permission of the Civil Court»
+  - Note: Consumers not habitually resident in Malta must expressly state they wish to be represented.
+- Before going to the Consumer Claims Tribunal, the claim must first be referred to the Director General or a registered consumer association; after 15 working days without full agreement it can be filed. `europe/mt/consumer-affairs-act-cap-378/23(4)`
+  - Who: Traders dealing with consumers
+  - Law: Consumer Affairs Act (Cap. 378), 23(4) · [official text](https://legislation.mt/eli/cap/378/eng/pdf), read 2026-12-29
+  - «(b) If no agreement is reached on all the issues in dispute within fifteen working days from when the claim was referred to the Director General or the registered consumer association, as the case may be, by the party, that party may then present its claim»
 
 ## language
 
@@ -340,14 +470,14 @@ Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.
   - Who: Traders selling at a distance or off-premises
   - Law: Consumer Rights Regulations (S.L. 378.17), 5(1) · [official text](https://legislation.mt/eli/sl/378.17/eng/pdf), read 2026-12-29
   - «comprehensible manner and in at least one of the official langu ages of Malta»
-- A commercial guarantee statement must be in at least one official language of Malta. `europe/mt/consumer-affairs-act-cap-378/83(2)(a)`
+- A commercial guarantee statement must be in at least one official language of Malta. `europe/mt/consumer-affairs-act-cap-378/83(1)(a)`
   - Who: Sellers and producers giving guarantees
-  - Law: Consumer Affairs Act (Cap. 378), 83(2)(a) · [official text](https://legislation.mt/eli/cap/378/eng/pdf), read 2026-12-29
+  - Law: Consumer Affairs Act (Cap. 378), 83(1)(a) · [official text](https://legislation.mt/eli/cap/378/eng/pdf), read 2026-12-29
   - «(a) be formulated in at least one of the official languages of Malta;»
 
 ## imprint
 
-- An online service provider must make its name, geographic address, contact details including email and register details easily, directly and permanently accessible. `europe/mt/electronic-commerce-act-cap-426/8C(1)`
+- An online service provider must show, easily and permanently: name, geographic address, contact details with email, register entry, supervisory authority or professional body if any, VAT number, and how to register a choice about unsolicited commercial messages. `europe/mt/electronic-commerce-act-cap-426/8C(1)`
   - Who: Websites and apps
   - Law: Electronic Commerce Act (Cap. 426), 8C(1) · [official text](https://legislation.mt/eli/cap/426/eng/pdf), read 2026-12-29
   - «8C. (1) Without prejudice to other information requirements as may be established at law, a service provider shall make availa ble to the recipient of the service and where appropriate or reques ted, to the enforcement authority responsible at law in ensuring compliance, including where appli cable to the competent regulat or, in a form and manner which is easily, directly and permanently accessible, the follo wing information:»
@@ -355,6 +485,10 @@ Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.
   - Who: Websites and apps
   - Law: Electronic Commerce Act (Cap. 426), 8C(2) · [official text](https://legislation.mt/eli/cap/426/eng/pdf), read 2026-12-29
   - «(2) Where the service provider refers to prices, such prices shall be indicated clearly and unambiguously and, in particular , shall indicate whether they are inclusive of any tax, however s o described, and delivery costs.»
+- Commercial communications from an online service must be clearly identifiable as such and clearly name the person on whose behalf they are made. `europe/mt/electronic-commerce-act-cap-426/8D`
+  - Who: Websites, apps, marketing emails
+  - Law: Electronic Commerce Act (Cap. 426), 8D · [official text](https://legislation.mt/eli/cap/426/eng/pdf), read 2026-12-29
+  - «(a) be clearly identified as a commercial communication; (b) clearly identify the person on whose behalf the commercial communication is made»
 
 ## accessibility
 
@@ -366,10 +500,14 @@ Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.
   - Who: Services with under 10 staff and up to EUR 2m
   - Law: Accessibility Measures (European Accessibility Act) Regulations (S.L. 627.03), 4(5) · [official text](https://legislation.mt/eli/sl/627.3/eng/pdf), read 2026-12-29
   - «(5) Microenterprises providing services shall be exempt from complying with the accessibility requirements»
+- E-commerce services, meaning services through websites and mobile apps with a view to concluding a consumer contract, are covered. `europe/mt/accessibility-measures-european/2-"e-commerce-services"`
+  - Who: Online shops, booking and subscription apps
+  - Law: Accessibility Measures (European Accessibility Act) Regulations (S.L. 627.03), 2, "e-commerce services" · [official text](https://legislation.mt/eli/sl/627.3/eng/pdf), read 2026-12-29
+  - «"e-commerce services " means services provided at a distance, through websites and mobile devic e-based services by electronic means and at the individual request of a consumer with a view t o concluding a consumer contract»
 
 ## memberships
 
-- A term letting the trader keep sums when the consumer does not perform, without equal compensation when the trader cancels, is prohibited. `europe/mt/consumer-affairs-act-cap-378/44(2)(f)`
+- A term letting the trader keep money when the consumer decides not to conclude or perform, without equal compensation when the trader cancels, is prohibited. `europe/mt/consumer-affairs-act-cap-378/44(2)(f)`
   - Who: Gyms, clubs, courses, deposits
   - Law: Consumer Affairs Act (Cap. 378), 44(2)(f) · [official text](https://legislation.mt/eli/cap/378/eng/pdf), read 2026-12-29
   - «(f) allowing the trader to retain sums paid by the consumer if the consumer decides not to conclude or CONSUMER AFF AIRS [CAP. 378. 41 perform the contract, without providing for the consumer to receive compe nsation of an equivalent amount from the trader where the trader is the party cancelling the contract;»
@@ -377,6 +515,10 @@ Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.
   - Who: Gyms, clubs, course providers
   - Law: Consumer Affairs Act (Cap. 378), 2 · [official text](https://legislation.mt/eli/cap/378/eng/pdf), read 2026-12-29
   - «"services" includes the provision, in the course of or in furtherance of a trade, business, craft or profession, of any k ind of educational, professional or in struction courses, facilities fo r entertainment, amusement, recreation, sports and cultural activities, beauty, health and nutrition-related programmes, ho spital and nursing services, accommodation and analogous facilities»
+- Terms excluding or limiting a trader's liability for a consumer's death or personal injury caused by its act or omission are prohibited, so injury waivers do not work. `europe/mt/consumer-affairs-act-cap-378/44(2)(y)`
+  - Who: Gyms, sports providers, events
+  - Law: Consumer Affairs Act (Cap. 378), 44(2)(y) · [official text](https://legislation.mt/eli/cap/378/eng/pdf), read 2026-12-29
+  - «(y) excluding or limiting the legal liability of a trader or supplier in the event of the death of a consumer or personal injury to the latter resulting from an act or omission of that trader or supplier»
 
 ## sector-duties
 
@@ -384,6 +526,37 @@ Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.
   - Who: Schools and education providers
   - Law: Processing of Personal Data (Education Sector) Regulations (S.L. 586.07), 5(5) · [official text](https://legislation.mt/eli/sl/586.7/eng/pdf), read 2026-12-29
   - «(5) Educational institutions may process visual images provided that consent is obtained from the students themselves if applicable, or from the pa rents or legal guardians.»
+- The IDPC says CCTV footage should generally not be kept for more than a few days unless a longer period is justified. `europe/mt/idpc-cctv-guidelines/retention`
+  - Who: Anyone using CCTV
+  - Law: IDPC CCTV Guidelines, retention · [authority](https://idpc.org.mt/for-individuals/cctv/), read 2026-12-29
+  - «In general, CCTV recordings should not be kept for more than a few days, unless the controller is able to justify a longer retention period based on justifiable grounds»
+  - Note: The same page treats pan-tilt-zoom cameras as generally not GDPR-compliant and audio recording as rarely justifiable.
+- Teachers, school administrators and others acting in loco parentis may process information about a minor in the minor's best interest; parental consent is not needed if asking could harm that interest. `europe/mt/processing-of-personal-data/2(1)-(2)`
+  - Who: Schools, coaches, care and course providers
+  - Law: Processing of Personal Data (Protection of Minors) Regulations (S.L. 586.04), 2(1)-(2) · [official text](https://legislation.mt/eli/sl/586.4/eng/pdf), read 2026-12-29
+  - «the consent by the parents or other legal guardian of the minor sha ll not be required if this may be prejudicial to the best interest of the minor»
+  - Note: In that case the parents get no access to the data (reg. 2(3)).
+- The Malta Communications Authority is the Digital Services Act coordinator. `europe/mt/the-digital-services-designation/3`
+  - Who: Intermediaries, hosting, online platforms
+  - Law: The Digital Services (Designation and Enforcement) Order (S.L. 418.05), 3 · [official text](https://legislation.mt/eli/sl/418.5/eng/pdf), read 2026-12-29
+  - «the Authority is designated as the Digital Services Coordinator for Malta»
+- Hosting providers in Malta must notify the Authority in writing within seven days of starting the service. `europe/mt/the-digital-services-designation/8`
+  - Who: Hosting services, apps storing user content
+  - Law: The Digital Services (Designation and Enforcement) Order (S.L. 418.05), 8 · [official text](https://legislation.mt/eli/sl/418.5/eng/pdf), read 2026-12-29
+  - «who commence the provision of such service subsequent to the 17 th February 2024, within seven (7) days from the commence ment of such service»
+- The consumer authority says a voucher's conditions, expiry date included, must be made clear at purchase; an undisclosed expiry date does not apply. `europe/mt/mccaa-faq-services-vouchers-and/voucher-expiry`
+  - Who: Gift cards, class passes, vouchers
+  - Law: MCCAA FAQ, Services Vouchers and Digital Products, voucher expiry · [authority](https://mccaa.org.mt/faq_category/services-vouchers-and-digital-products/), read 2026-12-29
+  - «Any conditions about using a voucher, including an expiry date, must be clearly communicated at the time of purchase»
+- Draft Consumer Credit Regulations, 2026 (not yet law as far as found) would require non-bank creditors and intermediaries to register with the consumer authority, among other CCD II duties. **[proposal]** `europe/mt/draft-consumer-credit/draft-reg.-40`
+  - Who: Traders offering instalments or pay-later credit
+  - Law: Draft Consumer Credit Regulations, 2026 (MCCAA user guidelines), draft reg. 40 · [authority](https://jjl97x.infiniteuploads.cloud/2026/12/User-Guidelines-%E2%80%93-Consumer-Credit-Directive-II-CCD-II.pdf), read 2026-12-29
+  - «Any creditor or credit intermediary offering credit products falling within the scope of the regulations shall apply for registration with the Office for Consumer Affairs»
+  - Note: The guidance, linked from the MCCAA site, still calls it a draft legal notice. Banks and e-money firms fall under MFSA rules, not read.
+- Today's Consumer Credit Regulations cover non-licensed creditors; instalments for continuing services or repeat supply of the same goods are not "credit". `europe/mt/consumer-credit-regulations-s-l/3-"credit-agreement"`
+  - Who: Gyms, courses and shops selling on instalments
+  - Law: Consumer Credit Regulations (S.L. 378.12), 3, "credit agreement" · [official text](https://legislation.mt/eli/sl/378.12/eng/pdf), read 2026-12-29
+  - «except for agreements for the pr ovision on a continuing basis o f services or for the supply of go ods of the same kind, where the consumer pays for such services or goods for the duration of th eir provision by means of instalments»
 
 ## ai
 
@@ -391,6 +564,18 @@ Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.
   - Who: Providers and deployers of high-risk AI
   - Law: Designation of the IDPC as AI Act market surveillance authority (S.L. 586.14, L.N. 227 of 2025), 3 · [official text](https://legislation.mt/eli/sl/586.14/eng/pdf), read 2026-12-29
   - «3. The Commissioner shall be designated as the market surveillance authority for the purpose of Regulation (EU) 2024/ 1689 for the following high-risk AI systems:»
+- The Malta Digital Innovation Authority is the general AI Act market surveillance authority and single point of contact, unless another body is designated. `europe/mt/artificial-intelligence/3`
+  - Who: Providers and deployers of AI
+  - Law: Artificial Intelligence Regulations, 2025 (L.N. 226 of 2025), 3 · [official text](https://legislation.mt/eli/ln/2025/226/eng/pdf), read 2026-12-29
+  - «The Malta Digital Innovation Authority shall, unless otherwise provided in these regulations or any other law, be de signated as a market surveillance author ity»
+- AI Act breaches can cost up to EUR 350,000 or, for undertakings, 1% of worldwide turnover if higher, plus EUR 12,000 a day, without prejudice to the AI Act's own penalties. `europe/mt/artificial-intelligence/11(1)-(2)`
+  - Who: Operators of AI systems
+  - Law: Artificial Intelligence Regulations, 2025 (L.N. 226 of 2025), 11(1)-(2) · [official text](https://legislation.mt/eli/ln/2025/226/eng/pdf), read 2026-12-29
+  - «shall be liable to an administrative penalty of up to three hundred and fifty thousand euro (€350,00 0) for each infringement or, in the case where the offender is an unde rtaking, up to one per cent (1%) of its total worldwide annual turnover for th e preceding financial year, whichever is higher»
+- High-risk AI systems of Annex III point 2 (critical infrastructure) must be registered with the Malta Digital Innovation Authority. `europe/mt/artificial-intelligence/8`
+  - Who: Providers of critical-infrastructure AI
+  - Law: Artificial Intelligence Regulations, 2025 (L.N. 226 of 2025), 8 · [official text](https://legislation.mt/eli/ln/2025/226/eng/pdf), read 2026-12-29
+  - «register high-risk AI systems referred to in point 2 of Annex III of Regulation (EU) 2024/1689 with the Malta Digital Innovation Authority»
 
 ## consumer-sanctions
 
@@ -401,16 +586,20 @@ Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.
 - Civil Court penalties for Consumer Affairs Act infringements: EUR 470 to 47,000 each, plus daily EUR 120-230 for ignoring a compliance order. `europe/mt/consumer-affairs-act-cap-378/106A(2)`
   - Who: Traders dealing with consumers
   - Law: Consumer Affairs Act (Cap. 378), 106A(2) · [official text](https://legislation.mt/eli/cap/378/eng/pdf), read 2026-12-29
-  - «(2) A penalty imposed for an infringement under sub-article (1) shall not be less than four hundred and seventy euro (€470) and not more than forty-seven thousand euro (€47,000):»
+  - «A penalty imposed for an infringement under sub-article (1) shall not be less than four hundred and seventy euro (€470) and not more than forty-seven thousand euro (€47,000) … also impose a daily pen alty of not less than one hundred and twenty euro (€120) and of not mor e than two hundred and thirty euro (€230) for each day of non-complian ce: Provided further that in the case of non-compliance»
 - Offences against the Act or its regulations without their own penalty: fine EUR 470 to 47,000 on conviction. `europe/mt/consumer-affairs-act-cap-378/106`
   - Who: Traders dealing with consumers
   - Law: Consumer Affairs Act (Cap. 378), 106 · [official text](https://legislation.mt/eli/cap/378/eng/pdf), read 2026-12-29
   - «106. A person found guilty of an offence against this Act or of any regulation made thereunder shall, unless a different punishment is prescribed therefor, on conviction be liable to a fine ( multa) of not less than four hundred and seventy euro (€470) and not more than for ty- seven thousand euro (€47,000).»
-- Breaching the Consumer Rights Regulations carries civil court penalties of EUR 500 to EUR 47,000. `europe/mt/consumer-rights-regulations-s-l/penalties-and-right-of-appeal`
+- Breaching the Consumer Rights Regulations carries civil court penalties of EUR 500 to EUR 47,000. `europe/mt/consumer-rights-regulations-s-l/27(1)`
   - Who: Traders selling at a distance or off-premises
-  - Law: Consumer Rights Regulations (S.L. 378.17), penalties and right of appeal · [official text](https://legislation.mt/eli/sl/378.17/eng/pdf), read 2026-12-29
+  - Law: Consumer Rights Regulations (S.L. 378.17), 27(1) · [official text](https://legislation.mt/eli/sl/378.17/eng/pdf), read 2026-12-29
   - «penalties of not less than five hundred euro (€500) and not mor e than forty-seven thousand euro (€47,000) on any person who fails to»
-- Cross-border coordinated cases under the CPC Regulation: penalty up to 4% of annual turnover in the states concerned; up to EUR 2 million if turnover is unknown. `europe/mt/consumer-affairs-act-cap-378/106A(3)-proviso`
+- In EU coordinated enforcement (CPC Regulation Art. 21), breaches of the unfair-terms rules, unfair-practices rules or Consumer Rights Regulations can cost up to 4% of annual turnover, or up to EUR 2 million if turnover is unknown. `europe/mt/consumer-affairs-act-cap-378/106A(3)-proviso`
   - Who: Traders dealing with consumers
   - Law: Consumer Affairs Act (Cap. 378), 106A(3) proviso · [official text](https://legislation.mt/eli/cap/378/eng/pdf), read 2026-12-29
   - «penalty up to a maximum of four percent (4%) of the seller’s, t rader's or supplier’s annual turnover in t he Member State or Member Sta tes»
+- Digital Services Act fines go up to 6% of worldwide annual turnover (1% for wrong or missing information or refused inspection), with periodic payments up to 5% of daily turnover. `europe/mt/the-digital-services-designation/13`
+  - Who: Intermediaries and online platforms
+  - Law: The Digital Services (Designation and Enforcement) Order (S.L. 418.05), 13 · [official text](https://legislation.mt/eli/sl/418.5/eng/pdf), read 2026-12-29
+  - «six per cent (6%) of the annual worldwide turnover of the provider of intermediary services concerned in the preceding financial year»

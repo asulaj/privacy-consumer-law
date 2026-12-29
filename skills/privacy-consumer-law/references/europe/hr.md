@@ -9,9 +9,9 @@ Authorities: [Agencija za zaštitu osobnih podataka (AZOP)](https://azop.hr/) (d
 - Online consent age is 16 for children resident in Croatia.
 - Employers with 20 or more workers must appoint a trusted person to oversee staff data, besides any GDPR DPO.
 - Unlawful processing of personal data is a crime, up to 3 years when the victim is a child or the data are sensitive.
-- Written complaints must be answered within 15 days; information must be in Croatian.
-- Online traders need a withdrawal button since 19 June 2026.
-- Traders taking advance payments for delivery beyond 30 days owe the consumer interest.
+- Since 17 November 2026 traders must show a reference price and publish machine-readable price lists on their websites.
+- Written complaints must be answered within 15 days; pre-contract information must be in Croatian.
+- Online traders need a withdrawal button since 19 June 2026; biometric check-in of members needs explicit consent.
 
 ## authorities
 
@@ -64,11 +64,15 @@ Authorities: [Agencija za zaštitu osobnih podataka (AZOP)](https://azop.hr/) (d
   - Who: Social networks and their users (planned).
   - Law: Government statement reported in the press (no draft published), - · [**secondary source, law not read**](https://trend.com.hr/2026/11/06/habijan-idemo-u-smjeru-da-do-13-godine-postoji-ogranicenje-drustvenih-mreza/), read 2026-12-29
   - «djeci mlađoj od 13 godina pristup bi bio ograničen, dok bi djeca od 13 do 15 godina društvene mreže mogla koristiti uz nadzor roditelja ili skrbnika»
-  - Note: Press report only; no official draft or government page was opened. An opposition bill (under-15s need parental consent) was reported as not backed by the government in March 2026.
+  - Note: Press report only (status of the text not official). A working group on a law on protecting children in the digital environment met on 21 September 2026 (reported secondhand); no draft text was found. The EU KIDS Act (13/15) is only a Commission proposal.
 - Advertising that directly exhorts children to buy, or to persuade parents or other adults to buy for them, is an aggressive commercial practice. `europe/hr/zakon-o-zastiti-potrosaca-nn-19/40(1)-point-5`
   - Who: Any trader advertising to consumers, including apps for children.
   - Law: Zakon o zaštiti potrošača, NN 19/22, 59/23, 59/26, 40(1) point 5 · [private copy of the text](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da), read 2026-12-29
   - «oglašavanje kojim se djecu izravno navodi na to da kupe oglašavani proizvod ili da nagovore svoje roditelje ili druge punoljetne osobe da im kupe oglašavani proizvod»
+- Video-sharing platforms under Croatian jurisdiction must take measures such as age verification and parental controls against harmful content, and may not use minors' data collected that way for marketing, profiling or behavioural ads. `europe/hr/zakon-o-elektronickim-medijima/96(7)-(8)`
+  - Who: Video-sharing platform providers.
+  - Law: Zakon o elektroničkim medijima, NN 111/21 (consolidated), 96(7)-(8) · [private copy of the text](https://www.zakon.hr/z/196/zakon-o-elektronickim-medijima), read 2026-12-29
+  - «ne smiju se obrađivati u komercijalne svrhe, kao što je izravni marketing, izrada profila i ciljano bihevioralno oglašavanje»
 
 ## dpo
 
@@ -142,6 +146,11 @@ Authorities: [Agencija za zaštitu osobnih podataka (AZOP)](https://azop.hr/) (d
   - Law: Zakon o provedbi Opće uredbe o zaštiti podataka, NN 42/18, 27 and 29 · [official text](https://narodne-novine.nn.hr/clanci/sluzbeni/2018_05_42_805.html), read 2026-12-29
   - «Snimke dobivene putem videonadzora mogu se čuvati najviše šest mjeseci, osim ako je drugim zakonom propisan duži rok čuvanja ili ako su dokaz u sudskom, upravnom, arbitražnom ili drugom istovrijednom postupku.»
   - Note: Art. 28(4) also requires an automated access log for footage.
+- Digital labour platforms and aggregators may not process workers' private conversations or emotional or psychological state, health data (except as data protection law allows), or data from times when the person is neither working nor offering to work. `europe/hr/zakon-o-radu-consolidated/221.j`
+  - Who: Digital labour platforms and aggregators with workers (for example a marketplace of coaches).
+  - Law: Zakon o radu (consolidated), 221.j · [private copy of the text](https://www.zakon.hr/z/307/Zakon-o-radu), read 2026-12-29
+  - «Digitalna radna platforma i agregator, radi zaštite privatnosti radnika u skladu s člankom 29. ovoga Zakona, pri obradi osobnih podataka ne smije»
+  - Note: The chapter also requires telling workers how the automated system assigns, monitors and rates them (221.g) and a human review of its decisions (221.i).
 
 ## deceased
 
@@ -157,7 +166,7 @@ Authorities: [Agencija za zaštitu osobnih podataka (AZOP)](https://azop.hr/) (d
   - Who: Anyone.
   - Law: Kazneni zakon (consolidated), 146(1)-(3) · [private copy of the text](https://www.zakon.hr/z/98/Kazneni-zakon), read 2026-12-29
   - «Tko protivno uvjetima određenima u zakonu prikuplja, obrađuje ili koristi osobne podatke fizičkih osoba, kaznit će se kaznom zatvora do jedne godine.»
-  - Note: Text read in the private consolidated version (zakon.hr, database updated 26.12.2026); the official Narodne novine publishes originals and amendments separately.
+  - Note: Text read in the private consolidated version (zakon.hr, database updated 26.12.2026); the official Narodne novine publishes originals and amendments separately. Officials and persons with public authority face 6 months to 5 years (146(4)). The amending act NN 149/2026 (from 1.1.2027) was opened and does not mention art. 146.
 - A data subject may mandate a non-profit organisation active in data protection to lodge complaints and to exercise the rights under GDPR Articles 77-79 and 82 on their behalf. `europe/hr/zakon-o-provedbi-opce-uredbe-o/41`
   - Who: Data subjects and NGOs.
   - Law: Zakon o provedbi Opće uredbe o zaštiti podataka, NN 42/18, 41 · [official text](https://narodne-novine.nn.hr/clanci/sluzbeni/2018_05_42_805.html), read 2026-12-29
@@ -167,6 +176,11 @@ Authorities: [Agencija za zaštitu osobnih podataka (AZOP)](https://azop.hr/) (d
   - Law: Zakon o provedbi Opće uredbe o zaštiti podataka, NN 42/18, 48 · [official text](https://narodne-novine.nn.hr/clanci/sluzbeni/2018_05_42_805.html), read 2026-12-29
   - «Pravomoćno rješenje objavljuje se na mrežnim stranicama Agencije bez anonimiziranja podataka o počinitelju»
   - Note: The threshold is written in kuna (100,000) in the 2018 text.
+- Not marking video-surveilled premises as required, not keeping the automated log of access to footage, or misusing footage is fined up to HRK 50,000 (the amount in the 2018 text), on top of GDPR fines. `europe/hr/zakon-o-provedbi-opce-uredbe-o/51`
+  - Who: Controllers, processors and persons with access to footage.
+  - Law: Zakon o provedbi Opće uredbe o zaštiti podataka, NN 42/18, 51 · [official text](https://narodne-novine.nn.hr/clanci/sluzbeni/2018_05_42_805.html), read 2026-12-29
+  - «Upravnom novčanom kaznom u iznosu do 50.000,00 kuna kaznit će se: – voditelj obrade i izvršitelj obrade koji ne označe objekt»
+  - Note: Also 28(4) access log and 28(2) misuse.
 
 ## cookies
 
@@ -183,7 +197,12 @@ Authorities: [Agencija za zaštitu osobnih podataka (AZOP)](https://azop.hr/) (d
   - Who: Legal persons operating websites or apps.
   - Law: Zakon o elektroničkim komunikacijama, NN 76/22, 14/24, 45/26, penalty provisions, point referring to 43(4) · [private copy of the text](https://www.zakon.hr/z/182/Zakon-o-elektroni%C4%8Dkim-komunikacijama), read 2026-12-29
   - «Novčanom kaznom u iznosu od 13.270,00 do 132.720,00 eura kaznit će se za prekršaj pravna osoba koja»
-  - Note: The same list contains the 43(4) offence; the quote shows the fine band.
+  - Note: Same band for misdemeanours under 43(4) and 50(1)-(3). The responsible person in the company is fined EUR 2,650 to 13,270, as is a natural person.
+- AZOP: the first layer of a cookie banner must let the user accept or reject all cookies in one step, with both buttons designed alike; a settings link must sit in the footer of every page; closing the banner with X means no cookies. `europe/hr/azop-guidance-on-cookies-updated/-#2`
+  - Who: Websites and apps.
+  - Law: AZOP guidance on cookies (updated 6 August 2024), - · [authority](https://azop.hr/obrada-osobnih-podataka-kolacici/), read 2026-12-29
+  - «omoguće ispitaniku da na jednostavan način, u jednom koraku prihvate ili odbiju sve kolačiće na Internet mjestu»
+  - Note: Guidance, not statute; it also says no cookie needing consent may be stored before consent.
 
 ## marketing
 
@@ -208,6 +227,16 @@ Authorities: [Agencija za zaštitu osobnih podataka (AZOP)](https://azop.hr/) (d
   - Who: Traders using printed or postal advertising.
   - Law: Zakon o zaštiti potrošača, NN 19/22, 59/23, 59/26, 18(1)-(3) · [private copy of the text](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da), read 2026-12-29
   - «Zabranjeno je dostavljanje oglasnih poruka i materijala putem pošte potrošaču koji je trgovcu nedvosmisleno i izričito izjavio takvu zabranu.»
+- Marketing email or SMS must not hide or misstate who sends it, must give a valid address or number for a free opt-out, and must not lead to pages breaking e-commerce rules. `europe/hr/zakon-o-elektronickim/50(3)`
+  - Who: Anyone sending marketing.
+  - Law: Zakon o elektroničkim komunikacijama, NN 76/22, 14/24, 45/26, 50(3) · [private copy of the text](https://www.zakon.hr/z/182/Zakon-o-elektroni%C4%8Dkim-komunikacijama), read 2026-12-29
+  - «kao i slanje elektroničke pošte ili poruka bez ispravne adrese elektroničke pošte ili broja na koji primatelj može, bez naknade, poslati zahtjev za sprječavanje daljnje komunikacije»
+- A legal person sending automated calls, email or SMS marketing without prior consent, or without the free opt-out required for own customers, is fined EUR 13,270 to 132,720. `europe/hr/zakon-o-elektronickim/170(1)-points-13-15`
+  - Who: Legal persons.
+  - Law: Zakon o elektroničkim komunikacijama, NN 76/22, 14/24, 45/26, 170(1) points 13-15 · [private copy of the text](https://www.zakon.hr/z/182/Zakon-o-elektroni%C4%8Dkim-komunikacijama), read 2026-12-29
+  - «upotrebljava pozivne ili komunikacijske sustave bez ljudskog posredovanja, telefaksne uređaje ili elektroničku poštu u svrhu izravne promidžbe ili prodaje bez prethodno pribavljene privole»
+  - Note: The quote is the offence; the band is at the head of article 170.
+- **Not read.** The HAKOM 'Ne zovi' rulebook (how often to check the register) and the electronic media act's influencer and commercial-communication articles were not read in full.
 
 ## consumer-definition
 
@@ -226,7 +255,7 @@ Authorities: [Agencija za zaštitu osobnih podataka (AZOP)](https://azop.hr/) (d
   - Who: Distance and off-premises traders.
   - Law: Zakon o zaštiti potrošača, NN 19/22, 59/23, 59/26, 60(1) · [private copy of the text](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da), read 2026-12-29
   - «obrascu za jednostrani raskid ugovora sukladno članku 81. stavku 1. ovoga Zakona te o postojanju i mjestu gdje se na mrežnoj stranici trgovca nalazi funkcija za jednostrani raskid»
-  - Note: Points 8, 14, 16-19, 27 amended from 27.9.2026.
+  - Note: Points 8, 14, 16-19 and 27 and paragraphs 7-8 (harmonised guarantee notice and durability label) apply from 27.9.2026.
 - A button or similar function that places an order with a duty to pay must be labelled “narudžba s obvezom plaćanja” or equivalently unambiguous words; otherwise the order is not binding. `europe/hr/zakon-o-zastiti-potrosaca-nn-19/74(3)-(4)`
   - Who: Online sellers.
   - Law: Zakon o zaštiti potrošača, NN 19/22, 59/23, 59/26, 74(3)-(4) · [private copy of the text](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da), read 2026-12-29
@@ -239,6 +268,20 @@ Authorities: [Agencija za zaštitu osobnih podataka (AZOP)](https://azop.hr/) (d
   - Who: Telephone sales of services.
   - Law: Zakon o zaštiti potrošača, NN 19/22, 59/23, 59/26, 73(1)-(2) · [private copy of the text](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da), read 2026-12-29
   - «Ugovor iz stavka 1. ovoga članka smatra se sklopljenim kad potrošač, nakon primitka ponude, dostavi trgovcu potvrdu svoje suglasnosti o sklapanju ugovora.»
+- Since 17 November 2026 a trader with a website must publish its current price lists there as .xml or .csv files (goods and services separately), update them by 11:00 on the day of a change and keep the replaced file available 15 days. `europe/hr/pravilnik-o-nacinu-objave/3-6`
+  - Who: Traders with a website. Not intermediary platforms; not personalised prices, group or payment-method discounts, or prices set by special rules.
+  - Law: Pravilnik o načinu objave cjenika proizvoda, NN 132/26, 3-6 · [official text](https://narodne-novine.nn.hr/clanci/sluzbeni/2026_11_132_1584.html), read 2026-12-29
+  - «U slučaju izmjene cjenika iz stavka 1. ovog članka trgovac je dužan objaviti izmijenjen cjenik najkasnije do 11.00 sati na dan izmjene.»
+  - Note: Files must allow automated collection (art. 5); fixed columns and file names (arts 3 and 6). Services need name, price and reference price.
+- Traders must display valid product price lists on their websites. `europe/hr/zakon-o-zastiti-potrosaca-nn-19/7(9)`
+  - Who: All traders with a website.
+  - Law: Zakon o zaštiti potrošača, NN 19/22, 59/23, 59/26, 7(9) · [private copy of the text](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da), read 2026-12-29
+  - «Trgovac je dužan objaviti važeće cjenike proizvoda na svojim mrežnim stranicama.»
+  - Note: Amended paragraphs 1-9 of art. 7 apply from 17.11.2026. "Product" includes services and digital content (art. 4 point 36).
+- Before placing an online order the site must say clearly, at the latest when ordering starts, any delivery limits and which payment means are accepted; after the contract a confirmation on a durable medium is due at the latest at delivery or when the service starts. `europe/hr/zakon-o-zastiti-potrosaca-nn-19/75-76`
+  - Who: Online sellers.
+  - Law: Zakon o zaštiti potrošača, NN 19/22, 59/23, 59/26, 75-76 · [private copy of the text](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da), read 2026-12-29
+  - «najkasnije na početku postupka naručivanja, jasno i čitljivo naznačiti postoje li određena ograničenja u dostavi te koja su sredstva plaćanja prihvaćena»
 
 ## withdrawal
 
@@ -260,10 +303,10 @@ Authorities: [Agencija za zaštitu osobnih podataka (AZOP)](https://azop.hr/) (d
   - Law: Zakon o zaštiti potrošača, NN 19/22, 59/23, 59/26, 83(1), (3) · [private copy of the text](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da), read 2026-12-29
   - «a najkasnije u roku od 14 dana od dana kad je zaprimio obavijest o odluci potrošača da raskida ugovor sukladno članku 81. ovoga Zakona, vratiti potrošaču sve što je ovaj platio»
 - No withdrawal for accommodation, goods transport, vehicle rental, catering or leisure services contracted for a specific date or period. `europe/hr/zakon-o-zastiti-potrosaca-nn-19/86(1)-point-12`
-  - Who: Gyms, events, courses with fixed dates.
+  - Who: Accommodation, transport, rental, catering and leisure services booked for a specific date or period.
   - Law: Zakon o zaštiti potrošača, NN 19/22, 59/23, 59/26, 86(1) point 12 · [private copy of the text](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da), read 2026-12-29
   - «usluga vezanih uz slobodno vrijeme, ako je ugovoreno da usluga bude pružena određenog datuma ili u određenom razdoblju»
-  - Note: Whether an open-ended gym membership counts as a leisure service for a specific period is not said by the text.
+  - Note: Whether an open-ended gym membership or a course is such a leisure service is not said by the text; do not rely on the exception without advice.
 - Paid digital content not on a tangible medium loses the withdrawal right only if supply began with prior express consent, the consumer acknowledged the loss and the trader sent the contract confirmation. `europe/hr/zakon-o-zastiti-potrosaca-nn-19/86(1)-point-13`
   - Who: Apps and digital content sellers.
   - Law: Zakon o zaštiti potrošača, NN 19/22, 59/23, 59/26, 86(1) point 13 · [private copy of the text](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da), read 2026-12-29
@@ -272,6 +315,11 @@ Authorities: [Agencija za zaštitu osobnih podataka (AZOP)](https://azop.hr/) (d
   - Who: Service providers.
   - Law: Zakon o zaštiti potrošača, NN 19/22, 59/23, 59/26, 86(1) point 1 · [private copy of the text](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da), read 2026-12-29
   - «u potpunosti ispunjen ugovor o uslugama za koji potrošač preuzima obvezu platiti cijenu, a ispunjenje je započelo uz izričit prethodni pristanak potrošača»
+- If a consumer asked for a service to start within the withdrawal period and then withdraws, they pay the part of the agreed price matching what was provided up to the notice; nothing is owed if the information on withdrawal or the express request is missing. `europe/hr/zakon-o-zastiti-potrosaca-nn-19/84(8)-(9)`
+  - Who: Service providers, including gyms and courses sold at a distance.
+  - Law: Zakon o zaštiti potrošača, NN 19/22, 59/23, 59/26, 84(8)-(9) · [private copy of the text](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da), read 2026-12-29
+  - «potrošač je dužan platiti trgovcu dio ugovorene cijene koji je razmjeran onome što je trgovac ispunio potrošaču do trenutka kada ga je potrošač obavijestio»
+  - Note: The request must be express and include the acknowledgement of losing the right on full performance (arts 68, 77).
 
 ## renewal
 
@@ -291,6 +339,11 @@ Authorities: [Agencija za zaštitu osobnih podataka (AZOP)](https://azop.hr/) (d
   - Law: Zakon o zaštiti potrošača, NN 19/22, 59/23, 59/26, 39 point 4 · [private copy of the text](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da), read 2026-12-29
   - «otežavajućeg ili nerazmjernog ograničenja izvanugovorne prirode koje je trgovac nametnuo potrošaču u slučaju da potrošač želi ostvariti neko svoje pravo iz ugovora»
   - Note: Art. 99(2) (cancelling must not be harder than concluding) is placed in the distance financial services chapter; do not treat it as general.
+- For distance contracts for financial services, the website must not make ending the contract more complex than concluding it. `europe/hr/zakon-o-zastiti-potrosaca-nn-19/99(2)`
+  - Who: Providers of financial services sold online.
+  - Law: Zakon o zaštiti potrošača, NN 19/22, 59/23, 59/26, 99(2) · [private copy of the text](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da), read 2026-12-29
+  - «Trgovac mora organizirati mrežno sučelje na način koji osigurava da postupak raskida ugovora nije složeniji od postupka sklapanja ugovora.»
+  - Note: It sits in the financial-services chapter; not a general rule for gyms or apps.
 
 ## price-change
 
@@ -302,6 +355,11 @@ Authorities: [Agencija za zaštitu osobnih podataka (AZOP)](https://azop.hr/) (d
   - Who: All consumer contracts.
   - Law: Zakon o zaštiti potrošača, NN 19/22, 59/23, 59/26, 54 point 13 · [private copy of the text](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da), read 2026-12-29
   - «odredba kojom se trgovcu dopušta povećanje cijene, u oba slučaja ne priznajući pritom potrošaču pravo na raskid ugovora»
+- A trader may change a continuing digital service beyond what keeps it conforming only if the contract allows it and gives a valid reason, at no extra cost, with clear notice; if access or use is more than slightly worse the consumer may end the contract free within 30 days. `europe/hr/zakon-o-odreenim-aspektima/20(1)-(3)`
+  - Who: Digital content and services supplied over a period (apps, subscriptions).
+  - Law: Zakon o određenim aspektima ugovora o isporuci digitalnog sadržaja i digitalnih usluga, NN 110/21, 20(1)-(3) · [private copy of the text](https://www.zakon.hr/z/2968/Zakon-o-odre%C4%91enim-aspektima-ugovora-o-isporuci-digitalnog-sadr%C5%BEaja-i-digitalnih-usluga), read 2026-12-29
+  - «potrošač ima pravo na besplatan raskid ugovora u roku od 30 dana od primitka informacije ili od trenutka kada je trgovac preinačio digitalni sadržaj ili digitalnu uslugu»
+  - Note: No termination right if the consumer may keep the unchanged, conforming version at no extra cost (20(5)). Notice on a durable medium in advance is required in the cases of 20(2)-(3).
 
 ## price-reduction
 
@@ -318,6 +376,11 @@ Authorities: [Agencija za zaštitu osobnih podataka (AZOP)](https://azop.hr/) (d
   - Who: Sellers of goods.
   - Law: Zakon o zaštiti potrošača, NN 19/22, 59/23, 59/26, 19(5), 21(2), 22(2) · [private copy of the text](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da), read 2026-12-29
   - «Odredbe stavka 4. ovoga članka ne primjenjuju se na posebni oblik prodaje robe koji se određuje za: 1. lako pokvarljivu robu 2. robu kojoj brzo istječe rok uporabe.»
+- Since 17 November 2026 a trader must show next to the price a reference price ("bazna cijena"): for services and non-everyday goods the price applied on 10 September 2026, or on the first day of offer if later; for food, drink, cosmetics, cleaning, toiletry and household products the price of 2 May 2025. `europe/hr/pravilnik-o-isticanju-bazne/3(1)`
+  - Who: Traders selling to consumers, goods and services; exceptions in the rulebook.
+  - Law: Pravilnik o isticanju bazne cijene proizvoda, NN 132/26 (under art. 7(11) ZZP), 3(1) · [official text](https://narodne-novine.nn.hr/clanci/sluzbeni/2026_11_132_1583.html), read 2026-12-29
+  - «za ostalu robu te za usluge, istaknuti baznu cijenu koja od»
+  - Note: If the price on that date was a discount, the reference is the lowest price of the 30 days before (3(2)-(4)). Exceptions and layout are in the rest of the rulebook: read it before building price screens.
 
 ## unfair-terms
 
@@ -358,6 +421,19 @@ Authorities: [Agencija za zaštitu osobnih podataka (AZOP)](https://azop.hr/) (d
   - Law: Zakon o određenim aspektima ugovora o isporuci digitalnog sadržaja i digitalnih usluga, NN 110/21, 13(2) · [private copy of the text](https://www.zakon.hr/z/2968/Zakon-o-odre%C4%91enim-aspektima-ugovora-o-isporuci-digitalnog-sadr%C5%BEaja-i-digitalnih-usluga), read 2026-12-29
   - «teret dokazivanja u odnosu na to jesu li isporučeni digitalni sadržaj ili digitalna usluga bili usklađeni u trenutku isporuke je na trgovcu za onu neusklađenost koja postane očita u roku od godinu dana»
   - Note: Text read in the private consolidated version (zakon.hr, database updated 26.12.2026); the official Narodne novine publishes originals and amendments separately.
+- Since 31 July 2026 manufacturers of listed goods (washing machines, dishwashers, fridges, screens, vacuum cleaners, servers, phones, tablets, dryers, e-bike batteries, space heaters, welding equipment) must repair them on request, free or at a reasonable price, in reasonable time, and may not block independent repair without a legitimate reason. `europe/hr/zakon-o-zastiti-potrosaca-nn-19/112.d-112.g`
+  - Who: Manufacturers, or their representative, importer or distributor.
+  - Law: Zakon o zaštiti potrošača, NN 19/22, 59/23, 59/26, 112.d-112.g · [private copy of the text](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da), read 2026-12-29
+  - «Proizvođač tvorac ne smije odbiti pružiti uslugu popravka robe isključivo zbog razloga što su prethodno robu popravljale druge osobe.»
+  - Note: Transposes Directive (EU) 2024/1799.
+- Where digital content or a digital service is supplied continuously, the trader answers for non-conformity appearing during the whole supply period and must prove conformity for defects that show then. `europe/hr/zakon-o-odreenim-aspektima/12(5)-13(3)`
+  - Who: Digital content and services to consumers, subscriptions included.
+  - Law: Zakon o određenim aspektima ugovora o isporuci digitalnog sadržaja i digitalnih usluga, NN 110/21, 12(5), 13(3) · [private copy of the text](https://www.zakon.hr/z/2968/Zakon-o-odre%C4%91enim-aspektima-ugovora-o-isporuci-digitalnog-sadr%C5%BEaja-i-digitalnih-usluga), read 2026-12-29
+  - «trgovac je odgovoran za neusklađenost u skladu s člancima 8., 9. i 10. ovoga Zakona koja se pojavi ili postane očita tijekom razdoblja unutar kojeg se digitalni sadržaj ili digitalna usluga moraju isporučivati»
+- A price reduction or refund after non-conformity or termination is paid without delay, at the latest 14 days after the consumer asks, by the same payment means and without any fee. `europe/hr/zakon-o-odreenim-aspektima/19(1)-(3)`
+  - Who: Digital content and services to consumers.
+  - Law: Zakon o određenim aspektima ugovora o isporuci digitalnog sadržaja i digitalnih usluga, NN 110/21, 19(1)-(3) · [private copy of the text](https://www.zakon.hr/z/2968/Zakon-o-odre%C4%91enim-aspektima-ugovora-o-isporuci-digitalnog-sadr%C5%BEaja-i-digitalnih-usluga), read 2026-12-29
+  - «vraća se bez odgađanja, a najkasnije u roku od 14 dana od dana kada je trgovac obaviješten o zahtjevu potrošača za sniženjem cijene ili raskidom ugovora»
 
 ## unfair-practices
 
@@ -369,11 +445,15 @@ Authorities: [Agencija za zaštitu osobnih podataka (AZOP)](https://azop.hr/) (d
   - Who: Online sellers and marketplaces.
   - Law: Zakon o zaštiti potrošača, NN 19/22, 59/23, 59/26, 37 points 31-32 · [private copy of the text](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da), read 2026-12-29
   - «podnošenje lažnih potrošačkih recenzija ili preporuka, ili naručivanje od druge pravne ili fizičke osobe da ih podnese»
-- Generic environmental claims without proven recognised excellent performance and claims of carbon-neutrality based on offsetting are banned. `europe/hr/zakon-o-zastiti-potrosaca-nn-19/37-points-6-and-8`
+- Banned: generic environmental claims without proven recognised excellent performance, claims about the whole product or business that cover only one aspect, and claims of a neutral, reduced or positive greenhouse-gas impact based on offsetting. `europe/hr/zakon-o-zastiti-potrosaca-nn-19/37-points-6-8`
   - Who: All traders.
-  - Law: Zakon o zaštiti potrošača, NN 19/22, 59/23, 59/26, 37 points 6 and 8 · [private copy of the text](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da), read 2026-12-29
+  - Law: Zakon o zaštiti potrošača, NN 19/22, 59/23, 59/26, 37 points 6-8 · [private copy of the text](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da), read 2026-12-29
   - «tvrdnja kojoj su osnova poslovi kompenzacije stakleničkih plinova da proizvod ima neutralan, smanjen ili pozitivan utjecaj na okoliš»
   - Note: Transposes Directive (EU) 2024/825.
+- Delivering goods or services nobody ordered and asking payment is an unfair practice; what was sent counts as a gift and silence is not acceptance. `europe/hr/zakon-o-zastiti-potrosaca-nn-19/50(1)-(3)`
+  - Who: All traders.
+  - Law: Zakon o zaštiti potrošača, NN 19/22, 59/23, 59/26, 50(1)-(3) · [private copy of the text](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da), read 2026-12-29
+  - «Isporuka robe ili pružanje usluge koje potrošač nije naručio, a za koje bi bio obvezan izvršiti bilo kakvo plaćanje, predstavlja nepoštenu poslovnu praksu»
 
 ## complaints
 
@@ -419,15 +499,19 @@ Authorities: [Agencija za zaštitu osobnih podataka (AZOP)](https://azop.hr/) (d
   - Who: Economic operators offering these to consumers.
   - Law: Zakon o zahtjevima za pristupačnost proizvoda i usluga, NN 89/2025, 3(1)-(2) · [official text](https://narodne-novine.nn.hr/clanci/sluzbeni/2025_06_89_1231.html), read 2026-12-29
   - «potrošačke bankarske usluge – e-knjige i namjensku programsku opremu i – usluge e-trgovine»
-  - Note: The ministry had a draft amendment out for consultation; check whether adopted.
+  - Note: A draft amendment was reported in consultation; its adoption was not checked.
 - Micro-enterprises providing services (fewer than 10 staff and turnover or balance sheet up to EUR 2 million) are outside the act. `europe/hr/zakon-o-zahtjevima-za/4(2)-5-point-18`
   - Who: Micro service providers.
   - Law: Zakon o zahtjevima za pristupačnost proizvoda i usluga, NN 89/2025, 4(2), 5 point 18 · [official text](https://narodne-novine.nn.hr/clanci/sluzbeni/2025_06_89_1231.html), read 2026-12-29
   - «Ovaj se Zakon ne primjenjuje na mikro subjekte malog gospodarstva koji pružaju usluge.»
-- A legal-person service provider breaching the accessibility duties is fined from EUR 6,630 to 132,720. `europe/hr/zakon-o-zahtjevima-za/36(1)`
+- A legal-person service provider breaching the accessibility duties is fined EUR 6,630 to 132,720; its responsible person and a sole trader EUR 2,650 to 6,630. `europe/hr/zakon-o-zahtjevima-za/36(1)-(3)`
   - Who: Service providers.
-  - Law: Zakon o zahtjevima za pristupačnost proizvoda i usluga, NN 89/2025, 36(1) · [official text](https://narodne-novine.nn.hr/clanci/sluzbeni/2025_06_89_1231.html), read 2026-12-29
+  - Law: Zakon o zahtjevima za pristupačnost proizvoda i usluga, NN 89/2025, 36(1)-(3) · [official text](https://narodne-novine.nn.hr/clanci/sluzbeni/2025_06_89_1231.html), read 2026-12-29
   - «Novčanom kaznom od 6630,00 do 132.720,00 eura kaznit će se za prekršaj pružatelj usluge koji je pravna osoba»
+- Until 28 June 2030 providers may keep using products they lawfully used before 28 June 2025 for similar services; service contracts concluded before that date may run unchanged until they end, at most five years. `europe/hr/zakon-o-zahtjevima-za/37(1)-(2)`
+  - Who: Service providers covered by the accessibility act.
+  - Law: Zakon o zahtjevima za pristupačnost proizvoda i usluga, NN 89/2025, 37(1)-(2) · [official text](https://narodne-novine.nn.hr/clanci/sluzbeni/2025_06_89_1231.html), read 2026-12-29
+  - «Ugovori o uslugama sklopljeni prije 28. lipnja 2025. mogu se nastaviti primjenjivati bez izmjena do njihova isteka, ali ne dulje od pet godina od tog datuma.»
 
 ## memberships
 
@@ -447,6 +531,38 @@ Authorities: [Agencija za zaštitu osobnih podataka (AZOP)](https://azop.hr/) (d
   - Who: Repair and maintenance providers.
   - Law: Zakon o zaštiti potrošača, NN 19/22, 59/23, 59/26, 13(1) · [private copy of the text](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da), read 2026-12-29
   - «ako je vrijednost usluge veća od 100,00 eura, trgovac je dužan potrošaču ispostaviti ponudu na papiru ili nekom drugom trajnom mediju»
+- Video surveillance is allowed only for a purpose necessary and justified to protect persons and property, and only if the data subjects' interests do not prevail. `europe/hr/zakon-o-provedbi-opce-uredbe-o/26(1)`
+  - Who: Any business using cameras (gyms, shops, clubs).
+  - Law: Zakon o provedbi Opće uredbe o zaštiti podataka, NN 42/18, 26(1) · [official text](https://narodne-novine.nn.hr/clanci/sluzbeni/2018_05_42_805.html), read 2026-12-29
+  - «Obrada osobnih podataka putem videonadzora može se provoditi samo u svrhu koja je nužna i opravdana za zaštitu osoba i imovine»
+- A camera operator must keep an automated log of who accessed the footage, when and where, and protect the system from unauthorised access. `europe/hr/zakon-o-provedbi-opce-uredbe-o/28(3)-(4)`
+  - Who: Any business using cameras.
+  - Law: Zakon o provedbi Opće uredbe o zaštiti podataka, NN 42/18, 28(3)-(4) · [official text](https://narodne-novine.nn.hr/clanci/sluzbeni/2018_05_42_805.html), read 2026-12-29
+  - «Voditelj obrade i izvršitelj obrade dužni su uspostaviti automatizirani sustav zapisa za evidentiranje pristupa snimkama videonadzora»
+- A trader that gives access to consumer reviews must say whether and how it checks that they come from people who used or bought the product. `europe/hr/zakon-o-zastiti-potrosaca-nn-19/36(5)-point-3`
+  - Who: Apps and shops showing reviews.
+  - Law: Zakon o zaštiti potrošača, NN 19/22, 59/23, 59/26, 36(5) point 3 · [private copy of the text](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da), read 2026-12-29
+  - «informacije o tome osigurava li trgovac, i na koji način, da objavljene recenzije potječu od potrošača koji su proizvod doista koristili ili kupili»
+- A marketplace or search on products must show, in a section reachable from the results, the main ranking parameters and their weight (for online marketplaces, see art. 61). `europe/hr/zakon-o-zastiti-potrosaca-nn-19/36(5)-point-2-36(6)`
+  - Who: Traders offering search of products; not platforms covered by the P2B Regulation.
+  - Law: Zakon o zaštiti potrošača, NN 19/22, 59/23, 59/26, 36(5) point 2, 36(6) · [private copy of the text](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da), read 2026-12-29
+  - «opće informacije o najvažnijim parametrima kojima se određuje rangiranje proizvoda prikazanih potrošaču kao rezultat upita»
+- From 9 December 2026 software, including updates, counts as a product: its maker is liable without fault for death, injury, health damage and destroyed non-professional data caused by a defect. `europe/hr/zakon-o-obveznim-odnosima/1072.a-1073`
+  - Who: Software and app makers and other economic operators; not free open-source software outside a business; only products placed on the market from that date.
+  - Law: Zakon o obveznim odnosima (consolidated, last amended NN 69/26), 1072.a, 1073 · [private copy of the text](https://www.zakon.hr/z/75/Zakon-o-obveznim-odnosima), read 2026-12-29
+  - «datoteke za digitalnu proizvodnju, sirovine i softver»
+  - Note: Amendment NN 69/26 arts 11-20 apply from 9.12.2026 (Directive (EU) 2024/2853). Claims expire 3 years from knowledge, at the latest 10 years after placing on the market.
+- From 20 November 2026 the new consumer credit act covers deferred and instalment payments. A trader's own free deferred payment stays outside if paid within 50 days; a large online trader only if paid within 14 days with no third party lending. `europe/hr/zakon-o-potrosackim-kreditima-nn/4(1)-point-4-4(2)`
+  - Who: Traders, gyms and apps offering payment later or in instalments. Ongoing services paid in instalments over the whole period are not credit (art. 11 point 45).
+  - Law: Zakon o potrošačkim kreditima, NN 86/26, 4(1) point 4, 4(2) · [official text](https://narodne-novine.nn.hr/clanci/sluzbeni/2026_08_86_1071.html), read 2026-12-29
+  - «plaćanje treba u cijelosti izvršiti u roku od 14 dana od isporuke robe ili pružanja usluge»
+  - Note: Transposes Directive (EU) 2023/2225. Card-based instalments must comply from 1.1.2028 (with exceptions). Credit under EUR 200, free of charges or up to 3 months with fees up to EUR 3.98 has lighter rules (4(4)).
+- HAKOM is Croatia's Digital Services Coordinator and decides complaints that an intermediary service breaks the DSA. `europe/hr/DSA/-`
+  - Who: Online intermediaries and platforms; their users.
+  - Law: Zakon o provedbi Uredbe (EU) 2022/2065 (in force 18 April 2025), - · [authority](https://www.hakom.hr/hr/usvojen-zakon-o-provedbi-akta-o-digitalnim-uslugama/12067), read 2026-12-29
+  - «O pritužbi odlučuje HAKOM kao koordinator za digitalne usluge»
+  - Note: The act's text was not read; this is HAKOM's own notice.
+- **Not read.** Not read: the OIB (personal identification number) act and limits on collecting it; health-records and health-care data laws (storage, cloud, access); gift-card or voucher rules; the consumer ADR act (whether a trader must take part); national AI implementing act (only a working group found). Read these before handling OIB or health data.
 
 ## ai
 
@@ -454,11 +570,11 @@ Authorities: [Agencija za zaštitu osobnih podataka (AZOP)](https://azop.hr/) (d
 
 ## consumer-sanctions
 
-- A legal-person trader committing listed offences of the consumer act is fined from EUR 1,500 to 50,000. `europe/hr/zakon-o-zastiti-potrosaca-nn-19/149(1)`
+- A legal-person trader committing listed offences of the consumer act is fined EUR 1,500 to 50,000; its responsible person EUR 1,500 to 2,500; a sole trader EUR 750 to 2,500. `europe/hr/zakon-o-zastiti-potrosaca-nn-19/149(1)`
   - Who: Legal-person traders.
   - Law: Zakon o zaštiti potrošača, NN 19/22, 59/23, 59/26, 149(1) · [private copy of the text](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da), read 2026-12-29
   - «Novčanom kaznom u iznosu od 1500,00 eura do 50.000,00 eura kaznit će se za prekršaj trgovac – pravna osoba ako»
-- For widespread cross-border infringements of listed rules, fines are 0.5% to 4% of turnover, or 2% to 5% in the largest cases; without accounts EUR 150,000 to 2,000,000 or more. `europe/hr/zakon-o-zastiti-potrosaca-nn-19/150(1)-(2)`
+- Widespread cross-border infringements: 0.5% to 4% of turnover (EUR 150,000 to 2,000,000 if no accounts); if two thirds of member states and of the EU population are affected, 2% to 5% (EUR 700,000 to 2,000,000 without accounts). `europe/hr/zakon-o-zastiti-potrosaca-nn-19/150(1)-(2)`
   - Who: Traders with cross-border infringements.
   - Law: Zakon o zaštiti potrošača, NN 19/22, 59/23, 59/26, 150(1)-(2) · [private copy of the text](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da), read 2026-12-29
   - «kaznit će se trgovac – pravna osoba novčanom kaznom u iznosu od 0,5 % do 4 % ukupnog prometa počinitelja prekršaja»

@@ -2,16 +2,16 @@
 
 Checked on 2026-12-29. Generated from the data files: do not edit.
 
-Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.gr) (data protection) · [Hellenic Authority for Communication Security and Privacy (ΑΔΑΕ)](https://www.adae.gr) (e-communications privacy) · [General Secretariat for Commerce, Ministry of Development](https://www.mindev.gov.gr) (consumer enforcement) · [Hellenic Consumer Ombudsman](https://www.synigoroskatanaloti.gr) (out-of-court consumer disputes) · [Hellenic Telecommunications and Post Commission (ΕΕΤΤ)](https://www.eett.gr) (Digital Services Coordinator)
+Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.gr) (data protection) · [Hellenic Authority for Communication Security and Privacy (ΑΔΑΕ)](https://www.adae.gr) (e-communications privacy) · [Independent Authority for Market Control and Consumer Protection (ν. 5255/2025)](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2025/20250100219.pdf) (consumer enforcement and out-of-court disputes) · [Hellenic Telecommunications and Post Commission (ΕΕΤΤ)](https://www.eett.gr) (Digital Services Coordinator)
 
 **What surprises here**
 
 - Online consent from 15 (ν. 4624/2019 art. 21); full contract capacity at 18, limited capacity from 10, own earnings free from 14.
 - ν. 5350/2026 bans social media for under-15s from 1 January 2027, with no parental override.
 - No private DPO duty beyond the GDPR; employee consent is exceptional and CCTV may not measure performance.
-- ν. 2251/1994 was heavily amended by ν. 5317/2026: online withdrawal button, green claims, repair rules.
+- ν. 2251/1994 was heavily amended: price cuts need a 30-day prior price (2024), and from July 2026 there is an online withdrawal button, green-claim bans and repair rules.
 - The national duty to tell staff about AI (ν. 4961/2022 art. 9) was repealed in July 2026.
-- DPA site refused automated access (403): DPIA list read from a private copy.
+- Consumer law is enforced by a new Independent Authority (ν. 5255/2025). The DPA site refused automated access (403), so its DPIA list was read from a private copy.
 
 ## authorities
 
@@ -19,6 +19,11 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Who: Every controller
   - Law: ν. 4624/2019 (ΦΕΚ Α 137), art. 9 · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2019/20190100137.pdf), read 2026-12-29
   - «Η εποπτεία της εφαρμογής των διατάξεων του ΓΚΠΔ, του παρόντος και άλλων ρυθμίσεων που αφορούν την προστασία του ατόμου έναντι της επεξεργασίας δεδομένων»
+- An Independent Authority for Market Control and Consumer Protection enforces consumer law, including ν. 2251/1994 and the price-reduction code, handles complaints, sweeps web shops, imposes sanctions and handles out-of-court disputes. `europe/gr/5255-2025-219/4`
+  - Who: All traders
+  - Law: ν. 5255/2025 (ΦΕΚ Α 219), art. 4 · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2025/20250100219.pdf), read 2026-12-29
+  - «διενεργεί ελέγχους, περιλαμβανομένων των σαρώσεων (sweeps) σε ιστοσελίδες ηλεκτρονικών καταστημάτων»
+  - Note: It took over the Ministry's consumer protection directorate, the market inspection unit and the Consumer Ombudsman from the start of its operation.
 
 ## consent-age
 
@@ -56,7 +61,7 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
 
 ## minors-online
 
-- From 1 January 2027 social networking services offered by online platforms are banned for minors under 15; parental consent is no exception. **[adopted, applies 2027-01-01]** `europe/gr/5350-2026-adding-art-4a-to-5099/ν.-5099/2024-art.-4A(1)`
+- From 1 January 2027 social networking services offered by online platforms are banned for minors under 15; the law provides no parental-consent exception. **[adopted, applies 2027-01-01]** `europe/gr/5350-2026-adding-art-4a-to-5099/ν.-5099/2024-art.-4A(1)`
   - Who: Social media platforms
   - Law: ν. 5350/2026 adding art. 4A to ν. 5099/2024, ν. 5099/2024 art. 4A(1) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2026/20260100177.pdf), read 2026-12-29
   - «Απαγορεύεται η πρόσβαση σε επιγραμμικές υπηρεσίες κοινωνικής δικτύωσης που παρέχονται από επι- γραμμικές πλατφόρμες σε ανηλίκους που δεν έχουν συμπληρώσει το δέκατο πέμπτο»
@@ -72,6 +77,7 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Who: Social media platforms
   - Law: ν. 5350/2026, art. 6(2) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2026/20260100177.pdf), read 2026-12-29
   - «Ο παρών ισχύει υπό την επιφύλαξη θέσπισης ενωσιακού κανονισμού που ρυθμίζει το ίδιο ζήτημα»
+  - Note: The supervision rule is in the amended art. 5 of ν. 5099/2024 (ν. 5350/2026 art. 5); the automatic lapse is in art. 6(2).
 - Products aimed at minors must be promoted without distorting childhood or boosting consumerism, and must respect minors' personal data rules. `europe/gr/2251-1994-consumer-protection/7α(1)(β)-(γ)`
   - Who: Suppliers, apps and games for children
   - Law: ν. 2251/1994 (consumer protection), art. 7α(1)(β)-(γ) · [official text](https://www.synigoroskatanaloti.gr/sites/default/files//files/file/2022-12/YA-5338-N-2251_1.pdf), read 2026-12-29
@@ -87,6 +93,11 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Law: ν. 2251/1994 (consumer protection), art. 7α(3) · [official text](https://www.synigoroskatanaloti.gr/sites/default/files//files/file/2022-12/YA-5338-N-2251_1.pdf), read 2026-12-29
   - «υποχρε- ούνται να προβάλλουν τα προϊόντα αυτά ανάλογα με τις ηλικιακές ομάδες»
   - Note: Codified text of 2018 (ΥΑ 5338, ΦΕΚ Β 40); later amending laws read (4933/2022, 4967/2022, 5317/2026) showed no change to this provision.
+- Under the e-commerce code, online shops must not exploit the weakness of minors and other vulnerable consumers and, as far as possible, set suitable access conditions for minors. `europe/gr/31619-2017-e-commerce-consumer/4`
+  - Who: Online shops
+  - Law: Υ.Α. 31619/2017 (e-commerce consumer ethics code), art. 4 · [private copy of the text](https://www.dsanet.gr/Epikairothta/Nomothesia/ya%2031619%20%CE%BF%CE%B9%CE%BA.htm), read 2026-12-29
+  - «Ειδικά για τους ανήλικους καταναλωτές οι επιχειρήσεις μεριμνούν»
+  - Note: Private copy; current force not confirmed on an official page.
 - *Opinion, not law.* Is the under-15 social media ban proportionate and constitutional? Δημήτρης Ζιαμπάρας (Δικηγόρος Παρ' Αρείω Πάγω, Δ.Σ. Αθηνών, 2026-10-29): Doubts it: a blanket ban ignores service risk and maturity, excludes parental consent and leaves platform design untouched; cites France's Conseil constitutionnel striking down a comparable ban. [Απαγορεύσαμε τα κοινωνικά δίκτυα στα παιδιά. Τους αλγόριθμους ποιος θα τους περιορίσει;](https://www.lawspot.gr/nomika-blogs/apagoreusame-ta-koinonika-diktua-sta-paidia-tous-algorithmous-poios-tha-tous-periorisei/)
 
 ## dpo
@@ -111,10 +122,15 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Who: Insurers, health apps
   - Law: ν. 4624/2019 (ΦΕΚ Α 137), art. 23 · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2019/20190100137.pdf), read 2026-12-29
   - «Απαγορεύεται η επεξεργασία γενετικών δεδομένων για σκοπούς ασφάλισης υγείας και ζωής»
+- Private bodies may reuse data for another purpose only to prevent threats to national or public security at a public body's request, to prosecute crimes, or for legal claims unless the person's interest prevails; special categories also need an Article 9(2) exception or art. 22. `europe/gr/4624-2019-137/25(1)`
+  - Who: Private controllers
+  - Law: ν. 4624/2019 (ΦΕΚ Α 137), art. 25(1) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2019/20190100137.pdf), read 2026-12-29
+  - «Η επεξεργασία δεδομένων προσωπικού χαρακτήρα από ιδιωτικούς φορείς για σκοπό διαφορετικό από αυτόν για τον οποίο έχουν συλλεχθεί, επιτρέπεται, εφόσον είναι απαραίτητη»
+- **Not read.** No Greek rule limiting use of the AMKA or AFM numbers was searched out and read; ν. 4624/2019 was read and the DPIA list covers national ID numbers.
 
 ## dpia-list
 
-- The authority's Decision 65/2018 has three criteria groups; a DPIA is mandatory if at least one criterion of group 1 or 2 applies, or a group 3 criterion with a group 1 processing. `europe/gr/decision-65-2018-1622-10-5-2019/introduction-of-the-list`
+- A DPIA is mandatory if at least one group 1 or group 2 criterion applies; a group 3 criterion counts when the processing also involves group 1 purposes and/or group 2 data or people. `europe/gr/decision-65-2018-1622-10-5-2019/introduction-of-the-list`
   - Who: Every controller
   - Law: ΑΠΔΠΧ Decision 65/2018 (ΦΕΚ Β 1622/10-5-2019), introduction of the list · [private copy of the text](https://www.e-nomothesia.gr/kat-dedomena-prosopikou-kharaktera/apophase-65-2018-phek-1622b-10-5-2019.html), read 2026-12-29
   - «Η διενέργεια ΕΑΠΔ κρίνεται υποχρεωτική όταν πληρούται τουλάχιστον ένα από τα κριτήρια της 1ης ή της 2ης κατηγορίας»
@@ -130,6 +146,18 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Who: Gyms with biometric entry, health and fitness apps
   - Law: ΑΠΔΠΧ Decision 65/2018, list, 3.1 · [private copy of the text](https://www.e-nomothesia.gr/kat-dedomena-prosopikou-kharaktera/apophase-65-2018-phek-1622b-10-5-2019.html), read 2026-12-29
   - «ή εφαρμογές mhealth ή άλλες «έξυπνες» εφαρμογές, από τις οποίες δημιουργείται προφίλ των χρηστών»
+- Group 1 includes systematic scoring or profiling (health, preferences, behaviour, location), solely automated decisions with significant effects, and large-scale monitoring of people in public or publicly accessible places, including location or Wi-Fi tracking. `europe/gr/decision-65-2018/list-group-1-(1.1-1.2-1.5)`
+  - Who: Controllers
+  - Law: ΑΠΔΠΧ Decision 65/2018, list, group 1 (1.1, 1.2, 1.5) · [private copy of the text](https://www.e-nomothesia.gr/kat-dedomena-prosopikou-kharaktera/apophase-65-2018-phek-1622b-10-5-2019.html), read 2026-12-29
+  - «Συστηματική αξιολόγηση, βαθμολόγηση, πρόβλεψη, πρόγνωση και κατάρτιση προφίλ, ιδίως πτυχών που αφορούν την οικονομική κατάσταση, την υγεία»
+- Group 2 includes large-scale processing of electronic communications and location data, national ID numbers, life-logging app data, and data from sensors or connected devices. `europe/gr/decision-65-2018/list-2.2`
+  - Who: Controllers
+  - Law: ΑΠΔΠΧ Decision 65/2018, list, 2.2 · [private copy of the text](https://www.e-nomothesia.gr/kat-dedomena-prosopikou-kharaktera/apophase-65-2018-phek-1622b-10-5-2019.html), read 2026-12-29
+  - «δεδομένα που αφορούν εθνικό αριθμό ταυτότητας ή άλλο αναγνωριστικό στοιχείο ταυτότητας γενικής εφαρμογής»
+- Systematic monitoring of employees' location or of the content and metadata of their communications, where allowed, needs a DPIA; minimal security logs are excepted. `europe/gr/decision-65-2018/list-2.3`
+  - Who: Employers
+  - Law: ΑΠΔΠΧ Decision 65/2018, list, 2.3 · [private copy of the text](https://www.e-nomothesia.gr/kat-dedomena-prosopikou-kharaktera/apophase-65-2018-phek-1622b-10-5-2019.html), read 2026-12-29
+  - «Συστηματική παρακολούθηση - εφόσον είναι επιτρεπτή - της θέσης/τοποθεσίας καθώς και του περιεχομένου και των μεταδεδομένων των επικοινωνιών των εργαζομένων»
 
 ## employees
 
@@ -149,6 +177,10 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Who: Employers
   - Law: ν. 4624/2019 (ΦΕΚ Α 137), art. 27(8) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2019/20190100137.pdf), read 2026-12-29
   - «οι υποψήφιοι για εργασία και οι πρώην απασχολούμενοι»
+- Employee special-category data may be processed when needed to exercise rights or meet obligations under labour, social security and social protection law. `europe/gr/4624-2019-137/27(3)`
+  - Who: Employers
+  - Law: ν. 4624/2019 (ΦΕΚ Α 137), art. 27(3) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2019/20190100137.pdf), read 2026-12-29
+  - «για τους σκοπούς της σύμβασης εργασίας επιτρέπεται, εάν είναι απαραίτητη για την άσκηση των δικαιωμάτων ή την εκπλήρωση νόμιμων υποχρεώσεων»
 
 ## deceased
 
@@ -160,11 +192,11 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Who: Anyone
   - Law: ν. 4624/2019 (ΦΕΚ Α 137), art. 38(1) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2019/20190100137.pdf), read 2026-12-29
   - «τιμωρείται με φυλάκιση μέχρι ενός (1) έτους, εάν η πράξη δεν τιμωρείται βαρύτερα με άλλη διάταξη»
-- Unlawfully disclosing special-category or criminal data carries at least one year's imprisonment and a fine up to EUR 100,000. `europe/gr/4624-2019-137/38(3)`
+- Using or passing on personal data obtained by unlawfully getting into a filing system is a crime; for special-category or criminal data the penalty is at least one year's imprisonment and a fine up to EUR 100,000. `europe/gr/4624-2019-137/38(3)`
   - Who: Anyone
   - Law: ν. 4624/2019 (ΦΕΚ Α 137), art. 38(3) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2019/20190100137.pdf), read 2026-12-29
   - «τιμωρείται με φυλάκιση τουλάχιστον ενός (1) έτους και χρηματική ποινή έως εκατό χιλιάδες (100.000) ευρώ»
-- The authority may fine public-sector bodies (public undertakings excluded) under art. 39, after a reasoned decision and a hearing; private bodies face GDPR Article 83. `europe/gr/4624-2019-137/39(1)`
+- The authority may fine public-sector bodies (public undertakings excluded) up to EUR 10,000,000, after a reasoned decision and a hearing; private bodies face GDPR Article 83. `europe/gr/4624-2019-137/39(1)`
   - Who: Public sector
   - Law: ν. 4624/2019 (ΦΕΚ Α 137), art. 39(1) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2019/20190100137.pdf), read 2026-12-29
   - «μπορεί να επιβάλει στους φορείς του δημόσιου τομέα»
@@ -172,6 +204,15 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Who: Anyone handling subscriber or user data
   - Law: ν. 3471/2006, art. 15(1) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2006/20060100133.pdf), read 2026-12-29
   - «τιμωρείται με φυλάκιση τουλάχιστον ενός (1) έτους και χρηματική ποινή τουλάχιστον δέκα χιλιάδων ευρώ (10.000 €) μέχρι και εκατό χιλιάδων ευρώ»
+- The data crimes of art. 38 carry up to 10 years if meant to gain unlawfully or to cause damage or harm, and the total benefit or damage exceeds EUR 120,000. `europe/gr/4624-2019-137/38(4)`
+  - Who: Anyone
+  - Law: ν. 4624/2019 (ΦΕΚ Α 137), art. 38(4) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2019/20190100137.pdf), read 2026-12-29
+  - «το συνολικό όφελος ή η συνολική ζημία υπερβαίνει το ποσό των εκατόν είκοσι χιλιάδων (120.000) ευρώ»
+- For moral harm caused by breaking the e-privacy law, compensation is at least EUR 10,000 unless the claimant asks for less, on top of compensation for financial loss. `europe/gr/3471-2006/14(2)`
+  - Who: Anyone breaching ν. 3471/2006
+  - Law: ν. 3471/2006, art. 14(2) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2006/20060100133.pdf), read 2026-12-29
+  - «ορίζεται, κατ’ ελάχιστο, στο ποσό των δέκα χιλιάδων ευρώ (10.000 €), εκτός αν ζητηθεί από τον ενάγοντα μικρότερο ποσό»
+- **Not read.** ν. 3471/2006 art. 13(4) sends administrative fines to art. 21 of the repealed ν. 2472/1997; the amounts were not read.
 
 ## cookies
 
@@ -183,6 +224,7 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Who: Websites, apps
   - Law: ν. 3471/2006, art. 4(5), as replaced by ν. 4070/2012 art. 170 · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2012/20120100082.pdf), read 2026-12-29
   - «η οποία είναι αναγκαία για την παροχή υπηρεσίας της κοινωνίας της πληροφορίας, την οποία έχει ζητήσει ρητά ο χρήστης ή ο συνδρομητής»
+- **Not read.** The DPA's cookie guidance was not read: the site answered 403.
 
 ## marketing
 
@@ -195,14 +237,18 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Who: Telemarketing
   - Law: ν. 3471/2006, art. 11(2), first sentence replaced by ν. 3917/2011 art. 16 · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2011/20110100022.pdf), read 2026-12-29
   - «Δεν επιτρέπεται η πραγματοποίηση μη ζητηθεισών επικοινωνιών με ανθρώπινη παρέμβαση (κλήσεων) για τους ανωτέρω σκοπούς, εφόσον ο συνδρομητής έχει δηλώσει»
-- E-mail addresses obtained in a sale or transaction may be used for similar products without consent if an easy, free objection is offered at collection and in every message. `europe/gr/3471-2006/11(3)-as-replaced-by-ν.-4070/2012`
+- E-mail addresses lawfully obtained in a sale may be used to promote the supplier's own similar products without prior consent, if a free and easy objection is offered at collection and in every message. `europe/gr/3471-2006/11(3)-as-replaced-by-ν.-4070/2012`
   - Who: Existing-customer e-mail
   - Law: ν. 3471/2006, art. 11(3), as replaced by ν. 4070/2012 · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2012/20120100082.pdf), read 2026-12-29
   - «μπορούν να χρησιμοποιούνται για την απευθείας προώθηση παρόμοιων προϊόντων ή υπηρεσιών του προμηθευτή»
-- Marketing e-mail is banned unless the sender or beneficiary is clearly identified and a valid stop address is given, or if it breaches the e-commerce decree art. 5. `europe/gr/3471-2006/11(4)-as-replaced-by-ν.-4070/2012`
+- Marketing e-mail is banned if the sender or beneficiary is not clearly identified, there is no valid stop address, it breaches art. 5 of π.δ. 131/2003, or it pushes recipients to sites that breach art. 11. `europe/gr/3471-2006/11(4)-as-replaced-by-ν.-4070/2012`
   - Who: E-mail marketing
   - Law: ν. 3471/2006, art. 11(4), as replaced by ν. 4070/2012 · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2012/20120100082.pdf), read 2026-12-29
   - «όταν δεν αναφέρεται ευδιάκριτα και σαφώς η ταυτότητα του αποστολέα»
+- Online commercial communications must be recognisable, name who they are for, and show clearly the offers, discounts, gifts, contests and games, with easy access to their terms. `europe/gr/131-2003-e-commerce/5`
+  - Who: Online marketing
+  - Law: π.δ. 131/2003 (e-commerce), art. 5 · [private copy of the text](https://www.e-nomothesia.gr/kat-emporio/pd-131-2003.html), read 2026-12-29
+  - «το φυσικό ή νομικό πρόσωπο για λογαριασμό του οποίου γίνεται η εμπορική επικοινωνία πρέπει να είναι σαφώς αναγνωρίσιμο»
 
 ## consumer-definition
 
@@ -244,6 +290,11 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Law: ν. 2251/1994 (consumer protection), art. 4β(1) · [official text](https://www.synigoroskatanaloti.gr/sites/default/files//files/file/2022-12/YA-5338-N-2251_1.pdf), read 2026-12-29
   - «αλλά οπωσδή- ποτε εντός 30 ημερολογιακών ημερών από τη σύναψη της σύμβασης»
   - Note: Codified text of 2018 (ΥΑ 5338, ΦΕΚ Β 40); later amending laws read (4933/2022, 4967/2022, 5317/2026) showed no change to this provision.
+- Traders must use the EU harmonised notice on the legal guarantee and the harmonised durability label. `europe/gr/2251-1994-consumer-protection/4στα-added-by-ν.-5317/2026`
+  - Who: Sellers of goods
+  - Law: ν. 2251/1994 (consumer protection), art. 4στα, added by ν. 5317/2026 · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2026/20260100108.pdf), read 2026-12-29
+  - «εναρμονισμένη ανακοίνωση για την παροχή πληροφοριών δυνάμει της περ. ε) της παρ. 1 του άρθρου 4 και της περ. ιβ) της παρ. 1 του άρθρου 3β»
+  - Note: Added to implement Directive 2024/825.
 
 ## withdrawal
 
@@ -259,11 +310,11 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Who: Off-premises sellers
   - Law: ν. 2251/1994 (consumer protection), art. 3ε(4) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100099.pdf), read 2026-12-29
   - «απαγορεύεται η είσπραξη όλου ή μέρους του τιμήματος, ακόμη και με μορφή αρραβώνα»
-- If the right of withdrawal was not explained, the period ends 12 months after the initial period. `europe/gr/2251-1994-consumer-protection/3στ(1)`
+- If the right of withdrawal was not explained, the period ends 12 months after the normal period; if the information is given within those 12 months, the 14 or 30 days run from then. `europe/gr/2251-1994-consumer-protection/3στ(1)`
   - Who: Distance sellers
   - Law: ν. 2251/1994 (consumer protection), art. 3στ(1) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100099.pdf), read 2026-12-29
   - «η προθεσμία υπαναχώρησης λήγει δώδεκα (12) μήνες μετά το τέλος της αρχικής προθεσμίας υπαναχώ- ρησης»
-- The trader refunds all payments, delivery included, within 14 days of being told, using the same means of payment unless expressly agreed otherwise at no cost. `europe/gr/2251-1994-consumer-protection/3θ(1)`
+- The trader refunds all payments within 14 days by the same means. Extra cost of a dearer delivery method chosen by the consumer need not be refunded; for sales, the refund may be held until goods or proof of dispatch arrive. `europe/gr/2251-1994-consumer-protection/3θ(1)`
   - Who: Distance sellers
   - Law: ν. 2251/1994 (consumer protection), art. 3θ(1) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100099.pdf), read 2026-12-29
   - «Ο προμηθευτής επιστρέφει κάθε πληρωμή που έλαβε από τον καταναλωτή, συμπεριλαμβανομένων, κατά περίπτωση, των δαπανών παράδοσης»
@@ -271,10 +322,35 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Who: Web and app sellers
   - Law: ν. 2251/1994 (consumer protection), art. 3ζα(1), added by ν. 5317/2026 · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2026/20260100108.pdf), read 2026-12-29
   - «Η λειτουργία αυτή φέρει την ένδειξη «Πατήστε εδώ για υπαναχώρηση»»
+  - Note: In force since publication of ν. 5317/2026 on 10 July 2026 (art. 143(1)).
 - The statement is sent with a separate 'Confirm withdrawal' function; the trader acknowledges receipt on a durable medium with date and time. `europe/gr/2251-1994-consumer-protection/3ζα(3)-(4)`
   - Who: Web and app sellers
   - Law: ν. 2251/1994 (consumer protection), art. 3ζα(3)-(4) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2026/20260100108.pdf), read 2026-12-29
   - «Μετά από την ενεργοποίηση της λειτουργίας επιβεβαίωσης από τον καταναλωτή, ο προμηθευτής απο- στέλλει χωρίς αδικαιολόγητη καθυστέρηση σε αυτόν βεβαίωση παραλαβής»
+  - Note: In force since publication of ν. 5317/2026 on 10 July 2026 (art. 143(1)).
+- No withdrawal from a service fully performed; if it is paid, only when performance began with the consumer's prior express consent and acknowledgment of losing the right. `europe/gr/2251-1994-consumer-protection/3ιβ(α)`
+  - Who: Services, including courses and coaching
+  - Law: ν. 2251/1994 (consumer protection), art. 3ιβ(α) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100099.pdf), read 2026-12-29
+  - «συμβάσεις υπηρεσιών μετά την πλήρη παροχή της υπηρεσίας, αλλά εφόσον προβλέπεται στη σύμβαση η υποχρέωση του καταναλωτή να καταβάλει τίμημα»
+  - Note: Some exceptions do not apply to unsolicited home visits or sales excursions.
+- No withdrawal for accommodation, transport, car rental, catering or leisure-activity services booked for a specific date or period. `europe/gr/2251-1994-consumer-protection/3ιβ(ιβ)`
+  - Who: Event, class and booking sellers
+  - Law: ν. 2251/1994 (consumer protection), art. 3ιβ(ιβ) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100099.pdf), read 2026-12-29
+  - «εστίασης ή υπηρεσιών σχετιζόμενων με δραστηριότητες αναψυχής, εάν η σύμβαση προβλέπει συγκεκριμένη ημερομηνία ή προθεσμία εκτέλεσης»
+- For paid digital content not on a physical medium, the right is lost once performance has started, only with prior express consent, acknowledgment of the loss and the trader's confirmation. `europe/gr/2251-1994-consumer-protection/3ιβ(ιγ)`
+  - Who: Apps and digital content sellers
+  - Law: ν. 2251/1994 (consumer protection), art. 3ιβ(ιγ) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100099.pdf), read 2026-12-29
+  - «συμβάσεις προμήθειας ψηφιακού περιεχομένου που δεν παρέχεται σε υλικό μέσο, εφόσον η εκτέλεση»
+  - Note: Unpaid digital content: the three conditions of this exception are written for paid contracts.
+- A consumer who asked for the service to start during the withdrawal period and then withdraws pays a proportionate share of the agreed price for what was already supplied. `europe/gr/2251-1994-consumer-protection/3ι(3)`
+  - Who: Services and subscriptions
+  - Law: ν. 2251/1994 (consumer protection), art. 3ι(3) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100099.pdf), read 2026-12-29
+  - «ένα ποσό ανάλογο προς τα παρασχεθέντα μέχρι τη στιγμή που ο καταναλωτής ενημέρωσε τον προμηθευτή ότι θα ασκήσει το δικαίωμα υπαναχώρησης»
+- A consumer may withdraw from a consumer credit agreement within 14 calendar days without giving reasons. `europe/gr/5317-2026/34(1)`
+  - Who: Lenders and pay-later providers
+  - Law: ν. 5317/2026, art. 34(1) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2026/20260100108.pdf), read 2026-12-29
+  - «Ο καταναλωτής μπορεί να υπαναχωρήσει από τη σύμβαση πίστωσης, χωρίς υποχρέωση αιτιολογίας, εντός προθεσμίας δεκατεσσάρων (14) ημερολογιακών ημερών»
+  - Note: Part A applies from 20 November 2026 (art. 143(2)).
 
 ## renewal
 
@@ -305,6 +381,10 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Law: ν. 2251/1994 (consumer protection), art. 9ζ(2)(δ) · [official text](https://www.synigoroskatanaloti.gr/sites/default/files//files/file/2022-12/YA-5338-N-2251_1.pdf), read 2026-12-29
   - «κάθε επαχθές ή δυσανάλογο μη συμβατικό εμπό- διο που επιβάλλει ο προμηθευτής σε περίπτωση που ο καταναλωτής επιθυμεί να ασκήσει τα δικαιώματά του»
   - Note: Codified text of 2018 (ΥΑ 5338, ΦΕΚ Β 40); later amending laws read (4933/2022, 4967/2022, 5317/2026) showed no change to this provision.
+- If a change materially harms access or use, the consumer may terminate free of charge within 30 days of the notice or the change, whichever is later (unless offered the unchanged version). `europe/gr/4967-2022/27(2)-(4)`
+  - Who: Apps and SaaS subscriptions
+  - Law: ν. 4967/2022, art. 27(2)-(4) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100171.pdf), read 2026-12-29
+  - «ο λήπτης δικαιούται να λύσει τη σύμβαση χωρίς επιβάρυνση, εντός τριάντα (30) ημερών από την ενημέρωσή του»
 
 ## price-change
 
@@ -323,21 +403,28 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Law: ν. 2251/1994 (consumer protection), art. 2(7)(ε) · [official text](https://www.synigoroskatanaloti.gr/sites/default/files//files/file/2022-12/YA-5338-N-2251_1.pdf), read 2026-12-29
   - «επιφυλάσσουν στον προμηθευτή το δικαίωμα μο- νομερούς τροποποίησης ή λύσης της σύμβασης χωρίς ορισμένο, ειδικό και σπουδαίο λόγο»
   - Note: Codified text of 2018 (ΥΑ 5338, ΦΕΚ Β 40); later amending laws read (4933/2022, 4967/2022, 5317/2026) showed no change to this provision.
+- A continuous digital service may be changed beyond conformity only if the contract allows it for a valid reason, at no extra cost and with clear notice. `europe/gr/4967-2022/27(1)`
+  - Who: Apps and SaaS subscriptions
+  - Law: ν. 4967/2022, art. 27(1) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100171.pdf), read 2026-12-29
+  - «η σύμβαση επιτρέπει και παρέχει βάσιμους λόγους για μια τέτοια τροποποίηση, β) η εν λόγω τροποποίηση πραγματοποιείται χωρίς πρόσθετο κόστος για τον λήπτη»
 
 ## price-reduction
 
-- Every announcement of a price cut must show the prior price: the lowest price applied during at least the 30 days before the reduction. `europe/gr/4177-2013-market-rules-amended/ν.-4177/2013-art.-15(2α)`
-  - Who: Retailers, online shops
-  - Law: ν. 4177/2013 (market rules), amended by ν. 4933/2022 art. 3, ν. 4177/2013 art. 15(2α) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100099.pdf), read 2026-12-29
-  - «η χαμηλότερη τιμή που εφάρμοσε ο έμπορος κατά τη διάρκεια χρονικού διαστήματος όχι συντομότερου των τριάντα (30) ημερών πριν από την εφαρμογή της μείωσης της τιμής»
-- For goods on the market under 30 days the reference is the lowest price of the 10 days before; for progressive cuts it is the price before the first cut. `europe/gr/4177-2013/15(2α)`
-  - Who: Retailers
-  - Law: ν. 4177/2013, art. 15(2α) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100099.pdf), read 2026-12-29
-  - «Όταν το προϊόν κυκλοφορεί στην αγορά για λιγότερο από τριάντα (30) ημέρες»
-- False or misleading discounts or price-reduction claims are fined up to 2% of annual turnover, not less than EUR 20,000; 4% on repeat within five years. `europe/gr/4177-2013/21(2)`
-  - Who: Retailers
-  - Law: ν. 4177/2013, art. 21(2) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100099.pdf), read 2026-12-29
-  - «πρόστιμο έως το δύο τοις εκατό (2%) του ετήσιου κύκλου εργασιών και πά- ντως όχι μικρότερο από είκοσι χιλιάδες (20.000) ευρώ»
+- Every price-reduction announcement must show the prior price: the lowest price the supplier applied during the 30 days before the reduction. `europe/gr/2251-1994-consumer-protection/9ι(1)-added-by-ν.-5111/2024`
+  - Who: Shops and online sellers of goods
+  - Law: ν. 2251/1994 (consumer protection), art. 9ι(1), added by ν. 5111/2024 · [official text](https://www.eett.gr/wp-content/uploads/2024/06/N5111-2024.pdf), read 2026-12-29
+  - «Ως προγενέστερη τιμή νοείται η χαμηλότερη τιμή που εφάρμοσε ο προμηθευτής κατά τη διάρκεια του χρονικού διαστήματος των τριάντα (30) ημερών»
+  - Note: Replaced ν. 4177/2013 art. 15(2α), repealed by ν. 5111/2024 art. 43. The ministerial code on price-reduction announcements (decision 19138/2025) was not read.
+- For products on sale under 30 days, use the lowest price since they went on sale; for progressive cuts within 60 days, use the price before the first cut. Perishable food and farm products are excluded. `europe/gr/2251-1994-consumer-protection/9ι(1)-(2)`
+  - Who: Shops and online sellers of goods
+  - Law: ν. 2251/1994 (consumer protection), art. 9ι(1)-(2) · [official text](https://www.eett.gr/wp-content/uploads/2024/06/N5111-2024.pdf), read 2026-12-29
+  - «Όταν το προϊόν κυκλοφορεί στην αγορά για λιγότερο από τριάντα (30) ημέρες, ως προγενέστερη τιμή νοείται η χαμηλότερη τιμή που εφάρμοσε ο προμηθευτής στο χρονικό διάστημα που το προϊόν κυκλοφορεί»
+- Breaches of the price-reduction rule are punished with the fines of art. 13α of the consumer law and its related articles 13δ and 13ε. `europe/gr/2251-1994-consumer-protection/9ια(1)-added-by-ν.-5111/2024`
+  - Who: Shops and online sellers of goods
+  - Law: ν. 2251/1994 (consumer protection), art. 9ια(1), added by ν. 5111/2024 · [official text](https://www.eett.gr/wp-content/uploads/2024/06/N5111-2024.pdf), read 2026-12-29
+  - «Αρμόδιες αρχές για την εφαρμογή του άρθρου 9ι και την επιβολή των κυρώσεων των άρθρων 13α, 13δ και 13ε»
+  - Note: The authorities named there were replaced by the Independent Authority of ν. 5255/2025.
+- **Not read.** The code on price-reduction announcements (decision 19138/6.3.2025, ΦΕΚ Β 1140) is only cited by ν. 5255/2025; its text was not read.
 
 ## unfair-terms
 
@@ -356,6 +443,18 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Law: ν. 2251/1994 (consumer protection), art. 2(9) · [official text](https://www.synigoroskatanaloti.gr/sites/default/files//files/file/2022-12/YA-5338-N-2251_1.pdf), read 2026-12-29
   - «ο αντισυμβαλλόμενος του προμηθευτή πληροί τα κριτήρια της πολύ μικρής επιχείρησης»
   - Note: Codified text of 2018 (ΥΑ 5338, ΦΕΚ Β 40); later amending laws read (4933/2022, 4967/2022, 5317/2026) showed no change to this provision.
+- Terms are abusive if they impose an excessive financial burden on a consumer who does not perform, or give the trader compensation without having to claim and prove its loss. `europe/gr/2251-1994-consumer-protection/2(7)(λ)-and-(λβ)`
+  - Who: Subscriptions, memberships, shops
+  - Law: ν. 2251/1994 (consumer protection), art. 2(7)(λ) and (λβ) · [official text](https://www.synigoroskatanaloti.gr/sites/default/files//files/file/2022-12/YA-5338-N-2251_1.pdf), read 2026-12-29
+  - «επιβάλλουν στον καταναλωτή, σε περίπτωση μη εκπλήρωσης της παροχής του, υπέρμετρη οικονομική επιβάρυνση»
+- Terms that exclude or excessively limit the trader's liability, or send disputes to an exclusive foreign court or to arbitration, are abusive. `europe/gr/2251-1994-consumer-protection/2(7)(ιγ)-and-(λα)`
+  - Who: All traders
+  - Law: ν. 2251/1994 (consumer protection), art. 2(7)(ιγ) and (λα) · [official text](https://www.synigoroskatanaloti.gr/sites/default/files//files/file/2022-12/YA-5338-N-2251_1.pdf), read 2026-12-29
+  - «αποκλείουν την υπαγωγή των διαφορών από σύμβαση στο φυσικό τους δικαστή με την πρόβλεψη αποκλειστικής αλλοδαπής δικαιοδοσίας ή διαιτησίας»
+- Requiring too large a prepayment before performance starts is abusive, unless the goods are made to the consumer's specification or the service is a booked one. `europe/gr/2251-1994-consumer-protection/2(7)(κε)`
+  - Who: All traders
+  - Law: ν. 2251/1994 (consumer protection), art. 2(7)(κε) · [official text](https://www.synigoroskatanaloti.gr/sites/default/files//files/file/2022-12/YA-5338-N-2251_1.pdf), read 2026-12-29
+  - «υποχρεώνουν τον καταναλωτή να προκαταβάλει υπερβολικά μεγάλο μέρος του τιμήματος πριν αρχίσει η εκτέλεση της σύμβασης»
 
 ## guarantee
 
@@ -363,7 +462,7 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Who: Sellers of goods
   - Law: Astikos Kodikas (Civil Code, π.δ. 456/1984), art. 554, as replaced by ν. 4967/2022 · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100171.pdf), read 2026-12-29
   - «παραγράφονται μετά την πάροδο πέντε (5) ετών για τα ακίνητα και δύο (2) ετών για τα κινητά»
-- A lack of conformity appearing within one year of delivery is presumed to have existed at delivery. `europe/gr/astikos-kodikas-civil-code-456/541-as-replaced-by-ν.-4967/2022`
+- A lack of conformity appearing within one year of delivery is presumed to have existed at delivery, unless this is incompatible with the nature of the goods or of the defect. `europe/gr/astikos-kodikas-civil-code-456/541-as-replaced-by-ν.-4967/2022`
   - Who: Sellers of goods
   - Law: Astikos Kodikas (Civil Code, π.δ. 456/1984), art. 541, as replaced by ν. 4967/2022 · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100171.pdf), read 2026-12-29
   - «Η έλλειψη ανταπόκρισης που εμφανίζεται μέσα σε ένα (1) έτος από την παράδοση του πράγματος τεκμαί- ρεται ότι υπήρχε κατά την παράδοση»
@@ -384,6 +483,38 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Law: ν. 2251/1994 (consumer protection), art. 5ια, added by ν. 5317/2026 · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2026/20260100108.pdf), read 2026-12-29
   - «σε περίπτωση που ως τρόπος αποκατάστασης επιλεγεί η διόρθωση, παραγράφονται μετά την πάροδο τριών (3) ετών για τα κινητά»
   - Note: Art. 5η-5ια do not apply to sales concluded before 31 July 2026 (art. 143(3) ν. 5317/2026).
+- If goods lack conformity the buyer may require it to be restored, reduce the price, withdraw from the sale or claim damages, following the conditions of the later articles. `europe/gr/astikos-kodikas-civil-code-456/542-as-replaced-by-ν.-4967/2022`
+  - Who: Sellers of goods
+  - Law: Astikos Kodikas (Civil Code, π.δ. 456/1984), art. 542, as replaced by ν. 4967/2022 · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100171.pdf), read 2026-12-29
+  - «Όταν ο πωλητής ευθύνεται για έλλειψη ανταπόκρισης, ο αγοραστής δικαιούται»
+- To restore conformity the buyer chooses repair or replacement, unless the choice is impossible or costs the seller disproportionately more than the other. `europe/gr/astikos-kodikas-civil-code-456/543-as-replaced-by-ν.-4967/2022`
+  - Who: Sellers of goods
+  - Law: Astikos Kodikas (Civil Code, π.δ. 456/1984), art. 543, as replaced by ν. 4967/2022 · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100171.pdf), read 2026-12-29
+  - «Ο αγοραστής δικαιούται να επιλέξει ως τρόπο αποκατάστασης της ανταπόκρισης είτε τη διόρθωση είτε την αντικατάσταση του πράγματος»
+- Suppliers of digital content or services must supply the updates, security ones included, needed to keep them conforming; for continuous supply, for as long as the consumer may reasonably expect. `europe/gr/4967-2022/14`
+  - Who: Apps, SaaS, digital content
+  - Law: ν. 4967/2022, art. 14 · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100171.pdf), read 2026-12-29
+  - «υποχρεούται να διασφαλίσει ότι κοινοποιείται και παρέχεται στον λήπτη, εκτός από τις ενημερώσεις ασφαλείας, και κάθε άλλη ενημέρωση που είναι απαραίτητη»
+- A digital supplier is liable regardless of fault for non-conformity; for continuous supply, for the whole period of the supply duty. `europe/gr/4967-2022/15`
+  - Who: Apps, SaaS, digital content
+  - Law: ν. 4967/2022, art. 15 · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100171.pdf), read 2026-12-29
+  - «Ο προμηθευτής ευθύνεται ανεξάρτητα από υπαιτιότητά του αν κατά τον χρόνο παροχής το ψηφιακό περιεχόμενο ή η ψηφιακή υπηρεσία δεν ανταποκρίνεται στη σύμβαση»
+- A digital defect appearing within one year of supply is presumed to have existed then; under continuous supply, defects found during the contract are presumed too. Incompatible consumer environments, disclosed beforehand, are excepted. `europe/gr/4967-2022/17`
+  - Who: Apps, SaaS, digital content
+  - Law: ν. 4967/2022, art. 17 · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100171.pdf), read 2026-12-29
+  - «Έλλειψη ανταπόκρισης που εμφανίζεται μέσα σε ένα (1) έτος από την παροχή του ψηφιακού περιεχομένου ή της ψηφιακής υπηρεσίας τεκμαίρεται ότι υπήρχε κατά την παροχή»
+- For defective digital content or services the consumer may require conformity, reduce the price, terminate and claim damages, on the conditions of the following articles. `europe/gr/4967-2022/18`
+  - Who: Apps, SaaS, digital content
+  - Law: ν. 4967/2022, art. 18 · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100171.pdf), read 2026-12-29
+  - «απαιτήσει αποκατάσταση της ανταπόκρισης του ψηφιακού περιεχομένου ή της ψηφιακής υπηρεσίας, β) μειώσει το αντάλλαγμα»
+- Refunds owed after price reduction or termination of a digital contract are paid within 14 days of the consumer's declaration, by the same means of payment unless expressly agreed otherwise. `europe/gr/4967-2022/25`
+  - Who: Apps, SaaS, digital content
+  - Law: ν. 4967/2022, art. 25 · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100171.pdf), read 2026-12-29
+  - «εντός δεκατεσσάρων (14) ημερών από την ημερομηνία περιέλευσης στον προμηθευτή της δήλωσης του λήπτη»
+- Claims for defective digital content are time-barred 2 years after supply; for continuous supply, 6 months after the contract ends. `europe/gr/4967-2022/28(1)-(2)`
+  - Who: Apps, SaaS, digital content
+  - Law: ν. 4967/2022, art. 28(1)-(2) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100171.pdf), read 2026-12-29
+  - «τα δικαιώματα του λήπτη παραγράφονται μετά την πάροδο έξι (6) μηνών από τη λύση της σύμβασης»
 
 ## unfair-practices
 
@@ -399,17 +530,23 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Who: All traders
   - Law: ν. 2251/1994 (consumer protection), art. 9στ, as amended by ν. 5317/2026 · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2026/20260100108.pdf), read 2026-12-29
   - «διατύπωση γενικού περιβαλλοντικού ισχυρισμού για τον οποίο ο προμηθευτής δεν είναι σε θέση να αποδείξει»
+  - Note: Applies in Greece from publication on 10 July 2026 (ν. 5317/2026 art. 143(1)), earlier than the directive's 27 September 2026.
 - Claiming reviews come from real users without reasonable checks, or commissioning fake reviews, is a banned practice. `europe/gr/2251-1994-consumer-protection/9στ(λγ)-(λδ)`
   - Who: Shops, marketplaces, apps
   - Law: ν. 2251/1994 (consumer protection), art. 9στ(λγ)-(λδ) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2026/20260100108.pdf), read 2026-12-29
   - «υποβολή ή ανάθεση σε άλλο νομικό ή φυσικό πρόσωπο της υποβολής ψευδών αξιολογήσεων»
+- Distance sellers of financial services may not design interfaces that deceive or manipulate, for example by stressing some choices, asking repeatedly, or making cancellation harder than signing up. `europe/gr/2251-1994-consumer-protection/3ιη-added-by-ν.-5317/2026`
+  - Who: Distance financial services only
+  - Law: ν. 2251/1994 (consumer protection), art. 3ιη, added by ν. 5317/2026 · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2026/20260100108.pdf), read 2026-12-29
+  - «οι προμηθευτές, όταν συνάπτουν συμβάσεις χρηματοοικονομικών υπηρεσιών από απόσταση, δεν σχεδιάζουν, οργανώνουν ή διαχειρίζονται τις επιγραμμικές διεπαφές τους»
 
 ## complaints
 
-- A supplier must answer in writing or on a durable medium to consumer complaints forwarded by the General Secretariat for Commerce within the set time. `europe/gr/2251-1994-consumer-protection/13α(1)-as-replaced-by-ν.-4933/2022`
+- A supplier must answer in writing or on a durable medium, within the set time, consumer complaints forwarded by the enforcement authority (the law's text still names the General Secretariat for Commerce). `europe/gr/2251-1994-consumer-protection/13α(1)-as-replaced-by-ν.-4933/2022`
   - Who: All traders
   - Law: ν. 2251/1994 (consumer protection), art. 13α(1), as replaced by ν. 4933/2022 · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100099.pdf), read 2026-12-29
   - «υποχρεούται να απαντά εγγράφως ή με άλλο σταθερό μέσο, στις κα- ταγγελίες μέσα στην προθεσμία»
+  - Note: ν. 5255/2025 moved these competences to the Independent Authority for Market Control and Consumer Protection.
 - Ignoring complaints or withholding documents can be fined EUR 2,000 to 50,000. `europe/gr/2251-1994-consumer-protection/13α(3)`
   - Who: All traders
   - Law: ν. 2251/1994 (consumer protection), art. 13α(3) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100099.pdf), read 2026-12-29
@@ -438,6 +575,11 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Law: ν. 2251/1994 (consumer protection), art. 3ιγ · [official text](https://www.synigoroskatanaloti.gr/sites/default/files//files/file/2022-12/YA-5338-N-2251_1.pdf), read 2026-12-29
   - «οφείλει να καταχωρήσει τη σχετική δραστηριότητά του στο Γ .Ε.ΜΗ.»
   - Note: Codified text of 2018 (ΥΑ 5338, ΦΕΚ Β 40); later amending laws read (4933/2022, 4967/2022, 5317/2026) showed no change to this provision.
+- Under the e-commerce code, online shops give name, seat, address, tax and company register numbers and contacts, and publish terms; pre-contract information must be in Greek, another language optional. `europe/gr/31619-2017-e-commerce-consumer/3`
+  - Who: Online shops
+  - Law: Υ.Α. 31619/2017 (e-commerce consumer ethics code), art. 3 · [private copy of the text](https://www.dsanet.gr/Epikairothta/Nomothesia/ya%2031619%20%CE%BF%CE%B9%CE%BA.htm), read 2026-12-29
+  - «και να γίνεται υποχρεωτικά στην ελληνική γλώσσα και προαιρετικά σε άλλη γλώσσα»
+  - Note: Private copy; that the code is still in force was not confirmed on an official page. Its mention of the EU online dispute platform may be outdated.
 
 ## accessibility
 
@@ -453,6 +595,10 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Who: Service providers
   - Law: ν. 4994/2022, art. 13(2)(α) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100215.pdf), read 2026-12-29
   - «παραθέτουν πώς οι υπηρεσίες ικανοποιούν τις εφαρ- μοστέες απαιτήσεις προσβασιμότητας»
+- Until 28 June 2030 providers may keep using products lawfully used before for similar services; older service contracts may run unchanged until they end, at most 5 years after 28 June 2025. `europe/gr/4994-2022/28(1)`
+  - Who: Service providers
+  - Law: ν. 4994/2022, art. 28(1) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100215.pdf), read 2026-12-29
+  - «Οι συμβάσεις υπηρεσιών που έχουν συναφθεί πριν από την 28η Ιουνίου 2025 μπορούν να παραμείνουν σε ισχύ χωρίς μεταβολή έως τη λήξη τους»
 
 ## memberships
 
@@ -468,10 +614,26 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Who: Any trader
   - Law: ν. 2251/1994 art. 10ε, added by ν. 5019/2023, art. 10ε(1) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2023/20230100027.pdf), read 2026-12-29
   - «Οι φορείς που νομιμοποιούνται να ασκούν αντιπρο- σωπευτικές αγωγές είναι»
+  - Note: The Independent Authority of ν. 5255/2025 also has a role in representative actions (ν. 5255/2025 art. 4).
 - A consumer association seeking designation for representative actions needs 12 months of real public activity protecting consumers. `europe/gr/2251-1994/10στ(α)`
   - Who: Consumer associations
   - Law: ν. 2251/1994, art. 10στ(α) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2023/20230100027.pdf), read 2026-12-29
   - «αποδεικνύει δώδεκα (12) μήνες πραγματικής δη- μόσιας δραστηριότητας για την προστασία των συμφε- ρόντων των καταναλωτών»
+- From 20 November 2026, large (non-SME) online sellers' own interest-free deferred payment escapes consumer credit law only if paid in full within 14 days and no third party provides or buys the credit. `europe/gr/5317-2026/3(3)`
+  - Who: Online sellers offering pay later
+  - Law: ν. 5317/2026, art. 3(3) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2026/20260100108.pdf), read 2026-12-29
+  - «οι οποίοι δεν είναι πολύ μικρές, μικρές ή μεσαίες επιχειρήσεις κατά την έννοια της Σύστασης 2003/361/ΕΚ της Επιτροπής»
+  - Note: Smaller sellers: see art. 3(2)(η), 50 days. Part A applies from 20 November 2026 (art. 143(2)).
+- Credit may never be granted to a consumer without their prior request and express agreement. `europe/gr/5317-2026/21`
+  - Who: Lenders and pay-later providers
+  - Law: ν. 5317/2026, art. 21 · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2026/20260100108.pdf), read 2026-12-29
+  - «Απαγορεύεται κάθε χορήγηση πίστωσης σε καταναλωτή χωρίς προηγούμενη αίτηση και ρητή συμφωνία του»
+  - Note: Part A applies from 20 November 2026 (art. 143(2)).
+- Before lending, the creditor must assess creditworthiness in the consumer's interest; a breach leaves the consumer owing only the capital on the original schedule. `europe/gr/5317-2026/arts.-22-and-27(1)`
+  - Who: Lenders and pay-later providers
+  - Law: ν. 5317/2026, arts. 22 and 27(1) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2026/20260100108.pdf), read 2026-12-29
+  - «O καταναλωτής απαλλάσσεται από το συνολικό κόστος της πίστωσης και έχει υποχρέωση να καταβάλει μόνο το ποσό του κεφαλαίου»
+  - Note: Part A applies from 20 November 2026 (art. 143(2)).
 
 ## ai
 
@@ -495,6 +657,7 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Who: All traders
   - Law: ν. 2251/1994 (consumer protection), art. 13α(2)(β) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100099.pdf), read 2026-12-29
   - «πρόστιμο ύψους από πέντε χιλιάδες (5.000) ευρώ έως ένα εκατομμύριο πεντακόσιες χιλιάδες (1.500.000) ευρώ»
+  - Note: Fines are now imposed by the Independent Authority of ν. 5255/2025, which took over the Ministry's consumer services.
 - For EU-coordinated widespread infringements the maximum fine is at least 4% of turnover in the states concerned, or EUR 5 million if turnover is unknown. `europe/gr/2251-1994-consumer-protection/13α(2β)`
   - Who: Cross-border traders
   - Law: ν. 2251/1994 (consumer protection), art. 13α(2β) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100099.pdf), read 2026-12-29

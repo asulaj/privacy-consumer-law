@@ -68,7 +68,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Hawaii](../us/hi.md) | For terms of twelve months or more, send a renewal notice with how and by when to cancel, 30 to 60 days before the cancellation deadline; email is allowed for electronic sales or with consent. | sellers to consumers | § 481-9.5(b)-(c) |
 | [Hawaii](../us/hi.md) | No charging for renewal or continuous service without affirmative consent; give a retainable acknowledgment with terms and cancellation method; free trials must say how to cancel before payment. | sellers to consumers | § 481-9.5(e)-(g) |
 | [Hawaii](../us/hi.md) | Knowing violations, or knowingly failing to cancel on request, are unfair or deceptive practices. | sellers to consumers | § 481-9.5(i) |
-| [Idaho](../us/id.md) | Online auto-renewal offers must clearly disclose the renewal terms and how to cancel. | Sellers offering online auto-renewals to Idaho consumers | 48-603G(2) |
+| [Idaho](../us/id.md) | Online auto-renewal offers must clearly disclose the renewal terms and how to cancel. | Sellers of online subscriptions that renew for a further term, to Idaho consumers. Exempt: services of franchised, PUC-authorised or PUC/FCC/FERC-regulated businesses, insurers; bare hosting platforms (48-603G(1),(8)) | 48-603G(2) |
 | [Idaho](../us/id.md) | Cancellation must include a cost-effective, easy online method with no extra fee; any cancellation phone number must be toll-free. | Same | 48-603G(3) |
 | [Idaho](../us/id.md) | For renewals of 12 months or more, send a renewal notice 30 to 60 days ahead with price and cancellation method. | Extended auto-renewals | 48-603G(4) |
 | [Idaho](../us/id.md) | No private action and no civil penalty for good-faith compliance efforts; applies from agreements entered or renewed since 1 January 2023. | Sellers | 48-603G(5)-(7) |
@@ -136,10 +136,11 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [North Carolina](../us/nc.md) | Changed terms at renewal must be in the notice, bold, at least 12 point. | sellers of auto-renewing contracts | G.S. 75-41(a)(4) |
 | [North Carolina](../us/nc.md) | A violation voids the automatic renewal clause. | sellers of auto-renewing contracts | G.S. 75-41(e) |
 | [North Carolina](../us/nc.md) | Insurers, banks, credit unions, FCC and utility-regulated entities, local franchisees and licensed real estate professionals are exempt. | exempt industries | G.S. 75-41(d) |
-| [North Dakota](../us/nd.md) | Show renewal terms clearly near the offer, get affirmative consent before charging, send a retainable acknowledgment and offer simple cancellation. | Sellers with renewals over one month | 51-37-02(1) and (4) |
+| [North Dakota](../us/nd.md) | Show renewal terms clearly near the offer, get affirmative consent before charging, send a retainable acknowledgment and offer simple cancellation. | Sellers whose subscriptions renew for more than one month. Excluded: insurance, regulated utilities and their services, banks and financial institutions (51-37-03) | 51-37-02(1) and (4) |
 | [North Dakota](../us/nd.md) | A renewal period may not exceed twelve months. | Sellers with automatic renewal | 51-37-02(5) |
 | [North Dakota](../us/nd.md) | For renewals of more than six months, send a written cancellation reminder 30 to 60 days before. | Same | 51-37-02(2) |
 | [North Dakota](../us/nd.md) | Non-compliant renewal terms are void and goods or services sent become a gift; buyers may sue for injunction, restitution and fees. | Same | 51-37-04 and 06 |
+| [North Dakota](../us/nd.md) | Tell the buyer clearly, in a form they can keep, about any material change to renewal terms and how to cancel. | Sellers with automatic renewal | 51-37-02(3) |
 | [Ohio](../us/oh.md) | **not read** | | |
 | [Oklahoma](../us/ok.md) | A contract to rent goods or rental-related services drafted by the provider may not auto-renew for more than 6 months unless the customer can cancel without penalty on notice of 60 days or less. | rental of goods and rental-related services | 15 O.S. § 222 |
 | [Oklahoma](../us/ok.md) | Charging a consumer for services or products the business knows were not authorized in advance is unlawful. | any business | 15 O.S. § 753(26)-(27) |

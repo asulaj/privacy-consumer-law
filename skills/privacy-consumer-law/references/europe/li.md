@@ -6,11 +6,11 @@ Authorities: [Datenschutzstelle](https://www.datenschutzstelle.li) (data protect
 
 **What surprises here**
 
-- EEA, not EU: GDPR applies; DSA, AI Act, accessibility act, representative actions and the online withdrawal button are not yet incorporated.
-- Digital consent age 16; majority 18; from 14 minors can spend own money (ABGB § 151).
-- Cookie rule (KomG Art. 61(4)) only since 1 February 2025; simple statistics exempt per the DSS.
-- New consumer warranty law since 1 March 2026; 30-day price reduction rule in the Preisbekanntgabeverordnung.
-- DPO: nothing beyond the GDPR for private bodies; all public bodies need one.
+- EEA, not EU: GDPR applies; DSA, DMA, AI Act, Data Act, P2B, Cyber Resilience Act, Accessibility Act, product safety and liability, representative actions, consumer credit, repair, greenwashing rules and the withdrawal button are not in force there yet.
+- Digital consent age 16; majority 18; from 14 minors can spend own money within limits (ABGB § 151).
+- Cookie consent (KomG Art. 61(4)) since 1 February 2025; simple statistics exempt per the data protection authority. Marketing needs consent, also to companies.
+- Consumer warranty law for goods and digital services since 1 March 2026; NIS2 already applies as national law.
+- Monitoring meant only to watch staff behaviour is banned; no gym-specific contract law was found.
 
 ## authorities
 
@@ -57,11 +57,15 @@ Authorities: [Datenschutzstelle](https://www.datenschutzstelle.li) (data protect
   - Who: Video, film and game providers
   - Law: Kinder- und Jugendgesetz (KJG), LGBl. 2009 Nr. 29, Art. 68(1)-(2) · [official text](https://www.gesetze.li/konso/html/2009029000?version=9), read 2026-12-29
   - «Audio-visuelle Medienprodukte und -dienstleistungen, insbesondere Filme und Unterhaltungssoftware, dürfen Kindern und Jugendlichen nur dann angeboten, überlassen, vorgeführt oder sonstwie zugänglich gemacht werden»
-- PROPOSAL, not law: in April 2026 the Landtag referred a motion asking the government to draft a protection strategy for children's use of smartphones and social media. No social media age ban has been enacted. **[proposal]** `europe/li/landtag-motion-dpl-april-2026/Motion`
+- Not law: on 1 April 2026 the Landtag passed to the government a motion asking for a protection strategy on children's use of smartphones and social media. No social media age limit has been enacted. **[proposal]** `europe/li/landtag-motion-of-2-march-2026/Motion`
   - Who: Social media and apps for minors
-  - Law: Landtag motion (DpL), April 2026, Motion · [**secondary source, law not read**](https://landesspiegel.li/2026/04/landtag-ueberweist-motion-fuer-schutzstrategie-bei-smartphones-und-social-media/), read 2026-12-29
-  - «Die Motion fordert die Regierung auf, eine umfassende Schutzstrategie für die Smartphone-Benutzung und den Umgang mit sozialen Medien bei Kindern und Jugendlichen auszuarbeiten.»
-  - Note: News report; the parliamentary record itself was not read.
+  - Law: Landtag motion of 2 March 2026 (smartphones and social media), Motion · [official text](https://www.landtag.li/beschluesse.aspx?nid=4072&year=2026&id=30394), read 2026-12-29
+  - «die Motion betreffend einer Schutzstrategie für die Smartphonenutzung»
+  - Note: Official record of the Landtag session of 1 April 2026.
+- Alcohol, tobacco and e-cigarette advertising aimed at children or young people, or using them to advertise, is banned. So is such advertising where mainly children gather and at events mainly attended by them. `europe/li/kinder-und-jugendgesetz-kjg-lgbl/70(1)-(3)`
+  - Who: Advertisers, sports and culture events, media
+  - Law: Kinder- und Jugendgesetz (KJG), LGBl. 2009 Nr. 29, Art. 70(1), (3) · [official text](https://www.gesetze.li/konso/html/2009029000?version=9), read 2026-12-29
+  - «die sich speziell an Kinder und Jugendliche richtet, sowie der Einsatz von Kindern und Jugendlichen zur Bewerbung von alkoholhaltigen Getränken»
 
 ## dpo
 
@@ -88,6 +92,14 @@ Authorities: [Datenschutzstelle](https://www.datenschutzstelle.li) (data protect
   - Who: All controllers of special-category data
   - Law: Datenschutzgesetz (DSG), LGBl. 2018 Nr. 272, Art. 21(2) · [official text](https://www.gesetze.li/konso/html/2018272000?version=4), read 2026-12-29
   - «In den Fällen des Abs. 1 sind angemessene und spezifische Massnahmen zur Wahrung der Interessen der betroffenen Person vorzusehen.»
+- The national person number (PEID) may be used to identify people in dealings with authorities. Using it without authorisation is fined up to CHF 10,000 (half for negligence). Do not use it as your own customer or member number. `europe/li/gesetz-uber-das-zentrale/7(3)-Art.-22`
+  - Who: Businesses and employers
+  - Law: Gesetz über das Zentrale Personenregister (ZPRG), LGBl. 2022 Nr. 219, Art. 7(3), Art. 22 · [official text](https://www.gesetze.li/konso/html/2022219000?version=1), read 2026-12-29
+  - «Die PEID darf im Behördenverkehr zur eindeutigen Identifizierung von Betroffenen verwendet werden. … ohne Berechtigung die PEID verwendet.»
+- The European Health Data Space Regulation (2025/327) is not yet in force in Liechtenstein: it has not been incorporated into the EEA Agreement. It may still bind you for activity in the EU. `europe/li/32025r0327-eea-lex/EEA-Lex-status`
+  - Who: Health and wellness apps
+  - Law: 32025R0327 \| EEA-Lex, EEA-Lex status · [official text](https://www.efta.int/eea-lex/32025R0327), read 2026-12-29
+  - «EU legal act marked as EEA relevant by the EU and under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway»
 
 ## dpia-list
 
@@ -111,7 +123,15 @@ Authorities: [Datenschutzstelle](https://www.datenschutzstelle.li) (data protect
   - Who: Employers
   - Law: Datenschutzstelle (supervisory authority) guidance, Recruitment files · [authority](https://www.datenschutzstelle.li/datenschutz/themen-z/beschaeftigtendatenschutz), read 2026-12-29
   - «zurückgegeben oder spätestens nach vier bis fünf Monaten vernichtet werden»
-- *Opinion, not law.* Can a controller avoid GDPR damages liability by showing an employee ignored its instructions? Josef Bergt (Bergt Law (Rechtsanwaltskanzlei Bergt und Partner AG), 2026-09-15): Normally not: a written policy alone does not prove the controller is not responsible. Only an employee acting wholly outside assigned work, despite enforced safeguards, may become a separate controller, exceptionally. [Liechtenstein GDPR Update 2026: Why Employers Cannot Simply Blame Employees for Data Breaches and Why Private CCTV May Still Trigger the GDPR](https://www.bergt.law/en/publications/insights/liechtenstein-gdpr-update-2026-why-employers-cannot-simply-blame-employees-for-data-breaches-and-why-private-cctv-may-still-trigger-the-gdpr/)
+- The employer must respect and protect the employee's personality and health. This applies to any monitoring, on top of the data rules. `europe/li/allgemeines-burgerliches/§-1173a-Art.-27(1)`
+  - Who: Employers
+  - Law: Allgemeines bürgerliches Gesetzbuch (ABGB), § 1173a Art. 27(1) · [official text](https://www.gesetze.li/konso/html/1003001000?version=85), read 2026-12-29
+  - «Der Arbeitgeber hat im Arbeitsverhältnis die Persönlichkeit des Arbeitnehmers zu achten und zu schützen, auf dessen Gesundheit gebührend Rücksicht zu nehmen»
+- Systems meant only to monitor employees' behaviour at work are forbidden. Systems used for other reasons must be designed, as far as possible, not to impair health, freedom of movement or personality. `europe/li/verordnung-iii-zum-arbeitsgesetz/59`
+  - Who: Employers: cameras, tracking, software logging
+  - Law: Verordnung III zum Arbeitsgesetz (ArGV III), LGBl. 1998 Nr. 111, Art. 59 · [official text](https://www.gesetze.li/konso/html/1998111000?version=3), read 2026-12-29
+  - «Überwachungs- und Kontrollsysteme, die ausschliesslich das Verhalten am Arbeitsplatz überwachen sollen, dürfen nicht eingesetzt werden.»
+- *Opinion, not law.* Can a controller avoid GDPR damages liability by showing an employee ignored its instructions? Josef Bergt (Bergt Law (Rechtsanwaltskanzlei Bergt und Partner AG), 2026): Normally not: a written policy alone does not prove the controller is not responsible. Only an employee acting wholly outside assigned work, despite enforced safeguards, may become a separate controller, exceptionally. [Liechtenstein GDPR Update 2026: Why Employers Cannot Simply Blame Employees for Data Breaches and Why Private CCTV May Still Trigger the GDPR](https://www.bergt.law/en/publications/insights/liechtenstein-gdpr-update-2026-why-employers-cannot-simply-blame-employees-for-data-breaches-and-why-private-cctv-may-still-trigger-the-gdpr/)
 
 ## deceased
 
@@ -122,7 +142,7 @@ Authorities: [Datenschutzstelle](https://www.datenschutzstelle.li) (data protect
 
 ## privacy-sanctions
 
-- GDPR fines are set in francs: up to CHF 11 million or 2% of worldwide turnover, and up to CHF 22 million or 4%, whichever is higher. Negligence is enough. `europe/li/datenschutzgesetz-dsg-lgbl-2018/40(2)`
+- GDPR fines are set in francs: up to CHF 11 million or 2% of worldwide turnover, and up to CHF 22 million or 4%, whichever is higher. Negligence is enough. Authorities and public bodies are not fined. `europe/li/datenschutzgesetz-dsg-lgbl-2018/40(2)`
   - Who: Private controllers and processors
   - Law: Datenschutzgesetz (DSG), LGBl. 2018 Nr. 272, Art. 40(2) · [official text](https://www.gesetze.li/konso/html/2018272000?version=4), read 2026-12-29
   - «b) in den Fällen nach Art. 83 Abs. 5 und 6 der Verordnung (EU) 2016/679: bis zu 22 Millionen Franken oder im Fall einer juristischen Person von bis zu 4 % ihres gesamten weltweit erzielten Jahresumsatzes»
@@ -153,10 +173,11 @@ Authorities: [Datenschutzstelle](https://www.datenschutzstelle.li) (data protect
 
 ## marketing
 
-- Direct marketing messages and calls are unlawful without prior express consent, unless the recipient is a customer who gave electronic contact details (Art. 13(2) Directive 2002/58) and has not refused. No business-to-business exception is stated. `europe/li/kommunikationsgesetz-komg-lgbl/63(1)`
+- Marketing messages and calls need prior express consent, also to companies. Exception: your customer gave you their electronic contact details under Art. 13(2) Directive 2002/58 (your own similar products, free opt-out at collection and in every message) and has not refused. `europe/li/kommunikationsgesetz-komg-lgbl/63(1)`
   - Who: All senders
   - Law: Kommunikationsgesetz (KomG), LGBl. 2023 Nr. 216, Art. 63(1) · [official text](https://www.gesetze.li/konso/html/2023216000?version=1), read 2026-12-29
   - «Der Versand von Nachrichten sowie Anrufe zum Zweck der Direktwerbung sind unzulässig, ausser wenn:a) der Empfänger den Versand oder der Angerufene den Anruf durch vorherige ausdrückliche Einwilligung gestattet hat»
+  - Note: The Datenschutzstelle's direct marketing page confirms that Art. 63 also covers legal persons and business addresses.
 - A sender may send one e-mail asking for consent, clearly saying the recipient may refuse further messages and withdraw consent. `europe/li/kommunikationsgesetz-komg-lgbl/63(2)`
   - Who: All senders
   - Law: Kommunikationsgesetz (KomG), LGBl. 2023 Nr. 216, Art. 63(2) · [official text](https://www.gesetze.li/konso/html/2023216000?version=1), read 2026-12-29
@@ -169,6 +190,14 @@ Authorities: [Datenschutzstelle](https://www.datenschutzstelle.li) (data protect
   - Who: All senders
   - Law: Kommunikationsgesetz (KomG), LGBl. 2023 Nr. 216, Art. 91(3)(h) · [official text](https://www.gesetze.li/konso/html/2023216000?version=1), read 2026-12-29
   - «Nachrichten sowie Anrufe zum Zweck der Direktwerbung entgegen Art. 63 versendet oder ausführt»
+- A service contract negotiated in a call the trader started binds the consumer only after the trader confirms on a durable medium and the consumer then accepts in writing on a durable medium. `europe/li/fern-und-auswartsgeschafte/10(2)`
+  - Who: Telephone sales of services
+  - Law: Fern- und Auswärtsgeschäfte-Gesetz (FAGG), LGBl. 2015 Nr. 276, Art. 10(2) · [official text](https://www.gesetze.li/konso/html/2015276000?version=4), read 2026-12-29
+  - «ist der Konsument erst gebunden, wenn der Unternehmer dem Konsumenten eine Bestätigung seiner Vertragserklärung auf einem dauerhaften Datenträger zur Verfügung stellt»
+- Direct marketing is unlawful, even with consent or a customer relation, to randomly generated contacts, where a filter or refusal notice shows the recipient objects, or where it breaks other law. `europe/li/kommunikationsgesetz-komg-lgbl/63(4)`
+  - Who: All senders
+  - Law: Kommunikationsgesetz (KomG), LGBl. 2023 Nr. 216, Art. 63(4) · [official text](https://www.gesetze.li/konso/html/2023216000?version=1), read 2026-12-29
+  - «die Kontaktinformationen mittels Zufallsprinzips ermittelt wurden»
 
 ## consumer-definition
 
@@ -180,7 +209,7 @@ Authorities: [Datenschutzstelle](https://www.datenschutzstelle.li) (data protect
 ## precontract
 
 - Before the consumer is bound, a trader must give clear information on main characteristics, identity, total price, performance terms, warranty, duration and termination, unless obvious from the circumstances. `europe/li/konsumentenschutzgesetz-kschg/7a(1)`
-  - Who: On-premises contracts
+  - Who: On-premises contracts; not everyday purchases performed at once, health or social services, childcare and other listed cases
   - Law: Konsumentenschutzgesetz (KSchG), LGBl. 2002 Nr. 164, Art. 7a(1) · [official text](https://www.gesetze.li/konso/html/2002164000?version=12), read 2026-12-29
   - «Bevor der Konsument durch einen Vertrag oder seine Vertragserklärung gebunden ist, muss ihn der Unternehmer in klarer und verständlicher Weise über Folgendes informieren»
 - The order button must be labelled only 'zahlungspflichtig bestellen' or an equally unambiguous wording; otherwise the consumer is not bound. `europe/li/fern-und-auswartsgeschafte/9(2)`
@@ -195,6 +224,22 @@ Authorities: [Datenschutzstelle](https://www.datenschutzstelle.li) (data protect
   - Who: Marketplaces
   - Law: Fern- und Auswärtsgeschäfte-Gesetz (FAGG), LGBl. 2015 Nr. 276, Art. 5a(1)-(2) · [official text](https://www.gesetze.li/konso/html/2015276000?version=4), read 2026-12-29
   - «ob es sich bei dem Dritten, der die Waren, Dienstleistungen oder digitalen Inhalte anbietet, um einen Unternehmer handelt oder nicht»
+- Distance and off-premises rules also cover digital content or services given in return for personal data, unless the data are used only to provide them or to meet legal duties. `europe/li/fern-und-auswartsgeschafte/1(1)(b)`
+  - Who: Free apps and services paid with data
+  - Law: Fern- und Auswärtsgeschäfte-Gesetz (FAGG), LGBl. 2015 Nr. 276, Art. 1(1)(b) · [official text](https://www.gesetze.li/konso/html/2015276000?version=4), read 2026-12-29
+  - «Bereitstellung von digitalen Leistungen, die nicht auf einem körperlichen Datenträger geliefert werden sollen, gegen die Hingabe von personenbezogenen Daten»
+- Immediately before a paid online order, point out clearly and prominently the main features, total price, contract length and termination terms. At the latest when ordering starts, show delivery restrictions and accepted payment methods. `europe/li/fern-und-auswartsgeschafte/9(1)-(3)`
+  - Who: Online sales and subscriptions
+  - Law: Fern- und Auswärtsgeschäfte-Gesetz (FAGG), LGBl. 2015 Nr. 276, Art. 9(1), (3) · [official text](https://www.gesetze.li/konso/html/2015276000?version=4), read 2026-12-29
+  - «Auf Webseiten für den elektronischen Geschäftsverkehr ist spätestens bei Beginn des Bestellvorgangs klar und deutlich anzugeben, ob Lieferbeschränkungen bestehen»
+- After a distance contract, give a confirmation with the required information on a durable medium (for example email) at the latest at delivery or before the service starts. `europe/li/fern-und-auswartsgeschafte/8(3)`
+  - Who: Distance sales
+  - Law: Fern- und Auswärtsgeschäfte-Gesetz (FAGG), LGBl. 2015 Nr. 276, Art. 8(3) · [official text](https://www.gesetze.li/konso/html/2015276000?version=4), read 2026-12-29
+  - «Der Unternehmer hat dem Konsumenten innerhalb einer angemessenen Frist nach dem Vertragsabschluss, spätestens jedoch mit der Lieferung der Waren oder vor dem Beginn der Dienstleistungserbringung»
+- An online provider must let users find and correct input errors before ordering, confirm receipt of an electronic order at once, and make terms available so they can be saved. `europe/li/e-commerce-gesetz-ecg-lgbl-2003/10-11`
+  - Who: Websites and apps taking orders
+  - Law: E-Commerce-Gesetz (ECG), LGBl. 2003 Nr. 133, Art. 10, 11 · [official text](https://www.gesetze.li/konso/html/2003133000?version=4), read 2026-12-29
+  - «Ein Diensteanbieter hat dem Nutzer den Zugang einer elektronischen Vertragserklärung unverzüglich elektronisch zu bestätigen.»
 
 ## withdrawal
 
@@ -206,7 +251,7 @@ Authorities: [Datenschutzstelle](https://www.datenschutzstelle.li) (data protect
   - Who: Distance and off-premises contracts
   - Law: Fern- und Auswärtsgeschäfte-Gesetz (FAGG), LGBl. 2015 Nr. 276, Art. 13(1) · [official text](https://www.gesetze.li/konso/html/2015276000?version=4), read 2026-12-29
   - «so verlängert sich die in Art. 12 vorgesehene Rücktrittsfrist um zwölf Monate.»
-- No withdrawal for leisure services (and accommodation, transport, car rental, catering) where a specific date or period is agreed. `europe/li/fern-und-auswartsgeschafte/19(1)(k)`
+- No withdrawal for leisure services (and non-residential accommodation, goods transport, car rental, food and drink supply) where a specific date or period is agreed. `europe/li/fern-und-auswartsgeschafte/19(1)(k)`
   - Who: Events, classes with fixed dates
   - Law: Fern- und Auswärtsgeschäfte-Gesetz (FAGG), LGBl. 2015 Nr. 276, Art. 19(1)(k) · [official text](https://www.gesetze.li/konso/html/2015276000?version=4), read 2026-12-29
   - «Dienstleistungen, die im Zusammenhang mit Freizeitbetätigungen erbracht werden, sofern jeweils für die Vertragserfüllung durch den Unternehmer ein bestimmter Zeitpunkt oder Zeitraum vertraglich vorgesehen ist»
@@ -222,10 +267,22 @@ Authorities: [Datenschutzstelle](https://www.datenschutzstelle.li) (data protect
   - Who: Online sales
   - Law: Directive (EU) 2023/2673, EEA-Lex status · [official text](https://www.efta.int/eea-lex/32023L2673), read 2026-12-29
   - «Draft Joint Committee Decision (JCD) under consideration by the EU (European Commission) and the EFTA States (Iceland, Liechtenstein and Norway).»
-- Outside the FAGG, a consumer approached off business premises may withdraw within 14 days; without the written notice the right lasts 12 months and 14 days. `europe/li/konsumentenschutzgesetz-kschg/4(1)`
+- Outside the FAGG, a consumer who signs away from business premises may withdraw within 14 days of receiving a written notice; without it, within 12 months and 14 days. Not if the consumer started the contact, no talks came first, or the trader was absent and did not push. `europe/li/konsumentenschutzgesetz-kschg/4(1)`
   - Who: Doorstep situations not covered by the FAGG
   - Law: Konsumentenschutzgesetz (KSchG), LGBl. 2002 Nr. 164, Art. 4(1) · [official text](https://www.gesetze.li/konso/html/2002164000?version=12), read 2026-12-29
   - «Ist die Ausfolgung einer solchen Urkunde unterblieben, so steht dem Konsumenten das Rücktrittsrecht für eine Frist von 12 Monaten und 14 Tagen ab Vertragsabschluss bzw. Warenlieferung zu»
+- To start a paid service within the 14 days, the consumer must be asked to request this expressly (off-premises: on a durable medium) and to acknowledge that the right is lost once the service is fully performed. `europe/li/fern-und-auswartsgeschafte/11`
+  - Who: Gyms, courses, service subscriptions bought at a distance
+  - Law: Fern- und Auswärtsgeschäfte-Gesetz (FAGG), LGBl. 2015 Nr. 276, Art. 11 · [official text](https://www.gesetze.li/konso/html/2015276000?version=4), read 2026-12-29
+  - «muss der Unternehmer den Konsumenten dazu auffordern, ihm ein ausdrücklich auf diese vorzeitige Vertragserfüllung gerichtetes Verlangen»
+- A consumer who withdraws after asking for an early start pays in proportion to what was provided; nothing if the trader did not inform them of the right and of this cost. `europe/li/fern-und-auswartsgeschafte/17(1)-(2)`
+  - Who: Services
+  - Law: Fern- und Auswärtsgeschäfte-Gesetz (FAGG), LGBl. 2015 Nr. 276, Art. 17(1)-(2) · [official text](https://www.gesetze.li/konso/html/2015276000?version=4), read 2026-12-29
+  - «Die anteilige Zahlungspflicht nach Abs. 1 besteht nicht, wenn der Unternehmer seiner Informationspflicht nach Art. 5 Abs. 1 Bst. h und k nicht nachgekommen ist.»
+- After withdrawal the trader must refund all payments, including standard delivery, within 14 days of receiving the notice, using the same means of payment unless expressly agreed otherwise at no cost to the consumer. `europe/li/fern-und-auswartsgeschafte/15(1)`
+  - Who: Distance and off-premises contracts
+  - Law: Fern- und Auswärtsgeschäfte-Gesetz (FAGG), LGBl. 2015 Nr. 276, Art. 15(1) · [official text](https://www.gesetze.li/konso/html/2015276000?version=4), read 2026-12-29
+  - «Er hat für die Rückzahlung dasselbe Zahlungsmittel zu verwenden, dessen sich der Konsument für die Abwicklung seiner Zahlung bedient hat»
 
 ## renewal
 
@@ -236,21 +293,30 @@ Authorities: [Datenschutzstelle](https://www.datenschutzstelle.li) (data protect
 
 ## cancellation
 
-- Contracts for repeated supply of goods or repeated works against repeated payment, open-ended or over one year, may be ended with two months' notice at the end of year one, then every six months. `europe/li/konsumentenschutzgesetz-kschg/20(1)`
+- Repeated supply of movable goods (including energy) or repeated works against repeated payment, open-ended or over one year: the consumer may cancel with two months' notice to the end of year one, then every half-year. Late notice takes effect at the next date. `europe/li/konsumentenschutzgesetz-kschg/20(1)`
   - Who: Subscriptions for goods or works
   - Law: Konsumentenschutzgesetz (KSchG), LGBl. 2002 Nr. 164, Art. 20(1) · [official text](https://www.gesetze.li/konso/html/2002164000?version=12), read 2026-12-29
   - «kann der Konsument unter Einhaltung einer zweimonatigen Frist zum Ablauf des ersten Jahres, nachher zum Ablauf jeweils eines halben Jahres kündigen.»
+  - Note: For an indivisible set with price and volume fixed at signing, the first date may be after year two (Art. 20(2)).
+- A consumer is not bound by a term requiring notices or declarations in a form stricter than writing, or special delivery conditions (for example registered post to cancel). `europe/li/konsumentenschutzgesetz-kschg/8(1)(d)`
+  - Who: Cancellation clauses
+  - Law: Konsumentenschutzgesetz (KSchG), LGBl. 2002 Nr. 164, Art. 8(1)(d) · [official text](https://www.gesetze.li/konso/html/2002164000?version=12), read 2026-12-29
+  - «einer strengeren Form als der Schriftform oder besonderen Zugangserfordernissen zu genügen hat»
 
 ## price-change
 
-- A price-increase clause is not binding unless it also allows reductions, states objectively justified factors, and their occurrence does not depend on the trader's will. `europe/li/konsumentenschutzgesetz-kschg/8(1)(e)`
+- A price-increase clause does not bind unless it also provides for reductions, the contract describes the objectively justified factors that change the price, and their occurrence does not depend on the trader's will. `europe/li/konsumentenschutzgesetz-kschg/8(1)(e)`
   - Who: All consumer contracts
   - Law: Konsumentenschutzgesetz (KSchG), LGBl. 2002 Nr. 164, Art. 8(1)(e) · [official text](https://www.gesetze.li/konso/html/2002164000?version=12), read 2026-12-29
   - «dem Unternehmer auf sein Verlangen für seine Leistung ein höheres als das bei der Vertragsschliessung bestimmte Entgelt zusteht, es sei denn, dass der Vertrag bei Vorliegen der vereinbarten Voraussetzungen für eine Entgeltänderung auch eine Entgeltsenkung vorsieht»
-- A continuing digital service may be changed only if the contract allows it for a valid reason, at no extra cost, with clear information. `europe/li/konsumentengewahrleistungsgesetz/27(1)`
+- A continuing digital service may be changed only if the contract allows it for a valid reason, at no extra cost, with clear information; a change that is more than minor also needs advance notice on a durable medium and gives a right to end the contract. `europe/li/konsumentengewahrleistungsgesetz/27(1)`
   - Who: Digital services
   - Law: Konsumentengewährleistungsgesetz (KonsGG), LGBl. 2026 Nr. 20, Art. 27(1) · [official text](https://www.gesetze.li/konso/html/2026020000?version=1), read 2026-12-29
   - «im Vertrag eine solche Änderung sowie ein triftiger Grund dafür vorgesehen sind»
+- Unless individually negotiated, a consumer is not bound by a term letting the trader change its performance unilaterally (unless minor, justified and reasonable) or raise the price of a performance due within two months. `europe/li/konsumentenschutzgesetz-kschg/8(2)(c)-(d)`
+  - Who: Consumer contracts
+  - Law: Konsumentenschutzgesetz (KSchG), LGBl. 2002 Nr. 164, Art. 8(2)(c)-(d) · [official text](https://www.gesetze.li/konso/html/2002164000?version=12), read 2026-12-29
+  - «dem Unternehmer auf sein Verlangen für seine innerhalb von zwei Monaten nach der Vertragsschliessung zu erbringende Leistung ein höheres als das ursprünglich bestimmte Entgelt zusteht»
 
 ## price-reduction
 
@@ -274,6 +340,22 @@ Authorities: [Datenschutzstelle](https://www.datenschutzstelle.li) (data protect
   - Who: Online and offline sales
   - Law: Konsumentenschutzgesetz (KSchG), LGBl. 2002 Nr. 164, Art. 8c(1) · [official text](https://www.gesetze.li/konso/html/2002164000?version=12), read 2026-12-29
   - «Eine solche Zustimmung liegt insbesondere dann nicht vor, wenn der Konsument zur Vermeidung einer Vertragserklärung eine vom Unternehmer vorgenommene Voreinstellung ablehnen müsste»
+- An unusual clause in standard terms does not become part of the contract if it creates a serious imbalance and the other side had no reason to expect it, unless specifically pointed out. `europe/li/allgemeines-burgerliches/§-864a`
+  - Who: All standard terms
+  - Law: Allgemeines bürgerliches Gesetzbuch (ABGB), § 864a · [official text](https://www.gesetze.li/konso/html/1003001000?version=85), read 2026-12-29
+  - «Klauseln ungewöhnlichen Inhaltes in vorformulierten Geschäftsbedingungen, die ein Vertragsteil verwendet hat, werden nicht Vertragsbestandteil»
+- A consumer is not bound by terms excluding or limiting liability for personal injury, or for other damage caused intentionally or by gross negligence. `europe/li/konsumentenschutzgesetz-kschg/8(1)(i)`
+  - Who: Consumer contracts, including gym waivers
+  - Law: Konsumentenschutzgesetz (KSchG), LGBl. 2002 Nr. 164, Art. 8(1)(i) · [official text](https://www.gesetze.li/konso/html/2002164000?version=12), read 2026-12-29
+  - «eine Pflicht des Unternehmers zum Ersatz eines Schadens an der Person ausgeschlossen oder eingeschränkt wird»
+- A consumer is not bound by late-payment interest more than 5 percentage points a year above the normal rate, or by collection costs that are not itemised in the agreement or not necessary. `europe/li/konsumentenschutzgesetz-kschg/8(1)(n)-(p)`
+  - Who: Consumer contracts
+  - Law: Konsumentenschutzgesetz (KSchG), LGBl. 2002 Nr. 164, Art. 8(1)(n), (p) · [official text](https://www.gesetze.li/konso/html/2002164000?version=12), read 2026-12-29
+  - «die im Fall des Verzugs des Konsumenten zu zahlenden Zinsen den für den Fall vertragsgemässer Zahlung vereinbarten Zinssatz um mehr als 5 Prozentpunkte pro Jahr übersteigen»
+- Using standard terms that mislead to the other side's disadvantage, by departing considerably from statute or distributing rights contrary to the nature of the contract, is unfair competition, also between businesses. `europe/li/gesetz-gegen-den-unlauteren/8(1)`
+  - Who: All businesses
+  - Law: Gesetz gegen den unlauteren Wettbewerb (UWG), LGBl. 1992 Nr. 121, Art. 8(1) · [official text](https://www.gesetze.li/konso/html/1992121000?version=13), read 2026-12-29
+  - «eine der Vertragsnatur erheblich widersprechende Verteilung von Rechten und Pflichten vorsehen»
 
 ## guarantee
 
@@ -293,6 +375,14 @@ Authorities: [Datenschutzstelle](https://www.datenschutzstelle.li) (data protect
   - Who: Goods sellers and manufacturers
   - Law: Directive (EU) 2024/1799, EEA-Lex status · [official text](https://www.efta.int/eea-lex/32024L1799), read 2026-12-29
   - «EU legal act marked as EEA relevant by the EU and under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway»
+- The consumer warranty law also covers digital content and services supplied for payment or for personal data used beyond providing them or legal duties. For continuing supply, the trader answers for defects for the whole supply period. `europe/li/konsumentengewahrleistungsgesetz/1(1)(b)-18(2)`
+  - Who: Apps and digital services
+  - Law: Konsumentengewährleistungsgesetz (KonsGG), LGBl. 2026 Nr. 20, Art. 1(1)(b), 18(2) · [official text](https://www.gesetze.li/konso/html/2026020000?version=1), read 2026-12-29
+  - «Wenn die digitale Leistung nach dem Vertrag fortlaufend über einen bestimmten oder unbestimmten Zeitraum bereitzustellen ist, leistet der Unternehmer Gewähr für jeden Mangel»
+- Unless agreed otherwise, goods must be handed over or delivered within 30 days of the contract. `europe/li/konsumentenschutzgesetz-kschg/9a`
+  - Who: Sales of goods
+  - Law: Konsumentenschutzgesetz (KSchG), LGBl. 2002 Nr. 164, Art. 9a · [official text](https://www.gesetze.li/konso/html/2002164000?version=12), read 2026-12-29
+  - «jedenfalls aber nicht später als 30 Tage nach Vertragsabschluss bereitzustellen»
 
 ## unfair-practices
 
@@ -312,6 +402,18 @@ Authorities: [Datenschutzstelle](https://www.datenschutzstelle.li) (data protect
   - Who: Environmental claims
   - Law: Directive (EU) 2024/825, EEA-Lex status · [official text](https://www.efta.int/eea-lex/32024L0825), read 2026-12-29
   - «EU legal act included in a Joint Committee Decision (JCD); entry into force of the Decision is pending fulfilment of constitutional requirements»
+- Always unfair: saying reviews come from real users without reasonable checks, and submitting, commissioning or misrepresenting fake consumer reviews or endorsements. `europe/li/gesetz-gegen-den-unlauteren/Annex-nos.-23b-23c`
+  - Who: Shops, apps, marketplaces
+  - Law: Gesetz gegen den unlauteren Wettbewerb (UWG), LGBl. 1992 Nr. 121, Annex, nos. 23b, 23c · [official text](https://www.gesetze.li/konso/html/1992121000?version=13), read 2026-12-29
+  - «Die Abgabe gefälschter Bewertungen oder Empfehlungen von Konsumenten oder die Erteilung des Auftrags an andere juristische oder natürliche Personen»
+- Always unfair: falsely claiming an offer is available only for a very limited time to force an immediate decision. `europe/li/gesetz-gegen-den-unlauteren/Annex-no.-7`
+  - Who: Online and offline offers
+  - Law: Gesetz gegen den unlauteren Wettbewerb (UWG), LGBl. 1992 Nr. 121, Annex, no. 7 · [official text](https://www.gesetze.li/konso/html/1992121000?version=13), read 2026-12-29
+  - «Die unrichtige Behauptung, dass Waren, Werke oder Leistungen nur eine sehr begrenzte Zeit»
+- Intentionally blocking access to a website or app, redirecting without consent, or otherwise breaching the EEA geo-blocking regulation (2018/302) is punishable with a fine up to CHF 100,000. `europe/li/gesetz-gegen-den-unlauteren/22a`
+  - Who: Traders selling online across the EEA
+  - Law: Gesetz gegen den unlauteren Wettbewerb (UWG), LGBl. 1992 Nr. 121, Art. 22a · [official text](https://www.gesetze.li/konso/html/1992121000?version=13), read 2026-12-29
+  - «wer gegen die Verordnung (EU) 2018/302 verstösst»
 
 ## complaints
 
@@ -327,10 +429,20 @@ Authorities: [Datenschutzstelle](https://www.datenschutzstelle.li) (data protect
   - Who: Collective enforcement
   - Law: Konsumentenschutzgesetz (KSchG), LGBl. 2002 Nr. 164, Art. 41-42 · [official text](https://www.gesetze.li/konso/html/2002164000?version=12), read 2026-12-29
   - «von Organisationen, die sich landesweit und statutengemäss dem Konsumentenschutz widmen»
-- The Representative Actions Directive (2020/1828) is not yet in the EEA Agreement: there is no EU-style collective redress action. `europe/li/directive-eu-2020-1828/EEA-Lex-status`
+- The Representative Actions Directive (2020/1828) is not yet in the EEA Agreement. The government consulted in November 2026 on a national law to implement it. `europe/li/directive-eu-2020-1828/EEA-Lex-status`
   - Who: Collective redress
   - Law: Directive (EU) 2020/1828, EEA-Lex status · [official text](https://www.efta.int/eea-lex/32020L1828), read 2026-12-29
   - «EU legal act marked as EEA relevant by the EU and under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway»
+- The law still penalises traders who fail to give the online dispute resolution information under EU Regulation 524/2013 (fine up to CHF 5,000), although the EU has closed its ODR platform. `europe/li/alternative-streitbeilegung/28(a)`
+  - Who: Online traders
+  - Law: Alternative-Streitbeilegung-Gesetz (AStG), LGBl. 2016 Nr. 516, Art. 28(a) · [official text](https://www.gesetze.li/konso/html/2016516000?version=3), read 2026-12-29
+  - «in die nach Art. 18 dieses Gesetzes oder Art. 14 Abs. 1 und 2 der Verordnung (EU) Nr. 524/2013 … gebotenen Informationen»
+  - Note: Repeal of Regulation 524/2013 (Regulation 2024/3228) was not yet incorporated into the EEA when checked.
+- Proposal: a law on qualified entities for collective redress (implementing Directive 2020/1828) was put out to consultation until 19 February 2027. **[proposal]** `europe/li/qualifizierte-einrichtungen/Consultation`
+  - Who: Businesses dealing with consumers
+  - Law: Qualifizierte-Einrichtungen-Gesetz (QEG), consultation report of 17 November 2026, Consultation · [official text](https://www.presseportal.ch/de/pm/100000148/100943653), read 2026-12-29
+  - «Die Vorlage dient der Umsetzung der Richtlinie (EU) 2020/1828 über Verbandsklagen zum Schutz der Kollektivinteressen der Verbraucher.»
+  - Note: Government press release distributed on presseportal.ch; the consultation report itself was not read.
 
 ## language
 
@@ -356,11 +468,15 @@ Authorities: [Datenschutzstelle](https://www.datenschutzstelle.li) (data protect
   - Who: Private businesses
   - Law: Directive (EU) 2019/882, EEA-Lex status · [official text](https://www.efta.int/eea-lex/32019L0882), read 2026-12-29
   - «EU legal act marked as EEA relevant by the EU and under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway»
-- Liechtenstein has legal web and app accessibility duties for public bodies; for private companies the EAA would first need EEA incorporation and national implementation. `europe/li/behindertengleichstellungsgesetz/Overview`
-  - Who: Public bodies; private businesses
-  - Law: Behindertengleichstellungsgesetz (BGlG), as summarised, Overview · [**secondary source, law not read**](https://waca.ch/wissen/rechtslage-digitale-barrierefreiheit/liechtenstein), read 2026-12-29
-  - «Liechtenstein hat für Websites und mobile Anwendungen öffentlicher Stellen konkrete gesetzliche Anforderungen an digitale Barrierefreiheit eingeführt.»
-  - Note: Private overview; the BGlG itself was not read.
+- Websites and mobile apps of public bodies must meet accessibility requirements (BGlG Art. 21a-21b). This web duty does not apply to private businesses as such. `europe/li/behindertengleichstellungsgesetz/21a(1)`
+  - Who: Public bodies and bodies of general interest
+  - Law: Behindertengleichstellungsgesetz (BGlG), LGBl. 2006 Nr. 243, Art. 21a(1) · [official text](https://www.gesetze.li/konso/html/2006243000?version=7), read 2026-12-29
+  - «Websites und mobile Anwendungen öffentlicher Stellen haben den Anforderungen an die Barrierefreiheit nach Art. 21b zu entsprechen.»
+- Disability discrimination law also reaches private providers: a neutral practice or design feature that particularly disadvantages disabled people is indirect discrimination unless justified or removal would be a disproportionate burden. Whether a private website counts is not stated. `europe/li/behindertengleichstellungsgesetz/2-6(2)-7`
+  - Who: Private businesses, gyms, service providers
+  - Law: Behindertengleichstellungsgesetz (BGlG), LGBl. 2006 Nr. 243, Art. 2, 6(2), 7 · [official text](https://www.gesetze.li/konso/html/2006243000?version=7), read 2026-12-29
+  - «Merkmale gestalteter Lebensbereiche Menschen mit Behinderungen gegenüber anderen Personen in besonderer Weise benachteiligen können»
+  - Note: Damages claims are excluded where the discrimination is only a breach of the building and transport accessibility rules (Art. 23(5)).
 
 ## memberships
 
@@ -369,27 +485,83 @@ Authorities: [Datenschutzstelle](https://www.datenschutzstelle.li) (data protect
   - Law: Konsumentenschutzgesetz (KSchG), LGBl. 2002 Nr. 164, Art. 20(3) · [official text](https://www.gesetze.li/konso/html/2002164000?version=12), read 2026-12-29
   - «Erfordert die Erfüllung eines bestimmten, in Abs. 1 genannten Vertrages oder von Verträgen mit einer Gruppe von bereits bestimmten einzelnen Konsumenten erhebliche Aufwendungen des Unternehmers»
   - Note: Art. 20 is worded for goods and 'Werkleistungen'; whether a pure gym service membership falls under it is not stated in the text.
+- With instalment payments, the trader may demand the whole balance early only if it has performed, a payment is at least six weeks overdue, and it has sent a reminder warning of this with at least two more weeks. `europe/li/konsumentenschutzgesetz-kschg/17`
+  - Who: Contracts paid in instalments, including memberships
+  - Law: Konsumentenschutzgesetz (KSchG), LGBl. 2002 Nr. 164, Art. 17 · [official text](https://www.gesetze.li/konso/html/2002164000?version=12), read 2026-12-29
+  - «der Unternehmer den Konsumenten unter Androhung des Terminsverlustes und unter Setzung einer Nachfrist von mindestens zwei Wochen erfolglos gemahnt hat»
 
 ## sector-duties
 
-- Video surveillance of publicly accessible areas is allowed only if necessary and not outweighed by data subjects' interests; in large sports, assembly and leisure venues or shopping centres, safety counts as a particularly important interest. `europe/li/datenschutzgesetz-dsg-lgbl-2018/5(1)-(2)`
+- Video surveillance of publicly accessible areas is allowed only if necessary and not outweighed by people's interests; in large sports, assembly and leisure venues or shopping centres, safety counts as particularly important. Show that filming happens and who is responsible, with contact details. `europe/li/datenschutzgesetz-dsg-lgbl-2018/5(1)-(3)`
   - Who: Gyms, sports venues, shops
-  - Law: Datenschutzgesetz (DSG), LGBl. 2018 Nr. 272, Art. 5(1)-(2) · [official text](https://www.gesetze.li/konso/html/2018272000?version=4), read 2026-12-29
+  - Law: Datenschutzgesetz (DSG), LGBl. 2018 Nr. 272, Art. 5(1)-(3) · [official text](https://www.gesetze.li/konso/html/2018272000?version=4), read 2026-12-29
   - «öffentlich zugängliche grossflächige Anlagen, wie insbesondere Sport-, Versammlungs- und Vergnügungsstätten, Einkaufszentren oder Parkplätze»
 - No sale of alcohol or tobacco and e-cigarettes to children (under 14) or to young people not allowed them. Under 16 may not consume alcohol; spirits, alcopops and tobacco are banned under 18. `europe/li/kinder-und-jugendgesetz-kjg-lgbl/69(1)(3)(4)`
   - Who: Shops, bars, clubs, events
   - Law: Kinder- und Jugendgesetz (KJG), LGBl. 2009 Nr. 29, Art. 69(1),(3),(4) · [official text](https://www.gesetze.li/konso/html/2009029000?version=9), read 2026-12-29
   - «Der Konsum und der Besitz von alkoholhaltigen Getränken sind Kindern sowie Jugendlichen unter 16 Jahren verboten.»
+- The Digital Services Act (2022/2065) is also not yet in the EEA Agreement. `europe/li/DSA/EEA-Lex-status`
+  - Who: Online platforms and intermediaries
+  - Law: Regulation (EU) 2022/2065, EEA-Lex status · [official text](https://www.efta.int/eea-lex/32022R2065), read 2026-12-29
+  - «EU legal act marked as EEA relevant by the EU and under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway»
+- A score predicting a person's behaviour may be used to start, run or end a contract only if data law is followed, the data are provably relevant under a recognised statistical method and not address data alone; if addresses are used, tell the person first. `europe/li/datenschutzgesetz-dsg-lgbl-2018/31(1)`
+  - Who: Instalments, credit checks, member risk scores
+  - Law: Datenschutzgesetz (DSG), LGBl. 2018 Nr. 272, Art. 31(1) · [official text](https://www.gesetze.li/konso/html/2018272000?version=4), read 2026-12-29
+  - «die zur Berechnung des Wahrscheinlichkeitswerts genutzten Daten unter Zugrundelegung eines wissenschaftlich anerkannten mathematisch-statistischen Verfahrens»
+- Medium and large businesses in NIS2 sectors (including health providers, online marketplaces, search engines, social networks), and some of any size, must register, manage cyber risks and report significant incidents, with an early warning within 24 hours. This is national law already, ahead of EEA incorporation. `europe/li/cyber-sicherheitsgesetz-csg-lgbl/1-4-6-7-28`
+  - Who: Essential and important entities
+  - Law: Cyber-Sicherheitsgesetz (CSG), LGBl. 2025 Nr. 111, Art. 1, 4, 6, 7, 28 · [official text](https://www.gesetze.li/konso/html/2025111000?version=2), read 2026-12-29
+  - «Bis zu ihrer Übernahme in das EWR-Abkommen gelten als nationale Rechtsvorschriften: a) die Richtlinie (EU) 2022/2555»
+- Fitness studios, sports facilities and course providers (and hairdressers, entertainment and others listed) must tell consumers the price actually payable in Swiss francs, with compulsory charges included. `europe/li/preisbekanntgabeverordnung-pbv/11a(1)-(2)`
+  - Who: Gyms, sports venues, courses
+  - Law: Preisbekanntgabeverordnung (PBV), LGBl. 1996 Nr. 142, Art. 11a(1)-(2) · [official text](https://www.gesetze.li/konso/html/1996142000?version=6), read 2026-12-29
+  - «Für Dienstleistungen in den folgenden Bereichen sind die tatsächlich zu bezahlenden Preise in Schweizer Franken bekanntzugeben»
+- The Digital Markets Act (2022/1925) is not yet in force in Liechtenstein: it has not been incorporated into the EEA Agreement. It may still bind you for activity in the EU. `europe/li/32022r1925-eea-lex/EEA-Lex-status`
+  - Who: Gatekeeper platforms and their business users
+  - Law: 32022R1925 \| EEA-Lex, EEA-Lex status · [official text](https://www.efta.int/eea-lex/32022R1925), read 2026-12-29
+  - «EU legal act marked as EEA relevant by the EU and under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway»
+- The Data Act (2023/2854) is not yet in force in Liechtenstein: it has not been incorporated into the EEA Agreement. It may still bind you for activity in the EU. `europe/li/32023r2854-eea-lex/EEA-Lex-status`
+  - Who: Connected devices, related services, cloud providers
+  - Law: 32023R2854 \| EEA-Lex, EEA-Lex status · [official text](https://www.efta.int/eea-lex/32023R2854), read 2026-12-29
+  - «Draft Joint Committee Decision (JCD) under consideration by the EU (European Commission) and the EFTA States (Iceland, Liechtenstein and Norway).»
+- The General Product Safety Regulation (2023/988) is not yet in force in Liechtenstein: it has not been incorporated into the EEA Agreement. It may still bind you for activity in the EU. `europe/li/32023r0988-eea-lex/EEA-Lex-status`
+  - Who: Sellers of consumer goods and marketplaces
+  - Law: 32023R0988 \| EEA-Lex, EEA-Lex status · [official text](https://www.efta.int/eea-lex/32023R0988), read 2026-12-29
+  - «Draft Joint Committee Decision (JCD) under consideration by the EU (European Commission) and the EFTA States (Iceland, Liechtenstein and Norway).»
+- The EU regulation on fairness for business users of platforms (P2B, 2019/1150) is not yet in the EEA Agreement: a draft decision is under consideration. `europe/li/P2B/EEA-Lex-status`
+  - Who: Marketplaces, app stores and search engines with business users
+  - Law: Regulation (EU) 2019/1150, EEA-Lex status · [official text](https://www.efta.int/eea-lex/32019R1150), read 2026-12-29
+  - «Draft Joint Committee Decision (JCD) under consideration by the EU (European Commission) and the EFTA States (Iceland, Liechtenstein and Norway).»
+- The Cyber Resilience Act (2024/2847) is not yet in the EEA Agreement. `europe/li/CRA/EEA-Lex-status`
+  - Who: Makers and sellers of software and connected products
+  - Law: Regulation (EU) 2024/2847, EEA-Lex status · [official text](https://www.efta.int/eea-lex/32024R2847), read 2026-12-29
+  - «EU legal act marked as EEA relevant by the EU and under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway»
+- The new Product Liability Directive (2024/2853), which covers software, is not yet in the EEA Agreement. `europe/li/directive-eu-2024-2853/EEA-Lex-status`
+  - Who: Makers of products and software
+  - Law: Directive (EU) 2024/2853, EEA-Lex status · [official text](https://www.efta.int/eea-lex/32024L2853), read 2026-12-29
+  - «EU legal act marked as EEA relevant by the EU and under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway»
+- The new Consumer Credit Directive (2023/2225) is in Joint Committee Decision 365/2026, which has not yet entered into force. `europe/li/CCD2/EEA-Lex-status`
+  - Who: Anyone who lends to consumers or offers to pay later
+  - Law: Directive (EU) 2023/2225, EEA-Lex status · [official text](https://www.efta.int/eea-lex/32023L2225), read 2026-12-29
+  - «EU legal act included in a Joint Committee Decision (JCD); entry into force of the Decision is pending fulfilment of constitutional requirements by Iceland, Liechtenstein and/or Norway»
+- The European digital identity wallet (2024/1183) is not yet in the EEA Agreement. `europe/li/regulation-eu-2024-1183/EEA-Lex-status`
+  - Who: Services that must accept the EU wallet
+  - Law: Regulation (EU) 2024/1183, EEA-Lex status · [official text](https://www.efta.int/eea-lex/32024R1183), read 2026-12-29
+  - «EU legal act under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway»
+- The regulation on political advertising (2024/900) is not yet in the EEA Agreement. `europe/li/regulation-eu-2024-900/EEA-Lex-status`
+  - Who: Publishers and sellers of political advertising
+  - Law: Regulation (EU) 2024/900, EEA-Lex status · [official text](https://www.efta.int/eea-lex/32024R0900), read 2026-12-29
+  - «EU legal act marked as EEA relevant by the EU and under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway»
+- The European Media Freedom Act (2024/1083) is not yet in the EEA Agreement. `europe/li/regulation-eu-2024-1083/EEA-Lex-status`
+  - Who: Media services and very large platforms
+  - Law: Regulation (EU) 2024/1083, EEA-Lex status · [official text](https://www.efta.int/eea-lex/32024R1083), read 2026-12-30
+  - «EU legal act marked as EEA relevant by the EU and under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway»
 
 ## ai
 
 - The AI Act (2024/1689) is not yet incorporated into the EEA Agreement, so it does not yet apply as Liechtenstein law. It can still bind providers and deployers serving the EU. `europe/li/AIAct/EEA-Lex-status`
   - Who: AI providers and deployers
   - Law: Regulation (EU) 2024/1689, EEA-Lex status · [official text](https://www.efta.int/eea-lex/32024R1689), read 2026-12-29
-  - «EU legal act marked as EEA relevant by the EU and under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway»
-- The Digital Services Act (2022/2065) is also not yet in the EEA Agreement. `europe/li/DSA/EEA-Lex-status`
-  - Who: Online platforms and intermediaries
-  - Law: Regulation (EU) 2022/2065, EEA-Lex status · [official text](https://www.efta.int/eea-lex/32022R2065), read 2026-12-29
   - «EU legal act marked as EEA relevant by the EU and under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway»
 
 ## consumer-sanctions
@@ -398,7 +570,11 @@ Authorities: [Datenschutzstelle](https://www.datenschutzstelle.li) (data protect
   - Who: Distance sellers
   - Law: Fern- und Auswärtsgeschäfte-Gesetz (FAGG), LGBl. 2015 Nr. 276, Art. 20(1), (3) · [official text](https://www.gesetze.li/konso/html/2015276000?version=4), read 2026-12-29
   - «Wenn das Verwaltungsstrafverfahren im Rahmen der Verhängung von Sanktionen nach Art. 21 der Verordnung (EU) 2017/2394 geführt wird, können Bussen bis zu einer Höhe von 4 % des Jahresumsatzes des Unternehmers verhängt werden.»
-- Intentional unfair competition under listed articles is punished on request of an entitled claimant with a fine up to CHF 100,000; negligence halves the maximum. `europe/li/gesetz-gegen-den-unlauteren/22(1)`
+- Intentional unfair competition under Arts. 2 to 5 and 8b to 8d is punished, on request of someone entitled to sue, with a fine up to CHF 100,000; negligence halves the maximum. `europe/li/gesetz-gegen-den-unlauteren/22(1)`
   - Who: All businesses
   - Law: Gesetz gegen den unlauteren Wettbewerb (UWG), LGBl. 1992 Nr. 121, Art. 22(1) · [official text](https://www.gesetze.li/konso/html/1992121000?version=13), read 2026-12-29
   - «wegen Übertretung mit Busse bis zu 100 000 Franken, im Nichteinbringlichkeitsfalle mit Freiheitsstrafe bis zu drei Monaten bestraft.»
+- Breaking the general pre-contract information duty or the 30-day delivery rule is fined up to CHF 5,000 (repeat CHF 20,000); in coordinated EEA enforcement up to 4% of turnover, or CHF 2 million if turnover is unknown. `europe/li/konsumentenschutzgesetz-kschg/49(1)-(5)`
+  - Who: Traders
+  - Law: Konsumentenschutzgesetz (KSchG), LGBl. 2002 Nr. 164, Art. 49(1), (5) · [official text](https://www.gesetze.li/konso/html/2002164000?version=12), read 2026-12-29
+  - «im Wiederholungsfalle bis 20 000 Franken vom Amt für Volkswirtschaft bestraft»

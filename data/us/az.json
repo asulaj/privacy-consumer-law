@@ -13,8 +13,8 @@
   "No comprehensive privacy law, no biometric consent law, no general auto-renewal statute.",
   "Health spa contracts: 3 operating days to cancel, 3-year cap, cancellation by email or website, $2,500 punitive damages per wilful violation.",
   "Dance studios have their own act: $4,500 cap, two-year maximum, 15-day cancellation.",
-  "Gift card money never expires and no fees are allowed.",
-  "Breach notice in 45 days; only the attorney general enforces, capped at $500,000."
+  "Late fees on periodic consumer services are capped; gift card money never expires.",
+  "Unlawful interception carries a private claim with $10,000 statutory damages; breach notice is due in 45 days."
  ],
  "entries": [
   {
@@ -31,7 +31,7 @@
   },
   {
    "topic": "consumer-act",
-   "rule": "Any deception, deceptive or unfair act, fraud, misrepresentation or omission of a material fact in a sale or advertisement is unlawful, whether or not anyone was actually misled.",
+   "rule": "Any deception, deceptive or unfair act, fraud or misrepresentation in a sale or advertisement is unlawful, as is omitting a material fact intending others to rely on it, whether or not anyone was misled.",
    "applies_to": "Every seller or advertiser of goods, services, intangibles or real estate",
    "law": "Arizona Consumer Fraud Act, A.R.S. 44-1521 et seq.",
    "article": "44-1522(A)",
@@ -79,9 +79,22 @@
    "note": "Read in a federal district court order of 13 February 2026; the 1974 state supreme court opinion itself was not opened."
   },
   {
+   "topic": "consumer-act",
+   "rule": "Lawsuits on a liability created by statute must start within one year after the claim accrues.",
+   "applies_to": "Private claims under Arizona statutes without their own period",
+   "law": "Arizona Consumer Fraud Act, A.R.S. 44-1521 et seq.",
+   "article": "12-541(5)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/12/00541.htm",
+   "quote": "Upon a liability created by statute, other than a penalty or forfeiture.",
+   "read": "2026-12-29",
+   "note": "That this period governs Consumer Fraud Act claims comes from case law not opened here."
+  },
+  {
    "topic": "breach",
-   "rule": "A business that determines a breach occurred must notify affected Arizona residents within 45 days.",
-   "applies_to": "Any person doing business in Arizona that owns or licenses computerized personal information",
+   "rule": "A business that determines a breach occurred must notify affected Arizona residents within 45 days. A security incident must first be investigated promptly.",
+   "applies_to": "Any person doing business in Arizona that owns or licenses unencrypted, unredacted computerized personal information; not GLBA-covered or HIPAA entities",
    "law": "Arizona data breach statute, A.R.S. 18-551 and 18-552",
    "article": "18-552(A)-(B)",
    "status": "in force",
@@ -104,8 +117,8 @@
   },
   {
    "topic": "breach",
-   "rule": "Covered data includes name plus SSN, licence, private signing key, account or card with code, health insurance ID, medical information, passport, taxpayer ID or login biometrics; also a username or email with its password or security answer.",
-   "applies_to": "Data owners, licensees and maintainers",
+   "rule": "Covered data is a name plus SSN, licence or ID number, private signing key, account or card number with its access code, health insurance ID, medical or mental health diagnosis or treatment by a health care professional, passport, taxpayer ID or login biometrics; also a username or email with its password or security answer.",
+   "applies_to": "Data owners, licensees and maintainers; not GLBA-covered institutions or HIPAA covered entities and business associates (18-552(N))",
    "law": "Arizona data breach statute, A.R.S. 18-551 and 18-552",
    "article": "18-551(7) and (11)",
    "status": "in force",
@@ -173,11 +186,35 @@
    "url": "https://www.azleg.gov/ars/44/01376-01.htm",
    "quote": "Knowingly procure, attempt to procure, solicit or conspire with another to procure a public utility record, a telephone record or communication service record of any resident of this state without the authorization of the customer",
    "read": "2026-12-29",
-   "note": "Smith v. Target Corp. (Ariz. Ct. App., 13 November 2025) rejected the tracking-pixel theory; the opinion itself was not opened here (see the opinion entry). Whether review was sought from the supreme court was not checked."
+   "note": "Smith v. Target Corp., No. 1 CA-CV 25-0120 (Ariz. Ct. App., 13 November 2025), affirmed dismissal of a tracking-pixel claim; read on FindLaw (https://caselaw.findlaw.com/court/az-court-of-appeals/117930552.html), the court's own PDF refused the request. Whether the supreme court was asked to review it could not be established."
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "Anyone whose communication is unlawfully intercepted may sue: actual damages plus profits, or $100 a day, or $10,000 (the greatest), plus punitive damages and fees, within one year of when they could first discover it.",
+   "applies_to": "Anyone who intercepts, discloses or uses a communication in breach of the wiretap chapter",
+   "law": "Arizona civil interception remedy, A.R.S. 12-731",
+   "article": "12-731",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/12/00731.htm",
+   "quote": "any person whose wire, oral or electronic communication is intentionally intercepted, disclosed or used in violation of title 13, chapter 30 may bring a civil action",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "A customer whose service or utility records were unlawfully procured, sold or received may sue: actual damages plus the violator's profits, at least $1,000, and fees, within two years of discovery. Also a class 1 misdemeanour.",
+   "applies_to": "Violators of 44-1376.01(A)",
+   "law": "Arizona Telephone, Utility and Communication Service Records Act",
+   "article": "44-1376.04",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/01376-04.htm",
+   "quote": "in no case shall a person entitled to recover receive less than one thousand dollars",
+   "read": "2026-12-29"
   },
   {
    "topic": "sensitive-data",
-   "rule": "A direct-to-consumer genetic testing company must publish a privacy overview and notice and get express consent to collect, use or disclose genetic data, with separate consent for transfer, secondary use, sample retention and marketing.",
+   "rule": "A direct-to-consumer genetic testing company must publish privacy notices, get express consent (separately for transfer, secondary use, sample retention, marketing), keep a security program and let consumers access and delete data and destroy samples. It may never give genetic data to insurers or employers.",
    "applies_to": "Companies offering genetic testing directly to consumers",
    "law": "Arizona genetic testing companies, A.R.S. 44-8001 et seq.",
    "article": "44-8002(A)",
@@ -189,7 +226,7 @@
   },
   {
    "topic": "sensitive-data",
-   "rule": "The attorney general enforces the genetic data rules: up to $2,500 per violation plus consumers' actual damages and fees.",
+   "rule": "Only the attorney general sues over the genetic data rules: up to $2,500 per violation, plus consumers' actual damages and the attorney general's costs and fees.",
    "applies_to": "Genetic testing companies",
    "law": "Arizona genetic testing companies, A.R.S. 44-8001 et seq.",
    "article": "44-8004",
@@ -197,7 +234,33 @@
    "source": "official",
    "url": "https://www.azleg.gov/ars/44/08004.htm",
    "quote": "A civil penalty of up to $2,500 for each violation. 2. The payment of actual damages incurred by consumers",
+   "read": "2026-12-29",
+   "note": "44-8003 excludes HIPAA protected health information, medical diagnostic data and universities."
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "A retailer may keep and use driver licence or state ID data only to verify age, identity, licensing or for listed purposes such as fraud prevention or collections, and may not pass it to others. Fines: $500, $1,000, then $5,000.",
+   "applies_to": "Retailers that scan or record a customer's ID",
+   "law": "Arizona Retailer Use of Identification Information, A.R.S. 44-7701",
+   "article": "44-7701",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/07701.htm",
+   "quote": "A retailer may retain and use information from a customer's driver license or other state issued identification only for the purpose of verifying the customer's age",
    "read": "2026-12-29"
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Do not print a social security number on cards needed to get services, require it over an unsecured or unencrypted connection, or require it alone to log in to a website.",
+   "applies_to": "Any person or entity, for Arizona residents",
+   "law": "Arizona Restricted Use of Personal Identifying Information, A.R.S. 44-1373",
+   "article": "44-1373(A)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/01373.htm",
+   "quote": "Require the transmission of an individual's social security number over the internet unless the connection is secure or the social security number is encrypted.",
+   "read": "2026-12-29",
+   "note": "Uses begun before 2005 may continue on conditions (subsection B)."
   },
   {
    "topic": "minors-online",
@@ -288,7 +351,7 @@
   },
   {
    "topic": "memberships",
-   "rule": "The contract must allow cancellation on death, permanent disability, or a move more than 25 miles from the spa and its affiliates; the spa may keep the value used plus expenses up to 25% of the price.",
+   "rule": "The contract must allow cancellation on death, permanent disability or a move more than 25 miles away from the spa and its affiliates, and cancellation or suspension for military deployment outside Arizona. After a death, disability, move or deployment cancellation the spa may keep the value used plus expenses up to 25% of the price.",
    "applies_to": "Health spas",
    "law": "Arizona health spa contracts, A.R.S. 44-1791 et seq.",
    "article": "44-1793(E)-(H)",
@@ -383,6 +446,18 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "memberships",
+   "rule": "A health spa contract must be in writing, a copy given at signing, with the total payment obligation conspicuous at the top of page one and a bold notice of the three-day right to cancel by mail, in person or email.",
+   "applies_to": "Health spas taking prepayment beyond 31 days; see 44-1792 exemptions",
+   "law": "Arizona Health Spa Contracts, A.R.S. 44-1791 et seq.",
+   "article": "44-1793(A)-(B)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/01793.htm",
+   "quote": "A contract for health spa services shall specifically set forth in a conspicuous manner on the top of the first page of the contract the customer's total payment obligation",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "cooling-off",
    "rule": "A home solicitation sale (unsolicited visit, agreement made at a home) can be cancelled until midnight of the third business day after signing.",
    "applies_to": "Door-to-door sellers of goods or services",
@@ -444,8 +519,8 @@
   },
   {
    "topic": "marketing",
-   "rule": "No unsolicited telephone sales calls to mobiles, no prerecorded calls to homes without prior express consent, no blocking caller ID; honour do-not-call requests and keep them at least ten years.",
-   "applies_to": "Sellers conducting telephone solicitations",
+   "rule": "No unsolicited telephone sales calls to mobiles or pagers, no prerecorded calls to homes without prior express consent, no blocking caller ID, and no calling someone who asked not to be called. The error defence needs written procedures, training and a do-not-call list kept at least ten years.",
+   "applies_to": "Anyone conducting telephone solicitations, including sellers exempt from registration under 44-1273",
    "law": "Arizona telephone solicitations, A.R.S. 44-1271 et seq.",
    "article": "44-1278(B)",
    "status": "in force",
@@ -468,8 +543,8 @@
   },
   {
    "topic": "marketing",
-   "rule": "Unsolicited commercial email must start its subject with \"ADV:\", offer free opt-out honoured within three business days, and not use false headers or subjects.",
-   "applies_to": "Senders to Arizona residents or from Arizona",
+   "rule": "Arizona's text requires \"ADV:\" subject labels and a three-day opt-out for unsolicited commercial email, but federal CAN-SPAM overrides state email rules except those on falsity or deception. Follow CAN-SPAM; Arizona's ban on false headers and misleading subjects (44-1372.01(A)) still applies.",
+   "applies_to": "Senders of commercial email to Arizona residents or from Arizona. \"Unsolicited\" means sent without consent and with no established business relationship (44-1372)",
    "law": "Arizona commercial electronic mail, A.R.S. 44-1372 et seq.",
    "article": "44-1372.01(B)",
    "status": "in force",
@@ -477,7 +552,7 @@
    "url": "https://www.azleg.gov/ars/44/01372-01.htm",
    "quote": "Use the exact characters \"ADV:\" as the first four characters in the subject line of the unsolicited commercial electronic mail.",
    "read": "2026-12-29",
-   "note": "Whether the federal CAN-SPAM Act preempts the label and opt-out rules was not analysed here; ask a lawyer before relying on or ignoring them."
+   "note": "Preemption: 15 U.S.C. 7707(b)(1), see the federal file. No Arizona court ruling on the point was found or searched."
   },
   {
    "topic": "gift-cards",
@@ -513,7 +588,21 @@
    "source": "official",
    "url": "https://www.azleg.gov/ars/44/07952.htm",
    "quote": "the seller shall apply swedish rounding to a total transaction amount that rounds the total transaction amount to the nearest five-cent increment",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Laws 2026 ch. 5 (HB 2938), an emergency measure reported signed 13 March 2026 (search result of the session law; that page was not opened here)."
+  },
+  {
+   "topic": "pricing",
+   "rule": "A late fee on a periodic consumer service is allowed only with a bold notice at signup and a 10-day first-class-mail warning, charged 15 days after the due date, on balances over $10: at most $5 up to $25, else $10 or 5%, whichever is more.",
+   "applies_to": "Sellers of personal or household services paid by periodic charges (gyms, classes, subscriptions); not financial services or corporation-commission services",
+   "law": "Arizona Consumer Service Fees, A.R.S. 44-1365 and 44-1366",
+   "article": "44-1366(A)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/01366.htm",
+   "quote": "a seller of consumer services may impose a delinquency fee on any consumer with an account that has an unpaid balance of more than ten dollars if the following conditions are met",
+   "read": "2026-12-29",
+   "note": "Applies unless another law prohibits a fee. A separate collection fee up to $10 is allowed only if someone is sent to the premises (subsection B)."
   },
   {
    "topic": "biometrics",

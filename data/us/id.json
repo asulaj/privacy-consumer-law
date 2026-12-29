@@ -10,11 +10,11 @@
   }
  ],
  "summary": [
-  "Official legislature and rules sites did not answer: statute text is read from a private consolidated copy.",
+  "Official legislature sites did not answer: statute text is read from a private consolidated copy.",
   "No comprehensive privacy law found; breach notice only if misuse has happened or is likely.",
-  "Big social platforms need parental consent up to age 16 and may not use engagement features for children.",
-  "Public chatbots get disclosure and minor-safety duties from 1 July 2027.",
-  "Online auto-renewals need an easy online cancel."
+  "Large social platforms need parental consent up to age 16 and may not use engagement features for children; no court order found.",
+  "Adult sites must verify age. Public chatbots get disclosure and minor-safety duties from 1 July 2027.",
+  "Online auto-renewals need an easy online cancel. Employers may not use genetic tests."
  ],
  "entries": [
   {
@@ -27,7 +27,8 @@
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-6/section-48-606",
    "quote": "To recover from the alleged violator civil penalties of up to five thousand dollars ($5,000) per violation",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "consumer-act",
@@ -39,7 +40,8 @@
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-6/section-48-603",
    "quote": "Engaging in any act or practice that is otherwise misleading, false, or deceptive to the consumer",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "consumer-act",
@@ -51,7 +53,8 @@
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-6/section-48-608",
    "quote": "may treat any agreement incident thereto as voidable or, in the alternative, may bring an action to recover actual damages or one thousand dollars",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "consumer-act",
@@ -63,7 +66,8 @@
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-6/section-48-608",
    "quote": "recover from the offending party an enhanced penalty of fifteen thousand dollars ($15,000) or treble the actual damages, whichever is greater",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "consumer-act",
@@ -75,7 +79,8 @@
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-6/section-48-619",
    "quote": "No private action may be brought under this act more than two (2) years after the cause of action accrues.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "consumer-act",
@@ -87,7 +92,34 @@
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-6/section-48-603",
    "quote": "Failing to deliver to the consumer at the time of the consumer's signature a legible copy of the contract",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "The blank-spaces half is 48-603(12). Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Unconscionable conduct is unlawful before, during or after a sale: for example exploiting someone who cannot protect their interests, grossly excessive prices, or very one-sided deals.",
+   "applies_to": "Every business (regulated lenders partly excluded)",
+   "law": "Idaho Consumer Protection Act, Idaho Code 48-601 et seq.",
+   "article": "48-603C",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-6/section-48-603c",
+   "quote": "Any unconscionable method, act or practice in the conduct of any trade or commerce violates the provisions of this chapter",
+   "read": "2026-12-29",
+   "note": "Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Do not offer a buyer a reward for referring others if earning it depends on something happening after they buy, such as the referred person later purchasing.",
+   "applies_to": "Sellers and lessors running referral schemes",
+   "law": "Idaho Consumer Protection Act, Idaho Code 48-601 et seq.",
+   "article": "48-603(15)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-6/section-48-603",
+   "quote": "if the earning of the rebate, discount or other value is contingent upon the occurrence of an event subsequent to the time the buyer or lessee agrees to buy or lease",
+   "read": "2026-12-29",
+   "note": "Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "pricing",
@@ -99,7 +131,8 @@
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-6/section-48-603",
    "quote": "Making false or misleading statements of fact concerning the reasons for, existence of, or amounts of price reductions",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "pricing",
@@ -111,19 +144,21 @@
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-6/section-48-603",
    "quote": "at an exorbitant or excessive increased price to the ultimate consumer",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "auto-renewal",
    "rule": "Online auto-renewal offers must clearly disclose the renewal terms and how to cancel.",
-   "applies_to": "Sellers offering online auto-renewals to Idaho consumers",
+   "applies_to": "Sellers of online subscriptions that renew for a further term, to Idaho consumers. Exempt: services of franchised, PUC-authorised or PUC/FCC/FERC-regulated businesses, insurers; bare hosting platforms (48-603G(1),(8))",
    "law": "Idaho Code 48-603G (cancellation of subscriptions)",
    "article": "48-603G(2)",
    "status": "in force",
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-6/section-48-603g",
    "quote": "A seller may not make an automatic subscription renewal offer to a consumer in this state unless the seller clearly and conspicuously discloses",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "auto-renewal",
@@ -135,7 +170,8 @@
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-6/section-48-603g",
    "quote": "include a cost-effective, timely, and easy-to-use online mechanism that may include a termination email formatted and provided by the seller",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "auto-renewal",
@@ -147,7 +183,8 @@
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-6/section-48-603g",
    "quote": "Notice must be provided to the consumer at least thirty (30) days and no more than sixty (60) days in advance",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "auto-renewal",
@@ -159,7 +196,8 @@
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-6/section-48-603g",
    "quote": "No civil penalties shall be enforced against a seller that makes a good faith effort to comply with this section.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "cooling-off",
@@ -184,23 +222,25 @@
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-6/section-48-603a",
    "quote": "that the purpose of the contact is to effect a sale",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "cooling-off",
    "rule": "A telephone solicitation purchase may be cancelled until midnight of the third business day after receiving the written confirmation, unless there is an unqualified refund right.",
-   "applies_to": "Telephone solicitors",
+   "applies_to": "Telephone solicitors not exempt under 48-1005. Exempt: under 60% of last year's sales by phone solicitation, earlier customers of the business, state or federally licensed businesses, 90% in-location businesses, and others",
    "law": "Idaho Telephone Solicitation Act, Idaho Code 48-1001 et seq.",
    "article": "48-1004(2)",
    "status": "in force",
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-10/section-48-1004",
    "quote": "You may cancel this transaction, without any penalty or obligation whatsoever, within three business days of the date in which you receive this written confirmation.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "marketing",
-   "rule": "Telephone solicitors must register with the attorney general 10 days before doing business; several exemptions, including mostly in-store businesses.",
+   "rule": "Telephone solicitors must register with the attorney general 10 days before doing business. Exemptions include under 60% of sales from phone solicitation, calls to earlier customers, licensed businesses, and businesses doing 90% of trade at their own location.",
    "applies_to": "Telephone solicitors",
    "law": "Idaho Telephone Solicitation Act, Idaho Code 48-1001 et seq.",
    "article": "48-1004(1) and 48-1005",
@@ -208,19 +248,21 @@
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-10/section-48-1004",
    "quote": "Register with the attorney general at least ten (10) days prior to conducting business in Idaho.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Whoever claims an exemption must prove it (48-1005(2)). Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "marketing",
-   "rule": "No solicitation calls to numbers on the no-call list for three months, except existing relationships (18 months); penalties $500 to $5,000.",
-   "applies_to": "Telephone solicitors",
+   "rule": "No sales calls to Idaho numbers that have been on the no-call list for three months, unless there is a business relationship (current or within 18 months) and the person has not told you to stop. Penalties $500, $2,500, then $5,000.",
+   "applies_to": "Telephone solicitors calling residential or mobile numbers; business numbers excluded",
    "law": "Idaho Telephone Solicitation Act, Idaho Code 48-1001 et seq.",
    "article": "48-1003A",
    "status": "in force",
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-10/section-48-1003a",
    "quote": "for the first violation, not to exceed five hundred dollars ($500); for the second violation, not to exceed two thousand five hundred dollars",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "marketing",
@@ -232,7 +274,8 @@
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-10/section-48-1007",
    "quote": "If a telephone solicitor violates any applicable provision of this chapter, any contract of sale or purchase is null and void and unenforceable.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "marketing",
@@ -244,19 +287,21 @@
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-10/section-48-1003c",
    "quote": "at the outset of the message, disclose the following",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "marketing",
-   "rule": "Bulk commercial email must give a reply address for opting out, and stop within five business days; recipients may sue.",
-   "applies_to": "Senders of bulk advertising email",
+   "rule": "Idaho's text demands an opt-out address and a five-business-day stop for bulk email, but federal CAN-SPAM overrides state email rules except those on falsity or deception. Follow CAN-SPAM; Idaho's bans on faked or missing origin and unauthorised third-party return names still apply.",
+   "applies_to": "Senders of the same advertising email to two or more recipients. Recipients may sue: actual damages, or the greater of $100 per message or $1,000",
    "law": "Idaho Consumer Protection Act, Idaho Code 48-601 et seq.",
    "article": "48-603E",
    "status": "in force",
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-6/section-48-603e",
-   "quote": "at any time after five (5) business days of a declination, any bulk electronic mail advertisement",
-   "read": "2026-12-29"
+   "quote": "Misrepresents any information in identifying the point of origin of the transmission path of the bulk electronic mail advertisement.",
+   "read": "2026-12-29",
+   "note": "Preemption: 15 U.S.C. 7707(b)(1), see the federal file. No Idaho court ruling on the point was searched. Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "contract-capacity",
@@ -268,7 +313,8 @@
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-32/chapter-1/section-32-101",
    "quote": "Males under eighteen (18) years of age.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "contract-capacity",
@@ -280,7 +326,8 @@
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-32/chapter-1/section-32-103",
    "quote": "may be disaffirmed by the minor himself, either before his majority or within a reasonable time afterwards",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "contract-capacity",
@@ -292,7 +339,8 @@
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-10/section-48-1008",
    "quote": "may disaffirm the purchase within a reasonable time after the purchase is made",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "tracking-notice",
@@ -305,7 +353,7 @@
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-18/chapter-67/section-18-6702",
    "quote": "when one (1) of the parties to the communication has given prior consent to such interception",
    "read": "2026-12-29",
-   "note": "Recording a call you take part in is allowed; unlawful if to commit a crime."
+   "note": "Recording a call you take part in is allowed; unlawful if to commit a crime. Victims can sue: at least $100 a day or $1,000, punitive damages and fees (18-6709). Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "breach",
@@ -317,7 +365,8 @@
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-28/chapter-51/section-28-51-105",
    "quote": "If the investigation determines that the misuse of information about an Idaho resident has occurred or is reasonably likely to occur",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "breach",
@@ -329,7 +378,8 @@
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-28/chapter-51/section-28-51-104",
    "quote": "in combination with any required security code, access code, or password that would permit access to a resident's financial account",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "breach",
@@ -353,12 +403,13 @@
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-28/chapter-51/section-28-51-107",
    "quote": "shall be subject to a fine of not more than twenty-five thousand dollars ($25,000) per breach of the security of the system",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "minors-online",
-   "rule": "Social platforms with $1 billion or more in worldwide ad revenue need verifiable parental consent before creating an account for anyone 16 or under.",
-   "applies_to": "Covered social media platforms",
+   "rule": "Social platforms with $1 billion or more in worldwide ad revenue in any of the last three years must ask a birth date and get verifiable parental consent before creating or keeping an account for anyone 16 or under.",
+   "applies_to": "Covered social media platforms; private-messaging-only services are excluded. A child is an Idaho resident 16 or younger",
    "law": "Stop Harms from Addictive Social Media Act, Idaho Code 48-2101 et seq.",
    "article": "48-2102(3)-(4), 48-2104(1)(b)",
    "status": "in force",
@@ -366,7 +417,7 @@
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-21/section-48-2104",
    "quote": "shall not create or maintain an account for a child or change the terms and conditions of an account for a child without first obtaining verifiable parental consent",
    "read": "2026-12-29",
-   "note": "Added 2026, ch. 268; reported in force 1 July 2026."
+   "note": "Added 2026, ch. 268; reported in force 1 July 2026. Web searches on 29 Dec 2026 found no lawsuit or order against it (a privacy news page reported none as of 2 Dec); court dockets were not searched. Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "minors-online",
@@ -378,23 +429,25 @@
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-21/section-48-2104",
    "quote": "shall not present addictive interface features in the display or feed of any child",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "minors-online",
-   "rule": "Platforms must estimate age after 25 hours of use in six months and treat the user as a child unless 80% confident they are over 16.",
-   "applies_to": "Covered platforms",
+   "rule": "Platforms must estimate age within 14 days once an account passes 25 hours of use in six months: child unless 80% sure it is over 16; after 50 hours, 90%; repeat every 100 hours. Accounts held 7 years or more are exempt.",
+   "applies_to": "Covered platforms; no duty to collect more data than they already have",
    "law": "Stop Harms from Addictive Social Media Act, Idaho Code 48-2101 et seq.",
    "article": "48-2103(1)",
    "status": "in force",
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-21/section-48-2103",
    "quote": "with eighty percent (80%) confidence or higher that the account holder is older than sixteen (16) years of age",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "minors-online",
-   "rule": "A child or parent may sue; reckless or knowing violations carry at least $10,000; waivers are void and contracts without consent unenforceable.",
+   "rule": "A child or parent may sue for negligent, reckless or knowing violations; reckless or knowing ones carry at least $10,000. Reasonable efforts to comply are a defence; three-year limit. The attorney general can also act.",
    "applies_to": "Covered platforms",
    "law": "Stop Harms from Addictive Social Media Act, Idaho Code 48-2101 et seq.",
    "article": "48-2105",
@@ -402,35 +455,51 @@
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-21/section-48-2105",
    "quote": "actual damages established at trial or ten thousand dollars ($10,000) in statutory damages, whichever is greater",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Waivers are void and contracts made without the required consent are unenforceable. Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "minors-online",
-   "rule": "Commercial sites with more than one third material harmful to minors must verify age 18 and keep no identifying data; any exposed person may sue for at least $10,000.",
-   "applies_to": "Commercial publishers",
+   "rule": "Commercial sites with more than one third material harmful to minors must verify users are 18 or over and keep no identifying data. Anyone exposed, including a parent, may sue: at least $10,000 plus fees, within four years. News outlets are exempt.",
+   "applies_to": "Commercial publishers; internet providers, search engines, browsers and device makers only providing access are excluded",
    "law": "Idaho Code 6-3801 et seq. (material harmful to minors)",
    "article": "6-3803 and 6-3804",
    "status": "in force",
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-6/chapter-38/section-6-3804",
    "quote": "Statutory damages in an amount no less than ten thousand dollars ($10,000)",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "In force since 2024; enforced by private suits only. A web search on 29 Dec 2026 found no court order against it; dockets were not searched. Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Children's accounts need the most private default settings and an optional parent password for time limits. End a minor's account within 7 days of their request, 14 of a parent's. Before closing an account wrongly treated as a child's, allow 30 days to dispute.",
+   "applies_to": "Covered platforms (48-2102)",
+   "law": "Stop Harms from Addictive Social Media Act, Idaho Code 48-2101 et seq.",
+   "article": "48-2104(2), (6)-(7)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-21/section-48-2104",
+   "quote": "A covered social media platform shall terminate an account of a minor within seven (7) days after receipt of a request for termination from the account holder.",
+   "read": "2026-12-29",
+   "note": "Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "ai",
    "rule": "From 1 July 2027, public chatbots must disclose they are AI where users could think they are human, keep a suicide response protocol and not claim to give professional mental health care.",
-   "applies_to": "Operators of public conversational AI (customer service, narrow-topic and embedded bots excluded)",
+   "applies_to": "Operators of public conversational AI. Excluded include: developer tools, business, customer-service or internal bots, narrow-topic bots, features inside other software, voice assistants, some game bots (48-2202(2)(b))",
    "law": "Conversational AI Safety Act, Idaho Code 48-2201 et seq.",
    "article": "48-2202(2), 48-2203",
    "status": "adopted, applies 2027-07-01",
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-21/section-48-2203",
    "quote": "clearly and conspicuously disclose that the conversational AI service is artificial intelligence",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Added 2026, ch. 249. No court challenge found by web search on 29 Dec 2026. Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "ai",
-   "rule": "From 1 July 2027, for under-18s: AI disclaimer (persistent, or each session and every 3 hours), no random rewards, no sexual content, no simulated emotional dependence, parental tools under 13.",
+   "rule": "From 1 July 2027, for under-18s: AI disclaimer (persistent, or each session and every 3 hours), no random rewards, no sexual content, no claims to be human or simulated emotional or romantic bonds. Offer privacy tools to users, and to parents (always under 13).",
    "applies_to": "Same, where minority is known or reasonably certain",
    "law": "Conversational AI Safety Act, Idaho Code 48-2201 et seq.",
    "article": "48-2204",
@@ -438,7 +507,8 @@
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-21/section-48-2204",
    "quote": "As a persistent visible disclaimer; or",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   },
   {
    "topic": "ai",
@@ -450,21 +520,34 @@
    "source": "private-consolidated",
    "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-21/section-48-2205",
    "quote": "civil penalties of one thousand dollars ($1,000) per violation, not to exceed five hundred thousand dollars ($500,000) per operator",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Employers may not use genetic information, ask for a release to get it, require a genetic test, or ask whether one was taken, in hiring, promotion or retention. Court order and forensic-lab exceptions apply.",
+   "applies_to": "Employers with five or more persons",
+   "law": "Idaho Code 39-8301 et seq. (genetic testing privacy)",
+   "article": "39-8303",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://www.legalfix.com/statutes/state-codes/idaho/title-39/chapter-83/section-39-8303",
+   "quote": "Request or require an individual or his blood relative to submit to a genetic test",
+   "read": "2026-12-29",
+   "note": "Attorney general enforces, up to $25,000 per violation (39-8304). Rests on a private copy (legalfix.com); legislature.idaho.gov did not connect on 29 Dec 2026."
   }
  ],
  "opinions": [
   {
    "topic": "minors-online",
-   "question": "Who is a \"child\" under Idaho's social media act, and are such laws safe from challenge?",
-   "view": "A child is read as under 16 and a minor as under 18; many state minor laws face constitutional challenges and attorneys general may also use consumer protection law.",
+   "question": "Are state social media parental-consent laws safe from court challenge?",
+   "view": "Most such laws are enjoined or facing First Amendment challenges; attorneys general may also turn to consumer protection law against addictive design.",
    "author": "Alan Friel & Julia Jacobson",
    "firm": "Squire Patton Boggs",
    "title": "MAKING SENSE OF THE MAJOR CHANGES FOR MINORS ONLINE",
    "url": "https://www.privacyworld.blog/2026/12/making-sense-of-the-major-changes-for-minors-online/",
    "date": "2026-12-04",
-   "read": "2026-12-29",
-   "disagrees_with": "The statute text defines a child as sixteen years of age or younger (48-2102(3))."
+   "read": "2026-12-29"
   }
  ],
  "none_found": [
@@ -476,13 +559,6 @@
     "https://www.ag.idaho.gov/consumer-protection/"
    ],
    "note": "No comprehensive consumer privacy law found in title 48 or 28 or on the attorney general's consumer pages. The official code and session laws could not be reached."
-  },
-  {
-   "topic": "sensitive-data",
-   "looked_in": [
-    "https://www.legalfix.com/statutes/state-codes/idaho/title-48"
-   ],
-   "note": "No general sensitive-data consent rule found in title 48; health and genetic titles not searched."
   },
   {
    "topic": "minors-privacy",

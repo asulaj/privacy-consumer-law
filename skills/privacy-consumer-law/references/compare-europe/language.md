@@ -15,7 +15,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Bulgaria](../europe/bg.md) | Goods must be labelled in Bulgarian, or also in Bulgarian, except where widely understood symbols or names suffice. | goods labels | чл. 9(1) |
 | [Croatia](../europe/hr.md) | Pre-contract information for distance and off-premises contracts must be in Croatian and Latin script; other languages may be added. | Traders selling to consumers in Croatia. | 60(9) |
 | [Croatia](../europe/hr.md) | Product labels and information must be clear, legible and in Croatian and Latin script. | Sellers of products. | 6(2) |
-| [Cyprus](../europe/cy.md) | Required distance-selling information must be in at least one official language of the Republic (that is also an EU language), or one the parties agree. | Traders selling at a distance or off-premises | 19(7) / 17(7) |
+| [Cyprus](../europe/cy.md) | Required distance-selling information must be in at least one official language of the Republic (that is also an EU language), or one the parties agree. | Traders selling at a distance or off-premises | 17(7) |
 | [Czechia](../europe/cz.md) | All statements to consumers must be clear and in the language of the contract. | Businesses. | 1811(1) |
 | [Czechia](../europe/cz.md) | Written information on the product, price, complaints and receipts, and the main features and trader identity, must be in Czech. | Sellers. | 11(1) |
 | [Denmark](../europe/dk.md) | If goods or services were marketed in Danish, the mandatory consumer information must be in Danish unless the consumer expressly consents to another language. | Businesses selling or marketing to consumers. | § 8, stk. 4 |
@@ -47,7 +47,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Luxembourg](../europe/lu.md) | Timeshare, long-term holiday products and their resale: information and contract in German, French or the consumer's own EU language, as the consumer chooses. For buyers living in Luxembourg the contract must also exist in German or French. | Sellers of timeshare and long-term holiday products | art. L.223-4(3) and L.223-5(1) |
 | [Luxembourg](../europe/lu.md) | If you dealt with the consumer before the sale in a language that is not official in your country and will give after-sales service only in another one, say so clearly before the sale. | Every business selling to consumers | art. L.122-4, point 8 |
 | [Malta](../europe/mt.md) | Mandatory distance and off-premises information must be given in at least one official language of Malta. | Traders selling at a distance or off-premises | 5(1) |
-| [Malta](../europe/mt.md) | A commercial guarantee statement must be in at least one official language of Malta. | Sellers and producers giving guarantees | 83(2)(a) |
+| [Malta](../europe/mt.md) | A commercial guarantee statement must be in at least one official language of Malta. | Sellers and producers giving guarantees | 83(1)(a) |
 | [Netherlands](../europe/nl.md) | Distance information must be in clear and understandable language. No rule read requires Dutch. | Online sales | Art. 230v(1) |
 | [Netherlands](../europe/nl.md) | Consumer terms must be clear and understandable; doubt is resolved in the consumer's favour. | Consumer standard terms | Art. 238(2) |
 | [Netherlands](../europe/nl.md) | Promising customer service in pre-contract talks in a non-official language of the trader's state and then offering it only in another language, without saying so, is always misleading. | Cross-border sellers | Art. 193g(h) |

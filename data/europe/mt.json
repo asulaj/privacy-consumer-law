@@ -17,14 +17,25 @@
    "role": "accessibility",
    "name": "Commission for the Rights of Persons with Disability (CRPD)",
    "url": "https://www.crpd.org.mt"
+  },
+  {
+   "role": "AI Act (general) and single point of contact",
+   "name": "Malta Digital Innovation Authority (MDIA)",
+   "url": "https://mdia.gov.mt"
+  },
+  {
+   "role": "Digital Services Act coordinator",
+   "name": "Malta Communications Authority (MCA)",
+   "url": "https://www.mca.org.mt"
   }
  ],
  "summary": [
-  "Age of digital consent is 13 for online services, but the Civil Code treats everyone under 18 as a minor whose own obligations are generally null if under parental authority.",
+  "Consent age for online services is 13, but under-18s under parental authority generally cannot bind themselves to contracts.",
   "Data protection damages actions must be brought within 12 months of awareness.",
-  "Email, fax and automated-call marketing needs prior consent in writing, also for business recipients (soft opt-in for own similar products).",
-  "Distance sales by phone bind the consumer only once signed or consented to in writing; online contracts need a withdrawal function since 19 June 2026.",
-  "No law on social media age limits, gym contracts or auto-renewal was found: unfair-terms rules apply."
+  "Email, fax and automated-call marketing needs prior consent in writing, also to businesses; live calls are opt-out.",
+  "Phone sales bind only after written consent; online contracts need a withdrawal button since 19 June 2026.",
+  "Greenwashing (2024/825) and repair (2024/1799) rules were not transposed per the Commission; new trader credit rules are still a draft.",
+  "No gym-contract or social-media age law was found; unfair-terms rules apply to renewals and injury waivers."
  ],
  "entries": [
   {
@@ -65,7 +76,7 @@
   },
   {
    "topic": "contract-capacity",
-   "rule": "Obligations entered into by a child under 14 are null; from age 9, what others undertake in the child's favour stays valid.",
+   "rule": "Obligations entered into by a child under 14 are null; from age 9, what others undertake in the child's favour stays valid. Contracts by under-7s are null.",
    "applies_to": "Anyone contracting with children",
    "law": "Civil Code (Cap. 16)",
    "article": "969",
@@ -246,14 +257,14 @@
   },
   {
    "topic": "privacy-sanctions",
-   "rule": "Fines on public authorities are capped, e.g. up to EUR 25,000 per Art. 83(4) violation plus EUR 25 per day.",
+   "rule": "Fines on public authorities are capped: EUR 25,000 per violation plus EUR 25 a day for Art. 83(4) infringements, and EUR 50,000 plus EUR 50 a day for Art. 83(5) or (6).",
    "applies_to": "Public authorities and bodies",
    "law": "Data Protection Act (Cap. 586)",
-   "article": "21(1)",
+   "article": "21",
    "status": "in force",
    "source": "official",
    "url": "https://legislation.mt/eli/cap/586/eng/pdf",
-   "quote": "impose an administrative fine o n a public authority or body: Provided that such a fine s hall not exceed twenty-five thousand euro (€25,000) for each violation",
+   "quote": "exceed twenty-five thousand euro (€25,000) for each violation … exceed fifty thousand euro (€50,000) for each violation",
    "read": "2026-12-29"
   },
   {
@@ -350,7 +361,7 @@
    "status": "in force",
    "source": "official",
    "url": "https://legislation.mt/eli/sl/586.1/eng/pdf",
-   "quote": "13. Any person who contravenes or fails to comply with these regulations shall be liable to an administrative fine not excee ding twenty-three thousand and two hundred and ninety-three euro and seventy-three cents (23,293.73) for each violation",
+   "quote": "shall be liable to an administrative fine not excee ding twenty-three thousand and two hundred and ninety-three euro and seventy-three cents (23,293.73) for each violation and two thousand and three hundred and twenty-nine euro and thirty seve n cents (2,329.37) for each day",
    "read": "2026-12-29"
   },
   {
@@ -406,7 +417,7 @@
    "rule": "A commercial guarantee statement must be in at least one official language of Malta.",
    "applies_to": "Sellers and producers giving guarantees",
    "law": "Consumer Affairs Act (Cap. 378)",
-   "article": "83(2)(a)",
+   "article": "83(1)(a)",
    "status": "in force",
    "source": "official",
    "url": "https://legislation.mt/eli/cap/378/eng/pdf",
@@ -499,7 +510,7 @@
   },
   {
    "topic": "memberships",
-   "rule": "A term letting the trader keep sums when the consumer does not perform, without equal compensation when the trader cancels, is prohibited.",
+   "rule": "A term letting the trader keep money when the consumer decides not to conclude or perform, without equal compensation when the trader cancels, is prohibited.",
    "applies_to": "Gyms, clubs, courses, deposits",
    "law": "Consumer Affairs Act (Cap. 378)",
    "article": "44(2)(f)",
@@ -523,15 +534,16 @@
   },
   {
    "topic": "price-change",
-   "rule": "A price increase clause without a matching right to cancel when the final price is too high is prohibited.",
-   "applies_to": "Subscriptions, memberships, sales",
+   "rule": "A clause letting the price of goods be fixed at delivery, or raised without a right to cancel if the final price is too high, is prohibited.",
+   "applies_to": "Traders selling goods on terms that allow a later price",
    "law": "Consumer Affairs Act (Cap. 378)",
    "article": "44(2)(p)",
    "status": "in force",
    "source": "official",
    "url": "https://legislation.mt/eli/cap/378/eng/pdf",
    "quote": "(p) providing for the price of goods to be determined at the time of delivery by the trader or allowing him to increase the price without in any case giving the consumer the corresponding right to cancel the contract if the final price is too high in relation to the price agreed when the c ontract was concluded;",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "The wording speaks of goods. For services see 44(2)(q) and (n)."
   },
   {
    "topic": "price-change",
@@ -662,7 +674,7 @@
    "status": "in force",
    "source": "official",
    "url": "https://legislation.mt/eli/cap/378/eng/pdf",
-   "quote": "(2) A penalty imposed for an infringement under sub-article (1) shall not be less than four hundred and seventy euro (€470) and not more than forty-seven thousand euro (€47,000):",
+   "quote": "A penalty imposed for an infringement under sub-article (1) shall not be less than four hundred and seventy euro (€470) and not more than forty-seven thousand euro (€47,000) … also impose a daily pen alty of not less than one hundred and twenty euro (€120) and of not mor e than two hundred and thirty euro (€230) for each day of non-complian ce: Provided further that in the case of non-compliance",
    "read": "2026-12-29"
   },
   {
@@ -691,14 +703,14 @@
   },
   {
    "topic": "complaints",
-   "rule": "The Consumer Claims Tribunal hears consumer claims up to EUR 10,000; going there is at the consumer's option.",
+   "rule": "The Consumer Claims Tribunal hears consumer claims about goods or services up to EUR 10,000; the consumer chooses between the tribunal and the ordinary courts.",
    "applies_to": "Traders dealing with consumers",
    "law": "Consumer Affairs Act (Cap. 378)",
    "article": "20(1)",
    "status": "in force",
    "source": "official",
    "url": "https://legislation.mt/eli/cap/378/eng/pdf",
-   "quote": "20. (1) A tribunal shall have jurisdiction to hear and determine claims made by consumers against traders where the value of the claim, exclusive of interests and costs, does not exceed ten thousand euro (€10,000)",
+   "quote": "does not exceed ten thousand euro (€10,000) … The jurisdiction of a tribunal shall not be exclusive, and i t shall be at the option of the consumer whether to bring an acti on against a trader before a tribun al or before the ordinary court",
    "read": "2026-12-29"
   },
   {
@@ -723,18 +735,6 @@
    "source": "official",
    "url": "https://legislation.mt/eli/cap/635/eng/pdf",
    "quote": "those consumer associatio ns registered according to Pa rt IV of the Consumer Affairs Act shall be designated as qualified entities for the purposes of this Act , upon their request.",
-   "read": "2026-12-29"
-  },
-  {
-   "topic": "complaints",
-   "rule": "Malta chose an opt-in model for consumer representative redress actions.",
-   "applies_to": "Traders facing collective redress",
-   "law": "Representative Actions (Consumers) Act 2023 (Act XVII of 2023), as described by Ganado Advocates",
-   "article": "mechanism",
-   "status": "in force",
-   "source": "secondary",
-   "url": "https://ganado.com/representative-actions-directive-transposed-into-maltese-law/",
-   "quote": "Malta has decided to impose an opt-in mechanism, rather than an opt-out for such representative actions.",
    "read": "2026-12-29"
   },
   {
@@ -886,7 +886,7 @@
    "rule": "Breaching the Consumer Rights Regulations carries civil court penalties of EUR 500 to EUR 47,000.",
    "applies_to": "Traders selling at a distance or off-premises",
    "law": "Consumer Rights Regulations (S.L. 378.17)",
-   "article": "penalties and right of appeal",
+   "article": "27(1)",
    "status": "in force",
    "source": "official",
    "url": "https://legislation.mt/eli/sl/378.17/eng/pdf",
@@ -895,7 +895,7 @@
   },
   {
    "topic": "consumer-sanctions",
-   "rule": "Cross-border coordinated cases under the CPC Regulation: penalty up to 4% of annual turnover in the states concerned; up to EUR 2 million if turnover is unknown.",
+   "rule": "In EU coordinated enforcement (CPC Regulation Art. 21), breaches of the unfair-terms rules, unfair-practices rules or Consumer Rights Regulations can cost up to 4% of annual turnover, or up to EUR 2 million if turnover is unknown.",
    "applies_to": "Traders dealing with consumers",
    "law": "Consumer Affairs Act (Cap. 378)",
    "article": "106A(3) proviso",
@@ -907,7 +907,7 @@
   },
   {
    "topic": "imprint",
-   "rule": "An online service provider must make its name, geographic address, contact details including email and register details easily, directly and permanently accessible.",
+   "rule": "An online service provider must show, easily and permanently: name, geographic address, contact details with email, register entry, supervisory authority or professional body if any, VAT number, and how to register a choice about unsolicited commercial messages.",
    "applies_to": "Websites and apps",
    "law": "Electronic Commerce Act (Cap. 426)",
    "article": "8C(1)",
@@ -952,6 +952,553 @@
    "url": "https://legislation.mt/eli/sl/586.14/eng/pdf",
    "quote": "3. The Commissioner shall be designated as the market surveillance authority for the purpose of Regulation (EU) 2024/ 1689 for the following high-risk AI systems:",
    "read": "2026-12-29"
+  },
+  {
+   "topic": "complaints",
+   "rule": "Consumer representative actions for redress work by opt-in: a consumer who has not opted in by the set date can join later only with the Civil Court's permission.",
+   "applies_to": "Traders facing collective redress",
+   "law": "Representative Actions (Consumers) Act (Cap. 635)",
+   "article": "8(13)(a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/cap/635/eng/pdf",
+   "quote": "A consumer who does not opt-in in accordance with the proviso in sub-article (8) may not do so after the specifie d date, except with the permission of the Civil Court",
+   "read": "2026-12-29",
+   "note": "Consumers not habitually resident in Malta must expressly state they wish to be represented."
+  },
+  {
+   "topic": "dpia-list",
+   "rule": "DPIA required for biometric identification of people in a public space or in a private area open to the public, such as a shop or gym entrance.",
+   "applies_to": "Gyms, clubs, shops, venues using biometrics",
+   "law": "IDPC list of processing requiring a DPIA (GDPR Art. 35(4))",
+   "article": "item 5(a)",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://idpc.org.mt/for-organisations/data-protection-impact-assessment/",
+   "quote": "a. when the data subjects are in a public space or in a private area accessible to the public;",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "dpia-list",
+   "rule": "DPIA required for observing, monitoring or controlling people's behaviour, in particular online.",
+   "applies_to": "Apps, websites, analytics, monitoring tools",
+   "law": "IDPC list of processing requiring a DPIA (GDPR Art. 35(4))",
+   "article": "item 1(a)",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://idpc.org.mt/for-organisations/data-protection-impact-assessment/",
+   "quote": "a. observing, monitoring or controlling data subjects’ behaviour, in particular, on the online environment;",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "employees",
+   "rule": "The IDPC says biometric attendance or working-time systems are generally hard for an employer to justify when cards or tokens would do; employee consent is unlikely to be a valid basis.",
+   "applies_to": "Employers",
+   "law": "IDPC Employment Sector FAQs",
+   "article": "biometric systems, Q2",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://idpc.org.mt/for-organisations/employment-sector/",
+   "quote": "Accordingly, it is generally difficult for an employer to justify that the processing of its employees’ biometric data is necessary and cannot be achieved through less intrusive alternatives",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "employees",
+   "rule": "Employers generally may not keep police conduct certificates; they may check one, record that conduct is clean, then return or delete it.",
+   "applies_to": "Employers, including coaching and care providers",
+   "law": "IDPC Employment Sector FAQs",
+   "article": "police conduct certificates, Q1",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://idpc.org.mt/for-organisations/employment-sector/",
+   "quote": "the certificate itself should not be retained on file",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "employees",
+   "rule": "The IDPC says medical tests of candidates during recruitment have no GDPR legal basis; for chosen candidates, only where the role needs it and after the contract is signed.",
+   "applies_to": "Employers",
+   "law": "IDPC Employment Sector FAQs",
+   "article": "pre-employment medical checks, Q1",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://idpc.org.mt/for-organisations/employment-sector/",
+   "quote": "requiring prospective job candidates to undergo medical examinations / testing during the recruitment process is inherently intrusive, and does not satisfy any of the legal bases for the processing of personal data under the Regulation",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "The IDPC says CCTV footage should generally not be kept for more than a few days unless a longer period is justified.",
+   "applies_to": "Anyone using CCTV",
+   "law": "IDPC CCTV Guidelines",
+   "article": "retention",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://idpc.org.mt/for-individuals/cctv/",
+   "quote": "In general, CCTV recordings should not be kept for more than a few days, unless the controller is able to justify a longer retention period based on justifiable grounds",
+   "read": "2026-12-29",
+   "note": "The same page treats pan-tilt-zoom cameras as generally not GDPR-compliant and audio recording as rarely justifiable."
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "Teachers, school administrators and others acting in loco parentis may process information about a minor in the minor's best interest; parental consent is not needed if asking could harm that interest.",
+   "applies_to": "Schools, coaches, care and course providers",
+   "law": "Processing of Personal Data (Protection of Minors) Regulations (S.L. 586.04)",
+   "article": "2(1)-(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/sl/586.4/eng/pdf",
+   "quote": "the consent by the parents or other legal guardian of the minor sha ll not be required if this may be prejudicial to the best interest of the minor",
+   "read": "2026-12-29",
+   "note": "In that case the parents get no access to the data (reg. 2(3))."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Other direct marketing (for example live phone calls) by these communication means must stop, free of charge, when the person asks: an opt-out rule.",
+   "applies_to": "Anyone doing direct marketing, including telemarketing",
+   "law": "Processing of Personal Data (Electronic Communications Sector) Regulations (S.L. 586.01)",
+   "article": "9(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/sl/586.1/eng/pdf",
+   "quote": "any other means of communication other than those stated in sub-regulations (1) an d (2) for the purpose of direct marketing shall, at no charge to the subscriber or user, ensure tha t any such communications to a subscriber or user are not sent if the subscriber or user reque sts that such communications cease.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Marketing email is prohibited if it disguises or hides the sender or lacks a valid address for asking to stop.",
+   "applies_to": "Anyone sending marketing email",
+   "law": "Processing of Personal Data (Electronic Communications Sector) Regulations (S.L. 586.01)",
+   "article": "9(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/sl/586.1/eng/pdf",
+   "quote": "(4) In all cases the practice of s ending electronic mail for the purposes of direct marketing dis guising or concealing the ident ity of the sender on whose behalf t he communication is made",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "Before an online order is placed, give effective, accessible means to identify and correct input errors (not for contracts made purely by email).",
+   "applies_to": "Online shops and apps",
+   "law": "Electronic Commerce Act (Cap. 426)",
+   "article": "10(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/cap/426/eng/pdf",
+   "quote": "the service provider shall provide the recipient of the service with effective and accessible technical means to identify and correc t handling and input e rrors and accidental transactions prior to the conclusion of the contract",
+   "read": "2026-12-29",
+   "note": "Parties who are not consumers may agree otherwise."
+  },
+  {
+   "topic": "precontract",
+   "rule": "Terms and conditions given to the customer must be available in a way that lets them be stored and reproduced.",
+   "applies_to": "Online shops and apps",
+   "law": "Electronic Commerce Act (Cap. 426)",
+   "article": "11(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/cap/426/eng/pdf",
+   "quote": "provides terms and conditions applicable to the contract to the addressee, the service provid er shall make them available to the addressee in a way that allows the addressee to store and reproduce them",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-terms",
+   "rule": "A term is unfair if it creates a significant imbalance, makes performance unduly detrimental or unexpectedly different, or is incompatible with good faith.",
+   "applies_to": "Traders dealing with consumers",
+   "law": "Consumer Affairs Act (Cap. 378)",
+   "article": "45(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/cap/378/eng/pdf",
+   "quote": "(a) creates a significant imbalance between the rights and obligations of the contractin g parties to the detriment of the consumer … (d) is incompatible with the requirements of good faith",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-terms",
+   "rule": "Written consumer terms must be in plain, intelligible language; any doubt is read in the consumer's favour.",
+   "applies_to": "Traders dealing with consumers",
+   "law": "Consumer Affairs Act (Cap. 378)",
+   "article": "47(1)-(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/cap/378/eng/pdf",
+   "quote": "these terms s hall be written in plain and intelligible language … Where any term is ambivalent or any doubt arises about the meaning of a term, the interpretation most favourable to the consumer shall prevail",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Terms excluding or limiting a trader's liability for a consumer's death or personal injury caused by its act or omission are prohibited, so injury waivers do not work.",
+   "applies_to": "Gyms, sports providers, events",
+   "law": "Consumer Affairs Act (Cap. 378)",
+   "article": "44(2)(y)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/cap/378/eng/pdf",
+   "quote": "(y) excluding or limiting the legal liability of a trader or supplier in the event of the death of a consumer or personal injury to the latter resulting from an act or omission of that trader or supplier",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-terms",
+   "rule": "A term making a defaulting consumer pay compensation disproportionately high compared with the value of the goods or services is prohibited.",
+   "applies_to": "Traders using cancellation or late fees",
+   "law": "Consumer Affairs Act (Cap. 378)",
+   "article": "44(2)(g)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/cap/378/eng/pdf",
+   "quote": "(g) requiring a consumer who fails to fulfil his obligation, to pay to the trader as compensation a sum which is disproportionately high to the value of the goods or services purchased or hired",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "A service that lets users search offers from different traders must show, in an easily reached section, the main ranking parameters and their relative weight.",
+   "applies_to": "Marketplaces, booking and comparison apps",
+   "law": "Consumer Affairs Act (Cap. 378)",
+   "article": "51D(3a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/cap/378/eng/pdf",
+   "quote": "on the main parameters determi ning the ranking of products presente d to the consumer as a result o f the search query and the relative imp ortance of those parameters, a s opposed to other parameters, sha ll be regarded as material",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "A trader showing consumer reviews must say whether and how it checks that they come from people who used or bought the product.",
+   "applies_to": "Marketplaces, shops, apps with reviews",
+   "law": "Consumer Affairs Act (Cap. 378)",
+   "article": "51D(5)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/cap/378/eng/pdf",
+   "quote": "information about whether and how the trader ensures that the published reviews originate from consumers who have actuall y used or purchased the product",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Paid advertising or payment for higher ranking in search results without clear disclosure, and fake or misrepresented reviews or endorsements, are always unfair.",
+   "applies_to": "Marketplaces, apps, advertisers",
+   "law": "Consumer Affairs Act (Cap. 378)",
+   "article": "First Schedule, paras 11a and 23c",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/cap/378/eng/pdf",
+   "quote": "without clearly disclosing any paid advertisement or payment sp ecifically for achieving higher ranking of products w ithin the search results … 23c. Submitting or commissioning another legal or natural person to submit false consumer reviews or endorsements",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "guarantee",
+   "rule": "For faulty goods the consumer chooses repair or replacement, unless impossible or disproportionate; both are free, within a reasonable time and without significant inconvenience.",
+   "applies_to": "Sellers of goods",
+   "law": "Consumer Affairs Act (Cap. 378)",
+   "article": "75(1)-(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/cap/378/eng/pdf",
+   "quote": "the consumer may choose between repair and replacement, unless the remedy chosen would be impossibl",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "guarantee",
+   "rule": "Updates, including security updates, must be supplied to keep a digital product in conformity for the contract period, or as long as the consumer can reasonably expect.",
+   "applies_to": "Apps, digital services, software",
+   "law": "Digital Content and Digital Services Contracts Regulations (S.L. 378.20)",
+   "article": "7(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/sl/378.20/eng/pdf",
+   "quote": "The trader shall ensure that the consumer is informed of and supplied with updates, inclu ding security updates, that are necessary to keep the digital c ontent or digital service in con formity, for the period of time",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "guarantee",
+   "rule": "For one-off digital supply, faults showing within two years count, and within one year the trader must prove conformity; for continuous supply both cover the whole contract period.",
+   "applies_to": "Apps, digital services, software",
+   "law": "Digital Content and Digital Services Contracts Regulations (S.L. 378.20)",
+   "article": "10-11",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/sl/378.20/eng/pdf",
+   "quote": "shall only be liable for any lack of conformity that becomes apparent within two years … for a lack of conformity which becomes apparent within a period of one year",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-definition",
+   "rule": "The digital content rules also apply when the consumer gives personal data instead of paying, unless the data is used only to supply the service or meet legal duties.",
+   "applies_to": "Free apps and digital services",
+   "law": "Digital Content and Digital Services Contracts Regulations (S.L. 378.20)",
+   "article": "3(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/sl/378.20/eng/pdf",
+   "quote": "consumer provides or undertakes to provid e personal data to the trader",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cancellation",
+   "rule": "After ending a digital contract, stop using the consumer's non-personal content except in listed cases, and give it back on request, free, in a common machine-readable format.",
+   "applies_to": "Apps and digital services",
+   "law": "Digital Content and Digital Services Contracts Regulations (S.L. 378.20)",
+   "article": "15(3)-(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/sl/378.20/eng/pdf",
+   "quote": "The consumer shall be entitled to retrieve that digital content free of charge, without hindrance from the trader, within a reasonable time and in a commonly used and machine-readable format",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cancellation",
+   "rule": "Refunds after a price reduction or termination for faulty digital content are due within 14 days, by the same means of payment, without fees.",
+   "applies_to": "Apps and digital services",
+   "law": "Digital Content and Digital Services Contracts Regulations (S.L. 378.20)",
+   "article": "17(1)-(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/sl/378.20/eng/pdf",
+   "quote": "within fourteen (14) days of the date on which the trader is informed of the consumer’s decision to invo ke the consumer's right for a price re duction or to terminate the cont ract",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "price-change",
+   "rule": "A continuing digital service may be changed beyond upkeep only if the contract allows it with a valid reason, at no extra cost, with clear notice; a more than minor harm gives 30 days to terminate free.",
+   "applies_to": "Subscriptions to apps and digital services",
+   "law": "Digital Content and Digital Services Contracts Regulations (S.L. 378.20)",
+   "article": "18",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/sl/378.20/eng/pdf",
+   "quote": "terminate the contract free of charge within thirty (30) days of the rece ipt of the information or of the time when the digital content or the digi tal service has been modified by th e trader, whichever is later",
+   "read": "2026-12-29",
+   "note": "Advance notice on a durable medium is required where the change harms access or use; no termination right if the unchanged version can be kept free."
+  },
+  {
+   "topic": "price-change",
+   "rule": "For subscriptions and open-ended contracts, the total price shown before a distance contract must include total costs per billing period (the monthly cost if the rate is fixed).",
+   "applies_to": "Subscriptions and memberships sold at a distance",
+   "law": "Consumer Rights Regulations (S.L. 378.17)",
+   "article": "5(1)(e)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/sl/378.17/eng/pdf",
+   "quote": "In the case of a contract of indeterminate duration o r a contract containing a subscription, the total price shall include the total costs per billing period",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "Tell the consumer, before a distance or off-premises contract, when the price was personalised by automated decision-making.",
+   "applies_to": "Online traders using personalised pricing",
+   "law": "Consumer Rights Regulations (S.L. 378.17)",
+   "article": "5(1)(ea)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/sl/378.17/eng/pdf",
+   "quote": "that the price was personalised on the basis of automated decision-making",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "An online marketplace must say how ranking works, whether each third party is a trader, that EU consumer rights do not apply to non-traders, and who carries which obligations.",
+   "applies_to": "Online marketplaces",
+   "law": "Consumer Rights Regulations (S.L. 378.17)",
+   "article": "5A(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/sl/378.17/eng/pdf",
+   "quote": "whether the third party offering the goods, services or digital content is a trader or not, on the basis of the declaration of that third party to the provider of the online marketplace",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "Any extra payment needs the consumer's express consent; one obtained by a pre-ticked or default option must be refunded.",
+   "applies_to": "Online shops, bookings, apps",
+   "law": "Consumer Rights Regulations (S.L. 378.17)",
+   "article": "24",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/sl/378.17/eng/pdf",
+   "quote": "If the trader has not obt ained the express consent of the consumer but has inferred it by usin g default options which the consumer is required to reject in ord er to avoid the additional payment",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "Services the consumer expressly asked to start within the withdrawal period are paid pro rata on withdrawal; without that request or the required information, nothing is owed.",
+   "applies_to": "Gyms, courses, subscriptions sold online",
+   "law": "Consumer Rights Regulations (S.L. 378.17)",
+   "article": "16(3)-(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/sl/378.17/eng/pdf",
+   "quote": "the consumer shall pay to the trader an amount which is in proportion to what has been provided until the time the consume r has informed the trader of the exercise of the right of withdra wal",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cancellation",
+   "rule": "These regulations do not apply to off-premises contracts worth EUR 30 or less, nor to healthcare, gambling or financial services.",
+   "applies_to": "Health, betting and finance services; small off-premises sales",
+   "law": "Consumer Rights Regulations (S.L. 378.17)",
+   "article": "3(3)-(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/sl/378.17/eng/pdf",
+   "quote": "shall not apply to off-premises contracts under which the overall price payable by the consumer does not exceed thirty euro (€30)",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "The Malta Communications Authority is the Digital Services Act coordinator.",
+   "applies_to": "Intermediaries, hosting, online platforms",
+   "law": "The Digital Services (Designation and Enforcement) Order (S.L. 418.05)",
+   "article": "3",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/sl/418.5/eng/pdf",
+   "quote": "the Authority is designated as the Digital Services Coordinator for Malta",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "Hosting providers in Malta must notify the Authority in writing within seven days of starting the service.",
+   "applies_to": "Hosting services, apps storing user content",
+   "law": "The Digital Services (Designation and Enforcement) Order (S.L. 418.05)",
+   "article": "8",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/sl/418.5/eng/pdf",
+   "quote": "who commence the provision of such service subsequent to the 17 th February 2024, within seven (7) days from the commence ment of such service",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-sanctions",
+   "rule": "Digital Services Act fines go up to 6% of worldwide annual turnover (1% for wrong or missing information or refused inspection), with periodic payments up to 5% of daily turnover.",
+   "applies_to": "Intermediaries and online platforms",
+   "law": "The Digital Services (Designation and Enforcement) Order (S.L. 418.05)",
+   "article": "13",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/sl/418.5/eng/pdf",
+   "quote": "six per cent (6%) of the annual worldwide turnover of the provider of intermediary services concerned in the preceding financial year",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "ai",
+   "rule": "The Malta Digital Innovation Authority is the general AI Act market surveillance authority and single point of contact, unless another body is designated.",
+   "applies_to": "Providers and deployers of AI",
+   "law": "Artificial Intelligence Regulations, 2025 (L.N. 226 of 2025)",
+   "article": "3",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/ln/2025/226/eng/pdf",
+   "quote": "The Malta Digital Innovation Authority shall, unless otherwise provided in these regulations or any other law, be de signated as a market surveillance author ity",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "ai",
+   "rule": "AI Act breaches can cost up to EUR 350,000 or, for undertakings, 1% of worldwide turnover if higher, plus EUR 12,000 a day, without prejudice to the AI Act's own penalties.",
+   "applies_to": "Operators of AI systems",
+   "law": "Artificial Intelligence Regulations, 2025 (L.N. 226 of 2025)",
+   "article": "11(1)-(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/ln/2025/226/eng/pdf",
+   "quote": "shall be liable to an administrative penalty of up to three hundred and fifty thousand euro (€350,00 0) for each infringement or, in the case where the offender is an unde rtaking, up to one per cent (1%) of its total worldwide annual turnover for th e preceding financial year, whichever is higher",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "ai",
+   "rule": "High-risk AI systems of Annex III point 2 (critical infrastructure) must be registered with the Malta Digital Innovation Authority.",
+   "applies_to": "Providers of critical-infrastructure AI",
+   "law": "Artificial Intelligence Regulations, 2025 (L.N. 226 of 2025)",
+   "article": "8",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/ln/2025/226/eng/pdf",
+   "quote": "register high-risk AI systems referred to in point 2 of Annex III of Regulation (EU) 2024/1689 with the Malta Digital Innovation Authority",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "The consumer authority says a voucher's conditions, expiry date included, must be made clear at purchase; an undisclosed expiry date does not apply.",
+   "applies_to": "Gift cards, class passes, vouchers",
+   "law": "MCCAA FAQ, Services Vouchers and Digital Products",
+   "article": "voucher expiry",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://mccaa.org.mt/faq_category/services-vouchers-and-digital-products/",
+   "quote": "Any conditions about using a voucher, including an expiry date, must be clearly communicated at the time of purchase",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "Draft Consumer Credit Regulations, 2026 (not yet law as far as found) would require non-bank creditors and intermediaries to register with the consumer authority, among other CCD II duties.",
+   "applies_to": "Traders offering instalments or pay-later credit",
+   "law": "Draft Consumer Credit Regulations, 2026 (MCCAA user guidelines)",
+   "article": "draft reg. 40",
+   "status": "proposal",
+   "source": "regulator",
+   "url": "https://jjl97x.infiniteuploads.cloud/2026/12/User-Guidelines-%E2%80%93-Consumer-Credit-Directive-II-CCD-II.pdf",
+   "quote": "Any creditor or credit intermediary offering credit products falling within the scope of the regulations shall apply for registration with the Office for Consumer Affairs",
+   "read": "2026-12-29",
+   "note": "The guidance, linked from the MCCAA site, still calls it a draft legal notice. Banks and e-money firms fall under MFSA rules, not read."
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "Today's Consumer Credit Regulations cover non-licensed creditors; instalments for continuing services or repeat supply of the same goods are not \"credit\".",
+   "applies_to": "Gyms, courses and shops selling on instalments",
+   "law": "Consumer Credit Regulations (S.L. 378.12)",
+   "article": "3, \"credit agreement\"",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/sl/378.12/eng/pdf",
+   "quote": "except for agreements for the pr ovision on a continuing basis o f services or for the supply of go ods of the same kind, where the consumer pays for such services or goods for the duration of th eir provision by means of instalments",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-online",
+   "rule": "The government consulted (December 2025 to February 2026) on stopping children under 13 from using social media; no law found.",
+   "applies_to": "Social media and apps with social features",
+   "law": "Government consultation on social media reform",
+   "article": "under-13 proposal",
+   "status": "proposal",
+   "source": "secondary",
+   "url": "https://tvmnews.mt/en/news/should-malta-introduce-restrictions-for-children-on-social-media/",
+   "quote": "The consultation, which ended in February, included a proposal for children under 13 to be prevented from accessing social media",
+   "read": "2026-12-29",
+   "note": "The official green paper site refused access (403); the text was not read."
+  },
+  {
+   "topic": "imprint",
+   "rule": "Commercial communications from an online service must be clearly identifiable as such and clearly name the person on whose behalf they are made.",
+   "applies_to": "Websites, apps, marketing emails",
+   "law": "Electronic Commerce Act (Cap. 426)",
+   "article": "8D",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/cap/426/eng/pdf",
+   "quote": "(a) be clearly identified as a commercial communication; (b) clearly identify the person on whose behalf the commercial communication is made",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "complaints",
+   "rule": "Before going to the Consumer Claims Tribunal, the claim must first be referred to the Director General or a registered consumer association; after 15 working days without full agreement it can be filed.",
+   "applies_to": "Traders dealing with consumers",
+   "law": "Consumer Affairs Act (Cap. 378)",
+   "article": "23(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/cap/378/eng/pdf",
+   "quote": "(b) If no agreement is reached on all the issues in dispute within fifteen working days from when the claim was referred to the Director General or the registered consumer association, as the case may be, by the party, that party may then present its claim",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "accessibility",
+   "rule": "E-commerce services, meaning services through websites and mobile apps with a view to concluding a consumer contract, are covered.",
+   "applies_to": "Online shops, booking and subscription apps",
+   "law": "Accessibility Measures (European Accessibility Act) Regulations (S.L. 627.03)",
+   "article": "2, \"e-commerce services\"",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislation.mt/eli/sl/627.3/eng/pdf",
+   "quote": "\"e-commerce services \" means services provided at a distance, through websites and mobile devic e-based services by electronic means and at the individual request of a consumer with a view t o concluding a consumer contract",
+   "read": "2026-12-29"
   }
  ],
  "opinions": [
@@ -980,5 +1527,36 @@
    "note": "No provision on deceased persons' data found."
   }
  ],
- "not_read": []
+ "not_read": [
+  {
+   "topic": "unfair-practices",
+   "tried": [
+    "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/inf_26_1097/INF_26_1097_EN.pdf",
+    "https://legislation.mt/eli/cap/378/eng/pdf"
+   ],
+   "why": "No Maltese text transposing Directive (EU) 2024/825 found; the Commission sent Malta a formal notice on 28 May 2026. Check for a later legal notice before 27 September 2026 duties are relied on."
+  },
+  {
+   "topic": "guarantee",
+   "tried": [
+    "https://ec.europa.eu/commission/presscorner/api/files/document/print/es/inf_26_1834/INF_26_1834_EN.pdf",
+    "https://legislation.mt/eli/cap/378/eng/pdf"
+   ],
+   "why": "No Maltese text transposing Directive (EU) 2024/1799 (repair) found; formal notice of 25 September 2026. Look for a longer guarantee after repair."
+  },
+  {
+   "topic": "minors-online",
+   "tried": [
+    "https://reforms.gov.mt/wp-content/uploads/2025/12/GREEN-PAPER-REFORM-ENG.pdf"
+   ],
+   "why": "403 refused. Read the green paper for the proposed age rules and any later outcome."
+  },
+  {
+   "topic": "special-data",
+   "tried": [
+    "https://legislation.mt/eli/sl/528.10/eng/pdf"
+   ],
+   "why": "Health-sector secondary processing regulations (S.L. 528.10): the PDF gave no extractable text. Look for conditions on reusing health data."
+  }
+ ]
 }

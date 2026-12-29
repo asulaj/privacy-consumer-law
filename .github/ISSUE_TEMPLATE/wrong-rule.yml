@@ -1,0 +1,22 @@
+name: A rule is wrong or out of date
+description: The law says something else, changed, was blocked by a court, or the link is dead.
+labels: [law]
+body:
+  - type: input
+    id: rule
+    attributes:
+      label: Which rule
+      description: Its name, as printed next to it.
+      placeholder: europe/it/codice-del-consumo/33(2)(i)
+    validations: {required: true}
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong
+    validations: {required: true}
+  - type: textarea
+    id: source
+    attributes:
+      label: Official source
+      description: The link, the article and the exact words. Without a source we cannot change a rule.
+    validations: {required: true}

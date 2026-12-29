@@ -41,6 +41,7 @@ python3 SKILL/scripts/rules.py --topics                                        #
 
 1. **Which countries does the company operate in?** Name them first, states of the United States included, and read only those, with the EU acts for Europe and the federal law for the United States: `--in it,de,us-ca`. Leave the other
    countries closed. The law follows the user, not the server, so the country of the office is not enough: a shop that sells to France operates in France. Outside the EU, the EEA and the United States this skill knows nothing: the United Kingdom, Switzerland and the rest are not covered. Say so.
+   Iceland, Liechtenstein and Norway are in the EEA, not in the EU: an EU act binds there only once it is in the EEA Agreement. The AI Act, the DSA and the withdrawal button, among others, are not yet. `--in no` marks them.
 2. **Who are they for the company?** Consumer, business, worker, patient, minor.
 3. **Who decides?** Name the seller and the controller for this change. In a platform or a white-label product they can be different companies.
 4. **What has the company already decided?** Look for its notice, terms and rules in the project. If the law contradicts one of them, show both and ask.

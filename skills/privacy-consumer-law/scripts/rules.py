@@ -22,6 +22,18 @@ import sys
 
 SKILL = pathlib.Path(__file__).resolve().parent.parent
 PAGES = SKILL / "references"
+EEA = {"is": "Iceland", "li": "Liechtenstein", "no": "Norway"}
+# Acts that reached the EEA Agreement late, or not yet: the pages of the three countries say how each one stands, by its CELEX number.
+LATE_ACTS = {
+    "AIAct": "32024R1689", "AIAct-recitals": "32024R1689", "DSA": "32022R2065", "DMA": "32022R1925", "DataAct": "32023R2854", "EAA": "32019L0882", "NIS2": "32022L2555",
+    "GPSR": "32023R0988", "EHDS": "32025R0327", "RAD": "32020L1828", "Repair": "32024L1799", "CRA": "32024R2847", "PLD": "32024L2853", "CCD2": "32023L2225", "P2B": "32019R1150",
+}
+# Articles that a later directive added to an act that already applies there, as the consolidated texts mark them.
+LATE_ARTICLES = (
+    (re.compile(r"/CRD/(3\(1b\)|6\(1\)\(h\)|11a|16[a-e]\()"), "32023L2673"),
+    (re.compile(r"/CRD/(5\(1\)\(e\)-\(ed\)|6\(1\)\((l|la|lb|lc|u)\))"), "32024L0825"),
+    (re.compile(r"/UCPD/(2\(o\)|6\(2\)\([de]\)|7\(7\)|Annex-I-point-(2a|4[abc]|10a|23[d-j])$)"), "32024L0825"),
+)
 CHECKS = {one["id"]: one for one in json.loads((SKILL / "dpo/checks.json").read_text(encoding="utf-8"))["checks"]}
 
 
@@ -79,6 +91,32 @@ def show(file, wanted, short=False):
     print(f"## {title}: {', '.join(wanted)}\n")
     print("\n".join(shown) if shown else "Nothing on this in our pages. That is not proof that no rule exists.")
     print()
+
+
+@functools.lru_cache(maxsize=None)
+def not_in_the_eea(place):
+    """What the page of Iceland, Liechtenstein or Norway says of the EU acts that do not bind there yet, by CELEX number."""
+    found = {}
+    for _, block in read(PAGES / "europe" / f"{place}.md"):
+        celex = re.search(r"efta\.int/eea-lex/(3\d{4}[A-Z]\d{4})", block)
+        if celex and " not " in block.split("\n")[0]:
+            found[celex.group(1)] = block.split("\n")[0]
+    return found
+
+
+def eea(names, places):
+    """For Iceland, Liechtenstein and Norway: which of these EU rules are not law there yet."""
+    lines = []
+    for place in [one for one in places if one in EEA]:
+        waiting = {}
+        for name in names:
+            celex = LATE_ACTS.get(name.split("/")[2]) or next((number for pattern, number in LATE_ARTICLES if pattern.search(name)), "") if name.startswith("acts/") else ""
+            if celex in not_in_the_eea(place):
+                waiting.setdefault(celex, []).append(f"`{name}`")
+        lines += [f"- **Not law in {EEA[place]} yet, or only in the older version**: {', '.join(found)}. {not_in_the_eea(place)[celex][2:]}" for celex, found in waiting.items()]
+    if lines or any(name.startswith("acts/eu-") for name in names) and set(places) & set(EEA):
+        lines.append("- Iceland, Liechtenstein and Norway are in the EEA, not in the EU: an EU act binds there only once it is in the EEA Agreement. Not sure? https://www.efta.int/eea-lex")
+    return "\n".join(lines)
 
 
 def sides(places):
@@ -144,6 +182,8 @@ def main():
             print(f"# {one}. {check['ask']}\n\n- Normally: {check['severity']}\n- Proof: {check['proof']}\n- Broken when: {check['breach']}\n")
             other = [name for name in check["law"] if places and re.match(r"us/", name) and "us-" + name.split("/")[1] not in places]
             print("\n".join(by_name(name) for name in check["law"] if name not in other) + "\n")
+            if eea(check["law"], places):
+                print("### In the EEA but not in the EU\n\n" + eea(check["law"], places) + "\n")
             if other:
                 print(f"Left out, law of other states: {', '.join(sorted({name.split('/')[1].upper() for name in other}))}\n")
             wanted, kind = check.get("topics", []), "us" if check["region"] == "us" else "europe"
@@ -152,7 +192,7 @@ def main():
                     show(file, wanted, options.short)
             cases(check.get("cases", []), places, 2)
         elif one.count("/") > 1:
-            print(by_name(one) + "\n")
+            print("\n".join(filter(None, (by_name(one), eea([one], places)))) + "\n")
         elif " " in one:
             print("\n".join(by_label(one)) or f"- NO RULE CALLED «{one}» in the acts of the EU and of the United States")
         else:
