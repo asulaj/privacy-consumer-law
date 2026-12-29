@@ -18,7 +18,7 @@ How to ask for each thing: what can share one box, what needs its own, what need
 | Privacy notice | **No box, no signature.** A link, next to the place where you ask for the data. | It is not a yes: nothing to share. «I accept the privacy policy» is a mistake, seen everywhere. | {{F|2016/679|13(1)}} {{F|Hessian|section III}} |
 | An order that costs money | The button itself: «Buy now», «Order with obligation to pay». Not «Continue», «Confirm», «Register». Nothing written around the button repairs it. | The button closes the order. It is not a yes to anything else. | {{F|2011/83|8(2)}} {{F|C-249/21|operative part}} {{C|C-400/22|operative part}} |
 | An extra that costs money: insurance, delivery, support | One control for each extra, off at the start. | No. | {{F|2011/83|22}} |
-| «Start now» inside the 14 days, and knowing that the right to withdraw ends | One unticked box with one sentence that says both. | The two halves share **one** box. Nothing else enters. | {{F|2011/83|8(8)}} {{F|Commission|section 5.6.1}} |
+| «Start now» inside the 14 days, and knowing that the right to withdraw ends | One unticked box with one sentence that says both. | The two halves share **one** box. Nothing else enters. An app or streaming subscription that keeps changing is a service: the box lets you charge the days used, it does not end the right at the start. Never write «I lose my right to withdraw» there. | {{F|2011/83|8(8)}} {{F|Commission|section 5.6.1}} {{F|C-234/25|operative part}} |
 | News and offers by email, SMS, push | An unticked box or a switch. | The same purpose over several channels can share. *Practice: let people choose the channel.* Never with the terms. | {{F|2002/58|13(1)}} {{F|recitals|recital 32#2}} |
 | Offers to your own customers for similar products, by email | No box, on conditions: the address came from a sale, people can say no for free when it is collected and in every message. Some countries are stricter: read `marketing`. | It is not a consent. | {{F|2002/58|13(2)}} |
 | Giving contacts to other companies | Its own box, with the names of the companies. «Our partners» is not enough. | No, not even with your own marketing. | {{F|05/2020|para 45, example 7}} {{F|05/2020|para 65}} |
@@ -57,6 +57,8 @@ No European law asks for a code to accept terms, and none says that a code is a 
 
 **Practice. Use a code when** the wrong person could easily have pressed the button, when the amount or the consequence is high, when a harsh clause must be approved apart (Italy), when a parent answers, when you change a bank account. **Do not use one** for newsletters beyond the usual confirmation link, for cookies, or to «accept» a privacy
 notice: it adds data and friction and proves nothing that you need.
+
+The same questions for 47 things, one by one, with the 30 countries on «written form»: [Each thing](each-thing.md).
 
 ## Which signature
 

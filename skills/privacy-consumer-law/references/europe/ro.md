@@ -166,7 +166,7 @@ Authorities: [Autoritatea Națională de Supraveghere a Prelucrării Datelor cu 
   - Who: Controllers and processors
   - Law: Legea nr. 190/2018 (GDPR implementing measures), 12(3) · [official text](https://legislatie.just.ro/Public/DetaliiDocument/203151), read 2026-12-29
   - «Încălcarea prevederilor art. 3-9 din prezenta lege constituie contravenție și se sancționează în condițiile prevăzute la art. 83 alin. (5)»
-- Qualified entities may bring representative actions for consumers over GDPR breaches. `europe/ro/legea-nr-414-2023-on/annex-point-54`
+- Qualified entities may bring representative actions for consumers over GDPR breaches. `europe/ro/RAD/annex-point-54`
   - Who: Traders processing consumer data
   - Law: Legea nr. 414/2023 on representative actions, annex, point 54 · [official text](https://legislatie.just.ro/Public/DetaliiDocumentAfis/277571), read 2026-12-29
   - «54. Regulamentul (UE) 2016/679 al Parlamentului European și al Consiliului din 27 aprilie 2016 privind protecția persoanelor fizice în ceea ce privește prelucrarea datelor cu caracter personal»
@@ -423,7 +423,7 @@ Authorities: [Autoritatea Națională de Supraveghere a Prelucrării Datelor cu 
 
 ## complaints
 
-- Traders committed to ADR must name the entity and its website on their site and terms; after an unresolved complaint they must tell the consumer about ADR on a durable medium. `europe/ro/og-nr-38-2015-on-alternative/25(2)-(3)`
+- Traders committed to ADR must name the entity and its website on their site and terms; after an unresolved complaint they must tell the consumer about ADR on a durable medium. `europe/ro/ADR/25(2)-(3)`
   - Who: Traders established in Romania
   - Law: OG nr. 38/2015 on alternative dispute resolution, 25(2)-(3) · [official text](https://legislatie.just.ro/Public/DetaliiDocument/170960), read 2026-12-29
   - «În cazul în care un litigiu între un consumator și un comerciant stabilit pe teritoriul României nu a putut fi soluționat în urma unei reclamații prezentate direct de consumator comerciantului, comerciantul informează consumatorul despre posibilitatea de a se adresa entității SAL.»

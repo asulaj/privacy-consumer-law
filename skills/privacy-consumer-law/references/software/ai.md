@@ -8,9 +8,9 @@ Generated from tools/software.json: do not edit.
 
 **Must**
 
-- People who talk to a machine know it from the first moment, unless it is obvious. `acts/eu-ai-act/AIAct/50(1)`, `acts/eu-ai-act/AIAct/50(5)`
-- Whoever provides a system that generates text, images, sound or video marks the result so that a machine can recognise it. `acts/eu-ai-act/AIAct/50(2)`
-- A made or altered image, voice or video that looks real is labelled by whoever publishes it. `acts/eu-ai-act/AIAct/50(4)-first-subparagraph`, `acts/eu-ai-act/AIAct/3(60)`
+- People who talk to a machine know it from the first moment, unless it is obvious. [AIAct 50(1)](../acts/eu-ai-act.md#aiact-50-1), [AIAct 50(5)](../acts/eu-ai-act.md#aiact-50-5)
+- Whoever provides a system that generates text, images, sound or video marks the result so that a machine can recognise it. [AIAct 50(2)](../acts/eu-ai-act.md#aiact-50-2)
+- A made or altered image, voice or video that looks real is labelled by whoever publishes it. [AIAct 50(4), first subparagraph](../acts/eu-ai-act.md#aiact-50-4-first-subparagraph), [AIAct 3(60)](../acts/eu-ai-act.md#aiact-3-60)
 
 **How we would build it**
 
@@ -34,10 +34,10 @@ The DPO asks: AI-3. National law: ai.
 
 **Must**
 
-- The provider of the model is a vendor like the others: contract, instructions, transfers, notice. `acts/eu-privacy/GDPR/28(3)`, `acts/eu-privacy/GDPR/28(3)(a)`
-- Only the data that the request needs. `acts/eu-privacy/GDPR/5(1)`, `acts/eu-privacy/GDPR/25(1)`
-- Health data in a prompt is health data: explicit consent or another exception. `acts/eu-privacy/GDPR/9(1)`, `acts/eu-privacy/GDPR/9(2)(a)`
-- People who use AI for you know enough to use it well. `acts/eu-ai-act/AIAct/4(1)`
+- The provider of the model is a vendor like the others: contract, instructions, transfers, notice. [GDPR 28(3)](../acts/eu-privacy.md#gdpr-28-3), [GDPR 28(3)(a)](../acts/eu-privacy.md#gdpr-28-3-a)
+- Only the data that the request needs. [GDPR 5(1)](../acts/eu-privacy.md#gdpr-5-1), [GDPR 25(1)](../acts/eu-privacy.md#gdpr-25-1)
+- Health data in a prompt is health data: explicit consent or another exception. [GDPR 9(1)](../acts/eu-privacy.md#gdpr-9-1), [GDPR 9(2)(a)](../acts/eu-privacy.md#gdpr-9-2-a)
+- People who use AI for you know enough to use it well. [AIAct 4(1)](../acts/eu-ai-act.md#aiact-4-1)
 
 **How we would build it**
 
@@ -63,9 +63,9 @@ The DPO asks: AI-5, VEND-4, AI-4. National law: ai.
 
 **Must**
 
-- Some uses are forbidden: hidden manipulation, exploiting weakness, social scoring, emotions at work and at school, faces collected from the web, intimate images. `acts/eu-ai-act/AIAct/5(1)(a)`, `acts/eu-ai-act/AIAct/5(1)(b)`, `acts/eu-ai-act/AIAct/5(1)(ba)`, `acts/eu-ai-act/AIAct/5(1)(c)`, `acts/eu-ai-act/AIAct/5(1)(e)`, `acts/eu-ai-act/AIAct/5(1)(f)`
-- Some are high-risk: hiring and managing workers, credit, education, biometrics and others. They bring heavy duties for who makes them and for who uses them, from 2 December 2027 for this list. `acts/eu-ai-act/AIAct/113(c)`, `acts/eu-ai-act/AIAct/6(2)`, `acts/eu-ai-act/AIAct/Annex-III-point-4(a)`, `acts/eu-ai-act/AIAct/Annex-III-point-5(b)`, `acts/eu-ai-act/AIAct/Annex-III-point-3(b)`
-- Put your name on somebody else's high-risk system, or change what it is for, and you become its provider. `acts/eu-ai-act/AIAct/25(1)(a)`, `acts/eu-ai-act/AIAct/25(1)(c)`
+- Some uses are forbidden: hidden manipulation, exploiting weakness, social scoring, emotions at work and at school, faces collected from the web, intimate images. [AIAct 5(1)(a)](../acts/eu-ai-act.md#aiact-5-1-a), [AIAct 5(1)(b)](../acts/eu-ai-act.md#aiact-5-1-b), [AIAct 5(1)(ba)](../acts/eu-ai-act.md#aiact-5-1-ba), [AIAct 5(1)(c)](../acts/eu-ai-act.md#aiact-5-1-c), [AIAct 5(1)(e)](../acts/eu-ai-act.md#aiact-5-1-e), [AIAct 5(1)(f)](../acts/eu-ai-act.md#aiact-5-1-f)
+- Some are high-risk: hiring and managing workers, credit, education, biometrics and others. They bring heavy duties for who makes them and for who uses them, from 2 December 2027 for this list. [AIAct 113(c)](../acts/eu-ai-act.md#aiact-113-c), [AIAct 6(2)](../acts/eu-ai-act.md#aiact-6-2), [AIAct Annex III, point 4(a)](../acts/eu-ai-act.md#aiact-annex-iii-point-4-a), [AIAct Annex III, point 5(b)](../acts/eu-ai-act.md#aiact-annex-iii-point-5-b), [AIAct Annex III, point 3(b)](../acts/eu-ai-act.md#aiact-annex-iii-point-3-b)
+- Put your name on somebody else's high-risk system, or change what it is for, and you become its provider. [AIAct 25(1)(a)](../acts/eu-ai-act.md#aiact-25-1-a), [AIAct 25(1)(c)](../acts/eu-ai-act.md#aiact-25-1-c)
 
 **How we would build it**
 

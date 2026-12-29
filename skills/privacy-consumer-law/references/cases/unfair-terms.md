@@ -1,0 +1,77 @@
+# unfair-terms: real cases
+
+Generated from the data files: do not edit.
+
+## Companies asked first: what the authority answered
+
+- Amazon EU (online shop, EU, 2016-07-28) `cases/eu/10`
+  - Asked: Is a standard term choosing the law of the trader's country unfair toward consumers abroad?
+  - What: Its terms for Austrian consumers chose the law of the country where the company is established.
+  - Why: Such a clause is unfair when it lets the consumer believe only that law applies, without saying that the mandatory protection of their own country still does.
+  - Do: In a governing-law clause, state that consumers keep the mandatory rights of the country where they live.
+  - Court of Justice of the EU, C-191/15 · Directive 93/13 Art. 3(1); Regulation 593/2008 Art. 6(2) · [source](https://publications.europa.eu/resource/cellar/18c7b253-54ab-11e6-89bd-01aa75ed71a1.0006.03/DOC_2), read 2026-12-29
+  - «is unfair in so far as it leads the consumer into error by giving him the impression that only the law of that Member State applies to the contract»
+- not named by the authority (ferry transport, IT, 2015) [unknown] `cases/south/5`
+  - Asked: May our transport terms require the consumer to try mediation before a court claim?
+  - What: A ferry company asked whether it could require passengers to try mediation at a Chamber of Commerce before going to court.
+  - Why: Not unfair: mediation sat where the consumer lives, complaints and the ordinary court stayed open, and consumer associations agreed.
+  - Do: A mandatory mediation step passes only if it is near the consumer and does not take away complaints or the court.
+  - AGCM, CVI11 · Codice del consumo arts 33(1)-(2), 37-bis(3) · [source](https://www.agcm.it/dotcmsDOC/relazioni-annuali/relazioneannuale2015/cap3_2016.pdf), read 2026-12-29
+  - «il cliente/con- sumatore sia tenuto a rivolgersi in via preventiva agli Organismi di conciliazione istituiti presso le Camere di Commercio del luogo di sua re- sidenza o domicilio»
+- not named by the authority (long-term car rental, IT, 2014) [unknown] `cases/south/2`
+  - Asked: Are the clauses of our long-term rental contract unfair?
+  - What: A rental firm submitted its terms on order cancellation, pre-lease, liability limits, roadside help, replacement car, early termination, withdrawal and forum.
+  - Why: No unfairness found, also on the duty to write clearly.
+  - Do: Write termination, liability and forum clauses in plain words; a full set of terms can be checked before use.
+  - AGCM, Annual report on 2014, interpello · Codice del consumo arts 35(1), 37-bis(3) · [source](https://documenti.camera.it/_dati/leg17/lavori/documentiparlamentari/indiceetesti/045/003/00000015.pdf), read 2026-12-29
+  - «le disposizioni contrattuali sottoposte a interpello non presentassero profili di vessatorietà»
+- not named by the authority (used car sales, IT, 2014) [unknown] `cases/south/3`
+  - Asked: Are our used-car delivery, liability, withdrawal and forum clauses unfair?
+  - What: A seller submitted the clauses on delivery, its liability, withdrawal and competent court before using them.
+  - Why: No unfair profile at all in the text submitted.
+  - Do: Delivery, liability, withdrawal and forum clauses are the ones to have checked first.
+  - AGCM, Annual report on 2014, interpello · Codice del consumo art. 37-bis(3) · [source](https://documenti.camera.it/_dati/leg17/lavori/documentiparlamentari/indiceetesti/045/003/00000015.pdf), read 2026-12-29
+  - «le disposizioni contrattuali sottoposte a interpello non presentassero alcun profilo di vessatorietà»
+- Vittoria Assicurazioni S.p.A. (motor insurance, IT, 2013-03-15) [unknown] `cases/south/1`
+  - Asked: Is our clause restricting the assignment of claims to affiliated body shops unfair to consumers?
+  - What: The insurer asked beforehand whether a clause limiting the assignment of claims to non-affiliated repair shops was unfair.
+  - Why: Not unfair: it applied only to direct compensation, worked with silent consent and came with a premium discount.
+  - Do: Before shipping a restrictive term, you can ask AGCM under the interpello; tie the restriction to a visible benefit and keep its scope narrow.
+  - AGCM, CVI3, provv. 24268 · Codice del consumo arts 33-35, 37-bis · [source](https://www.agcm.it/dotcmsDOC/bollettini/11-13.pdf), read 2026-12-29
+  - «Con riferimento all’istanza di interpello di cui all’oggetto, l’Autorità, nella sua adunanza del 6 marzo 2013»
+
+## Done right
+
+- PayPal (payments, EU, 2023-12-20) `cases/eu/58`
+  - What: PayPal rewrote its user agreement: removed 'to the extent permitted by law' wording, unexplained legal jargon and clauses making consumers check accuracy.
+  - Why: Terms were unreasonably hard to understand and unfair.
+  - Do: Write consumer terms in plain words; drop 'to the extent permitted by law', US warranty jargon and liability for faults that are not the user's.
+  - Consumer Protection Cooperation network with the European Commission, IP/23/6587 · Unfair Contract Terms Directive 93/13 · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_23_6587/IP_23_6587_EN.pdf), read 2026-12-29
+  - «remove the provisions which require consumers to check the compliance with the law (for example, wording such as ‘to the extent permitted by law')»
+- WhatsApp (messaging, EU, 2023-03-06) `cases/eu/56`
+  - What: WhatsApp committed to explain changes to its terms, make rejecting as prominent as accepting, and let users dismiss or delay the notice.
+  - Why: Repeated prompts and unclear updates pushed users to accept.
+  - Do: On a terms update, show what changes, an equal reject button and a 'later' option, then stop asking.
+  - Consumer Protection Cooperation network with the European Commission, IP/23/1302 · EU consumer law · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_23_1302/IP_23_1302_EN.pdf), read 2026-12-29
+  - «include the possibility to reject updated terms of service as prominently as the possibility to accept them»
+- not named by the authority (ferry transport and lift maintenance, IT, 2015) `cases/south/19`
+  - What: After AGCM raised concerns informally, businesses changed their clauses and the matters closed.
+  - Why: The problematic parts were removed voluntarily.
+  - Do: Answer an informal warning by changing the clause quickly; it can end without a formal proceeding.
+  - AGCM, Annual report, moral suasion · Codice del consumo arts 33-37-bis · [source](https://www.agcm.it/dotcmsDOC/relazioni-annuali/relazioneannuale2015/cap3_2016.pdf), read 2026-12-29
+  - «avendo i professionisti modificato le clausole contrattuali e ri- mosso i profili che si ponevano in contrasto con il richiamato Codice»
+
+## Punished
+
+- Vectra (TV and internet provider, PL, 2025-12-05), **PLN 80 000 000** [unknown] `cases/east/3`
+  - What: It inserted a change clause into running contracts and used it to raise monthly fees on its own.
+  - Why: A seller cannot rewrite an agreed price mid-contract without a lawful ground; repeating it after an earlier decision made the fine heavier. The page says over PLN 80 million, plus compensation to customers.
+  - Do: Do not build a 'raise the price of all active subscriptions' job on the strength of a generic change clause: collect the member's consent or apply the new price only to new contracts.
+  - UOKiK · Act on competition and consumer protection (unfair market practices) · [source](https://uokik.gov.pl/en/unlawful-subscription-fee-increases-another-fine-imposed-on-vectra-by-the-president-of-uokik), read 2026-12-29
+  - «For years, Vectra unilaterally changed the terms of its contracts with its customers during their term.»
+- Match Group (dating apps, US, 2025-08), **USD 14 000 000** [settled] `cases/us/15`
+  - What: Match advertised a six-month guarantee with hidden conditions, locked out users who disputed a charge, and made cancelling hard.
+  - Why: Punishing a billing dispute by withholding the paid service is unfair; guarantee conditions must be clear.
+  - Do: Do not suspend paid access because someone disputed a charge. State every condition of a guarantee next to the offer.
+  - FTC · FTC Act §5; ROSCA · [source](https://www.ftc.gov/news-events/news/press-releases/2025/08/match-group-agrees-pay-14-million-permanently-stop-deceptive-advertising-cancellation-billing), read 2026-12-29
+  - «unfairly suspended the accounts of users who unsuccessfully filed billing disputes, keeping their money without providing the paid-for services»

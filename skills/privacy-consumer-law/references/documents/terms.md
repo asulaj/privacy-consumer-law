@@ -14,7 +14,7 @@
 
 - Name, address, email, phone, register, VAT number. If somebody else sells through you: who the seller is, and that the contract is with them.
 
-Law: `acts/eu-consumer/CRD/6(1)(a)-(c)`, `acts/eu-consumer/ECD/5(1)(a)-(c)`, `acts/eu-consumer/CRD/6a(1)(b)(d)`
+Law: [CRD 6(1)(a)-(c)](../acts/eu-consumer.md#crd-6-1-a-c), [ECD 5(1)(a)-(c)](../acts/eu-consumer.md#ecd-5-1-a-c), [CRD 6a(1)(b),(d)](../acts/eu-consumer.md#crd-6a-1-b-d)
 
 ## What you buy
 
@@ -23,7 +23,7 @@ Law: `acts/eu-consumer/CRD/6(1)(a)-(c)`, `acts/eu-consumer/ECD/5(1)(a)-(c)`, `ac
 - What is included and what is not, in the words of the product page.
 - For digital products: what it works with, limits, how long it is updated.
 
-Law: `acts/eu-consumer/CRD/6(1)(a)-(c)`, `acts/eu-consumer/CRD/6(1)(lc)`, `acts/eu-consumer/CRD/6(1)(r)-(s)`
+Law: [CRD 6(1)(a)-(c)](../acts/eu-consumer.md#crd-6-1-a-c), [CRD 6(1)(lc)](../acts/eu-consumer.md#crd-6-1-lc), [CRD 6(1)(r)-(s)](../acts/eu-consumer.md#crd-6-1-r-s)
 
 ## Account and age
 
@@ -31,7 +31,7 @@ Law: `acts/eu-consumer/CRD/6(1)(a)-(c)`, `acts/eu-consumer/CRD/6(1)(lc)`, `acts/
 
 - Who can open an account and who can buy, by age. What happens when the buyer is a minor.
 
-Law: `acts/eu-privacy/GDPR/8(3)`, `acts/eu-privacy/GDPR/8(1)`
+Law: [GDPR 8(3)](../acts/eu-privacy.md#gdpr-8-3), [GDPR 8(1)](../acts/eu-privacy.md#gdpr-8-1)
 
 ## How the contract is made
 
@@ -39,7 +39,7 @@ Law: `acts/eu-privacy/GDPR/8(3)`, `acts/eu-privacy/GDPR/8(1)`
 
 - The steps, when it is concluded, how to correct mistakes, languages, where the contract can be found later.
 
-Law: `acts/eu-consumer/ECD/10(1)`, `acts/eu-consumer/CRD/8(7)`, `acts/eu-consumer/ECD/10(3)`
+Law: [ECD 10(1)](../acts/eu-consumer.md#ecd-10-1), [CRD 8(7)](../acts/eu-consumer.md#crd-8-7), [ECD 10(3)](../acts/eu-consumer.md#ecd-10-3)
 
 ## Price and payment (only with: sells)
 
@@ -47,7 +47,7 @@ Law: `acts/eu-consumer/ECD/10(1)`, `acts/eu-consumer/CRD/8(7)`, `acts/eu-consume
 
 - Total price with taxes, every cost, when it is charged, what happens when a payment fails, without penalties out of proportion.
 
-Law: `acts/eu-consumer/CRD/6(1)(e)`, `acts/eu-consumer/UTD/Annex-point-1(e)`
+Law: [CRD 6(1)(e)](../acts/eu-consumer.md#crd-6-1-e), [UTD Annex point 1(e)](../acts/eu-consumer.md#utd-annex-point-1-e)
 
 ## Length and renewal (only with: subscription)
 
@@ -55,7 +55,7 @@ Law: `acts/eu-consumer/CRD/6(1)(e)`, `acts/eu-consumer/UTD/Annex-point-1(e)`
 
 - First period, whether it renews, for how long, the notice that will be sent, the last day to stop it.
 
-Law: `acts/eu-consumer/CRD/6(1)(o)`, `acts/eu-consumer/CRD/6(1)(p)`, `acts/eu-consumer/UTD/Annex-point-1(h)`
+Law: [CRD 6(1)(o)](../acts/eu-consumer.md#crd-6-1-o), [CRD 6(1)(p)](../acts/eu-consumer.md#crd-6-1-p), [UTD Annex point 1(h)](../acts/eu-consumer.md#utd-annex-point-1-h)
 
 ## How to leave (only with: subscription)
 
@@ -64,7 +64,7 @@ Law: `acts/eu-consumer/CRD/6(1)(o)`, `acts/eu-consumer/CRD/6(1)(p)`, `acts/eu-co
 - Where the button is, what happens after, until when the service goes on, what is refunded.
 - National words and periods: read the country page.
 
-Law: `acts/eu-consumer/CRD/6(1)(o)`, `acts/eu-consumer/UCPD/9(d)`
+Law: [CRD 6(1)(o)](../acts/eu-consumer.md#crd-6-1-o), [UCPD 9(d)](../acts/eu-consumer.md#ucpd-9-d)
 
 ## Change your mind in 14 days (only with: sells)
 
@@ -78,7 +78,7 @@ Law: `acts/eu-consumer/CRD/6(1)(o)`, `acts/eu-consumer/UCPD/9(d)`
 
 The official form, in 24 languages: [official texts](../../documents/official/buttons.md). Whole and unchanged.
 
-Law: `acts/eu-consumer/CRD/9(1)`, `acts/eu-consumer/CRD/6(1)(h)`, `acts/eu-consumer/CRD/11a(1)`, `acts/eu-consumer/CRD/13(1)`, `acts/eu-consumer/CRD/14(3)`, `acts/eu-consumer/CRD/6(1)(k)`
+Law: [CRD 9(1)](../acts/eu-consumer.md#crd-9-1), [CRD 6(1)(h)](../acts/eu-consumer.md#crd-6-1-h), [CRD 11a(1)](../acts/eu-consumer.md#crd-11a-1), [CRD 13(1)](../acts/eu-consumer.md#crd-13-1), [CRD 14(3)](../acts/eu-consumer.md#crd-14-3), [CRD 6(1)(k)](../acts/eu-consumer.md#crd-6-1-k)
 
 ## If something changes
 
@@ -86,7 +86,7 @@ Law: `acts/eu-consumer/CRD/9(1)`, `acts/eu-consumer/CRD/6(1)(h)`, `acts/eu-consu
 
 - The reasons that allow a change of price, service or terms, the notice, the right to leave for free. A right to change anything at any time does not hold.
 
-Law: `acts/eu-consumer/UTD/Annex-point-1(j)`, `acts/eu-consumer/UTD/Annex-point-1(k)`, `acts/eu-consumer/UTD/Annex-point-1(l)`, `acts/eu-consumer/DCD/19(1)`, `acts/eu-consumer/DCD/19(2)`
+Law: [UTD Annex point 1(j)](../acts/eu-consumer.md#utd-annex-point-1-j), [UTD Annex point 1(k)](../acts/eu-consumer.md#utd-annex-point-1-k), [UTD Annex point 1(l)](../acts/eu-consumer.md#utd-annex-point-1-l), [DCD 19(1)](../acts/eu-consumer.md#dcd-19-1), [DCD 19(2)](../acts/eu-consumer.md#dcd-19-2)
 
 ## If something is wrong (only with: sells)
 
@@ -94,7 +94,7 @@ Law: `acts/eu-consumer/UTD/Annex-point-1(j)`, `acts/eu-consumer/UTD/Annex-point-
 
 - The legal guarantee for goods and digital products: repair or fix, price reduction, end of the contract. Never sold as a favour of yours.
 
-Law: `acts/eu-consumer/DCD/14(3)`, `acts/eu-consumer/DCD/14(4)`, `acts/eu-consumer/SGD/10(1)-(3)`, `acts/eu-consumer/UCPD/Annex-I-point-10`
+Law: [DCD 14(3)](../acts/eu-consumer.md#dcd-14-3), [DCD 14(4)](../acts/eu-consumer.md#dcd-14-4), [SGD 10(1), (3)](../acts/eu-consumer.md#sgd-10-1-3), [UCPD Annex I point 10](../acts/eu-consumer.md#ucpd-annex-i-point-10)
 
 ## Rules of use and what we do when they are broken
 
@@ -102,7 +102,7 @@ Law: `acts/eu-consumer/DCD/14(3)`, `acts/eu-consumer/DCD/14(4)`, `acts/eu-consum
 
 - What is not allowed, in short and concrete words. What can happen, in proportion, with reasons and a way to object.
 
-Law: `acts/eu-platforms-ai-health/DSA/14(1)`, `acts/eu-platforms-ai-health/DSA/17(1)`, `acts/eu-consumer/UTD/Annex-point-1(g)`
+Law: [DSA 14(1)](../acts/eu-platforms-ai-health.md#dsa-14-1), [DSA 17(1)](../acts/eu-platforms-ai-health.md#dsa-17-1), [UTD Annex point 1(g)](../acts/eu-consumer.md#utd-annex-point-1-g)
 
 ## Responsibility
 
@@ -110,7 +110,7 @@ Law: `acts/eu-platforms-ai-health/DSA/14(1)`, `acts/eu-platforms-ai-health/DSA/1
 
 - What you answer for. Never exclude injury, death, serious fault or the rights the law gives.
 
-Law: `acts/eu-consumer/UTD/Annex-point-1(a)`, `acts/eu-consumer/UTD/6(1)`, `acts/eu-consumer/CRD/25`
+Law: [UTD Annex point 1(a)](../acts/eu-consumer.md#utd-annex-point-1-a), [UTD 6(1)](../acts/eu-consumer.md#utd-6-1), [CRD 25](../acts/eu-consumer.md#crd-25)
 
 ## Complaints, law and courts
 
@@ -118,7 +118,7 @@ Law: `acts/eu-consumer/UTD/Annex-point-1(a)`, `acts/eu-consumer/UTD/6(1)`, `acts
 
 - How to complain and how soon you answer. The dispute body, when due. The consumer keeps the protection and the court of their own country. No link to the closed EU platform.
 
-Law: `acts/eu-consumer/RomeI/6(2)`, `acts/eu-consumer/BrusselsI/18(1)`, `acts/eu-consumer/BrusselsI/18(2)`, `acts/eu-consumer/directive-2013-11-eu-on-consumer/13(1)-(2)`, `acts/eu-consumer/regulation-eu-2024-3228/1`
+Law: [RomeI 6(2)](../acts/eu-consumer.md#romei-6-2), [BrusselsI 18(1)](../acts/eu-consumer.md#brusselsi-18-1), [BrusselsI 18(2)](../acts/eu-consumer.md#brusselsi-18-2), [ADR 13(1)-(2)](../acts/eu-consumer.md#adr-13-1-2), [regulation-eu-2024-3228 1](../acts/eu-consumer.md#regulation-eu-2024-3228-1)
 
 ## Version
 
@@ -126,4 +126,4 @@ Law: `acts/eu-consumer/RomeI/6(2)`, `acts/eu-consumer/BrusselsI/18(1)`, `acts/eu
 
 - Date, version, old versions.
 
-Law: `acts/eu-consumer/ECD/10(3)`
+Law: [ECD 10(3)](../acts/eu-consumer.md#ecd-10-3)

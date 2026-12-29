@@ -16,6 +16,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Alabama](../us/al.md) | Let consumers revoke consent as easily as they gave it, and stop processing within 45 days at the latest. **[adopted, applies 2027-05-01]** | Controllers | Sec. 7(a)(3) |
 | [Alaska](../us/ak.md) | no national rule found | | |
 | [Arizona](../us/az.md) | no national rule found | | |
+| [Arkansas](../us/ar.md) | no national rule found | | |
 | [California](../us/ca.md) | The CCPA covers a for-profit business that does business in California and either had over $26,625,000 revenue last year, or buys, sells or shares data of 100,000+ consumers or households a year, or earns 50%+ of revenue from selling or sharing data. Same-brand parent or subsidiary companies it shares data with are covered too. **[in force, changes 2027-01-01]** | For-profit businesses of any sector; not nonprofits or government bodies | Civ. Code 1798.140(d) |
 | [California](../us/ca.md) | From 1 January 2027 the revenue threshold is $28,488,750 (2026: $26,625,000). It is adjusted every odd year. **[adopted, applies 2027-01-01]** | For-profit businesses | Civ. Code 1798.199.95(d), 1798.140(d)(1)(A) |
 | [California](../us/ca.md) | At or before collection, tell consumers the categories of personal and sensitive data, the purposes, whether each is sold or shared, and how long each is kept (or, if a period cannot be set, how you decide it). | CCPA businesses | Civ. Code 1798.100(a) |
@@ -75,6 +76,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Florida](../us/fl.md) | Contract terms that waive or limit access, correction, deletion, opt-out or appeal rights are void. | Controllers | 501.708 |
 | [Florida](../us/fl.md) | Only the Department of Legal Affairs enforces; up to $50,000 per violation, tripled for known children, with a discretionary 45-day cure that does not apply to violations involving a known child. | Controllers | 501.72(1)-(2) |
 | [Georgia](../us/ga.md) | Georgia has no comprehensive consumer privacy law. SB 111, listed under the title Georgia Consumer Privacy Protection Act, was enacted in 2026 with that text replaced by a rural hospital tax credit; it creates no privacy rights or duties. | Everyone | SB 111, Section 1 |
+| [Hawaii](../us/hi.md) | no national rule found | | |
 | [Idaho](../us/id.md) | no national rule found | | |
 | [Illinois](../us/il.md) | **not read** | | |
 | [Indiana](../us/in.md) | Indiana's comprehensive privacy act applies and is enforced from 1 January 2026. | controllers over the thresholds | IC 24-15 |
@@ -120,6 +122,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Minnesota](../us/mn.md) | A consumer profiled for a significant-effect decision may question the result, be told the reason and, if feasible, what would have changed it, review the data, and have the decision re-evaluated if data was wrong. | Controllers using profiling | 325M.14 subd. 1(g) |
 | [Minnesota](../us/mn.md) | Answer requests within 45 days (one 45-day extension with reasons); free up to twice a year. Appeals are answered within 45 days, extendable by 60. | Controllers | 325M.14 subd. 4 |
 | [Minnesota](../us/mn.md) | The attorney general alone enforces, with civil penalties up to $7,500 per violation and no private action. The 30-day warning and cure period expired on 31 January 2026. | Controllers and processors | 325M.20 |
+| [Mississippi](../us/ms.md) | no national rule found | | |
 | [Missouri](../us/mo.md) | no national rule found | | |
 | [Montana](../us/mt.md) | Applies to anyone doing business in Montana or targeting residents that handles data of 25,000 or more consumers (payment-only data excluded), or 15,000 or more with over 25% of gross revenue from data sales. | Controllers and processors, including nonprofits | 30-14-2803(1) |
 | [Montana](../us/mt.md) | Exempt: government, higher education, banks and credit unions, GLBA data, HIPAA covered entities and business associates, insurers, securities associations and some nonprofits fighting insurance fraud. | Listed bodies and data | 30-14-2804(1) |
@@ -204,4 +207,5 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Virginia](../us/va.md) | 30 days' written notice and cure before an action; then up to $7,500 per violation and an injunction. | Controllers and processors | 59.1-584(B)-(C) |
 | [Washington](../us/wa.md) | no national rule found | | |
 | [West Virginia](../us/wv.md) | no national rule found | | |
+| [Wisconsin](../us/wi.md) | no national rule found | | |
 | [Wyoming](../us/wy.md) | no national rule found | | |

@@ -68,52 +68,52 @@ Authorities: [Illinois Attorney General](https://illinoisattorneygeneral.gov/) (
 
 ## biometrics
 
-- A biometric identifier is a retina or iris scan, fingerprint, voiceprint or hand or face geometry scan; photos and writing samples are excluded. Biometric information derived from them and used to identify is covered. `us/il/biometric-information-privacy/740-ILCS-14/10`
+- A biometric identifier is a retina or iris scan, fingerprint, voiceprint or hand or face geometry scan; photos and writing samples are excluded. Biometric information derived from them and used to identify is covered. `us/il/BIPA/740-ILCS-14/10`
   - Who: Any private entity, including employers and gyms
   - Law: Biometric Information Privacy Act, 740 ILCS 14, 740 ILCS 14/10 · [official text](https://web.archive.org/web/20250618004944id_/https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=3004&ChapterID=57), read 2026-12-29
   - «"Biometric identifier" means a retina or iris scan, fingerprint, voiceprint, or scan of hand or face geometry.»
   - Note: Official ILGA text read through an Internet Archive snapshot (date in the URL) because ilga.gov did not answer; later amendments may be missing.
-- A public written retention schedule is required; destroy data when the purpose ends or within 3 years of the last interaction, whichever is first. `us/il/biometric-information-privacy/740-ILCS-14/15(a)`
+- A public written retention schedule is required; destroy data when the purpose ends or within 3 years of the last interaction, whichever is first. `us/il/BIPA/740-ILCS-14/15(a)`
   - Who: Any private entity
   - Law: Biometric Information Privacy Act, 740 ILCS 14, 740 ILCS 14/15(a) · [official text](https://web.archive.org/web/20250618004944id_/https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=3004&ChapterID=57), read 2026-12-29
   - «when the initial purpose for collecting or obtaining such identifiers or information has been satisfied or within 3 years of the individual's last interaction with the private entity, whichever occurs first.»
   - Note: Official ILGA text read through an Internet Archive snapshot (date in the URL) because ilga.gov did not answer; later amendments may be missing.
-- Before collecting, tell the person in writing what, why and how long, and get a written release from the person or their authorized representative. `us/il/biometric-information-privacy/740-ILCS-14/15(b)`
+- Before collecting, tell the person in writing what, why and how long, and get a written release from the person or their authorized representative. `us/il/BIPA/740-ILCS-14/15(b)`
   - Who: Any private entity
   - Law: Biometric Information Privacy Act, 740 ILCS 14, 740 ILCS 14/15(b) · [official text](https://web.archive.org/web/20250618004944id_/https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=3004&ChapterID=57), read 2026-12-29
   - «informs the subject or the subject's legally authorized representative in writing that a biometric identifier or biometric information is being collected or stored;»
   - Note: Official ILGA text read through an Internet Archive snapshot (date in the URL) because ilga.gov did not answer; later amendments may be missing.
-- The written release may be an electronic signature (added August 2, 2024); in employment it may be a condition of employment. `us/il/biometric-information-privacy/740-ILCS-14/10-'Written-release'`
+- The written release may be an electronic signature (added August 2, 2024); in employment it may be a condition of employment. `us/il/BIPA/740-ILCS-14/10-'Written-release'`
   - Who: Any private entity
   - Law: Biometric Information Privacy Act, 740 ILCS 14, 740 ILCS 14/10 'Written release' · [official text](https://web.archive.org/web/20250618004944id_/https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=3004&ChapterID=57), read 2026-12-29
   - «"Written release" means informed written consent, electronic signature, or, in the context of employment, a release executed by an employee as a condition of employment.»
   - Note: Official ILGA text read through an Internet Archive snapshot (date in the URL) because ilga.gov did not answer; later amendments may be missing.
-- No selling, leasing, trading or otherwise profiting from biometric data. `us/il/biometric-information-privacy/740-ILCS-14/15(c)`
+- No selling, leasing, trading or otherwise profiting from biometric data. `us/il/BIPA/740-ILCS-14/15(c)`
   - Who: Any private entity
   - Law: Biometric Information Privacy Act, 740 ILCS 14, 740 ILCS 14/15(c) · [official text](https://web.archive.org/web/20250618004944id_/https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=3004&ChapterID=57), read 2026-12-29
   - «may sell, lease, trade, or otherwise profit from a person's or a customer's biometric identifier or biometric information.»
   - Note: Official ILGA text read through an Internet Archive snapshot (date in the URL) because ilga.gov did not answer; later amendments may be missing.
-- Disclosure needs consent, a requested financial transaction, a legal requirement, or a warrant or subpoena. `us/il/biometric-information-privacy/740-ILCS-14/15(d)`
+- Disclosure needs consent, a requested financial transaction, a legal requirement, or a warrant or subpoena. `us/il/BIPA/740-ILCS-14/15(d)`
   - Who: Any private entity
   - Law: Biometric Information Privacy Act, 740 ILCS 14, 740 ILCS 14/15(d) · [official text](https://web.archive.org/web/20250618004944id_/https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=3004&ChapterID=57), read 2026-12-29
   - «the disclosure or redisclosure is required by State or federal law or municipal ordinance; or»
   - Note: Official ILGA text read through an Internet Archive snapshot (date in the URL) because ilga.gov did not answer; later amendments may be missing.
-- Protect biometric data with at least reasonable industry care and as well as other confidential data. `us/il/biometric-information-privacy/740-ILCS-14/15(e)`
+- Protect biometric data with at least reasonable industry care and as well as other confidential data. `us/il/BIPA/740-ILCS-14/15(e)`
   - Who: Any private entity
   - Law: Biometric Information Privacy Act, 740 ILCS 14, 740 ILCS 14/15(e) · [official text](https://web.archive.org/web/20250618004944id_/https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=3004&ChapterID=57), read 2026-12-29
   - «in a manner that is the same as or more protective than the manner in which the private entity stores, transmits, and protects other confidential and sensitive information.»
   - Note: Official ILGA text read through an Internet Archive snapshot (date in the URL) because ilga.gov did not answer; later amendments may be missing.
-- Any person aggrieved may sue: $1,000 (negligent) or $5,000 (intentional or reckless) liquidated damages or actual damages if greater, plus attorney fees and injunctions. `us/il/biometric-information-privacy/740-ILCS-14/20(a)`
+- Any person aggrieved may sue: $1,000 (negligent) or $5,000 (intentional or reckless) liquidated damages or actual damages if greater, plus attorney fees and injunctions. `us/il/BIPA/740-ILCS-14/20(a)`
   - Who: Any private entity
   - Law: Biometric Information Privacy Act, 740 ILCS 14, 740 ILCS 14/20(a) · [official text](https://web.archive.org/web/20250618004944id_/https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=3004&ChapterID=57), read 2026-12-29
   - «against a private entity that intentionally or recklessly violates a provision of this Act, liquidated damages of $5,000 or actual damages, whichever is greater;»
   - Note: Official ILGA text read through an Internet Archive snapshot (date in the URL) because ilga.gov did not answer; later amendments may be missing.
-- 2024 amendment: repeated collection from the same person by the same method is one violation with at most one recovery; same for repeat disclosures to the same recipient. `us/il/biometric-information-privacy/740-ILCS-14/20(b)-(c)`
+- 2024 amendment: repeated collection from the same person by the same method is one violation with at most one recovery; same for repeat disclosures to the same recipient. `us/il/BIPA/740-ILCS-14/20(b)-(c)`
   - Who: Any private entity
   - Law: Biometric Information Privacy Act, 740 ILCS 14, 740 ILCS 14/20(b)-(c) · [official text](https://web.archive.org/web/20250618004944id_/https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=3004&ChapterID=57), read 2026-12-29
   - «has committed a single violation of subsection (b) of Section 15 for which the aggrieved person is entitled to, at most, one recovery under this Section.»
   - Note: Official ILGA text read through an Internet Archive snapshot (date in the URL) because ilga.gov did not answer; later amendments may be missing. Clay v. Union Pacific (7th Cir., 1 April 2026) held the amendment retroactive to pending cases; see opinions.
-- Financial institutions subject to GLBA Title V are outside BIPA; so are state and local agencies and their contractors. `us/il/biometric-information-privacy/740-ILCS-14/25(c)`
+- Financial institutions subject to GLBA Title V are outside BIPA; so are state and local agencies and their contractors. `us/il/BIPA/740-ILCS-14/25(c)`
   - Who: Financial institutions, government contractors
   - Law: Biometric Information Privacy Act, 740 ILCS 14, 740 ILCS 14/25(c) · [official text](https://web.archive.org/web/20250618004944id_/https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=3004&ChapterID=57), read 2026-12-29
   - «Nothing in this Act shall be deemed to apply in any manner to a financial institution or an affiliate of a financial institution that is subject to Title V»

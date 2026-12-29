@@ -12,6 +12,8 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Alaska](../us/ak.md) | A person also arrives at majority on lawful marriage. | Married minors | 25.20.020 |
 | [Arizona](../us/az.md) | An adult is a person who has attained 18; a minor is under 18. | All statutes unless context requires otherwise | 1-215(3) and (21) |
 | [Arizona](../us/az.md) | A minor married to an adult can contract and cannot void the contract for minority. | Married minors | 44-131(B) |
+| [Arkansas](../us/ar.md) | Eighteen is the age of majority for all purposes; alcohol, tobacco and vapor products stay at 21. | everyone | Ark. Code § 9-25-101 |
+| [Arkansas](../us/ar.md) | For this privacy act a child is 12 or under and a teen is 13 to 16; consent for teens may come from the teen. | operators | § 4-88-1502 |
 | [California](../us/ca.md) | From 2027 a contract term, terms of service included, that a child or parent accepted because of a design feature of a service likely used by children can be cancelled by the child. **[adopted, applies 2027-01-01]** | CCPA-size businesses with online services likely used by children | Civ. Code 1798.99.31 |
 | [California](../us/ca.md) | A minor is anyone under 18. | Anyone contracting | Fam. Code 6500 |
 | [California](../us/ca.md) | Minors can make contracts like adults but may cancel them (disaffirm). The contracts listed in section 6701 have no effect at all. | Anyone contracting with minors | Fam. Code 6700 |
@@ -27,6 +29,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Georgia](../us/ga.md) | Majority begins at 18. | Everyone | 39-1-1(a) |
 | [Georgia](../us/ga.md) | A minor's contract is generally voidable; keeping the property or benefit after turning 18 ratifies it; emancipated minors are bound. | Sellers to under-18s | 13-3-20(a) |
 | [Georgia](../us/ga.md) | A minor is bound by contracts for necessaries only if the seller proves the parent or guardian failed to supply them or the minor was emancipated. | Sellers of necessaries to under-18s | 13-3-20(b) |
+| [Hawaii](../us/hi.md) | Majority is 18. | everyone | § 577-1 |
 | [Idaho](../us/id.md) | Minors are persons under 18; a married person under 18 can contract. | All persons | 32-101 |
 | [Idaho](../us/id.md) | An unmarried minor may disaffirm a contract before majority or within a reasonable time after; not for necessaries without a parent's care or statutory obligations. | Anyone contracting with a minor | 32-103 |
 | [Idaho](../us/id.md) | A minor may disaffirm a telephone solicitation purchase; parents are not liable. | Telephone solicitors | 48-1008 |
@@ -45,6 +48,9 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Maryland](../us/md.md) | Majority is 18; a person 18 or older has full legal capacity unless a statute says otherwise. A statutory rule on a minor's right to cancel was not found. | Everyone | 1-401(a) |
 | [Michigan](../us/mi.md) | A person is an adult for all purposes, including contracts, at 18. | everyone contracting with young people | MCL 722.52(1) |
 | [Minnesota](../us/mn.md) | A minor is under 18; adulthood begins at 18. | All | 645.451 subd. 2-3 |
+| [Mississippi](../us/ms.md) | From 1 July 2023 anyone 18 or older can make binding contracts affecting personal property, mortgages and real property, although the general age of majority in statutes remains 21. | all businesses contracting with 18-20 year olds | § 1; Miss. Code § 93-19-13 |
+| [Mississippi](../us/ms.md) | Where a statute says 'minor' it means anyone under 21, except that for contracts affecting personal or real property it means under 18. | statutes using the word minor | § 2; Miss. Code § 1-3-27 |
+| [Mississippi](../us/ms.md) | A debt or contract made under 18 binds afterwards only if the person ratifies it, after turning 18, in a signed writing. | all businesses contracting with minors | § 3; Miss. Code § 15-3-11 |
 | [Missouri](../us/mo.md) | The legal age to contract is 18. | All | 431.055 |
 | [Missouri](../us/mo.md) | A homeless or abused, self-supporting 16- or 17-year-old living apart with parental consent may contract for housing, employment, education, health care, banking and similar, without later disaffirmance for age. | Providers contracting with such minors | 431.056 |
 | [Montana](../us/mt.md) | Minors are persons under 18. | All persons | 41-1-101 |
@@ -85,5 +91,6 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Washington](../us/wa.md) | A minor is bound by contracts unless they disaffirm within a reasonable time after turning 18 and restore money and property still in their control. | Minors under 18 | 26.28.030 |
 | [Washington](../us/wa.md) | No disaffirmance where the minor misrepresented their age, or ran a business as an adult, giving the other party good reason to believe they could contract. | Minors | 26.28.040 |
 | [West Virginia](../us/wv.md) | From 18 no one lacks capacity by age to contract. | Everyone | 2-3-1 |
+| [Wisconsin](../us/wi.md) | Adult means 18 or older and minor under 18 (17 counts as adult for criminal and civil law violations). No statute on a minor's right to cancel contracts was opened; common law applies and was not researched. | all ages | Wis. Stat. 990.01(3), (20) |
 | [Wyoming](../us/wy.md) | The age of majority is 18. | All persons | 14-1-101(a) and (d) |
 | [Wyoming](../us/wy.md) | Only homeless unemancipated minors of 16 or more, with an affidavit, can bind themselves for listed contracts such as housing, work, a car or a bank account. | Those contracting with such minors | 14-1-102(a) |

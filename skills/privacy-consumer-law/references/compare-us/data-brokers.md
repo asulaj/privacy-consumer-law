@@ -9,6 +9,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Alabama](../us/al.md) | no national rule found | | |
 | [Alaska](../us/ak.md) | no national rule found | | |
 | [Arizona](../us/az.md) | no national rule found | | |
+| [Arkansas](../us/ar.md) | no national rule found | | |
 | [California](../us/ca.md) | A data broker is a business that knowingly collects and sells data about people it has no direct relationship with. Activity covered by the federal credit reporting or bank privacy laws, the insurance privacy law or health privacy laws is left out. | Data brokers | Civ. Code 1798.99.80 |
 | [California](../us/ca.md) | Register with the privacy agency by 31 January after each year in which you were a broker, pay the fee and declare what you collect, including minors' data, location and reproductive health data. Not registering costs $200 a day. | Data brokers | Civ. Code 1798.99.82 |
 | [California](../us/ca.md) | Since 1 August 2026, check the state deletion platform (DROP) at least every 45 days, delete matching data, tell your vendors, and never sell new data on those people. A request you cannot match is an opt-out of sale. Not deleting costs $200 per request per day. **[in force, changes 2027-01-01]** | Data brokers | Civ. Code 1798.99.86(c)-(d), 1798.99.82 |
@@ -22,6 +23,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [District of Columbia](../us/dc.md) | no national rule found | | |
 | [Florida](../us/fl.md) | no national rule found | | |
 | [Georgia](../us/ga.md) | no national rule found | | |
+| [Hawaii](../us/hi.md) | no national rule found | | |
 | [Idaho](../us/id.md) | no national rule found | | |
 | [Illinois](../us/il.md) | **not read** | | |
 | [Indiana](../us/in.md) | **not read** | | |
@@ -33,6 +35,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Maryland](../us/md.md) | no national rule found | | |
 | [Michigan](../us/mi.md) | **not read** | | |
 | [Minnesota](../us/mn.md) | no national rule found | | |
+| [Mississippi](../us/ms.md) | no national rule found | | |
 | [Missouri](../us/mo.md) | no national rule found | | |
 | [Montana](../us/mt.md) | no national rule found | | |
 | [Nevada](../us/nv.md) | **not read** | | |
@@ -62,4 +65,5 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Virginia](../us/va.md) | no national rule found | | |
 | [Washington](../us/wa.md) | no national rule found | | |
 | [West Virginia](../us/wv.md) | no national rule found | | |
+| [Wisconsin](../us/wi.md) | no national rule found | | |
 | [Wyoming](../us/wy.md) | no national rule found | | |

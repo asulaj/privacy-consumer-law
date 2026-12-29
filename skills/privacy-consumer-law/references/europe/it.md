@@ -19,7 +19,7 @@ Authorities: [Garante per la protezione dei dati personali](https://www.garantep
   - Who: All controllers
   - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 166(3) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art166!vig=2026-12-29), read 2026-12-29
   - «Il Garante è l'organo competente ad adottare i provvedimenti correttivi di cui all'articolo 58, paragrafo 2, del Regolamento, nonché ad irrogare le sanzioni di cui all'articolo 83 del medesimo Regolamento e di cui ai commi 1 e 2.»
-- The competition and market authority (AGCM) enforces the unfair commercial practice rules, acting on its own motion or on complaint, including for regulated sectors. `europe/it/codice-del-consumo-d-lgs-206-2005/27(1)-(2)`
+- The competition and market authority (AGCM) enforces the unfair commercial practice rules, acting on its own motion or on complaint, including for regulated sectors. `europe/it/codice-del-consumo/27(1)-(2)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 27(1)-(2) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art27!vig=2026-12-29), read 2026-12-29
   - «L'Autorità garante della concorrenza e del mercato, di seguito denominata "Autorità", esercita le attribuzioni disciplinate dal presente articolo»
@@ -104,11 +104,11 @@ Authorities: [Garante per la protezione dei dati personali](https://www.garantep
   - Law: Legge 71/2017, 2(1)-(2) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2017-05-29;71~art2!vig=2026-12-29), read 2026-12-29
   - «Qualora, entro le ventiquattro ore successive al ricevimento dell'istanza di cui al comma 1, il soggetto responsabile non abbia comunicato di avere assunto l'incarico di provvedere all'oscuramento, alla rimozione o al blocco richiesto, ed entro quarantotto ore non vi abbia provveduto»
   - Note: Art. 1(3): pure mere-conduit, caching and hosting providers under D.Lgs. 70/2003 arts. 14-16 are not «site operators» here.
-- Adverts that directly urge children to buy, or to persuade parents to buy, are always an aggressive commercial practice. `europe/it/codice-del-consumo-d-lgs-206-2005/26(1)(e)`
+- Adverts that directly urge children to buy, or to persuade parents to buy, are always an aggressive commercial practice. `europe/it/codice-del-consumo/26(1)(e)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 26(1)(e) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art26!vig=2026-12-29), read 2026-12-29
   - «includere in un messaggio pubblicitario un'esortazione diretta ai bambini affinchè acquistino o convincano i genitori o altri adulti»
-- A practice able to reach children and teenagers that may, even indirectly, threaten their safety is unfair. `europe/it/codice-del-consumo-d-lgs-206-2005/21(4)`
+- A practice able to reach children and teenagers that may, even indirectly, threaten their safety is unfair. `europe/it/codice-del-consumo/21(4)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 21(4) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art21!vig=2026-12-29), read 2026-12-29
   - «È considerata, altresì, scorretta la pratica commerciale che, in quanto suscettibile di raggiungere bambini ed adolescenti, può, anche indirettamente, minacciare la loro sicurezza.»
@@ -263,7 +263,7 @@ Authorities: [Garante per la protezione dei dati personali](https://www.garantep
 
 ## employees
 
-- Cameras and other tools that make remote monitoring of staff possible can be installed only for organisation, production, work safety or protection of company assets, and only after an agreement with the company union representatives (or national unions, for firms in several provinces). `europe/it/legge-300-1970-statuto-dei/4(1)`
+- Cameras and other tools that make remote monitoring of staff possible can be installed only for organisation, production, work safety or protection of company assets, and only after an agreement with the company union representatives (or national unions, for firms in several provinces). `europe/it/Statuto-lavoratori/4(1)`
   - Who: Employers
   - Law: Legge 300/1970 (Statuto dei lavoratori), 4(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1970-05-20;300~art4!vig=2026-12-29), read 2026-12-29
   - «possono essere impiegati esclusivamente per esigenze organizzative e produttive, per la sicurezza del lavoro e per la tutela del patrimonio aziendale e possono essere installati previo accordo collettivo stipulato dalla rappresentanza sindacale unitaria o dalle rappresentanze sindacali aziendali.»
@@ -515,11 +515,11 @@ Authorities: [Garante per la protezione dei dati personali](https://www.garantep
 
 ## consumer-definition
 
-- A consumer is only a natural person acting for purposes outside their trade, business, craft or profession. `europe/it/codice-del-consumo-d-lgs-206-2005/3(1)(a)`
+- A consumer is only a natural person acting for purposes outside their trade, business, craft or profession. `europe/it/codice-del-consumo/3(1)(a)`
   - Who: All consumer rules
   - Law: Codice del consumo, D.Lgs. 206/2005, 3(1)(a) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art3!vig=2026-12-29), read 2026-12-29
   - «la persona fisica che agisce per scopi estranei all'attività imprenditoriale, commerciale, artigianale o professionale eventualmente svolta;»
-- The unfair commercial practice rules also protect micro-enterprises: fewer than 10 persons and a yearly turnover or balance sheet up to 2 million euro. Misleading or unlawful comparative advertising to them follows D.Lgs. 145/2007 instead. The other consumer rights (withdrawal, guarantee) do not apply to them. `europe/it/codice-del-consumo-d-lgs-206-2005/19(1);-18(1)(d-bis)`
+- The unfair commercial practice rules also protect micro-enterprises: fewer than 10 persons and a yearly turnover or balance sheet up to 2 million euro. Misleading or unlawful comparative advertising to them follows D.Lgs. 145/2007 instead. The other consumer rights (withdrawal, guarantee) do not apply to them. `europe/it/codice-del-consumo/19(1);-18(1)(d-bis)`
   - Who: B2B with micro-enterprises
   - Law: Codice del consumo, D.Lgs. 206/2005, 19(1); 18(1)(d-bis) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art19!vig=2026-12-29), read 2026-12-29
   - «nonché alle pratiche commerciali scorrette tra professionisti e microimprese.»
@@ -530,19 +530,19 @@ Authorities: [Garante per la protezione dei dati personali](https://www.garantep
 
 ## precontract
 
-- Just before an online order with payment, show clearly the main features, total price, duration, conditions to end and any minimum period. The button must say only «ordine con obbligo di pagare» or an equally clear formula; otherwise the consumer is not bound. `europe/it/codice-del-consumo-d-lgs-206-2005/51(2)`
+- Just before an online order with payment, show clearly the main features, total price, duration, conditions to end and any minimum period. The button must say only «ordine con obbligo di pagare» or an equally clear formula; otherwise the consumer is not bound. `europe/it/codice-del-consumo/51(2)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 51(2) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art51!vig=2026-12-29), read 2026-12-29
   - «soltanto le parole "ordine con obbligo di pagare" o una formulazione corrispondente inequivocabile … Se il professionista non osserva il presente comma, il consumatore non è vincolato dal contratto o dall'ordine.»
-- For contracts proposed by phone the trader must confirm the offer in writing. The consumer is bound only after signing it or accepting it in writing, also with an electronic signature or on a durable medium. The call alone is not enough. `europe/it/codice-del-consumo-d-lgs-206-2005/51(6)`
+- For contracts proposed by phone the trader must confirm the offer in writing. The consumer is bound only after signing it or accepting it in writing, also with an electronic signature or on a durable medium. The call alone is not enough. `europe/it/codice-del-consumo/51(6)`
   - Who: Traders selling to consumers by phone
   - Law: Codice del consumo, D.Lgs. 206/2005, 51(6) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art51!vig=2026-12-29), read 2026-12-29
   - «il quale è vincolato solo dopo aver firmato l'offerta o dopo averla accettata per iscritto;»
-- Before a distance contract the trader must state the duration or, for open-ended or auto-renewing contracts, the conditions for ending it. `europe/it/codice-del-consumo-d-lgs-206-2005/49(1)(q)`
+- Before a distance contract the trader must state the duration or, for open-ended or auto-renewing contracts, the conditions for ending it. `europe/it/codice-del-consumo/49(1)(q)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 49(1)(q) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art49!vig=2026-12-29), read 2026-12-29
   - «q) la durata del contratto, se applicabile, o, se il contratto è a tempo indeterminato o è un contratto a rinnovo automatico, le condizioni per recedere dal contratto;»
-- Extra payments assumed by pre-ticked or default options give no consent; the consumer is entitled to repayment. `europe/it/codice-del-consumo-d-lgs-206-2005/65`
+- Extra payments assumed by pre-ticked or default options give no consent; the consumer is entitled to repayment. `europe/it/codice-del-consumo/65`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 65 · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art65!vig=2026-12-29), read 2026-12-29
   - «utilizzando opzioni prestabilite che il consumatore deve rifiutare per evitare il pagamento supplementare, il consumatore ha diritto al rimborso di tale pagamento.»
@@ -554,85 +554,85 @@ Authorities: [Garante per la protezione dei dati personali](https://www.garantep
   - Who: Online sellers
   - Law: D.Lgs. 70/2003, 13(2), (4) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-09;70~art13!vig=2026-12-29), read 2026-12-29
   - «accusare ricevuta dell'ordine del destinatario contenente un riepilogo delle condizioni generali e particolari applicabili al contratto»
-- The consumer must get a confirmation of a distance contract on a durable medium (email or PDF, not just a web page) within a reasonable time, at the latest at delivery or before the service starts, with all the pre-contract information. `europe/it/codice-del-consumo-d-lgs-206-2005/51(7)`
+- The consumer must get a confirmation of a distance contract on a durable medium (email or PDF, not just a web page) within a reasonable time, at the latest at delivery or before the service starts, with all the pre-contract information. `europe/it/codice-del-consumo/51(7)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 51(7) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art51!vig=2026-12-29), read 2026-12-29
   - «Il professionista fornisce al consumatore la conferma del contratto concluso su un mezzo durevole, entro un termine ragionevole dopo la conclusione del contratto a distanza»
-- Before a distance contract give the total price with taxes and all extra costs; for open-ended contracts and subscriptions, the total cost per billing period and per month. Costs not announced are not owed by the consumer. `europe/it/codice-del-consumo-d-lgs-206-2005/49(1)(e)-(6)`
+- Before a distance contract give the total price with taxes and all extra costs; for open-ended contracts and subscriptions, the total cost per billing period and per month. Costs not announced are not owed by the consumer. `europe/it/codice-del-consumo/49(1)(e)-(6)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 49(1)(e), (6) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art49!vig=2026-12-29), read 2026-12-29
   - «il prezzo totale dei beni o dei servizi comprensivo delle imposte»
-- If the price was personalised by an automated decision, tell the consumer before the contract. `europe/it/codice-del-consumo-d-lgs-206-2005/49(1)(e-bis)`
+- If the price was personalised by an automated decision, tell the consumer before the contract. `europe/it/codice-del-consumo/49(1)(e-bis)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 49(1)(e-bis) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art49!vig=2026-12-29), read 2026-12-29
   - «l'informazione che il prezzo è stato personalizzato sulla base di un processo decisionale automatizzato»
-- E-commerce sites must show, at the latest at the start of the order, delivery restrictions and accepted means of payment. `europe/it/codice-del-consumo-d-lgs-206-2005/51(3)`
+- E-commerce sites must show, at the latest at the start of the order, delivery restrictions and accepted means of payment. `europe/it/codice-del-consumo/51(3)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 51(3) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art51!vig=2026-12-29), read 2026-12-29
   - «I siti di commercio elettronico indicano in modo chiaro e leggibile, al più tardi all'inizio del processo di ordinazione»
-- The rules on information, withdrawal and distance contracts do not apply, among others, to health care by health professionals, social services, gambling, package travel, housing rental and most passenger transport. `europe/it/codice-del-consumo-d-lgs-206-2005/47(1)`
+- The rules on information, withdrawal and distance contracts do not apply, among others, to health care by health professionals, social services, gambling, package travel, housing rental and most passenger transport. `europe/it/codice-del-consumo/47(1)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 47(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art47!vig=2026-12-29), read 2026-12-29
   - «di assistenza sanitaria, per i servizi prestati da professionisti sanitari a pazienti»
   - Note: A gym, a personal trainer or a wellness course is not «health care by health professionals» unless a health professional treats patients. For small off-premises contracts up to 50 euro see art. 47(2).
-- Unrequested goods, digital content or services never have to be paid; silence is not consent. `europe/it/codice-del-consumo-d-lgs-206-2005/66-quinquies(1)`
+- Unrequested goods, digital content or services never have to be paid; silence is not consent. `europe/it/codice-del-consumo/66-quinquies(1)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 66-quinquies(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art66quinquies!vig=2026-12-29), read 2026-12-29
   - «l'assenza di una risposta da parte del consumatore in seguito a tale fornitura non richiesta non costituisce consenso.»
-- Terms, order forms and online communications for distance contracts must mention that these consumer code rules (Parte III, Titolo III, Capo I) apply. `europe/it/codice-del-consumo-d-lgs-206-2005/66-quater(1)`
+- Terms, order forms and online communications for distance contracts must mention that these consumer code rules (Parte III, Titolo III, Capo I) apply. `europe/it/codice-del-consumo/66-quater(1)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 66-quater(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art66quater!vig=2026-12-29), read 2026-12-29
   - «devono contenere un riferimento al presente Capo.»
-- Goods must be delivered without delay and within 30 days of the contract, unless the parties agree otherwise. `europe/it/codice-del-consumo-d-lgs-206-2005/61(1)`
+- Goods must be delivered without delay and within 30 days of the contract, unless the parties agree otherwise. `europe/it/codice-del-consumo/61(1)`
   - Who: Sellers of goods
   - Law: Codice del consumo, D.Lgs. 206/2005, 61(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art61!vig=2026-12-29), read 2026-12-29
   - «il professionista è obbligato a consegnare i beni al consumatore senza ritardo ingiustificato e al più tardi entro trenta giorni dalla data di conclusione del contratto.»
 
 ## withdrawal
 
-- Consumers can withdraw from distance and off-premises contracts within 14 days without reasons: from the contract for services and digital content, from delivery for goods. Exceptions are listed in art. 59. `europe/it/codice-del-consumo-d-lgs-206-2005/52(1)-(2)`
+- Consumers can withdraw from distance and off-premises contracts within 14 days without reasons: from the contract for services and digital content, from delivery for goods. Exceptions are listed in art. 59. `europe/it/codice-del-consumo/52(1)-(2)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 52(1)-(2) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art52!vig=2026-12-29), read 2026-12-29
   - «il consumatore dispone di un periodo di quattordici giorni per recedere»
-- The period is 30 days for contracts made during home visits the consumer did not ask for, or sales trips organised by the trader. `europe/it/codice-del-consumo-d-lgs-206-2005/52(1-bis)`
+- The period is 30 days for contracts made during home visits the consumer did not ask for, or sales trips organised by the trader. `europe/it/codice-del-consumo/52(1-bis)`
   - Who: Doorstep sellers
   - Law: Codice del consumo, D.Lgs. 206/2005, 52(1-bis) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art52!vig=2026-12-29), read 2026-12-29
   - «Il periodo di recesso di quattordici giorni di cui al comma 1 è prolungato a trenta giorni»
-- On sites and apps give a withdrawal function labelled «recedere dal contratto qui» or equally clear, prominent and available for the whole withdrawal period. It asks only name, contract and electronic contact, then a second step «conferma recesso». Other ways to withdraw stay valid. `europe/it/codice-del-consumo-d-lgs-206/54-bis(1)-(5)`
+- On sites and apps give a withdrawal function labelled «recedere dal contratto qui» or equally clear, prominent and available for the whole withdrawal period. It asks only name, contract and electronic contact, then a second step «conferma recesso». Other ways to withdraw stay valid. `europe/it/codice-del-consumo/54-bis(1)-(5)`
   - Who: Consumer contracts concluded on a website or app from 19 June 2026, when the consumer has a right of withdrawal
   - Law: Codice del consumo, D.Lgs. 206/2005 (added by D.Lgs. 209/2025), 54-bis(1)-(5) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art54bis!vig=2026-12-29), read 2026-12-29
   - «La funzione di recesso è indicata in modo facilmente leggibile con le parole: "recedere dal contratto qui"»
-- The trader must acknowledge an online withdrawal on a durable medium, including its content and the date and time it was sent. `europe/it/codice-del-consumo-d-lgs-206-2005/54-bis(6)`
+- The trader must acknowledge an online withdrawal on a durable medium, including its content and the date and time it was sent. `europe/it/codice-del-consumo/54-bis(6)`
   - Who: Consumer contracts concluded on a website or app from 19 June 2026
   - Law: Codice del consumo, D.Lgs. 206/2005, 54-bis(6) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art54bis!vig=2026-12-29), read 2026-12-29
   - «il professionista invia al consumatore, senza indebito ritardo, un avviso di ricevimento del recesso su un supporto durevole, comprensivo del suo contenuto e della data e dell'ora della sua trasmissione.»
-- No right of withdrawal for leisure services where the contract sets a specific date or period of performance, such as a ticket or a class booked for a day. An ordinary gym membership or app subscription with free access is not clearly covered: give the 14 days. `europe/it/codice-del-consumo-d-lgs-206-2005/59(1)(n)`
+- No right of withdrawal for leisure services where the contract sets a specific date or period of performance, such as a ticket or a class booked for a day. An ordinary gym membership or app subscription with free access is not clearly covered: give the 14 days. `europe/it/codice-del-consumo/59(1)(n)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 59(1)(n) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art59!vig=2026-12-29), read 2026-12-29
   - «i servizi riguardanti le attività del tempo libero qualora il contratto preveda una data o un periodo di esecuzione specifici;»
   - Note: Whether a fixed-period membership is a «specific period» is disputed; the safe reading is that the right exists.
-- If a service started during the withdrawal period, the consumer who withdraws pays only the part already supplied, and only if they had expressly asked for the early start and had been told about the right and this cost. Otherwise they pay nothing. `europe/it/codice-del-consumo-d-lgs-206-2005/57(3)-(4)`
+- If a service started during the withdrawal period, the consumer who withdraws pays only the part already supplied, and only if they had expressly asked for the early start and had been told about the right and this cost. Otherwise they pay nothing. `europe/it/codice-del-consumo/57(3)-(4)`
   - Who: Traders selling to consumers of services
   - Law: Codice del consumo, D.Lgs. 206/2005, 57(3)-(4) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art57!vig=2026-12-29), read 2026-12-29
   - «un importo proporzionale a quanto è stato fornito fino al momento in cui il consumatore ha informato il professionista»
-- Refund all payments, standard delivery included, within 14 days of the withdrawal notice, with the same means of payment and no charge. For goods you may wait until they are back or proof of sending arrives. Extra cost of express delivery is not refunded. `europe/it/codice-del-consumo-d-lgs-206-2005/56(1)-(3)`
+- Refund all payments, standard delivery included, within 14 days of the withdrawal notice, with the same means of payment and no charge. For goods you may wait until they are back or proof of sending arrives. Extra cost of express delivery is not refunded. `europe/it/codice-del-consumo/56(1)-(3)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 56(1)-(3) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art56!vig=2026-12-29), read 2026-12-29
   - «Il professionista rimborsa tutti i pagamenti ricevuti dal consumatore, eventualmente comprensivi delle spese di consegna, senza indebito ritardo e comunque entro quattordici giorni dal giorno in cui è informato della decisione del consumatore»
-- If the consumer was not told about the right of withdrawal, the period is 12 months longer. If the trader gives the information during those 12 months, 14 days run from that day. `europe/it/codice-del-consumo-d-lgs-206-2005/53(1)-(2)`
+- If the consumer was not told about the right of withdrawal, the period is 12 months longer. If the trader gives the information during those 12 months, 14 days run from that day. `europe/it/codice-del-consumo/53(1)-(2)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 53(1)-(2) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art53!vig=2026-12-29), read 2026-12-29
   - «Se in violazione dell'articolo 49, comma 1, lettera h), il professionista non fornisce al consumatore le informazioni sul diritto di recesso, il periodo di recesso termina dodici mesi dopo la fine del periodo di recesso iniziale»
-- A service fully performed loses the right of withdrawal only if it started with the consumer's express prior consent and their acceptance that the right is lost once it is completed. `europe/it/codice-del-consumo-d-lgs-206-2005/59(1)(a)`
+- A service fully performed loses the right of withdrawal only if it started with the consumer's express prior consent and their acceptance that the right is lost once it is completed. `europe/it/codice-del-consumo/59(1)(a)`
   - Who: Services sold at a distance
   - Law: Codice del consumo, D.Lgs. 206/2005, 59(1)(a) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art59!vig=2026-12-29), read 2026-12-29
   - «solo se l'esecuzione è iniziata con il previo consenso espresso del consumatore e l'accettazione del fatto che perderà il proprio diritto di recesso a seguito della completa esecuzione del contratto»
-- Digital content (downloads, streaming, videos) loses the right of withdrawal at the start only if the consumer expressly agreed to start at once, acknowledged losing the right, and the trader sent the confirmation on a durable medium. All three are needed. `europe/it/codice-del-consumo-d-lgs-206-2005/59(1)(o)`
+- Digital content (downloads, streaming, videos) loses the right of withdrawal at the start only if the consumer expressly agreed to start at once, acknowledged losing the right, and the trader sent the confirmation on a durable medium. All three are needed. `europe/it/codice-del-consumo/59(1)(o)`
   - Who: Paid digital content without physical medium
   - Law: Codice del consumo, D.Lgs. 206/2005, 59(1)(o) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art59!vig=2026-12-29), read 2026-12-29
   - «il consumatore abbia riconosciuto di perdere così il proprio diritto di recesso;»
   - Note: A digital service (such as an app subscription or cloud) follows point (a) for services, not this one.
-- No right of withdrawal for made-to-measure or clearly personalised goods, goods that spoil quickly, and sealed goods not returnable for hygiene or health once opened. `europe/it/codice-del-consumo-d-lgs-206-2005/59(1)(c)-(e)`
+- No right of withdrawal for made-to-measure or clearly personalised goods, goods that spoil quickly, and sealed goods not returnable for hygiene or health once opened. `europe/it/codice-del-consumo/59(1)(c)-(e)`
   - Who: Online shops
   - Law: Codice del consumo, D.Lgs. 206/2005, 59(1)(c)-(e) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art59!vig=2026-12-29), read 2026-12-29
   - «la fornitura di beni confezionati su misura o chiaramente personalizzati;»
@@ -641,11 +641,11 @@ Authorities: [Garante per la protezione dei dati personali](https://www.garantep
 
 ## renewal
 
-- For fixed-term service contracts with automatic renewal, 30 days before expiry the trader must tell the consumer the date by which they can cancel. `europe/it/codice-del-consumo-d-lgs-206-2005/65-bis`
+- For fixed-term service contracts with automatic renewal, 30 days before expiry the trader must tell the consumer the date by which they can cancel. `europe/it/codice-del-consumo/65-bis`
   - Who: Fixed-term services with auto-renewal
   - Law: Codice del consumo, D.Lgs. 206/2005, 65-bis · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art65bis!vig=2026-12-29), read 2026-12-29
   - «il professionista, trenta giorni prima della scadenza del contratto, è tenuto ad avvisare il consumatore della data entro cui può inviare formale disdetta.»
-- The renewal notice goes in writing, by SMS or another electronic channel chosen by the consumer; without it the consumer may leave at any time, free, until the next expiry. `europe/it/codice-del-consumo-d-lgs-206-2005/65-bis#2`
+- The renewal notice goes in writing, by SMS or another electronic channel chosen by the consumer; without it the consumer may leave at any time, free, until the next expiry. `europe/it/codice-del-consumo/65-bis#2`
   - Who: Fixed-term services with auto-renewal
   - Law: Codice del consumo, D.Lgs. 206/2005, 65-bis · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art65bis!vig=2026-12-29), read 2026-12-29
   - «la sua mancanza consente al consumatore, sino alla successiva scadenza del contratto, di recedere in qualsiasi momento senza spese»
@@ -657,11 +657,11 @@ Authorities: [Garante per la protezione dei dati personali](https://www.garantep
 
 ## cancellation
 
-- Costly or disproportionate obstacles, not in the contract, when a consumer wants to cancel or switch are one of the signs used to decide that a practice is aggressive and banned. Making leaving as easy as joining is the safe choice. `europe/it/codice-del-consumo-d-lgs-206-2005/25(1)(d)`
+- Costly or disproportionate obstacles, not in the contract, when a consumer wants to cancel or switch are one of the signs used to decide that a practice is aggressive and banned. Making leaving as easy as joining is the safe choice. `europe/it/codice-del-consumo/25(1)(d)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 25(1)(d) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art25!vig=2026-12-29), read 2026-12-29
   - «qualsiasi ostacolo non contrattuale, oneroso o sproporzionato, imposto dal professionista qualora un consumatore intenda esercitare diritti contrattuali, compresi il diritto di risolvere un contratto»
-- A clause requiring cancellation notice excessively early to avoid tacit renewal is presumed unfair. `europe/it/codice-del-consumo-d-lgs-206-2005/33(2)(i)`
+- A clause requiring cancellation notice excessively early to avoid tacit renewal is presumed unfair. `europe/it/codice-del-consumo/33(2)(i)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 33(2)(i) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33!vig=2026-12-29), read 2026-12-29
   - «stabilire un termine eccessivamente anticipato rispetto alla scadenza del contratto per comunicare la disdetta»
@@ -670,34 +670,34 @@ Authorities: [Garante per la protezione dei dati personali](https://www.garantep
   - Law: AGCM decision PS12879 (press release, June 2025), PS12879 · [authority](https://www.agcm.it/media/comunicati-stampa/2025/6/PS12879), read 2026-12-29
   - «ometteva la comunicazione preventiva sul rinnovo automatico dell’abbonamento, sulla data entro cui il consumatore può inviare formale disdetta»
   - Note: Decision no. 31581 of 10 June 2025. No ruling on an appeal was found.
-- Presumed unfair: the trader keeps the money paid if the consumer does not go on, without paying double if the trader does not; a manifestly excessive penalty; a right to end only for the trader; ending an open-ended contract without reasonable notice. `europe/it/codice-del-consumo-d-lgs-206-2005/33(2)(e)-(h)`
+- Presumed unfair: the trader keeps the money paid if the consumer does not go on, without paying double if the trader does not; a manifestly excessive penalty; a right to end only for the trader; ending an open-ended contract without reasonable notice. `europe/it/codice-del-consumo/33(2)(e)-(h)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 33(2)(e)-(h) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33!vig=2026-12-29), read 2026-12-29
   - «riconoscere al solo professionista e non anche al consumatore la facoltà di recedere dal contratto»
 
 ## price-change
 
-- A clause letting the trader change terms or service features alone without a valid reason stated in the contract is presumed unfair. `europe/it/codice-del-consumo-d-lgs-206-2005/33(2)(m)`
+- A clause letting the trader change terms or service features alone without a valid reason stated in the contract is presumed unfair. `europe/it/codice-del-consumo/33(2)(m)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 33(2)(m) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33!vig=2026-12-29), read 2026-12-29
   - «consentire al professionista di modificare unilateralmente le clausole del contratto, ovvero le caratteristiche del prodotto o del servizio da fornire, senza un giustificato motivo indicato nel contratto stesso;»
   - Note: Exceptions only for financial services (art. 33(3)-(4)) and prices tied to indexes (art. 33(5)-(6)).
-- A clause letting the trader raise the price, without letting the consumer leave when the final price is too high compared with the one agreed, is presumed unfair. A lawful indexation clause is fine if it explains clearly how the price changes. `europe/it/codice-del-consumo-d-lgs-206-2005/33(2)(o)`
+- A clause letting the trader raise the price, without letting the consumer leave when the final price is too high compared with the one agreed, is presumed unfair. A lawful indexation clause is fine if it explains clearly how the price changes. `europe/it/codice-del-consumo/33(2)(o)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 33(2)(o) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33!vig=2026-12-29), read 2026-12-29
   - «o) consentire al professionista di aumentare il prezzo del bene o del servizio senza che il consumatore possa recedere se il prezzo finale è eccessivamente elevato»
-- A continuing app or digital service may be changed beyond updates only if the contract gives a valid reason, at no cost and with clear notice. If the change hurts the user more than slightly, they can leave free of charge within 30 days, unless the old version stays available. `europe/it/codice-del-consumo-d-lgs-206-2005/135-vicies-semel`
+- A continuing app or digital service may be changed beyond updates only if the contract gives a valid reason, at no cost and with clear notice. If the change hurts the user more than slightly, they can leave free of charge within 30 days, unless the old version stays available. `europe/it/codice-del-consumo/135-vicies-semel`
   - Who: Digital content and services
   - Law: Codice del consumo, D.Lgs. 206/2005, 135-vicies semel · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art135viciessemel!vig=2026-12-29), read 2026-12-29
   - «Il consumatore ha il diritto di recedere dal contratto qualora tale modifica incida negativamente»
 
 ## price-reduction
 
-- When you announce a price cut on goods you must show the earlier price: the lowest one applied to everyone in the 30 days before. It does not cover services, so not memberships or subscriptions; there the ban on misleading prices applies. `europe/it/codice-del-consumo-d-lgs-206-2005/17-bis(2)`
+- When you announce a price cut on goods you must show the earlier price: the lowest one applied to everyone in the 30 days before. It does not cover services, so not memberships or subscriptions; there the ban on misleading prices applies. `europe/it/codice-del-consumo/17-bis(2)`
   - Who: Sellers of goods
   - Law: Codice del consumo, D.Lgs. 206/2005, 17-bis(2) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art17bis!vig=2026-12-29), read 2026-12-29
   - «prezzo più basso applicato dal professionista alla generalità dei consumatori nei trenta giorni»
-- For goods on sale for less than 30 days, say to which period the earlier price refers. Perishable food, launch prices and below-cost sales are outside the rule. If the discount grows during one campaign, the earlier price stays the one before the first cut. `europe/it/codice-del-consumo-d-lgs-206-2005/17-bis(3)-(6)`
+- For goods on sale for less than 30 days, say to which period the earlier price refers. Perishable food, launch prices and below-cost sales are outside the rule. If the discount grows during one campaign, the earlier price stays the one before the first cut. `europe/it/codice-del-consumo/17-bis(3)-(6)`
   - Who: Sellers of goods
   - Law: Codice del consumo, D.Lgs. 206/2005, 17-bis(3)-(6) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art17bis!vig=2026-12-29), read 2026-12-29
   - «Per i prodotti che sono stati immessi sul mercato da meno di trenta giorni, il professionista è tenuto ad indicare il periodo di tempo a cui il prezzo precedente fa riferimento.»
@@ -709,16 +709,16 @@ Authorities: [Garante per la protezione dei dati personali](https://www.garantep
 
 ## unfair-terms
 
-- Clauses excluding liability for death or injury, limiting consumer remedies for non-performance, or binding to terms the consumer could not know are void even if negotiated. `europe/it/codice-del-consumo-d-lgs-206-2005/36(2)`
+- Clauses excluding liability for death or injury, limiting consumer remedies for non-performance, or binding to terms the consumer could not know are void even if negotiated. `europe/it/codice-del-consumo/36(2)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 36(2) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art36!vig=2026-12-29), read 2026-12-29
   - «Sono nulle le clausole che, quantunque oggetto di trattativa, abbiano per oggetto o per effetto di: a) escludere o limitare la responsabilità del professionista in caso di morte o danno alla persona»
-- A clause choosing a court other than the consumer's home is presumed unfair. For distance and off-premises contracts the court of the consumer's residence is mandatory, if in Italy. `europe/it/codice-del-consumo-d-lgs-206-2005/33(2)(u)`
+- A clause choosing a court other than the consumer's home is presumed unfair. For distance and off-premises contracts the court of the consumer's residence is mandatory, if in Italy. `europe/it/codice-del-consumo/33(2)(u)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 33(2)(u) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33!vig=2026-12-29), read 2026-12-29
   - «stabilire come sede del foro competente sulle controversie località diversa da quella di residenza o domicilio elettivo del consumatore;»
   - Note: Mandatory court: art. 66-bis.
-- AGCM can declare standard clauses unfair, publish the decision and fine (5,000 to 10 million euro). A trader can ask AGCM first: it answers within 120 days, and clauses it accepts cannot be challenged by it later. Judges stay free to decide. `europe/it/codice-del-consumo-d-lgs-206-2005/37-bis(1)-(3)`
+- AGCM can declare standard clauses unfair, publish the decision and fine (5,000 to 10 million euro). A trader can ask AGCM first: it answers within 120 days, and clauses it accepts cannot be challenged by it later. Judges stay free to decide. `europe/it/codice-del-consumo/37-bis(1)-(3)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 37-bis(1)-(3) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art37bis!vig=2026-12-29), read 2026-12-29
   - «L'Autorità garante della concorrenza e del mercato … dichiara la vessatorietà»
@@ -726,17 +726,17 @@ Authorities: [Garante per la protezione dei dati personali](https://www.garantep
   - Who: B2B and B2C
   - Law: Codice civile, 1341(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art1341!vig=2026-12-29), read 2026-12-29
   - «Le condizioni generali di contratto predisposte da uno dei contraenti sono efficaci nei confronti dell'altro, se al momento della conclusione del contratto questi le ha conosciute o avrebbe dovuto conoscerle usando l'ordinaria diligenza.»
-- What proves a signature: a document with a qualified, digital or advanced electronic signature counts as written and signed. With any other method (tick, simple OTP, email) a judge decides freely, looking at security, integrity and whether it cannot be changed. `europe/it/codice-dell-amministrazione/20(1-bis)`
+- What proves a signature: a document with a qualified, digital or advanced electronic signature counts as written and signed. With any other method (tick, simple OTP, email) a judge decides freely, looking at security, integrity and whether it cannot be changed. `europe/it/CAD/20(1-bis)`
   - Who: All contracts made electronically
   - Law: Codice dell'amministrazione digitale, D.Lgs. 82/2005, 20(1-bis) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art20!vig=2026-12-29), read 2026-12-29
   - «In tutti gli altri casi, l'idoneità del documento informatico a soddisfare il requisito della forma scritta e il suo valore probatorio sono liberamente valutabili in giudizio»
   - Note: An OTP or tick alone is a simple electronic signature: keep the logs (identity, time, version of the text).
-- Only contracts listed in art. 1350 of the civil code (such as property sales and rentals over nine years) need a qualified or digital signature. An ordinary subscription, membership or online purchase needs no written form: a click is enough to conclude it, except for clauses needing specific approval. `europe/it/codice-dell-amministrazione/21(2-bis)`
+- Only contracts listed in art. 1350 of the civil code (such as property sales and rentals over nine years) need a qualified or digital signature. An ordinary subscription, membership or online purchase needs no written form: a click is enough to conclude it, except for clauses needing specific approval. `europe/it/CAD/21(2-bis)`
   - Who: All contracts made electronically
   - Law: Codice dell'amministrazione digitale, D.Lgs. 82/2005, 21(2-bis) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art21!vig=2026-12-29), read 2026-12-29
   - «sono sottoscritte, a pena di nullità, con firma elettronica qualificata o con firma digitale.»
   - Note: Other laws can require written form for single kinds of contract. Specific approval of onerous clauses: art. 1341(2) civil code.
-- An advanced electronic signature (FEA) is not just a drawn signature or an OTP: the provider must identify the user with a valid ID document, explain the service, get a signed acceptance and keep copies for at least 20 years. `europe/it/dpcm-22-february-2013-technical/57(1)(a)-(b)`
+- An advanced electronic signature (FEA) is not just a drawn signature or an OTP: the provider must identify the user with a valid ID document, explain the service, get a signed acceptance and keep copies for at least 20 years. `europe/it/DPCM-2013/57(1)(a)-(b)`
   - Who: Businesses offering FEA to customers
   - Law: DPCM 22 February 2013 (technical rules on electronic signatures), 57(1)(a)-(b) · [official text](https://www.agid.gov.it/sites/default/files/repository_files/leggi_decreti_direttive/dpcm_22_febbraio_2013_-_nuove_regole_tecniche.pdf), read 2026-12-29
   - «conservare per almeno venti anni copia del do- cumento di riconoscimento e la dichiarazione di cui alla lettera a)»
@@ -749,15 +749,15 @@ Authorities: [Garante per la protezione dei dati personali](https://www.garantep
   - Law: Cass. civ., ord. 20 June 2026 no. 20945, principle of law · [**secondary source, law not read**](https://www.studiocarcaterra.it/2026/08/contratti-online-la-semplice-spunta-non-basta-per-approvare-le-clausole-vessatorie-cass-20945-2026/), read 2026-12-29
   - «non essendo di per sé sufficiente la mera “spunta” (o “flaggatura”) della casella corrispondente alla clausola stessa»
   - Note: Principle of law as reproduced by a law firm; the official Italgiure text could not be opened. Lawyers disagree on how much it changes: see opinions.
-- Unfair clauses are void, the rest of the contract stays. Only the consumer benefits, and a judge can raise it without being asked. `europe/it/codice-del-consumo-d-lgs-206-2005/36(1)-(3)`
+- Unfair clauses are void, the rest of the contract stays. Only the consumer benefits, and a judge can raise it without being asked. `europe/it/codice-del-consumo/36(1)-(3)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 36(1), (3) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art36!vig=2026-12-29), read 2026-12-29
   - «La nullità opera soltanto a vantaggio del consumatore e può essere rilevata d'ufficio dal giudice.»
-- A clause individually negotiated is not unfair, but with standard forms the trader must prove the negotiation. `europe/it/codice-del-consumo-d-lgs-206-2005/34(4)-(5)`
+- A clause individually negotiated is not unfair, but with standard forms the trader must prove the negotiation. `europe/it/codice-del-consumo/34(4)-(5)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 34(4)-(5) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art34!vig=2026-12-29), read 2026-12-29
   - «incombe sul professionista l'onere di provare che le clausole, o gli elementi di clausola, malgrado siano dal medesimo unilateralmente predisposti, siano stati oggetto di specifica trattativa con il consumatore.»
-- Consumers cannot give up the rights of the consumer code; clauses against it are void, and choosing a foreign law does not remove the minimum protection. `europe/it/codice-del-consumo-d-lgs-206-2005/143`
+- Consumers cannot give up the rights of the consumer code; clauses against it are void, and choosing a foreign law does not remove the minimum protection. `europe/it/codice-del-consumo/143`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 143 · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art143!vig=2026-12-29), read 2026-12-29
   - «I diritti attribuiti al consumatore dal codice sono irrinunciabili. È nulla ogni pattuizione in contrasto con le disposizioni del codice.»
@@ -768,62 +768,62 @@ Authorities: [Garante per la protezione dei dati personali](https://www.garantep
 
 ## guarantee
 
-- The seller answers for defects that appear within two years of delivery; the claim is barred after 26 months. For used goods the parties can agree a shorter time, not under one year. `europe/it/codice-del-consumo-d-lgs-206-2005/133(1)-(3)-(4)`
+- The seller answers for defects that appear within two years of delivery; the claim is barred after 26 months. For used goods the parties can agree a shorter time, not under one year. `europe/it/codice-del-consumo/133(1)-(3)-(4)`
   - Who: Sellers of goods
   - Law: Codice del consumo, D.Lgs. 206/2005, 133(1), (3)-(4) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art133!vig=2026-12-29), read 2026-12-29
   - «che si manifesta entro due anni da tale momento.»
-- If the consumer chooses repair, the two-year liability is extended once by 12 months, and the seller must tell the consumer about this before the choice. Contracts from 31 July 2026. `europe/it/codice-del-consumo-d-lgs-206-2005/133(1-bis)`
+- If the consumer chooses repair, the two-year liability is extended once by 12 months, and the seller must tell the consumer about this before the choice. Contracts from 31 July 2026. `europe/it/codice-del-consumo/133(1-bis)`
   - Who: Sellers of goods; contracts from 31 July 2026
   - Law: Codice del consumo, D.Lgs. 206/2005, 133(1-bis) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art133!vig=2026-12-29), read 2026-12-29
   - «il periodo di responsabilità è esteso una volta di dodici mesi»
-- A defect that appears within one year of delivery is presumed to have been there at delivery, unless the seller proves otherwise or this does not fit the kind of goods or defect. `europe/it/codice-del-consumo-d-lgs-206-2005/135(1)`
+- A defect that appears within one year of delivery is presumed to have been there at delivery, unless the seller proves otherwise or this does not fit the kind of goods or defect. `europe/it/codice-del-consumo/135(1)`
   - Who: Sellers of goods
   - Law: Codice del consumo, D.Lgs. 206/2005, 135(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art135!vig=2026-12-29), read 2026-12-29
   - «si presume che qualsiasi difetto di conformità che si manifesta entro un anno dal momento in cui il bene è stato consegnato esistesse già a tale data»
-- Digital content or a service supplied once: the trader answers for defects that appear within two years. For subscriptions the trader answers for the whole time of the contract, and must supply the needed updates. `europe/it/codice-del-consumo-d-lgs-206-2005/135-quaterdecies(3)-(5)`
+- Digital content or a service supplied once: the trader answers for defects that appear within two years. For subscriptions the trader answers for the whole time of the contract, and must supply the needed updates. `europe/it/codice-del-consumo/135-quaterdecies(3)-(5)`
   - Who: Digital content and services
   - Law: Codice del consumo, D.Lgs. 206/2005, 135-quaterdecies(3), (5) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art135quaterdecies!vig=2026-12-29), read 2026-12-29
   - «che si manifestano entro due anni a decorrere dal momento della fornitura»
-- The digital content and service rules also protect a consumer who gives personal data instead of money, unless the data are used only to supply the service or to respect a legal duty. `europe/it/codice-del-consumo-d-lgs-206-2005/135-octies(4)`
+- The digital content and service rules also protect a consumer who gives personal data instead of money, unless the data are used only to supply the service or to respect a legal duty. `europe/it/codice-del-consumo/135-octies(4)`
   - Who: Free digital services that take personal data
   - Law: Codice del consumo, D.Lgs. 206/2005, 135-octies(4) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art135octies!vig=2026-12-29), read 2026-12-29
   - «il consumatore fornisce o si obbliga a fornire dati personali al professionista»
-- Tell users about updates, security ones included, and supply them: for a subscription, for its whole length; for a one-time purchase, as long as the consumer can reasonably expect. `europe/it/codice-del-consumo-d-lgs-206-2005/135-undecies(1)`
+- Tell users about updates, security ones included, and supply them: for a subscription, for its whole length; for a one-time purchase, as long as the consumer can reasonably expect. `europe/it/codice-del-consumo/135-undecies(1)`
   - Who: Apps, digital content and services
   - Law: Codice del consumo, D.Lgs. 206/2005, 135-undecies(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art135undecies!vig=2026-12-29), read 2026-12-29
   - «Il professionista è obbligato a tenere informato il consumatore sugli aggiornamenti disponibili, anche di sicurezza»
-- Who must prove: the trader proves that a digital service worked properly during the whole subscription, and within the first year for a one-time supply. `europe/it/codice-del-consumo-d-lgs-206-2005/135-sexiesdecies`
+- Who must prove: the trader proves that a digital service worked properly during the whole subscription, and within the first year for a one-time supply. `europe/it/codice-del-consumo/135-sexiesdecies`
   - Who: Apps, digital content and services
   - Law: Codice del consumo, D.Lgs. 206/2005, 135-sexiesdecies · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art135sexiesdecies!vig=2026-12-29), read 2026-12-29
   - «l'onere della prova della conformità al contratto del contenuto digitale o il servizio digitale durante il periodo di tempo in cui avviene la fornitura è a carico del professionista»
-- When a digital contract ends for a defect, refund, stop using the content the user created (with exceptions) and let the user get it back free of charge in a common format. `europe/it/codice-del-consumo-d-lgs-206-2005/135-undevicies(2)-(4)-(5)`
+- When a digital contract ends for a defect, refund, stop using the content the user created (with exceptions) and let the user get it back free of charge in a common format. `europe/it/codice-del-consumo/135-undevicies(2)-(4)-(5)`
   - Who: Apps, digital content and services
   - Law: Codice del consumo, D.Lgs. 206/2005, 135-undevicies(2), (4)-(5) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art135undevicies!vig=2026-12-29), read 2026-12-29
   - «Il consumatore ha il diritto di recuperare dal professionista tali contenuti digitali gratuitamente e senza impedimenti»
-- Since 27 September 2026 shops selling goods must show the harmonised notice on the two-year legal guarantee; if the producer gives a free durability guarantee over two years, also the harmonised label. `europe/it/codice-del-consumo-d-lgs-206-2005/49(1)(n)-(n-bis);-65-ter`
+- Since 27 September 2026 shops selling goods must show the harmonised notice on the two-year legal guarantee; if the producer gives a free durability guarantee over two years, also the harmonised label. `europe/it/codice-del-consumo/49(1)(n)-(n-bis);-65-ter`
   - Who: Sellers of goods, online and in shops
   - Law: Codice del consumo, D.Lgs. 206/2005, 49(1)(n)-(n-bis); 65-ter · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art65ter!vig=2026-12-29), read 2026-12-29
   - «sono fornite mediante l'utilizzo dell'avviso armonizzato di cui all'allegato II-octies, parte 1.»
-- Since 27 September 2026 remind the consumer, before the contract, of the legal guarantee for digital content and services, and give the minimum period of software updates if the producer or supplier made it available. `europe/it/codice-del-consumo-d-lgs-206-2005/49(1)(n-ter)-(n-quater)`
+- Since 27 September 2026 remind the consumer, before the contract, of the legal guarantee for digital content and services, and give the minimum period of software updates if the producer or supplier made it available. `europe/it/codice-del-consumo/49(1)(n-ter)-(n-quater)`
   - Who: Apps, digital content and services
   - Law: Codice del consumo, D.Lgs. 206/2005, 49(1)(n-ter)-(n-quater) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art49!vig=2026-12-29), read 2026-12-29
   - «un promemoria dell'esistenza della garanzia legale di conformità per il contenuto digitale e i servizi digitali;»
 
 ## unfair-practices
 
-- Claiming reviews come from real users without reasonable checks, or posting or commissioning fake reviews and endorsements, is always unfair. `europe/it/codice-del-consumo-d-lgs-206-2005/23(1)(bb-ter)-(bb-quater)`
+- Claiming reviews come from real users without reasonable checks, or posting or commissioning fake reviews and endorsements, is always unfair. `europe/it/codice-del-consumo/23(1)(bb-ter)-(bb-quater)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 23(1)(bb-ter)-(bb-quater) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art23!vig=2026-12-29), read 2026-12-29
   - «indicare che le recensioni di un prodotto sono inviate da consumatori che hanno effettivamente utilizzato o acquistato il prodotto senza adottare misure ragionevoli e proporzionate per verificare che le recensioni provengano da tali consumatori;»
-- A trader showing consumer reviews must say whether and how it verifies that they come from consumers who used or bought the product. `europe/it/codice-del-consumo-d-lgs-206-2005/22(5-bis)`
+- A trader showing consumer reviews must say whether and how it verifies that they come from consumers who used or bought the product. `europe/it/codice-del-consumo/22(5-bis)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 22(5-bis) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art22!vig=2026-12-29), read 2026-12-29
   - «sono considerate rilevanti le informazioni che indicano se e in che modo il professionista garantisce che le recensioni pubblicate provengano da consumatori che hanno effettivamente acquistato o utilizzato il prodotto.»
-- Since 27 September 2026, vague green claims («eco», «green», «sustainable») are banned when the detail is not clear in the same message and the trader cannot prove recognised excellent environmental performance. `europe/it/codice-del-consumo-d-lgs-206/23(1)(d-bis)`
+- Since 27 September 2026, vague green claims («eco», «green», «sustainable») are banned when the detail is not clear in the same message and the trader cannot prove recognised excellent environmental performance. `europe/it/codice-del-consumo/23(1)(d-bis)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005 (D.Lgs. 30/2026), 23(1)(d-bis) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art23!vig=2026-12-29), read 2026-12-29
   - «formulare un'asserzione ambientale generica per la quale il professionista non è in grado di dimostrare l'eccellenza riconosciuta delle prestazioni ambientali pertinenti all'asserzione;»
-- Traders may not charge consumers fees for using a given means of payment. `europe/it/codice-del-consumo-d-lgs-206-2005/62(1)`
+- Traders may not charge consumers fees for using a given means of payment. `europe/it/codice-del-consumo/62(1)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 62(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art62!vig=2026-12-29), read 2026-12-29
   - «i professionisti non possono imporre ai consumatori, in relazione all'uso di determinati strumenti di pagamento, spese per l'uso di detti strumenti»
@@ -835,31 +835,31 @@ Authorities: [Garante per la protezione dei dati personali](https://www.garantep
   - Who: B2B advertising
   - Law: D.Lgs. 145/2007, 1(2); 4; 8(9) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2007-08-02;145~art1!vig=2026-12-29), read 2026-12-29
   - «La pubblicità deve essere palese, veritiera e corretta.»
-- Since 27 September 2026 it is always unfair to call a product carbon neutral, reduced or positive because emissions are offset, and to show a sustainability label not based on a certification scheme or set by public authorities. `europe/it/codice-del-consumo-d-lgs-206-2005/23(1)(b-bis)-(d-quater)`
+- Since 27 September 2026 it is always unfair to call a product carbon neutral, reduced or positive because emissions are offset, and to show a sustainability label not based on a certification scheme or set by public authorities. `europe/it/codice-del-consumo/23(1)(b-bis)-(d-quater)`
   - Who: Traders making green claims
   - Law: Codice del consumo, D.Lgs. 206/2005, 23(1)(b-bis), (d-quater) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art23!vig=2026-12-29), read 2026-12-29
   - «asserire, sulla base della compensazione delle emissioni di gas a effetto serra, che un prodotto ha un impatto neutro, ridotto o positivo»
-- Since 27 September 2026 it is always unfair not to tell the consumer that a software update will make a device or app work worse, or to present as necessary an update that only improves features. `europe/it/codice-del-consumo-d-lgs-206-2005/23(1)(bb-quinquies)-(bb-sexies)`
+- Since 27 September 2026 it is always unfair not to tell the consumer that a software update will make a device or app work worse, or to present as necessary an update that only improves features. `europe/it/codice-del-consumo/23(1)(bb-quinquies)-(bb-sexies)`
   - Who: App and device makers
   - Law: Codice del consumo, D.Lgs. 206/2005, 23(1)(bb-quinquies)-(bb-sexies) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art23!vig=2026-12-29), read 2026-12-29
   - «non informare il consumatore del fatto che un dato aggiornamento del software inciderà negativamente sul funzionamento»
-- False urgency is always unfair: saying falsely that an offer lasts only a very short time, to push an immediate decision (fake countdowns, fake «last places»). `europe/it/codice-del-consumo-d-lgs-206-2005/23(1)(g)`
+- False urgency is always unfair: saying falsely that an offer lasts only a very short time, to push an immediate decision (fake countdowns, fake «last places»). `europe/it/codice-del-consumo/23(1)(g)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 23(1)(g) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art23!vig=2026-12-29), read 2026-12-29
   - «dichiarare, contrariamente al vero, che il prodotto sarà disponibile solo per un periodo molto limitato»
-- Calling something free is always unfair if the consumer must pay anything beyond the unavoidable cost of answering the offer and collecting the product. A trial that turns into a paid contract must say so clearly. `europe/it/codice-del-consumo-d-lgs-206-2005/23(1)(v)`
+- Calling something free is always unfair if the consumer must pay anything beyond the unavoidable cost of answering the offer and collecting the product. A trial that turns into a paid contract must say so clearly. `europe/it/codice-del-consumo/23(1)(v)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 23(1)(v) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art23!vig=2026-12-29), read 2026-12-29
   - «descrivere un prodotto come gratuito o senza alcun onere, se il consumatore deve pagare un supplemento di prezzo»
-- Paid placement must be visible: advertorials that do not say they are paid, and search results that do not mark adverts or paid ranking, are always unfair. `europe/it/codice-del-consumo-d-lgs-206-2005/23(1)(m)-(m-bis)`
+- Paid placement must be visible: advertorials that do not say they are paid, and search results that do not mark adverts or paid ranking, are always unfair. `europe/it/codice-del-consumo/23(1)(m)-(m-bis)`
   - Who: Media, influencers, marketplaces, directories
   - Law: Codice del consumo, D.Lgs. 206/2005, 23(1)(m)-(m-bis) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art23!vig=2026-12-29), read 2026-12-29
   - «fornire risultati di ricerca in risposta a una ricerca online del consumatore senza che sia chiaramente indicato ogni eventuale annuncio pubblicitario a pagamento»
-- Sites where consumers search products of several sellers must explain, one click from the results, the main ranking parameters and their relative weight. General online search engines are outside this rule. `europe/it/codice-del-consumo-d-lgs-206-2005/22(4-bis)`
+- Sites where consumers search products of several sellers must explain, one click from the results, the main ranking parameters and their relative weight. General online search engines are outside this rule. `europe/it/codice-del-consumo/22(4-bis)`
   - Who: Marketplaces, comparison sites, directories
   - Law: Codice del consumo, D.Lgs. 206/2005, 22(4-bis) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art22!vig=2026-12-29), read 2026-12-29
   - «in merito ai parametri principali che determinano la classificazione dei prodotti presentati al consumatore come risultato della sua ricerca»
-- An offer with price must show the total price with taxes and all extra costs, or how it is calculated. Costs that appear only at the end are a misleading omission. `europe/it/codice-del-consumo-d-lgs-206-2005/22(4)(c)`
+- An offer with price must show the total price with taxes and all extra costs, or how it is calculated. Costs that appear only at the end are a misleading omission. `europe/it/codice-del-consumo/22(4)(c)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 22(4)(c) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art22!vig=2026-12-29), read 2026-12-29
   - «il prezzo comprensivo delle imposte o, se la natura del prodotto comporta l'impossibilità di calcolare ragionevolmente il prezzo in anticipo, le modalità di calcolo del prezzo»
@@ -870,26 +870,26 @@ Authorities: [Garante per la protezione dei dati personali](https://www.garantep
 
 ## complaints
 
-- Traders committed to using an ADR body must name it, with its website, on their site and in their general terms. `europe/it/codice-del-consumo-d-lgs-206-2005/141-sexies(1)-(2)`
+- Traders committed to using an ADR body must name it, with its website, on their site and in their general terms. `europe/it/codice-del-consumo/141-sexies(1)-(2)`
   - Who: Traders committed to ADR
   - Law: Codice del consumo, D.Lgs. 206/2005, 141-sexies(1)-(2) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art141sexies!vig=2026-12-29), read 2026-12-29
   - «I professionisti stabiliti in Italia che si sono impegnati a ricorrere ad uno o più organismi ADR»
-- When a complaint is not resolved, the trader must give the ADR body information on a durable medium and state whether it will use ADR. `europe/it/codice-del-consumo-d-lgs-206-2005/141-sexies(3)`
+- When a complaint is not resolved, the trader must give the ADR body information on a durable medium and state whether it will use ADR. `europe/it/codice-del-consumo/141-sexies(3)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 141-sexies(3) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art141sexies!vig=2026-12-29), read 2026-12-29
   - «precisando se intenda avvalersi dei pertinenti organismi ADR»
-- A telephone line for contacting the trader about a concluded contract may not cost the consumer more than the basic rate. `europe/it/codice-del-consumo-d-lgs-206-2005/64`
+- A telephone line for contacting the trader about a concluded contract may not cost the consumer more than the basic rate. `europe/it/codice-del-consumo/64`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 64 · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art64!vig=2026-12-29), read 2026-12-29
   - «il consumatore non è tenuto a pagare più della tariffa di base»
 
 ## language
 
-- All information to consumers must be given at least in Italian, not smaller or less visible than other languages. Foreign words in common use are allowed. `europe/it/codice-del-consumo-d-lgs-206-2005/9(1)-(3)`
+- All information to consumers must be given at least in Italian, not smaller or less visible than other languages. Foreign words in common use are allowed. `europe/it/codice-del-consumo/9(1)-(3)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 9(1)-(3) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art9!vig=2026-12-29), read 2026-12-29
   - «Tutte le informazioni destinate ai consumatori e agli utenti devono essere rese almeno in lingua italiana.»
-- When the sale uses individual communication (chat, email, phone), pre-contract information must be given in Italian if the consumer asks. `europe/it/codice-del-consumo-d-lgs-206-2005/49(7)`
+- When the sale uses individual communication (chat, email, phone), pre-contract information must be given in Italian if the consumer asks. `europe/it/codice-del-consumo/49(7)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 49(7) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art49!vig=2026-12-29), read 2026-12-29
   - «sono fornite, ove il consumatore lo richieda, in lingua italiana.»
@@ -976,11 +976,11 @@ Authorities: [Garante per la protezione dei dati personali](https://www.garantep
 
 ## sector-duties
 
-- Before a purchase, online marketplaces must show: the main ranking parameters, whether the seller is a trader (as declared by the seller) and, if not, that consumer rights do not apply, and who, seller or marketplace, does what under the contract. `europe/it/codice-del-consumo-d-lgs-206-2005/49-bis(1)`
+- Before a purchase, online marketplaces must show: the main ranking parameters, whether the seller is a trader (as declared by the seller) and, if not, that consumer rights do not apply, and who, seller or marketplace, does what under the contract. `europe/it/codice-del-consumo/49-bis(1)`
   - Who: Online marketplaces
   - Law: Codice del consumo, D.Lgs. 206/2005, 49-bis(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art49bis!vig=2026-12-29), read 2026-12-29
   - «il fornitore del mercato online, fermo restando quanto previsto dalla parte II, Titolo III, indica altresì al consumatore … se il terzo che offre beni, servizi o contenuto digitale è un professionista o meno»
-- Selling electricity or gas by phone or message is banned, unless the consumer asked through the seller's own online form or is already its energy customer and agreed to offers. The number must identify the seller. Contracts made against the rule are void. `europe/it/codice-del-consumo-d-lgs-206/51(8-bis)-(8-ter)`
+- Selling electricity or gas by phone or message is banned, unless the consumer asked through the seller's own online form or is already its energy customer and agreed to offers. The number must identify the seller. Contracts made against the rule are void. `europe/it/codice-del-consumo/51(8-bis)-(8-ter)`
   - Who: Energy sellers
   - Law: Codice del consumo, D.Lgs. 206/2005 (added by D.L. 21/2026), 51(8-bis)-(8-ter) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art51!vig=2026-12-29), read 2026-12-29
   - «è vietato effettuare sollecitazioni commerciali per telefono, anche mediante l'invio di messaggi a consumatori, finalizzate alla proposta o alla conclusione di contratti di fornitura di energia elettrica e gas.»
@@ -1033,23 +1033,23 @@ Authorities: [Garante per la protezione dei dati personali](https://www.garantep
 
 ## consumer-sanctions
 
-- AGCM fines for unfair practices go from 5,000 to 10 million euro (at least 50,000 if health, safety or minors are at risk). The same fines apply to breaches of the rules on online contracts, withdrawal, renewal notice and ADR information. `europe/it/codice-del-consumo-d-lgs-206-2005/27(9);-66(2)-(3)`
+- AGCM fines for unfair practices go from 5,000 to 10 million euro (at least 50,000 if health, safety or minors are at risk). The same fines apply to breaches of the rules on online contracts, withdrawal, renewal notice and ADR information. `europe/it/codice-del-consumo/27(9);-66(2)-(3)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 27(9); 66(2)-(3) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art27!vig=2026-12-29), read 2026-12-29
   - «sanzione amministrativa pecuniaria da 5.000 euro a 10.000.000 euro»
-- In cross-border coordinated (CPC) cases the maximum is 4% of turnover in the states concerned, or 2,000,000 euro if unknown. `europe/it/codice-del-consumo-d-lgs-206-2005/27(9-bis)`
+- In cross-border coordinated (CPC) cases the maximum is 4% of turnover in the states concerned, or 2,000,000 euro if unknown. `europe/it/codice-del-consumo/27(9-bis)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 27(9-bis) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art27!vig=2026-12-29), read 2026-12-29
   - «l'importo massimo della sanzione irrogata dall'Autorità è pari al 4 per cento del fatturato annuo»
-- Ignoring AGCM orders or commitments costs 10,000 to 10,000,000 euro; repeated non-compliance may suspend the business for up to 30 days. `europe/it/codice-del-consumo-d-lgs-206-2005/27(12)`
+- Ignoring AGCM orders or commitments costs 10,000 to 10,000,000 euro; repeated non-compliance may suspend the business for up to 30 days. `europe/it/codice-del-consumo/27(12)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 27(12) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art27!vig=2026-12-29), read 2026-12-29
   - «sanzione amministrativa pecuniaria da 10.000 a 10.000.000 euro … sospensione dell'attività d'impresa per un periodo non superiore a trenta giorni.»
-- Consumers harmed by unfair practices may also sue for damages and, where applicable, price reduction or termination. `europe/it/codice-del-consumo-d-lgs-206-2005/27(15-bis)`
+- Consumers harmed by unfair practices may also sue for damages and, where applicable, price reduction or termination. `europe/it/codice-del-consumo/27(15-bis)`
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 27(15-bis) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art27!vig=2026-12-29), read 2026-12-29
   - «I consumatori lesi da pratiche commerciali sleali possono altresì adire il giudice ordinario»
-- Listed consumer bodies can sue a trader for groups of consumers, without a mandate, to stop a breach or get compensation. The covered laws are listed in annex II-septies. For infringements from 25 June 2023. `europe/it/codice-del-consumo-d-lgs-206-2005/140-ter`
+- Listed consumer bodies can sue a trader for groups of consumers, without a mandate, to stop a breach or get compensation. The covered laws are listed in annex II-septies. For infringements from 25 June 2023. `europe/it/codice-del-consumo/140-ter`
   - Who: Traders
   - Law: Codice del consumo, D.Lgs. 206/2005, 140-ter · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art140ter!vig=2026-12-29), read 2026-12-29
   - «azione rappresentativa: un'azione per la tutela degli interessi collettivi dei consumatori promossa, nelle materie di cui all'allegato II-septies, da un ente legittimato in quanto parte ricorrente per conto dei consumatori»

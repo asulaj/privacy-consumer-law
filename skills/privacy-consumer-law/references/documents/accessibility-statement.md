@@ -14,7 +14,7 @@
 
 - Services, headcount, turnover, the answer with its date.
 
-Law: `acts/eu-consumer/EAA/2(2)`, `acts/eu-consumer/EAA/4(5)`, `acts/eu-consumer/EAA/3(23)`
+Law: [EAA 2(2)](../acts/eu-consumer.md#eaa-2-2), [EAA 4(5)](../acts/eu-consumer.md#eaa-4-5), [EAA 3(23)](../acts/eu-consumer.md#eaa-3-23)
 
 ## How the service meets the rules
 
@@ -22,7 +22,7 @@ Law: `acts/eu-consumer/EAA/2(2)`, `acts/eu-consumer/EAA/4(5)`, `acts/eu-consumer
 
 - The service in plain words, how it works, how each requirement is met, in accessible formats.
 
-Law: `acts/eu-consumer/EAA/13(2)`, `acts/eu-consumer/EAA/Annex-I-section-III(c)`
+Law: [EAA 13(2)](../acts/eu-consumer.md#eaa-13-2), [EAA Annex I section III(c)](../acts/eu-consumer.md#eaa-annex-i-section-iii-c)
 
 ## What does not work yet
 
@@ -30,7 +30,7 @@ Law: `acts/eu-consumer/EAA/13(2)`, `acts/eu-consumer/EAA/Annex-I-section-III(c)`
 
 - Honest list, date of the fix. If the burden is out of proportion: the written assessment.
 
-Law: `acts/eu-platforms-ai-health/EAA/13(4)`, `acts/eu-consumer/EAA/14(2)-(5)`
+Law: [EAA 13(4)](../acts/eu-platforms-ai-health.md#eaa-13-4), [EAA 14(2)-(5)](../acts/eu-consumer.md#eaa-14-2-5)
 
 ## Tell us
 
@@ -38,4 +38,4 @@ Law: `acts/eu-platforms-ai-health/EAA/13(4)`, `acts/eu-consumer/EAA/14(2)-(5)`
 
 - Contact, time of answer, national authority.
 
-Law: `acts/eu-consumer/EAA/13(2)`
+Law: [EAA 13(2)](../acts/eu-consumer.md#eaa-13-2)

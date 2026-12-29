@@ -1,0 +1,52 @@
+# notice: real cases
+
+Generated from the data files: do not edit.
+
+## Companies asked first: what the authority answered
+
+- Telefónica (Movistar brand) (telecom, ES, 2020) [unknown] `cases/south/10`
+  - Asked: Do the data protection terms in our contract comply?
+  - What: The operator asked whether the data protection clauses of its broadband contract complied.
+  - Why: The first information layer missed a required item, so the text had to be changed.
+  - Do: Check each layer of a layered notice on its own for the items the national law requires.
+  - AEPD, Informe 0100/2020 · GDPR art. 13; LOPDGDD art. 11 · [source](https://www.aepd.es/documento/2020-0100.pdf), read 2026-12-29
+  - «se hace necesario modificar la información que se ofrece en la primera capa informativa»
+
+## Punished
+
+- On That Ass (subscription webshop, NL, 2026-11-20), **EUR 90 250** [reduced on appeal] `cases/west/42`
+  - What: Privacy rights could be exercised only by post according to the site, and people were not told they could withdraw consent.
+  - Why: Transparency and easy exercise of rights failed; the EUR 95 000 fine was lowered for delay.
+  - Do: Offer every privacy right online and say how to withdraw consent wherever you collect it.
+  - AP · Art. 7(3), 12 and 13 GDPR · [source](https://www.autoriteitpersoonsgegevens.nl/documenten/besluit-op-bezwaar-boete-on-that-ass), read 2026-12-29
+  - «De Autoriteit Persoonsgegevens (AP) heeft de eerder opgelegde boete aan On That Ass (OTA) verlaagd naar 90.250 euro.»
+- Poste Italiane and Deutsche Bank (loans, IT, 2026-10-07), **EUR 48 000** [unknown] `cases/south/59`
+  - What: Loan applicants’ data were visible on a platform to certain users; Poste fined EUR 48 000 and Deutsche Bank EUR 33 000.
+  - Why: Transparency duties were breached.
+  - Do: Say who can see an application, limit internal views by role and log them.
+  - Garante per la protezione dei dati personali, provv. 746 and 747 · GDPR arts 5, 13 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10310445), read 2026-12-29
+  - «Poste Italiane è stata sanzionata per 48mila euro, mentre Deutsche Bank per 33mila euro»
+- SWDE (water utility call centre, BE, 2026-05-12), **EUR 86 000** [unknown] `cases/west/62`
+  - What: Calls were recorded and listened to with poor information to callers, a processor contract missing for about five years and recordings kept beyond one month.
+  - Why: Information depended on internet access although water is a service for everyone, and people could not object in time.
+  - Do: Announce recording at the start of the call with a way to object, sign the processor terms first and delete recordings automatically.
+  - APD/GBA, 102/2026 · Art. 13, 21 and 28 GDPR · [source](https://www.gegevensbeschermingsautoriteit.be/burger/de-geschillenkamer-legt-3-boetes-op), read 2026-12-29
+  - «Gebrek aan transparantie ten aanzien van bellers : de GBA heeft het gebrek aan transparantie ten aanzien van bellers van wie de gesprekken zijn opgenomen en/of afgeluisterd, gesanctioneerd»
+- Experian Nederland (credit scoring, NL, 2025-10-17), **EUR 2 700 000** `cases/west/36`
+  - What: It built credit scores from many sources and did not always tell people their data were used.
+  - Why: The use was not justified and information was missing.
+  - Do: If your product scores people from third party data, tell them, name the sources and check the legal basis for each.
+  - AP · Art. 6 and 14 GDPR · [source](https://www.autoriteitpersoonsgegevens.nl/actueel/experian-krijgt-boete-van-27-miljoen-euro-voor-privacyovertredingen), read 2026-12-29
+  - «Experian erkent de wet te hebben overtreden en gaat niet in beroep tegen de boete.»
+- Netflix (streaming, NL, 2024-12-18), **EUR 4 750 000** [appeal pending] `cases/west/31`
+  - What: Between 2018 and 2020 the privacy statement and the answers to access requests did not explain clearly enough what was done with customer data.
+  - Why: Information must be clear and complete.
+  - Do: Write for each data type the purpose, legal basis, recipients and retention, and return the same detail in the access export.
+  - AP · Art. 12-15 GDPR · [source](https://www.autoriteitpersoonsgegevens.nl/actueel/boete-netflix-voor-niet-goed-informeren-klanten), read 2026-12-29
+  - «Netflix gaf klanten tussen 2018 en 2020 niet genoeg informatie over wat het bedrijf met hun persoonsgegevens doet.»
+- Uber (ride-hailing platform, NL, 2024-01-31), **EUR 10 000 000** [unknown] `cases/west/37`
+  - What: It did not say clearly how long driver data were kept or to which countries they were sent, and exercising rights was hard.
+  - Why: Transparency and easy exercise of rights are required.
+  - Do: List exact retention periods and destination countries, and offer the access and deletion request inside the app.
+  - AP · Art. 12 and 13 GDPR · [source](https://www.autoriteitpersoonsgegevens.nl/documenten/boete-uber-privacyrechten), read 2026-12-29
+  - «omdat het bedrijf onvoldoende openheid van zaken heeft gegeven over hoe lang het bedrijf gegevens van Europese chauffeurs bewaarde»

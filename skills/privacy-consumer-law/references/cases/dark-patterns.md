@@ -1,0 +1,139 @@
+# dark-patterns: real cases
+
+Generated from the data files: do not edit.
+
+## Companies asked first: what the authority answered
+
+- eprimo (energy supplier advertising in a free e-mail service, EU, 2021-11-25) `cases/eu/22`
+  - Asked: Are ads placed in an e-mail inbox, looking like messages, direct marketing that needs consent?
+  - What: Its ads were inserted between real messages in users' inboxes, looking almost like e-mails.
+  - Why: Such ads are direct marketing by e-mail and need the user's specific, informed consent; frequent unwanted ones are also an unfair practice.
+  - Do: Do not dress ads as messages in an inbox or notification list without explicit opt-in.
+  - Court of Justice of the EU, C-102/20 · Directive 2002/58 Art. 13(1); Directive 2005/29 Annex I point 26 · [source](https://publications.europa.eu/resource/cellar/28a7836c-4dec-11ec-91ac-01aa75ed71a1.0006.05/DOC_1), read 2026-12-29
+  - «the display, in the inbox of an electronic mail service user, of advertising messages in a form similar to that of real emails, and placed in the same position as those emails»
+
+## Done right
+
+- Temu (online marketplace, EU, 2026-11-26) `cases/eu/53`
+  - What: Temu committed to end fake discounts and reviews, 'almost sold out' pressure and compulsory games, check reviews before publication, refund within 14 days and use a clear 'order and pay' button.
+  - Why: The practices misled or unduly pushed consumers; the commitments also bind future designs.
+  - Do: Remove countdowns, forced spin-the-wheel and unproven scarcity; label the pay button and keep real discounts apart from reference-price comparisons.
+  - Consumer Protection Cooperation network with the European Commission, IP/26/2594 · EU consumer law (the release names the practices, not articles) · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2594/IP_26_2594_EN.pdf), read 2026-12-29
+  - «An end to pressure selling messages that put consumers under pressure to complete purchases, such as ‘almost sold out', on Temu's main page and product listings»
+- TikTok (TikTok Lite rewards, EU, 2024-08-05) `cases/eu/64`
+  - What: TikTok permanently withdrew from the EU a programme giving points for watching and liking videos, and committed not to replace it with a workaround.
+  - Why: It was launched without a risk assessment and could foster addictive use, especially by minors.
+  - Do: Assess the addiction risk before launching reward loops; do not pay users for watching.
+  - European Commission (DSA), IP/24/4161 · Digital Services Act Art. 71 · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_24_4161/IP_24_4161_EN.pdf), read 2026-12-29
+  - «A commitment to withdraw the TikTok Lite Rewards programme from the EU, permanently»
+- not named by the authority (online sellers, NL, 2022-10-31) [unknown] `cases/west/60`
+  - What: ACM's updated guidance on online consumer protection explains what design is allowed.
+  - Why: Cancelling must be as easy as subscribing and timers must be real.
+  - Do: Make cancellation reachable in two clicks and only show countdowns tied to a real deadline.
+  - ACM · Unfair commercial practices law · [source](https://www.acm.nl/nl/publicaties/acm-geeft-update-spelregels-tegen-online-misleiding), read 2026-12-29
+  - «Opzeggen moet even makkelijk zijn als een abonnement aangaan.»
+
+## Punished
+
+- TikTok (video social network, EU, 2026-12-17), **EUR 1 910 000 000** [unknown] `cases/eu/70`
+  - What: Infinite scroll, autoplay and highly personalised feeds drove compulsive use, and screen-time limits did not work; many minors used it at night.
+  - Why: TikTok neither assessed nor reduced the harm of its design; it must disable key addictive features.
+  - Do: Offer real stopping points: no endless feed for minors, night-time blocks and breaks that are not dismissed with one tap.
+  - European Commission (DSA), IP/26/2854 · Digital Services Act Art. 34 and 35 · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2854/IP_26_2854_EN.pdf), read 2026-12-29
+  - «disabling key addictive features such as infinite scroll, implementing effective ‘screen time breaks', and preventing minors from using the service at night»
+- Capital Service (consumer lender, PL, 2026-12-10), **PLN 31 478 000** [appeal pending] `cases/east/4`
+  - What: Its customer portal showed by default the dearer loan option with a paid extra account, and it billed medical e-consultations nobody had ordered.
+  - Why: Consent to an extra charge cannot be assumed: a pre-selected paid option is a manipulative design.
+  - Do: Never pre-select a paid add-on. Every extra starts unchecked and is charged only after its own action.
+  - UOKiK · Act on competition and consumer protection (unfair market practices) · [source](https://uokik.gov.pl/en/kredytok-not-quite-capital-service-fined-by-the-president-of-uokik), read 2026-12-29
+  - «the company displayed the more expensive loan option by default, which included a PortfelOK payment account subject to an additional fee»
+- The Juice Plus+ Company Europe (food supplements online shop, PL, 2026-12-09), **PLN 1 800 000** [appeal pending] `cases/east/5`
+  - What: The shop offered a repeating subscription by default with the renewal only in small print, and pre-selected payment in four instalments, showing one instalment as the price.
+  - Why: The buyer must know before paying whether it is one order or a subscription, and see the full price; the dearer payment way must be chosen, not preset.
+  - Do: Default to a one-off purchase and full payment; state the renewal next to the order button and in the confirmation email.
+  - UOKiK · Act on competition and consumer protection (unfair market practices) · [source](https://uokik.gov.pl/en/pln-1-8-million-in-fines-over-food-supplement-sales-practices), read 2026-12-29
+  - «Information about the automatic renewal of orders every four months appeared in small print at the bottom of the website.»
+- Rocket Money (personal finance app, US, 2026-12), **USD 27 500 000** [settled] `cases/us/2`
+  - What: The FTC and five states alleged that the app's enrolment flow led people into a paid plan by accident and that cancelling took up to fifteen screens; savings claims were also overstated.
+  - Why: Material terms must be shown before billing details are taken, consent to the charge must be express, and cancelling must be at least as easy as signing up.
+  - Do: Build cancellation as a short path, at least as easy as signup. Never list «I accidentally signed up» as a cancel reason without fixing the screen that causes it.
+  - FTC · FTC Act §5; Restore Online Shoppers' Confidence Act (ROSCA) · [source](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions), read 2026-12-29
+  - «Rocket Money’s cancellation flow for Premium required consumers to navigate as many as fifteen screens.»
+- Temu (online marketplace, BE, 2026-11-26) [settled] `cases/west/67`
+  - What: Fake scarcity messages, forced gamification, unclear discounts, fake reviews and incomplete rights information led to commitments after EU coordinated action.
+  - Why: Practices contrary to EU consumer law.
+  - Do: Remove 'almost sold out' claims you cannot prove, label the payment button clearly and keep returns and refunds simple.
+  - SPF Economie · EU consumer law · [source](https://news.economie.fgov.be/276212-protection-des-consommateurs-temu-s-engage-a-revoir-ses-pratiques-commerciales/), read 2026-12-29
+  - «la plateforme s’est engagée à adapter plusieurs pratiques commerciales, notamment en matière de réductions de prix, de techniques de vente sous pression»
+- Deghi S.p.A. (online furniture shop, IT, 2026-06-25), **EUR 2 000 000** [unknown] `cases/south/37`
+  - What: Countdown timers restarted with the same discount once they expired.
+  - Why: A fake time limit that pushes people to buy.
+  - Do: A countdown must end for real; never reset it automatically.
+  - AGCM, PS13027 · Codice del consumo (unfair commercial practices) · [source](https://www.agcm.it/media/comunicati-stampa/2026/6/PS13027), read 2026-12-29
+  - «alla scadenza, si rinnovavano alle stesse condizioni economiche con un nuovo “contatore”»
+- Vacaciones eDreams S.L. and eDreams (online travel, IT, 2026-02-04), **EUR 9 000 000** [unknown] `cases/south/35`
+  - What: Time pressure, scarcity and preselected Prime Plus pushed users into an annual paid membership; leaving was obstructed.
+  - Why: Dark patterns for sign-up and against withdrawal.
+  - Do: No preselected paid tier, no fake urgency, no immediate yearly charge to someone who is not getting a trial, and an easy exit.
+  - AGCM, PS12853 · Codice del consumo (unfair commercial practices) · [source](https://www.agcm.it/media/comunicati-stampa/2026/2/PS12853), read 2026-12-29
+  - «ha utilizzato strategie di design ingannevoli e tecniche manipolative, i c.d. dark patterns»
+- T-Mobile (mobile operator, direct billing, PL, 2025-12-09) [unknown] `cases/east/2`
+  - What: Paid subscriptions from third parties could be switched on by a visit or a stray tap on an advert, with the phone number read automatically and no authorisation; charges on the bill did not name the service.
+  - Why: Nobody may be charged without a conscious order. UOKiK ordered a flow where the user types the number, enters an SMS code and confirms, plus PLN 500 compensation or refunds.
+  - Do: Never start a paid subscription from one tap or from a silently identified user: require an explicit confirmation step showing price, provider and how to cancel, and name the service on the invoice.
+  - UOKiK · Act on competition and consumer protection (unfair market practices) · [source](https://uokik.gov.pl/en/compensation-for-subscriptions-obtained-through-the-back-door-the-decision-of-the-president-of-uokik-regarding-t-mobile), read 2026-12-29
+  - «accidentally clicking on an advertisement, could result in the activation of a paid subscription without the user’s explicit consent»
+- X (social network, EU, 2025-12-05), **EUR 120 000 000** [unknown] `cases/eu/71`
+  - What: Anyone could pay for the 'verified' blue checkmark without real verification; the ad repository was deficient and researchers were blocked.
+  - Why: The DSA bans deceptive design and requires ad transparency and data access.
+  - Do: Never show a 'verified' badge that only proves payment; say exactly what was checked.
+  - European Commission (DSA), IP/25/2934 · Digital Services Act Art. 25(1), 39 and 40(12) · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_25_2934/IP_25_2934_EN.pdf), read 2026-12-29
+  - «the Commission has issued a fine of €120 million to X for breaching its transparency obligations under the Digital Services Act»
+- About You (online fashion shop, HU, 2025-11-19), **HUF 505 000 000** `cases/east/18`
+  - What: On its site and app it showed discounts without accurate information, a campaign timer that counted down continuously and repeated scarcity messages at checkout.
+  - Why: Timers and 'almost gone' messages press people to buy and distort their choice. The company admitted it, promised redesign and refunds, and the fine was cut almost in half.
+  - Do: Use countdowns and stock warnings only when they are literally true and end; keep the rule that drives them in code you can show.
+  - GVH, VJ/15/2023 · Hungarian Unfair Commercial Practices Act · [source](https://www.gvh.hu/en/press_room/press_releases/press-releases-2025/about-you-to-pay-more-than-one-billion-forints-to-hungarians), read 2026-12-29
+  - «It applied psychological pressure through a continuously counting-down campaign timer highlighting limited time, and persistent messages during checkout emphasizing product scarcity.»
+- Amazon (online retail membership, US, 2025-09), **USD 2 500 000 000** [settled] `cases/us/14`
+  - What: The FTC charged that checkout screens enrolled millions in a paid membership without consent and that cancelling was deliberately complex.
+  - Why: ROSCA requires clear terms, express informed consent and simple cancellation. The settlement is a 1 billion dollar penalty plus 1.5 billion in refunds.
+  - Do: Make declining a subscription as visible as accepting it at checkout, and never design the cancel path to keep people from finishing.
+  - FTC · FTC Act §5; ROSCA · [source](https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-secures-historic-25-billion-settlement-against-amazon), read 2026-12-29
+  - «Amazon created confusing and deceptive user interfaces to lead consumers to enroll in Prime without their knowledge.»
+- Azagroup (online fashion shops, PL, 2025-05-27), **PLN 15 000 000** [unknown] `cases/east/1`
+  - What: Its two online shops ran discount codes, countdown clocks and 'sale weeks' without a break, only the code name changed.
+  - Why: A discount that never ends is not a discount: suggesting it is rare pushes people to buy under false pressure. The page says the fine was nearly PLN 15 million.
+  - Do: Show a countdown or a 'limited' promotion only when the price really goes back up afterwards; store the price history and drive the banner from it.
+  - UOKiK · Act on competition and consumer protection (unfair market practices) · [source](https://uokik.gov.pl/public/en/endless-promotions-decision-by-the-president-of-uokik), read 2026-12-29
+  - «The President of UOKiK established that the company uses discount codes continuously, meaning the discounts offered are not exceptional promotions»
+- CALOGA (data broker, FR, 2025-05-15), **EUR 80 000** [unknown] `cases/west/14`
+  - What: It marketed to prospects from contest forms with a large accept button and tiny refusal links, and passed data to partners.
+  - Why: Consent from misleading forms is not free or unambiguous, and supplier contract promises do not replace checking.
+  - Do: Give accept and decline the same size and colour, and audit any third party form before using its leads.
+  - CNIL · CPCE and art. 6 GDPR · [source](https://www.cnil.fr/fr/sanction-de-80-000-euros-societe-caloga), read 2026-12-29
+  - «pour avoir démarché des prospects sans leur consentement et transmis leurs données à des partenaires sans base légale valable.»
+- Booking.com B.V. (accommodation platform, HU, 2024-07-15), **HUF 382 500 000** `cases/east/22`
+  - What: After a 2020 ban it still used urgency messages such as 'similar cannot be booked' and kept a 'free cancellation' claim while removing cheaper non-refundable offers.
+  - Why: A ban on pressure messages must be fully applied; rewording the same pressure is not compliance.
+  - Do: When an authority or a lawyer bans a message, remove every variant of it from all languages and keep proof of the date.
+  - GVH · Hungarian Unfair Commercial Practices Act · [source](https://www.gvh.hu/en/press_room/press_releases/press-releases-2024/record-fine-the-gvh-fined-booking-almost-huf-400-million), read 2026-12-29
+  - «it used messages that did not comply with the ban and were suitable for psychological pressure»
+- Amazon EU SARL (marketplace, PL, 2024-03-27), **PLN 31 000 000** [unknown] `cases/east/7`
+  - What: It showed countdown timers and stock counts promising delivery that was not guaranteed, and only at the bottom in grey said the contract was made at shipping, not when you paid.
+  - Why: Buttons like 'Buy now' suggest a contract; pressure from timers without a real guarantee misleads.
+  - Do: Do not show delivery timers or stock numbers you cannot guarantee, and say plainly, where the person orders, when the contract is formed.
+  - UOKiK · Act on competition and consumer protection (unfair market practices) · [source](https://uokik.gov.pl/en/pln-31-million-fine-for-amazon), read 2026-12-29
+  - «practices classified as dark patterns, i.e. putting pressure on consumers by displaying a countdown timer showing the time within which an order should be placed»
+- TikTok Technology Limited (video social network, IE, 2023-09), **EUR 345 000 000** [unknown] `cases/eu/41`
+  - What: Sign-up pop-ups nudged 13 to 17 year olds to skip making the account private, and the posting pop-up made 'Post Now' stand out over 'Cancel'.
+  - Why: Accounts were public by default and the design steered children; the EDPB required an added breach of the fairness principle.
+  - Do: Default minors to private and give both choices equal weight: same size, colour and wording effort.
+  - Data Protection Commission (Ireland), after EDPB binding decision 2/2023, Binding decision 2/2023 · GDPR Art. 5(1)(a) and 65 · [source](https://www.edpb.europa.eu/system/files/documents/2024-04/edpb_ar_2023_executive_summary_en.pdf), read 2026-12-29
+  - «€345 million fine against TikTok Technology Limited by the Irish DPA, following EDPB's Binding Decision 2/2023»
+- Epic Games (video game, US, 2022-12), **USD 520 000 000** [settled] `cases/us/21`
+  - What: Voice and text chat were on by default for children, and confusing buttons led players into purchases they did not mean to make.
+  - Why: Defaults that expose children and interfaces that cause accidental charges are unfair; the order requires private defaults and pays 245 million in refunds besides a 275 million COPPA penalty.
+  - Do: For users who may be minors, ship chat off by default. Require a clear, deliberate confirmation for every purchase and let it be undone.
+  - FTC · COPPA Rule; FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2022/12/fortnite-video-game-maker-epic-games-pay-more-half-billion-dollars-over-ftc-allegations), read 2026-12-29
+  - «Epic used privacy-invasive default settings and deceptive interfaces that tricked Fortnite users, including teenagers and children»

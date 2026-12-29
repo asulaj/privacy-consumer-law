@@ -1,0 +1,597 @@
+{
+ "id": "ms",
+ "name": "Mississippi",
+ "checked": "2026-12-29",
+ "authorities": [
+  {
+   "role": "Consumer protection, privacy, breach and telemarketing enforcement",
+   "name": "Mississippi Attorney General, Consumer Protection Division",
+   "url": "https://www.ago.state.ms.us/"
+  }
+ ],
+ "summary": [
+  "No general consumer privacy, biometric, data broker or auto-renewal law; breach notice has no day limit and no private suit.",
+  "Two minors laws: 2024 parental consent for social accounts (injunction vacated 19 Nov 2026, case continues) and a 2026 act on addictive design with product-defect wording.",
+  "Health spas: 5 business day cancellation, 36-month cap, noncompliant contracts void.",
+  "Contracts bind from 18 for property; 'minor' otherwise means under 21 in statutes."
+ ],
+ "entries": [
+  {
+   "topic": "enforcer",
+   "rule": "The Attorney General, through an office of consumer protection, enforces the Consumer Protection Act and may sue to stop prohibited practices.",
+   "applies_to": "all businesses",
+   "law": "Mississippi Consumer Protection Act",
+   "article": "Miss. Code § 75-24-9",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://unicourt.github.io/cic-code-ms/transforms/ms/ocms/r72/gov.ms.code.title.75.html",
+   "quote": "Whenever the Attorney General has reason to believe that any person is using, has used, or is about to use any method, act or practice prohibited by Section 75-24-5",
+   "read": "2026-12-29",
+   "note": "Private consolidated copy (release of 2018); check later amendments."
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "A digital service provider under the 2024 minors act may not use the service to collect a known minor's precise geolocation.",
+   "applies_to": "social services with profiles and user content; known users under 18",
+   "law": "Walker Montgomery Protecting Children Online Act (HB 1126, 2024)",
+   "article": "§ 5(2)(a); Miss. Code §§ 45-38-1 to -13",
+   "status": "in force",
+   "source": "official",
+   "url": "https://billstatus.ls.state.ms.us/documents/2024/html/HB/1100-1199/HB1126SG.htm",
+   "quote": "Use the digital service to collect the known minor's precise geolocation data;",
+   "read": "2026-12-29",
+   "note": "Enforceable subject to the pending NetChoice v. Fitch case (see minors-online)."
+  },
+  {
+   "topic": "minors-privacy",
+   "rule": "For a known minor, a covered service must limit collection and use of identifying information to what is needed, and may not share, disclose or sell it except for listed legal, safety and security reasons.",
+   "applies_to": "social services with profiles and user content; known users under 18",
+   "law": "Walker Montgomery Protecting Children Online Act (HB 1126, 2024)",
+   "article": "§ 5",
+   "status": "in force",
+   "source": "official",
+   "url": "https://billstatus.ls.state.ms.us/documents/2024/html/HB/1100-1199/HB1126SG.htm",
+   "quote": "Limit collection of the known minor's personal identifying information to information reasonably necessary to provide the digital service",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-privacy",
+   "rule": "A covered service may not show a known minor targeted advertising involving harmful material.",
+   "applies_to": "social services; known users under 18",
+   "law": "Walker Montgomery Protecting Children Online Act",
+   "article": "§ 5(2)(b)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://billstatus.ls.state.ms.us/documents/2024/html/HB/1100-1199/HB1126SG.htm",
+   "quote": "Use the digital service to display targeted advertising involving harmful material to the known minor",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Services that connect users, give profiles and let them post must register each account holder's age with commercially reasonable verification, and need a parent's express consent before a known minor holds an account.",
+   "applies_to": "social platforms; excludes mainly news, sports, commerce, games, email-only, employment and career services",
+   "law": "Walker Montgomery Protecting Children Online Act (HB 1126, 2024)",
+   "article": "§§ 3-4; Miss. Code §§ 45-38-1 to -13",
+   "status": "in force",
+   "source": "official",
+   "url": "https://billstatus.ls.state.ms.us/documents/2024/html/HB/1100-1199/HB1126SG.htm",
+   "quote": "A digital service provider shall not permit an account holder who is a known minor to be an account holder unless the known minor has the express consent from a parent or guardian.",
+   "read": "2026-12-29",
+   "note": "Effective 1 July 2024. The Fifth Circuit vacated the second preliminary injunction on 19 November 2026 and remanded (NetChoice v. Fitch, No. 25-60348); mandate and district-court follow-up not checked."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "On 19 November 2026 the Fifth Circuit vacated the preliminary injunction that had blocked the 2024 minors act for nine NetChoice platforms; the constitutional challenge continues in the district court.",
+   "applies_to": "NetChoice members and other covered services",
+   "law": "NetChoice v. Fitch, No. 25-60348 (5th Cir.)",
+   "article": "opinion of 19 Nov. 2026",
+   "status": "in force",
+   "source": "court",
+   "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-60348-CV0.pdf",
+   "quote": "So we vacate the preliminary injunction and remand for further proceedings",
+   "read": "2026-12-29",
+   "note": "Mandate, rehearing and any new district-court order not checked."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "A covered service must make commercially reasonable efforts to prevent or mitigate known minors' exposure to content promoting self-harm, eating disorders, drugs, bullying, grooming, violence or other illegal activity.",
+   "applies_to": "social services; known users under 18",
+   "law": "Walker Montgomery Protecting Children Online Act",
+   "article": "§ 6",
+   "status": "in force",
+   "source": "official",
+   "url": "https://billstatus.ls.state.ms.us/documents/2024/html/HB/1100-1199/HB1126SG.htm",
+   "quote": "shall make commercially reasonable efforts to develop and implement a strategy to prevent or mitigate the known minor's exposure to harmful material",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-online",
+   "rule": "A parent may sue only for a declaration or an injunction, with no class action; violations are also unfair and deceptive trade practices enforced by the Attorney General.",
+   "applies_to": "social services covered by the 2024 act",
+   "law": "Walker Montgomery Protecting Children Online Act",
+   "article": "§§ 7-8",
+   "status": "in force",
+   "source": "official",
+   "url": "https://billstatus.ls.state.ms.us/documents/2024/html/HB/1100-1199/HB1126SG.htm",
+   "quote": "A court may not certify an action brought under this section as a class action.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-online",
+   "rule": "From 1 July 2026, providers of services used by minors with engagement features (infinite scroll, rewards, push alerts, badges, personalization, in-game purchases, appearance filters) may not knowingly mislead about safety or addictiveness, and must warn minors or parents of harmful effects.",
+   "applies_to": "online services, games and apps used by under-18s; e-commerce, streaming, email, text, telephone and broadband excluded",
+   "law": "Mississippi Keeping Kids Safe Online Act (HB 1224, 2026)",
+   "article": "§§ 4-5; Miss. Code § 11-79-5",
+   "status": "in force",
+   "source": "official",
+   "url": "https://billstatus.ls.state.ms.us/documents/2026/html/HB/1200-1299/HB1224SG.htm",
+   "quote": "Failing to warn minor users or their parents or legal guardians of the harmful effects to minors of using the covered interactive computer service",
+   "read": "2026-12-29",
+   "note": "No court challenge found in a search."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Addictive design features offered to a minor in breach of the 2026 act make the service a defective product under Mississippi law.",
+   "applies_to": "services covered by the 2026 act",
+   "law": "Mississippi Keeping Kids Safe Online Act",
+   "article": "§ 5(2); § 11-79-5(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://billstatus.ls.state.ms.us/documents/2026/html/HB/1200-1299/HB1224SG.htm",
+   "quote": "are considered defective products for purposes of Mississippi law.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-online",
+   "rule": "For knowing and willful violations the Attorney General may seek $10,000 per instance; a parent may sue for damages only where violations proximately cause repeated exposure to material harmful to minors.",
+   "applies_to": "services covered by the 2026 act",
+   "law": "Mississippi Keeping Kids Safe Online Act",
+   "article": "§ 6; § 11-79-7",
+   "status": "in force",
+   "source": "official",
+   "url": "https://billstatus.ls.state.ms.us/documents/2026/html/HB/1200-1299/HB1224SG.htm",
+   "quote": "A civil penalty imposed under this section for a violation of Section 11-79-5 may be in an amount equal to Ten Thousand Dollars ($10,000.00) per instance",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Websites where more than one third of the material is harmful to minors must use reasonable age verification (18+) and may not keep identifying data after granting access.",
+   "applies_to": "commercial adult-content websites",
+   "law": "SB 2346 (2023)",
+   "article": "§§ 2-3; Miss. Code § 11-77-1 et seq.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://billstatus.ls.state.ms.us/documents/2023/html/SB/2300-2399/SB2346SG.htm",
+   "quote": "shall not retain any identifying information of the individual after access has been granted to the material.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-online",
+   "rule": "An adult-content site that fails to verify age is liable to individuals for damages from a minor's access, with court costs and attorney fees; there is also liability for knowingly keeping verification data.",
+   "applies_to": "commercial adult-content websites",
+   "law": "SB 2346 (2023)",
+   "article": "§ 3(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://billstatus.ls.state.ms.us/documents/2023/html/SB/2300-2399/SB2346SG.htm",
+   "quote": "shall be liable to an individual for damages resulting from a minor's accessing the material, including court costs and reasonable attorney fees",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "From 1 July 2023 anyone 18 or older can make binding contracts affecting personal property, mortgages and real property, although the general age of majority in statutes remains 21.",
+   "applies_to": "all businesses contracting with 18-20 year olds",
+   "law": "SB 2073 (2023)",
+   "article": "§ 1; Miss. Code § 93-19-13",
+   "status": "in force",
+   "source": "official",
+   "url": "https://billstatus.ls.state.ms.us/documents/2023/html/SB/2001-2099/SB2073SG.htm",
+   "quote": "All persons eighteen (18) years of age or older, if not otherwise disqualified, or prohibited by law, shall have the capacity to enter into binding contractual relationships affecting personal property",
+   "read": "2026-12-29",
+   "note": "Whether a pure service contract (for example a membership) is covered is not stated expressly."
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "Where a statute says 'minor' it means anyone under 21, except that for contracts affecting personal or real property it means under 18.",
+   "applies_to": "statutes using the word minor",
+   "law": "SB 2073 (2023)",
+   "article": "§ 2; Miss. Code § 1-3-27",
+   "status": "in force",
+   "source": "official",
+   "url": "https://billstatus.ls.state.ms.us/documents/2023/html/SB/2001-2099/SB2073SG.htm",
+   "quote": "shall include any person, male or female, under twenty-one (21) years of age.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "A debt or contract made under 18 binds afterwards only if the person ratifies it, after turning 18, in a signed writing.",
+   "applies_to": "all businesses contracting with minors",
+   "law": "SB 2073 (2023)",
+   "article": "§ 3; Miss. Code § 15-3-11",
+   "status": "in force",
+   "source": "official",
+   "url": "https://billstatus.ls.state.ms.us/documents/2023/html/SB/2001-2099/SB2073SG.htm",
+   "quote": "unless such promise or ratification shall be made by some writing, signed by the person to be charged therewith. The full age of ratification shall be eighteen (18) years of age.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "Notify affected residents of a breach without unreasonable delay, after investigating; no notice if the business reasonably finds that harm is unlikely. No fixed day count.",
+   "applies_to": "anyone conducting business in Mississippi",
+   "law": "Mississippi breach notification statute",
+   "article": "Miss. Code § 75-24-29",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://unicourt.github.io/cic-code-ms/transforms/ms/ocms/r72/gov.ms.code.title.75.html",
+   "quote": "Notification shall not be required if, after an appropriate investigation, the person reasonably determines that the breach will not likely result in harm to the affected individuals.",
+   "read": "2026-12-29",
+   "note": "Private consolidated copy (2018); check later amendments."
+  },
+  {
+   "topic": "breach",
+   "rule": "A service that holds data it does not own must tell the owner or licensee as soon as practicable after discovering a breach where data was or is believed taken for fraudulent purposes.",
+   "applies_to": "processors and vendors",
+   "law": "Mississippi breach notification statute",
+   "article": "Miss. Code § 75-24-29",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://unicourt.github.io/cic-code-ms/transforms/ms/ocms/r72/gov.ms.code.title.75.html",
+   "quote": "shall notify the owner or licensee of the information of any breach of the security of the data as soon as practicable following its discovery",
+   "read": "2026-12-29",
+   "note": "Private consolidated copy (2018); check later amendments."
+  },
+  {
+   "topic": "breach",
+   "rule": "Failure to notify is an unfair trade practice enforced by the Attorney General; there is no private right of action.",
+   "applies_to": "anyone conducting business in Mississippi",
+   "law": "Mississippi breach notification statute",
+   "article": "Miss. Code § 75-24-29",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://unicourt.github.io/cic-code-ms/transforms/ms/ocms/r72/gov.ms.code.title.75.html",
+   "quote": "shall constitute an unfair trade practice and shall be enforced by the Attorney General; however, nothing in this section may be construed to create a private right of action.",
+   "read": "2026-12-29",
+   "note": "Private consolidated copy (2018); check later amendments."
+  },
+  {
+   "topic": "breach",
+   "rule": "Substitute notice (email, website, statewide media) is allowed if cost exceeds $5,000, more than 5,000 people are affected, or contact data is missing.",
+   "applies_to": "anyone conducting business in Mississippi",
+   "law": "Mississippi breach notification statute",
+   "article": "Miss. Code § 75-24-29",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://unicourt.github.io/cic-code-ms/transforms/ms/ocms/r72/gov.ms.code.title.75.html",
+   "quote": "that the affected class of subject persons to be notified exceeds five thousand (5,000) individuals or the person does not have sufficient contact information",
+   "read": "2026-12-29",
+   "note": "Private consolidated copy (2018); check later amendments."
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "Recording or intercepting a communication is not an offence or a civil wrong under state law if one party consents, unless done for a criminal or tortious purpose.",
+   "applies_to": "anyone recording calls or chats",
+   "law": "Miss. Code (interception of communications)",
+   "article": "Miss. Code § 41-29-531",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://unicourt.github.io/cic-code-ms/transforms/ms/ocms/r72/gov.ms.code.title.41.html",
+   "quote": "if the person is a party to the communication, or if one (1) of the parties to the communication has given prior consent to the interception unless the communication is intercepted for the purpose of committing any criminal or tortious act",
+   "read": "2026-12-29",
+   "note": "Private consolidated copy (release of 2018); check later amendments."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Telephone and text solicitations to Mississippi consumers need the federal Do Not Call registry data; numbers listed there or registered before 1 July 2023 must not be solicited.",
+   "applies_to": "telemarketers and text marketers",
+   "law": "Mississippi Telephone Solicitation Act",
+   "article": "§ 77-3-707 (HB 1225, 2023)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://billstatus.ls.state.ms.us/documents/2023/html/HB/1200-1299/HB1225SG.htm",
+   "quote": "a telephone solicitor may not make or cause to be made any telephone solicitation to any consumer in this state who has given notice to the",
+   "read": "2026-12-29",
+   "note": "An established business relationship (current or ended within 6 months) is an exemption."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Authorized solicitations are allowed only 8 a.m. to 8 p.m. Central time, never on Sunday; the caller states name, company and purpose at the start.",
+   "applies_to": "telemarketers and text marketers",
+   "law": "Mississippi Telephone Solicitation Act",
+   "article": "§ 77-3-723 (brought forward by HB 1225, 2023)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://billstatus.ls.state.ms.us/documents/2023/html/HB/1200-1299/HB1225SG.htm",
+   "quote": "Such calls may only be made between the hours of 8:00 a.m. and 8:00 p.m. Central Standard Time. No telephone solicitations may be made on a Sunday.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Blocking caller ID is banned; recorded-voice autodialers may be used only to tell an existing customer about a new product or service.",
+   "applies_to": "telemarketers",
+   "law": "Mississippi Telephone Solicitation Act",
+   "article": "§ 77-3-723(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://billstatus.ls.state.ms.us/documents/2023/html/HB/1200-1299/HB1225SG.htm",
+   "quote": "nor may the person or entity use an automated dialing system or any like system that uses a recorded voice message to communicate with the consumer unless the person or entity has an established business relationship",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "The Attorney General enforces the no-call rules and may impose up to $10,000 per violation; each call is a separate violation.",
+   "applies_to": "telemarketers",
+   "law": "Mississippi Telephone Solicitation Act",
+   "article": "§ 77-3-725 (HB 1225, 2023)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://billstatus.ls.state.ms.us/documents/2023/html/HB/1200-1299/HB1225SG.htm",
+   "quote": "may be subject to a civil penalty not to exceed Ten Thousand Dollars ($10,000.00) for each violation to be assessed and collected by the",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Telephonic sellers register with the Attorney General and post a $75,000 surety bond before doing business in the state.",
+   "applies_to": "telephone sellers",
+   "law": "Mississippi telephonic sales law",
+   "article": "§ 77-3-605 (brought forward by HB 1225, 2023)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://billstatus.ls.state.ms.us/documents/2023/html/HB/1200-1299/HB1225SG.htm",
+   "quote": "Any telephone solicitor shall apply for a certificate of registration from the Office of the Attorney General as a condition for doing business in this state.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "A contract made on an unsolicited sales call is enforceable only if written and signed by the consumer, and the card may not be charged before the signed copy is received; exceptions include a full-refund return policy and prior store visits.",
+   "applies_to": "sales made by telephone",
+   "law": "Mississippi telephonic sales law",
+   "article": "§ 77-3-607 (brought forward by HB 1225, 2023)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://billstatus.ls.state.ms.us/documents/2023/html/HB/1200-1299/HB1225SG.htm",
+   "quote": "shall not make or submit any charge to the consumer's credit card account until after the merchant receives from the consumer a copy of the contract",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "A buyer on credit solicited at home may cancel a home solicitation sale until midnight of the third business day after signing.",
+   "applies_to": "consumer credit sales made at the buyer's residence",
+   "law": "Mississippi Home Solicitation Sales Act",
+   "article": "§ 75-66-3",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://unicourt.github.io/cic-code-ms/transforms/ms/ocms/r72/gov.ms.code.title.75.html",
+   "quote": "the buyer has the right to cancel a home solicitation sale until midnight of the third business day after the day at which the buyer signs",
+   "read": "2026-12-29",
+   "note": "Private consolidated copy (release of 2018); check later amendments."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Health spa buyers may cancel within five business days of purchase by written notice, with a full refund; the contract states this in 10-point bold.",
+   "applies_to": "health spas; contracts over four months (nonprofits, schools and martial-arts schools excluded)",
+   "law": "Mississippi health spa law",
+   "article": "Miss. Code § 75-83-5",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://unicourt.github.io/cic-code-ms/transforms/ms/ocms/r72/gov.ms.code.title.75.html",
+   "quote": "Every purchaser of a membership shall be entitled to cancel his or her contract within five (5) business days by notifying the health spa in writing",
+   "read": "2026-12-29",
+   "note": "Private consolidated copy (release of 2018); check later amendments."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Health spa contracts may not exceed 36 months, and must release the member or estate from payment on death or disability, refunding unused prepayments.",
+   "applies_to": "health spas",
+   "law": "Mississippi health spa law",
+   "article": "Miss. Code § 75-83-5",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://unicourt.github.io/cic-code-ms/transforms/ms/ocms/r72/gov.ms.code.title.75.html",
+   "quote": "No health spa contract shall have a duration for a longer period than thirty-six (36) months",
+   "read": "2026-12-29",
+   "note": "Private consolidated copy (release of 2018); check later amendments."
+  },
+  {
+   "topic": "memberships",
+   "rule": "A noncompliant health spa contract, or one signed on false or misleading information, is void; buyer waivers are void.",
+   "applies_to": "health spas",
+   "law": "Mississippi health spa law",
+   "article": "Miss. Code § 75-83-5",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://unicourt.github.io/cic-code-ms/transforms/ms/ocms/r72/gov.ms.code.title.75.html",
+   "quote": "Any health spa contract which does not comply with the applicable provisions of this chapter shall be void and unenforceable as contrary to public policy.",
+   "read": "2026-12-29",
+   "note": "Private consolidated copy (release of 2018); check later amendments."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Before selling memberships a health spa registers with the Attorney General and keeps a $25,000 surety bond or cash deposit.",
+   "applies_to": "health spas covered by the chapter",
+   "law": "Mississippi health spa law",
+   "article": "Miss. Code § 75-83-3",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://unicourt.github.io/cic-code-ms/transforms/ms/ocms/r72/gov.ms.code.title.75.html",
+   "quote": "Every health spa shall maintain a bond issued by a surety company authorized to do business in this state. The principal sum of the bond shall be Twenty-five Thousand Dollars ($25,000.00).",
+   "read": "2026-12-29",
+   "note": "Private consolidated copy (release of 2018); check later amendments."
+  },
+  {
+   "topic": "pricing",
+   "rule": "It is deceptive to misstate the reasons for, existence of or amounts of price reductions, or to advertise goods or services with intent not to sell them as advertised.",
+   "applies_to": "all sellers",
+   "law": "Mississippi Consumer Protection Act",
+   "article": "Miss. Code § 75-24-5(2)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://unicourt.github.io/cic-code-ms/transforms/ms/ocms/r72/gov.ms.code.title.75.html",
+   "quote": "Misrepresentations of fact concerning the reasons for, existence of, or amounts of price reductions",
+   "read": "2026-12-29",
+   "note": "Private consolidated copy (release of 2018); check later amendments."
+  },
+  {
+   "topic": "pricing",
+   "rule": "During a declared emergency, prices in the impact area may not exceed those ordinarily charged just before, plus necessary extra costs; knowing violations are crimes and unfair practices.",
+   "applies_to": "all sellers in an emergency area",
+   "law": "Mississippi Consumer Protection Act",
+   "article": "Miss. Code § 75-24-25",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://unicourt.github.io/cic-code-ms/transforms/ms/ocms/r72/gov.ms.code.title.75.html",
+   "quote": "shall not exceed the prices ordinarily charged for comparable goods or services in the same market area at or immediately before the declaration",
+   "read": "2026-12-29",
+   "note": "Private consolidated copy (release of 2018); check later amendments."
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Unfair methods of competition and unfair or deceptive trade practices affecting commerce are prohibited.",
+   "applies_to": "all businesses",
+   "law": "Mississippi Consumer Protection Act",
+   "article": "Miss. Code § 75-24-5(1)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://unicourt.github.io/cic-code-ms/transforms/ms/ocms/r72/gov.ms.code.title.75.html",
+   "quote": "Unfair methods of competition affecting commerce and unfair or deceptive trade practices in or affecting commerce are prohibited.",
+   "read": "2026-12-29",
+   "note": "Private consolidated copy (release of 2018); check later amendments."
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "A consumer who bought or leased for personal use and lost money may sue, but only after a reasonable attempt at an informal dispute program approved by the Attorney General; class actions are barred.",
+   "applies_to": "consumer purchases",
+   "law": "Mississippi Consumer Protection Act",
+   "article": "Miss. Code § 75-24-15",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://unicourt.github.io/cic-code-ms/transforms/ms/ocms/r72/gov.ms.code.title.75.html",
+   "quote": "In any private action brought under this chapter, the plaintiff must have first made a reasonable attempt to resolve any claim through an informal dispute settlement program approved by the Attorney General.",
+   "read": "2026-12-29",
+   "note": "Private consolidated copy (release of 2018); check later amendments."
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "For knowing and willful violations the Attorney General may recover up to $10,000 per violation, plus costs and fees.",
+   "applies_to": "all businesses",
+   "law": "Mississippi Consumer Protection Act",
+   "article": "Miss. Code § 75-24-19",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://unicourt.github.io/cic-code-ms/transforms/ms/ocms/r72/gov.ms.code.title.75.html",
+   "quote": "the Attorney General, upon petition to the court, may recover on behalf of the state a civil penalty in a sum not to exceed Ten Thousand Dollars ($10,000.00) per violation.",
+   "read": "2026-12-29",
+   "note": "Private consolidated copy (release of 2018); check later amendments."
+  },
+  {
+   "topic": "ai",
+   "rule": "It is a crime to share a deepfake of a candidate within 90 days of an election without consent and with intent to harm; a clear disclaimer is a defence and the depicted person may seek an injunction.",
+   "applies_to": "anyone sharing election deepfakes; platforms largely excluded",
+   "law": "SB 2577 (2024)",
+   "article": "§ 1; Miss. Code Title 97, ch. 13",
+   "status": "in force",
+   "source": "official",
+   "url": "https://billstatus.ls.state.ms.us/documents/2024/html/SB/2500-2599/SB2577SG.htm",
+   "quote": "the person knows or has actual knowledge that the item being disseminated is a digitization",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "A health spa buyer harmed by material misrepresentations may sue, and may recover punitive damages and attorney fees.",
+   "applies_to": "health spas",
+   "law": "Mississippi health spa law",
+   "article": "Miss. Code § 75-83-9",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://unicourt.github.io/cic-code-ms/transforms/ms/ocms/r72/gov.ms.code.title.75.html",
+   "quote": "Health spas shall be prohibited from making any material misrepresentations to current members, prospective members or purchasers of membership contract",
+   "read": "2026-12-29",
+   "note": "Private consolidated copy (release of 2018); check later amendments."
+  },
+  {
+   "topic": "pricing",
+   "rule": "A health spa keeps a price list of every membership plan, shows it to each prospect, and may not sell a plan that is not on it and in its registration.",
+   "applies_to": "health spas",
+   "law": "Mississippi health spa law",
+   "article": "Miss. Code § 75-83-7",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://unicourt.github.io/cic-code-ms/transforms/ms/ocms/r72/gov.ms.code.title.75.html",
+   "quote": "A health spa is prohibited from selling a membership plan not included in this list and in the registration statement filed with the Attorney General",
+   "read": "2026-12-29",
+   "note": "Private consolidated copy (release of 2018); check later amendments."
+  }
+ ],
+ "opinions": [
+  {
+   "topic": "consumer-act",
+   "question": "Can a consumer sue over a misleading privacy statement in Mississippi?",
+   "view": "A privacy misrepresentation may fit the private remedy only with a consumer purchase, ascertainable loss and prior resort to an Attorney-General-approved dispute program; a missed breach notice is for the Attorney General alone.",
+   "author": "Steven Obiajulu",
+   "firm": "OpenAgreements (lawyer admitted in New York, not Mississippi)",
+   "title": "Mississippi Consumer Privacy Law",
+   "url": "https://openagreements.org/practice-guides/privacy/us/mississippi",
+   "date": "2026-06-12",
+   "read": "2026-12-29"
+  }
+ ],
+ "none_found": [
+  {
+   "topic": "comprehensive-privacy",
+   "looked_in": [
+    "https://billstatus.lbo.ms.gov/sessions/2026/measures/print?scope=current&allResults=true&sort=number&pageSize=50",
+    "https://billstatus.lbo.ms.gov/sessions/2023/measures/print?scope=current&allResults=true&sort=number&pageSize=50"
+   ],
+   "note": "No general consumer privacy act found. SB 2015 and HB 1051 (2026) died in committee; earlier bills also died."
+  },
+  {
+   "topic": "biometrics",
+   "looked_in": [
+    "https://billstatus.lbo.ms.gov/sessions/2023/measures/print?scope=current&allResults=true&sort=number&pageSize=50",
+    "https://billstatus.lbo.ms.gov/sessions/2026/measures/print?scope=current&allResults=true&sort=number&pageSize=50"
+   ],
+   "note": "No biometric privacy statute found; the 2023 Biometric Identifiers Privacy Act bill died in committee."
+  },
+  {
+   "topic": "assessments-officer",
+   "looked_in": [
+    "https://billstatus.lbo.ms.gov/sessions/2026/measures/print?scope=current&allResults=true&sort=number&pageSize=50",
+    "https://billstatus.ls.state.ms.us/documents/2024/html/HB/1100-1199/HB1126SG.htm"
+   ],
+   "note": "No general duty of data protection assessments or privacy officer found. The minors act asks for a harm-mitigation strategy (see minors-online)."
+  },
+  {
+   "topic": "opt-out-signals",
+   "looked_in": [
+    "https://billstatus.lbo.ms.gov/sessions/2026/measures/print?scope=current&allResults=true&sort=number&pageSize=50"
+   ],
+   "note": "No law requiring browser opt-out signals found."
+  },
+  {
+   "topic": "data-brokers",
+   "looked_in": [
+    "https://billstatus.lbo.ms.gov/sessions/2025/measures/print?scope=current&allResults=true&sort=number&pageSize=50",
+    "https://billstatus.lbo.ms.gov/sessions/2026/measures/print?scope=current&allResults=true&sort=number&pageSize=50"
+   ],
+   "note": "No data broker registration law found in the bill lists searched."
+  },
+  {
+   "topic": "auto-renewal",
+   "looked_in": [
+    "https://billstatus.lbo.ms.gov/sessions/2026/measures/print?scope=current&allResults=true&sort=number&pageSize=50",
+    "https://unicourt.github.io/cic-code-ms/transforms/ms/ocms/r72/gov.ms.code.title.75.html"
+   ],
+   "note": "No automatic renewal law found. HB 378, HB 511, HB 987 and SB 2392 (2026) died in committee."
+  },
+  {
+   "topic": "gift-cards",
+   "looked_in": [
+    "https://unicourt.github.io/cic-code-ms/transforms/ms/ocms/r72/gov.ms.code.title.75.html",
+    "https://billstatus.lbo.ms.gov/sessions/2024/measures/print?scope=current&allResults=true&sort=number&pageSize=50",
+    "https://billstatus.lbo.ms.gov/sessions/2025/measures/print?scope=current&allResults=true&sort=number&pageSize=50",
+    "https://billstatus.lbo.ms.gov/sessions/2026/measures/print?scope=current&allResults=true&sort=number&pageSize=50"
+   ],
+   "note": "No state gift card statute found in the consumer chapter copy or these bill lists; federal rules apply. Unclaimed-property treatment not checked."
+  }
+ ],
+ "not_read": []
+}

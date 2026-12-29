@@ -9,6 +9,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Alabama](../us/al.md) | no national rule found | | |
 | [Alaska](../us/ak.md) | Businesses must adopt written policies for destroying records with personal information and take reasonable measures on disposal. | Businesses and government agencies | 45.48.530 |
 | [Arizona](../us/az.md) | no national rule found | | |
+| [Arkansas](../us/ar.md) | no national rule found | | |
 | [California](../us/ca.md) | Businesses that buy, receive, sell or share data of 10,000,000+ consumers in a year must publish, by 1 July each year, how many requests they got, granted and refused, and how fast they answered. | CCPA businesses | 11 CCR 7102 |
 | [California](../us/ca.md) | Do a risk assessment before: selling or sharing data; processing sensitive data (except staff pay, benefits, work permits); automated significant decisions; profiling staff, applicants or students by systematic observation, or anyone by presence in a sensitive place; training such tools, or face, emotion or identity recognition. | CCPA businesses | 11 CCR 7150(b) |
 | [California](../us/ca.md) | Review each risk assessment at least every three years and update it within 45 days of a material change. Processing started before 2026 and still running must be assessed by 31 December 2027. Keep assessments as long as the processing continues, or five years if longer. | CCPA businesses | 11 CCR 7155 |
@@ -27,6 +28,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [District of Columbia](../us/dc.md) | Keep reasonable security safeguards suited to the data and the size of the business; contracts must require the same of service providers. No officer or assessment duty was found. | Anyone holding residents' personal information | 28-3852.01(a) |
 | [Florida](../us/fl.md) | Controllers must document data protection assessments for targeted advertising, sale, risky profiling, sensitive data and heightened-risk processing. No privacy officer requirement was found in the part. | Controllers | 501.713(1) |
 | [Georgia](../us/ga.md) | Before discarding records with personal information, shred, erase or make it unreadable, or take steps reasonably ensuring no unauthorised access until destruction. No assessment, officer or written programme is required by this section. | Businesses disposing of customer records | 10-15-2 |
+| [Hawaii](../us/hi.md) | no national rule found | | |
 | [Idaho](../us/id.md) | no national rule found | | |
 | [Illinois](../us/il.md) | **not read** | | |
 | [Indiana](../us/in.md) | **not read** | | |
@@ -42,6 +44,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Minnesota](../us/mn.md) | Document compliance policies, naming the chief privacy officer or other person primarily responsible, including a data inventory and security practices. | Controllers | 325M.18(a) |
 | [Minnesota](../us/mn.md) | Do and document a data privacy and protection assessment for targeted advertising, sale, sensitive data, heightened-risk processing and risky profiling; give it to the attorney general on demand. | Controllers | 325M.18(b) |
 | [Minnesota](../us/mn.md) | Keep reasonable administrative, technical and physical security, including an inventory of the data. | Controllers | 325M.16 subd. 2(c) |
+| [Mississippi](../us/ms.md) | no national rule found | | |
 | [Missouri](../us/mo.md) | Do not publicly display Social Security numbers, require them over unsecured connections or as the only website login, or use them (or their last four digits) as employee numbers. | Non-government persons and entities | 407.1355.1 |
 | [Montana](../us/mt.md) | Data protection assessments are required for targeted advertising, sale, risky profiling and sensitive data. | Controllers within the thresholds | 30-14-2814(1) |
 | [Montana](../us/mt.md) | Since 1 October 2025, assess heightened risks to minors, mitigate them, and keep the record for 3 years after processing ends or until the service closes, whichever is longer. | Online services with known minors; no size threshold | 30-14-2819 |
@@ -80,4 +83,5 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Virginia](../us/va.md) | Keep reasonable administrative, technical and physical security. No privacy officer duty is stated. | Covered controllers | 59.1-578(A)(3) |
 | [Washington](../us/wa.md) | Health data needs access limits and reasonable security practices; no statute read requires an assessment or a privacy officer. | Regulated entities and small businesses | 19.373.050(1) |
 | [West Virginia](../us/wv.md) | no national rule found | | |
+| [Wisconsin](../us/wi.md) | no national rule found | | |
 | [Wyoming](../us/wy.md) | no national rule found | | |

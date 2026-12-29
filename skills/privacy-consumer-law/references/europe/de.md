@@ -37,32 +37,32 @@ Authorities: [State (Länder) data protection authorities, coordinated in the Da
 
 ## contract-capacity
 
-- Full age is 18. `europe/de/burgerliches-gesetzbuch-bgb/2`
+- Full age is 18. `europe/de/BGB/2`
   - Who: Natural persons
   - Law: Bürgerliches Gesetzbuch (BGB), 2 · [official text](https://www.gesetze-im-internet.de/bgb/__2.html), read 2026-12-29
   - «Die Volljährigkeit tritt mit der Vollendung des 18. Lebensjahres ein.»
-- A child under 7 has no legal capacity; its declarations of intent are void. `europe/de/burgerliches-gesetzbuch-bgb/104`
+- A child under 7 has no legal capacity; its declarations of intent are void. `europe/de/BGB/104`
   - Who: Any contract with a child
   - Law: Bürgerliches Gesetzbuch (BGB), 104 · [official text](https://www.gesetze-im-internet.de/bgb/__104.html), read 2026-12-29
   - «Geschäftsunfähig ist: 1. wer nicht das siebente Lebensjahr vollendet hat»
-- Minors from 7 to 17 have limited capacity, governed by sections 107 to 113. `europe/de/burgerliches-gesetzbuch-bgb/106`
+- Minors from 7 to 17 have limited capacity, governed by sections 107 to 113. `europe/de/BGB/106`
   - Who: Contracts with minors
   - Law: Bürgerliches Gesetzbuch (BGB), 106 · [official text](https://www.gesetze-im-internet.de/bgb/__106.html), read 2026-12-29
   - «Ein Minderjähriger, der das siebente Lebensjahr vollendet hat, ist nach Maßgabe der §§ 107 bis 113 in der Geschäftsfähigkeit beschränkt.»
-- A minor needs the legal representative's consent for any declaration that does not bring only a legal advantage, so a paid sign-up needs it. `europe/de/burgerliches-gesetzbuch-bgb/107`
+- A minor needs the legal representative's consent for any declaration that does not bring only a legal advantage, so a paid sign-up needs it. `europe/de/BGB/107`
   - Who: Paid contracts with minors
   - Law: Bürgerliches Gesetzbuch (BGB), 107 · [official text](https://www.gesetze-im-internet.de/bgb/__107.html), read 2026-12-29
   - «Der Minderjährige bedarf zu einer Willenserklärung, durch die er nicht lediglich einen rechtlichen Vorteil erlangt, der Einwilligung seines gesetzlichen Vertreters.»
-- If the other party asks the representative to ratify, ratification can only be declared to that party, within two weeks of the request; silence counts as refusal. `europe/de/burgerliches-gesetzbuch-bgb/108(2)`
+- If the other party asks the representative to ratify, ratification can only be declared to that party, within two weeks of the request; silence counts as refusal. `europe/de/BGB/108(2)`
   - Who: Businesses holding a contract signed by a minor
   - Law: Bürgerliches Gesetzbuch (BGB), 108(2) · [official text](https://www.gesetze-im-internet.de/bgb/__108.html), read 2026-12-29
   - «Fordert der andere Teil den Vertreter zur Erklärung über die Genehmigung auf, so kann die Erklärung nur ihm gegenüber erfolgen; eine vor der Aufforderung dem Minderjährigen gegenüber erklärte Genehmigung oder Verweigerung der Genehmigung wird unwirksam. Die Genehmigung kann nur bis zum Ablauf von zwei Wochen nach dem Empfang der Aufforderung erklärt werden; wird sie nicht erklärt, so gilt sie als verweigert.»
-- A minor's contract without consent is valid once performed with money given for that purpose or for free use (pocket money). Promised or future instalments are not covered. `europe/de/burgerliches-gesetzbuch-bgb/110`
+- A minor's contract without consent is valid once performed with money given for that purpose or for free use (pocket money). Promised or future instalments are not covered. `europe/de/BGB/110`
   - Who: Low-value sales to minors
   - Law: Bürgerliches Gesetzbuch (BGB), 110 · [official text](https://www.gesetze-im-internet.de/bgb/__110.html), read 2026-12-29
   - «Ein von dem Minderjährigen ohne Zustimmung des gesetzlichen Vertreters geschlossener Vertrag gilt als von Anfang an wirksam, wenn der Minderjährige die vertragsmäßige Leistung mit Mitteln bewirkt, die ihm zu diesem Zweck oder zu freier Verfügung von dem Vertreter oder mit dessen Zustimmung von einem Dritten überlassen worden sind.»
   - Note: The text requires the performance to have been made ("bewirkt").
-- Parents represent their child jointly; a declaration addressed to the child needs to reach only one parent. `europe/de/burgerliches-gesetzbuch-bgb/1629(1)`
+- Parents represent their child jointly; a declaration addressed to the child needs to reach only one parent. `europe/de/BGB/1629(1)`
   - Who: Contracts for children
   - Law: Bürgerliches Gesetzbuch (BGB), 1629(1) · [official text](https://www.gesetze-im-internet.de/bgb/__1629.html), read 2026-12-29
   - «Die elterliche Sorge umfasst die Vertretung des Kindes. Die Eltern vertreten das Kind gemeinschaftlich;»
@@ -250,7 +250,7 @@ Authorities: [State (Länder) data protection authorities, coordinated in the Da
 
 ## consumer-definition
 
-- A consumer is a natural person acting mainly outside their trade or self-employed profession. `europe/de/burgerliches-gesetzbuch-bgb/13`
+- A consumer is a natural person acting mainly outside their trade or self-employed profession. `europe/de/BGB/13`
   - Who: All contracts
   - Law: Bürgerliches Gesetzbuch (BGB), 13 · [official text](https://www.gesetze-im-internet.de/bgb/__13.html), read 2026-12-29
   - «Verbraucher ist jede natürliche Person, die ein Rechtsgeschäft zu Zwecken abschließt, die überwiegend weder ihrer gewerblichen noch ihrer selbständigen beruflichen Tätigkeit zugerechnet werden können.»
@@ -258,26 +258,26 @@ Authorities: [State (Länder) data protection authorities, coordinated in the Da
   - Who: Collective redress claims
   - Law: Verbraucherrechtedurchsetzungsgesetz (VDuG), 1(2) · [official text](https://www.gesetze-im-internet.de/vdug/__1.html), read 2026-12-29
   - «Kleine Unternehmen gelten als Verbraucher im Sinne dieses Gesetzes. Kleine Unternehmen sind solche, die weniger als 10 Personen beschäftigen und deren Jahresumsatz oder Jahresbilanz 2 Millionen Euro»
-- Consumer-contract rules also apply where the consumer provides or promises personal data instead of paying, with statutory exceptions. `europe/de/burgerliches-gesetzbuch-bgb/312(1a)`
+- Consumer-contract rules also apply where the consumer provides or promises personal data instead of paying, with statutory exceptions. `europe/de/BGB/312(1a)`
   - Who: Free services paid with data
   - Law: Bürgerliches Gesetzbuch (BGB), 312(1a) · [official text](https://www.gesetze-im-internet.de/bgb/__312.html), read 2026-12-29
   - «auch auf Verbraucherverträge anzuwenden, bei denen der Verbraucher dem Unternehmer personenbezogene Daten bereitstellt oder sich hierzu verpflichtet.»
 
 ## precontract
 
-- Consumer web shops must say, at the latest when ordering starts, whether delivery restrictions exist and which payment methods are accepted. `europe/de/burgerliches-gesetzbuch-bgb/312j(1)`
+- Consumer web shops must say, at the latest when ordering starts, whether delivery restrictions exist and which payment methods are accepted. `europe/de/BGB/312j(1)`
   - Who: Online sellers
   - Law: Bürgerliches Gesetzbuch (BGB), 312j(1) · [official text](https://www.gesetze-im-internet.de/bgb/__312j.html), read 2026-12-29
   - «spätestens bei Beginn des Bestellvorgangs klar und deutlich anzugeben, ob Lieferbeschränkungen bestehen und welche Zahlungsmittel akzeptiert werden.»
-- The order button must show only the words 'zahlungspflichtig bestellen' or an equally unambiguous wording; otherwise no contract is formed for the consumer. `europe/de/burgerliches-gesetzbuch-bgb/312j(3)-(4)`
+- The order button must show only the words 'zahlungspflichtig bestellen' or an equally unambiguous wording; otherwise no contract is formed for the consumer. `europe/de/BGB/312j(3)-(4)`
   - Who: Online sellers
   - Law: Bürgerliches Gesetzbuch (BGB), 312j(3)-(4) · [official text](https://www.gesetze-im-internet.de/bgb/__312j.html), read 2026-12-29
   - «nichts anderem als den Wörtern „zahlungspflichtig bestellen … Ein Vertrag nach Absatz 2 kommt nur zustande»
-- Extra payments beyond the main price must be agreed expressly; online, a pre-set option does not make them part of the contract. `europe/de/burgerliches-gesetzbuch-bgb/312a(3)`
+- Extra payments beyond the main price must be agreed expressly; online, a pre-set option does not make them part of the contract. `europe/de/BGB/312a(3)`
   - Who: Traders contracting with consumers
   - Law: Bürgerliches Gesetzbuch (BGB), 312a(3) · [official text](https://www.gesetze-im-internet.de/bgb/__312a.html), read 2026-12-29
   - «wenn der Unternehmer die Vereinbarung nicht durch eine Voreinstellung herbeiführt.»
-- A fee for using a payment method is void if there is no common, reasonable free way to pay or it exceeds the trader's cost. `europe/de/burgerliches-gesetzbuch-bgb/312a(4)`
+- A fee for using a payment method is void if there is no common, reasonable free way to pay or it exceeds the trader's cost. `europe/de/BGB/312a(4)`
   - Who: Traders contracting with consumers
   - Law: Bürgerliches Gesetzbuch (BGB), 312a(4) · [official text](https://www.gesetze-im-internet.de/bgb/__312a.html), read 2026-12-29
   - «gängige und zumutbare unentgeltliche Zahlungsmöglichkeit besteht oder 2. das vereinbarte Entgelt über die Kosten hinausgeht, die dem Unternehmer durch die Nutzung des Zahlungsmittels entstehen.»
@@ -285,68 +285,68 @@ Authorities: [State (Länder) data protection authorities, coordinated in the Da
   - Who: Traders contracting with consumers
   - Law: Preisangabenverordnung (PAngV), 3(1) · [official text](https://www.gesetze-im-internet.de/pangv_2022/__3.html), read 2026-12-29
   - «unter Angabe von Preisen wirbt, hat die Gesamtpreise anzugeben.»
-- Standard terms bind a consumer only if the trader expressly points to them, lets the consumer read them reasonably, and the consumer agrees. `europe/de/burgerliches-gesetzbuch-bgb/305(2)`
+- Standard terms bind a consumer only if the trader expressly points to them, lets the consumer read them reasonably, and the consumer agrees. `europe/de/BGB/305(2)`
   - Who: Traders contracting with consumers
   - Law: Bürgerliches Gesetzbuch (BGB), 305(2) · [official text](https://www.gesetze-im-internet.de/bgb/__305.html), read 2026-12-29
   - «werden nur dann Bestandteil eines Vertrags … die andere Vertragspartei ausdrücklich … zumutbarer Weise … mit ihrer Geltung einverstanden ist.»
 
 ## withdrawal
 
-- The withdrawal period is 14 days. `europe/de/burgerliches-gesetzbuch-bgb/355(2)`
+- The withdrawal period is 14 days. `europe/de/BGB/355(2)`
   - Who: Distance and off-premises consumer contracts
   - Law: Bürgerliches Gesetzbuch (BGB), 355(2) · [official text](https://www.gesetze-im-internet.de/bgb/__355.html), read 2026-12-29
   - «Die Widerrufsfrist beträgt 14 Tage.»
-- Without proper information the right of withdrawal still ends at the latest 12 months and 14 days after the normal starting point. `europe/de/burgerliches-gesetzbuch-bgb/356(3)`
+- Without proper information the right of withdrawal still ends at the latest 12 months and 14 days after the normal starting point. `europe/de/BGB/356(3)`
   - Who: Distance and off-premises consumer contracts
   - Law: Bürgerliches Gesetzbuch (BGB), 356(3) · [official text](https://www.gesetze-im-internet.de/bgb/__356.html), read 2026-12-29
   - «Das Widerrufsrecht erlischt spätestens zwölf Monate und 14 Tage»
-- No statutory withdrawal for leisure-activity services where the contract fixes a specific date or period, for example a booked class or event. `europe/de/burgerliches-gesetzbuch-bgb/312g(2)-no-9`
+- No statutory withdrawal for leisure-activity services where the contract fixes a specific date or period, for example a booked class or event. `europe/de/BGB/312g(2)-no-9`
   - Who: Leisure, sport and event bookings
   - Law: Bürgerliches Gesetzbuch (BGB), 312g(2) no 9 · [official text](https://www.gesetze-im-internet.de/bgb/__312g.html), read 2026-12-29
   - «im Zusammenhang mit Freizeitbetätigungen, wenn der Vertrag für die Erbringung einen spezifischen Termin oder Zeitraum vorsieht»
-- Contracts concluded on an online interface need an electronic withdrawal function labelled 'Vertrag widerrufen' or equivalent, permanently available and prominent during the withdrawal period. `europe/de/burgerliches-gesetzbuch-bgb/356a(1)`
+- Contracts concluded on an online interface need an electronic withdrawal function labelled 'Vertrag widerrufen' or equivalent, permanently available and prominent during the withdrawal period. `europe/de/BGB/356a(1)`
   - Who: Online traders
   - Law: Bürgerliches Gesetzbuch (BGB), 356a(1) · [official text](https://www.gesetze-im-internet.de/bgb/__356a.html), read 2026-12-29
   - «Die Widerrufsfunktion muss gut lesbar mit „Vertrag widerrufen»
-- The consumer confirms with a button 'Widerruf bestätigen', and receipt must be confirmed at once on a durable medium with date and time. `europe/de/burgerliches-gesetzbuch-bgb/356a(3)-(4)`
+- The consumer confirms with a button 'Widerruf bestätigen', and receipt must be confirmed at once on a durable medium with date and time. `europe/de/BGB/356a(3)-(4)`
   - Who: Online traders
   - Law: Bürgerliches Gesetzbuch (BGB), 356a(3)-(4) · [official text](https://www.gesetze-im-internet.de/bgb/__356a.html), read 2026-12-29
   - «Diese Bestätigungsfunktion muss gut lesbar und mit „Widerruf bestätigen»
-- After withdrawal, payments received must be returned at the latest within 14 days. `europe/de/burgerliches-gesetzbuch-bgb/357(1)`
+- After withdrawal, payments received must be returned at the latest within 14 days. `europe/de/BGB/357(1)`
   - Who: Traders contracting with consumers
   - Law: Bürgerliches Gesetzbuch (BGB), 357(1) · [official text](https://www.gesetze-im-internet.de/bgb/__357.html), read 2026-12-29
   - «Die empfangenen Leistungen sind spätestens nach 14 Tagen zurückzugewähren.»
-- A consumer who withdraws from a service owes pro-rata value only if they expressly asked for performance to start early and were properly informed. `europe/de/burgerliches-gesetzbuch-bgb/357a(2)`
+- A consumer who withdraws from a service owes pro-rata value only if they expressly asked for performance to start early and were properly informed. `europe/de/BGB/357a(2)`
   - Who: Services started during the withdrawal period
   - Law: Bürgerliches Gesetzbuch (BGB), 357a(2) · [official text](https://www.gesetze-im-internet.de/bgb/__357a.html), read 2026-12-29
   - «der Verbraucher von dem Unternehmer ausdrücklich verlangt hat, dass mit der Leistung vor Ablauf der Widerrufsfrist begonnen»
 
 ## renewal
 
-- In consumer standard terms for recurring goods or services, a term binding the customer for more than two years is invalid. `europe/de/burgerliches-gesetzbuch-bgb/309-no-9(a)`
+- In consumer standard terms for recurring goods or services, a term binding the customer for more than two years is invalid. `europe/de/BGB/309-no-9(a)`
   - Who: Subscriptions and memberships
   - Law: Bürgerliches Gesetzbuch (BGB), 309 no 9(a) · [official text](https://www.gesetze-im-internet.de/bgb/__309.html), read 2026-12-29
   - «eine den anderen Vertragsteil länger als zwei Jahre bindende Laufzeit»
-- Tacit renewal is valid only as an open-ended contract that the consumer can terminate at any time with at most one month's notice. `europe/de/burgerliches-gesetzbuch-bgb/309-no-9(b)`
+- Tacit renewal is valid only as an open-ended contract that the consumer can terminate at any time with at most one month's notice. `europe/de/BGB/309-no-9(b)`
   - Who: Subscriptions and memberships
   - Law: Bürgerliches Gesetzbuch (BGB), 309 no 9(b) · [official text](https://www.gesetze-im-internet.de/bgb/__309.html), read 2026-12-29
   - «stillschweigende Verlängerung des Vertragsverhältnisses, es sei denn das Vertragsverhältnis wird nur auf unbestimmte Zeit verlängert und dem anderen Vertragsteil wird das Recht eingeräumt, das verlängerte Vertragsverhältnis jederzeit mit einer Frist von höchstens einem Monat zu kündigen, oder c) eine zu Lasten des anderen Vertragsteils längere Kündigungsfrist als einen Monat»
-- The notice needed to stop renewal at the end of the first term may not exceed one month in standard terms. `europe/de/burgerliches-gesetzbuch-bgb/309-no-9(c)`
+- The notice needed to stop renewal at the end of the first term may not exceed one month in standard terms. `europe/de/BGB/309-no-9(c)`
   - Who: Subscriptions and memberships
   - Law: Bürgerliches Gesetzbuch (BGB), 309 no 9(c) · [official text](https://www.gesetze-im-internet.de/bgb/__309.html), read 2026-12-29
   - «längere Kündigungsfrist als einen Monat vor Ablauf der zunächst vorgesehenen Vertragsdauer;»
 
 ## cancellation
 
-- Consumers who can conclude a paid continuing contract online must be given a cancellation button labelled 'Verträge hier kündigen' or equivalent, leading to a confirmation page. `europe/de/burgerliches-gesetzbuch-bgb/312k(1)-(2)`
+- Consumers who can conclude a paid continuing contract online must be given a cancellation button labelled 'Verträge hier kündigen' or equivalent, leading to a confirmation page. `europe/de/BGB/312k(1)-(2)`
   - Who: Online subscriptions
   - Law: Bürgerliches Gesetzbuch (BGB), 312k(1)-(2) · [official text](https://www.gesetze-im-internet.de/bgb/__312k.html), read 2026-12-29
   - «Die Kündigungsschaltfläche muss gut lesbar mit nichts anderem als den Wörtern „Verträge hier kündigen»
-- If the required buttons and confirmation page are missing, the consumer may terminate at any time without notice. `europe/de/burgerliches-gesetzbuch-bgb/312k(6)`
+- If the required buttons and confirmation page are missing, the consumer may terminate at any time without notice. `europe/de/BGB/312k(6)`
   - Who: Online subscriptions
   - Law: Bürgerliches Gesetzbuch (BGB), 312k(6) · [official text](https://www.gesetze-im-internet.de/bgb/__312k.html), read 2026-12-29
   - «jederzeit und ohne Einhaltung einer Kündigungsfrist kündigen.»
-- Either party may end a continuing obligation without notice for good cause. `europe/de/burgerliches-gesetzbuch-bgb/314(1)`
+- Either party may end a continuing obligation without notice for good cause. `europe/de/BGB/314(1)`
   - Who: All continuing contracts
   - Law: Bürgerliches Gesetzbuch (BGB), 314(1) · [official text](https://www.gesetze-im-internet.de/bgb/__314.html), read 2026-12-29
   - «aus wichtigem Grund ohne Einhaltung einer Kündigungsfrist kündigen.»
@@ -361,16 +361,16 @@ Authorities: [State (Länder) data protection authorities, coordinated in the Da
 
 ## price-change
 
-- Standard terms may not raise the price of goods or services due within four months of the contract; continuing contracts are excluded from this particular ban. `europe/de/burgerliches-gesetzbuch-bgb/309-no-1`
+- Standard terms may not raise the price of goods or services due within four months of the contract; continuing contracts are excluded from this particular ban. `europe/de/BGB/309-no-1`
   - Who: Traders contracting with consumers
   - Law: Bürgerliches Gesetzbuch (BGB), 309 no 1 · [official text](https://www.gesetze-im-internet.de/bgb/__309.html), read 2026-12-29
   - «innerhalb von vier Monaten nach Vertragsschluss geliefert oder erbracht werden sollen;»
   - Note: Price clauses in continuing contracts are still tested under section 307.
-- A trader may change a continuously supplied digital product beyond what conformity needs only with a contract clause, a valid reason, no extra cost and clear information. `europe/de/burgerliches-gesetzbuch-bgb/327r(1)`
+- A trader may change a continuously supplied digital product beyond what conformity needs only with a contract clause, a valid reason, no extra cost and clear information. `europe/de/BGB/327r(1)`
   - Who: Digital services and content
   - Law: Bürgerliches Gesetzbuch (BGB), 327r(1) · [official text](https://www.gesetze-im-internet.de/bgb/__327r.html), read 2026-12-29
   - «der Vertrag diese Möglichkeit vorsieht und einen triftigen Grund dafür enthält»
-- If such a change more than trivially impairs access or use, the consumer may terminate free of charge within 30 days. `europe/de/burgerliches-gesetzbuch-bgb/327r(3)`
+- If such a change more than trivially impairs access or use, the consumer may terminate free of charge within 30 days. `europe/de/BGB/327r(3)`
   - Who: Digital services and content
   - Law: Bürgerliches Gesetzbuch (BGB), 327r(3) · [official text](https://www.gesetze-im-internet.de/bgb/__327r.html), read 2026-12-29
   - «so kann der Verbraucher den Vertrag innerhalb von 30 Tagen unentgeltlich beenden.»
@@ -384,42 +384,42 @@ Authorities: [State (Länder) data protection authorities, coordinated in the Da
 
 ## unfair-terms
 
-- Standard terms that unreasonably disadvantage the other party are void, including unclear or incomprehensible ones; this also applies between businesses. `europe/de/burgerliches-gesetzbuch-bgb/307(1)`
+- Standard terms that unreasonably disadvantage the other party are void, including unclear or incomprehensible ones; this also applies between businesses. `europe/de/BGB/307(1)`
   - Who: All users of standard terms
   - Law: Bürgerliches Gesetzbuch (BGB), 307(1) · [official text](https://www.gesetze-im-internet.de/bgb/__307.html), read 2026-12-29
   - «Bestimmungen in Allgemeinen Geschäftsbedingungen sind unwirksam, wenn sie den Vertragspartner des Verwenders entgegen den Geboten von Treu und Glauben unangemessen benachteiligen. Eine unangemessene Benachteiligung kann sich auch daraus ergeben, dass die Bestimmung nicht klar und verständlich ist.»
-- The strict clause blacklists of sections 308 and 309 do not apply to terms used towards businesses, though section 307 does. `europe/de/burgerliches-gesetzbuch-bgb/310(1)`
+- The strict clause blacklists of sections 308 and 309 do not apply to terms used towards businesses, though section 307 does. `europe/de/BGB/310(1)`
   - Who: Business-to-business terms
   - Law: Bürgerliches Gesetzbuch (BGB), 310(1) · [official text](https://www.gesetze-im-internet.de/bgb/__310.html), read 2026-12-29
   - «finden keine Anwendung auf Allgemeine Geschäftsbedingungen, die gegenüber einem Unternehmer … verwendet werden.»
-- A clause requiring a stricter form than text form (for example a signed letter) for consumer notices is invalid, so cancellation by email must be accepted. `europe/de/burgerliches-gesetzbuch-bgb/309-no-13`
+- A clause requiring a stricter form than text form (for example a signed letter) for consumer notices is invalid, so cancellation by email must be accepted. `europe/de/BGB/309-no-13`
   - Who: Consumer standard terms
   - Law: Bürgerliches Gesetzbuch (BGB), 309 no 13 · [official text](https://www.gesetze-im-internet.de/bgb/__309.html), read 2026-12-29
   - «strengere Form als die Textform»
 
 ## guarantee
 
-- Claims for defects in ordinary movable goods are time-barred after two years. `europe/de/burgerliches-gesetzbuch-bgb/438(1)-no-3`
+- Claims for defects in ordinary movable goods are time-barred after two years. `europe/de/BGB/438(1)-no-3`
   - Who: Sellers of goods
   - Law: Bürgerliches Gesetzbuch (BGB), 438(1) no 3 · [official text](https://www.gesetze-im-internet.de/bgb/__438.html), read 2026-12-29
   - «und dessen Mangelhaftigkeit verursacht hat, und 3. im Übrigen in zwei Jahren.»
-- In consumer sales, a defect showing within one year of delivery is presumed to have existed then. `europe/de/burgerliches-gesetzbuch-bgb/477(1)`
+- In consumer sales, a defect showing within one year of delivery is presumed to have existed then. `europe/de/BGB/477(1)`
   - Who: Sellers of goods to consumers
   - Law: Bürgerliches Gesetzbuch (BGB), 477(1) · [official text](https://www.gesetze-im-internet.de/bgb/__477.html), read 2026-12-29
   - «innerhalb eines Jahres seit Gefahrübergang»
-- A consumer sale cannot shorten limitation below two years; for used goods one year is possible only by express, separate agreement made after specific notice. `europe/de/burgerliches-gesetzbuch-bgb/476(2)`
+- A consumer sale cannot shorten limitation below two years; for used goods one year is possible only by express, separate agreement made after specific notice. `europe/de/BGB/476(2)`
   - Who: Sellers of used and new goods
   - Law: Bürgerliches Gesetzbuch (BGB), 476(2) · [official text](https://www.gesetze-im-internet.de/bgb/__476.html), read 2026-12-29
   - «von weniger als zwei Jahren, bei gebrauchten Waren von weniger als einem Jahr führt. … ausdrücklich und gesondert vereinbart»
-- Where a consumer sale defect is repaired, the limitation period is extended once by twelve months. `europe/de/burgerliches-gesetzbuch-bgb/475e(5)`
+- Where a consumer sale defect is repaired, the limitation period is extended once by twelve months. `europe/de/BGB/475e(5)`
   - Who: Sellers of goods to consumers
   - Law: Bürgerliches Gesetzbuch (BGB), 475e(5) · [official text](https://www.gesetze-im-internet.de/bgb/__475e.html), read 2026-12-29
   - «verlängert sich die ursprüngliche Verjährungsfrist von Ansprüchen wegen eines Mangels einmalig um zwölf Monate.»
-- Claims for defects in digital products are time-barred after two years. `europe/de/burgerliches-gesetzbuch-bgb/327j(1)`
+- Claims for defects in digital products are time-barred after two years. `europe/de/BGB/327j(1)`
   - Who: Digital content and services
   - Law: Bürgerliches Gesetzbuch (BGB), 327j(1) · [official text](https://www.gesetze-im-internet.de/bgb/__327j.html), read 2026-12-29
   - «Ansprüche verjähren in zwei Jahren. Die Verjährung beginnt mit der Bereitstellung.»
-- For digital products, a defect showing within one year of supply is presumed to have existed then; for continuous supply the presumption covers the whole period. `europe/de/burgerliches-gesetzbuch-bgb/327k`
+- For digital products, a defect showing within one year of supply is presumed to have existed then; for continuous supply the presumption covers the whole period. `europe/de/BGB/327k`
   - Who: Digital content and services
   - Law: Bürgerliches Gesetzbuch (BGB), 327k · [official text](https://www.gesetze-im-internet.de/bgb/__327k.html), read 2026-12-29
   - «innerhalb eines Jahres seit seiner Bereitstellung»
@@ -461,7 +461,7 @@ Authorities: [State (Länder) data protection authorities, coordinated in the Da
   - Who: Traders contracting with consumers
   - Law: Verbraucherstreitbeilegungsgesetz (VSBG), 37(1) · [official text](https://www.gesetze-im-internet.de/vsbg/__37.html), read 2026-12-29
   - «Der Hinweis muss in Textform gegeben werden.»
-- A contract-related phone line may not cost the consumer more than the basic telecom charge. `europe/de/burgerliches-gesetzbuch-bgb/312a(5)`
+- A contract-related phone line may not cost the consumer more than the basic telecom charge. `europe/de/BGB/312a(5)`
   - Who: Traders contracting with consumers
   - Law: Bürgerliches Gesetzbuch (BGB), 312a(5) · [official text](https://www.gesetze-im-internet.de/bgb/__312a.html), read 2026-12-29
   - «über eine Rufnummer anruft, die der Unternehmer für solche Zwecke bereithält»

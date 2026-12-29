@@ -13,8 +13,9 @@
 `<!-- decision -->`
 
 - For each product: yes, or the exact exception and why it fits. The exceptions are read narrowly.
+- A subscription to an app or to streaming that changes or adapts is a service, not digital content: the exception for downloads does not fit.
 
-Law: `acts/eu-consumer/CRD/9(1)`, `acts/eu-consumer/CRD/16(a)`, `acts/eu-consumer/CRD/16(l)`, `acts/eu-consumer/CRD/16(m)`
+Law: [CRD 9(1)](../acts/eu-consumer.md#crd-9-1), [CRD 16(a)](../acts/eu-consumer.md#crd-16-a), [CRD 16(l)](../acts/eu-consumer.md#crd-16-l), [CRD 16(m)](../acts/eu-consumer.md#crd-16-m), [C-234-25 operative part](../acts/forms-signatures.md#c-234-25-operative-part)
 
 ## Instructions
 
@@ -22,7 +23,7 @@ Law: `acts/eu-consumer/CRD/9(1)`, `acts/eu-consumer/CRD/16(a)`, `acts/eu-consume
 
 - Fill in the official model instructions of Annex I of the directive, in the buyer's language. Do not rewrite them.
 
-Law: `acts/eu-consumer/CRD/6(1)(h)`, `acts/eu-consumer/CRD/10(1)`
+Law: [CRD 6(1)(h)](../acts/eu-consumer.md#crd-6-1-h), [CRD 10(1)](../acts/eu-consumer.md#crd-10-1)
 
 ## Model form
 
@@ -32,7 +33,7 @@ Law: `acts/eu-consumer/CRD/6(1)(h)`, `acts/eu-consumer/CRD/10(1)`
 
 The official form, in 24 languages: [official texts](../../documents/official/buttons.md). Whole and unchanged.
 
-Law: `acts/eu-consumer/CRD/11(1)`, `acts/eu-consumer/CRD/6(1)(h)`
+Law: [CRD 11(1)](../acts/eu-consumer.md#crd-11-1), [CRD 6(1)(h)](../acts/eu-consumer.md#crd-6-1-h)
 
 ## The two screens
 
@@ -42,7 +43,7 @@ Law: `acts/eu-consumer/CRD/11(1)`, `acts/eu-consumer/CRD/6(1)(h)`
 
 > Link: «Withdraw from the contract here». Button on the second screen: «Confirm withdrawal».
 
-Law: `acts/eu-consumer/CRD/11a(1)`, `acts/eu-consumer/CRD/11a(2)`, `acts/eu-consumer/CRD/11a(3)`
+Law: [CRD 11a(1)](../acts/eu-consumer.md#crd-11a-1), [CRD 11a(2)](../acts/eu-consumer.md#crd-11a-2), [CRD 11a(3)](../acts/eu-consumer.md#crd-11a-3)
 
 ## Receipt
 
@@ -52,4 +53,4 @@ Law: `acts/eu-consumer/CRD/11a(1)`, `acts/eu-consumer/CRD/11a(2)`, `acts/eu-cons
 
 > We received your withdrawal from [[contract]] on [[date]] at [[time]]. We will refund [[amount]] to [[means of payment]] by [[date]].
 
-Law: `acts/eu-consumer/CRD/11a(4)`, `acts/eu-consumer/CRD/13(1)`
+Law: [CRD 11a(4)](../acts/eu-consumer.md#crd-11a-4), [CRD 13(1)](../acts/eu-consumer.md#crd-13-1)

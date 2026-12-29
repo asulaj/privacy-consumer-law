@@ -327,11 +327,14 @@
      "if": "sells",
      "say": [
       "A request and an acknowledgement in one sentence, in a box that is not ticked. It is contract law, not data protection: keep it away from the consents above.",
-      "With a free trial change the sentence: nobody pays for free days. Say when the paid part starts and what can still be undone then."
+      "With a free trial change the sentence: nobody pays for free days. Say when the paid part starts and what can still be undone then.",
+      "For an app or streaming subscription never write that the right is lost at the start: the Court of Justice says it is a service. Only a real download or file can end it, with its own three steps."
      ],
      "law": [
       "acts/eu-consumer/CRD/8(8)",
-      "acts/forms-signatures/Commission-2011-83/section-5.6.1"
+      "acts/forms-signatures/Commission-2011-83/section-5.6.1",
+      "acts/forms-signatures/C-234-25/operative-part",
+      "acts/eu-consumer/CRD/16(m)"
      ],
      "model": "☐ I ask to start now, before the 14 days end. If I change my mind I pay for the days used, and once the service has been fully provided I can no longer withdraw."
     },
@@ -548,7 +551,7 @@
       "acts/eu-consumer/RomeI/6(2)",
       "acts/eu-consumer/BrusselsI/18(1)",
       "acts/eu-consumer/BrusselsI/18(2)",
-      "acts/eu-consumer/directive-2013-11-eu-on-consumer/13(1)-(2)",
+      "acts/eu-consumer/ADR/13(1)-(2)",
       "acts/eu-consumer/regulation-eu-2024-3228/1"
      ]
     },
@@ -583,13 +586,15 @@
      "id": "decision",
      "title": "Does the right exist?",
      "say": [
-      "For each product: yes, or the exact exception and why it fits. The exceptions are read narrowly."
+      "For each product: yes, or the exact exception and why it fits. The exceptions are read narrowly.",
+      "A subscription to an app or to streaming that changes or adapts is a service, not digital content: the exception for downloads does not fit."
      ],
      "law": [
       "acts/eu-consumer/CRD/9(1)",
       "acts/eu-consumer/CRD/16(a)",
       "acts/eu-consumer/CRD/16(l)",
-      "acts/eu-consumer/CRD/16(m)"
+      "acts/eu-consumer/CRD/16(m)",
+      "acts/forms-signatures/C-234-25/operative-part"
      ]
     },
     {
@@ -1049,7 +1054,7 @@
      ],
      "law": [
       "acts/eu-privacy/GDPR/30(5)-(current-text)",
-      "acts/eu-privacy/regulation-eu-2026-2835-amending/1(2)-new-GDPR-30(5)",
+      "acts/eu-privacy/GDPR-2026-2835/1(2)-new-GDPR-30(5)",
       "acts/eu-privacy/GDPR/5(2)"
      ]
     },
@@ -1838,7 +1843,7 @@
      ],
      "law": [
       "acts/us-federal/ftc-act/15-U.S.C.-45(a)(1)",
-      "acts/us-federal/ftc-act-health-breach/FTC-press-release-1-February-2023"
+      "acts/us-federal/HBNR/FTC-press-release-1-February-2023"
      ]
     },
     {
@@ -1859,8 +1864,8 @@
       "Under 13: the full notice of the COPPA rule, or how you keep them out if the product is not for them."
      ],
      "law": [
-      "acts/us-federal/coppa-rule/16-CFR-312.4(d)",
-      "acts/us-federal/coppa-rule/16-CFR-312.10"
+      "acts/us-federal/COPPA-rule/16-CFR-312.4(d)",
+      "acts/us-federal/COPPA-rule/16-CFR-312.10"
      ]
     },
     {
@@ -1896,7 +1901,7 @@
       "Its own link, apart from the general policy, with what the state's law lists: categories, purposes, sources, sharing, rights."
      ],
      "law": [
-      "acts/us-federal/ftc-health-breach-notification/16-CFR-318.2"
+      "acts/us-federal/HBNR/16-CFR-318.2"
      ]
     },
     {
@@ -1906,7 +1911,7 @@
       "To collect beyond what is needed, and to share. For selling, a signed authorisation where the state wants it."
      ],
      "law": [
-      "acts/us-federal/ftc-health-breach-notification/16-CFR-318.2-(breach-of-security)"
+      "acts/us-federal/HBNR/16-CFR-318.2-(breach-of-security)"
      ]
     },
     {
@@ -1916,9 +1921,9 @@
       "Who is told, and by when."
      ],
      "law": [
-      "acts/us-federal/ftc-health-breach-notification/16-CFR-318.3(a)",
-      "acts/us-federal/ftc-health-breach-notification/16-CFR-318.4(a)",
-      "acts/us-federal/ftc-health-breach-notification/16-CFR-318.6(a)"
+      "acts/us-federal/HBNR/16-CFR-318.3(a)",
+      "acts/us-federal/HBNR/16-CFR-318.4(a)",
+      "acts/us-federal/HBNR/16-CFR-318.6(a)"
      ]
     }
    ],
@@ -1948,8 +1953,8 @@
       "That it renews, price, period, how to stop, last day. Before the card is asked."
      ],
      "law": [
-      "acts/us-federal/restore-online-shoppers/15-U.S.C.-8403(1)",
-      "acts/us-federal/restore-online-shoppers/15-U.S.C.-8403(2)"
+      "acts/us-federal/ROSCA/15-U.S.C.-8403(1)",
+      "acts/us-federal/ROSCA/15-U.S.C.-8403(2)"
      ],
      "model": "Renews every [[period]] at [[price]] until you cancel. Cancel in [[place]] before [[date]]. ☐ I agree to be charged each [[period]]."
     },
@@ -1960,7 +1965,7 @@
       "A copy they can keep, with the way to cancel, and the reminders of the state."
      ],
      "law": [
-      "acts/us-federal/restore-online-shoppers/15-U.S.C.-8403(3)"
+      "acts/us-federal/ROSCA/15-U.S.C.-8403(3)"
      ]
     },
     {
@@ -1980,7 +1985,7 @@
       "Nothing that forbids or punishes honest reviews."
      ],
      "law": [
-      "acts/us-federal/consumer-review-fairness-act/15-U.S.C.-45b(b)(1)"
+      "acts/us-federal/CRFA/15-U.S.C.-45b(b)(1)"
      ]
     }
    ],

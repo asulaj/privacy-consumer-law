@@ -82,6 +82,7 @@ Compare all by question (EU and EEA countries):
 - [Alabama](us/al.md): 45 rules, 1 opinions, 1 not read. Checked 2026-12-29
 - [Alaska](us/ak.md): 31 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Arizona](us/az.md): 42 rules, 1 opinions, 0 not read. Checked 2026-12-29
+- [Arkansas](us/ar.md): 45 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [California](us/ca.md): 227 rules, 3 opinions, 2 not read. Checked 2026-12-29
 - [Colorado](us/co.md): 76 rules, 1 opinions, 1 not read. Checked 2026-12-29
 - [Connecticut](us/ct.md): 57 rules, 1 opinions, 0 not read. Checked 2026-12-29
@@ -89,6 +90,7 @@ Compare all by question (EU and EEA countries):
 - [District of Columbia](us/dc.md): 37 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Florida](us/fl.md): 58 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Georgia](us/ga.md): 62 rules, 0 opinions, 0 not read. Checked 2026-12-29
+- [Hawaii](us/hi.md): 42 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Idaho](us/id.md): 36 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Illinois](us/il.md): 47 rules, 1 opinions, 5 not read. Checked 2026-12-29
 - [Indiana](us/in.md): 22 rules, 0 opinions, 11 not read. Checked 2026-12-29
@@ -100,6 +102,7 @@ Compare all by question (EU and EEA countries):
 - [Maryland](us/md.md): 51 rules, 2 opinions, 0 not read. Checked 2026-12-29
 - [Michigan](us/mi.md): 46 rules, 0 opinions, 7 not read. Checked 2026-12-29
 - [Minnesota](us/mn.md): 53 rules, 1 opinions, 0 not read. Checked 2026-12-29
+- [Mississippi](us/ms.md): 40 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Missouri](us/mo.md): 30 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Montana](us/mt.md): 44 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Nevada](us/nv.md): 49 rules, 2 opinions, 2 not read. Checked 2026-12-29
@@ -123,6 +126,7 @@ Compare all by question (EU and EEA countries):
 - [Virginia](us/va.md): 55 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Washington](us/wa.md): 54 rules, 1 opinions, 1 not read. Checked 2026-12-29
 - [West Virginia](us/wv.md): 31 rules, 1 opinions, 0 not read. Checked 2026-12-29
+- [Wisconsin](us/wi.md): 34 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Wyoming](us/wy.md): 30 rules, 0 opinions, 0 not read. Checked 2026-12-29
 
 Compare all by question (US states):

@@ -18,35 +18,35 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
 
 ## ai-definition
 
-- Software is an «AI system» when it runs on a machine with some autonomy and infers, from what it receives, how to produce outputs such as predictions, content, recommendations or decisions that can influence physical or virtual surroundings. Learning after release is possible but not required. `acts/eu-ai-act/AIAct/3(1)`
+- <a id="aiact-3-1"></a>Software is an «AI system» when it runs on a machine with some autonomy and infers, from what it receives, how to produce outputs such as predictions, content, recommendations or decisions that can influence physical or virtual surroundings. Learning after release is possible but not required. `acts/eu-ai-act/AIAct/3(1)`
   - Who: any software
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 3(1) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions that can influence physical or virtual environments»
-- Software that only follows rules written entirely by people to run operations automatically is not meant to be an AI system. The ability to infer is what separates AI from ordinary software. `acts/eu-ai-act/AIAct-recitals/recital-12`
+- <a id="aiact-recitals-recital-12"></a>Software that only follows rules written entirely by people to run operations automatically is not meant to be an AI system. The ability to infer is what separates AI from ordinary software. `acts/eu-ai-act/AIAct-recitals/recital-12`
   - Who: software based on hand-written rules
   - Law: AI Act, Regulation (EU) 2024/1689, recitals (as published), recital 12 · [official text](http://publications.europa.eu/resource/cellar/dc8116a1-3fe6-11ef-865a-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «should not cover systems that are based on the rules defined solely by natural persons to automatically execute operations»
-- The Commission leaves out basic data processing (sorting a database, calculating in a spreadsheet) and results reachable with a basic statistical rule, such as always predicting the historical average. This is guidance: only the Court of Justice gives a binding reading. `acts/eu-ai-act/commission-guidelines-on-the/section-5.2-paragraphs-46-to-49`
+- <a id="guidelines-definition-section-5-2-paragraphs-46-to-49"></a>The Commission leaves out basic data processing (sorting a database, calculating in a spreadsheet) and results reachable with a basic statistical rule, such as always predicting the historical average. This is guidance: only the Court of Justice gives a binding reading. `acts/eu-ai-act/Guidelines-definition/section-5.2-paragraphs-46-to-49`
   - Who: databases, spreadsheets, dashboards, simple forecasts
   - Law: Commission Guidelines on the definition of an AI system, C(2025) 5053 final, 29 July 2025 (FINAL text, not binding), section 5.2, paragraphs 46 to 49 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/112455), read 2026-12-29
   - «Basic data processing system refers to a system that follows predefined, explicit instructions or operations»
 
 ## scope
 
-- The act applies to a provider that places an AI system on the EU market or puts it into service in the EU, or places a general-purpose model on that market, wherever the provider is established. `acts/eu-ai-act/AIAct/2(1)(a)`
+- <a id="aiact-2-1-a"></a>The act applies to a provider that places an AI system on the EU market or puts it into service in the EU, or places a general-purpose model on that market, wherever the provider is established. `acts/eu-ai-act/AIAct/2(1)(a)`
   - Who: providers anywhere in the world
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 2(1)(a) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «irrespective of whether those providers are established or located within the Union or in a third country»
-- The act applies to deployers established or located in the EU (article 2(1)(b)). A provider or deployer outside the EU is covered as well when the output of its AI system is used in the EU. `acts/eu-ai-act/AIAct/2(1)(b)-and-(c)`
+- <a id="aiact-2-1-b-and-c"></a>The act applies to deployers established or located in the EU (article 2(1)(b)). A provider or deployer outside the EU is covered as well when the output of its AI system is used in the EU. `acts/eu-ai-act/AIAct/2(1)(b)-and-(c)`
   - Who: deployers in the EU, non-EU providers and deployers
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 2(1)(b) and (c) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «where the output produced by the AI system is used in the Union»
-- The act does not replace the GDPR or the ePrivacy rules: both keep applying in full to personal data processed by an AI system. Consumer and product safety law stay untouched too (article 2(9)). `acts/eu-ai-act/AIAct/2(7)-and-2(9)`
+- <a id="aiact-2-7-and-2-9"></a>The act does not replace the GDPR or the ePrivacy rules: both keep applying in full to personal data processed by an AI system. Consumer and product safety law stay untouched too (article 2(9)). `acts/eu-ai-act/AIAct/2(7)-and-2(9)`
   - Who: anyone processing personal data with AI
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 2(7) and 2(9) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «this Regulation shall not affect Regulation (EU) 2016/679»
   - Note: The only adjustments are the narrow special rules of articles 4a and 59.
-- Countries and the EU may keep or adopt rules that protect workers better when employers use AI. Check national labour law as well. `acts/eu-ai-act/AIAct/2(11)`
+- <a id="aiact-2-11"></a>Countries and the EU may keep or adopt rules that protect workers better when employers use AI. Check national labour law as well. `acts/eu-ai-act/AIAct/2(11)`
   - Who: employers using AI
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 2(11) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «maintaining or introducing laws, regulations or administrative provisions which are more favourable to workers in terms of protecting their rights in respect of the use of AI systems by employers»
@@ -62,7 +62,7 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
   - Who: private individuals
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 2(10) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «does not apply to obligations of deployers who are natural persons using AI systems in the course of a purely personal non-professional activity»
-- The personal-use exemption stops where money starts: the Commission treats an activity from which a person regularly earns as professional. `acts/eu-ai-act/commission-guidelines-on/section-2.5.3-paragraph-34`
+- The personal-use exemption stops where money starts: the Commission treats an activity from which a person regularly earns as professional. `acts/eu-ai-act/Guidelines-bans/section-2.5.3-paragraph-34`
   - Who: freelancers, creators, sellers
   - Law: Commission Guidelines on prohibited AI practices, C(2025) 5052 final, 29 July 2025 (FINAL text, not binding), section 2.5.3, paragraph 34 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/112367), read 2026-12-29
   - «Any activity through which a natural person gains an economic benefit on a regular basis … should be considered as a ‘professional’ activity»
@@ -81,15 +81,15 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
 
 ## role
 
-- A «provider» is whoever develops an AI system or model, or has it developed, and places it on the market or puts it into service under its own name or trademark. Being free of charge changes nothing. `acts/eu-ai-act/AIAct/3(3)`
+- <a id="aiact-3-3"></a>A «provider» is whoever develops an AI system or model, or has it developed, and places it on the market or puts it into service under its own name or trademark. Being free of charge changes nothing. `acts/eu-ai-act/AIAct/3(3)`
   - Who: anyone building an AI product
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 3(3) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «places it on the market or puts the AI system into service under its own name or trademark, whether for payment or free of charge»
-- A «deployer» is whoever uses an AI system under its own authority, except in a personal non-professional activity. `acts/eu-ai-act/AIAct/3(4)`
+- <a id="aiact-3-4"></a>A «deployer» is whoever uses an AI system under its own authority, except in a personal non-professional activity. `acts/eu-ai-act/AIAct/3(4)`
   - Who: any business using an AI tool
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 3(4) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «using an AI system under its authority except where the AI system is used in the course of a personal non-professional activity»
-- Staff are not deployers. When employees use an AI tool under the company's instructions, the company is the deployer. `acts/eu-ai-act/commission-guidelines-on-the/section-2-paragraph-14`
+- <a id="guidelines-art50-section-2-paragraph-14"></a>Staff are not deployers. When employees use an AI tool under the company's instructions, the company is the deployer. `acts/eu-ai-act/Guidelines-Art50/section-2-paragraph-14`
   - Who: employers and their staff
   - Law: Commission Guidelines on the transparency obligations of Article 50, C(2026) 7702 final, 5 November 2026 (FINAL text, not binding), section 2, paragraph 14 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/131215), read 2026-12-29
   - «the individual employees that act under the instructions and under the control of that legal person … should not be considered as separate deployers for that system»
@@ -97,15 +97,15 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
   - Who: EU companies reselling AI made by others
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 3(6) and 3(7) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «places on the market an AI system that bears the name or trademark of a natural or legal person established in a third country»
-- Putting your name or trademark on a high-risk AI system that is already on the market makes you its provider, with all provider duties, unless a contract allocates the duties differently. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/25(1)(a)`
+- <a id="aiact-25-1-a"></a>Putting your name or trademark on a high-risk AI system that is already on the market makes you its provider, with all provider duties, unless a contract allocates the duties differently. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/25(1)(a)`
   - Who: white-label sellers and brands
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 25(1)(a) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «they put their name or trademark on a high-risk AI system already placed on the market»
-- Substantially modifying a high-risk AI system, so that it stays high-risk, makes you its provider. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/25(1)(b)`
+- <a id="aiact-25-1-b"></a>Substantially modifying a high-risk AI system, so that it stays high-risk, makes you its provider. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/25(1)(b)`
   - Who: companies adapting someone else's high-risk system
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 25(1)(b) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «they make a substantial modification to a high-risk AI system»
-- Changing the intended purpose of an AI system that was not high-risk, including a general-purpose one, so that it becomes high-risk makes you the provider. Example: turning a general chatbot into a tool that ranks job candidates. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/25(1)(c)`
+- <a id="aiact-25-1-c"></a>Changing the intended purpose of an AI system that was not high-risk, including a general-purpose one, so that it becomes high-risk makes you the provider. Example: turning a general chatbot into a tool that ranks job candidates. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/25(1)(c)`
   - Who: builders on top of general-purpose AI
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 25(1)(c) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «they modify the intended purpose of an AI system, including a general-purpose AI system, which has not been classified as high-risk»
@@ -114,21 +114,21 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
   - Who: suppliers of high-risk systems
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 25(4) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «shall, by written agreement, specify the necessary information, capabilities, technical access and other assistance»
-- A company that takes someone else's generative system, modifies it and puts it into service under its own name is the provider for the transparency duties too. `acts/eu-ai-act/commission-guidelines-on-the/footnote-to-the-provider-section`
+- A company that takes someone else's generative system, modifies it and puts it into service under its own name is the provider for the transparency duties too. `acts/eu-ai-act/Guidelines-Art50/footnote-to-the-provider-section`
   - Who: companies building on a third-party generative system
   - Law: Commission Guidelines on the transparency obligations of Article 50, C(2026) 7702 final, 5 November 2026 (FINAL text, not binding), footnote to the provider section · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/131215), read 2026-12-29
   - «takes an already existing generative AI system placed on the market by another provider and modifies that system (e.g. with new training data)»
-- «Intended purpose» is the use the provider specifies in the instructions for use, in promotional or sales material and statements, and in the technical documentation. Your own marketing can therefore make a product high-risk. `acts/eu-ai-act/AIAct/3(12)`
+- <a id="aiact-3-12"></a>«Intended purpose» is the use the provider specifies in the instructions for use, in promotional or sales material and statements, and in the technical documentation. Your own marketing can therefore make a product high-risk. `acts/eu-ai-act/AIAct/3(12)`
   - Who: providers writing marketing, instructions and documentation
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 3(12) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «the use for which an AI system is intended by the provider, including the specific context and conditions of use … promotional or sales materials»
   - Note: The article does not name terms of service. Only the Commission's DRAFT guidelines speak of them: see section 2, paragraph 12.
-- The act looks at the purpose the provider specifies (article 3(12)). DRAFT guidelines: if your material presents a multi-purpose system as usable for anything and does not consistently exclude high-risk uses, those uses count as intended. One line in the terms excluding them is not enough when the rest promotes them. **[proposal]** `acts/eu-ai-act/commission-draft-guidelines-on/section-2-paragraph-12`
+- The act looks at the purpose the provider specifies (article 3(12)). DRAFT guidelines: if your material presents a multi-purpose system as usable for anything and does not consistently exclude high-risk uses, those uses count as intended. One line in the terms excluding them is not enough when the rest promotes them. **[proposal]** `acts/eu-ai-act/DRAFT-high-risk/section-2-paragraph-12`
   - Who: providers of multi-purpose or general-purpose AI systems
   - Law: Commission DRAFT guidelines on high-risk classification, general principles (published 19 May 2026, not adopted), section 2, paragraph 12 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/128559), read 2026-12-29
   - «merely asserting (for example in the terms of service) that high-risk uses are excluded is insufficient to avoid the system from being considered high-risk»
   - Note: DRAFT: the consultation closed on 23 July 2026 and we found no adopted text. The high-risk rules themselves start on 2 December 2027.
-- A company that only commissions an agency to make an advertisement, without deciding or controlling whether and how the agency uses AI, is not the deployer. If you do decide or control it, you can be a deployer, and the duty to disclose a deep fake is then yours too. `acts/eu-ai-act/commission-guidelines-on-the/section-2-paragraph-14#2`
+- A company that only commissions an agency to make an advertisement, without deciding or controlling whether and how the agency uses AI, is not the deployer. If you do decide or control it, you can be a deployer, and the duty to disclose a deep fake is then yours too. `acts/eu-ai-act/Guidelines-Art50/section-2-paragraph-14#2`
   - Who: companies and their agencies
   - Law: Commission Guidelines on the transparency obligations of Article 50, C(2026) 7702 final, 5 November 2026 (FINAL text, not binding), section 2, paragraph 14 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/131215), read 2026-12-29
   - «a company that merely commissions an advertising agency to produce an advertisement, without taking decisions and exercising control over whether and how the advertising agency uses AI in the production process, is not a deployer»
@@ -136,15 +136,15 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
   - Who: providers whose system is reused by others
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 25(2) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «shall no longer be considered to be a provider of that specific AI system … has clearly specified that its AI system is not to be changed into a high-risk AI system»
-- Using an AI tool that you built only inside your own company also counts as «putting into service». If it runs under your name, you are both its provider and its deployer. `acts/eu-ai-act/AIAct/3(11)-read-with-art-3(3)-and-3(4)`
+- <a id="aiact-3-11-read-with-art-3-3-and-3-4"></a>Using an AI tool that you built only inside your own company also counts as «putting into service». If it runs under your name, you are both its provider and its deployer. `acts/eu-ai-act/AIAct/3(11)-read-with-art-3(3)-and-3(4)`
   - Who: companies with in-house AI tools
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 3(11), read with art 3(3) and 3(4) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «the supply of an AI system for first use directly to the deployer or for own use in the Union for its intended purpose»
-- Whoever builds a product on a model made by someone else is a «downstream provider»: the provider of the AI system, not of the model. `acts/eu-ai-act/AIAct/3(68)`
+- <a id="aiact-3-68"></a>Whoever builds a product on a model made by someone else is a «downstream provider»: the provider of the AI system, not of the model. `acts/eu-ai-act/AIAct/3(68)`
   - Who: app builders on third-party models
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 3(68) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «which integrates an AI model, regardless of whether the AI model is provided by themselves and vertically integrated or provided by another entity based on contractual relations»
-- A company that builds a chatbot for its own use and runs it under its own name or trademark is its provider. The duty to tell people that they are talking to AI is then its own, even if it sells no software. `acts/eu-ai-act/commission-guidelines-on-the/section-2-paragraph-11`
+- <a id="guidelines-art50-section-2-paragraph-11"></a>A company that builds a chatbot for its own use and runs it under its own name or trademark is its provider. The duty to tell people that they are talking to AI is then its own, even if it sells no software. `acts/eu-ai-act/Guidelines-Art50/section-2-paragraph-11`
   - Who: shops, venues and services with their own chatbot
   - Law: Commission Guidelines on the transparency obligations of Article 50, C(2026) 7702 final, 5 November 2026 (FINAL text, not binding), section 2, paragraph 11 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/131215), read 2026-12-29
   - «has developed an interactive AI system (e.g. chatbot) in-house and puts it into service in the Union for its own use and under its name or trademark»
@@ -155,31 +155,31 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
 
 ## prohibited
 
-- Banned since 2 February 2025: AI that uses subliminal, purposefully manipulative or deceptive techniques which appreciably impair people's ability to decide in an informed way, so that they take a decision they would not have taken and that causes, or is likely to cause, significant harm. The effect is enough; intent is not needed. `acts/eu-ai-act/AIAct/5(1)(a)`
+- <a id="aiact-5-1-a"></a>Banned since 2 February 2025: AI that uses subliminal, purposefully manipulative or deceptive techniques which appreciably impair people's ability to decide in an informed way, so that they take a decision they would not have taken and that causes, or is likely to cause, significant harm. The effect is enough; intent is not needed. `acts/eu-ai-act/AIAct/5(1)(a)`
   - Who: all providers and deployers
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 5(1)(a) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «purposefully manipulative or deceptive techniques, with the objective, or the effect of materially distorting the behaviour»
-- Banned since 2 February 2025: AI that exploits weaknesses due to age, disability or a social or economic situation, materially distorting behaviour in a way that causes or is likely to cause significant harm. `acts/eu-ai-act/AIAct/5(1)(b)`
+- <a id="aiact-5-1-b"></a>Banned since 2 February 2025: AI that exploits weaknesses due to age, disability or a social or economic situation, materially distorting behaviour in a way that causes or is likely to cause significant harm. `acts/eu-ai-act/AIAct/5(1)(b)`
   - Who: products used by children, older or poor people
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 5(1)(b) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «exploits any of the vulnerabilities of a natural person or a specific group of persons due to their age, disability or a specific social or economic situation»
-- Banned since 2 December 2026: AI that creates or alters realistic images, video, audio or similar material of an identifiable person's intimate parts or sexual activity without that person's freely given, specific, informed, unambiguous and explicit consent. Article 5(1a) says when a provider or a deployer is caught. `acts/eu-ai-act/AIAct/5(1)(ba)`
+- <a id="aiact-5-1-ba"></a>Banned since 2 December 2026: AI that creates or alters realistic images, video, audio or similar material of an identifiable person's intimate parts or sexual activity without that person's freely given, specific, informed, unambiguous and explicit consent. Article 5(1a) says when a provider or a deployer is caught. `acts/eu-ai-act/AIAct/5(1)(ba)`
   - Who: image, video and voice generators
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 5(1)(ba) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «generates or manipulates realistic images, videos, audio or similar material of an identifiable natural person’s intimate parts»
-- Banned since 2 December 2026: AI that generates or alters child sexual abuse material as defined in EU criminal law, unless national law gives a legal ground for it. `acts/eu-ai-act/AIAct/5(1)(bb)`
+- <a id="aiact-5-1-bb"></a>Banned since 2 December 2026: AI that generates or alters child sexual abuse material as defined in EU criminal law, unless national law gives a legal ground for it. `acts/eu-ai-act/AIAct/5(1)(bb)`
   - Who: image, video and text generators
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 5(1)(bb) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «generates or manipulates material or performance within the meaning of Article 2, points (c) and (e), of Directive 2011/93/EU»
-- For the ban on intimate images and child abuse material, a provider is caught when the system is meant for it, or when such output is a foreseeable, reproducible result and reasonable safety measures are missing. A deployer is caught only when it uses the system for that purpose. `acts/eu-ai-act/AIAct/5(1a)`
+- <a id="aiact-5-1a"></a>For the ban on intimate images and child abuse material, a provider is caught when the system is meant for it, or when such output is a foreseeable, reproducible result and reasonable safety measures are missing. A deployer is caught only when it uses the system for that purpose. `acts/eu-ai-act/AIAct/5(1a)`
   - Who: providers and deployers of generative systems
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 5(1a) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «a reasonably foreseeable and reproducible outcome, without requiring significant technical modification, and the system does not have reasonable and adequate technical safety measures»
-- Safety measures the legislator names for image generators: data cleaning, refusal training, prompt and output controls, content filters, usage limits, abuse detection, and a channel to report and remove. They must fit the system and the state of the art. `acts/eu-ai-act/regulation-eu-2026-1744-amending/recital-12`
+- Safety measures the legislator names for image generators: data cleaning, refusal training, prompt and output controls, content filters, usage limits, abuse detection, and a channel to report and remove. They must fit the system and the state of the art. `acts/eu-ai-act/AI-Omnibus/recital-12`
   - Who: providers of generative systems
   - Law: Regulation (EU) 2026/1744 amending the AI Act (Digital Omnibus on AI), recitals, recital 12 · [official text](http://publications.europa.eu/resource/cellar/b459c07f-86fb-11f1-bf5e-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «data cleaning, refusal training, safe prompt design and output controls, runtime prompt guardrails, content classification and filtering mechanisms, usage restrictions, abuse detection mechanisms, and notice and action mechanisms»
-- Banned since 2 February 2025: social scoring. Rating people over time on social behaviour or personal traits, when the score leads to bad treatment in an unrelated context, or treatment that is unjustified or disproportionate. It binds private companies too. `acts/eu-ai-act/AIAct/5(1)(c)`
+- <a id="aiact-5-1-c"></a>Banned since 2 February 2025: social scoring. Rating people over time on social behaviour or personal traits, when the score leads to bad treatment in an unrelated context, or treatment that is unjustified or disproportionate. It binds private companies too. `acts/eu-ai-act/AIAct/5(1)(c)`
   - Who: platforms, landlords, insurers, public bodies
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 5(1)(c) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «for the evaluation or classification of natural persons or groups of persons over a certain period of time based on their social behaviour»
@@ -187,16 +187,16 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
   - Who: crime-prediction tools
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 5(1)(d) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «based solely on the profiling of a natural person or on assessing their personality traits and characteristics»
-- Banned since 2 February 2025: AI that builds or enlarges facial recognition databases by untargeted scraping of face images from the internet or CCTV. `acts/eu-ai-act/AIAct/5(1)(e)`
+- <a id="aiact-5-1-e"></a>Banned since 2 February 2025: AI that builds or enlarges facial recognition databases by untargeted scraping of face images from the internet or CCTV. `acts/eu-ai-act/AIAct/5(1)(e)`
   - Who: face search and recognition products
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 5(1)(e) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «create or expand facial recognition databases through the untargeted scraping of facial images from the internet or CCTV footage»
-- Banned since 2 February 2025: AI that infers emotions of people at work or in education from their biometric data, except for medical or safety reasons. `acts/eu-ai-act/AIAct/5(1)(f)`
+- <a id="aiact-5-1-f"></a>Banned since 2 February 2025: AI that infers emotions of people at work or in education from their biometric data, except for medical or safety reasons. `acts/eu-ai-act/AIAct/5(1)(f)`
   - Who: employers, schools, HR and classroom tools
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 5(1)(f) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «to infer emotions of a natural person in the areas of workplace and education institutions, except where the use of the AI system is intended to be put in place or into the market for medical or safety reasons»
   - Note: The words «biometric data» come from the definition of emotion recognition system in article 3(39) and recital 44, which the guidelines apply to this ban.
-- Banned since 2 February 2025: AI that sorts individual people by biometric data to infer race, political opinions, union membership, religion or beliefs, sex life or sexual orientation. Labelling or filtering biometric datasets that were lawfully acquired is not covered. `acts/eu-ai-act/AIAct/5(1)(g)`
+- <a id="aiact-5-1-g"></a>Banned since 2 February 2025: AI that sorts individual people by biometric data to infer race, political opinions, union membership, religion or beliefs, sex life or sexual orientation. Labelling or filtering biometric datasets that were lawfully acquired is not covered. `acts/eu-ai-act/AIAct/5(1)(g)`
   - Who: face, voice or body analysis
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 5(1)(g) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «categorise individually natural persons based on their biometric data to deduce or infer their race, political opinions, trade union membership, religious or philosophical beliefs, sex life or sexual orientation»
@@ -204,19 +204,19 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
   - Who: police and those acting for them
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 5(1)(h) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «the use of ‘real-time’ remote biometric identification systems in publicly accessible spaces for the purposes of law enforcement»
-- Commission example: a game that uses AI to study each child's behaviour and builds unpredictable, addictive reward loops can exploit children's vulnerability. Ordinary games, toys and learning apps are not caught in general. `acts/eu-ai-act/commission-guidelines-on/section-3-paragraph-105`
+- <a id="guidelines-bans-section-3-paragraph-105"></a>Commission example: a game that uses AI to study each child's behaviour and builds unpredictable, addictive reward loops can exploit children's vulnerability. Ordinary games, toys and learning apps are not caught in general. `acts/eu-ai-act/Guidelines-bans/section-3-paragraph-105`
   - Who: games and apps used by minors
   - Law: Commission Guidelines on prohibited AI practices, C(2025) 5052 final, 29 July 2025 (FINAL text, not binding), section 3, paragraph 105 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/112367), read 2026-12-29
   - «A game uses AI to analyse children’s individual behaviour and preferences on the basis of which it creates personalised and unpredictable rewards through addictive reinforcement schedules and dopamine-like loops»
-- Commission examples: a call centre may not use webcams or voice analysis to track its employees' emotions. Tracking customers' emotions is outside this ban, but it is on the high-risk list and needs a notice. Use only for an employee's own training is allowed if the results cannot reach HR or affect the job. `acts/eu-ai-act/commission-guidelines-on/section-7-paragraph-254`
+- <a id="guidelines-bans-section-7-paragraph-254"></a>Commission examples: a call centre may not use webcams or voice analysis to track its employees' emotions. Tracking customers' emotions is outside this ban, but it is on the high-risk list and needs a notice. Use only for an employee's own training is allowed if the results cannot reach HR or affect the job. `acts/eu-ai-act/Guidelines-bans/section-7-paragraph-254`
   - Who: call centres and employers
   - Law: Commission Guidelines on prohibited AI practices, C(2025) 5052 final, 29 July 2025 (FINAL text, not binding), section 7, paragraph 254 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/112367), read 2026-12-29
   - «Using webcams and voice recognition systems by a call centre to track their employee’s emotions, such as anger, is prohibited»
-- The exception is narrow. Medical use means a medical device with CE marking; safety means protecting life and health, not preventing theft. General monitoring of stress at work is not allowed, not even when presented as wellbeing. `acts/eu-ai-act/commission-guidelines-on/section-7-paragraph-256-and-following`
+- <a id="guidelines-bans-section-7-paragraph-256-and-following"></a>The exception is narrow. Medical use means a medical device with CE marking; safety means protecting life and health, not preventing theft. General monitoring of stress at work is not allowed, not even when presented as wellbeing. `acts/eu-ai-act/Guidelines-bans/section-7-paragraph-256-and-following`
   - Who: workplace wellbeing tools
   - Law: Commission Guidelines on prohibited AI practices, C(2025) 5052 final, 29 July 2025 (FINAL text, not binding), section 7, paragraph 256 and following · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/112367), read 2026-12-29
   - «The general monitoring of stress levels at the workplace is not permitted»
-- The act asks image generators for reasonable safety measures against intimate images (article 5(1a)). DRAFT guidelines: a switch that lets users turn off the safety filter counts as a trivial change, so the provider stays responsible for intimate images made with the filter off. **[proposal]** `acts/eu-ai-act/commission-draft-addendum-to-the/paragraph-17`
+- The act asks image generators for reasonable safety measures against intimate images (article 5(1a)). DRAFT guidelines: a switch that lets users turn off the safety filter counts as a trivial change, so the provider stays responsible for intimate images made with the filter off. **[proposal]** `acts/eu-ai-act/DRAFT-images/paragraph-17`
   - Who: providers of image generators
   - Law: Commission DRAFT addendum to the guidelines on prohibited practices: intimate images and child abuse material (consultation open until 8 January 2027), paragraph 17 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/135633), read 2026-12-29
   - «An example of a trivial technical modification would be the activation or deactivation of an existing, explicitly configurable safety parameter (e.g. ‘SAFE_MODE’)»
@@ -241,24 +241,24 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
   - Who: AI features in physical products
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 6(1a) and (1b) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «solely used for non-safety related aspects of user assistance, performance optimisation, service efficiency, automation or convenience or quality control shall not qualify as safety components»
-- High-risk, second route: every use listed in Annex III is high-risk, unless the exception of article 6(3) applies. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/6(2)`
+- <a id="aiact-6-2"></a>High-risk, second route: every use listed in Annex III is high-risk, unless the exception of article 6(3) applies. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/6(2)`
   - Who: AI used in the eight Annex III areas
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 6(2) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «AI systems referred to in Annex III shall be considered to be high-risk»
-- An Annex III system escapes high-risk status when it poses no significant risk, also because it does not materially influence the decision. One case is enough: a narrow procedural task; improving finished human work; spotting deviations from past decisions without replacing or influencing them unless a person properly reviews; a preparatory task. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/6(3)(a)-to-(d)`
+- <a id="aiact-6-3-a-to-d"></a>An Annex III system escapes high-risk status when it poses no significant risk, also because it does not materially influence the decision. One case is enough: a narrow procedural task; improving finished human work; spotting deviations from past decisions without replacing or influencing them unless a person properly reviews; a preparatory task. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/6(3)(a)-to-(d)`
   - Who: providers of Annex III systems
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 6(3)(a) to (d) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «narrow procedural task … improve the result of a previously completed human activity … detect decision-making patterns or deviations … preparatory task to an assessment»
   - Note: DRAFT guidelines: the four cases are a closed list and must be read narrowly.
-- The exception never applies when the Annex III system profiles people: then it is always high-risk. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/6(3)-last-subparagraph`
+- <a id="aiact-6-3-last-subparagraph"></a>The exception never applies when the Annex III system profiles people: then it is always high-risk. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/6(3)-last-subparagraph`
   - Who: CV ranking, credit scoring, student or worker monitoring
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 6(3), last subparagraph · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «shall always be considered to be high-risk where the AI system performs profiling of natural persons»
-- A provider who thinks its Annex III system is not high-risk must write down that assessment before release, register in the EU database and show the assessment to the authority on request. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/6(4)`
+- <a id="aiact-6-4"></a>A provider who thinks its Annex III system is not high-risk must write down that assessment before release, register in the EU database and show the assessment to the authority on request. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/6(4)`
   - Who: providers relying on the exception
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 6(4) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «shall document its assessment before that system is placed on the market or put into service»
-- The act excepts a task that only prepares an assessment (article 6(3)(d)). DRAFT guidelines: a tool that gives a specific recommendation or evaluation of the case plays a decisive role, so it is not merely preparatory, even if a person signs the decision. **[proposal]** `acts/eu-ai-act/commission-draft-guidelines-on/article-6(3)(d)-section`
+- The act excepts a task that only prepares an assessment (article 6(3)(d)). DRAFT guidelines: a tool that gives a specific recommendation or evaluation of the case plays a decisive role, so it is not merely preparatory, even if a person signs the decision. **[proposal]** `acts/eu-ai-act/DRAFT-high-risk/article-6(3)(d)-section`
   - Who: decision-support tools
   - Law: Commission DRAFT guidelines on high-risk classification, Annex III (published 19 May 2026, not adopted), article 6(3)(d) section · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/128561), read 2026-12-29
   - «Where the AI system is intended to produce a specific recommendation or evaluation of the case, it plays a decisive role in the assessment or the decision»
@@ -275,7 +275,7 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
   - Who: face, voice and body analysis
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, Annex III, point 1(b) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «biometric categorisation, according to sensitive or protected attributes or characteristics»
-- Biometrics: every AI system meant for emotion recognition is on the high-risk list, whatever the sector. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/Annex-III-point-1(c)`
+- <a id="aiact-annex-iii-point-1-c"></a>Biometrics: every AI system meant for emotion recognition is on the high-risk list, whatever the sector. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/Annex-III-point-1(c)`
   - Who: mood and emotion features using face, voice, heartbeat or typing
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, Annex III, point 1(c) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «AI systems intended to be used for emotion recognition»
@@ -287,7 +287,7 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
   - Who: admission and placement tools
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, Annex III, points 3(a) and 3(c) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «determine access or admission»
-- Education: evaluating learning outcomes is high-risk, also when the result only steers a person's learning path in an institution. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/Annex-III-point-3(b)`
+- <a id="aiact-annex-iii-point-3-b"></a>Education: evaluating learning outcomes is high-risk, also when the result only steers a person's learning path in an institution. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/Annex-III-point-3(b)`
   - Who: grading and adaptive learning tools
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, Annex III, point 3(b) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «evaluate learning outcomes, including when those outcomes are used to steer the learning process»
@@ -295,11 +295,11 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
   - Who: exam proctoring
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, Annex III, point 3(d) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «monitoring and detecting prohibited behaviour of students during tests»
-- Employment: recruiting and selecting people is high-risk, including targeted job ads, filtering applications and evaluating candidates. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/Annex-III-point-4(a)`
+- <a id="aiact-annex-iii-point-4-a"></a>Employment: recruiting and selecting people is high-risk, including targeted job ads, filtering applications and evaluating candidates. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/Annex-III-point-4(a)`
   - Who: hiring tools
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, Annex III, point 4(a) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «recruitment or selection of natural persons, in particular to place targeted job advertisements, to analyse and filter job applications, and to evaluate candidates»
-- Employment: AI that decides on work terms, promotion or dismissal, allocates tasks from individual behaviour or personal traits, or monitors and evaluates workers is high-risk. It covers self-employed platform workers too. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/Annex-III-point-4(b)`
+- <a id="aiact-annex-iii-point-4-b"></a>Employment: AI that decides on work terms, promotion or dismissal, allocates tasks from individual behaviour or personal traits, or monitors and evaluates workers is high-risk. It covers self-employed platform workers too. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/Annex-III-point-4(b)`
   - Who: scheduling, monitoring and performance tools
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, Annex III, point 4(b) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «to allocate tasks based on individual behaviour or personal traits or characteristics or to monitor and evaluate the performance and behaviour of persons in such relationships»
@@ -308,11 +308,11 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
   - Who: public bodies and their suppliers
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, Annex III, point 5(a) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «by public authorities or on behalf of public authorities»
-- Credit: evaluating people's creditworthiness or setting a credit score is high-risk, except to detect financial fraud. Recital 58 explains that such scores decide access to money, housing, electricity and telecoms. DRAFT guidelines (paragraph 297) say that scores for those services are high-risk too, not only scores for loans. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/Annex-III-point-5(b)`
+- <a id="aiact-annex-iii-point-5-b"></a>Credit: evaluating people's creditworthiness or setting a credit score is high-risk, except to detect financial fraud. Recital 58 explains that such scores decide access to money, housing, electricity and telecoms. DRAFT guidelines (paragraph 297) say that scores for those services are high-risk too, not only scores for loans. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/Annex-III-point-5(b)`
   - Who: lenders, instalment sellers, utilities
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, Annex III, point 5(b) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «evaluate the creditworthiness of natural persons or establish their credit score, with the exception of AI systems used for the purpose of detecting financial fraud»
-- Insurance: risk assessment and pricing for individuals is high-risk in life and health insurance only. Recital 58 leaves out AI that EU law provides for to detect fraud or calculate insurers' capital. DRAFT guidelines: car and home insurance are out (paragraph 314); private long-term care insurance and personal pensions are in (paragraph 317). **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/Annex-III-point-5(c)`
+- <a id="aiact-annex-iii-point-5-c"></a>Insurance: risk assessment and pricing for individuals is high-risk in life and health insurance only. Recital 58 leaves out AI that EU law provides for to detect fraud or calculate insurers' capital. DRAFT guidelines: car and home insurance are out (paragraph 314); private long-term care insurance and personal pensions are in (paragraph 317). **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/Annex-III-point-5(c)`
   - Who: life and health insurers
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, Annex III, point 5(c) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «risk assessment and pricing in relation to natural persons in the case of life and health insurance»
@@ -346,27 +346,27 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
 
 ## high-risk-provider-duties
 
-- Run a documented risk management system during the whole life of a high-risk AI system, and consider the impact on people under 18. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/9`
+- <a id="aiact-9"></a>Run a documented risk management system during the whole life of a high-risk AI system, and consider the impact on people under 18. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/9`
   - Who: providers of high-risk AI
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 9 · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «A risk management system shall be established, implemented, documented and maintained in relation to high-risk AI systems»
-- If the system is built by training models with data, the training, validation and test data must be suitable, representative and checked for bias. If no model is trained, the rules apply to the test data only (article 10(6)). **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/10(1)`
+- <a id="aiact-10-1"></a>If the system is built by training models with data, the training, validation and test data must be suitable, representative and checked for bias. If no model is trained, the rules apply to the test data only (article 10(6)). **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/10(1)`
   - Who: providers of high-risk AI
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 10(1) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «shall be developed on the basis of training, validation and testing data sets that meet the quality criteria»
-- Prepare the technical documentation before release, keep it up to date, and keep it for 10 years after release (article 18). The system must also log events automatically (article 12). **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/11(1)-12(1)-and-18(1)`
+- <a id="aiact-11-1-12-1-and-18-1"></a>Prepare the technical documentation before release, keep it up to date, and keep it for 10 years after release (article 18). The system must also log events automatically (article 12). **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/11(1)-12(1)-and-18(1)`
   - Who: providers of high-risk AI
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 11(1), 12(1) and 18(1) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «shall be drawn up before that system is placed on the market»
-- Design the system so that people can effectively oversee it, and stop it, while it is in use. Deliver it with clear instructions that let deployers understand its output and limits (article 13). **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/13(1)-and-14(1)`
+- <a id="aiact-13-1-and-14-1"></a>Design the system so that people can effectively oversee it, and stop it, while it is in use. Deliver it with clear instructions that let deployers understand its output and limits (article 13). **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/13(1)-and-14(1)`
   - Who: providers of high-risk AI
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 13(1) and 14(1) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «effectively overseen by natural persons during the period in which they are in use»
-- Reach an appropriate level of accuracy, robustness and cybersecurity, and keep it. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/15(1)`
+- <a id="aiact-15-1"></a>Reach an appropriate level of accuracy, robustness and cybersecurity, and keep it. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/15(1)`
   - Who: providers of high-risk AI
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 15(1) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «achieve an appropriate level of accuracy, robustness, and cybersecurity, and that they perform consistently in those respects throughout their lifecycle»
-- Have a written quality management system covering compliance, testing, data, incidents and responsibilities, in proportion to the size of the company. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/17(1)`
+- <a id="aiact-17-1"></a>Have a written quality management system covering compliance, testing, data, incidents and responsibilities, in proportion to the size of the company. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/17(1)`
   - Who: providers of high-risk AI
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 17(1) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «put a quality management system in place»
@@ -412,19 +412,19 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
 
 ## high-risk-deployer-duties
 
-- Use the high-risk system according to its instructions, and assign human oversight to people who have the competence, training and authority to do it. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/26(1)-and-26(2)`
+- <a id="aiact-26-1-and-26-2"></a>Use the high-risk system according to its instructions, and assign human oversight to people who have the competence, training and authority to do it. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/26(1)-and-26(2)`
   - Who: deployers of high-risk AI
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 26(1) and 26(2) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «assign human oversight to natural persons who have the necessary competence, training and authority»
-- Keep the automatic logs that are under your control for at least six months, unless other EU or national law, in particular on personal data, says otherwise. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/26(6)`
+- <a id="aiact-26-6"></a>Keep the automatic logs that are under your control for at least six months, unless other EU or national law, in particular on personal data, says otherwise. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/26(6)`
   - Who: deployers of high-risk AI
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 26(6) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «for a period appropriate to the intended purpose of the high-risk AI system, of at least six months»
-- Employers must tell workers and their representatives before using a high-risk AI system at work. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/26(7)`
+- <a id="aiact-26-7"></a>Employers must tell workers and their representatives before using a high-risk AI system at work. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/26(7)`
   - Who: employers
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 26(7) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «deployers who are employers shall inform workers’ representatives and the affected workers that they will be subject to the use of the high-risk AI system»
-- When an Annex III system makes or helps make decisions about people, tell those people that it is being used on them. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/26(11)`
+- <a id="aiact-26-11"></a>When an Annex III system makes or helps make decisions about people, tell those people that it is being used on them. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/26(11)`
   - Who: deployers of Annex III systems
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 26(11) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «shall inform the natural persons that they are subject to the use of the high-risk AI system»
@@ -443,7 +443,7 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
 
 ## fundamental-rights-assessment
 
-- Before first use, assess the impact on fundamental rights and notify the authority: public bodies, private companies providing public services, and users of AI for credit scoring or life and health insurance pricing. Critical infrastructure is excluded. An earlier assessment can be reused, and a GDPR impact assessment can cover its part. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/27(1)-and-27(3)`
+- <a id="aiact-27-1-and-27-3"></a>Before first use, assess the impact on fundamental rights and notify the authority: public bodies, private companies providing public services, and users of AI for credit scoring or life and health insurance pricing. Critical infrastructure is excluded. An earlier assessment can be reused, and a GDPR impact assessment can cover its part. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/27(1)-and-27(3)`
   - Who: public services, lenders, life and health insurers
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 27(1) and 27(3) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «deployers that are bodies governed by public law, or are private entities providing public services, and deployers of high-risk AI systems referred to in points 5 (b) and (c) of Annex III, shall perform an assessment of the impact on fundamental rights»
@@ -452,11 +452,11 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
 
 ## transparency
 
-- Who: the provider of an AI system meant to interact directly with people (chatbot, voice agent, avatar). What: build it so people are informed that they are dealing with AI. Exception: when that is obvious to a reasonably informed, observant person in the context. `acts/eu-ai-act/AIAct/50(1)`
+- <a id="aiact-50-1"></a>Who: the provider of an AI system meant to interact directly with people (chatbot, voice agent, avatar). What: build it so people are informed that they are dealing with AI. Exception: when that is obvious to a reasonably informed, observant person in the context. `acts/eu-ai-act/AIAct/50(1)`
   - Who: chatbots, voice assistants, agents
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 50(1) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «are informed that they are interacting with an AI system, unless this is obvious from the point of view of a natural person who is reasonably well-informed, observant and circumspect»
-- Who: the provider of an AI system that generates audio, images, video or text. What: mark the output in a machine-readable format and make it detectable as artificial. The solution must be as effective and robust as technically feasible. Systems on the market before 2 August 2026 had until 2 December 2026: that extra time is over. `acts/eu-ai-act/AIAct/50(2)`
+- <a id="aiact-50-2"></a>Who: the provider of an AI system that generates audio, images, video or text. What: mark the output in a machine-readable format and make it detectable as artificial. The solution must be as effective and robust as technically feasible. Systems on the market before 2 August 2026 had until 2 December 2026: that extra time is over. `acts/eu-ai-act/AIAct/50(2)`
   - Who: generative AI systems, including general-purpose ones
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 50(2) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «shall ensure that the outputs of the AI system are marked in a machine-readable format and detectable as artificially generated or manipulated»
@@ -465,89 +465,89 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
   - Who: spell checkers, light editors
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 50(2) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «perform an assistive function for standard editing or do not substantially alter the input data provided by the deployer or the semantics thereof»
-- Who: the deployer of an emotion recognition or biometric categorisation system. What: inform the people exposed that the system is operating, and follow the GDPR. `acts/eu-ai-act/AIAct/50(3)`
+- <a id="aiact-50-3"></a>Who: the deployer of an emotion recognition or biometric categorisation system. What: inform the people exposed that the system is operating, and follow the GDPR. `acts/eu-ai-act/AIAct/50(3)`
   - Who: shops, venues, apps reading faces or voices
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 50(3) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «shall inform the natural persons exposed thereto of the operation of the system»
-- Who: the deployer that uses AI to make or alter an image, audio or video that is a deep fake. What: disclose clearly that it is artificial. For evidently artistic, creative, satirical or fictional works, do it in a way that does not spoil the work. `acts/eu-ai-act/AIAct/50(4)-first-subparagraph`
+- <a id="aiact-50-4-first-subparagraph"></a>Who: the deployer that uses AI to make or alter an image, audio or video that is a deep fake. What: disclose clearly that it is artificial. For evidently artistic, creative, satirical or fictional works, do it in a way that does not spoil the work. `acts/eu-ai-act/AIAct/50(4)-first-subparagraph`
   - Who: brands, creators, media, advertisers
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 50(4), first subparagraph · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «constituting a deep fake, shall disclose that the content has been artificially generated or manipulated»
-- A «deep fake» covers more than faces: AI image, audio or video that resembles existing persons, objects, places, entities or events and would falsely seem authentic. `acts/eu-ai-act/AIAct/3(60)`
+- <a id="aiact-3-60"></a>A «deep fake» covers more than faces: AI image, audio or video that resembles existing persons, objects, places, entities or events and would falsely seem authentic. `acts/eu-ai-act/AIAct/3(60)`
   - Who: anyone publishing AI media
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 3(60) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «resembles existing persons, objects, places, entities or events and would falsely appear to a person to be authentic or truthful»
-- Who: the deployer that publishes AI-generated or altered text to inform the public on matters of public interest. What: disclose it. Exception: a human has reviewed it and a person or company holds editorial responsibility. `acts/eu-ai-act/AIAct/50(4)-second-subparagraph`
+- <a id="aiact-50-4-second-subparagraph"></a>Who: the deployer that publishes AI-generated or altered text to inform the public on matters of public interest. What: disclose it. Exception: a human has reviewed it and a person or company holds editorial responsibility. `acts/eu-ai-act/AIAct/50(4)-second-subparagraph`
   - Who: news, public information, reports
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 50(4), second subparagraph · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «has undergone a process of human review or editorial control and where a natural or legal person holds editorial responsibility for the publication of the content»
-- When and how: the information of article 50(1) to (4) must be clear and distinguishable, given at the latest at the first interaction or exposure, and accessible to people with disabilities. `acts/eu-ai-act/AIAct/50(5)`
+- <a id="aiact-50-5"></a>When and how: the information of article 50(1) to (4) must be clear and distinguishable, given at the latest at the first interaction or exposure, and accessible to people with disabilities. `acts/eu-ai-act/AIAct/50(5)`
   - Who: all article 50 duties
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 50(5) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «in a clear and distinguishable manner at the latest at the time of the first interaction or exposure. The information shall conform to the applicable accessibility requirements.»
-- General awareness that chatbots exist does not make AI «obvious». The Commission reads this exception narrowly, especially when vulnerable people may be among the users. `acts/eu-ai-act/commission-guidelines-on-the/section-on-article-50(1)-paragraph-45`
+- General awareness that chatbots exist does not make AI «obvious». The Commission reads this exception narrowly, especially when vulnerable people may be among the users. `acts/eu-ai-act/Guidelines-Art50/section-on-article-50(1)-paragraph-45`
   - Who: chatbots and agents for the general public
   - Law: Commission Guidelines on the transparency obligations of Article 50, C(2026) 7702 final, 5 November 2026 (FINAL text, not binding), section on article 50(1), paragraph 45 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/131215), read 2026-12-29
   - «The general awareness of consumers and other natural … persons that AI systems (including chatbots and agents) exist does not imply that they recognise them in interactions»
-- Not enough alone, according to the Commission: a line in the terms, metadata only, calling the bot «assistant», or a general notice that the site uses AI. `acts/eu-ai-act/commission-guidelines-on-the/section-on-article-50(1)-paragraph-38`
+- <a id="guidelines-art50-section-on-article-50-1-paragraph-38"></a>Not enough alone, according to the Commission: a line in the terms, metadata only, calling the bot «assistant», or a general notice that the site uses AI. `acts/eu-ai-act/Guidelines-Art50/section-on-article-50(1)-paragraph-38`
   - Who: chatbot interfaces
   - Law: Commission Guidelines on the transparency obligations of Article 50, C(2026) 7702 final, 5 November 2026 (FINAL text, not binding), section on article 50(1), paragraph 38 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/131215), read 2026-12-29
   - «Disclosures contained only in terms and conditions, URLs, or documentation (such disclosures may complement, though not replace, in-context disclosure)»
-- One clear, prominent notice before a person's first interaction usually suffices. Reminders are likely needed for children, health advice or AI companions. `acts/eu-ai-act/commission-guidelines-on-the/section-on-article-50(1)-paragraph-40`
+- <a id="guidelines-art50-section-on-article-50-1-paragraph-40"></a>One clear, prominent notice before a person's first interaction usually suffices. Reminders are likely needed for children, health advice or AI companions. `acts/eu-ai-act/Guidelines-Art50/section-on-article-50(1)-paragraph-40`
   - Who: chatbots and companions
   - Law: Commission Guidelines on the transparency obligations of Article 50, C(2026) 7702 final, 5 November 2026 (FINAL text, not binding), section on article 50(1), paragraph 40 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/131215), read 2026-12-29
   - «A single, prominent notification before the first interaction of the AI system with a particular natural person is likely to suffice in most instances»
-- Grammar correction, translation and transcription count as standard editing. Summaries and rewrites that change style, structure and meaning need the machine-readable mark, and so does altering a person's body shape or skin colour in an image. `acts/eu-ai-act/commission-guidelines-on-the/section-on-article-50(2)-paragraphs-90-to-92`
+- <a id="guidelines-art50-section-on-article-50-2-paragraphs-90-to-92"></a>Grammar correction, translation and transcription count as standard editing. Summaries and rewrites that change style, structure and meaning need the machine-readable mark, and so does altering a person's body shape or skin colour in an image. `acts/eu-ai-act/Guidelines-Art50/section-on-article-50(2)-paragraphs-90-to-92`
   - Who: writing assistants, photo editors
   - Law: Commission Guidelines on the transparency obligations of Article 50, C(2026) 7702 final, 5 November 2026 (FINAL text, not binding), section on article 50(2), paragraphs 90 to 92 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/131215), read 2026-12-29
   - «AI-generated summaries of text; paraphrasing or rewriting text that changes style, structure and meaning»
-- A company that builds on someone else's model may rely on marking already done by the model's provider if it complies, but must itself be able to show that its system complies. `acts/eu-ai-act/commission-guidelines-on-the/section-on-article-50(2)-paragraph-74`
+- <a id="guidelines-art50-section-on-article-50-2-paragraph-74"></a>A company that builds on someone else's model may rely on marking already done by the model's provider if it complies, but must itself be able to show that its system complies. `acts/eu-ai-act/Guidelines-Art50/section-on-article-50(2)-paragraph-74`
   - Who: builders on third-party models
   - Law: Commission Guidelines on the transparency obligations of Article 50, C(2026) 7702 final, 5 November 2026 (FINAL text, not binding), section on article 50(2), paragraph 74 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/131215), read 2026-12-29
   - «They may rely on the marking solution implemented by an upstream model provider or a third party providing the solution»
-- The Code of Practice on marking and labelling is voluntary. The Commission and the AI Board confirmed it as adequate to show compliance; whoever does not follow it must prove compliance another way. `acts/eu-ai-act/commission-page-on-the-code-of/Code-of-Practice-final-version-of-June-2026`
+- The Code of Practice on marking and labelling is voluntary. The Commission and the AI Board confirmed it as adequate to show compliance; whoever does not follow it must prove compliance another way. `acts/eu-ai-act/Code-AI-content/Code-of-Practice-final-version-of-June-2026`
   - Who: providers and deployers of generative AI
   - Law: Commission page on the Code of Practice on transparency of AI-generated content (final, voluntary), Code of Practice, final version of June 2026 · [authority](https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content), read 2026-12-29
   - «have confirmed that the code is an adequate voluntary tool»
-- AI agents that book, write, negotiate or buy must be designed to say that they are AI and on whose behalf they act. If you cannot know in advance whether an agent will meet a person, build it to disclose itself whenever that is reasonably likely. `acts/eu-ai-act/commission-guidelines-on-the/section-on-article-50(1)-paragraph-31`
+- <a id="guidelines-art50-section-on-article-50-1-paragraph-31"></a>AI agents that book, write, negotiate or buy must be designed to say that they are AI and on whose behalf they act. If you cannot know in advance whether an agent will meet a person, build it to disclose itself whenever that is reasonably likely. `acts/eu-ai-act/Guidelines-Art50/section-on-article-50(1)-paragraph-31`
   - Who: AI agents
   - Law: Commission Guidelines on the transparency obligations of Article 50, C(2026) 7702 final, 5 November 2026 (FINAL text, not binding), section on article 50(1), paragraph 31 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/131215), read 2026-12-29
   - «they disclose both their artificial nature and the person on whose behalf they are acting»
-- No machine-readable mark is needed for: source code, very short outputs such as labels, captions and alt text, results that only select or rank existing content, and data exchanged only between machines. `acts/eu-ai-act/commission-guidelines-on-the/section-on-article-50(2)-paragraphs-65-to-68`
+- <a id="guidelines-art50-section-on-article-50-2-paragraphs-65-to-68"></a>No machine-readable mark is needed for: source code, very short outputs such as labels, captions and alt text, results that only select or rank existing content, and data exchanged only between machines. `acts/eu-ai-act/Guidelines-Art50/section-on-article-50(2)-paragraphs-65-to-68`
   - Who: developer tools, recommenders, back-office automation
   - Law: Commission Guidelines on the transparency obligations of Article 50, C(2026) 7702 final, 5 November 2026 (FINAL text, not binding), section on article 50(2), paragraphs 65 to 68 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/131215), read 2026-12-29
   - «Source code understood as content written in a programming, scripting, markup, query or configuration language»
-- Marking alone is not enough. The provider must also make available a way to detect the mark, so that people can check whether content was made by its system. `acts/eu-ai-act/commission-guidelines-on-the/section-on-article-50(2)-paragraph-70`
+- <a id="guidelines-art50-section-on-article-50-2-paragraph-70"></a>Marking alone is not enough. The provider must also make available a way to detect the mark, so that people can check whether content was made by its system. `acts/eu-ai-act/Guidelines-Art50/section-on-article-50(2)-paragraph-70`
   - Who: generative AI systems
   - Law: Commission Guidelines on the transparency obligations of Article 50, C(2026) 7702 final, 5 November 2026 (FINAL text, not binding), section on article 50(2), paragraph 70 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/131215), read 2026-12-29
   - «Fulfilling only one element (e.g. for machine-readable marking of outputs without the means for their detection being available) will not suffice to comply with that provision»
-- Whoever publishes a deep fake needs a label people can see or hear. The invisible mark added by the tool does not count. `acts/eu-ai-act/commission-guidelines-on-the/section-on-article-50(4)-paragraph-117`
+- <a id="guidelines-art50-section-on-article-50-4-paragraph-117"></a>Whoever publishes a deep fake needs a label people can see or hear. The invisible mark added by the tool does not count. `acts/eu-ai-act/Guidelines-Art50/section-on-article-50(4)-paragraph-117`
   - Who: brands, creators, media, advertisers
   - Law: Commission Guidelines on the transparency obligations of Article 50, C(2026) 7702 final, 5 November 2026 (FINAL text, not binding), section on article 50(4), paragraph 117 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/131215), read 2026-12-29
   - «deployers cannot rely on the machine-readable marking embedded in the content by the provider under Article 50(2) AI Act»
-- AI text that needs a label, unless a person reviewed it and someone holds editorial responsibility: articles on health, politics, public services, consumer safety or the economy, such as one on diets and a disease. Not covered: advertising and product descriptions without claims on health, consumer safety or sustainability; internal texts. `acts/eu-ai-act/commission-guidelines-on-the/section-on-article-50(4)-paragraph-131`
+- AI text that needs a label, unless a person reviewed it and someone holds editorial responsibility: articles on health, politics, public services, consumer safety or the economy, such as one on diets and a disease. Not covered: advertising and product descriptions without claims on health, consumer safety or sustainability; internal texts. `acts/eu-ai-act/Guidelines-Art50/section-on-article-50(4)-paragraph-131`
   - Who: blogs, newsletters, company websites
   - Law: Commission Guidelines on the transparency obligations of Article 50, C(2026) 7702 final, 5 November 2026 (FINAL text, not binding), section on article 50(4), paragraph 131 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/131215), read 2026-12-29
   - «AI-manipulated parts of a lifestyle-website article comparing the effects of various diets on a particular disease»
-- To skip the label on AI text, a person with knowledge of the subject must really examine the content, at least check the facts, and someone must hold editorial responsibility. Spell-checking, automatic review or a quick approval do not count (paragraph 135). `acts/eu-ai-act/commission-guidelines-on-the/section-on-article-50(4)-paragraph-134`
+- <a id="guidelines-art50-section-on-article-50-4-paragraph-134"></a>To skip the label on AI text, a person with knowledge of the subject must really examine the content, at least check the facts, and someone must hold editorial responsibility. Spell-checking, automatic review or a quick approval do not count (paragraph 135). `acts/eu-ai-act/Guidelines-Art50/section-on-article-50(4)-paragraph-134`
   - Who: blogs, newsletters, company websites
   - Law: Commission Guidelines on the transparency obligations of Article 50, C(2026) 7702 final, 5 November 2026 (FINAL text, not binding), section on article 50(4), paragraph 134 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/131215), read 2026-12-29
   - «Fact-checking the accuracy of the content is a minimum requirement that should be part of that review»
-- Content generated before 2 August 2026 need not be marked or labelled afterwards. But an AI text on a matter of public interest written before that date and published after it does need the label. `acts/eu-ai-act/commission-guidelines-on-the/section-8.4-paragraph-154`
+- Content generated before 2 August 2026 need not be marked or labelled afterwards. But an AI text on a matter of public interest written before that date and published after it does need the label. `acts/eu-ai-act/Guidelines-Art50/section-8.4-paragraph-154`
   - Who: existing content libraries
   - Law: Commission Guidelines on the transparency obligations of Article 50, C(2026) 7702 final, 5 November 2026 (FINAL text, not binding), section 8.4, paragraph 154 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/131215), read 2026-12-29
   - «if texts that have been generated or manipulated before 2 August 2026 are published on or after that date, they need to be labelled»
-- How to tell people that emotions or age are being read: a clear pop-up before the app or game starts, a visible notice at each entrance of the room. The notice also covers children. `acts/eu-ai-act/commission-guidelines-on-the/section-on-article-50(3)-paragraph-107`
+- How to tell people that emotions or age are being read: a clear pop-up before the app or game starts, a visible notice at each entrance of the room. The notice also covers children. `acts/eu-ai-act/Guidelines-Art50/section-on-article-50(3)-paragraph-107`
   - Who: venues, shops, games, apps reading faces or voices
   - Law: Commission Guidelines on the transparency obligations of Article 50, C(2026) 7702 final, 5 November 2026 (FINAL text, not binding), section on article 50(3), paragraph 107 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/131215), read 2026-12-29
   - «A visible notice at each possible entrance to an exhibition room with information that visitors’ facial images are captured»
   - Note: Children: paragraph 106.
-- Code of Practice (voluntary), for providers: at least two layers of machine-readable marking, signed metadata plus an invisible watermark, and a free way to detect them. One layer is enough for plain text. Terms or documentation must forbid removing the marks (measure 1.2). `acts/eu-ai-act/code-of-practice-on-transparency/section-1-measure-1.1`
+- Code of Practice (voluntary), for providers: at least two layers of machine-readable marking, signed metadata plus an invisible watermark, and a free way to detect them. One layer is enough for plain text. Terms or documentation must forbid removing the marks (measure 1.2). `acts/eu-ai-act/Code-AI-content/section-1-measure-1.1`
   - Who: providers who sign the code
   - Law: Code of Practice on transparency of AI-generated content, final version of June 2026 (voluntary), section 1, measure 1.1 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/129555), read 2026-12-29
   - «marked with at least two layers of machine-readable marking»
   - Note: Signing is not conclusive evidence of compliance, the code itself says.
-- Code of Practice (voluntary), for those who publish: the label shows the letters «AI», visible at the latest at first exposure. Where nothing can be shown, such as audio, a spoken notice comes first. `acts/eu-ai-act/code-of-practice-on-transparency/section-2-measure-1.1`
+- Code of Practice (voluntary), for those who publish: the label shows the letters «AI», visible at the latest at first exposure. Where nothing can be shown, such as audio, a spoken notice comes first. `acts/eu-ai-act/Code-AI-content/section-2-measure-1.1`
   - Who: deployers who sign the code
   - Law: Code of Practice on transparency of AI-generated content, final version of June 2026 (voluntary), section 2, measure 1.1 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/129555), read 2026-12-29
   - «as the main visual element, the capitalised acronym “AI”»
@@ -557,15 +557,15 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
 
 ## literacy
 
-- Every provider and deployer must take measures to support the AI literacy of staff and others who operate AI systems for them. This covers low-risk tools too. Since July 2026 the text adds that no specific level has to be guaranteed for any individual. `acts/eu-ai-act/AIAct/4(1)`
+- <a id="aiact-4-1"></a>Every provider and deployer must take measures to support the AI literacy of staff and others who operate AI systems for them. This covers low-risk tools too. Since July 2026 the text adds that no specific level has to be guaranteed for any individual. `acts/eu-ai-act/AIAct/4(1)`
   - Who: every company using AI at work
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 4(1) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «shall take measures to support the development of AI literacy of their staff … This obligation does not require providers or deployers to guarantee any specific level of AI literacy of any individual.»
-- The Commission says that no certificate is needed and that staff who use a chatbot to write ads or translate should still be told the specific risks, such as invented answers. `acts/eu-ai-act/commission-questions-and-answers/question-on-employees-using-chatbots`
+- The Commission says that no certificate is needed and that staff who use a chatbot to write ads or translate should still be told the specific risks, such as invented answers. `acts/eu-ai-act/FAQ-literacy/question-on-employees-using-chatbots`
   - Who: companies whose staff use chatbots
   - Law: Commission questions and answers on AI literacy, question on employees using chatbots · [authority](https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers), read 2026-12-29
   - «Yes, they should be informed about the specific risks, for example hallucination.»
-- The duty to support AI literacy has applied since 2 February 2025. National market surveillance authorities supervise it since 2 August 2026, and penalties depend on national law. `acts/eu-ai-act/commission-questions-and-answers/question-on-supervision-and-enforcement`
+- The duty to support AI literacy has applied since 2 February 2025. National market surveillance authorities supervise it since 2 August 2026, and penalties depend on national law. `acts/eu-ai-act/FAQ-literacy/question-on-supervision-and-enforcement`
   - Who: every company using AI at work
   - Law: Commission questions and answers on AI literacy, question on supervision and enforcement · [authority](https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers), read 2026-12-29
   - «The supervision and enforcement rules apply from 2 August 2026 onwards»
@@ -577,7 +577,7 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
   - Who: model providers
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 53(1) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «draw up and make publicly available a sufficiently detailed summary about the content used for training of the general-purpose AI model»
-- Free and open-source models with public weights are excused from the documentation duties and from appointing an EU representative, not from the copyright policy and the training summary, and not if the model has systemic risk. The licence may not forbid commercial use or limit users, and the model may not be monetised. `acts/eu-ai-act/commission-guidelines-on/53(2);-guidelines-paragraph-72`
+- Free and open-source models with public weights are excused from the documentation duties and from appointing an EU representative, not from the copyright policy and the training summary, and not if the model has systemic risk. The licence may not forbid commercial use or limit users, and the model may not be monetised. `acts/eu-ai-act/Guidelines-models/53(2);-guidelines-paragraph-72`
   - Who: open-source model providers
   - Law: Commission Guidelines on obligations for providers of general-purpose AI models, C(2025) 7719 final, 19 November 2025 (FINAL text, not binding), art 53(2); guidelines, paragraph 72 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/118340), read 2026-12-29
   - «are not exempted from the obligation laid down in Article 53(1), point (c), AI Act to put in place a policy to comply with Union copyright law»
@@ -585,7 +585,7 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
   - Who: largest model providers
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 51(2), 52(1) and 55(1) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «shall be presumed to have high impact capabilities pursuant to paragraph 1, point (a), when the cumulative amount of computation used for its training measured in floating point operations is greater than 1025»
-- Fine-tuning someone's model makes you a model provider, as a guide, only when your training compute exceeds one third of the original model's. If you can neither know nor estimate that figure, one third of a fixed threshold applies (paragraph 61). Your duties then cover only the modification (recital 109). `acts/eu-ai-act/commission-guidelines-on/section-3.2-paragraph-60`
+- <a id="guidelines-models-section-3-2-paragraph-60"></a>Fine-tuning someone's model makes you a model provider, as a guide, only when your training compute exceeds one third of the original model's. If you can neither know nor estimate that figure, one third of a fixed threshold applies (paragraph 61). Your duties then cover only the modification (recital 109). `acts/eu-ai-act/Guidelines-models/section-3.2-paragraph-60`
   - Who: companies fine-tuning a model
   - Law: Commission Guidelines on obligations for providers of general-purpose AI models, C(2025) 7719 final, 19 November 2025 (FINAL text, not binding), section 3.2, paragraph 60 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/118340), read 2026-12-29
   - «the training compute used for the modification is greater than a third of the training compute of the original model»
@@ -604,7 +604,7 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
 
 ## small-company-relief
 
-- SMEs and small mid-caps may give the technical documentation of high-risk systems in a simplified form. SMEs without partner or linked companies may also simplify parts of the quality management system (article 63(1)), and pay lower assessment fees (article 62(2)). **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/11(1)-second-subparagraph;-art-62(2)-and-63(1)`
+- <a id="aiact-11-1-second-subparagraph-art-62-2-and-63-1"></a>SMEs and small mid-caps may give the technical documentation of high-risk systems in a simplified form. SMEs without partner or linked companies may also simplify parts of the quality management system (article 63(1)), and pay lower assessment fees (article 62(2)). **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/11(1)-second-subparagraph;-art-62(2)-and-63(1)`
   - Who: SMEs and small mid-caps
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 11(1), second subparagraph; art 62(2) and 63(1) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «SMEs, including start-ups, and SMCs, may provide the elements of the technical documentation specified in Annex IV in a simplified manner»
@@ -612,7 +612,7 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
   - Who: SMEs and start-ups
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 58(2)(d) and 62(1) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «access to the AI regulatory sandboxes is free of charge for SMEs, including start-ups, without prejudice to exceptional costs that national competent authorities may recover in a fair and proportionate manner»
-- The simplified quality system for small companies excuses them from nothing else in the act (article 63(2)). We found no size exemption from the bans, from article 50 or from the high-risk requirements either. `acts/eu-ai-act/AIAct/63(2)`
+- <a id="aiact-63-2"></a>The simplified quality system for small companies excuses them from nothing else in the act (article 63(2)). We found no size exemption from the bans, from article 50 or from the high-risk requirements either. `acts/eu-ai-act/AIAct/63(2)`
   - Who: SMEs and micro-enterprises
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 63(2) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «shall not be interpreted as exempting those operators from fulfilling any other requirements or obligations laid down in this Regulation»
@@ -689,7 +689,7 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
 
 ## authorities
 
-- National market surveillance authorities enforce the act. The Commission keeps the list of contact points; in its November 2026 version several designations were still pending and Austria, Belgium and Croatia showed no name. `acts/eu-ai-act/commission-list-of-market/list-of-single-points-of-contact`
+- National market surveillance authorities enforce the act. The Commission keeps the list of contact points; in its November 2026 version several designations were still pending and Austria, Belgium and Croatia showed no name. `acts/eu-ai-act/AI-authorities/list-of-single-points-of-contact`
   - Who: everyone
   - Law: Commission list of market surveillance authorities under the AI Act, list of single points of contact · [authority](https://digital-strategy.ec.europa.eu/en/policies/market-surveillance-authorities-under-ai-act), read 2026-12-29
   - «For Single Points of Contact marked with *, the national designation decision is still pending final adoption»
@@ -700,7 +700,7 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
 
 ## fines
 
-- Breaking a ban of article 5: up to 35 million euros or 7 % of worldwide yearly turnover, whichever is higher. `acts/eu-ai-act/AIAct/99(3)`
+- <a id="aiact-99-3"></a>Breaking a ban of article 5: up to 35 million euros or 7 % of worldwide yearly turnover, whichever is higher. `acts/eu-ai-act/AIAct/99(3)`
   - Who: providers and deployers
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 99(3) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «administrative fines of up to EUR 35 000 000 or, if the offender is an undertaking, up to 7 % of its total worldwide annual turnover for the preceding financial year, whichever is higher»
@@ -709,7 +709,7 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 99(4) and 99(5) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «administrative fines of up to EUR 15 000 000 or, if the offender is an undertaking, up to 3 % of its total worldwide annual turnover for the preceding financial year, whichever is higher»
   - Note: Article 4 (AI literacy) is not in the list of article 99(4): penalties for it depend on national law. Exception: for AI systems supervised by the AI Office, article 75c(4) allows these fines for any provision of the act.
-- For SMEs and start-ups every fine of article 99 is capped at the lower of the two figures, not the higher. Small mid-caps get the same for the second and third tier, not for breaking a ban (article 99(6a)). The fines on model providers (article 101) have no such cap. `acts/eu-ai-act/AIAct/99(6)-and-99(6a)`
+- <a id="aiact-99-6-and-99-6a"></a>For SMEs and start-ups every fine of article 99 is capped at the lower of the two figures, not the higher. Small mid-caps get the same for the second and third tier, not for breaking a ban (article 99(6a)). The fines on model providers (article 101) have no such cap. `acts/eu-ai-act/AIAct/99(6)-and-99(6a)`
   - Who: SMEs, start-ups, small mid-caps
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 99(6) and 99(6a) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «In the case of SMEs, including start-ups, each fine referred to in this Article shall be up to the percentages or amount referred to in paragraphs 3, 4 and 5, whichever thereof is lower»
@@ -735,7 +735,7 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
   - Who: everyone
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 113 · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «It shall apply from 2 August 2026. … Chapters I and II shall apply from 2 February 2025, with the exception of Article 5(1), first subparagraph, points (ba) and (bb), and Article 5(1a) and (1b) which shall apply from 2 December 2026»
-- High-risk rules (Chapter III, Sections 1, 2 and 3 only) were postponed in July 2026. Annex III uses (hiring, credit, education…): 2 December 2027. AI in products under Annex I: 2 August 2028. Pages that still say August 2026 for these sections are out of date. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/113(c)`
+- <a id="aiact-113-c"></a>High-risk rules (Chapter III, Sections 1, 2 and 3 only) were postponed in July 2026. Annex III uses (hiring, credit, education…): 2 December 2027. AI in products under Annex I: 2 August 2028. Pages that still say August 2026 for these sections are out of date. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/113(c)`
   - Who: high-risk AI
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 113(c) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «2 December 2027 as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III; and … 2 August 2028 as regards AI systems classified as high-risk pursuant to Article 6(1) and Annex I»
@@ -744,7 +744,7 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 111(2) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «only if, as from that date, those systems are subject to significant changes in their designs»
   - Note: Recital 39 of Regulation (EU) 2026/1744 reads this by type and model: once one unit was lawfully on the market, further units of the same type and model are treated alike.
-- Unresolved: articles 43, 47, 48, 49, 72, 73 and 86 are not on the list of postponed articles, so by the letter they have applied since 2 August 2026. Yet they need a high-risk system, a class that starts on 2 December 2027 (Annex I: 2 August 2028). No official text we found names them. **[adopted, start date not set]** `acts/eu-ai-act/ai-act-service-desk-commission/113(c)-read-with-art-6-49-73-and-86`
+- <a id="ai-service-desk-113-c-read-with-art-6-49-73-and-86"></a>Unresolved: articles 43, 47, 48, 49, 72, 73 and 86 are not on the list of postponed articles, so by the letter they have applied since 2 August 2026. Yet they need a high-risk system, a class that starts on 2 December 2027 (Annex I: 2 August 2028). No official text we found names them. **[adopted, start date not set]** `acts/eu-ai-act/AI-Service-Desk/113(c)-read-with-art-6-49-73-and-86`
   - Who: high-risk AI between now and December 2027
   - Law: AI Act Service Desk (Commission), frequently asked questions, art 113(c) read with art 6, 49, 73 and 86 · [authority](https://ai-act-service-desk.ec.europa.eu/en/faq), read 2026-12-29
   - «for certain provisions of the AI Act, enforcement powers will start to apply only when those provisions themselves become applicable»
@@ -757,7 +757,7 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
   - Who: generative AI systems
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 111(4) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «shall take the necessary steps in order to comply with Article 50(2) by 2 December 2026»
-- DRAFT guidelines: the classification rules «and the corresponding obligations» are postponed to 2 December 2027 (Annex III) and 2 August 2028 (Annex I). They do not say whether articles 43, 47, 48, 49, 72, 73 and 86 are among those obligations. **[proposal]** `acts/eu-ai-act/commission-draft-guidelines-on/section-V-paragraph-448`
+- DRAFT guidelines: the classification rules «and the corresponding obligations» are postponed to 2 December 2027 (Annex III) and 2 August 2028 (Annex I). They do not say whether articles 43, 47, 48, 49, 72, 73 and 86 are among those obligations. **[proposal]** `acts/eu-ai-act/DRAFT-high-risk/section-V-paragraph-448`
   - Who: high-risk AI between now and December 2027
   - Law: Commission DRAFT guidelines on high-risk classification, general principles (published 19 May 2026, not adopted), section V, paragraph 448 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/128559), read 2026-12-29
   - «the corresponding obligations for high-risk AI systems classified under that provision will apply as from 2 August 2026 … These dates are now postponed with the AI Omnibus to 2 December 2027 and 2 August 2028 respectively»
@@ -768,11 +768,11 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
 
 ## gdpr-overlap
 
-- Separately from the AI Act, people have the right not to be subject to a decision based only on automated processing that has legal or similarly significant effects, except for contract necessity, law or explicit consent, with safeguards such as human intervention. `acts/eu-ai-act/GDPR/22(1)-to-(3)`
+- <a id="gdpr-22-1-to-3"></a>Separately from the AI Act, people have the right not to be subject to a decision based only on automated processing that has legal or similarly significant effects, except for contract necessity, law or explicit consent, with safeguards such as human intervention. `acts/eu-ai-act/GDPR/22(1)-to-(3)`
   - Who: any automated decision about people, high-risk or not
   - Law: GDPR, Regulation (EU) 2016/679, consolidated text, art 22(1) to (3) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
   - «The data subject shall have the right not to be subject to a decision based solely on automated processing, including profiling, which produces legal effects concerning him or her or similarly significantly affects him or her»
-- Health data, and other special categories, cannot be processed by an AI feature unless an exception applies, such as explicit consent. The AI Act gives no general permission. `acts/eu-ai-act/GDPR/9(1)-and-9(2)`
+- <a id="gdpr-9-1-and-9-2"></a>Health data, and other special categories, cannot be processed by an AI feature unless an exception applies, such as explicit consent. The AI Act gives no general permission. `acts/eu-ai-act/GDPR/9(1)-and-9(2)`
   - Who: health, fitness and diet AI
   - Law: GDPR, Regulation (EU) 2016/679, consolidated text, art 9(1) and 9(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
   - «data concerning health or data concerning a natural person's sex life or sexual orientation shall be prohibited»
@@ -780,78 +780,78 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
   - Who: teams testing AI for bias
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 4a(1) and (2) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «Providers and deployers of other AI systems and models and deployers of high-risk AI systems may exceptionally process special categories of personal data»
-- A model trained on personal data is not automatically anonymous. It is anonymous only if the chance of extracting personal data from it, directly or by queries, is insignificant, judged case by case. `acts/eu-ai-act/EDPB-28-2024/executive-summary-and-paragraph-34`
+- <a id="edpb-28-2024-executive-summary-and-paragraph-34"></a>A model trained on personal data is not automatically anonymous. It is anonymous only if the chance of extracting personal data from it, directly or by queries, is insignificant, judged case by case. `acts/eu-ai-act/EDPB-28-2024/executive-summary-and-paragraph-34`
   - Who: anyone training or fine-tuning on users' data
   - Law: EDPB Opinion 28/2024 on personal data in AI models, executive summary and paragraph 34 · [authority](https://www.edpb.europa.eu/system/files/2024-12/edpb_opinion_202428_ai-models_en.pdf), read 2026-12-29
   - «AI models trained with personal data cannot, in all cases, be considered anonymous»
-- If you deploy a model made by someone else, data protection authorities may ask whether you checked that it was not developed by processing personal data unlawfully. `acts/eu-ai-act/EDPB-28-2024/executive-summary-and-paragraph-129`
+- <a id="edpb-28-2024-executive-summary-and-paragraph-129"></a>If you deploy a model made by someone else, data protection authorities may ask whether you checked that it was not developed by processing personal data unlawfully. `acts/eu-ai-act/EDPB-28-2024/executive-summary-and-paragraph-129`
   - Who: companies using third-party models
   - Law: EDPB Opinion 28/2024 on personal data in AI models, executive summary and paragraph 129 · [authority](https://www.edpb.europa.eu/system/files/2024-12/edpb_opinion_202428_ai-models_en.pdf), read 2026-12-29
   - «conducted an appropriate assessment, as part of its accountability obligations to demonstrate compliance with Article 5(1)(a) and Article 6 GDPR, to ascertain that the AI model was not developed by unlawfully processing personal data»
 
 ## examples
 
-- Customer chatbot: not high-risk by itself. Its provider must tell people they are talking to AI (article 50(1)). Fixed rule-based quick replies are not AI and need no notice. `acts/eu-ai-act/commission-guidelines-on-the/50(1);-guidelines-section-on-article-50(1)-paragraph-30`
+- <a id="guidelines-art50-50-1-guidelines-section-on-article-50-1-paragraph-30"></a>Customer chatbot: not high-risk by itself. Its provider must tell people they are talking to AI (article 50(1)). Fixed rule-based quick replies are not AI and need no notice. `acts/eu-ai-act/Guidelines-Art50/50(1);-guidelines-section-on-article-50(1)-paragraph-30`
   - Who: support and sales chatbots
   - Law: Commission Guidelines on the transparency obligations of Article 50, C(2026) 7702 final, 5 November 2026 (FINAL text, not binding), art 50(1); guidelines, section on article 50(1), paragraph 30 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/131215), read 2026-12-29
   - «excludes simple non-AI automated response mechanisms (e.g., traditional out-of-office emails, rule-based quick message answers)»
-- Workout, diet or wellbeing advisor: not on the Annex III list. Guidance says that wellness and fitness apps are not medical devices. Tell users it is AI, and treat health data under the GDPR. `acts/eu-ai-act/MDCG-2019-11/medical-device-guidance-section-3.1-read-with-Annex-III-and-art-50(1)`
+- <a id="mdcg-2019-11-medical-device-guidance-section-3-1-read-with-annex-iii-and-art-50-1"></a>Workout, diet or wellbeing advisor: not on the Annex III list. Guidance says that wellness and fitness apps are not medical devices. Tell users it is AI, and treat health data under the GDPR. `acts/eu-ai-act/MDCG-2019-11/medical-device-guidance-section-3.1-read-with-Annex-III-and-art-50(1)`
   - Who: fitness and nutrition apps
   - Law: MDCG 2019-11 rev.1, guidance on when software is a medical device, medical device guidance, section 3.1, read with Annex III and art 50(1) · [authority](https://health.ec.europa.eu/document/download/b45335c5-1679-4c71-a91c-fc7a4d37f12b_en?filename=mdcg_2019_11_en.pdf), read 2026-12-29
   - «wellness or fitness apps, do not qualify as MDSW»
   - Note: We found no Commission text that classifies such an advisor under the AI Act by name. A claim to treat, prevent or monitor a disease changes the answer: see the next entry.
-- Health advisor that is a medical device: it is high-risk under article 6(1) when its device class needs a notified body (class IIa and above, or a sterile, measuring or reusable surgical class I), not when it is plain class I. Applies from 2 August 2028. **[adopted, applies 2028-08-02]** `acts/eu-ai-act/MDCG-2025-6/6(1);-MDCG-table-1`
+- <a id="mdcg-2025-6-6-1-mdcg-table-1"></a>Health advisor that is a medical device: it is high-risk under article 6(1) when its device class needs a notified body (class IIa and above, or a sterile, measuring or reusable surgical class I), not when it is plain class I. Applies from 2 August 2028. **[adopted, applies 2028-08-02]** `acts/eu-ai-act/MDCG-2025-6/6(1);-MDCG-table-1`
   - Who: apps that diagnose, monitor or treat
   - Law: MDCG 2025-6, interplay between the medical device rules and the AI Act (guidance of the national device authorities, June 2025, written before the 2026 amendment), art 6(1); MDCG table 1 · [authority](https://health.ec.europa.eu/document/download/b78a17d7-e3cd-4943-851d-e02a2f22bbb4_en?filename=mdcg_2025-6_en.pdf), read 2026-12-29
   - «MDR Class I (sterile, measuring, reusable surgical) Yes Yes MDR Class IIa, IIb, III Yes Yes»
-- Calories from a photo of food: we found nothing in Annex III that covers it. Body analysis from a person's photo is less clear: the act lists sorting people by sensitive attributes from biometric data (point 1(b)), and DRAFT guidelines include inferring health data that way. Open question. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/commission-draft-guidelines-on/Annex-III-point-1(b);-draft-guidelines-paragraph-170`
+- Calories from a photo of food: we found nothing in Annex III that covers it. Body analysis from a person's photo is less clear: the act lists sorting people by sensitive attributes from biometric data (point 1(b)), and DRAFT guidelines include inferring health data that way. Open question. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/DRAFT-high-risk/Annex-III-point-1(b);-draft-guidelines-paragraph-170`
   - Who: food and body photo features
   - Law: Commission DRAFT guidelines on high-risk classification, Annex III (published 19 May 2026, not adopted), Annex III, point 1(b); draft guidelines, paragraph 170 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/128561), read 2026-12-29
   - «infers their health data based on captured gait data, and assigns those individuals to pre-defined categories»
   - Note: The DRAFT speaks of patients' gait, not of body photos in a consumer app. We found no court or authority that has decided this. Ask the Service Desk or a lawyer before release.
-- CV screening and candidate ranking: high-risk (Annex III, point 4(a)). When the tool profiles candidates, the article 6(3) exception is not available. DRAFT guidelines: evaluating a person's reliability, performance or behaviour is profiling. A tool that only helps write job descriptions may fall outside (DRAFT, paragraph 247). **[adopted, applies 2027-12-02]** `acts/eu-ai-act/commission-draft-guidelines-on/Annex-III-point-4(a)-and-art-6(3);-draft-guidelines-paragraphs-111-and-246`
+- CV screening and candidate ranking: high-risk (Annex III, point 4(a)). When the tool profiles candidates, the article 6(3) exception is not available. DRAFT guidelines: evaluating a person's reliability, performance or behaviour is profiling. A tool that only helps write job descriptions may fall outside (DRAFT, paragraph 247). **[adopted, applies 2027-12-02]** `acts/eu-ai-act/DRAFT-high-risk/Annex-III-point-4(a)-and-art-6(3);-draft-guidelines-paragraphs-111-and-246`
   - Who: hiring software
   - Law: Commission DRAFT guidelines on high-risk classification, Annex III (published 19 May 2026, not adopted), Annex III, point 4(a), and art 6(3); draft guidelines, paragraphs 111 and 246 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/128561), read 2026-12-29
   - «AI systems may also be intended to be used in recruitment, for instance, for the screening of CVs, candidate sourcing, or applicant ranking»
-- Shift planning: high-risk when it allocates tasks from individual behaviour or personal traits (Annex III, point 4(b)). DRAFT guidelines: punctuality and performance ratings count as such traits; planning based only on availability declared by workers or on a required licence does not. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/commission-draft-guidelines-on/Annex-III-point-4(b);-draft-guidelines-paragraph-272`
+- <a id="draft-high-risk-annex-iii-point-4-b-draft-guidelines-paragraph-272"></a>Shift planning: high-risk when it allocates tasks from individual behaviour or personal traits (Annex III, point 4(b)). DRAFT guidelines: punctuality and performance ratings count as such traits; planning based only on availability declared by workers or on a required licence does not. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/DRAFT-high-risk/Annex-III-point-4(b);-draft-guidelines-paragraph-272`
   - Who: staff scheduling
   - Law: Commission DRAFT guidelines on high-risk classification, Annex III (published 19 May 2026, not adopted), Annex III, point 4(b); draft guidelines, paragraph 272 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/128561), read 2026-12-29
   - «an AI system allocating tasks based on availability as indicated by workers in scheduling tools … would not constitute reliance on personal traits»
-- Tutoring: evaluating learning outcomes in education is high-risk (Annex III, point 3(b)), so grading that counts towards a final mark is. DRAFT guidelines leave out tutors that only give feedback and tools students choose on their own, but not feedback a teacher uses for the final grade. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/commission-draft-guidelines-on/Annex-III-point-3(b);-draft-guidelines-paragraphs-224-and-225`
+- <a id="draft-high-risk-annex-iii-point-3-b-draft-guidelines-paragraphs-224-and-225"></a>Tutoring: evaluating learning outcomes in education is high-risk (Annex III, point 3(b)), so grading that counts towards a final mark is. DRAFT guidelines leave out tutors that only give feedback and tools students choose on their own, but not feedback a teacher uses for the final grade. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/DRAFT-high-risk/Annex-III-point-3(b);-draft-guidelines-paragraphs-224-and-225`
   - Who: education apps
   - Law: Commission DRAFT guidelines on high-risk classification, Annex III (published 19 May 2026, not adopted), Annex III, point 3(b); draft guidelines, paragraphs 224 and 225 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/128561), read 2026-12-29
   - «AI systems used by students on their own volition to support non-formal and informal learning, without specifically being required to do so»
-- Generating images, voices or texts: the provider marks outputs in a machine-readable way; whoever publishes a deep fake discloses it. Speech in a specific person's voice needs the mark. Invented but plausible people count as deep fakes too (guidelines, section 6.1). `acts/eu-ai-act/commission-guidelines-on-the/50(2)-and-50(4);-guidelines-paragraphs-90-to-92`
+- Generating images, voices or texts: the provider marks outputs in a machine-readable way; whoever publishes a deep fake discloses it. Speech in a specific person's voice needs the mark. Invented but plausible people count as deep fakes too (guidelines, section 6.1). `acts/eu-ai-act/Guidelines-Art50/50(2)-and-50(4);-guidelines-paragraphs-90-to-92`
   - Who: media generators and their users
   - Law: Commission Guidelines on the transparency obligations of Article 50, C(2026) 7702 final, 5 November 2026 (FINAL text, not binding), art 50(2) and 50(4); guidelines, paragraphs 90 to 92 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/131215), read 2026-12-29
   - «Synthesis of realistic speech in a specific person's voice, or generation of realistic video depicting events that did not occur»
-- Advertising images: a real product on an AI-made background is fine if the ad does not mislead about the product. An AI image that makes the product look better than it is counts as a deep fake and must be disclosed. `acts/eu-ai-act/commission-guidelines-on-the/3(60)-and-50(4);-guidelines-section-6.1.1`
+- <a id="guidelines-art50-3-60-and-50-4-guidelines-section-6-1-1"></a>Advertising images: a real product on an AI-made background is fine if the ad does not mislead about the product. An AI image that makes the product look better than it is counts as a deep fake and must be disclosed. `acts/eu-ai-act/Guidelines-Art50/3(60)-and-50(4);-guidelines-section-6.1.1`
   - Who: shops and advertisers
   - Law: Commission Guidelines on the transparency obligations of Article 50, C(2026) 7702 final, 5 November 2026 (FINAL text, not binding), art 3(60) and 50(4); guidelines, section 6.1.1 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/131215), read 2026-12-29
   - «making the product appear not identical to the real product, more appealing or with improved quality than in real life»
-- Summarising documents: the summary is generated text, so the provider marks it (article 50(2)). It becomes a high-risk question only inside an Annex III area. DRAFT guidelines exempt a summary of reports when the case handler must review the original reports before deciding. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/commission-draft-guidelines-on/Annex-III-point-5(a)-and-art-6(3);-draft-guidelines-on-point-5(a)`
+- Summarising documents: the summary is generated text, so the provider marks it (article 50(2)). It becomes a high-risk question only inside an Annex III area. DRAFT guidelines exempt a summary of reports when the case handler must review the original reports before deciding. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/DRAFT-high-risk/Annex-III-point-5(a)-and-art-6(3);-draft-guidelines-on-point-5(a)`
   - Who: summarising tools
   - Law: Commission DRAFT guidelines on high-risk classification, Annex III (published 19 May 2026, not adopted), Annex III, point 5(a), and art 6(3); draft guidelines on point 5(a) · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/128561), read 2026-12-29
   - «since the system is limited to summarising the information in the reports and the case handler must review the relevant information in the reports before taking a decision, it falls under the exception»
-- Recommending products: a recommender that only selects or ranks existing items is not generating content and is not on the high-risk list. Transparent recommendations based on preferences the user controls are persuasion, not banned manipulation. `acts/eu-ai-act/commission-guidelines-on/5(1)(a)-and-50;-guidelines-on-prohibited-practices-paragraph-128`
+- <a id="guidelines-bans-5-1-a-and-50-guidelines-on-prohibited-practices-paragraph-128"></a>Recommending products: a recommender that only selects or ranks existing items is not generating content and is not on the high-risk list. Transparent recommendations based on preferences the user controls are persuasion, not banned manipulation. `acts/eu-ai-act/Guidelines-bans/5(1)(a)-and-50;-guidelines-on-prohibited-practices-paragraph-128`
   - Who: shops, media, feeds
   - Law: Commission Guidelines on prohibited AI practices, C(2025) 5052 final, 29 July 2025 (FINAL text, not binding), art 5(1)(a) and 50; guidelines on prohibited practices, paragraph 128 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/112367), read 2026-12-29
   - «an AI system using personalised recommendations based on transparent algorithms and user preferences and controls engages in persuasion»
-- Moderating content: Annex III, point 1(b), lists sorting people by sensitive attributes from biometric data. DRAFT guidelines: scanning text or pictures for illegal content does not work on biometric data, so it is not covered. The Digital Services Act has its own duties for platforms. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/commission-draft-guidelines-on/Annex-III-point-1(b);-draft-guidelines-paragraph-170#2`
+- <a id="draft-high-risk-annex-iii-point-1-b-draft-guidelines-paragraph-170-2"></a>Moderating content: Annex III, point 1(b), lists sorting people by sensitive attributes from biometric data. DRAFT guidelines: scanning text or pictures for illegal content does not work on biometric data, so it is not covered. The Digital Services Act has its own duties for platforms. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/DRAFT-high-risk/Annex-III-point-1(b);-draft-guidelines-paragraph-170#2`
   - Who: communities and platforms
   - Law: Commission DRAFT guidelines on high-risk classification, Annex III (published 19 May 2026, not adopted), Annex III, point 1(b); draft guidelines, paragraph 170 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/128561), read 2026-12-29
   - «AI system intended to be used as a content moderation tool. The AI system scans text/pictures to identify illegal or inappropriate content»
-- Detecting emotions from face, voice, heartbeat or typing: banned at work and in schools (article 5(1)(f)), on the high-risk list elsewhere (Annex III, point 1(c)), with a duty to inform (article 50(3)). DRAFT guidelines include a smartwatch that follows its owner's mood, even if only the owner sees the result. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/ai-act-service-desk-commission/5(1)(f)-50(3)-and-Annex-III-point-1(c)`
+- <a id="ai-service-desk-5-1-f-50-3-and-annex-iii-point-1-c"></a>Detecting emotions from face, voice, heartbeat or typing: banned at work and in schools (article 5(1)(f)), on the high-risk list elsewhere (Annex III, point 1(c)), with a duty to inform (article 50(3)). DRAFT guidelines include a smartwatch that follows its owner's mood, even if only the owner sees the result. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AI-Service-Desk/5(1)(f)-50(3)-and-Annex-III-point-1(c)`
   - Who: mood features, wearables, call analysis
   - Law: AI Act Service Desk (Commission), examples on biometrics, taken from the DRAFT high-risk guidelines, art 5(1)(f), 50(3) and Annex III, point 1(c) · [authority](https://ai-act-service-desk.ec.europa.eu/en/biometrics), read 2026-12-29
   - «It is not relevant whether the emotion recognition results are disclosed solely to the specific user»
   - Note: Reading tone from written text alone is not emotion recognition: guidelines on prohibited practices, paragraph 251. The status date is that of the high-risk duties; the ban and the duty to inform already apply.
-- Estimating age from a face: Annex III, point 1(b), covers sorting by sensitive or protected attributes. DRAFT guidelines: age is not one of them, so this is not high-risk. It is still biometric categorisation, so tell people it is running (article 50(3); final guidelines, paragraph 104). **[adopted, applies 2027-12-02]** `acts/eu-ai-act/commission-draft-guidelines-on/Annex-III-point-1(b);-draft-guidelines-paragraph-170#3`
+- Estimating age from a face: Annex III, point 1(b), covers sorting by sensitive or protected attributes. DRAFT guidelines: age is not one of them, so this is not high-risk. It is still biometric categorisation, so tell people it is running (article 50(3); final guidelines, paragraph 104). **[adopted, applies 2027-12-02]** `acts/eu-ai-act/DRAFT-high-risk/Annex-III-point-1(b);-draft-guidelines-paragraph-170#3`
   - Who: age checks
   - Law: Commission DRAFT guidelines on high-risk classification, Annex III (published 19 May 2026, not adopted), Annex III, point 1(b); draft guidelines, paragraph 170 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/128561), read 2026-12-29
   - «The AI system infers age, which is not sensitive or protected attribute or characteristic under Article 9(1) GDPR»
   - Note: Outside article 50(3) only if purely ancillary to another service and strictly necessary for technical reasons (article 3(40)).
-- AI companion for minors: one that fosters harmful dependence can fall under the bans on manipulation or on exploiting age, if the harm is significant (article 5(1)(a) and (b)). DRAFT guidelines: text-based companions are not on the high-risk list, but reading emotions from voice or video can bring them in. `acts/eu-ai-act/commission-guidelines-on/5(1)(a)-and-(b);-guidelines-paragraph-88`
+- AI companion for minors: one that fosters harmful dependence can fall under the bans on manipulation or on exploiting age, if the harm is significant (article 5(1)(a) and (b)). DRAFT guidelines: text-based companions are not on the high-risk list, but reading emotions from voice or video can bring them in. `acts/eu-ai-act/Guidelines-bans/5(1)(a)-and-(b);-guidelines-paragraph-88`
   - Who: companion and character apps
   - Law: Commission Guidelines on prohibited AI practices, C(2025) 5052 final, 29 July 2025 (FINAL text, not binding), art 5(1)(a) and (b); guidelines, paragraph 88 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/112367), read 2026-12-29
   - «an AI companionship application designed to emulate human speech patterns, behaviours and emotions uses anthropomorphic features and emotional cues to influence users’ feelings»
@@ -866,12 +866,12 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 16(a), read with art 3(3) and 6(2) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «ensure that their high-risk AI systems are compliant with the requirements set out in Section 2»
   - Note: Articles 43, 47, 48, 49, 72 and 73 have a doubtful start date: see the entry on dates.
-- You only call someone else's model. NOT YOURS: the duties on the model itself (articles 53 to 55), such as model documentation, copyright policy and training summary. They stay with whoever made the model, unless you modify it heavily (paragraph 60) or release it as your own. `acts/eu-ai-act/commission-guidelines-on/section-3.1-paragraph-55`
+- You only call someone else's model. NOT YOURS: the duties on the model itself (articles 53 to 55), such as model documentation, copyright policy and training summary. They stay with whoever made the model, unless you modify it heavily (paragraph 60) or release it as your own. `acts/eu-ai-act/Guidelines-models/section-3.1-paragraph-55`
   - Who: companies that call a model through an interface
   - Law: Commission Guidelines on obligations for providers of general-purpose AI models, C(2025) 7719 final, 19 November 2025 (FINAL text, not binding), section 3.1, paragraph 55 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/118340), read 2026-12-29
   - «The upstream actor therefore has to comply with the obligations for providers of general-purpose AI models»
   - Note: «Release it as your own» is our reading of article 3(3): a provider places the model on the market under its own name.
-- Face recognition at the door: the high-risk class covers only «remote» identification, without the person's active involvement, typically at a distance. DRAFT guidelines: someone who steps up to a sensor is actively involved; wall or ceiling cameras that identify passers-by are remote. The GDPR rules on biometric data apply either way. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/3(41)-read-with-Annex-III-point-1(a)`
+- <a id="aiact-3-41-read-with-annex-iii-point-1-a"></a>Face recognition at the door: the high-risk class covers only «remote» identification, without the person's active involvement, typically at a distance. DRAFT guidelines: someone who steps up to a sensor is actively involved; wall or ceiling cameras that identify passers-by are remote. The GDPR rules on biometric data apply either way. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/3(41)-read-with-Annex-III-point-1(a)`
   - Who: venues, offices, access control
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 3(41), read with Annex III, point 1(a) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «for the purpose of identifying natural persons, without their active involvement, typically at a distance»
@@ -880,11 +880,11 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
 
 ## documents
 
-- Record of staff training on AI. Tied to article 4(1). No certificate, AI officer or AI board is required; an internal record of trainings and guidance is how the Commission suggests you document your efforts. `acts/eu-ai-act/commission-questions-and-answers/question-on-documentation-and-certificates`
+- <a id="faq-literacy-question-on-documentation-and-certificates"></a>Record of staff training on AI. Tied to article 4(1). No certificate, AI officer or AI board is required; an internal record of trainings and guidance is how the Commission suggests you document your efforts. `acts/eu-ai-act/FAQ-literacy/question-on-documentation-and-certificates`
   - Who: every company using AI at work
   - Law: Commission questions and answers on AI literacy, question on documentation and certificates · [authority](https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers), read 2026-12-29
   - «Organisations can keep an internal record of trainings and/or other guiding initiatives»
-- AI use policy for staff. No article requires a document with this name. Our suggestion: write there which tools are allowed, the banned uses (article 5), known risks such as invented answers (article 4) and who must label what (article 50). It helps show that you took measures. `acts/eu-ai-act/commission-questions-and-answers/question-on-an-AI-officer-and-governance-board`
+- <a id="faq-literacy-question-on-an-ai-officer-and-governance-board"></a>AI use policy for staff. No article requires a document with this name. Our suggestion: write there which tools are allowed, the banned uses (article 5), known risks such as invented answers (article 4) and who must label what (article 50). It helps show that you took measures. `acts/eu-ai-act/FAQ-literacy/question-on-an-AI-officer-and-governance-board`
   - Who: every company using AI at work
   - Law: Commission questions and answers on AI literacy, question on an AI officer and governance board · [authority](https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers), read 2026-12-29
   - «no specific governance structure is mandated to comply with article 4 of the AI Act»
@@ -907,7 +907,7 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
   - Who: providers of high-risk AI
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 18(1) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «for a period ending 10 years after the high-risk AI system has been placed on the market or put into service, keep at the disposal of the national competent authorities»
-- Editorial responsibility record, if you publish AI text on public-interest matters without a label (article 50(4)). The voluntary code asks for a policy naming the responsible person, with role and contacts, and the review steps. No need to document each single review. `acts/eu-ai-act/code-of-practice-on-transparency/section-2-commitment-4`
+- Editorial responsibility record, if you publish AI text on public-interest matters without a label (article 50(4)). The voluntary code asks for a policy naming the responsible person, with role and contacts, and the review steps. No need to document each single review. `acts/eu-ai-act/Code-AI-content/section-2-commitment-4`
   - Who: blogs, newsletters, company websites
   - Law: Code of Practice on transparency of AI-generated content, final version of June 2026 (voluntary), section 2, commitment 4 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/129555), read 2026-12-29
   - «The identification of the natural or legal person with editorial responsibility (name, role and contact details)»

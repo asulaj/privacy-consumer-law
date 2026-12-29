@@ -16,7 +16,7 @@
 
 > Renews every [[period]] at [[price]] until you cancel. Cancel in [[place]] before [[date]]. ☐ I agree to be charged each [[period]].
 
-Law: `acts/us-federal/restore-online-shoppers/15-U.S.C.-8403(1)`, `acts/us-federal/restore-online-shoppers/15-U.S.C.-8403(2)`
+Law: [ROSCA 15 U.S.C. 8403(1)](../acts/us-federal.md#rosca-15-u-s-c-8403-1), [ROSCA 15 U.S.C. 8403(2)](../acts/us-federal.md#rosca-15-u-s-c-8403-2)
 
 ## After the purchase
 
@@ -24,7 +24,7 @@ Law: `acts/us-federal/restore-online-shoppers/15-U.S.C.-8403(1)`, `acts/us-feder
 
 - A copy they can keep, with the way to cancel, and the reminders of the state.
 
-Law: `acts/us-federal/restore-online-shoppers/15-U.S.C.-8403(3)`
+Law: [ROSCA 15 U.S.C. 8403(3)](../acts/us-federal.md#rosca-15-u-s-c-8403-3)
 
 ## Membership contract
 
@@ -32,7 +32,7 @@ Law: `acts/us-federal/restore-online-shoppers/15-U.S.C.-8403(3)`
 
 - The compulsory words, sizes and rights of the state: days to cancel, moving, illness, closing.
 
-Law: `acts/us-federal/cooling-off-rule/16-CFR-429.0(a)(4)`
+Law: [cooling-off-rule 16 CFR 429.0(a)(4)](../acts/us-federal.md#cooling-off-rule-16-cfr-429-0-a-4)
 
 ## No clause against reviews
 
@@ -40,4 +40,4 @@ Law: `acts/us-federal/cooling-off-rule/16-CFR-429.0(a)(4)`
 
 - Nothing that forbids or punishes honest reviews.
 
-Law: `acts/us-federal/consumer-review-fairness-act/15-U.S.C.-45b(b)(1)`
+Law: [CRFA 15 U.S.C. 45b(b)(1)](../acts/us-federal.md#crfa-15-u-s-c-45b-b-1)

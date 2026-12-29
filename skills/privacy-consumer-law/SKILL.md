@@ -16,7 +16,7 @@ Thousands of rules, each with its article, a word-for-word quote, the official l
 | You want to | Open |
 |---|---|
 | Know what a product or a company needs, from zero | [What do I need?](references/guides/what-do-i-need.md) |
-| Decide boxes, buttons, codes, signatures: what goes together, what goes apart | [One box or many?](references/guides/consents.md) |
+| Decide boxes, buttons, codes, signatures: what goes together, what goes apart | [One box or many?](references/guides/consents.md); one thing at a time: [Each thing](references/guides/each-thing.md) |
 | Know which age counts for what | [Young people](references/guides/ages.md) |
 | Use or sell something with AI | [Artificial intelligence](references/guides/ai.md) |
 | Build it: what the software must do, how, and when it is done | [Software](references/software.md) |
@@ -31,7 +31,7 @@ Do not open whole pages when one question is enough:
 
 ```bash
 python3 SKILL/scripts/rules.py cancellation renewal --in it,de,us-ca --short   # topics, for some places
-python3 SKILL/scripts/rules.py "acts/eu-privacy/GDPR/7(2)"                     # one rule, with quote and link
+python3 SKILL/scripts/rules.py "GDPR 7(2)"                                     # one rule, with quote and link
 python3 SKILL/scripts/rules.py --find "pre-ticked" --in acts,it                # words
 python3 SKILL/scripts/rules.py --cases cookies --in fr                         # real cases
 python3 SKILL/scripts/rules.py --topics                                        # every topic

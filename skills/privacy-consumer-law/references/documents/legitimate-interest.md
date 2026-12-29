@@ -12,7 +12,7 @@
 
 - Lawful, clear, real today. In one sentence without «improve the experience».
 
-Law: `acts/eu-privacy/EDPB-1-2024/executive-summary`, `acts/eu-privacy/C-621-22/operative-part`
+Law: [EDPB-1-2024 executive summary](../acts/eu-privacy.md#edpb-1-2024-executive-summary), [C-621-22 operative part](../acts/eu-privacy.md#c-621-22-operative-part)
 
 ## Is it necessary
 
@@ -20,7 +20,7 @@ Law: `acts/eu-privacy/EDPB-1-2024/executive-summary`, `acts/eu-privacy/C-621-22/
 
 - What less intrusive way exists, and why it is not enough.
 
-Law: `acts/eu-privacy/EDPB-1-2024/executive-summary`, `acts/eu-privacy/GDPR/6(1)`
+Law: [EDPB-1-2024 executive summary](../acts/eu-privacy.md#edpb-1-2024-executive-summary), [GDPR 6(1)](../acts/eu-privacy.md#gdpr-6-1)
 
 ## Against the person
 
@@ -28,7 +28,7 @@ Law: `acts/eu-privacy/EDPB-1-2024/executive-summary`, `acts/eu-privacy/GDPR/6(1)
 
 - What they expect, what it does to them, children, special data, safeguards that change the balance.
 
-Law: `acts/eu-privacy/EDPB-1-2024/executive-summary`, `acts/eu-privacy/C-252-21/para-117`
+Law: [EDPB-1-2024 executive summary](../acts/eu-privacy.md#edpb-1-2024-executive-summary), [C-252-21 para 117](../acts/eu-privacy.md#c-252-21-para-117)
 
 ## Result
 
@@ -36,4 +36,4 @@ Law: `acts/eu-privacy/EDPB-1-2024/executive-summary`, `acts/eu-privacy/C-252-21/
 
 - Yes or no, who decided, when, how people object. No means another basis or no processing.
 
-Law: `acts/eu-privacy/GDPR/21(1)`, `acts/eu-privacy/GDPR/13(1)(d)`
+Law: [GDPR 21(1)](../acts/eu-privacy.md#gdpr-21-1), [GDPR 13(1)(d)](../acts/eu-privacy.md#gdpr-13-1-d)

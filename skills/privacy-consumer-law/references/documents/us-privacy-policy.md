@@ -14,7 +14,7 @@
 
 - Categories, sources, purposes, how long. State words where the state gives them: read the page.
 
-Law: `acts/us-federal/ftc-act/15-U.S.C.-45(a)(1)`
+Law: [ftc-act 15 U.S.C. 45(a)(1)](../acts/us-federal.md#ftc-act-15-u-s-c-45-a-1)
 
 ## What we sell, share or disclose
 
@@ -22,7 +22,7 @@ Law: `acts/us-federal/ftc-act/15-U.S.C.-45(a)(1)`
 
 - To whom and for what, in the state's own meaning of «sell» and «share», which includes much advertising. If it is nothing, only after checking every package.
 
-Law: `acts/us-federal/ftc-act/15-U.S.C.-45(a)(1)`, `acts/us-federal/ftc-act-health-breach/FTC-press-release-1-February-2023`
+Law: [ftc-act 15 U.S.C. 45(a)(1)](../acts/us-federal.md#ftc-act-15-u-s-c-45-a-1), [HBNR FTC press release, 1 February 2023](../acts/us-federal.md#hbnr-ftc-press-release-1-february-2023)
 
 ## Your choices
 
@@ -30,7 +30,7 @@ Law: `acts/us-federal/ftc-act/15-U.S.C.-45(a)(1)`, `acts/us-federal/ftc-act-heal
 
 - Access, delete, correct, opt out, limit, appeal. By state, with the way to ask and the time. Browser signals and what they do.
 
-Law: `acts/us-federal/ftc-act/15-U.S.C.-45(a)(1)`
+Law: [ftc-act 15 U.S.C. 45(a)(1)](../acts/us-federal.md#ftc-act-15-u-s-c-45-a-1)
 
 ## Children (only with: minors)
 
@@ -38,7 +38,7 @@ Law: `acts/us-federal/ftc-act/15-U.S.C.-45(a)(1)`
 
 - Under 13: the full notice of the COPPA rule, or how you keep them out if the product is not for them.
 
-Law: `acts/us-federal/coppa-rule/16-CFR-312.4(d)`, `acts/us-federal/coppa-rule/16-CFR-312.10`
+Law: [COPPA-rule 16 CFR 312.4(d)](../acts/us-federal.md#coppa-rule-16-cfr-312-4-d), [COPPA-rule 16 CFR 312.10](../acts/us-federal.md#coppa-rule-16-cfr-312-10)
 
 ## Contact, date, changes
 
@@ -46,4 +46,4 @@ Law: `acts/us-federal/coppa-rule/16-CFR-312.4(d)`, `acts/us-federal/coppa-rule/1
 
 - Name, address, email, date, how changes are told. Using old data for new purposes needs more than a new date on the page.
 
-Law: `acts/us-federal/ftc-act/15-U.S.C.-45(a)(1)`
+Law: [ftc-act 15 U.S.C. 45(a)(1)](../acts/us-federal.md#ftc-act-15-u-s-c-45-a-1)

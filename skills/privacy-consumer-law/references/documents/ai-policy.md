@@ -14,7 +14,7 @@
 
 - The list, the kind of account, who approves a new one.
 
-Law: `acts/eu-privacy/GDPR/28(1)`, `acts/eu-privacy/GDPR/28(3)`
+Law: [GDPR 28(1)](../acts/eu-privacy.md#gdpr-28-1), [GDPR 28(3)](../acts/eu-privacy.md#gdpr-28-3)
 
 ## Never paste this
 
@@ -22,7 +22,7 @@ Law: `acts/eu-privacy/GDPR/28(1)`, `acts/eu-privacy/GDPR/28(3)`
 
 - Customer data, health, passwords, contracts, code with secrets, unless the tool is approved for it.
 
-Law: `acts/eu-privacy/GDPR/32(4)`, `acts/eu-privacy/GDPR/29`, `acts/eu-privacy/GDPR/9(1)`
+Law: [GDPR 32(4)](../acts/eu-privacy.md#gdpr-32-4), [GDPR 29](../acts/eu-privacy.md#gdpr-29), [GDPR 9(1)](../acts/eu-privacy.md#gdpr-9-1)
 
 ## Never use it for this
 
@@ -30,7 +30,7 @@ Law: `acts/eu-privacy/GDPR/32(4)`, `acts/eu-privacy/GDPR/29`, `acts/eu-privacy/G
 
 - The banned uses, with examples from this job: reading the mood of staff, scoring people, altering intimate images.
 
-Law: `acts/eu-ai-act/AIAct/5(1)(a)`, `acts/eu-ai-act/AIAct/5(1)(ba)`, `acts/eu-ai-act/AIAct/5(1)(c)`, `acts/eu-ai-act/AIAct/5(1)(f)`
+Law: [AIAct 5(1)(a)](../acts/eu-ai-act.md#aiact-5-1-a), [AIAct 5(1)(ba)](../acts/eu-ai-act.md#aiact-5-1-ba), [AIAct 5(1)(c)](../acts/eu-ai-act.md#aiact-5-1-c), [AIAct 5(1)(f)](../acts/eu-ai-act.md#aiact-5-1-f)
 
 ## Ask before using it for this
 
@@ -38,7 +38,7 @@ Law: `acts/eu-ai-act/AIAct/5(1)(a)`, `acts/eu-ai-act/AIAct/5(1)(ba)`, `acts/eu-a
 
 - Hiring, shifts, evaluation, credit, grading, health. Who answers, and where the answer is written.
 
-Law: `acts/eu-ai-act/AIAct/6(2)`, `acts/eu-ai-act/AIAct/Annex-III-point-4(a)`, `acts/eu-ai-act/AIAct/Annex-III-point-4(b)`, `acts/eu-ai-act/AIAct/26(7)`
+Law: [AIAct 6(2)](../acts/eu-ai-act.md#aiact-6-2), [AIAct Annex III, point 4(a)](../acts/eu-ai-act.md#aiact-annex-iii-point-4-a), [AIAct Annex III, point 4(b)](../acts/eu-ai-act.md#aiact-annex-iii-point-4-b), [AIAct 26(7)](../acts/eu-ai-act.md#aiact-26-7)
 
 ## Check before publishing
 
@@ -46,7 +46,7 @@ Law: `acts/eu-ai-act/AIAct/6(2)`, `acts/eu-ai-act/AIAct/Annex-III-point-4(a)`, `
 
 - Who reads the output and answers for it. When the label «made by AI» is due.
 
-Law: `acts/eu-ai-act/AIAct/50(4)-first-subparagraph`, `acts/eu-ai-act/AIAct/50(4)-second-subparagraph`
+Law: [AIAct 50(4), first subparagraph](../acts/eu-ai-act.md#aiact-50-4-first-subparagraph), [AIAct 50(4), second subparagraph](../acts/eu-ai-act.md#aiact-50-4-second-subparagraph)
 
 ## Learning
 
@@ -54,7 +54,7 @@ Law: `acts/eu-ai-act/AIAct/50(4)-first-subparagraph`, `acts/eu-ai-act/AIAct/50(4
 
 - What each role learns, when, and where it is recorded.
 
-Law: `acts/eu-ai-act/AIAct/4(1)`
+Law: [AIAct 4(1)](../acts/eu-ai-act.md#aiact-4-1)
 
 ## When something goes wrong
 
@@ -62,4 +62,4 @@ Law: `acts/eu-ai-act/AIAct/4(1)`
 
 - Who to tell the same day: data pasted by mistake, wrong advice given to a customer.
 
-Law: `acts/eu-privacy/GDPR/33(1)`, `acts/eu-privacy/GDPR/33(5)`
+Law: [GDPR 33(1)](../acts/eu-privacy.md#gdpr-33-1), [GDPR 33(5)](../acts/eu-privacy.md#gdpr-33-5)

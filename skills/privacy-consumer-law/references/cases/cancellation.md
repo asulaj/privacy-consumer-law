@@ -1,0 +1,49 @@
+# cancellation: real cases
+
+Generated from the data files: do not edit.
+
+## Companies asked first: what the authority answered
+
+- not named by the authority (lift maintenance, IT, 2014) [unknown] `cases/south/4`
+  - Asked: May a consumer withdrawal take effect only after paying the fees already due for services rendered?
+  - What: A maintenance firm asked about a standard clause making the consumer withdrawal effective once fees already accrued are paid.
+  - Why: Not unfair: it covers only services already rendered and leaves out cases where the customer disputes a breach.
+  - Do: If cancellation waits for payment, limit it to what was already delivered and exempt the customer who disputes your breach.
+  - AGCM, Annual report on 2014, interpello · Codice del consumo art. 37-bis(3) · [source](https://documenti.camera.it/_dati/leg17/lavori/documentiparlamentari/indiceetesti/045/003/00000015.pdf), read 2026-12-29
+  - «eventuale recesso del cliente-consumatore/condominio sia efficace a seguito del pagamento dei canoni maturati per i servizi di manutenzione»
+
+## Done right
+
+- Amazon (Prime subscription, EU, 2022-07-01) `cases/eu/54`
+  - What: Amazon replaced a long cancellation path full of warnings and nudges with two clicks and a clear cancel button on all devices.
+  - Why: Cancellation hurdles breached the rules on unfair practices; unsubscribing should be as easy as subscribing.
+  - Do: Put a clearly labelled cancel button in account settings and finish in two steps, without distracting offers or confusing labels.
+  - Consumer Protection Cooperation network with the European Commission, IP/22/4186 · Unfair Commercial Practices Directive · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_22_4186/IP_22_4186_EN.pdf), read 2026-12-29
+  - «unsubscribe from Amazon Prime with just two clicks, using a prominent and clear “cancel button”»
+
+## Punished
+
+- Shutterstock (stock media subscriptions, US, 2026-05), **USD 35 000 000** [settled] `cases/us/4`
+  - What: The FTC alleged that packs sold as «no commitment» renewed automatically, that annual plans paid monthly hid the cancellation fee, and that cancelling was hard.
+  - Why: Renewal terms and early-cancellation fees are material terms: they must be disclosed before the charge, with express consent, and cancelling must be simple.
+  - Do: Do not label anything «one-time» or «no commitment» if it renews. Show renewal date, price and cancellation fee on the plan selection screen.
+  - FTC · FTC Act §5; ROSCA · [source](https://www.ftc.gov/news-events/news/press-releases/2026/05/shutterstock-pay-35-million-settle-ftc-allegations-over-illegal-subscription-cancellation-practices), read 2026-12-29
+  - «failed to adequately disclose that these packs automatically renewed when the last download in the pack was used»
+- Chegg (online study help subscriptions, US, 2025-09), **USD 7 500 000** [settled] `cases/us/11`
+  - What: Cancellation links were buried and confusing, and people kept being charged after asking to cancel.
+  - Why: ROSCA requires a simple way to stop recurring charges; the company knew of the difficulty and did not make the link visible.
+  - Do: Put «Cancel» in account settings, make the request stop billing at once, and test that a cancelled account is never charged again.
+  - FTC · FTC Act §5; ROSCA · [source](https://www.ftc.gov/news-events/news/press-releases/2025/09/ed-tech-provider-chegg-pay-75-million-settle-ftc-allegations-concerning-unlawful-cancellation), read 2026-12-29
+  - «Chegg has charged nearly 200,000 consumers after they had requested cancellation.»
+- Vonage (internet telephone service, US, 2022-11), **USD 100 000 000** [settled] `cases/us/25`
+  - What: Customers could sign up online but could cancel only by phone with a retention agent, and were charged afterwards.
+  - Why: Making cancellation far harder than sign-up is a dark pattern and continued charging is without consent.
+  - Do: Let people cancel in the same channel they signed up in, without a mandatory conversation, and stop billing immediately.
+  - FTC · FTC Act §5; ROSCA · [source](https://www.ftc.gov/news-events/news/press-releases/2022/11/ftc-action-against-vonage-results-100-million-customers-trapped-illegal-dark-patterns-junk-fees-when-trying-cancel-service), read 2026-12-29
+  - «force customers to cancel only by speaking to a live “retention agent” on the phone»
+- Privilege B.V. (paid online membership, NL, 2022-10-10) [unknown] `cases/west/53`
+  - What: Subscriptions renewed for a full year and early cancellation was not possible without threats of costs.
+  - Why: After the first term consumers may cancel any time with one month notice; ACM ordered compliance under weekly penalty payments up to EUR 240 000.
+  - Do: After the initial term switch to cancel any time with at most one month notice, and put a cancel button in the account.
+  - ACM · Dutch renewal and cancellation rules · [source](https://www.acm.nl/en/publications/acm-orders-privilege-adjust-its-conditions-and-make-early-cancellations-possible), read 2026-12-29
+  - «This is not allowed. After the initial subscription term, all subscriptions (like these memberships) can be cancelled at any time with a one-month notice period.»

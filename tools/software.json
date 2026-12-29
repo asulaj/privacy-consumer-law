@@ -198,10 +198,11 @@
   {"do": "If you do not say so, the period grows by twelve months.", "law": ["C|10(1)"]},
   {"do": "Contracts made on a screen need a withdrawal function on the screen: visible for the whole period, a first step, a second step that only confirms, a receipt with date and time.", "law": ["C|11a(1)", "C|11a(2)", "C|11a(3)", "C|11a(4)"]},
   {"do": "To start a service inside the 14 days, the buyer asks for it expressly and acknowledges what is lost when it is completed. Without that they pay nothing for what they used.", "law": ["C|8(8)", "C|14(4)(a)", "C|16(a)"]},
+  {"do": "An app or streaming subscription with content that changes or adapts is a service, not a download: «start now» does not take the right away, it only lets you charge the days used.", "law": ["F|C-234/25|operative part"]},
   {"do": "If they asked for it and withdraw halfway, they pay the part already used, by time.", "law": ["C|14(3)", "C|C-641/19|Operative part 1"]}],
  "build": ["Order state «withdrawn», different from «cancelled»: it has its own refund, its own receipt and its own end date.", "Compute on the server for each order: whether the right exists, which exception applies, the last day. Show the button from that answer.", "One box, not ticked, with one sentence for «start now» and what it costs. Store text and time.", "Ask only name, order and where to send the receipt. The reason is optional, and after."],
  "test": ["Withdraw on day 14 at 23:59, in the buyer's time zone.", "Withdraw with a class already used, with an instalment paid, with a discount.", "The email arrives with date, time and what was withdrawn."],
- "mistakes": ["«No refunds» in the terms.", "Calling a flexible monthly plan «leisure service on a specific date» to skip the right. Ask a lawyer first."]},
+ "mistakes": ["«No refunds» in the terms.", "«I start now and lose my right to withdraw» in front of an app subscription.", "Calling a flexible monthly plan «leisure service on a specific date» to skip the right. Ask a lawyer first."]},
 
 {"id": "refund", "chapter": "shop", "title": "Give the money back", "tag": "sells", "checks": ["SHOP-8"], "topics": ["withdrawal"],
  "must": [

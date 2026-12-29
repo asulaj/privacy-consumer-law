@@ -14,7 +14,7 @@
 
 - As in the privacy notice: purpose, basis, period, recipients. Consent is almost never the basis.
 
-Law: `acts/eu-privacy/GDPR/13(1)`, `acts/eu-privacy/GDPR/13(2)`, `acts/forms-signatures/EDPB-05-2020/para-21`
+Law: [GDPR 13(1)](../acts/eu-privacy.md#gdpr-13-1), [GDPR 13(2)](../acts/eu-privacy.md#gdpr-13-2), [EDPB-05-2020 para 21](../acts/forms-signatures.md#edpb-05-2020-para-21)
 
 ## What is recorded while you work
 
@@ -22,7 +22,7 @@ Law: `acts/eu-privacy/GDPR/13(1)`, `acts/eu-privacy/GDPR/13(2)`, `acts/forms-sig
 
 - Accesses, cameras, position, messages, statistics: what, why, who sees it, how long. And the national procedure that allows it.
 
-Law: `acts/eu-privacy/GDPR/88(1)-(2)`, `acts/eu-privacy/GDPR/12(1)`
+Law: [GDPR 88(1)-(2)](../acts/eu-privacy.md#gdpr-88-1-2), [GDPR 12(1)](../acts/eu-privacy.md#gdpr-12-1)
 
 ## AI in decisions about you (only with: ai)
 
@@ -30,7 +30,7 @@ Law: `acts/eu-privacy/GDPR/88(1)-(2)`, `acts/eu-privacy/GDPR/12(1)`
 
 - Where it is used, who decides, how to object.
 
-Law: `acts/eu-privacy/GDPR/22(1)`, `acts/eu-ai-act/AIAct/26(7)`
+Law: [GDPR 22(1)](../acts/eu-privacy.md#gdpr-22-1), [AIAct 26(7)](../acts/eu-ai-act.md#aiact-26-7)
 
 ## If you apply
 
@@ -38,4 +38,4 @@ Law: `acts/eu-privacy/GDPR/22(1)`, `acts/eu-ai-act/AIAct/26(7)`
 
 - How long an application is kept, who reads it.
 
-Law: `acts/eu-privacy/GDPR/13(2)`, `acts/eu-privacy/GDPR/5(1)`
+Law: [GDPR 13(2)](../acts/eu-privacy.md#gdpr-13-2), [GDPR 5(1)](../acts/eu-privacy.md#gdpr-5-1)

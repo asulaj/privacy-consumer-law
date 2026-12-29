@@ -35,7 +35,7 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - Who: Online services
   - Law: California Age-Appropriate Design Code Act, Civ. Code 1798.99.35 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1798.99.35), read 2026-12-29
   - «per affected child for each negligent violation»
-  - Note: Preliminary injunction read in the Ninth Circuit opinion of 12 March 2026 (No. 25-2366). AB 2246 replaces this Act on 1 January 2027.
+  - Note: Preliminary injunction read in the Ninth Circuit opinion of 12 March 2026 (No. 25-2366). AB 2246 replaces this Act on 1 January 2027. Text in force until 31 December 2026, read on a private consolidated copy; the official file already shows the 2027 text.
 - From 2027: up to $5,000 per affected child if negligent, $15,000 if intentional. Only the Attorney General or a public prosecutor can sue; there is no private lawsuit. **[adopted, applies 2027-01-01]** `us/ca/age-appropriate-design-code-new/Civ.-Code-1798.99.32`
   - Who: CCPA-size businesses with online services likely used by children
   - Law: Age-Appropriate Design Code, new text (AB 2246, 2026), Civ. Code 1798.99.32 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.99.32.), read 2026-12-29
@@ -321,6 +321,7 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - Who: Ed-tech for K-12, when the operator knows it is used for school
   - Law: Student Online Personal Information Protection Act, B&P 22584 · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_22584), read 2026-12-29
   - «in the course of the pupil’s, parent’s, or legal guardian’s use of the operator’s site, service, or application for K–12 school purposes»
+  - Note: Text in force until 31 December 2026, read on a private consolidated copy; the official file already shows the 2027 text.
 - From 2027 school services may not use pupil data to train generative AI or to develop AI, nor collect data on pupils' sexual health, immigration status, orientation or gender identity. Pupils can sue for actual loss or $500 per violation after a 60-day notice. **[adopted, applies 2027-01-01]** `us/ca/student-online-personal/B&P-22584-22585`
   - Who: Ed-tech for K-12
   - Law: Student Online Personal Information Protection Act, as amended by AB 1159 (2026), B&P 22584-22585 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22585.), read 2026-12-29
@@ -338,17 +339,17 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - Who: Online services likely accessed by children
   - Law: California Age-Appropriate Design Code Act, Civ. Code 1798.99.30 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1798.99.30), read 2026-12-29
   - «means a consumer or consumers who are under 18 years of age»
-  - Note: Preliminary injunction read in the Ninth Circuit opinion of 12 March 2026 (No. 25-2366). AB 2246 replaces this Act on 1 January 2027.
+  - Note: Preliminary injunction read in the Ninth Circuit opinion of 12 March 2026 (No. 25-2366). AB 2246 replaces this Act on 1 January 2027. Text in force until 31 December 2026, read on a private consolidated copy; the official file already shows the 2027 text.
 - Estimate child users age with reasonable certainty or give everyone the child protections; defaults for children must be high privacy. **[in force, changes 2027-01-01]** `us/ca/california-age-appropriate/Civ.-Code-1798.99.31(a)(5)-(6)`
   - Who: Online services likely accessed by children
   - Law: California Age-Appropriate Design Code Act, Civ. Code 1798.99.31(a)(5)-(6) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1798.99.31), read 2026-12-29
   - «Configure all default privacy settings provided to children by the online service, product, or feature to settings that offer a high level of privacy»
-  - Note: Preliminary injunction read in the Ninth Circuit opinion of 12 March 2026 (No. 25-2366). AB 2246 replaces this Act on 1 January 2027. The court left these duties enforceable.
+  - Note: Preliminary injunction read in the Ninth Circuit opinion of 12 March 2026 (No. 25-2366). AB 2246 replaces this Act on 1 January 2027. The court left these duties enforceable. Text in force until 31 December 2026, read on a private consolidated copy; the official file already shows the 2027 text.
 - Show privacy terms in child-suited language, signal to a child when monitored or tracked, and provide rights tools. **[in force, changes 2027-01-01]** `us/ca/california-age-appropriate/Civ.-Code-1798.99.31(a)(7)-(10)`
   - Who: Online services likely accessed by children
   - Law: California Age-Appropriate Design Code Act, Civ. Code 1798.99.31(a)(7)-(10) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1798.99.31), read 2026-12-29
   - «provide an obvious signal to the child when the child is being monitored or tracked»
-  - Note: Preliminary injunction read in the Ninth Circuit opinion of 12 March 2026 (No. 25-2366). AB 2246 replaces this Act on 1 January 2027. The court left these duties enforceable.
+  - Note: Preliminary injunction read in the Ninth Circuit opinion of 12 March 2026 (No. 25-2366). AB 2246 replaces this Act on 1 January 2027. The court left these duties enforceable. Text in force until 31 December 2026, read on a private consolidated copy; the official file already shows the 2027 text.
 - From 2027 estimate users' age (the operating system or store signal counts) or give everybody the child protections; set the most private defaults; write terms a child understands; show a clear sign when a parent or anyone else tracks the child; give easy tools for rights and complaints. **[adopted, applies 2027-01-01]** `us/ca/age-appropriate-design-code-new/Civ.-Code-1798.99.29(a)`
   - Who: CCPA-size businesses with online services likely used by children
   - Law: Age-Appropriate Design Code, new text (AB 2246, 2026), Civ. Code 1798.99.29(a) · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.99.29.), read 2026-12-29
@@ -417,6 +418,7 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - Who: Operators of companion chatbots: AI that chats like a person and can keep up a relationship. Not customer service bots, work tools, narrow game bots or simple voice speakers
   - Law: California Companion chatbots law (SB 243), B&P 22602(c) · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_22602), read 2026-12-29
   - «at least every three hours for continuing companion chatbot interactions»
+  - Note: Text in force until 31 December 2026, read on a private consolidated copy; the official file already shows the 2027 text.
 - From 1 January 2027 work out each user's age (operating system or store signal, or the social media act's check) or give everybody the child protections. **[adopted, applies 2027-01-01]** `us/ca/companion-chatbots-and-children/B&P-21811`
   - Who: Operators of companion chatbots: AI that chats like a person and can keep up a relationship. Not customer service bots, work tools, narrow game bots or simple voice speakers
   - Law: Companion chatbots and children law (SB 1119, 2026), B&P 21811 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=21811.), read 2026-12-29

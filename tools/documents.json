@@ -340,11 +340,14 @@
      "if": "sells",
      "say": [
       "A request and an acknowledgement in one sentence, in a box that is not ticked. It is contract law, not data protection: keep it away from the consents above.",
-      "With a free trial change the sentence: nobody pays for free days. Say when the paid part starts and what can still be undone then."
+      "With a free trial change the sentence: nobody pays for free days. Say when the paid part starts and what can still be undone then.",
+      "For an app or streaming subscription never write that the right is lost at the start: the Court of Justice says it is a service. Only a real download or file can end it, with its own three steps."
      ],
      "law": [
       "C|8(8)",
-      "F|OJ C 525|section 5.6.1"
+      "F|OJ C 525|section 5.6.1",
+      "F|C-234/25|operative part",
+      "C|16(m)"
      ],
      "model": "☐ I ask to start now, before the 14 days end. If I change my mind I pay for the days used, and once the service has been fully provided I can no longer withdraw."
     },
@@ -596,13 +599,15 @@
      "id": "decision",
      "title": "Does the right exist?",
      "say": [
-      "For each product: yes, or the exact exception and why it fits. The exceptions are read narrowly."
+      "For each product: yes, or the exact exception and why it fits. The exceptions are read narrowly.",
+      "A subscription to an app or to streaming that changes or adapts is a service, not digital content: the exception for downloads does not fit."
      ],
      "law": [
       "C|9(1)",
       "C|16(a)",
       "C|16(l)",
-      "C|16(m)"
+      "C|16(m)",
+      "F|C-234/25|operative part"
      ]
     },
     {

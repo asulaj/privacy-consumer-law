@@ -2,7 +2,8 @@
 """Print only the rules you need, with their quote and link, instead of opening whole pages.
 
   python3 rules.py CONS-7 --in it,de                 a question of the DPO: what it asks, the articles, the national rules
-  python3 rules.py "acts/eu-privacy/GDPR/7(2)"            one rule by name
+  python3 rules.py "acts/eu-privacy/GDPR/7(2)"       one rule by name
+  python3 rules.py "GDPR 7(2)"                       the same, as the guides write it
   python3 rules.py cancellation renewal --in fr,us-ca   topics, for some places
   python3 rules.py --find "pre-ticked" --in acts,it  words, in the rules of some places
   python3 rules.py cancellation --in it,de --short   one line for each rule, without quotes: to choose which ones to read whole
@@ -41,7 +42,7 @@ def pages(places):
 def read(file):
     """The page as (topic, block) pairs: a block is a rule with its indented lines."""
     topic, block, blocks = "", [], []
-    for line in file.read_text(encoding="utf-8").split("\n"):
+    for line in re.sub(r'<a id="[^"]*"></a>', "", file.read_text(encoding="utf-8")).split("\n"):
         if line.startswith("## "):
             topic = line[3:].strip()
         elif line.startswith("- "):
@@ -62,6 +63,13 @@ def by_name(name):
         if block.split("\n")[0].endswith(f"`{name}`"):
             return block
     return f"- NO RULE NAMED `{name}`"
+
+
+def by_label(text):
+    """«GDPR 7(2)» as the guides write it: every rule of the acts whose name ends like that."""
+    act, _, article = text.partition(" ")
+    ending = re.compile(rf"`acts/[a-z-]+/{re.escape(act)}/(?:.*[^0-9A-Za-z])?{re.escape(re.sub(r' +', '-', article.strip().replace(',', '')))}(?:-read-with[^`]*)?`$", re.I)
+    return [block for file in sorted((PAGES / "acts").glob("*.md")) for _, block in read(file) if ending.search(block.split("\n")[0])]
 
 
 def show(file, wanted, short=False):
@@ -127,8 +135,10 @@ def main():
                 if file.parent.name == kind:
                     show(file, wanted, options.short)
             cases(check.get("cases", []), places, 2)
-        elif "/" in one:
+        elif one.count("/") > 1:
             print(by_name(one) + "\n")
+        elif " " in one:
+            print("\n".join(by_label(one)) or f"- NO RULE CALLED «{one}» in the acts of the EU and of the United States")
         else:
             topics.append(one)
     if topics:

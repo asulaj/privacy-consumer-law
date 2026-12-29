@@ -14,7 +14,7 @@
 
 - Its own link, apart from the general policy, with what the state's law lists: categories, purposes, sources, sharing, rights.
 
-Law: `acts/us-federal/ftc-health-breach-notification/16-CFR-318.2`
+Law: [HBNR 16 CFR 318.2](../acts/us-federal.md#hbnr-16-cfr-318-2)
 
 ## Two consents
 
@@ -22,7 +22,7 @@ Law: `acts/us-federal/ftc-health-breach-notification/16-CFR-318.2`
 
 - To collect beyond what is needed, and to share. For selling, a signed authorisation where the state wants it.
 
-Law: `acts/us-federal/ftc-health-breach-notification/16-CFR-318.2-(breach-of-security)`
+Law: [HBNR 16 CFR 318.2 (breach of security)](../acts/us-federal.md#hbnr-16-cfr-318-2-breach-of-security)
 
 ## If it leaks
 
@@ -30,4 +30,4 @@ Law: `acts/us-federal/ftc-health-breach-notification/16-CFR-318.2-(breach-of-sec
 
 - Who is told, and by when.
 
-Law: `acts/us-federal/ftc-health-breach-notification/16-CFR-318.3(a)`, `acts/us-federal/ftc-health-breach-notification/16-CFR-318.4(a)`, `acts/us-federal/ftc-health-breach-notification/16-CFR-318.6(a)`
+Law: [HBNR 16 CFR 318.3(a)](../acts/us-federal.md#hbnr-16-cfr-318-3-a), [HBNR 16 CFR 318.4(a)](../acts/us-federal.md#hbnr-16-cfr-318-4-a), [HBNR 16 CFR 318.6(a)](../acts/us-federal.md#hbnr-16-cfr-318-6-a)

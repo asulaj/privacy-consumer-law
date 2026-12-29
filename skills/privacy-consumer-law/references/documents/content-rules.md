@@ -14,7 +14,7 @@
 
 - Illegal content and your own limits, with examples.
 
-Law: `acts/eu-platforms-ai-health/DSA/14(1)`
+Law: [DSA 14(1)](../acts/eu-platforms-ai-health.md#dsa-14-1)
 
 ## Report something
 
@@ -22,7 +22,7 @@ Law: `acts/eu-platforms-ai-health/DSA/14(1)`
 
 - Where, what to write, what happens after.
 
-Law: `acts/eu-platforms-ai-health/DSA/16(1)`, `acts/eu-platforms-ai-health/DSA/16(4)-(5)`
+Law: [DSA 16(1)](../acts/eu-platforms-ai-health.md#dsa-16-1), [DSA 16(4)-(5)](../acts/eu-platforms-ai-health.md#dsa-16-4-5)
 
 ## How we decide
 
@@ -30,7 +30,7 @@ Law: `acts/eu-platforms-ai-health/DSA/16(1)`, `acts/eu-platforms-ai-health/DSA/1
 
 - People and software, the possible measures, warnings, repeated abuse.
 
-Law: `acts/eu-platforms-ai-health/DSA/14(1)`, `acts/eu-platforms-ai-health/DSA/14(4)`, `acts/eu-platforms-ai-health/DSA/16(6)`
+Law: [DSA 14(1)](../acts/eu-platforms-ai-health.md#dsa-14-1), [DSA 14(4)](../acts/eu-platforms-ai-health.md#dsa-14-4), [DSA 16(6)](../acts/eu-platforms-ai-health.md#dsa-16-6)
 
 ## If we act on your content
 
@@ -40,7 +40,7 @@ Law: `acts/eu-platforms-ai-health/DSA/14(1)`, `acts/eu-platforms-ai-health/DSA/1
 
 > We [[hid / removed]] [[content]] on [[date]] because [[facts]]. This breaks [[rule]]. [[Software / a person]] noticed it and a person decided. If you disagree: [[how]], by [[date]].
 
-Law: `acts/eu-platforms-ai-health/DSA/17(1)`, `acts/eu-platforms-ai-health/DSA/17(3)`
+Law: [DSA 17(1)](../acts/eu-platforms-ai-health.md#dsa-17-1), [DSA 17(3)](../acts/eu-platforms-ai-health.md#dsa-17-3)
 
 ## Why you see what you see (only with: profiling)
 
@@ -48,7 +48,7 @@ Law: `acts/eu-platforms-ai-health/DSA/17(1)`, `acts/eu-platforms-ai-health/DSA/1
 
 - The main signals and how to change them. Compulsory for platforms that are not micro or small.
 
-Law: `acts/eu-platforms-ai-health/DSA/27(1)-(2)`, `acts/eu-platforms-ai-health/DSA/19(1)`
+Law: [DSA 27(1)-(2)](../acts/eu-platforms-ai-health.md#dsa-27-1-2), [DSA 19(1)](../acts/eu-platforms-ai-health.md#dsa-19-1)
 
 ## Contacts
 
@@ -56,4 +56,4 @@ Law: `acts/eu-platforms-ai-health/DSA/27(1)-(2)`, `acts/eu-platforms-ai-health/D
 
 - One for users, one for authorities, languages.
 
-Law: `acts/eu-platforms-ai-health/DSA/11(1)-(3)`, `acts/eu-platforms-ai-health/DSA/12(1)`
+Law: [DSA 11(1)-(3)](../acts/eu-platforms-ai-health.md#dsa-11-1-3), [DSA 12(1)](../acts/eu-platforms-ai-health.md#dsa-12-1)

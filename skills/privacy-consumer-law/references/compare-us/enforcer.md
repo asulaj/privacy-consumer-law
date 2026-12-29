@@ -11,6 +11,9 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Alabama](../us/al.md) | Breach violations are unlawful trade practices enforced only by the attorney general, up to $5,000 per day of delay and $500,000 per breach; no private action under the act. | Covered entities | Ala. Code 8-38-9 |
 | [Alaska](../us/ak.md) | The attorney general may sue to stop unlawful practices and get money restored. | Any business | 45.50.501 |
 | [Arizona](../us/az.md) | The attorney general may sue to stop deceptive or unfair practices, obtain restitution and disgorgement, and ban a violator from a trade. | Any person selling or advertising merchandise, including services | 44-1528(A) |
+| [Arkansas](../us/ar.md) | The Attorney General enforces the Deceptive Trade Practices Act in circuit court and may seek penalties up to $10,000 per violation, restitution, fees and loss of licences to do business. | all businesses | Ark. Code § 4-88-113 |
+| [Arkansas](../us/ar.md) | A breach-law violation is enforced by the Attorney General under the Deceptive Trade Practices Act. | any person or business | Ark. Code § 4-110-108 |
+| [Arkansas](../us/ar.md) | Only the Attorney General enforces the children's privacy act; no private right of action. No age gate or age verification is required. | operators | §§ 4-88-1504, 1505 |
 | [California](../us/ca.md) | The California Privacy Protection Agency can fine up to $2,663 per violation, or $7,988 if intentional or involving someone known to be under 16 (2026 amounts). It has five years from the violation to act. **[in force, changes 2027-01-01]** | CCPA businesses | Civ. Code 1798.155(a), 1798.199.70 |
 | [California](../us/ca.md) | The Attorney General may also sue for injunction and civil penalties of the same levels. | CCPA businesses | Civ. Code 1798.199.90 |
 | [California](../us/ca.md) | From 2027 fines are up to $2,849 per violation or $8,547 if intentional or involving known under-16s. **[adopted, applies 2027-01-01]** | CCPA businesses | Civ. Code 1798.199.95(d) |
@@ -33,6 +36,8 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [District of Columbia](../us/dc.md) | The Attorney General may sue in Superior Court to stop violations and get restitution; the Department of Licensing and Consumer Protection takes complaints. | All merchants | 28-3909(a) |
 | [Florida](../us/fl.md) | The state attorney enforces FDUTPA for one-circuit violations; the Department of Legal Affairs for multi-circuit ones or on deferral or 90 days of inaction. | Every business | 501.203(2) |
 | [Georgia](../us/ga.md) | The Attorney General may seek in court a civil penalty of up to $5,000 per violation of the Fair Business Practices Act; an administrative order may impose up to $2,000 per wilful violation. | All businesses in consumer transactions | 10-1-397 |
+| [Hawaii](../us/hi.md) | The attorney general enforces ch. 480; the director of the office of consumer protection has concurrent civil jurisdiction over unfair or deceptive practices. | all businesses | § 480-20 |
+| [Hawaii](../us/hi.md) | The attorney general may seek injunctions and civil penalties up to $250 per violation per day. **[adopted, applies 2027-07-01]** | covered social media platforms | § -21 |
 | [Idaho](../us/id.md) | The attorney general enforces the consumer protection act, with civil penalties up to $5,000 per violation; before suing, must normally offer a chance to appear and settle. | Every business | 48-606(1) and (3) |
 | [Illinois](../us/il.md) | Only the Attorney General may seek the $50,000 civil penalty per violation. **[adopted, applies 2028-01-01]** | Platforms and manufacturers | P.A. 104-0664 § 25(g) |
 | [Indiana](../us/in.md) | The attorney general enforces the privacy act and takes complaints; consumers must first use the business's appeal process. | controllers covered by the act | IC 24-15 |
@@ -48,6 +53,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Michigan](../us/mi.md) | The attorney general may seek an injunction and, for persistent and knowing violations, a civil fine of up to $25,000. | any business violating the consumer act | MCL 445.905(1) |
 | [Michigan](../us/mi.md) | Before suing, the attorney general gives notice and a chance to stop or to confer, unless a court waives this for good cause. | businesses facing attorney general action | MCL 445.905(2) |
 | [Minnesota](../us/mn.md) | The attorney general investigates and sues for violations of state business, commerce and trade laws, and may obtain a civil penalty of up to $25,000 set by the court. | All businesses | 8.31 subd. 3 |
+| [Mississippi](../us/ms.md) | The Attorney General, through an office of consumer protection, enforces the Consumer Protection Act and may sue to stop prohibited practices. | all businesses | Miss. Code § 75-24-9 |
 | [Missouri](../us/mo.md) | The attorney general may sue for injunctions, restitution and a civil penalty of up to $1,000 per violation. | All businesses | 407.100.6 |
 | [Montana](../us/mt.md) | Only the attorney general enforces the privacy act; no private right of action. | Controllers and processors | 30-14-2817(1) and (5) |
 | [Nevada](../us/nv.md) | The Attorney General enforces the online privacy notice and sale opt-out rules; courts may impose up to $5,000 per violation or an injunction. | Website and online service operators | NRS 603A.360 |
@@ -84,4 +90,5 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Virginia](../us/va.md) | Only the attorney general enforces the privacy act; no private right of action. | All | 59.1-584(A), (E) |
 | [Washington](../us/wa.md) | The attorney general may sue to stop unfair or deceptive acts, in the state's name or for residents, and the court may order money restored to those affected. | Any person in trade or commerce | 19.86.080 |
 | [West Virginia](../us/wv.md) | The attorney general enforces the consumer protection act and may sue for civil penalties. | Any business | 46A-7-111 |
+| [Wisconsin](../us/wi.md) | DATCP and the Department of Justice (after consulting DATCP), or a district attorney, may sue to stop deceptive representations and ask the court to restore consumers' money. | all businesses | Wis. Stat. 100.18(11) |
 | [Wyoming](../us/wy.md) | The attorney general enforces; a willful violation costs up to $10,000 each, injunction breaches up to $5,000. | Every business | 40-12-113 |

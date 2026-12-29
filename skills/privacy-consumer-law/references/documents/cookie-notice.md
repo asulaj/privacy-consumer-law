@@ -17,7 +17,7 @@
 
 > We would like to use [[purpose, for example: statistics by X]]. It is not needed to use the site. [Refuse] [Accept] [Choose]
 
-Law: `acts/eu-privacy/ePrivacy/5(3)`, `acts/eu-privacy/GDPR/7(3)`, `acts/eu-privacy/EDPB-05-2020/para-39`
+Law: [ePrivacy 5(3)](../acts/eu-privacy.md#eprivacy-5-3), [GDPR 7(3)](../acts/eu-privacy.md#gdpr-7-3), [EDPB-05-2020 para 39](../acts/eu-privacy.md#edpb-05-2020-para-39)
 
 ## What we use
 
@@ -26,7 +26,7 @@ Law: `acts/eu-privacy/ePrivacy/5(3)`, `acts/eu-privacy/GDPR/7(3)`, `acts/eu-priv
 - Each cookie, storage key, SDK or pixel: name, who puts it, purpose, how long, who reads it.
 - The strictly necessary ones apart, with the reason why each is necessary.
 
-Law: `acts/eu-privacy/C-673-17/operative-part-3`, `acts/eu-privacy/ePrivacy/5(3)-second-sentence`
+Law: [C-673-17 operative part 3](../acts/eu-privacy.md#c-673-17-operative-part-3), [ePrivacy 5(3) second sentence](../acts/eu-privacy.md#eprivacy-5-3-second-sentence)
 
 ## Change your mind
 
@@ -34,4 +34,4 @@ Law: `acts/eu-privacy/C-673-17/operative-part-3`, `acts/eu-privacy/ePrivacy/5(3)
 
 - Where the choice can be opened again, on every page.
 
-Law: `acts/eu-privacy/GDPR/7(3)`
+Law: [GDPR 7(3)](../acts/eu-privacy.md#gdpr-7-3)

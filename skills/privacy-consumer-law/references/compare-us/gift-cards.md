@@ -10,6 +10,9 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Alaska](../us/ak.md) | A gift certificate or gift card (including online accounts) unclaimed more than three years is presumed abandoned, in the price paid. | Businesses issuing gift certificates, stored value and gift cards | 34.45.240 |
 | [Arizona](../us/az.md) | Gift card balances may not expire and may not be charged fees; a card or code may expire only if the card says the money does not expire and can be replaced. | Issuers of paid gift cards; free promotional cards and some others are excluded | 44-7402(A)-(C) |
 | [Arizona](../us/az.md) | The only penalty is up to $500 per card violation. | Gift card issuers | 44-7402(E) |
+| [Arkansas](../us/ar.md) | Gift certificates, store gift cards and general prepaid cards may not expire, or carry dormancy or service fees, before two years from sale. | sellers and issuers of gift cards | Ark. Code § 4-88-703 |
+| [Arkansas](../us/ar.md) | After two years, expiry or fees are allowed only if the expiry date and fees are printed conspicuously in at least 10-point type, or given in writing or aloud for electronic and phone sales. | sellers and issuers of gift cards | Ark. Code § 4-88-703(c) |
+| [Arkansas](../us/ar.md) | Free loyalty or promotion cards, short-life discounted fundraising cards and bank multi-merchant cards are outside the gift card rules. | issuers | Ark. Code § 4-88-704 |
 | [California](../us/ca.md) | Gift cards may not expire or carry service fees. Exceptions, if the date is printed: cards given free in a loyalty or promotion scheme, sold below value to employers or charities, for perishable food, or usable with several unrelated sellers. | Any gift card issuer | Civ. Code 1749.45, 1749.5(a), (e) |
 | [California](../us/ca.md) | Since 1 April 2026 a gift card with less than $15 left must be paid out in cash on request. Cards donated to charities are outside if marked. Cards printed earlier with the old threshold may be sold until 31 December 2028 if a sign at the till states the $15 right. | Gift card issuers | Civ. Code 1749.5(b)(2), (c), 1749.52 |
 | [California](../us/ca.md) | A $1 monthly dormancy fee is allowed only with $5 or less left, 24 months of no activity, reloadable and printed disclosure. | Gift card issuers | Civ. Code 1749.5(f) |
@@ -23,6 +26,8 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Florida](../us/fl.md) | Purchased gift cards and credit memos may not expire or carry dormancy, service or cash-out fees; charity (3 years), employee incentive (1 year) and unpaid loyalty or promotional cards may expire. | Retailers, gyms, studios | 501.95(2)(a) |
 | [Georgia](../us/ga.md) | Gift certificates and cards need their terms in the packaging and on request, and any expiry date and dormancy fee printed conspicuously. Georgia itself sets no minimum validity (federal law does). | Issuers of gift cards and certificates | 10-1-393(b)(33)(A) |
 | [Georgia](../us/ga.md) | Honour cards according to their terms; failure to comply is an unfair or deceptive practice. No state cash-back rule is stated. | Sellers of gift cards in Georgia | Gift Cards |
+| [Hawaii](../us/hi.md) | Gift certificates may not carry service or dormancy fees; activation fee at most the lesser of 10% or $5. | retailers, restaurants and service businesses; loyalty, reloadable non-gift and venue-admission cards excluded | § 481B-13(a), (f) |
+| [Hawaii](../us/hi.md) | Expiry at least five years from issue (two for paper-only); balances under $5 must be redeemed for cash. | gift certificate issuers | § 481B-13(b)-(c) |
 | [Idaho](../us/id.md) | no national rule found | | |
 | [Illinois](../us/il.md) | Gift certificates sold since 2008 may not expire before 5 years, carry post-purchase fees or lose value for non-use. | Retailers, gyms, studios | 815 ILCS 505/2SS(b)-(c) |
 | [Illinois](../us/il.md) | Unpaid loyalty or promotional certificates, some discounted volume sales and food-product certificates are excluded. | Retailers | 815 ILCS 505/2SS(e) |
@@ -46,6 +51,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Michigan](../us/mi.md) | No inactivity or other service fee for holding or using a gift card; a fee at sale is allowed unless taken from its face value. | retail sellers | MCL 445.903f |
 | [Michigan](../us/mi.md) | Gift cards may not expire in less than 5 years. | retail sellers | MCL 445.903g |
 | [Minnesota](../us/mn.md) | Selling a gift certificate or gift card with an expiry date or any service or dormancy fee is unlawful; promotional and some bank or employer cards are excepted. | Sellers and issuers | 325G.53 subd. 2 |
+| [Mississippi](../us/ms.md) | no national rule found | | |
 | [Missouri](../us/mo.md) | no national rule found | | |
 | [Montana](../us/mt.md) | Gift cards never expire and may not be reduced by any fee, including dormancy fees. | Single-seller paid gift cards | 30-14-108(1) and (3) |
 | [Montana](../us/mt.md) | A card of more than $5 with less than $5 left must be redeemed for cash on request. | Issuers and sellers | 30-14-108(4) |
@@ -91,4 +97,5 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Washington](../us/wa.md) | Gift certificates and cards may not have an expiry date, any fee or an inactivity charge (loyalty, award and charity-donated ones may expire if clearly disclosed). | Issuers; not prepaid phone cards or financial-institution multi-merchant cards | 19.240.020(1) |
 | [Washington](../us/wa.md) | A balance under $5 left after a purchase must be paid in cash on demand; a certificate stays valid until redeemed or replaced. | Issuers | 19.240.020(3) |
 | [West Virginia](../us/wv.md) | An unused gift certificate is abandoned three years after 31 December of the sale year; if redeemable only in goods, 60% of face value is due to the state. Loyalty cards and gift cards are excluded as defined. | Issuers of gift certificates | 36-8-2 |
+| [Wisconsin](../us/wi.md) | no national rule found | | |
 | [Wyoming](../us/wy.md) | Balances over $100 unused for five years are unclaimed property, unless the card never expires and carries no fee. | Issuers of gift certificates and stored value cards | 34-24-114(a) and (e) |

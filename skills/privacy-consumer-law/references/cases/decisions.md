@@ -1,0 +1,31 @@
+# decisions: real cases
+
+Generated from the data files: do not edit.
+
+## Companies asked first: what the authority answered
+
+- SCHUFA (credit scoring agency, EU, 2023-12-07) `cases/eu/11`
+  - Asked: Is producing a credit score an automated decision when another company makes the final choice?
+  - What: It computed an automated credit score that lenders relied on heavily to refuse or grant contracts.
+  - Why: Producing the score is itself an automated decision when the client draws strongly on it, so the GDPR limits on such decisions apply to the scorer.
+  - Do: If your score, ranking or risk flag decides what happens to a person downstream, treat it as an automated decision: legal basis, explanation and human review.
+  - Court of Justice of the EU, C-634/21 · GDPR Art. 22(1) · [source](https://publications.europa.eu/resource/cellar/acd82fb9-94e3-11ee-b164-01aa75ed71a1.0010.05/DOC_1), read 2026-12-29
+  - «constitutes ‘automated individual decision-making’ within the meaning of that provision, where a third party, to which that probability value is transmitted, draws strongly on that probability value»
+
+## Done right
+
+- EDPS (guidance on human review of automated decisions, EU, 2025-09-23) `cases/eu/50`
+  - What: The supervisor examined what makes human oversight of automated decisions real.
+  - Why: A person added to the loop does not by itself prevent harmful outcomes; the reviewer needs control, training and authority to override.
+  - Do: Give reviewers the inputs, time and an override button, log overrides and watch for rubber-stamping.
+  - European Data Protection Supervisor, TechDispatch 2/2025 · Regulation (EU) 2018/1725; AI Act context · [source](https://www.edps.europa.eu/data-protection/our-work/publications/techdispatch/2025-09-23-techdispatch-22025-human-oversight-automated-making_en), read 2026-12-29
+  - «simply adding a human within the decision-making process does not inherently ensure better outcomes, nor should it serve as a means to deflect accountability»
+
+## Punished
+
+- Uber (ride-hailing platform, FR, 2026-08-21), **EUR 824 990 000** [appeal pending] `cases/west/5`
+  - What: Drivers were deactivated by fully automated processing without human assessment.
+  - Why: Decisions with a significant effect on a person cannot rest on automation alone without the legal safeguards.
+  - Do: Never suspend or ban a paying user or worker automatically: queue it for a human who can overturn it, and explain it.
+  - AP (lead) with CNIL · Art. 22 GDPR · [source](https://www.autoriteitpersoonsgegevens.nl/en/current/uber-fined-nearly-825-million-euros-for-automated-driver-blocking), read 2026-12-29
+  - «There was no human assessment here.»

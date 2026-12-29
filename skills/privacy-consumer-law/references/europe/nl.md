@@ -71,7 +71,7 @@ Authorities: [Autoriteit Persoonsgegevens](https://www.autoriteitpersoonsgegeven
   - Who: Media services and video offerings
   - Law: Mediawet 2008, Art. 4.1(1) · [official text](https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0025028/2026-10-31_0/xml/BWBR0025028_2026-10-31_0.xml), read 2026-12-29
   - «dat schade kan toebrengen aan de lichamelijke, geestelijke of morele ontwikkeling van personen jonger dan zestien jaar»
-- No Dutch minimum age for social media is in force. The government supports the EU proposal (EU KIDS Act) including a minimum age of 15 for social and video platform accounts. **[proposal]** `europe/nl/government-position-on-the/News-item`
+- No Dutch minimum age for social media is in force. The government supports the EU proposal (EU KIDS Act) including a minimum age of 15 for social and video platform accounts. **[proposal]** `europe/nl/EU-KIDS-proposal/News-item`
   - Who: Social media, video platforms, games, AI chatbots
   - Law: Government position on the proposed EU KIDS Act, News item · [official text](https://www.digitaleoverheid.nl/nieuws/steun-voor-eu-kids-act-met-extra-aandacht-voor-privacy/), read 2026-12-29
   - «staat ook positief tegenover een minimumleeftijd van 15 jaar voor het aanmaken van een account voor sociale media en videoplatforms.»

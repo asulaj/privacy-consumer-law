@@ -9,6 +9,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Alabama](../us/al.md) | The opt-out section says that where a preference signal conflicts with a program or setting, the signal wins, though the business may ask the consumer to confirm. **[adopted, applies 2027-05-01]** | Controllers | Sec. 6(c)(1) |
 | [Alaska](../us/ak.md) | no national rule found | | |
 | [Arizona](../us/az.md) | no national rule found | | |
+| [Arkansas](../us/ar.md) | no national rule found | | |
 | [California](../us/ca.md) | If you sell or share data, treat a browser or device opt-out signal such as Global Privacy Control as a valid opt-out for that browser or device, any profile linked to it, and the person if you know who they are. | CCPA businesses | 11 CCR 7025(b)-(c) |
 | [California](../us/ca.md) | Show on your site whether the opt-out signal was processed, for example "Opt-Out Request Honored", and let consumers confirm any opt-out, for example with a switch in their privacy settings. | CCPA businesses that sell or share data | 11 CCR 7025(c)(6), 7026(g) |
 | [California](../us/ca.md) | If you sell or share data, show a "Do Not Sell or Share My Personal Information" link (and a "Limit the Use of My Sensitive Personal Information" link if needed), or one combined link. You may drop the links only if you process opt-out signals without fee, change in service or pop-up. Signals must be honoured either way. | CCPA businesses | Civ. Code 1798.135; 11 CCR 7025(e) |
@@ -23,6 +24,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [District of Columbia](../us/dc.md) | no national rule found | | |
 | [Florida](../us/fl.md) | no national rule found | | |
 | [Georgia](../us/ga.md) | no national rule found | | |
+| [Hawaii](../us/hi.md) | no national rule found | | |
 | [Idaho](../us/id.md) | no national rule found | | |
 | [Illinois](../us/il.md) | **not read** | | |
 | [Indiana](../us/in.md) | no national rule found | | |
@@ -35,6 +37,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Maryland](../us/md.md) | The methods list says a controller 'may' use an opt-out link or, 'on or before October 1, 2025', a preference signal; whether signals are mandatory is disputed. | Controllers | 14-4707(f)(3) |
 | [Michigan](../us/mi.md) | **not read** | | |
 | [Minnesota](../us/mn.md) | Honour opt-out preference signals for targeted advertising and sale; an IP address is enough to estimate residence. Honouring signals approved by other states satisfies the duty. | Controllers | 325M.14 subd. 3 |
+| [Mississippi](../us/ms.md) | no national rule found | | |
 | [Missouri](../us/mo.md) | no national rule found | | |
 | [Montana](../us/mt.md) | Since 1 January 2025, honour browser or device opt-out preference signals for targeted advertising and sale. | Controllers within the thresholds | 30-14-2809(3)(b) |
 | [Nevada](../us/nv.md) | no national rule found | | |
@@ -61,4 +64,5 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Virginia](../us/va.md) | no national rule found | | |
 | [Washington](../us/wa.md) | no national rule found | | |
 | [West Virginia](../us/wv.md) | no national rule found | | |
+| [Wisconsin](../us/wi.md) | no national rule found | | |
 | [Wyoming](../us/wy.md) | no national rule found | | |

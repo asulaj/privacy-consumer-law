@@ -11,6 +11,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Alabama](../us/al.md) | Unconscionable prices during a declared emergency are unlawful. | Sellers and renters | Ala. Code 8-31-3 |
 | [Alaska](../us/ak.md) | False or misleading statements about the reason for, existence of or amount of a price reduction are unlawful. | All advertisers | 45.50.471(b)(10) |
 | [Arizona](../us/az.md) | Without one-cent coins, cash totals are rounded to the nearest five cents by the Swedish method, with a notice at the point of sale; card and app payments are not rounded. | Sellers taking cash | 44-7952 |
+| [Arkansas](../us/ar.md) | For 30 days after a declared emergency (180 days for contractors), prices of listed goods and services may not rise more than 10% above pre-emergency levels, unless costs justify it. | sellers of food, emergency supplies, housing, fuel, repair and similar | Ark. Code § 4-88-303 |
 | [California](../us/ca.md) | A business offering a financial incentive or price or service difference for data must give a notice of financial incentive. | CCPA businesses | 11 CCR 7016 |
 | [California](../us/ca.md) | Since 1 July 2024 an advertised or displayed price must include every mandatory fee, except government taxes and actual shipping. Outside: food and drink from restaurants, bars and grocers if the fee is clearly shown with the price, broadband with its federal label, and regulated financial deals. | Any seller of goods or services to consumers | Civ. Code 1770(a)(29) |
 | [California](../us/ca.md) | No false or misleading statements about reasons for or amounts of price reductions. | Any seller | Civ. Code 1770(a)(13) |
@@ -37,6 +38,9 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Florida](../us/fl.md) | Food service businesses must disclose automatic service charges, surcharges and delivery fees on menus, apps and bills, with separate receipt lines. No private action. | Restaurants and cafes | 509.214(2)-(4) |
 | [Georgia](../us/ga.md) | During a declared emergency, do not raise retail prices of goods or services the Governor identifies, beyond actual cost increases (or cost plus the prior average markup). | Retail sellers in the emergency area | 10-1-393.4(a) |
 | [Georgia](../us/ga.md) | In-person cash sales: round the taxed total to the nearest five cents (1, 2, 6, 7 down; 3, 4, 8, 9 up); card and electronic payments are not rounded. | Merchants selling face to face | 10-1-971(a) |
+| [Hawaii](../us/hi.md) | From approval on 14 July 2026, ads for live-event tickets and short-term lodging must show the total price more prominently than other price information; government, shipping and optional charges may be excluded. | sellers of live-event tickets and short-term lodging, online and offline | § 2 |
+| [Hawaii](../us/hi.md) | Hotels and restaurants that add a food or beverage service charge must give it to employees as tips or clearly disclose that it pays other costs. | hotels and restaurants | § 481B-14(a) |
+| [Hawaii](../us/hi.md) | Retailers must accept returns unless they post a conspicuous sign limiting refunds, credits or exchanges. | retail merchants of goods | § 481B-5.5(b) |
 | [Idaho](../us/id.md) | No false statements about the reasons for, existence or size of price reductions. | Every business | 48-603(11) |
 | [Idaho](../us/id.md) | During a declared disaster, fuel, food, medicine and water may not be sold at exorbitant prices; no private action. | Sellers in the emergency area | 48-603(19) |
 | [Illinois](../us/il.md) | **not read** | | |
@@ -55,6 +59,9 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Michigan](../us/mi.md) | "Free" offers must disclose the conditions clearly, with equal prominence, right beside the word. | any seller using free offers | MCL 445.903(1)(r) |
 | [Minnesota](../us/mn.md) | A price advertised, displayed or offered must include all mandatory fees and surcharges; government taxes are excluded. | All sellers of goods or services; special rules for delivery platforms, variable-price services, restaurants; exemptions for some regulated businesses | 325D.44 subd. 1a |
 | [Minnesota](../us/mn.md) | A store that does not give cash refunds for returnable goods must display its refund policy on the premises in bold type of at least 14 points; penalty up to $500 per violation. | Retail sellers with premises; not home solicitation or special-order sales | 325F.80 subd. 3 |
+| [Mississippi](../us/ms.md) | It is deceptive to misstate the reasons for, existence of or amounts of price reductions, or to advertise goods or services with intent not to sell them as advertised. | all sellers | Miss. Code § 75-24-5(2) |
+| [Mississippi](../us/ms.md) | During a declared emergency, prices in the impact area may not exceed those ordinarily charged just before, plus necessary extra costs; knowing violations are crimes and unfair practices. | all sellers in an emergency area | Miss. Code § 75-24-25 |
+| [Mississippi](../us/ms.md) | A health spa keeps a price list of every membership plan, shows it to each prospect, and may not sell a plan that is not on it and in its registration. | health spas | Miss. Code § 75-83-7 |
 | [Missouri](../us/mo.md) | no national rule found | | |
 | [Montana](../us/mt.md) | no national rule found | | |
 | [Nevada](../us/nv.md) | Knowingly false or misleading statements about price, or reasons for or amounts of reductions, are deceptive trade practices. | Any seller | NRS 598.0915 |
@@ -95,4 +102,5 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Washington](../us/wa.md) | **not read** | | |
 | [West Virginia](../us/wv.md) | In a declared emergency, essential goods and services may not be priced more than 10 percent above the price 10 days before (longer of the emergency or 30 days), unless costs rose. | Any seller in the affected area | 46A-6J-3(a) |
 | [West Virginia](../us/wv.md) | A false or misleading statement about the reason for, existence of or size of a price reduction is deceptive. | All advertisers | 46A-6-102(7)(K) |
+| [Wisconsin](../us/wi.md) | When an offer is tied to buying something else, a retailer must state the total price clearly; a claimed 'regular price' means the lowest price openly charged in the last 30 days of business. | retailers | Wis. Stat. 100.18(2) |
 | [Wyoming](../us/wy.md) | No knowingly false statements about price or about the reason, existence or size of a price reduction. | Every business | 40-12-105(a)(vii) |

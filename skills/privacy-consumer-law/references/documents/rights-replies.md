@@ -12,7 +12,7 @@
 
 - Date, what was understood, by when the answer comes. Ask for identity only with a real doubt.
 
-Law: `acts/eu-privacy/GDPR/12(3)`, `acts/eu-privacy/GDPR/12(6)`
+Law: [GDPR 12(3)](../acts/eu-privacy.md#gdpr-12-3), [GDPR 12(6)](../acts/eu-privacy.md#gdpr-12-6)
 
 ## Here it is
 
@@ -20,7 +20,7 @@ Law: `acts/eu-privacy/GDPR/12(3)`, `acts/eu-privacy/GDPR/12(6)`
 
 - For access: the data and the information of article 15. For deletion: what was deleted, what stays, under which law, until when.
 
-Law: `acts/eu-privacy/GDPR/15(1)-(3)`, `acts/eu-privacy/GDPR/17(1)`, `acts/eu-privacy/GDPR/17(3)`
+Law: [GDPR 15(1), (3)](../acts/eu-privacy.md#gdpr-15-1-3), [GDPR 17(1)](../acts/eu-privacy.md#gdpr-17-1), [GDPR 17(3)](../acts/eu-privacy.md#gdpr-17-3)
 
 ## We cannot
 
@@ -28,7 +28,7 @@ Law: `acts/eu-privacy/GDPR/15(1)-(3)`, `acts/eu-privacy/GDPR/17(1)`, `acts/eu-pr
 
 - Why, within the month, with the authority and the court.
 
-Law: `acts/eu-privacy/GDPR/12(4)`, `acts/eu-privacy/GDPR/12(5)`
+Law: [GDPR 12(4)](../acts/eu-privacy.md#gdpr-12-4), [GDPR 12(5)](../acts/eu-privacy.md#gdpr-12-5)
 
 ## We need more time
 
@@ -36,4 +36,4 @@ Law: `acts/eu-privacy/GDPR/12(4)`, `acts/eu-privacy/GDPR/12(5)`
 
 - Within the first month, with the reason. Two more months at most.
 
-Law: `acts/eu-privacy/GDPR/12(3)`
+Law: [GDPR 12(3)](../acts/eu-privacy.md#gdpr-12-3)

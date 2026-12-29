@@ -35,9 +35,37 @@ def state(item):
 NICKNAMES = {"2016/679": "GDPR", "2002/58": "ePrivacy", "2011/83": "CRD", "2005/29": "UCPD", "93/13": "UTD", "2019/770": "DCD", "2019/771": "SGD", "98/6": "PID", "2000/31": "ECD", "2022/2065": "DSA", "2019/1150": "P2B", "2023/2854": "DataAct",
              "2024/1689": "AIAct", "2017/745": "MDR", "2024/2847": "CRA", "2025/327": "EHDS", "2019/882": "EAA", "910/2014": "eIDAS", "2015/2366": "PSD2", "2022/2555": "NIS2", "2006/123": "Services", "593/2008": "RomeI", "1215/2012": "BrusselsI"}
 
+# Words of the law's name -> its short name, for acts whose number says nothing to a reader. The first that matches wins.
+SPOKEN = [
+    ("transparency obligations of Article 50", "Guidelines-Art50"), ("Guidelines on prohibited AI", "Guidelines-bans"), ("definition of an AI system", "Guidelines-definition"),
+    ("providers of general-purpose AI models", "Guidelines-models"), ("DRAFT guidelines on high-risk", "DRAFT-high-risk"), ("DRAFT addendum", "DRAFT-images"),
+    ("answers on AI literacy", "FAQ-literacy"), ("Code of Practice on transparency", "Code-AI-content"), ("AI Act Service Desk", "AI-Service-Desk"),
+    ("market surveillance authorities under the AI", "AI-authorities"), ("2026/1744", "AI-Omnibus"), ("Payment Services Regulation", "PSR"), ("Digital Markets Act", "DMA"),
+    ("Digital Fairness Act", "DFA-proposal"), ("EU KIDS Act", "EU-KIDS-proposal"), ("Council mandate 14756/26", "Omnibus-Council"), ("Digital Omnibus", "Omnibus-proposal"),
+    ("on repair of goods", "Repair"), ("repair of goods", "Repair"), ("geo-blocking", "Geoblocking"), ("general product safety", "GPSR"), ("Product Liability", "PLD"), ("Audiovisual Media", "AVMSD"),
+    ("representative actions", "RAD"), ("2025/2647", "ADR-2025"), ("alternative dispute resolution", "ADR"), ("2023/2225", "CCD2"), ("2019/1152", "Working-conditions"),
+    ("260/2012", "SEPA"), ("SEPA Direct Debit Core", "SDD-Core"), ("EPC Clarification Paper", "EPC132-17"), ("EBA Q&A", None),
+    ("Berman v.", "Berman"), ("Chabolla v.", "Chabolla"), ("Oberstein v.", "Oberstein"), ("Meyer v. Uber", "Meyer"), ("Godun v.", "Godun"), ("Bradford v.", "Bradford"),
+    ("Guidelines on Art. 28(4) DSA", "Guidelines-DSA28"), ("2026/2835", "GDPR-2026-2835"), ("2025/2518", "GDPR-procedure"),
+    ("Codice civile", "codice-civile"), ("Corte di Cassazione", "Cassazione-20945-2026"), ("DPCM 22 February 2013", "DPCM-2013"), ("Codice del consumo", "codice-del-consumo"),
+    ("amministrazione digitale", "CAD"), ("Testo unico bancario", "TUB"), ("Bürgerliches Gesetzbuch", "BGB"), ("Hessian data protection", "Hessen"), ("CNIL, Recommendation on mobile", "CNIL-apps"),
+    ("Garante per la protezione dei dati personali, decision no. 127", "Garante-127-2012"), ("Statuto dei lavoratori", "Statuto-lavoratori"), ("633/1941", "L633-1941"),
+    ("15 U.S.C. 700", None), ("My Health My Data", "MHMDA"), ("Biometric Information Privacy", "BIPA"), ("Regulation E", "RegE"), ("FCC rules on the Telephone", "TCPA-rules"),
+    ("Telephone Consumer Protection", "TCPA"), ("COPPA 2.0", "COPPA2-bill"), ("Children's Online Privacy Protection Act", "COPPA"), ("COPPA Rule", "COPPA-rule"),
+    ("Restore Online Shoppers", "ROSCA"), ("Telemarketing Sales Rule", "TSR"), ("Health Breach Notification Rule", "HBNR"), ("Video Privacy Protection", "VPPA"), ("Federal Wiretap", "ECPA"),
+    ("Family Educational Rights", "FERPA"), ("GLBA Safeguards", "GLBA"), ("Fair Credit Reporting", "FCRA"), ("Americans with Disabilities", "ADA"), ("Foreign Adversaries Act", "PADFA"),
+    ("DOJ rule on access", "DOJ-bulk-data"), ("INFORM Consumers", "INFORM"), ("TAKE IT DOWN", "TAKE-IT-DOWN"), ("Gift card rules", "gift-cards"), ("Mail, Internet, or Telephone", "mail-order"),
+    ("Endorsement Guides", "Endorsement-Guides"), ("Unfair or Deceptive Fees", "Fees-rule"), ("Deceptive Pricing", "Pricing-guides"), ("Consumer Review Fairness", "CRFA"), ("Consumer Reviews and", "Reviews-rule"),
+]
+
 
 def nickname(law):
     """A short stable name for the act: GDPR, C-673-17, EDPB-05-2020, codice-civile."""
+    for words, short in SPOKEN:
+        if words in law.replace("’", "'"):
+            if short:
+                return short
+            break
     case = re.search(r"\b([CTF])[-‑](\d+)/(\d\d)\b", law)
     if case:
         return "-".join(case.groups())
@@ -57,7 +85,9 @@ def name_entries(data, where):
     for item in data["entries"]:
         name = f"{nickname(item['law'])}/" + re.sub(r"\s+", "-", re.sub(r"^art\.? ", "", item["article"].strip(), flags=re.I).replace(",", ""))
         used[name] = used.get(name, 0) + 1
-        item["id"] = f"{where}/{name}" + (f"#{used[name]}" if used[name] > 1 else "")
+        again = f"#{used[name]}" if used[name] > 1 else ""
+        item["id"] = f"{where}/{name}{again}"
+        ARTICLES[item["id"]] = re.sub(r"^art\.? ", "", item["article"].strip(), flags=re.I) + again
 
 
 def bare(article):
@@ -89,8 +119,26 @@ def checks(every, lost):
     return json.dumps(source, ensure_ascii=False, indent=1) + "\n"
 
 
+CITED, ARTICLES = set(), {}
+
+
+def anchor(name):
+    return re.sub(r"[^a-z0-9]+", "-", name.split("/", 2)[2].lower()).strip("-")
+
+
+def label(name):
+    """What a reader sees: «GDPR 7(2)», «Guidelines-Art50 paragraph 38». scripts/rules.py understands it."""
+    act = name.split("/", 3)[2]
+    article = re.sub(r"^section on article \S+ (?=para)", "", re.sub(r",? read with.*$", "", ARTICLES[name]))
+    if len(article) > 45:
+        article = re.sub(r"^.*[;,] (?=(?:para|section|recital)[^;]*$)", "", article)
+    return f"{act} {article}"
+
+
 def cite(found):
-    return ", ".join(f"`{name}`" for name in found)
+    """Links that a person can follow from a page one folder down."""
+    CITED.update(found)
+    return ", ".join(f"[{label(name)}](../{'/'.join(name.split('/')[:2])}.md#{anchor(name)})" for name in found)
 
 
 def software(every, lost):
@@ -220,7 +268,8 @@ def cases():
 
 
 def entry(item):
-    lines = [f"- {cell(item['rule'])}{state(item)} `{item['id']}`", f"  - Who: {cell(item['applies_to'])}",
+    mark = f'<a id="{anchor(item["id"])}"></a>' if item["id"] in CITED else ""
+    lines = [f"- {mark}{cell(item['rule'])}{state(item)} `{item['id']}`", f"  - Who: {cell(item['applies_to'])}",
              f"  - Law: {cell(item['law'])}, {cell(item['article'])} · [{TRUST[item['source']]}]({item['url']}), read {item['read']}",
              f"  - «{cell(item['quote'])}»"]
     if item.get("note"):
@@ -275,15 +324,23 @@ def comparison(topic, question, places):
 
 
 def build():
-    pages, every, index = {}, {}, ["# Index", "", "Generated from the data files: do not edit.", ""]
-    for group, title in FOLDERS.items():
-        places = []
+    pages, every, sources, lost, index = {}, {}, {}, [], ["# Index", "", "Generated from the data files: do not edit.", ""]
+    for group in FOLDERS:
         for file in sorted((ROOT / "data" / group).glob("*.json")):
             data = json.loads(file.read_text())
             name_entries(data, f"{group}/{file.stem}")
             every[f"{group}/{file.stem}"] = data["entries"]
-            pages[f"{group}/{file.stem}.md"] = place(data, group)
-            places.append((data["name"], file.stem, data))
+            sources.setdefault(group, []).append((file.stem, data))
+    pages["../dpo/checks.json"] = checks(every, lost)
+    written, parts = software(every, lost)
+    pages.update(written)
+    pages.update(documents(every, parts, lost))
+    pages.update(guides(every, lost))
+    for group, title in FOLDERS.items():
+        places = []
+        for stem, data in sources.get(group, []):
+            pages[f"{group}/{stem}.md"] = place(data, group)
+            places.append((data["name"], stem, data))
         places.sort(key=lambda one: one[0])
         index += [f"## {title}", ""]
         for name, stem, data in places:
@@ -296,12 +353,6 @@ def build():
                 index.append(f"- [{topic}](compare-{group}/{topic}.md): {question}")
         index.append("")
     pages["index.md"] = "\n".join(index).rstrip() + "\n"
-    lost = []
-    pages["../dpo/checks.json"] = checks(every, lost)
-    written, parts = software(every, lost)
-    pages.update(written)
-    pages.update(documents(every, parts, lost))
-    pages.update(guides(every, lost))
     pages["coming.md"] = coming(every)
     pages.update(cases())
     if lost:

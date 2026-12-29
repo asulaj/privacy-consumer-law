@@ -300,7 +300,7 @@ Authorities: [Commissioner for Personal Data Protection](https://www.dataprotect
   - Law: Consumer Protection Law 112(I)/2021, 63(1) · [private copy of the text](http://faolex.fao.org/docs/pdf/cyp211529.pdf), read 2026-12-29
   - «63.-(1) Καταναλωτής του οποίου τα οικονομικά συμφέροντα έχουν θιγεί, συνεπεία οποιασδήποτε παράβασης των διατάξεων του παρόντος Νόμου, έχει δικαίωμα καταχώρισης αγωγής»
   - Note: Consolidated text by the Pancyprian Bar Association (CyLaw), read from the FAOLEX copy; includes amendments up to 75(I)/2026.
-- Representative actions are opt-out by default (tacit consent); consumers not habitually resident in Cyprus must opt in. `europe/cy/law-91-i-2023-representative/representation`
+- Representative actions are opt-out by default (tacit consent); consumers not habitually resident in Cyprus must opt in. `europe/cy/RAD/representation`
   - Who: Traders facing collective redress
   - Law: Law 91(I)/2023 (representative actions), representation · [**secondary source, law not read**](https://www.patsalides.com.cy/representative-actions-in-cyprus-bridging-the-gap-between-regulatory-enforcement-and-consumer-compensation/), read 2026-12-29
   - «A notable feature of the Cypriot legislation is its adoption of the opt-out approach as the default mechanism for representative actions.»

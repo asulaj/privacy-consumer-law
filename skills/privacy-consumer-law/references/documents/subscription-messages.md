@@ -16,7 +16,7 @@
 
 > Your trial ends on [[date]]. From then you pay [[price]] every [[period]]. To stop: [[place]], by [[date]].
 
-Law: `acts/eu-consumer/C-565-22/Operative-part`
+Law: [C-565-22 Operative part](../acts/eu-consumer.md#c-565-22-operative-part)
 
 ## Before the renewal
 
@@ -24,7 +24,7 @@ Law: `acts/eu-consumer/C-565-22/Operative-part`
 
 - Date, new period, price, last day to stop, the button. In the days the country asks for.
 
-Law: `acts/eu-consumer/CRD/6(1)(o)`, `acts/eu-consumer/UTD/Annex-point-1(h)`
+Law: [CRD 6(1)(o)](../acts/eu-consumer.md#crd-6-1-o), [UTD Annex point 1(h)](../acts/eu-consumer.md#utd-annex-point-1-h)
 
 ## Price change
 
@@ -32,7 +32,7 @@ Law: `acts/eu-consumer/CRD/6(1)(o)`, `acts/eu-consumer/UTD/Annex-point-1(h)`
 
 - Old price, new price, from when, why (a reason that is in the contract), how to leave for free, and by when.
 
-Law: `acts/eu-consumer/UTD/Annex-point-1(l)`, `acts/eu-consumer/DCD/19(2)`
+Law: [UTD Annex point 1(l)](../acts/eu-consumer.md#utd-annex-point-1-l), [DCD 19(2)](../acts/eu-consumer.md#dcd-19-2)
 
 ## Receipt of the cancellation
 
@@ -40,4 +40,4 @@ Law: `acts/eu-consumer/UTD/Annex-point-1(l)`, `acts/eu-consumer/DCD/19(2)`
 
 - Received on, ends on, last payment, what happens to the data.
 
-Law: `acts/eu-consumer/UCPD/9(d)`
+Law: [UCPD 9(d)](../acts/eu-consumer.md#ucpd-9-d)

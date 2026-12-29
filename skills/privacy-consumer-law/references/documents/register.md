@@ -12,7 +12,7 @@
 
 - Headcount, risk, the answer, the date. Keeping it anyway is the simplest proof of everything else.
 
-Law: `acts/eu-privacy/GDPR/30(5)-(current-text)`, `acts/eu-privacy/regulation-eu-2026-2835-amending/1(2)-new-GDPR-30(5)`, `acts/eu-privacy/GDPR/5(2)`
+Law: [GDPR 30(5) (current text)](../acts/eu-privacy.md#gdpr-30-5-current-text), [GDPR-2026-2835 1(2), new GDPR 30(5)](../acts/eu-privacy.md#gdpr-2026-2835-1-2-new-gdpr-30-5), [GDPR 5(2)](../acts/eu-privacy.md#gdpr-5-2)
 
 ## What we do for ourselves
 
@@ -20,7 +20,7 @@ Law: `acts/eu-privacy/GDPR/30(5)-(current-text)`, `acts/eu-privacy/regulation-eu
 
 - For each purpose: people, data, recipients, transfers, end date, security. Your name and contacts, and the officer's.
 
-Law: `acts/eu-privacy/GDPR/30(1)`, `acts/eu-privacy/GDPR/30(3)-(4)`
+Law: [GDPR 30(1)](../acts/eu-privacy.md#gdpr-30-1), [GDPR 30(3)-(4)](../acts/eu-privacy.md#gdpr-30-3-4)
 
 ## What we do for others
 
@@ -28,4 +28,4 @@ Law: `acts/eu-privacy/GDPR/30(1)`, `acts/eu-privacy/GDPR/30(3)-(4)`
 
 - For each customer: categories of processing, transfers, security.
 
-Law: `acts/eu-privacy/GDPR/30(2)`
+Law: [GDPR 30(2)](../acts/eu-privacy.md#gdpr-30-2)

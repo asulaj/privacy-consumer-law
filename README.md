@@ -17,10 +17,13 @@ Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and any agent that reads 
 | [Germany](skills/privacy-consumer-law/references/europe/de.md), [Italy](skills/privacy-consumer-law/references/europe/it.md), [California](skills/privacy-consumer-law/references/us/ca.md) | three examples of a country or state page |
 | [What do I need?](skills/privacy-consumer-law/references/guides/what-do-i-need.md) | does the law apply, do you need a DPO, by type of business |
 | [One box or many?](skills/privacy-consumer-law/references/guides/consents.md) | what can share a checkbox, what cannot, when a code or a signature is needed |
+| [Each thing, one by one](skills/privacy-consumer-law/references/guides/each-thing.md) | 47 things an app collects: box, button, code or signature, what to keep as proof |
 | [Young people](skills/privacy-consumer-law/references/guides/ages.md) | which age counts for what |
+| [Artificial intelligence](skills/privacy-consumer-law/references/guides/ai.md) | what the AI Act asks of an ordinary company, today and later |
 | [Software](skills/privacy-consumer-law/references/software.md) | what the software must do, how to build it, when it is done |
 | [Documents](skills/privacy-consumer-law/references/documents.md) | how it writes a notice, terms or an AI policy, and the checker that reads them |
 | [The DPO](skills/privacy-consumer-law/references/dpo.md) | a strict auditor: scans the code and the site, asks 94 questions, blocks what is wrong |
+| [Real cases](skills/privacy-consumer-law/references/cases.md) | who asked the authority first, who was fined and why, who did it right |
 | [What is coming](skills/privacy-consumer-law/references/coming.md) | what changes, by date |
 
 ## Where we are
@@ -33,14 +36,14 @@ A second reader then plays the opposing lawyer and tries to prove the rule wrong
 | EU privacy acts | yes | done |
 | AI Act | yes | done; the start date of a few articles is unclear, and the page says so |
 | EU consumer acts | yes | in progress |
-| Platforms, health, other EU acts | yes | not started |
-| US federal law | yes | not started |
-| Consent forms, codes and signatures | in progress | not started |
+| Platforms, health, other EU acts | yes | in progress |
+| US federal law | yes | in progress |
+| Consent forms, codes and signatures | yes | in progress |
 | 30 European countries | yes | Austria, Ireland, Netherlands done; Italy, Germany, France, Belgium, Luxembourg, Spain, Portugal in progress; others not started |
 | 50 US states and DC | 45 of 51; missing Arkansas, Hawaii, Massachusetts, Mississippi, Nebraska, Wisconsin | California, Washington, Colorado in progress; others not started |
-| Software duties, documents, guides | yes, except the AI guide | not started |
+| Software duties, documents, guides | yes | not started |
 | DPO, document checker | yes, with tests | |
-| Real cases: answers of authorities, fines, good examples | in progress | not started |
+| Real cases: answers of authorities, fines, good examples | France, Belgium, Netherlands, Luxembourg done; others in progress | not started |
 
 Not covered: the United Kingdom, Switzerland, the rest of the world, tax, employment and company law.
 

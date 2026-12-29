@@ -12,7 +12,7 @@
 
 - For which operations, and which each one decides alone.
 
-Law: `acts/eu-privacy/GDPR/26(1)-(3)`, `acts/eu-privacy/C-683-21/operative-part-2`
+Law: [GDPR 26(1)-(3)](../acts/eu-privacy.md#gdpr-26-1-3), [C-683-21 operative part 2](../acts/eu-privacy.md#c-683-21-operative-part-2)
 
 ## Who does what
 
@@ -20,7 +20,7 @@ Law: `acts/eu-privacy/GDPR/26(1)-(3)`, `acts/eu-privacy/C-683-21/operative-part-
 
 - Notice, requests, breaches, security, vendors: one name for each.
 
-Law: `acts/eu-privacy/GDPR/26(1)-(3)`
+Law: [GDPR 26(1)-(3)](../acts/eu-privacy.md#gdpr-26-1-3)
 
 ## What people are told
 
@@ -28,4 +28,4 @@ Law: `acts/eu-privacy/GDPR/26(1)-(3)`
 
 - The essence of the arrangement, and that they can turn to either.
 
-Law: `acts/eu-privacy/GDPR/26(1)-(3)`
+Law: [GDPR 26(1)-(3)](../acts/eu-privacy.md#gdpr-26-1-3)

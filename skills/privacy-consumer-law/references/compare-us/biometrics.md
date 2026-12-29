@@ -9,6 +9,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Alabama](../us/al.md) | Outside the privacy act no biometric law was found; data used to identify a person is sensitive data. **[adopted, applies 2027-05-01]** | Controllers | Secs. 2(3), 2(21)(b) |
 | [Alaska](../us/ak.md) | no national rule found | | |
 | [Arizona](../us/az.md) | Login biometric data is breach-notification data; no Arizona statute on consent or retention of biometrics was found. | Data owners and licensees | 18-551(11)(i) |
+| [Arkansas](../us/ar.md) | Biometric data (fingerprints, faceprint, iris, hand geometry, voiceprint, DNA used to authenticate) with a name is protected information: it triggers security and breach duties, not consent duties. | any person or business | Ark. Code § 4-110-103 |
 | [California](../us/ca.md) | Biometric information is body or behaviour data used, or intended to be used, to establish who someone is: face, voice, fingerprint, iris, hand; keystroke and walking patterns; and sleep, health or exercise data that contain identifying information. | CCPA businesses | Civ. Code 1798.140(c) |
 | [California](../us/ca.md) | Processing biometrics to identify someone uniquely makes it sensitive personal information, with the right to limit. | CCPA businesses | Civ. Code 1798.140(ae)(2) |
 | [Colorado](../us/co.md) | Before collecting a biometric identifier, inform the person it is collected, why, how long it is kept and which processor receives it; obtain consent. | Any controller, whatever its size | 6-1-1314(4)(a) |
@@ -23,6 +24,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Florida](../us/fl.md) | Biometric data means automatic measurements identifying a person (fingerprint, voiceprint, iris); photos and audio or video recordings are excluded. It is sensitive data for controllers. | Controllers | 501.702(4) |
 | [Florida](../us/fl.md) | Collecting, analysing, disclosing or selling another person's DNA without express consent is a crime. | Anyone | 817.5655(2)-(5) |
 | [Georgia](../us/ga.md) | no national rule found | | |
+| [Hawaii](../us/hi.md) | no national rule found | | |
 | [Idaho](../us/id.md) | no national rule found | | |
 | [Illinois](../us/il.md) | A biometric identifier is a retina or iris scan, fingerprint, voiceprint or hand or face geometry scan; photos and writing samples are excluded. Biometric information derived from them and used to identify is covered. | Any private entity, including employers and gyms | 740 ILCS 14/10 |
 | [Illinois](../us/il.md) | A public written retention schedule is required; destroy data when the purpose ends or within 3 years of the last interaction, whichever is first. | Any private entity | 740 ILCS 14/15(a) |
@@ -44,6 +46,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Maryland](../us/md.md) | No facial recognition template of a job applicant at interview without a signed waiver. | Employers | 3-717(b)-(c) |
 | [Michigan](../us/mi.md) | No recording or observing device in a private place without consent of those entitled to privacy there. | anyone, including premises with cameras in private areas | MCL 750.539d(1)(a) |
 | [Minnesota](../us/mn.md) | no national rule found | | |
+| [Mississippi](../us/ms.md) | no national rule found | | |
 | [Missouri](../us/mo.md) | no national rule found | | |
 | [Montana](../us/mt.md) | Biometric data used to identify someone is sensitive data needing consent; photos, audio and video are excluded unless used to identify. No standalone private biometric law found. | Controllers within the thresholds | 30-14-2802(4) |
 | [Nevada](../us/nv.md) | no national rule found | | |
@@ -76,4 +79,5 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Washington](../us/wa.md) | No notice or consent is needed to enroll biometrics for a security purpose such as fraud or theft prevention. | Persons and companies | 19.375.020(7) |
 | [Washington](../us/wa.md) | Only the attorney general enforces the biometric chapter. | All covered persons | 19.375.030(2) |
 | [West Virginia](../us/wv.md) | no national rule found | | |
+| [Wisconsin](../us/wi.md) | no national rule found | | |
 | [Wyoming](../us/wy.md) | Biometric data used for authentication is breach data; no law requiring biometric consent was found. | Holders of computerized data | 6-3-901(b)(xiii) |

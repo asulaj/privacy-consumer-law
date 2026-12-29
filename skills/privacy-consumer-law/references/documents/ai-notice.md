@@ -14,7 +14,7 @@
 
 - Each feature, one sentence: what it does and does not do.
 
-Law: `acts/eu-ai-act/AIAct/50(1)`, `acts/eu-ai-act/AIAct/50(5)`
+Law: [AIAct 50(1)](../acts/eu-ai-act.md#aiact-50-1), [AIAct 50(5)](../acts/eu-ai-act.md#aiact-50-5)
 
 ## The words on the screen
 
@@ -24,7 +24,7 @@ Law: `acts/eu-ai-act/AIAct/50(1)`, `acts/eu-ai-act/AIAct/50(5)`
 
 > You are writing to an automatic assistant, not to a person. It can be wrong. [Talk to a person]
 
-Law: `acts/eu-ai-act/AIAct/50(1)`, `acts/eu-ai-act/AIAct/50(5)`
+Law: [AIAct 50(1)](../acts/eu-ai-act.md#aiact-50-1), [AIAct 50(5)](../acts/eu-ai-act.md#aiact-50-5)
 
 ## What was made by AI
 
@@ -32,7 +32,7 @@ Law: `acts/eu-ai-act/AIAct/50(1)`, `acts/eu-ai-act/AIAct/50(5)`
 
 - How made or altered images, voices, videos and texts are labelled.
 
-Law: `acts/eu-ai-act/AIAct/50(2)`, `acts/eu-ai-act/AIAct/50(4)-first-subparagraph`, `acts/eu-ai-act/AIAct/50(4)-second-subparagraph`
+Law: [AIAct 50(2)](../acts/eu-ai-act.md#aiact-50-2), [AIAct 50(4), first subparagraph](../acts/eu-ai-act.md#aiact-50-4-first-subparagraph), [AIAct 50(4), second subparagraph](../acts/eu-ai-act.md#aiact-50-4-second-subparagraph)
 
 ## What the model receives
 
@@ -40,7 +40,7 @@ Law: `acts/eu-ai-act/AIAct/50(2)`, `acts/eu-ai-act/AIAct/50(4)-first-subparagrap
 
 - Which data, which provider, how long, whether anyone trains on it, how to refuse.
 
-Law: `acts/eu-privacy/GDPR/13(1)`, `acts/eu-privacy/GDPR/28(3)(a)`, `acts/eu-privacy/GDPR/7(3)`
+Law: [GDPR 13(1)](../acts/eu-privacy.md#gdpr-13-1), [GDPR 28(3)(a)](../acts/eu-privacy.md#gdpr-28-3-a), [GDPR 7(3)](../acts/eu-privacy.md#gdpr-7-3)
 
 ## Who decides
 
@@ -48,7 +48,7 @@ Law: `acts/eu-privacy/GDPR/13(1)`, `acts/eu-privacy/GDPR/28(3)(a)`, `acts/eu-pri
 
 - What a person checks. What a machine decides alone, on what grounds, how to ask for a human.
 
-Law: `acts/eu-privacy/GDPR/22(1)`, `acts/eu-privacy/GDPR/22(2)-(3)`, `acts/eu-privacy/C-203-22/operative-part-1`
+Law: [GDPR 22(1)](../acts/eu-privacy.md#gdpr-22-1), [GDPR 22(2)-(3)](../acts/eu-privacy.md#gdpr-22-2-3), [C-203-22 operative part 1](../acts/eu-privacy.md#c-203-22-operative-part-1)
 
 ## What not to use it for
 
@@ -56,4 +56,4 @@ Law: `acts/eu-privacy/GDPR/22(1)`, `acts/eu-privacy/GDPR/22(2)-(3)`, `acts/eu-pr
 
 - Health, legal or safety advice, if it is not made for that. In plain words, near the feature.
 
-Law: `acts/eu-platforms-ai-health/MDR/2(12)`, `acts/eu-ai-act/AIAct/3(12)`
+Law: [MDR 2(12)](../acts/eu-platforms-ai-health.md#mdr-2-12), [AIAct 3(12)](../acts/eu-ai-act.md#aiact-3-12)

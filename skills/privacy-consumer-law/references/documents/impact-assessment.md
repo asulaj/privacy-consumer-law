@@ -14,7 +14,7 @@
 
 - The nine criteria one by one, the three compulsory cases, the national list. The answer in writing also when it is no.
 
-Law: `acts/eu-privacy/GDPR/35(1)`, `acts/eu-privacy/GDPR/35(3)`, `acts/eu-privacy/GDPR/35(4)`, `acts/eu-privacy/WP248/III.B.a`
+Law: [GDPR 35(1)](../acts/eu-privacy.md#gdpr-35-1), [GDPR 35(3)](../acts/eu-privacy.md#gdpr-35-3), [GDPR 35(4)](../acts/eu-privacy.md#gdpr-35-4), [WP248 III.B.a](../acts/eu-privacy.md#wp248-iii-b-a)
 
 ## What happens to the data
 
@@ -22,7 +22,7 @@ Law: `acts/eu-privacy/GDPR/35(1)`, `acts/eu-privacy/GDPR/35(3)`, `acts/eu-privac
 
 - Purposes, data, people, numbers, flow from the screen to the last vendor, end dates, people with access.
 
-Law: `acts/eu-privacy/GDPR/35(7)`
+Law: [GDPR 35(7)](../acts/eu-privacy.md#gdpr-35-7)
 
 ## Could we do with less?
 
@@ -30,7 +30,7 @@ Law: `acts/eu-privacy/GDPR/35(7)`
 
 - Basis, minimisation, alternatives thrown away and why, how rights are respected.
 
-Law: `acts/eu-privacy/GDPR/35(7)`, `acts/eu-privacy/GDPR/5(1)`
+Law: [GDPR 35(7)](../acts/eu-privacy.md#gdpr-35-7), [GDPR 5(1)](../acts/eu-privacy.md#gdpr-5-1)
 
 ## What can happen to people
 
@@ -38,7 +38,7 @@ Law: `acts/eu-privacy/GDPR/35(7)`, `acts/eu-privacy/GDPR/5(1)`
 
 - To people, not to the company: exclusion, shame, wrong advice, loss of control. How likely, how serious.
 
-Law: `acts/eu-privacy/GDPR/35(7)`, `acts/eu-privacy/GDPR/32(2)`
+Law: [GDPR 35(7)](../acts/eu-privacy.md#gdpr-35-7), [GDPR 32(2)](../acts/eu-privacy.md#gdpr-32-2)
 
 ## What we do about it
 
@@ -46,7 +46,7 @@ Law: `acts/eu-privacy/GDPR/35(7)`, `acts/eu-privacy/GDPR/32(2)`
 
 - Each risk: measure, who, by when, what risk is left.
 
-Law: `acts/eu-privacy/GDPR/35(7)`, `acts/eu-privacy/GDPR/25(1)`
+Law: [GDPR 35(7)](../acts/eu-privacy.md#gdpr-35-7), [GDPR 25(1)](../acts/eu-privacy.md#gdpr-25-1)
 
 ## Who was heard
 
@@ -54,7 +54,7 @@ Law: `acts/eu-privacy/GDPR/35(7)`, `acts/eu-privacy/GDPR/25(1)`
 
 - The officer's advice, and what users think, or why they were not asked.
 
-Law: `acts/eu-privacy/GDPR/35(2)-(9)-(11)`
+Law: [GDPR 35(2), (9), (11)](../acts/eu-privacy.md#gdpr-35-2-9-11)
 
 ## Decision
 
@@ -62,4 +62,4 @@ Law: `acts/eu-privacy/GDPR/35(2)-(9)-(11)`
 
 - Go, change or stop, who signs, next review. If the risk stays high, the authority is consulted before starting.
 
-Law: `acts/eu-privacy/GDPR/36(1)`, `acts/eu-privacy/GDPR/35(2)-(9)-(11)`
+Law: [GDPR 36(1)](../acts/eu-privacy.md#gdpr-36-1), [GDPR 35(2), (9), (11)](../acts/eu-privacy.md#gdpr-35-2-9-11)

@@ -13,7 +13,7 @@
 - Data, purpose, event that starts the clock, length, law or reason, what happens at the end, which job does it.
 - Tax and accounting periods come from laws this skill does not cover: ask the accountant and write the article.
 
-Law: `acts/eu-privacy/GDPR/5(1)`, `acts/eu-privacy/GDPR/13(2)`, `acts/eu-privacy/GDPR/17(3)`
+Law: [GDPR 5(1)](../acts/eu-privacy.md#gdpr-5-1), [GDPR 13(2)](../acts/eu-privacy.md#gdpr-13-2), [GDPR 17(3)](../acts/eu-privacy.md#gdpr-17-3)
 
 ## Copies
 
@@ -21,7 +21,7 @@ Law: `acts/eu-privacy/GDPR/5(1)`, `acts/eu-privacy/GDPR/13(2)`, `acts/eu-privacy
 
 - How long backups live, and how deletions are applied again after a restore.
 
-Law: `acts/eu-privacy/GDPR/17(1)`, `acts/eu-privacy/GDPR/32(1)`
+Law: [GDPR 17(1)](../acts/eu-privacy.md#gdpr-17-1), [GDPR 32(1)](../acts/eu-privacy.md#gdpr-32-1)
 
 ## When deletion stops
 
@@ -29,4 +29,4 @@ Law: `acts/eu-privacy/GDPR/17(1)`, `acts/eu-privacy/GDPR/32(1)`
 
 - Only for a real claim: who decides, for which data, until when.
 
-Law: `acts/eu-privacy/GDPR/17(3)`, `acts/eu-privacy/GDPR/18(1)-(2)`
+Law: [GDPR 17(3)](../acts/eu-privacy.md#gdpr-17-3), [GDPR 18(1)-(2)](../acts/eu-privacy.md#gdpr-18-1-2)

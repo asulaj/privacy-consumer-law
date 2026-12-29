@@ -12,7 +12,7 @@
 
 - Subject, length, nature and purpose, kinds of data and of people. Concrete: not «as described in the service».
 
-Law: `acts/eu-privacy/GDPR/28(3)`, `acts/eu-privacy/Commission-2021-915/1`
+Law: [GDPR 28(3)](../acts/eu-privacy.md#gdpr-28-3), [Commission-2021-915 1](../acts/eu-privacy.md#commission-2021-915-1)
 
 ## Instructions
 
@@ -20,7 +20,7 @@ Law: `acts/eu-privacy/GDPR/28(3)`, `acts/eu-privacy/Commission-2021-915/1`
 
 - Only on documented instructions, transfers included. No use for the vendor's own purposes, training of models included.
 
-Law: `acts/eu-privacy/GDPR/28(3)(a)`, `acts/eu-privacy/GDPR/28(10)`
+Law: [GDPR 28(3)(a)](../acts/eu-privacy.md#gdpr-28-3-a), [GDPR 28(10)](../acts/eu-privacy.md#gdpr-28-10)
 
 ## Secrecy and security
 
@@ -28,7 +28,7 @@ Law: `acts/eu-privacy/GDPR/28(3)(a)`, `acts/eu-privacy/GDPR/28(10)`
 
 - People bound to secrecy. The measures, really listed.
 
-Law: `acts/eu-privacy/GDPR/28(3)(b)-(f)`, `acts/eu-privacy/GDPR/32(1)`, `acts/eu-privacy/EDPB-07-2020/executive-summary`
+Law: [GDPR 28(3)(b)-(f)](../acts/eu-privacy.md#gdpr-28-3-b-f), [GDPR 32(1)](../acts/eu-privacy.md#gdpr-32-1), [EDPB-07-2020 executive summary](../acts/eu-privacy.md#edpb-07-2020-executive-summary)
 
 ## Sub-processors
 
@@ -36,7 +36,7 @@ Law: `acts/eu-privacy/GDPR/28(3)(b)-(f)`, `acts/eu-privacy/GDPR/32(1)`, `acts/eu
 
 - The list, how changes are announced, how many days to object, the same duties down the chain.
 
-Law: `acts/eu-privacy/GDPR/28(2)`, `acts/eu-privacy/GDPR/28(4)`
+Law: [GDPR 28(2)](../acts/eu-privacy.md#gdpr-28-2), [GDPR 28(4)](../acts/eu-privacy.md#gdpr-28-4)
 
 ## Help
 
@@ -44,7 +44,7 @@ Law: `acts/eu-privacy/GDPR/28(2)`, `acts/eu-privacy/GDPR/28(4)`
 
 - Rights requests, breaches (in how many hours), impact assessments.
 
-Law: `acts/eu-privacy/GDPR/28(3)(b)-(f)`, `acts/eu-privacy/GDPR/33(2)`, `acts/eu-privacy/EDPB-9-2022/para-44`
+Law: [GDPR 28(3)(b)-(f)](../acts/eu-privacy.md#gdpr-28-3-b-f), [GDPR 33(2)](../acts/eu-privacy.md#gdpr-33-2), [EDPB-9-2022 para 44](../acts/eu-privacy.md#edpb-9-2022-para-44)
 
 ## At the end
 
@@ -52,7 +52,7 @@ Law: `acts/eu-privacy/GDPR/28(3)(b)-(f)`, `acts/eu-privacy/GDPR/33(2)`, `acts/eu
 
 - Deletion or return, when, backups included, with written confirmation. Audits and information.
 
-Law: `acts/eu-privacy/GDPR/28(3)(g)-(h)`
+Law: [GDPR 28(3)(g)-(h)](../acts/eu-privacy.md#gdpr-28-3-g-h)
 
 ## Form
 
@@ -60,4 +60,4 @@ Law: `acts/eu-privacy/GDPR/28(3)(g)-(h)`
 
 - In writing, electronic is fine. Signatures are not required by the GDPR, and recommended as proof.
 
-Law: `acts/eu-privacy/GDPR/28(9)`, `acts/forms-signatures/EDPB-07-2020/para-101`
+Law: [GDPR 28(9)](../acts/eu-privacy.md#gdpr-28-9), [EDPB-07-2020 para 101](../acts/forms-signatures.md#edpb-07-2020-para-101)

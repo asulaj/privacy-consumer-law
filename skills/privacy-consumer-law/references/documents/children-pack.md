@@ -14,7 +14,7 @@
 
 - Ten sentences a twelve-year-old understands: what we know about you, who sees it, what you can switch off, who to ask.
 
-Law: `acts/eu-privacy/GDPR/12(1)`, `acts/eu-privacy/GDPR-recitals/recital-38`
+Law: [GDPR 12(1)](../acts/eu-privacy.md#gdpr-12-1), [GDPR-recitals recital 38](../acts/eu-privacy.md#gdpr-recitals-recital-38)
 
 ## Message to the parent
 
@@ -24,7 +24,7 @@ Law: `acts/eu-privacy/GDPR/12(1)`, `acts/eu-privacy/GDPR-recitals/recital-38`
 
 > [[Child's first name]] wants to use [[product]] and is under [[age]]. To do it we would use [[data]] for [[purpose]]. Are you the parent or guardian, and do you agree? [No] [Yes, I am and I agree]
 
-Law: `acts/eu-privacy/GDPR/8(1)`, `acts/eu-privacy/GDPR/8(2)`, `acts/forms-signatures/EDPB-05-2020/para-137-footnote-68`
+Law: [GDPR 8(1)](../acts/eu-privacy.md#gdpr-8-1), [GDPR 8(2)](../acts/eu-privacy.md#gdpr-8-2), [EDPB-05-2020 para 137, footnote 68](../acts/forms-signatures.md#edpb-05-2020-para-137-footnote-68)
 
 ## Who signs and pays
 
@@ -32,7 +32,7 @@ Law: `acts/eu-privacy/GDPR/8(1)`, `acts/eu-privacy/GDPR/8(2)`, `acts/forms-signa
 
 - The adult makes the contract. What the young person can do alone in that country.
 
-Law: `acts/eu-privacy/GDPR/8(3)`
+Law: [GDPR 8(3)](../acts/eu-privacy.md#gdpr-8-3)
 
 ## When you grow up
 
@@ -40,4 +40,4 @@ Law: `acts/eu-privacy/GDPR/8(3)`
 
 - What changes on which birthday, and what is asked again.
 
-Law: `acts/forms-signatures/EDPB-05-2020/para-110-111`, `acts/eu-privacy/GDPR/8(1)`
+Law: [EDPB-05-2020 para 110-111](../acts/forms-signatures.md#edpb-05-2020-para-110-111), [GDPR 8(1)](../acts/eu-privacy.md#gdpr-8-1)

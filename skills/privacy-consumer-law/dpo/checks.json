@@ -50,7 +50,7 @@
    "law": [
     "acts/eu-privacy/GDPR/30(1)",
     "acts/eu-privacy/GDPR/30(5)-(current-text)",
-    "acts/eu-privacy/regulation-eu-2026-2835-amending/1(2)-new-GDPR-30(5)"
+    "acts/eu-privacy/GDPR-2026-2835/1(2)-new-GDPR-30(5)"
    ],
    "cases": [
     "dpo"
@@ -802,8 +802,9 @@
    "severity": "stop",
    "ask": "If the service starts at once, did the buyer ask for it and acknowledge what they lose?",
    "proof": "The separate request and acknowledgement, stored, and repeated in the confirmation.",
-   "breach": "A line in the terms. The buyer keeps the right and may pay nothing.",
+   "breach": "A line in the terms: the buyer keeps the right and may pay nothing. Or an app subscription that says «I lose my right to withdraw»: it is a service, the right stays.",
    "law": [
+    "acts/forms-signatures/C-234-25/operative-part",
     "acts/eu-consumer/CRD/8(8)",
     "acts/eu-consumer/CRD/16(a)",
     "acts/eu-consumer/CRD/16(m)",
@@ -1587,11 +1588,11 @@
    "proof": "A neutral age question, the parent's verified consent, the children's notice, the written security and retention programme.",
    "breach": "An age box that already says 18, or «not for children» on a product full of cartoons.",
    "law": [
-    "acts/us-federal/coppa-rule/16-CFR-312.2-(directed-to-children)",
-    "acts/us-federal/coppa-rule/16-CFR-312.5(a)(1)",
-    "acts/us-federal/coppa-rule/16-CFR-312.4(d)",
-    "acts/us-federal/coppa-rule/16-CFR-312.8(b)",
-    "acts/us-federal/coppa-rule/16-CFR-312.10"
+    "acts/us-federal/COPPA-rule/16-CFR-312.2-(directed-to-children)",
+    "acts/us-federal/COPPA-rule/16-CFR-312.5(a)(1)",
+    "acts/us-federal/COPPA-rule/16-CFR-312.4(d)",
+    "acts/us-federal/COPPA-rule/16-CFR-312.8(b)",
+    "acts/us-federal/COPPA-rule/16-CFR-312.10"
    ],
    "topics": [
     "minors-privacy",
@@ -1611,9 +1612,9 @@
    "proof": "The screen with the terms next to the button, the stored consent, the cancellation in the same place, the reminders of each state.",
    "breach": "The renewal is in the terms only, or cancelling takes a call.",
    "law": [
-    "acts/us-federal/restore-online-shoppers/15-U.S.C.-8403(1)",
-    "acts/us-federal/restore-online-shoppers/15-U.S.C.-8403(2)",
-    "acts/us-federal/restore-online-shoppers/15-U.S.C.-8403(3)"
+    "acts/us-federal/ROSCA/15-U.S.C.-8403(1)",
+    "acts/us-federal/ROSCA/15-U.S.C.-8403(2)",
+    "acts/us-federal/ROSCA/15-U.S.C.-8403(3)"
    ],
    "topics": [
     "auto-renewal"
@@ -1654,10 +1655,10 @@
    "proof": "The list of who receives health data, the consent for each, the separate notice that Washington asks for, the breach plan of the FTC rule.",
    "breach": "A pixel on the page where people write their injuries. For the FTC that is a breach to notify, not a marketing choice.",
    "law": [
-    "acts/us-federal/ftc-health-breach-notification/16-CFR-318.2",
-    "acts/us-federal/ftc-health-breach-notification/16-CFR-318.2-(breach-of-security)",
-    "acts/us-federal/ftc-health-breach-notification/16-CFR-318.3(a)",
-    "acts/us-federal/ftc-health-breach-notification/16-CFR-318.4(a)"
+    "acts/us-federal/HBNR/16-CFR-318.2",
+    "acts/us-federal/HBNR/16-CFR-318.2-(breach-of-security)",
+    "acts/us-federal/HBNR/16-CFR-318.3(a)",
+    "acts/us-federal/HBNR/16-CFR-318.4(a)"
    ],
    "topics": [
     "sensitive-data"
@@ -1675,9 +1676,9 @@
    "proof": "What each tool captures, before and after consent, and the states where everybody must agree.",
    "breach": "Session replay on the forms, with no consent, for people in California or Florida.",
    "law": [
-    "acts/us-federal/federal-wiretap-act-ecpa/18-U.S.C.-2511(1)(a)",
-    "acts/us-federal/federal-wiretap-act-ecpa/18-U.S.C.-2511(2)(d)",
-    "acts/us-federal/video-privacy-protection-act/18-U.S.C.-2710(b)(1)-(a)(3)"
+    "acts/us-federal/ECPA/18-U.S.C.-2511(1)(a)",
+    "acts/us-federal/ECPA/18-U.S.C.-2511(2)(d)",
+    "acts/us-federal/VPPA/18-U.S.C.-2710(b)(1)-(a)(3)"
    ],
    "topics": [
     "tracking-notice"
@@ -1715,11 +1716,11 @@
    "proof": "The first price shown against the last one paid; the history of the old price; how reviews are asked for; the refund clock.",
    "breach": "A compulsory fee that appears at the end, or a discount for five stars.",
    "law": [
-    "acts/us-federal/rule-on-unfair-or-deceptive-fees/16-CFR-464.2(a)-(b)",
-    "acts/us-federal/guides-against-deceptive-pricing/16-CFR-233.1(a)",
-    "acts/us-federal/consumer-reviews-and/16-CFR-465.2(a)",
-    "acts/us-federal/consumer-reviews-and/16-CFR-465.4",
-    "acts/us-federal/mail-internet-or-telephone-order/16-CFR-435.1(b)"
+    "acts/us-federal/Fees-rule/16-CFR-464.2(a)-(b)",
+    "acts/us-federal/Pricing-guides/16-CFR-233.1(a)",
+    "acts/us-federal/Reviews-rule/16-CFR-465.2(a)",
+    "acts/us-federal/Reviews-rule/16-CFR-465.4",
+    "acts/us-federal/mail-order/16-CFR-435.1(b)"
    ],
    "topics": [
     "pricing",

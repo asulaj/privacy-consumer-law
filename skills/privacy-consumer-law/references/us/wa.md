@@ -25,39 +25,39 @@ Authorities: [Washington State Office of the Attorney General](https://www.atg.w
 
 ## sensitive-data
 
-- Consumer health data includes biometric data, bodily measurements and health status inferred from non-health data, and identifies past, present or future physical or mental health. `us/wa/washington-my-health-my-data-act/19.373.010(8)`
+- Consumer health data includes biometric data, bodily measurements and health status inferred from non-health data, and identifies past, present or future physical or mental health. `us/wa/MHMDA/19.373.010(8)`
   - Who: Any legal entity doing business in Washington or targeting its consumers
   - Law: Washington My Health My Data Act, RCW 19.373, 19.373.010(8) · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true), read 2026-12-29
   - «Any information that a regulated entity or a small business, or their respective processor, processes to associate or identify a consumer with the data described in (b)(i) through (xii)»
-- Collect consumer health data only with opt-in consent for a stated purpose, or as far as needed to provide a product or service the consumer asked for. `us/wa/washington-my-health-my-data-act/19.373.030(1)(a)`
+- Collect consumer health data only with opt-in consent for a stated purpose, or as far as needed to provide a product or service the consumer asked for. `us/wa/MHMDA/19.373.030(1)(a)`
   - Who: Regulated entities and small businesses; no size exemption
   - Law: Washington My Health My Data Act, RCW 19.373, 19.373.030(1)(a) · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true), read 2026-12-29
   - «may not collect any consumer health data except: (i) With consent from the consumer for such collection for a specified purpose; or (ii) To the extent necessary to provide a product or service that the consumer»
-- Sharing health data needs its own consent, separate from the collection consent, unless needed to provide what the consumer asked for. `us/wa/washington-my-health-my-data-act/19.373.030(1)(b)`
+- Sharing health data needs its own consent, separate from the collection consent, unless needed to provide what the consumer asked for. `us/wa/MHMDA/19.373.030(1)(b)`
   - Who: Regulated entities and small businesses
   - Law: Washington My Health My Data Act, RCW 19.373, 19.373.030(1)(b) · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true), read 2026-12-29
   - «With consent from the consumer for such sharing that is separate and distinct from the consent obtained to collect consumer health data»
-- Accepting general terms of use, hovering or closing content, or agreement obtained through deceptive design is not consent. `us/wa/washington-my-health-my-data-act/19.373.010(6)(b)`
+- Accepting general terms of use, hovering or closing content, or agreement obtained through deceptive design is not consent. `us/wa/MHMDA/19.373.010(6)(b)`
   - Who: Regulated entities and small businesses
   - Law: Washington My Health My Data Act, RCW 19.373, 19.373.010(6)(b) · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true), read 2026-12-29
   - «A consumer's acceptance of a general or broad terms of use agreement or a similar document that contains descriptions of personal data processing along with other unrelated information»
-- Selling consumer health data needs a separate signed written authorization, valid one year; goods or services may not be conditioned on it; seller and buyer keep it six years. `us/wa/washington-my-health-my-data-act/19.373.070`
+- Selling consumer health data needs a separate signed written authorization, valid one year; goods or services may not be conditioned on it; seller and buyer keep it six years. `us/wa/MHMDA/19.373.070`
   - Who: Any person
   - Law: Washington My Health My Data Act, RCW 19.373, 19.373.070 · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true), read 2026-12-29
   - «it is unlawful for any person to sell or offer to sell consumer health data concerning a consumer without first obtaining valid authorization from the consumer»
-- Keep a separate consumer health data privacy policy and link it prominently on the homepage, including an app's download page and settings. `us/wa/washington-my-health-my-data-act/19.373.020(1)(b)`
+- Keep a separate consumer health data privacy policy and link it prominently on the homepage, including an app's download page and settings. `us/wa/MHMDA/19.373.020(1)(b)`
   - Who: Regulated entities and small businesses
   - Law: Washington My Health My Data Act, RCW 19.373, 19.373.020(1)(b) · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true), read 2026-12-29
   - «A regulated entity and a small business shall prominently publish a link to its consumer health data privacy policy on its homepage.»
-- Consumers may access, withdraw consent and delete their health data; answer within 45 days (one 45-day extension) and offer an appeal. Archived copies may wait up to six months. `us/wa/washington-my-health-my-data-act/19.373.040(1)(g)`
+- Consumers may access, withdraw consent and delete their health data; answer within 45 days (one 45-day extension) and offer an appeal. Archived copies may wait up to six months. `us/wa/MHMDA/19.373.040(1)(g)`
   - Who: Regulated entities and small businesses
   - Law: Washington My Health My Data Act, RCW 19.373, 19.373.040(1)(g) · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true), read 2026-12-29
   - «shall comply with the consumer's requests under subsection (1)(a) through (c) of this section … without undue delay, but in all cases within 45 days of receipt of the request»
-- No geofence may be set around an in-person health care provider to track, collect data from or message people seeking care. `us/wa/washington-my-health-my-data-act/19.373.080`
+- No geofence may be set around an in-person health care provider to track, collect data from or message people seeking care. `us/wa/MHMDA/19.373.080`
   - Who: Any person
   - Law: Washington My Health My Data Act, RCW 19.373, 19.373.080 · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true), read 2026-12-29
   - «It is unlawful for any person to implement a geofence around an entity that provides in-person health care services»
-- A violation is an unfair or deceptive act under the Consumer Protection Act, so the attorney general and injured consumers can sue. `us/wa/washington-my-health-my-data-act/19.373.090`
+- A violation is an unfair or deceptive act under the Consumer Protection Act, so the attorney general and injured consumers can sue. `us/wa/MHMDA/19.373.090`
   - Who: All regulated entities
   - Law: Washington My Health My Data Act, RCW 19.373, 19.373.090 · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true), read 2026-12-29
   - «is an unfair or deceptive act in trade or commerce and an unfair method of competition for the purpose of applying the consumer protection act, chapter 19.86 RCW.»
@@ -116,7 +116,7 @@ Authorities: [Washington State Office of the Attorney General](https://www.atg.w
 
 ## assessments-officer
 
-- Health data needs access limits and reasonable security practices; no statute read requires an assessment or a privacy officer. `us/wa/washington-my-health-my-data-act/19.373.050(1)`
+- Health data needs access limits and reasonable security practices; no statute read requires an assessment or a privacy officer. `us/wa/MHMDA/19.373.050(1)`
   - Who: Regulated entities and small businesses
   - Law: Washington My Health My Data Act, RCW 19.373, 19.373.050(1) · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true), read 2026-12-29
   - «Establish, implement, and maintain administrative, technical, and physical data security practices that, at a minimum, satisfy reasonable standard of care within the regulated entity's or the small business's industry»
