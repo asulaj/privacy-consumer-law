@@ -19,9 +19,9 @@ Each case links to the page of the authority or court. A fine can still be under
 - [marketplace](cases/marketplace.md): 1 answer, 2 good, 3 fine
 - [memberships](cases/memberships.md): 3 good, 3 fine
 - [minimisation](cases/minimisation.md): 6 answer, 5 good, 9 fine
-- [minors](cases/minors.md): 7 answer, 1 good, 13 fine
+- [minors](cases/minors.md): 6 answer, 2 good, 13 fine
 - [moderation](cases/moderation.md): 1 good, 2 fine
-- [notice](cases/notice.md): 1 answer, 10 fine
+- [notice](cases/notice.md): 1 answer, 12 fine
 - [order](cases/order.md): 2 answer, 2 fine
 - [precontract](cases/precontract.md): 3 good, 3 fine
 - [price](cases/price.md): 1 answer, 4 good, 21 fine
@@ -30,11 +30,11 @@ Each case links to the page of the authority or court. A fine can still be under
 - [retention](cases/retention.md): 3 answer, 1 good, 8 fine
 - [reviews](cases/reviews.md): 2 answer, 3 good, 8 fine
 - [sale-of-data](cases/sale-of-data.md): 1 answer, 12 fine
-- [security](cases/security.md): 6 answer, 2 good, 19 fine
+- [security](cases/security.md): 6 answer, 2 good, 20 fine
 - [special-data](cases/special-data.md): 6 answer, 10 fine
-- [staff](cases/staff.md): 2 answer, 1 good, 11 fine
+- [staff](cases/staff.md): 2 answer, 1 good, 10 fine
 - [tracking](cases/tracking.md): 2 good, 11 fine
-- [transfers](cases/transfers.md): 4 answer, 1 good, 7 fine
+- [transfers](cases/transfers.md): 4 answer, 1 good, 5 fine
 - [unfair-practices](cases/unfair-practices.md): 3 good, 8 fine
 - [unfair-terms](cases/unfair-terms.md): 5 answer, 3 good, 5 fine
 - [vendors](cases/vendors.md): 2 answer, 4 good, 10 fine

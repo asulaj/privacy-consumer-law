@@ -16,7 +16,10 @@ Authorities: [Autorité de protection des données / Gegevensbeschermingsautorit
 
 ## authorities
 
-- No national rule found. Not a rule of conduct: the authorities, what each one is in charge of and their sites are in this file's `authorities` list. Looked in: [1](https://www.autoriteprotectiondonnees.be), [2](https://economie.fgov.be), [3](https://mediationconsommateur.be)
+- The Data Protection Authority (APD/GBA) supervises GDPR and data-protection laws across Belgium. `europe/be/loi-du-3-decembre-2017-portant/4-§-1`
+  - Who: All controllers and processors
+  - Law: Loi du 3 décembre 2017 portant création de l'Autorité de protection des données, 4 § 1 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2017/12/03/2017031916/justel), read 2026-12-29
+  - «L'Autorité de protection des données est responsable du contrôle de l'application du Règlement 2016/679»
 
 ## consent-age
 

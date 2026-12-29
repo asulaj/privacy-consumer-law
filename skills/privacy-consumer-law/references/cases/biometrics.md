@@ -8,7 +8,7 @@ Generated from the data files: do not edit.
   - Asked: Can we verify new customers by face, and on what legal basis?
   - What: A company asked about 1:1 face verification to sign up customers at a distance.
   - Why: Explicit consent can work when a real non-biometric route exists; it need not be as fast or identical. Necessity is a separate, stricter test.
-  - Do: Offer a working non-biometric sign-up path (electronic ID, signature or in person) with no extra cost or lost rights.
+  - Do: If you rely on consent, offer a real non-biometric route with no penalty (remotely too, for a remote sign-up) and justify separately why biometrics are needed.
   - AEPD, Criterio jurídico · GDPR arts 6(1)(a), 9(2)(a) · [source](https://www.aepd.es/informes-y-resoluciones/criterios-juridicos-aepd/analisis-sobre-necesidad-libertad-de-eleccion-datos-biometricos), read 2026-12-29
   - «la persona debe poder rechazar el tratamiento biométrico sin quedar privada del servicio ni sufrir consecuencias»
 - not named by the authority (company using biometrics, SI, 2026-09-04) [unknown] `cases/east/26`
@@ -29,21 +29,21 @@ Generated from the data files: do not edit.
   - Asked: Can we require clubs to identify fans in the stands by biometrics?
   - What: A state commission asked whether it could order clubs to control the supporter stands with biometric systems.
   - Why: No law authorised it; a commission agreement cannot replace one.
-  - Do: A league, federation or client rule is not a legal basis for biometrics.
+  - Do: A decision of a commission, league or federation is not the law that biometric access control needs.
   - AEPD, Informe 0098/2022 · GDPR art. 9(2)(g) · [source](https://www.aepd.es/documento/2022-0098.pdf), read 2026-12-29
   - «no es conforme con la normativa reguladora de protección de datos»
-- not named on the page (a sports club) (sports stadium, PT, 2020) [unknown] `cases/south/15`
-  - Asked: May we use facial recognition with CCTV at our stadium?
-  - What: A club consulted the authority before installing face recognition linked to stadium cameras to spot banned people.
-  - Why: Negative: biometrics in sports venues needs a specific national law, and false positives and human oversight were concerns.
-  - Do: Do not build face matching of spectators or members to enforce bans without a specific law.
+- not named by the authority (sports stadium, PT, 2020) [unknown] `cases/south/15`
+  - Asked: Opinion: may facial recognition be used in sports venues?
+  - What: The CNPD's president recalled its negative opinion on facial recognition in sports venues (Deliberação 292/2020).
+  - Why: Given how sensitive biometric data are, such use depends on a specific national law.
+  - Do: Do not build face matching at a sports venue without a specific national law that allows it.
   - CNPD, Deliberação 292/2020 · GDPR arts 9, 36 · [source](https://www.cnpd.pt/comunicacao-publica/noticias/presidente-da-cnpd-participa-em-conferencia-internacional-dedicada-a-inovacao-e-protecao-de-dados/), read 2026-12-29
   - «o uso da tecnologia de reconhecimento facial em recintos desportivos, cuja aplicação depende de legislação nacional específica devido à sensibilidade dos dados biométricos»
 - not named by the authority (private security, ES, 2019) [unknown] `cases/south/7`
   - Asked: May private security use face recognition in its video surveillance?
-  - What: A consultation asked whether private security firms may add face recognition to video surveillance with the client’s agreement.
+  - What: A consultation asked whether private security may add face recognition to video surveillance under article 42 of the Private Security Law.
   - Why: A general authorisation would be disproportionate; only a law can allow it, for exceptional cases such as critical infrastructure.
-  - Do: Do not add face recognition to a camera product on the strength of a contract with the site owner.
+  - Do: Do not treat the private security video surveillance power as a legal basis for face recognition.
   - AEPD, Informe 010308/2019 · GDPR art. 9(2); Ley de Seguridad Privada art. 42 · [source](https://www.aepd.es/documento/2019-0031.pdf), read 2026-12-29
   - «sería considerada, por esta Agencia, como desproporcionada, dada la intrusión y los riesgos que supone para los derechos fundamentales»
 
@@ -67,7 +67,7 @@ Generated from the data files: do not edit.
   - Do: Never make biometric clock-in the only option: ship a card, PIN or app alternative.
   - LfDI Baden-Württemberg, 41. Tätigkeitsbericht, 5.5.4 · GDPR Art. 9 · [source](https://www.baden-wuerttemberg.datenschutz.de/wp-content/uploads/2026/03/LfDI-TB25-DATENSCHUTZ.pdf), read 2026-12-29
   - «Den Beschäftigten muss hierbei zumindest eine gleichwertige Alternative angeboten werden.»
-- LUDE Gestiones y Servicios, S.L. and Macrofit Canarias, S.L. (gym, ES, 2025) `cases/south/16`
+- LUDE Gestiones y Servicios, S.L. and Macrofit Canarias, S.L. (gym, ES, 2025) [unknown] `cases/south/16`
   - What: A member complained about compulsory fingerprint entry; during the inquiry the gym set a date to move to a dynamic QR code in its app, and the file was closed.
   - Why: The biometric system was being removed and replaced by a non-biometric one.
   - Do: Use a rotating QR code or card for gym entry; if you already use fingerprints, plan the replacement and document it.
@@ -125,7 +125,7 @@ Generated from the data files: do not edit.
   - European Data Protection Supervisor, EPSO remote testing complaints · Regulation (EU) 2018/1725 · [source](https://www.edps.europa.eu/system/files/2025-04/edps_annual_report-2024_en.pdf), read 2026-12-29
   - «EPSO had incorrectly relied on consent as legal basis for processing personal data in the context of remote proctored testing»
 - Meta (social network, US-TX, 2024-07-30), **USD 1 400 000 000** [settled] `cases/us/80`
-  - What: Face geometry was captured from photos and videos without the consent Texas law requires.
+  - What: Texas sued, saying face geometry was captured from photos and videos for years without the consent Texas law requires. Meta settled.
   - Why: Texas requires informing people and getting consent before capturing a biometric identifier.
   - Do: Ship face features off by default, ask before any face scan with a clear notice, and set a deletion date.
   - Texas Attorney General · Texas Capture or Use of Biometric Identifier Act; DTPA · [source](https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-secures-14-billion-settlement-meta-over-its-unauthorized-capture), read 2026-12-29
@@ -137,13 +137,13 @@ Generated from the data files: do not edit.
   - Datatilsynet (Denmark), 2023-31-0028 · GDPR Art. 7, 9 · [source](https://www.datatilsynet.dk/afgoerelser/afgoerelser/2024/jul/samtykke-til-ansigtsgenkendelse-i-fitnesscenter-var-gyldigt), read 2026-12-29
   - «da klager var blevet oplyst om, at der ikke var alternativer til ansigtsgenkendelse.»
 - Rite Aid (pharmacy retail chain, US, 2023-12) [settled] `cases/us/31`
-  - What: Stores ran facial recognition to spot shoplifters without telling shoppers; false matches led staff to follow, search and expel people.
-  - Why: No reasonable testing, accuracy monitoring, training or notice; banned from face recognition surveillance for five years.
+  - What: The FTC alleged stores ran facial recognition to spot shoplifters without telling shoppers, and false matches led staff to follow, search and expel people. Rite Aid settled.
+  - Why: The FTC alleged no reasonable testing, accuracy monitoring, training or notice; the proposed order bans facial recognition surveillance for five years.
   - Do: Before using face matching on people, test error rates, inform them, have a human check with a way to contest, and be ready to switch it off.
   - FTC · FTC Act §5; 2010 Commission order · [source](https://www.ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without), read 2026-12-29
   - «were erroneously accused by employees of wrongdoing because facial recognition technology falsely flagged the consumers as matching someone who had previously been identified as a shoplifter»
-- LLEFISA SL (gym, ES, 2022), **EUR 15 000** [unknown] `cases/south/26`
-  - What: A member was told the fingerprint was the only way in and her membership would end if she refused.
+- LLEFISA SL (gym, ES, 2023), **EUR 15 000** [unknown] `cases/south/26`
+  - What: The gym's terms required a biometric system, with a wristband, to get in; a member who refused her fingerprint complained she was told her membership would end.
   - Why: Special data imposed without a real alternative or proper information: fines of EUR 2 000 (notice), 15 000 (art. 9) and 10 000 (art. 6); the amount field is the largest.
   - Do: Never make a fingerprint a condition of membership.
   - AEPD, PS/00413/2022 · GDPR arts 6, 9, 13 · [source](https://www.aepd.es/documento/ps-00413-2022.pdf), read 2026-12-29

@@ -4,7 +4,7 @@ Generated from the data files: do not edit.
 
 ## Companies asked first: what the authority answered
 
-- Provincia autonoma di Trento (public administration, IT, 2026-10-07) `cases/south/13`
+- Provincia autonoma di Trento (public administration, IT, 2026-10-07) [unknown] `cases/south/13`
   - Asked: Do our rules for using AI in administration protect personal data enough?
   - What: The province asked for an opinion on its rules for AI in administrative work.
   - Why: Favourable with conditions: more safeguards for data and for exercising rights.
@@ -47,9 +47,9 @@ Generated from the data files: do not edit.
   - European Data Protection Board, Opinion 28/2024 · GDPR Art. 5, 6 and 64(2) · [source](https://www.edpb.europa.eu/system/files/2024-12/edpb_opinion_202428_ai-models_en.pdf), read 2026-12-29
   - «there is no hierarchy between the legal bases provided by the GDPR, and that it is for controllers to identify the appropriate legal basis for their processing activities»
 - HeHealth (AI health app, US, 2024-07-11) [unknown] `cases/us/37`
-  - Asked: FTC staff asked for the evidence behind the app's accuracy claims and about its privacy practices for intimate photos.
-  - What: An AI app claimed to detect sexually transmitted infections from photos; its study was small, partly unconfirmed by lab tests and written by its own people. Staff closed the inquiry after the company ended the app, refunded buyers and deleted their data.
-  - Why: Health claims about AI need competent and reliable scientific evidence that existed when the claim was made. The closing is not a finding either way.
+  - Asked: Closing letter after an FTC investigation: did the app have evidence for its accuracy claims?
+  - What: An AI app claimed to detect 10 or more sexually transmitted infections from photos. FTC staff said its study covered only 4, was small, partly unconfirmed by lab tests and largely written by its own people. Staff closed the inquiry after the company committed to end the app, refund and delete data.
+  - Why: Staff said health claims need competent and reliable scientific evidence that existed when the claim was made. The closing is not a finding either way.
   - Do: Before claiming what an AI detects or how accurately, test it on confirmed cases for exactly those conditions. Do not market a guess as an answer.
   - FTC staff, Closing letter, 2024-07-11 · FTC Act §5; substantiation doctrine · [source](https://www.ftc.gov/system/files/ftc_gov/pdf/hehealth-closing-letter.pdf), read 2026-12-29
   - «the AI was trained and assessed to detect 4 STIs, but Calmara claims to detect 10 or more conditions»
@@ -76,7 +76,7 @@ Generated from the data files: do not edit.
   - Do: Say from the first message that it is a bot and always offer a route to a human.
   - AP · Consumer law and GDPR · [source](https://www.autoriteitpersoonsgegevens.nl/en/current/chatbots-must-help-customers-and-citizens-not-send-them-from-pillar-to-post), read 2026-12-29
   - «Central to these guidelines is the principle that a chatbot must actually help people, and that it cannot be an obstacle.»
-- DeepSeek, Mistral and NOVA AI (Scaleup) (chatbots, IT, 2026-04-30) `cases/south/17`
+- DeepSeek, Mistral and NOVA AI (Scaleup) (chatbots, IT, 2026-04-30) [unknown] `cases/south/17`
   - What: Three AI providers offered commitments on hallucination warnings on sites, apps and before purchase; AGCM accepted them and closed without finding an infringement.
   - Why: Clear, permanent information about possible false answers at the moments that matter.
   - Do: Put a permanent Italian warning under the chat and tell users before they sign up or pay that answers can be wrong.
@@ -115,15 +115,15 @@ Generated from the data files: do not edit.
   - Do: If you build an Android assistant in the EU, plan for the access due from July 2027; shared search data must be anonymised.
   - European Commission (DMA specification), IP/26/1634 · Digital Markets Act (specification decisions) · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1634/IP_26_1634_EN.pdf), read 2026-12-29
   - «Google must start sharing search data with eligible search engine providers from January 2027»
-- Workado (AI content detector, US, 2025-08) `cases/us/16`
-  - What: The company advertised an accurate AI detector for general users, while the model had been trained for academic text only.
-  - Why: Accuracy claims need competent and reliable evidence for the use being advertised.
+- Workado (AI content detector, US, 2025-08) [settled] `cases/us/16`
+  - What: The FTC alleged the company advertised an accurate AI detector for general users, while the model had been trained or tuned for academic text only.
+  - Why: The order requires competent and reliable evidence for any claim about how well the detector works.
   - Do: Publish an accuracy figure only if you measured it on the kind of input your users bring, and keep the evidence.
   - FTC · FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2025/08/ftc-approves-final-order-against-workado-llc-which-misrepresented-accuracy-its-artificial), read 2026-12-29
   - «the AI model powering the AI Content Detector was trained or fine-tuned to effectively classify only academic content.»
-- DoNotPay (AI legal service, US, 2025-01-16), **USD 193 000** `cases/us/20`
-  - What: A subscription service called its chatbot a «robot lawyer» without testing it against a human lawyer.
-  - Why: A claim that AI replaces a professional needs evidence; the order requires payment and notice to subscribers.
+- DoNotPay (AI legal service, US, 2025-01-16), **USD 193 000** [settled] `cases/us/20`
+  - What: The FTC charged that a subscription service called its chatbot a «robot lawyer» without testing whether it worked like a human lawyer.
+  - Why: The order bans claiming it performs like a real lawyer without sufficient evidence, and requires payment and notice to subscribers.
   - Do: Do not say your AI does a professional's job unless you tested exactly that. Describe what it does.
   - FTC · FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2025/02/ftc-finalizes-order-donotpay-prohibits-deceptive-ai-lawyer-claims-imposes-monetary-relief-requires), read 2026-12-29
   - «the company did not test whether its “AI lawyer” operated to the level of a human lawyer when generating legal documents and giving advice»
@@ -134,14 +134,14 @@ Generated from the data files: do not edit.
   - Data Protection Commission, Case Studies 2025, Case Study 28 · GDPR Art. 5(1)(f) · [source](https://www.dataprotection.ie/sites/default/files/uploads/2026-06/DPC-Case-Studies-Booklet-2025-Final.pdf), read 2026-12-29
   - «the personal data contained in the Curricula Vitae had been uploaded to a third-party site where there was no data processing agreement in place»
 - Pieces Technologies (hospital generative AI, US-TX, 2024-09-18) [settled] `cases/us/82`
-  - What: A vendor advertised a hallucination rate below 1 in 100,000 for summaries used by hospitals. No money; it must disclose accuracy honestly and tell staff how far to rely on the product.
+  - What: A vendor advertised a hallucination rate below 1 in 100,000 for summaries used by hospitals. It settled: it must disclose accuracy honestly and tell staff how far to rely on the product. No payment is mentioned.
   - Why: The metrics were likely inaccurate and may have deceived hospitals.
   - Do: If you publish an error rate, publish how it is measured, and tell users inside the product when to check the output.
   - Texas Attorney General · Texas Deceptive Trade Practices Act · [source](https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-reaches-settlement-first-its-kind-healthcare-generative-ai-investigation), read 2026-12-29
   - «Pieces developed a series of metrics to claim that its healthcare AI products were “highly accurate,”»
 - NGL Labs (anonymous messaging app, US, 2024-07), **USD 5 000 000** [settled] `cases/us/36`
-  - What: An app aimed at teens claimed AI moderation filtered bullying, sent fake messages that looked real and sold a subscription on a false promise.
-  - Why: False safety claims and fake messages to drive paid sign-ups; the app is banned for under-18s.
+  - What: The FTC and Los Angeles alleged an app aimed at teens claimed AI moderation filtered bullying, sent fake messages that looked real and sold a subscription on a false promise. The company settled.
+  - Why: Alleged false safety claims and fake messages to drive paid sign-ups; the order bans offering the app to under-18s.
   - Do: Do not advertise moderation you have not measured, never generate fake activity, and do not sell a feature that cannot deliver.
   - FTC · FTC Act §5; COPPA Rule; ROSCA; California law · [source](https://www.ftc.gov/news-events/news/press-releases/2024/07/ftc-order-will-ban-ngl-labs-its-founders-offering-anonymous-messaging-apps-kids-under-18-halt), read 2026-12-29
   - «they also falsely claimed that its AI content moderation program filtered out cyberbullying and other harmful messages»

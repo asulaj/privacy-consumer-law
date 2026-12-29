@@ -32,7 +32,7 @@ Generated from the data files: do not edit.
   - Datatilsynet (Norway), Elkjøp decision · GDPR Art. 6, 7, 12 · [source](https://www.datatilsynet.no/en/news/news-2026/administrative-fine-imposed-on-elkjop/), read 2026-12-29
   - «Elkjøp had not collected valid consent for processing personal data in context of the customer club.»
 - Aneva Gym (small gym, Queens, US-NY, 2025-08-04), **USD 5 000** [settled] `cases/us/75`
-  - What: A single small gym gave no written contract, allowed cancelling only in person and in writing with 30 days notice, and posted no required bond.
+  - What: The Attorney General found a single small gym gave no written contract, required cancelling in writing and in person with 30 days notice, and had not posted the required bond. The gym settled.
   - Why: New York's health club law sets the ways and timing for cancelling and requires a written contract.
   - Do: Gym software must produce a written contract and accept cancellation by web, e-mail, mail, phone or in person, with the state's notice period.
   - New York Attorney General · New York Health Club Services law · [source](https://ag.ny.gov/press-release/2025/attorney-general-james-secures-refunds-and-policy-changes-queens-gym-misled), read 2026-12-29

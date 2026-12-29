@@ -7,7 +7,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | Place | Rule | Who | Article |
 |---|---|---|---|
 | [Austria](../europe/at.md) | The Datenschutzbehörde is the GDPR supervisory authority (https://dsb.gv.at). Consumer law is enforced through courts and qualified bodies such as VKI and the Arbeiterkammer; marketing and cookie rules by telecom authorities. | All | § 18(1) |
-| [Belgium](../europe/be.md) | no national rule found | | |
+| [Belgium](../europe/be.md) | The Data Protection Authority (APD/GBA) supervises GDPR and data-protection laws across Belgium. | All controllers and processors | 4 § 1 |
 | [Bulgaria](../europe/bg.md) | The Commission for Personal Data Protection (КЗЛД) is the independent supervisory authority for the GDPR and the national act. | everyone processing personal data | чл. 6(1) |
 | [Bulgaria](../europe/bg.md) | The Commission for Consumer Protection (КЗП), a collegial body under the Minister of Economy, is the consumer enforcement authority. | traders selling to consumers | чл. 165(1) |
 | [Croatia](../europe/hr.md) | The data protection authority is AZOP (Agencija za zaštitu osobnih podataka), an independent state body based in Zagreb. | All controllers and processors. | 4 |

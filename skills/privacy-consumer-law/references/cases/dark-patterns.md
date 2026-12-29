@@ -61,7 +61,7 @@ Generated from the data files: do not edit.
   - «Information about the automatic renewal of orders every four months appeared in small print at the bottom of the website.»
 - Rocket Money (personal finance app, US, 2026-12), **USD 27 500 000** [settled] `cases/us/2`
   - What: The FTC and five states alleged that the app's enrolment flow led people into a paid plan by accident and that cancelling took up to fifteen screens; savings claims were also overstated.
-  - Why: Material terms must be shown before billing details are taken, consent to the charge must be express, and cancelling must be at least as easy as signing up.
+  - Why: The FTC and the states alleged deceptive enrolment; the settlement requires material terms before billing details are taken, express consent to charges, and cancelling at least as easy as signing up.
   - Do: Build cancellation as a short path, at least as easy as signup. Never list «I accidentally signed up» as a cancel reason without fixing the screen that causes it.
   - FTC · FTC Act §5; Restore Online Shoppers' Confidence Act (ROSCA) · [source](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions), read 2026-12-29
   - «Rocket Money’s cancellation flow for Premium required consumers to navigate as many as fifteen screens.»
@@ -78,7 +78,7 @@ Generated from the data files: do not edit.
   - Datatilsynet (Denmark), 2025-41-0136 · GDPR Art. 6, 7 · [source](https://www.datatilsynet.dk/afgoerelser/afgoerelser/2026/nov/coop-danmark-as-alvorlig-kritik-af-brug-af-lokationsdata-i-indkoebsapps), read 2026-12-29
   - «knappen “Accepter alle” været fremhævet med rød farve, mens knappen “Accepter valgte” har været hvid.»
 - Lyft (ride-hailing app, US-CA, 2026-10), **USD 1 800 000** [settled] `cases/us/63`
-  - What: An app-only service had no in-app opt-out: users went through the privacy policy to a web form and typed their details again.
+  - What: The Attorney General alleged an app-only service had no in-app opt-out: users went from the privacy policy to a web page and typed their details again. Lyft settled.
   - Why: A business that lives in an app must take the opt-out in the app; extra steps are unlawful barriers.
   - Do: Ship «Do not sell or share» as a native setting that uses the signed-in identity.
   - California Attorney General · CCPA; Unfair Competition Law · [source](https://oag.ca.gov/news/press-releases/privacy-rights-can%E2%80%99t-be-left-rearview-attorney-general-bonta-secures-18-million), read 2026-12-29
@@ -91,7 +91,7 @@ Generated from the data files: do not edit.
   - «alla scadenza, si rinnovavano alle stesse condizioni economiche con un nuovo “contatore”»
 - Vacaciones eDreams S.L. and eDreams (online travel, IT, 2026-02-04), **EUR 9 000 000** [unknown] `cases/south/35`
   - What: Time pressure, scarcity and preselected Prime Plus pushed users into an annual paid membership; leaving was obstructed.
-  - Why: Dark patterns for sign-up and against withdrawal.
+  - Why: Dark patterns for sign-up and against withdrawal. eDreams said it would appeal; outcome not known.
   - Do: No preselected paid tier, no fake urgency, no immediate yearly charge to someone who is not getting a trial, and an easy exit.
   - AGCM, PS12853 · Codice del consumo (unfair commercial practices) · [source](https://www.agcm.it/media/comunicati-stampa/2026/2/PS12853), read 2026-12-29
   - «ha utilizzato strategie di design ingannevoli e tecniche manipolative, i c.d. dark patterns»
@@ -114,7 +114,7 @@ Generated from the data files: do not edit.
   - GVH, VJ/15/2023 · Hungarian Unfair Commercial Practices Act · [source](https://www.gvh.hu/en/press_room/press_releases/press-releases-2025/about-you-to-pay-more-than-one-billion-forints-to-hungarians), read 2026-12-29
   - «It applied psychological pressure through a continuously counting-down campaign timer highlighting limited time, and persistent messages during checkout emphasizing product scarcity.»
 - Sling TV and Dish Media Sales (streaming service, US-CA, 2025-10-30), **USD 530 000** [settled] `cases/us/60`
-  - What: The opt-out was mixed with cookie settings, hidden behind a webform and confirmation steps even for signed-in users; children's protections were weak.
+  - What: The Attorney General alleged the opt-out was mixed with cookie settings and behind a webform and confirmation steps even for signed-in users, and that children's protections were lacking.
   - Why: The opt-out must be easy and need minimal steps; parents must get tools to limit children's data.
   - Do: Do not call a cookie banner an opt-out of sale. For signed-in users, one toggle that applies to the account.
   - California Attorney General · CCPA · [source](https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-530000-settlement-sling-tv-first-enforcement), read 2026-12-29
@@ -143,8 +143,8 @@ Generated from the data files: do not edit.
   - Do: Make the other choice as visible a button as accept (not necessarily identical) and let people withdraw in about as few taps as they accepted.
   - IMY, ATG decision · GDPR Art. 6, 7(3) · [source](https://www.imy.se/globalassets/dokument/beslut/2025/tillsynsbeslut-aktiebolaget-trav-och-galopp.pdf), read 2026-12-29
   - «genom att inte ha gjort det lika lätt att återkalla samtycke som att lämna det och försvårat för klaganden att lämna ett informerat och frivilligt samtycke genom att använda vilseledande design av sin kakbanner»
-- American Honda Motor Co. (car maker, US-CA, 2025-03-12), **USD 632 500** `cases/us/54`
-  - What: Opting out required verification and too much data, the consent tool made refusing harder than accepting, authorised agents were hindered and ad-tech contracts lacked terms.
+- American Honda Motor Co. (car maker, US-CA, 2025-03-12), **USD 632 500** [settled] `cases/us/54`
+  - What: The agency alleged that opting out required verification and too much data, the consent tool did not offer equal choices, authorised agents were hindered and ad-tech contracts lacked terms. Honda settled.
   - Why: Choices must be symmetrical, and only the data needed for the request may be asked.
   - Do: Put «Reject all» next to «Accept all» with the same weight, ask only what a request needs, and have a UX review of privacy screens.
   - CalPrivacy (California Privacy Protection Agency) · CCPA · [source](https://cppa.ca.gov/announcements/2025/20250312.html), read 2026-12-29
@@ -174,8 +174,8 @@ Generated from the data files: do not edit.
   - Data Protection Commission (Ireland), after EDPB binding decision 2/2023, Binding decision 2/2023 · GDPR Art. 5(1)(a) and 65 · [source](https://www.edpb.europa.eu/system/files/documents/2024-04/edpb_ar_2023_executive_summary_en.pdf), read 2026-12-29
   - «€345 million fine against TikTok Technology Limited by the Irish DPA, following EDPB's Binding Decision 2/2023»
 - Epic Games (video game, US, 2022-12), **USD 520 000 000** [settled] `cases/us/21`
-  - What: Voice and text chat were on by default for children, and confusing buttons led players into purchases they did not mean to make.
-  - Why: Defaults that expose children and interfaces that cause accidental charges are unfair; the order requires private defaults and pays 245 million in refunds besides a 275 million COPPA penalty.
-  - Do: For users who may be minors, ship chat off by default. Require a clear, deliberate confirmation for every purchase and let it be undone.
+  - What: The FTC alleged voice and text chat were on by default for children and teens, and confusing button layouts led players into purchases they did not mean to make. Epic settled.
+  - Why: The FTC called the defaults and the dark patterns unlawful; the orders require chat off unless there is affirmative consent, 245 million dollars in refunds and a 275 million dollar COPPA penalty.
+  - Do: For users who may be minors, ship chat off by default. Require a deliberate confirmation for every purchase and keep cancel and refund controls easy to find.
   - FTC · COPPA Rule; FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2022/12/fortnite-video-game-maker-epic-games-pay-more-half-billion-dollars-over-ftc-allegations), read 2026-12-29
   - «Epic used privacy-invasive default settings and deceptive interfaces that tricked Fortnite users, including teenagers and children»

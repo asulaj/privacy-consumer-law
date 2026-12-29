@@ -14,7 +14,7 @@ Generated from the data files: do not edit.
 ## Punished
 
 - Bakeca srl (classified ads, IT, 2026-03-26), **EUR 5 000** [unknown] `cases/south/49`
-  - What: A third person’s phone number was published in adult ads without checking.
+  - What: A third person's phone number was published, without checks, in ads in the massage and dating categories.
   - Why: The platform did not verify that the poster could use the number.
   - Do: Verify contact details by code before publishing them in an ad.
   - Garante per la protezione dei dati personali, Newsletter n. 545 · GDPR arts 5, 6, 25 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10233427), read 2026-12-29

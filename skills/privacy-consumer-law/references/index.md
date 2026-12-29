@@ -14,7 +14,7 @@ Generated from the data files: do not edit.
 ## EU and EEA countries
 
 - [Austria](europe/at.md): 103 rules, 1 opinions, 0 not read. Checked 2026-12-29
-- [Belgium](europe/be.md): 230 rules, 2 opinions, 2 not read. Checked 2026-12-29
+- [Belgium](europe/be.md): 231 rules, 2 opinions, 2 not read. Checked 2026-12-29
 - [Bulgaria](europe/bg.md): 104 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Croatia](europe/hr.md): 83 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Cyprus](europe/cy.md): 53 rules, 2 opinions, 2 not read. Checked 2026-12-29

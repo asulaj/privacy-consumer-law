@@ -11,13 +11,6 @@ Generated from the data files: do not edit.
   - Do: Never make enrolment depend on a photo consent: ask it separately, unticked, per purpose, and let the child take part without it.
   - Informacijski pooblaščenec, 07121-1/2026/1291 · Art. 6(1)(a)-(b) and 7 GDPR · [source](https://www.ip-rs.si/mnenja-zvop-2/privolitev-za-fotografiranje-in-snemanje-otrok-na-tečaju-v-organizaciji-športnega-društva-1796979888), read 2026-12-29
   - «bi bila opisana privolitev neveljavna, če bi obdelava osebnih podatkov temeljila le na tej privolitvi»
-- not named by the authority: operators of general-audience and mixed-audience sites (websites and apps, US, 2026-02) [unknown] `cases/us/46`
-  - Asked: Can collecting data just to verify age, before parental consent, lead to COPPA enforcement?
-  - What: A policy statement: the FTC will not bring COPPA actions over data collected only to check age without prior parental consent, if conditions are met (no other use, prompt deletion, checked vendors, notice, security, reasonably accurate).
-  - Why: Age checks help parents, and requiring consent first would block them.
-  - Do: Run age checks in a separate path: use the data only for age, delete it at once, vet the vendor in writing and say so in the notice.
-  - FTC · COPPA Rule; FTC policy statement (effective until rules are amended or withdrawn) · [source](https://www.ftc.gov/news-events/news/press-releases/2026/02/ftc-issues-coppa-policy-statement-incentivize-use-age-verification-technologies-protect-children), read 2026-12-29
-  - «do not retain this information longer than necessary to fulfill the age verification purposes, and delete such information promptly thereafter»
 - not named by the authority (tobacconists, FR, 2025-07-11) [unknown] `cases/west/23`
   - Asked: Actors asked whether AI cameras may estimate age at tobacconists.
   - What: Tobacconists used AI cameras estimating customers' age before selling restricted products.
@@ -36,7 +29,7 @@ Generated from the data files: do not edit.
   - Asked: May facial age estimation be used to obtain verifiable parental consent?
   - What: They asked approval to use facial age estimation to confirm the person consenting is an adult. The FTC said no for now, without judging the method.
   - Why: The Commission wanted more information about age estimation before deciding; the applicants may apply again.
-  - Do: Do not treat face-based age estimation as an approved COPPA consent method. Use a method listed in the rule.
+  - Do: Face-based age estimation was neither approved nor rejected as a COPPA consent method. Rely on a method listed in the rule unless you can show yours is reasonably calculated to reach a parent.
   - FTC · COPPA Rule, 16 CFR 312.12(a) · [source](https://www.ftc.gov/news-events/news/press-releases/2024/03/ftc-denies-application-new-parental-consent-mechanism-under-coppa), read 2026-12-29
   - «denied an application, without prejudice, by the Entertainment Software Rating Board, Yoti, and SuperAwesome for Commission approval»
 - Vertexa (virtual reality therapy game, FR, 2023) [unknown] `cases/west/28`
@@ -50,12 +43,18 @@ Generated from the data files: do not edit.
   - Asked: May photo ID matched with a live face be used as a verifiable parental consent method?
   - What: A company asked approval for parental consent by checking the parent's ID document and matching it to a live selfie, with human review. The FTC approved it.
   - Why: It is reasonably calculated to make sure the person consenting is the parent; it resembles an accepted ID check and deletes the data quickly. The approval covers the method, not one product.
-  - Do: If you verify parents by ID and face, check document and liveness, delete both images within minutes and keep only the result.
+  - Do: If you verify parents by ID and face, check the document and liveness, have a trained person confirm the match, delete the images within minutes and keep only the result.
   - FTC · COPPA Rule, 16 CFR 312.5(b), 312.12(a) · [source](https://www.ftc.gov/system/files/documents/public_statements/881633/151119riyocoppaletter.pdf), read 2026-12-29
   - «the identification information submitted by the parent is promptly deleted, within five minutes»
 
 ## Done right
 
+- not named by the authority: operators of general-audience and mixed-audience sites (websites and apps, US, 2026-02) [unknown] `cases/us/46`
+  - What: FTC policy statement: general-audience and mixed-audience sites will not face COPPA action for data collected only to check age without prior parental consent, if conditions are met (no other use, prompt deletion, checked vendors, notice, security, reasonably accurate).
+  - Why: Age checks help parents, and requiring consent first would block them.
+  - Do: Run age checks in a separate path: use the data only for age, delete it promptly, vet the vendor in writing and say so in the notice.
+  - FTC · COPPA Rule; FTC policy statement (effective until rules are amended or withdrawn) · [source](https://www.ftc.gov/news-events/news/press-releases/2026/02/ftc-issues-coppa-policy-statement-incentivize-use-age-verification-technologies-protect-children), read 2026-12-29
+  - «do not retain this information longer than necessary to fulfill the age verification purposes, and delete such information promptly thereafter»
 - FTC (all businesses, US, 2024) [unknown] `cases/us/90`
   - What: FTC staff describe a valid age screen for mixed-audience apps, such as free entry of month and year of birth.
   - Why: A screen that nudges a child to say 13 or more does not protect the child or the operator.
@@ -65,11 +64,11 @@ Generated from the data files: do not edit.
 
 ## Punished
 
-- Google (search and AI chatbot, US, 2026-12), **USD 1 000 000 000** [settled] `cases/us/1`
-  - What: The FTC alleged Google switched on its AI chatbot and AI search features by default for children under 13 without adequately telling parents or getting their consent, and gave no way to turn the AI out of search.
-  - Why: A new AI feature that changes how children's data is collected or used is a material change: parents must be told and must consent before it is switched on.
+- Google (search and AI chatbot, US, 2026-12-16), **USD 1 000 000 000** [settled] `cases/us/1`
+  - What: The FTC alleged Google switched on its AI chatbot and AI search features by default for children under 13 without adequately telling parents or getting their consent, and gave no way to turn the AI out of search. Google settled under a proposed court order.
+  - Why: The FTC's position: a material change in how children's data is collected or used needs notice to parents and their consent before it happens.
   - Do: Never ship a new AI feature switched on for child accounts. Keep it off until a parent has been told and has consented, and give a working off switch.
-  - FTC · COPPA Rule, 16 CFR Part 312 · [source](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law), read 2026-12-29
+  - FTC · COPPA Rule, 16 CFR Part 312; FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law), read 2026-12-29
   - «turned its super intelligence-powered Gemini chatbot and search services on by default without clearly notifying or obtaining the parents’ consent»
 - Sportadmin (sports club software, SE, 2026-01-28), **SEK 6 000 000** [unknown] `cases/north/17`
   - What: Fined after a cyberattack leaked data on over 2.1 million people, mainly children and young people, with their sport and club.
@@ -90,14 +89,14 @@ Generated from the data files: do not edit.
   - CNPD, 8FR/2025 · Art. 6(1) GDPR · [source](https://cnpd.public.lu/content/dam/cnpd/fr/decisions-fr/2025/dlibration-n8fr-2025.pdf), read 2026-12-29
   - «de prononcer à l’encontre de la Société A une amende administrative d’un montant de 18.000 (dix-huit mille) euros au regard du manquement à l’article 6 (1) du RGPD»
 - Jam City (mobile games, US-CA, 2025-11-21), **USD 1 400 000** [settled] `cases/us/61`
-  - What: Twenty-one mobile games had no in-app way to opt out of sale or sharing, and some shared data of 13 to 16 year olds without opt-in.
+  - What: The Attorney General alleged that none of 21 mobile games had a compliant opt-out of sale or sharing, and some shared data of 13 to 16 year olds without opt-in. Jam City settled.
   - Why: Apps need their own opt-out, and under-16s' data needs affirmative opt-in before sale or sharing.
   - Do: Put the opt-out inside the app's settings, and default sale or sharing to off for under-16s.
   - California Attorney General · CCPA · [source](https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-14-million-settlement-mobile-app-gaming-company), read 2026-12-29
   - «Jam City did not offer CCPA compliant opt-outs in any of its 21 mobile apps.»
 - Disney (video publisher, US, 2025-09), **USD 10 000 000** [settled] `cases/us/12`
-  - What: Disney uploaded child-directed videos to YouTube without marking them «Made for Kids», so children's data was collected and used for targeted ads.
-  - Why: Whoever publishes child-directed content must make sure the platform setting that stops collection is on; parents were not told and did not consent.
+  - What: The government alleged Disney uploaded child-directed videos to YouTube without marking them «Made for Kids», so children's data was collected and used for targeted ads. Disney settled.
+  - Why: The complaint alleged the wrong label let data be collected from children without notice to parents or their consent.
   - Do: Set the child-directed flag per item, by rule, not by channel default, and review it: a wrong label makes you part of the collection.
   - FTC · COPPA Rule · [source](https://www.ftc.gov/news-events/news/press-releases/2025/09/disney-pay-10-million-settle-ftc-allegations-company-enabled-unlawful-collection-childrens-personal), read 2026-12-29
   - «by failing to properly label some videos that it uploaded to YouTube as “Made for Kids.”»
@@ -108,9 +107,9 @@ Generated from the data files: do not edit.
   - Garante per la protezione dei dati personali, reg. 232 · GDPR arts 5, 6, 12, 13, 24, 25 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10130115), read 2026-12-29
   - «all’assenza di un qualsivoglia filtro per la verifica dell’età degli utenti, sia in fase di accesso al servizio»
 - Cognosphere (HoYoverse, Genshin Impact) (video game, US, 2025-01), **USD 20 000 000** [settled] `cases/us/35`
-  - What: Loot boxes sold through layers of virtual currency hid the real cost and odds, marketed to children; children's data was collected without consent.
-  - Why: Unfair to children and teens and deceptive about price and odds; under-16s may buy only with parental consent.
-  - Do: Show prices in real money, publish real odds, and require parental consent for purchases by under-16s.
+  - What: The government alleged loot boxes sold through layers of virtual currency hid the real cost and odds and were marketed to children, and that children's data was collected without parental consent. The company settled.
+  - Why: Alleged unfair and deceptive about price and odds; the order bars selling loot boxes to under-16s without a parent's consent.
+  - Do: Offer loot boxes for real money too, publish real odds and exchange rates, and require a parent's consent before under-16s buy them.
   - FTC · COPPA Rule; FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2025/01/genshin-impact-game-developer-will-be-banned-selling-lootboxes-teens-under-16-without-parental), read 2026-12-29
   - «the confusing virtual currency system that players had to navigate to open loot boxes»
 - not named by the authority (primary school, SK, 2025) [unknown] `cases/east/73`
@@ -132,8 +131,8 @@ Generated from the data files: do not edit.
   - Data Protection Commission (Ireland), after EDPB binding decision 2/2022, Binding decision 2/2022 · GDPR Art. 6(1) and 65 · [source](https://www.edpb.europa.eu/system/files/documents/2023-04/edpb_ar_2022_-_executive_summary_en.pdf), read 2026-12-29
   - «companies processing children’s data have to take special precautions when doing so»
 - WW International (Weight Watchers) and Kurbo (weight-loss app for children, US, 2022-03-03), **USD 1 500 000** [settled] `cases/us/23`
-  - What: A health app for children as young as eight had a sign-up that nudged them to say they were over 13, so no parent was asked.
-  - Why: Collection without parental consent; the order requires deleting the data and the algorithms built from it, plus 1.5 million dollars.
+  - What: The government alleged a weight-loss app for children as young as eight had a sign-up that encouraged them to say they were over 13, so no parent was asked. The companies settled.
+  - Why: Alleged collection without parental consent; the order requires deleting the data and the algorithms built from it, and a 1.5 million dollar penalty.
   - Do: Use a neutral age question that does not reveal which answer unlocks sign-up, and keep a parent's path that really involves the parent.
   - FTC · COPPA Rule · [source](https://www.ftc.gov/news-events/news/press-releases/2022/03/ftc-takes-action-against-company-formerly-known-weight-watchers-illegally-collecting-kids-sensitive), read 2026-12-29
   - «Kurbo by WW’s signup process encouraged younger users to falsely claim they were over the age of 13»

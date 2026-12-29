@@ -25,9 +25,9 @@ Generated from the data files: do not edit.
 
 ## Punished
 
-- Cox Media Group (advertising, US, 2026-08), **USD 930 000** `cases/us/95`
-  - What: Final orders: three firms sold an AI voice-based ad targeting service that did not use voice data, and said consumers had opted in.
-  - Why: The claims about the technology and about consent were false.
+- Cox Media Group (advertising, US, 2026-08), **USD 930 000** [settled] `cases/us/95`
+  - What: The FTC alleged three firms sold an AI voice-based ad targeting service that did not use voice data, and claimed consumers had opted in. They settled; 930 000 dollars in total.
+  - Why: The FTC alleged the claims about the technology and about consent were false.
   - Do: Never claim data sources, AI abilities or consent that do not exist; verify them before selling a vendor's product.
   - FTC · FTC Act § 5 · [source](https://www.ftc.gov/news-events/news/press-releases/2026/08/ftc-finalizes-orders-cox-media-group-two-other-firms-settling-charges-they-deceived-customers-about), read 2026-12-29
   - «falsely claiming to offer an AI-powered service that could target localized ads based on conversations captured from consumers’ smart devices»
@@ -68,7 +68,7 @@ Generated from the data files: do not edit.
   - Market Court, KKV press release · Finnish Consumer Protection Act · [source](https://www.kkv.fi/en/current/press-releases/penalty-of-eur-300000-imposed-to-maskun-kalustetalo-for-misleading-discount-marketing/), read 2026-12-29
   - «The Market Court has ordered Maskun Kalustetalo to pay a penalty payment of EUR 300,000 for misleading discount marketing.»
 - Manasa Health Center (psychiatric practice, US, 2023), **USD 30 000** [settled] `cases/us/69`
-  - What: The practice answered bad online reviews by revealing patients' health information.
+  - What: HHS's investigation indicated the practice answered bad online reviews by revealing patients' health information. It settled without admitting liability.
   - Why: Patient information may not be disclosed to defend a reputation.
   - Do: In a reply-to-review tool for health or gym businesses, never pull in the client's file, and warn staff not to confirm anyone is a client.
   - HHS Office for Civil Rights · 45 CFR 164.502(a) · [source](https://www.hhs.gov/hipaa/for-professionals/compliance-enforcement/agreements/manasa-ra-cap/index.html), read 2026-12-29

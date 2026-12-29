@@ -21,13 +21,13 @@ Generated from the data files: do not edit.
 
 ## Done right
 
-- Centralcar S.p.A. (company website, IT, 2025-06-04) `cases/south/21`
+- Centralcar S.p.A. (company website, IT, 2025-06-04) [unknown] `cases/south/21`
   - What: The banner informed badly and could not be closed without cookies; the company moved to a properly set up banner and got only a warning.
   - Why: It had brought the site into line, though the past breach stood.
   - Do: Ship a banner whose close control installs no optional cookies; replacing a bad vendor banner quickly counts.
   - Garante per la protezione dei dati personali, doc. web 10152755 · GDPR arts 12, 13; cookie guidelines · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10152755), read 2026-12-29
   - «Centralcar S.p.A. informava di aver adeguato il proprio sito alla normativa vigente tramite adozione di un banner di diverso fornitore»
-- a sole trader (website, IT, 2025-02-27) `cases/south/20`
+- a sole trader (website, IT, 2025-02-27) [unknown] `cases/south/20`
   - What: The banner had only an OK button and came back at each visit; the owner fixed the site during the proceeding and received a warning instead of a fine.
   - Why: The measures taken were judged adequate.
   - Do: Fix banner faults as soon as you hear from the authority and keep proof; give a real reject or close choice.
@@ -85,13 +85,13 @@ Generated from the data files: do not edit.
   - Verwaltungsgerichtshof, Ra 2024/04/0424 · GDPR Art. 7; § 165 TKG · [source](https://ris.bka.gv.at/Dokumente/Vwgh/JWT_2024040424_20250116L00/JWT_2024040424_20250116L00.pdf), read 2026-12-29
   - «auf der ersten Ebene des Cookie-Banners zusätzlich zur Option ‚Akzeptieren‘ eine optisch gleichwertige Option vorhanden ist, um den Cookie-Banner ohne Abgabe einer Einwilligung schließen zu können.»
 - SEAT S.A. (car maker website, ES, 2024-10-08), **EUR 12 000** [settled] `cases/south/31`
-  - What: Non-necessary cookies loaded before consent, rejecting did not remove them and consent could not be withdrawn; paid with reductions.
+  - What: The AEPD charged that non-necessary cookies loaded before consent, rejecting did not remove them and consent could not be withdrawn; SEAT paid the reduced amount, ending the case.
   - Why: Breach of the cookie rule.
   - Do: Block all optional scripts until consent and make reject and withdraw actually delete.
   - AEPD, PS/00284/2024 · LSSI art. 22.2 · [source](https://www.aepd.es/documento/ps-00284-2024.pdf), read 2026-12-29
   - «la parte reclamada ha procedido al pago de la sanción en la cuantía de 12000 euros»
 - NH HOTEL GROUP S.A. (hotels website, ES, 2024-03-22), **EUR 8 000** [settled] `cases/south/32`
-  - What: Optional cookies were set before consent and could not be refused one by one or withdrawn; paid the reduced amount.
+  - What: The AEPD charged that optional cookies were set before consent and could not be refused one by one or withdrawn; NH paid the reduced amount, ending the case.
   - Why: Breach of the cookie rule.
   - Do: Offer granular choices and a permanent way to change them.
   - AEPD, PS/00490/2023 · LSSI art. 22.2 · [source](https://www.aepd.es/documento/ps-00490-2023.pdf), read 2026-12-29

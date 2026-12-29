@@ -34,7 +34,7 @@ Generated from the data files: do not edit.
   - «the EDPB considers it is not necessary to revise these Guidelines for the moment»
 - Morgan Stanley Smith Barney (wealth management, US, 2015-08-10) [unknown] `cases/us/39`
   - Asked: Did the firm fail to secure client account information, so that an employee could take it?
-  - What: An employee copied client data to a personal website and devices. Staff closed the inquiry because the firm had need-to-know access, transfer monitoring, blocked USB and web apps, and fixed a misconfigured report quickly.
+  - What: Staff looked into an allegation that an employee copied client data to a personal website and devices. They closed the inquiry because the firm had need-to-know access, transfer monitoring, blocked USB and web apps, and quickly fixed a misconfigured report.
   - Why: Reasonable security is judged by the controls in place and the reaction, not by the mere fact that an insider got data.
   - Do: Give each role only the data it needs, watch bulk exports, block the obvious exits, test report permissions and fix fast when one is wrong.
   - FTC staff · FTC Act §5 · [source](https://www.ftc.gov/system/files/documents/closing_letters/nid/150810morganstanleycltr.pdf), read 2026-12-29
@@ -65,10 +65,10 @@ Generated from the data files: do not edit.
 ## Punished
 
 - Yale New Haven Health (academic health system, US-NY, 2026-12-28), **USD 7 000 000** [settled] `cases/us/78`
-  - What: MFA on the VPN was switched off for a short time and attackers, already trying stolen passwords, got in and reached data of 5.8 million patients. Joint case with Connecticut and Massachusetts.
+  - What: The states found that an engineer temporarily switched off some MFA on the VPN and attackers, already trying stolen passwords, got in and reached data of 5.8 million patients. Joint case with Connecticut and Massachusetts.
   - Why: A brief lapse in a key control was enough; the states require new security practices.
   - Do: Never disable MFA without a time limit, approval and an alert; watch for bursts of failed logins.
-  - New York Attorney General · State data security and health privacy laws · [source](https://ag.ny.gov/press-release/2026/attorney-general-james-secures-7-million-yale-new-haven-health-failing-protect), read 2026-12-29
+  - New York Attorney General · not named in the announcement · [source](https://ag.ny.gov/press-release/2026/attorney-general-james-secures-7-million-yale-new-haven-health-failing-protect), read 2026-12-29
   - «a Yale New Haven Health firewall engineer temporarily disabled certain multi-factor authentication procedures, allowing the hacker to successfully access the system»
 - ALAB Laboratoria (medical laboratory chain, PL, 2026-12-10), **PLN 29 994 426** [unknown] `cases/east/10`
   - What: A ransomware attack encrypted and leaked health data of more than 200,000 people; the company had ignored critical weaknesses found by its own audits and first handed over only selected audit reports.
@@ -142,15 +142,15 @@ Generated from the data files: do not edit.
   - Do: Give the web application a database account with minimal rights and test public forms.
   - AP · Art. 32 GDPR · [source](https://www.autoriteitpersoonsgegevens.nl/actueel/han-krijgt-boete-van-175000-euro-voor-onvoldoende-beveiliging-van-persoonsgegevens), read 2026-12-29
   - «De HAN zal geen bezwaar aantekenen tegen de boete.»
-- Illuminate Education (education software, US, 2025-12) `cases/us/9`
-  - What: An education vendor left a former employee's credentials active; an attacker used them to reach data of over 10 million students. A vendor had warned about weaknesses two years earlier.
-  - Why: Security promises in the website and contracts were not matched by access controls, detection or patching; the order also requires deleting data no longer needed.
+- Illuminate Education (education software, US, 2025-12) [settled] `cases/us/9`
+  - What: The FTC alleged an education vendor left a former employee's credentials active and an attacker used them to reach data of over 10 million students; a vendor had warned about weaknesses two years earlier.
+  - Why: The FTC alleged that security promises on the website and in contracts were not matched by access controls, detection or patching; the proposed order also requires deleting data no longer needed.
   - Do: Revoke every credential the day someone leaves, review access regularly, fix reported vulnerabilities, and delete data you no longer need.
   - FTC · FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2025/12/ftc-takes-action-against-education-technology-provider-failing-secure-students-personal-data), read 2026-12-29
   - «a hacker used the credentials of a former employee—who had departed Illuminate three and a half years prior—to breach Illuminate’s databases»
-- Illusory Systems (crypto software, US, 2025-12) [unknown] `cases/us/10`
-  - What: The company advertised «security-first», released poorly tested code and could not react in time; attackers took 186 million dollars.
-  - Why: Releasing untested code and having no process to receive vulnerability reports or handle incidents is not reasonable security.
+- Illusory Systems (crypto software, US, 2025-12) [settled] `cases/us/10`
+  - What: The FTC alleged the company advertised «security-first», released inadequately tested code and could not react in time; hackers took 186 million dollars.
+  - Why: The FTC alleged poor secure-coding practice and no process to receive vulnerability reports or respond to incidents, against the security promises.
   - Do: Test security-relevant changes before release, publish a way to report vulnerabilities and keep an incident plan. Claim nothing about security you do not do.
   - FTC · FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2025/12/ftc-will-require-illusory-systems-return-money-stolen-hackers-implement-information-security-program), read 2026-12-29
   - «Nomad introduced inadequately tested code that included a significant vulnerability.»
@@ -160,17 +160,17 @@ Generated from the data files: do not edit.
   - Do: Test account takeover across all channels together, including phone support, not one channel at a time.
   - BfDI, Press release 6/2025 · GDPR Art. 32 · [source](https://www.bfdi.bund.de/SharedDocs/Pressemitteilungen/EN/2025/06_Geldbu%C3%9Fe-Vodafone.html), read 2026-12-29
   - «A further fine of 30 million euros was imposed for security deficiencies in the authentication process»
-- GoDaddy (web hosting, US, 2025-05) `cases/us/19`
-  - What: A host advertising «award-winning security» lacked MFA, monitoring and secured connections, and suffered several breaches.
-  - Why: Security claims were false and the basic tools were missing; the order requires a security programme and independent assessments.
+- GoDaddy (web hosting, US, 2025-05) [settled] `cases/us/19`
+  - What: The FTC alleged a web host advertising «award-winning security» lacked multi-factor authentication, threat monitoring and secured connections, and suffered several breaches.
+  - Why: The FTC alleged the security claims were misleading; the order requires a security programme and independent assessments.
   - Do: Turn on MFA for every administrative access, log and monitor, encrypt connections, and only then describe your security.
   - FTC · FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2025/05/ftc-finalizes-order-godaddy-over-data-security-failures), read 2026-12-29
   - «it failed to use multi-factor authentication, monitor for security threats, and secure connections to its consumer data»
 - COLEGIO VIRGEN DE EUROPA, S.L. (school, ES, 2025), **EUR 24 000** [settled] `cases/south/30`
-  - What: A teacher secretly recorded children; the school’s measures to control images were not enough; it paid the reduced amount.
-  - Why: Security of images of minors was inadequate.
+  - What: A teacher secretly recorded pupils; the school was held to have failed to keep their images secure, to lack a legal basis and to inform badly. It acknowledged responsibility and paid the reduced amount.
+  - Why: Images of minors were not protected, the enrolment consent did not cover the processing and the notice was incomplete.
   - Do: Control which devices can capture or keep children’s images and log access; a signed consent form does not protect them.
-  - AEPD, PS/00070/2025 · GDPR art. 32 · [source](https://www.aepd.es/documento/ps-00070-2025.pdf), read 2026-12-29
+  - AEPD, PS/00070/2025 · GDPR arts 5(1)(f), 6, 13 · [source](https://www.aepd.es/documento/ps-00070-2025.pdf), read 2026-12-29
   - «el COLEGIO ha procedido al pago de la sanción en la cuantía de 24.000,00 euros haciendo uso de las dos reducciones»
 - Warby Parker (online eyewear retailer, US, 2024-12), **USD 1 500 000** `cases/us/68`
   - What: Attackers logged into almost 200,000 customer accounts with passwords leaked elsewhere, and attacks recurred.
@@ -178,3 +178,9 @@ Generated from the data files: do not edit.
   - Do: Protect logins against credential stuffing: rate limits, breached-password checks, MFA, and someone reading the login logs.
   - HHS Office for Civil Rights · HIPAA Security Rule · [source](https://www.hhs.gov/about/news/2025/02/20/hhs-imposes-1500000-penalty-against-warby-parker-hipaa-hacking.html), read 2026-12-29
   - «gained access to Warby Parker customer accounts by using usernames and passwords obtained from other, unrelated websites»
+- Yakima Valley Memorial Hospital (community hospital, US, 2023), **USD 240 000** [settled] `cases/us/71`
+  - What: After a breach report, HHS said its investigation indicated the hospital lacked reasonable policies and procedures required by the HIPAA Security Rule. It settled without admitting liability.
+  - Why: The Security Rule requires written policies and procedures that actually implement its safeguards.
+  - Do: Keep written, applied security policies for health data; a settlement can follow from their absence alone once a breach is reported.
+  - HHS Office for Civil Rights · 45 CFR 164.316 · [source](https://www.hhs.gov/hipaa/for-professionals/compliance-enforcement/agreements/yakima-ra-cap/index.html), read 2026-12-29
+  - «The requirement to implement reasonable and appropriate policies and procedures to comply with the standards»

@@ -7,7 +7,7 @@ Generated from the data files: do not edit.
 - Telefónica (Movistar brand) (telecom, ES, 2020) [unknown] `cases/south/10`
   - Asked: Do the data protection terms in our contract comply?
   - What: The operator asked whether the data protection clauses of its broadband contract complied.
-  - Why: The first information layer missed a required item, so the text had to be changed.
+  - Why: Both layers had to be changed; the first did not mention the profiling that the text provided for.
   - Do: Check each layer of a layered notice on its own for the items the national law requires.
   - AEPD, Informe 0100/2020 · GDPR art. 13; LOPDGDD art. 11 · [source](https://www.aepd.es/documento/2020-0100.pdf), read 2026-12-29
   - «se hace necesario modificar la información que se ofrece en la primera capa informativa»
@@ -32,6 +32,12 @@ Generated from the data files: do not edit.
   - Do: Announce recording at the start of the call with a way to object, sign the processor terms first and delete recordings automatically.
   - APD/GBA, 102/2026 · Art. 13, 21 and 28 GDPR · [source](https://www.gegevensbeschermingsautoriteit.be/burger/de-geschillenkamer-legt-3-boetes-op), read 2026-12-29
   - «Gebrek aan transparantie ten aanzien van bellers : de GBA heeft het gebrek aan transparantie ten aanzien van bellers van wie de gesprekken zijn opgenomen en/of afgeluisterd, gesanctioneerd»
+- OkCupid and Match Group Americas (dating app, US, 2026-03) [settled] `cases/us/6`
+  - What: The FTC alleged the app gave a company its founders had invested in millions of user photos and location data, against what the privacy policy said.
+  - Why: The FTC alleged the recipient was not a service provider or partner named in the policy, and users were neither told nor offered an opt-out.
+  - Do: Share user data only with the kinds of recipients your privacy notice names, under a written contract that limits use. A founder's side investment is a third party.
+  - FTC · FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2026/03/ftc-takes-action-against-match-okcupid-deceiving-users-sharing-personal-data-third-party), read 2026-12-29
+  - «OkCupid provided the third party with access to nearly three million OkCupid user photos as well as location and other information without placing any formal or contractual restrictions»
 - Posti Jakelu Oy (postal service, FI, 2025-11-03) [appeal pending] `cases/north/58`
   - What: Opening a Posti account also opened an electronic mailbox. The court held this processing was needed for the contract and cancelled the EUR 2.4 million fine, but kept the reprimand and order because customers were not told enough about it.
   - Why: A company may bundle its electronic services into one, but must tell people clearly what is opened for them and what follows.
@@ -45,7 +51,7 @@ Generated from the data files: do not edit.
   - AP · Art. 6 and 14 GDPR · [source](https://www.autoriteitpersoonsgegevens.nl/actueel/experian-krijgt-boete-van-27-miljoen-euro-voor-privacyovertredingen), read 2026-12-29
   - «Experian erkent de wet te hebben overtreden en gaat niet in beroep tegen de boete.»
 - TicketNetwork (ticket marketplace, US-CT, 2025-07), **USD 85 000** [settled] `cases/us/83`
-  - What: A cure notice listed the flaws; the company said they were fixed when they were not and was late to answer. First money settlement under Connecticut's law.
+  - What: A cure notice listed the flaws; the company repeatedly said they were fixed when they were not and was late to answer. It settled.
   - Why: The notice must be readable and list the rights, and the request mechanisms must work.
   - Do: Test your rights forms end to end and write the notice plainly; answer a regulator's cure notice with facts.
   - Connecticut Attorney General · Connecticut Data Privacy Act · [source](https://portal.ct.gov/ag/press-releases/2025-press-releases/attorney-general-tong-announces-settlement-with-ticketnetwork), read 2026-12-29
@@ -56,6 +62,12 @@ Generated from the data files: do not edit.
   - Do: Before a button that shares data with a third-party app, say plainly what is collected, why and who receives it.
   - Bundesgerichtshof, I ZR 186/17 · GDPR Art. 12-13; UWG · [source](https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2025/2025059.html), read 2026-12-29
   - «ein Verstoß des Betreibers eines sozialen Netzwerks gegen die datenschutzrechtliche Verpflichtung, die Nutzer dieses Netzwerks über Umfang und Zweck der Erhebung und Verwendung ihrer personenbezogenen Daten zu unterrichten»
+- Hangzhou DeepSeek Artificial Intelligence and others (AI chatbot, IT, 2025-01-30) [unknown] `cases/south/42`
+  - What: Immediate definitive limitation on processing data of people in Italy.
+  - Why: The companies said they were not in the Italian market and the GDPR did not apply; the Garante found the processing unlawful (arts 6, 12-14, 27, 31, 32).
+  - Do: Before launching an AI service in the EU, have a notice, legal basis, representative and transfer answers ready.
+  - Garante per la protezione dei dati personali, doc. web 10098477 · GDPR arts 6, 12-14, 27, 31, 32 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10098477), read 2026-12-29
+  - «la misura della limitazione definitiva del trattamento di dati personali di interessati che si trovano nel territorio italiano»
 - Netflix (streaming, NL, 2024-12-18), **EUR 4 750 000** [unknown] `cases/west/31`
   - What: Between 2018 and 2020 the privacy statement and the answers to access requests did not explain clearly enough what was done with customer data.
   - Why: Information must be clear and complete.

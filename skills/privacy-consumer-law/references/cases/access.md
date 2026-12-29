@@ -49,7 +49,7 @@ Generated from the data files: do not edit.
 - unnamed state assemblymember (asked for the opinion) (businesses that profile consumers, US-CA, 2022-03-10) `cases/us/58`
   - Asked: Does the right to know cover internally generated inferences?
   - What: A legislator asked whether the right to know covers what a business infers about a person. The Attorney General said yes.
-  - Why: Inferences are personal information; trade-secret algorithms need not be disclosed, but the results about the person must be.
+  - Why: Inferences are personal information to be disclosed. Trade secrets need not be, but the business must prove the claim; the algorithm itself need not be disclosed.
   - Do: Include scores, segments and predictions about a person in the access export, unless a specific legal exception applies.
   - California Attorney General, Opinion 20-303 · CCPA, Civil Code § 1798.110 · [source](https://oag.ca.gov/system/files/opinions/pdfs/20-303.pdf), read 2026-12-29
   - «a consumer has the right to know internally generated inferences about that consumer, unless a business can demonstrate that a statutory exception to the Act applies»
@@ -71,7 +71,7 @@ Generated from the data files: do not edit.
   - Do: If a download button does not include everything, say so clearly next to it and give a way to obtain the rest.
   - Data Protection Commission, Inquiry into MTCH (Tinder) · GDPR Art. 15 · [source](https://www.dataprotection.ie/en/news-media/latest-news/data-protection-commission-fines-mtch-eu11-million-following-inquiry-tinder-users-personal-data), read 2026-12-29
   - «This decision concerns MTCH’s failure to provide Tinder users with a complete copy of their personal data on request, pursuant to Article 15(3) GDPR.»
-- Techpartner Srl (IT company, IT, 2026-11), **EUR 25 500** [unknown] `cases/south/62`
+- Techpartner Srl (IT company, IT, 2026-10-20), **EUR 25 500** [unknown] `cases/south/62`
   - What: An access request inside a wider work complaint was answered after nine months (EUR 9 500), and leavers’ accounts stayed open (EUR 16 000).
   - Why: Late reply and over-retention.
   - Do: Detect access requests inside other messages and start a one-month clock; close accounts at exit.
@@ -119,7 +119,7 @@ Generated from the data files: do not edit.
   - Do: Build an export for a leaver’s mailbox and files and justify any part you hold back.
   - Garante per la protezione dei dati personali, Newsletter n. 546, doc. web 10233328 · GDPR arts 5, 15 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10239073), read 2026-12-29
   - «Il lavoratore può accedere ai messaggi del proprio account email aziendale e ai documenti presenti nel pc dopo la fine del rapporto di lavoro»
-- Ford Motor Company (car maker, US-CA, 2026-03), **USD 375 703** `cases/us/51`
+- Ford Motor Company (car maker, US-CA, 2026-03-05), **USD 375 703** [settled] `cases/us/51`
   - What: Opt-outs were not processed until the person confirmed an e-mail link.
   - Why: Opting out is not a request that may be verified; an extra step stops people from using the right.
   - Do: Do not put e-mail confirmation in front of an opt-out. Process it on submit.

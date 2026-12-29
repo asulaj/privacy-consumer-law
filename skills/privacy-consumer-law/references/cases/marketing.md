@@ -43,7 +43,7 @@ Generated from the data files: do not edit.
   - Asked: Are texts sent one by one from a peer-to-peer platform covered by the autodialer rules?
   - What: The FCC bureau clarified that a texting platform which needs a person to send each message one by one is not an autodialer.
   - Why: The volume sent does not matter; what matters is whether the equipment can dial without a person acting for each message.
-  - Do: Do not treat a manual-send tool as free of consent duties elsewhere: check the current autodialer definition and state laws before texting.
+  - Do: A tool where a person must dial each message is outside the autodialer rules only; check consent duties under the rest of federal and state law before texting.
   - FCC, DA 20-670 · TCPA (47 U.S.C. § 227) · [source](https://docs.fcc.gov/public/attachments/DA-20-670A1.pdf), read 2026-12-29
   - «if a calling platform is not capable of originating a call or sending a text without a person actively and affirmatively manually dialing each one, that platform is not an autodialer»
 - SoundBite Communications, Inc. (messaging platforms, US, 2012-11-29) `cases/us/87`
@@ -76,7 +76,7 @@ Generated from the data files: do not edit.
   - «v případě vybraných hodnocených kampaních kontrolovaná osoba dodržela všechny podmínky uvedené v § 7 odst. 4»
 - FTC (all businesses, US, 2024) [unknown] `cases/us/89`
   - What: FTC staff show how to keep a star average honest when some reviewers got free products.
-  - Why: Disclosure on single reviews is not enough if the average is inflated by incentives.
+  - Why: Staff say people may be misled by a star average inflated by free-product reviews even if each review discloses it.
   - Do: Flag incentivised reviews and label every summary rating that includes them, or leave them out of the average.
   - FTC staff guidance · FTC Act § 5; 16 CFR Part 255 · [source](https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking), read 2026-12-29
   - «you should disclose next to every overall or other summary rating that it includes reviewers who were given free products»
@@ -89,8 +89,8 @@ Generated from the data files: do not edit.
 
 ## Punished
 
-- Banco Bilbao Italia (bank app, IT, 2026-09-11), **EUR 5 500 000** [unknown] `cases/south/56`
-  - What: In-app promotions kept appearing for 7 months after opt-out because two systems did not sync.
+- Banco Bilbao Vizcaya Argentaria Italia (BBVA) (bank app, IT, 2026-09-11), **EUR 5 500 000** [unknown] `cases/south/56`
+  - What: A customer who had opted out kept receiving in-app promotions for seven months; the bank blamed a technical misalignment between systems.
   - Why: The objection was not honoured.
   - Do: Make opt-out one source of truth read by every channel, and test the sync.
   - Garante per la protezione dei dati personali, Newsletter n. 551, doc. web 10291895 · GDPR arts 5, 7, 21 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10294220), read 2026-12-29
@@ -162,8 +162,8 @@ Generated from the data files: do not edit.
   - ÚOOÚ, UOOU-05287/24 · Act 480/2004, § 7(2) · [source](https://uoou.gov.cz/cinnost/ochrana-osobnich-udaju/ukoncene-kontroly/kontroly-za-rok-2025/kontroly-za-rok-2025/obchodni-spolecnost-uoou-0528724), read 2026-12-29
   - «použila volně přístupné kontakty firem na internetu z jejich webových stránek nebo z různých vyhledávačů»
 - Verkada (security cameras, US, 2024-08), **USD 2 950 000** [settled] `cases/us/34`
-  - What: Sales e-mails had no unsubscribe link or postal address and opt-outs were not honoured; separately, weak security let a hacker see customers' cameras.
-  - Why: CAN-SPAM requires an opt-out that works and a physical address in commercial e-mail.
+  - What: The government alleged sales e-mails had no unsubscribe option or postal address and opt-outs were not honoured; separately, weak security let a hacker see customers' cameras. Verkada settled.
+  - Why: The complaint alleged breaches of CAN-SPAM, which requires a working opt-out and a physical postal address in commercial e-mail.
   - Do: Every commercial e-mail, also B2B prospecting, carries a working unsubscribe and a postal address, and the opt-out is kept in one suppression list.
   - FTC · CAN-SPAM Act; FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2024/08/ftc-takes-action-against-security-camera-firm-verkada-over-charges-it-failed-secure-videos-other), read 2026-12-29
   - «flooding prospective customers with a barrage of commercial emails and failing to include the option to unsubscribe or opt-out»

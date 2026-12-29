@@ -43,7 +43,7 @@ Generated from the data files: do not edit.
   - Conseil d'État, CE 492830 · Art. 5(1)(c), 12, 13 and 32 GDPR · [source](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2025-12-23/492830), read 2026-12-29
   - «la société Amazon France Logistique par la délibération de la formation restreinte de la CNIL du 27 décembre 2023 est ramené à 15 000 000 euros.»
 - MAJOREL SP SOLUTIONS, S.A. (contact centre, ES, 2025-11-19), **EUR 48 000** [settled] `cases/south/29`
-  - What: The employer passed workers’ personal mobile numbers to a client for authentication codes; it paid the reduced amount.
+  - What: The employer passed employee data, personal mobile numbers included, to a client to create accounts with two-factor codes; it acknowledged responsibility and paid the reduced amount.
   - Why: No legal basis: two-factor codes on a personal phone are not needed for the job contract.
   - Do: Give staff a work device or an app option; do not require a personal number for two-factor.
   - AEPD, PS/00456/2025 · GDPR art. 6(1)(b) · [source](https://www.aepd.es/documento/ps-00456-2025.pdf), read 2026-12-29
@@ -52,10 +52,10 @@ Generated from the data files: do not edit.
   - What: The firm could systematically collect and consult staff email and internet data, and reached a former worker’s mailbox.
   - Why: Workplace monitoring without the required safeguards.
   - Do: Do not keep mail and browsing logs for open-ended uses; fix purpose, period and labour agreement first.
-  - Garante per la protezione dei dati personali, doc. web 10185435 · GDPR arts 5, 6, 13, 88 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10185435), read 2026-12-29
+  - Garante per la protezione dei dati personali, doc. web 10185435 · GDPR arts 5, 88; Codice privacy arts 113, 114 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10185435), read 2026-12-29
   - «consistente nella raccolta sistematica delle informazioni e la possibilità di accesso alle stesse da parte della Società»
-- Tractor Supply Company (retail chain, US-CA, 2025-09-30), **USD 1 350 000** `cases/us/53`
-  - What: The privacy policy did not tell consumers their rights, job applicants got no notice, opt-out signals were not honoured and contracts with recipients were missing.
+- Tractor Supply Company (retail chain, US-CA, 2025-09-30), **USD 1 350 000** [settled] `cases/us/53`
+  - What: According to the board's decision, the privacy policy did not tell consumers their rights, job applicants got no notice, opt-out signals were not honoured and contracts with recipients were missing. The company agreed to pay.
   - Why: Applicants and employees have CCPA rights too, and sharing needs a contract with privacy terms.
   - Do: Give job applicants their own privacy notice on the careers form, and sign privacy terms with every recipient.
   - CalPrivacy (California Privacy Protection Agency) · CCPA · [source](https://privacy.ca.gov/2025/09/nations-largest-rural-lifestyle-retailer-to-pay-1-35m-over-ccpa-violations/), read 2026-12-29
@@ -90,9 +90,3 @@ Generated from the data files: do not edit.
   - Do: A time clock in an app should not capture GPS unless you have a separate, documented reason.
   - Úrad na ochranu osobných údajov SR · GDPR Art. 6(1), 12(1), 13(1)(c) · [source](https://dataprotection.gov.sk/files/annual-reports/uoou_sprava-stave-ochrany-osobnych-udajov_2025.pdf), read 2026-12-29
   - «času svojich zamestnancov, nie zaznamenávanie ich polohy»
-- Yakima Valley Memorial Hospital (community hospital, US, 2023), **USD 240 000** [settled] `cases/us/71`
-  - What: Settlement after a breach report about staff looking into medical records (security guards snooping, as HHS titles it).
-  - Why: Policies did not stop staff from reading records they had no job reason to open.
-  - Do: Give staff roles only the records their job needs, log every read of a sensitive record and review the logs.
-  - HHS Office for Civil Rights · 45 CFR 164.316 · [source](https://www.hhs.gov/hipaa/for-professionals/compliance-enforcement/agreements/yakima-ra-cap/index.html), read 2026-12-29
-  - «The requirement to implement reasonable and appropriate policies and procedures to comply with the standards»

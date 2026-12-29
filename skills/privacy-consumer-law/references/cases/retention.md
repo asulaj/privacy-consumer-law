@@ -79,9 +79,9 @@ Generated from the data files: do not edit.
   - Do: Set deletion deadlines in old systems too; fines are measured against group turnover.
   - Vestre Landsret, ILVA case · GDPR Art. 5(1)(e), 83 · [source](https://www.datatilsynet.dk/presse-og-nyheder/nyhedsarkiv/2025/sep/vestre-landsret-har-afsagt-dom-i-straffesagen-mod-ilva-a/s), read 2026-12-29
   - «ILVA A/S blev idømt en bøde på 1,5 mio. kr.»
-- Amazon (voice assistant, US, 2023-05) [settled] `cases/us/22`
-  - What: Children's voice recordings were kept indefinitely and parents' deletion requests did not remove everything.
-  - Why: COPPA does not allow keeping children's data forever, not even to train algorithms, and deletion promises must be true.
+- Amazon (voice assistant, US, 2023-05), **USD 25 000 000** [settled] `cases/us/22`
+  - What: The government alleged children's voice recordings were kept indefinitely and parents' deletion requests did not remove everything, such as transcripts. Amazon settled.
+  - Why: The FTC's position: COPPA does not allow keeping children's data forever, not even to train algorithms, and deletion promises must be true.
   - Do: Give every data type a retention period, make deletion reach copies, transcripts and training sets, and delete inactive child accounts.
   - FTC · COPPA Rule; FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2023/05/ftc-doj-charge-amazon-violating-childrens-privacy-law-keeping-kids-alexa-voice-recordings-forever), read 2026-12-29
   - «Amazon prevented parents from exercising their deletion rights under the COPPA Rule, kept sensitive voice and geolocation data for years»

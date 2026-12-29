@@ -98,21 +98,27 @@ Generated from the data files: do not edit.
 
 ## Punished
 
-- Enel (energy, IT, 2026-03-26), **EUR 563 052** [unknown] `cases/south/48`
+- Enel Energia (energy, IT, 2026-03-26), **EUR 563 052** [unknown] `cases/south/48`
   - What: Sales offers were added to service calls despite refusal, and consents were not checked for identity.
   - Why: Marketing without valid consent along the sales chain.
-  - Do: Verify consent with double opt-in and keep service calls free of upsell for those who refused.
+  - Do: Verify that a marketing consent really comes from the person (double opt-in is one way) and keep service calls free of upsell for those who refused.
   - Garante per la protezione dei dati personali, Newsletter n. 545 · GDPR arts 6, 7, 24 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10233427), read 2026-12-29
   - «oltre alla sanzione di 563.052 euro, il Garante ha ordinato a Enel»
-- PlayOn Sports (school event ticketing, US-CA, 2026-03), **USD 1 100 000** `cases/us/52`
-  - What: Students had to accept ad tracking to show their event tickets, the company pointed to industry opt-out sites instead of offering its own, and ignored opt-out signals.
+- PlayOn Sports (school event ticketing, US-CA, 2026-03-03), **USD 1 100 000** [settled] `cases/us/52`
+  - What: The agency's decision says students allegedly had to accept ad tracking to show their event tickets, were sent to industry opt-out sites instead of a company method, and had their opt-out signals ignored.
   - Why: Using the service cannot require agreeing to advertising tracking; the business must give its own opt-out method.
   - Do: Never gate a ticket, booking or QR code behind «agree to tracking». Offer your own opt-out, not a link to an ad-industry site.
   - CalPrivacy (California Privacy Protection Agency) · CCPA · [source](https://privacy.ca.gov/2026/03/youth-sports-media-company-to-pay-1-1-million-fine-change-practices-over-privacy-violations/), read 2026-12-29
   - «forced Californians to click “agree” to these tracking technologies before they could use their tickets»
-- General Motors (connected vehicles, US, 2026-01) `cases/us/8`
-  - What: GM and OnStar enrolled drivers through a misleading flow and did not clearly say that precise location and driving behaviour were sold, including to consumer reporting agencies.
-  - Why: Collection and sale without clear notice and affirmative consent; the order bans disclosure to consumer reporting agencies for five years and requires consent, access, deletion and an off switch.
+- YOTI LTD (identity and age verification app, ES, 2026-03), **EUR 950 000** [appeal pending] `cases/south/28`
+  - What: Users’ biometric data, children’s included, fed research and development by default, and were kept too long.
+  - Why: A default-on setting is no valid consent for special data.
+  - Do: Keep training or research use of biometrics off until the user turns it on, and verify age.
+  - AEPD, PS/00164/2025 · GDPR arts 9, 7, 5(1)(e) · [source](https://www.aepd.es/documento/ps-00164-2025.pdf), read 2026-12-29
+  - «consienten por defecto a que sus datos biométricos se empleen en tratamientos de ‘investigación y desarrollo’»
+- General Motors (connected vehicles, US, 2026-01) [settled] `cases/us/8`
+  - What: The FTC alleged GM and OnStar enrolled drivers through a misleading flow and did not clearly say that precise location and driving behaviour were collected and sold, including to consumer reporting agencies.
+  - Why: The FTC alleged collection and sale without clear notice and affirmative consent; the order bans disclosure to consumer reporting agencies for five years and requires consent, access, deletion and an off switch.
   - Do: Never fold data sale into an enrolment screen for a feature. Ask separately, in plain words, and let people turn off location and ask for deletion.
   - FTC · FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2026/01/ftc-finalizes-order-settling-allegations-gm-onstar-collected-sold-geolocation-data-without-consumers), read 2026-12-29
   - «GM used a misleading enrollment process to get consumers to sign up for its OnStar connected vehicle service and OnStar Smart Driver feature»
@@ -128,12 +134,6 @@ Generated from the data files: do not edit.
   - Do: Never make sign-up to a loyalty or membership card depend on a marketing tick box.
   - Úrad na ochranu osobných údajov SR · GDPR Art. 4(11), 5(1)(a), 12(1) · [source](https://dataprotection.gov.sk/files/annual-reports/uoou_sprava-stave-ochrany-osobnych-udajov_2025.pdf), read 2026-12-29
   - «podmieňoval poskytnutie vydania vernostnej karty udelením súhlasu s odoberaním noviniek»
-- YOTI LTD (identity and age verification app, ES, 2025), **EUR 950 000** [unknown] `cases/south/28`
-  - What: Users’ biometric data, children’s included, fed research and development by default, and were kept too long.
-  - Why: A default-on setting is no valid consent for special data.
-  - Do: Keep training or research use of biometrics off until the user turns it on, and verify age.
-  - AEPD, PS/00164/2025 · GDPR arts 9, 7, 5(1)(e) · [source](https://www.aepd.es/documento/ps-00164-2025.pdf), read 2026-12-29
-  - «consienten por defecto a que sus datos biométricos se empleen en tratamientos de ‘investigación y desarrollo’»
 - Freedelity (loyalty data company, BE, 2024-11-28) [confirmed on appeal] `cases/west/63`
   - What: It collected consumer identity data from eID cards through partner retailers, shared them between shops, with consent that was not free, specific or informed, and kept too much for too long.
   - Why: Consent failed the GDPR tests; ordered to comply under penalty payments; the Market Court upheld the substance but found the deadline too short, and it was doubled.
@@ -141,8 +141,8 @@ Generated from the data files: do not edit.
   - APD/GBA · Art. 4(11), 7 and 5 GDPR · [source](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2025/12/08/dossier-freedelity-l-apd-donne-plus-de-temps-a-freedelity-et-ses-enseignes-clientes), read 2026-12-29
   - «si la Cour suit le raisonnement de l’APD sur le fond du dossier, elle estime que le délai de 4 mois accordé à Freedelity pour se mettre en conformité est trop court»
 - Monument (alcohol addiction telehealth, US, 2024-04) [settled] `cases/us/29`
-  - What: An addiction service promised data was «100% confidential» and HIPAA compliant while sharing it with Meta and Google ad systems.
-  - Why: Disclosure without affirmative consent and false confidentiality and HIPAA claims.
+  - What: The FTC alleged an addiction service promised data was «100% confidential» and HIPAA compliant while sharing it with Meta and Google ad systems.
+  - Why: The FTC alleged disclosure without consent and false confidentiality and HIPAA claims. The proposed order has a 2.5 million dollar penalty, suspended for inability to pay.
   - Do: Do not claim HIPAA compliance or confidentiality unless the trackers on your pages and apps make it true.
   - FTC · FTC Act §5; Opioid Addiction Recovery Fraud Prevention Act · [source](https://www.ftc.gov/news-events/news/press-releases/2024/04/alcohol-addiction-treatment-firm-will-be-banned-disclosing-health-data-advertising-settle-ftc), read 2026-12-29
   - «disclosed users’ health information to third-party advertising platforms, including highly sensitive data that revealed that its customers were receiving help»

@@ -37,18 +37,18 @@ Generated from the data files: do not edit.
   - «Es verstößt gegen die verbraucherschützenden Vorgaben des § 312k BGB, wenn diese Bestätigungsseite nicht nur ein Formular»
 - Shutterstock (stock media subscriptions, US, 2026-05), **USD 35 000 000** [settled] `cases/us/4`
   - What: The FTC alleged that packs sold as «no commitment» renewed automatically, that annual plans paid monthly hid the cancellation fee, and that cancelling was hard.
-  - Why: Renewal terms and early-cancellation fees are material terms: they must be disclosed before the charge, with express consent, and cancelling must be simple.
+  - Why: The FTC alleged that renewal terms and cancellation fees were not clearly disclosed before billing, consent was missing and cancelling was not simple.
   - Do: Do not label anything «one-time» or «no commitment» if it renews. Show renewal date, price and cancellation fee on the plan selection screen.
   - FTC · FTC Act §5; ROSCA · [source](https://www.ftc.gov/news-events/news/press-releases/2026/05/shutterstock-pay-35-million-settle-ftc-allegations-over-illegal-subscription-cancellation-practices), read 2026-12-29
   - «failed to adequately disclose that these packs automatically renewed when the last download in the pack was used»
 - Chegg (online study help subscriptions, US, 2025-09), **USD 7 500 000** [settled] `cases/us/11`
-  - What: Cancellation links were buried and confusing, and people kept being charged after asking to cancel.
-  - Why: ROSCA requires a simple way to stop recurring charges; the company knew of the difficulty and did not make the link visible. The 2024 FTC click-to-cancel rule was vacated in 2025; ROSCA still applies.
+  - What: The FTC alleged cancellation links were buried and confusing, and that nearly 200,000 people were charged after asking to cancel.
+  - Why: The FTC alleged no simple way to stop recurring charges, which ROSCA requires, and that the company did not make the link visible although it knew of the difficulty.
   - Do: Put «Cancel» in account settings, make the request stop billing at once, and test that a cancelled account is never charged again.
   - FTC · FTC Act §5; ROSCA · [source](https://www.ftc.gov/news-events/news/press-releases/2025/09/ed-tech-provider-chegg-pay-75-million-settle-ftc-allegations-concerning-unlawful-cancellation), read 2026-12-29
   - «Chegg has charged nearly 200,000 consumers after they had requested cancellation.»
 - Equinox Group (gym chain (Equinox, SoulCycle), US-NY, 2025-05-30), **USD 600 000** [settled] `cases/us/74`
-  - What: Gym terms were in fine print, no clear consent or acknowledgement after purchase, and cancelling was slow and complex.
+  - What: The Attorney General found gym subscription terms were in fine print, there was no informed consent or acknowledgement after purchase, and cancelling was slow and complex. Equinox settled.
   - Why: New York requires clear renewal terms, affirmative consent, a post-purchase acknowledgement and an easy, cost-effective online cancellation.
   - Do: For memberships: show term, renewal and cancellation above the pay button, send an acknowledgement with them, and offer online cancellation.
   - New York Attorney General · New York automatic renewal law · [source](https://ag.ny.gov/press-release/2025/attorney-general-james-secures-600000-fitness-company-equinox-its-hard-cancel), read 2026-12-29
@@ -60,8 +60,8 @@ Generated from the data files: do not edit.
   - Bundesgerichtshof, I ZR 161/24 · § 312k BGB · [source](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2024/I_ZR_161-24.pdf?__blob=publicationFile&v=1), read 2026-12-29
   - «so muss er auf der Internetseite eine Kündigungsschaltfläche auch dann bereitstellen, wenn der Verbraucher für die vertraglichen Leistungen des Unternehmers ein einmaliges Entgelt zu entrichten hat»
 - Vonage (internet telephone service, US, 2022-11), **USD 100 000 000** [settled] `cases/us/25`
-  - What: Customers could sign up online but could cancel only by phone with a retention agent, and were charged afterwards.
-  - Why: Making cancellation far harder than sign-up is a dark pattern and continued charging is without consent.
+  - What: The FTC alleged customers could sign up in several ways, also online, but could cancel only by phone with a retention agent, and were often charged afterwards. Vonage settled.
+  - Why: The FTC alleged dark patterns made cancelling far harder than signing up and that charges continued without consent.
   - Do: Let people cancel in the same channel they signed up in, without a mandatory conversation, and stop billing immediately.
   - FTC · FTC Act §5; ROSCA · [source](https://www.ftc.gov/news-events/news/press-releases/2022/11/ftc-action-against-vonage-results-100-million-customers-trapped-illegal-dark-patterns-junk-fees-when-trying-cancel-service), read 2026-12-29
   - «force customers to cancel only by speaking to a live “retention agent” on the phone»

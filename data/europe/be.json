@@ -2838,6 +2838,18 @@
    "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
    "quote": "peuvent proposer une somme, dont le paiement volontaire par l'auteur de l'infraction éteint l'action publique",
    "read": "2026-12-29"
+  },
+  {
+   "topic": "authorities",
+   "rule": "The Data Protection Authority (APD/GBA) supervises GDPR and data-protection laws across Belgium.",
+   "applies_to": "All controllers and processors",
+   "law": "Loi du 3 décembre 2017 portant création de l'Autorité de protection des données",
+   "article": "4 § 1",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2017/12/03/2017031916/justel",
+   "quote": "L'Autorité de protection des données est responsable du contrôle de l'application du Règlement 2016/679",
+   "read": "2026-12-29"
   }
  ],
  "opinions": [
@@ -2865,15 +2877,6 @@
   }
  ],
  "none_found": [
-  {
-   "topic": "authorities",
-   "looked_in": [
-    "https://www.autoriteprotectiondonnees.be",
-    "https://economie.fgov.be",
-    "https://mediationconsommateur.be"
-   ],
-   "note": "Not a rule of conduct: the authorities, what each one is in charge of and their sites are in this file's `authorities` list."
-  },
   {
    "topic": "deceased",
    "looked_in": [

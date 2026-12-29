@@ -97,7 +97,7 @@ Generated from the data files: do not edit.
   - «Elisa must comply with the prohibitions under the threat of a 50 000 € fine.»
 - Instacart (grocery delivery, US, 2025-12), **USD 60 000 000** [settled] `cases/us/93`
   - What: The FTC alleged false free-delivery and satisfaction-guarantee claims and subscription enrolment after a free trial without informed consent. Instacart settled under a proposed order.
-  - Why: A mandatory fee makes the delivery not free, and trial terms must be disclosed.
+  - Why: The FTC alleged a mandatory service fee made «free delivery» false, and that the charge after the free trial was not adequately disclosed.
   - Do: Show the full mandatory price wherever you say free, and get express consent to the paid plan before a trial starts.
   - FTC · FTC Act § 5; ROSCA · [source](https://www.ftc.gov/news-events/news/press-releases/2025/12/instacart-pay-60-million-consumer-refunds-settle-ftc-lawsuit-over-allegations-it-engaged-deceptive), read 2026-12-29
   - «Instacart’s claims of “free delivery” are false because consumers still must pay a mandatory “service fee” to get their groceries delivered.»
@@ -125,15 +125,15 @@ Generated from the data files: do not edit.
   - Do: Show the 30-day lowest price next to the discount, clearly and in a readable size, not in a small footnote.
   - Bundesgerichtshof, I ZR 183/24 · § 11 PAngV · [source](https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2025/2025184.html), read 2026-12-29
   - «die Werbung mit einer Preisermäßigung unzulässig ist, wenn der niedrigste Gesamtpreis der letzten 30 Tage vor der Preisermäßigung nicht in einer für den Verbraucher unmissverständlichen, klar erkennbaren und gut lesbaren Weise angegeben wird»
-- Marion (mattress TV sales and home visits, IT, 2025-07-23), **EUR 3 000 000** [unknown] `cases/south/38`
+- Emme Group S.p.A. (Materassi Marion) (mattress TV sales and home visits, IT, 2025-07-23), **EUR 3 000 000** [unknown] `cases/south/38`
   - What: A discount against a price never applied, no lowest price of the last 30 days, then pressure at home to buy more.
   - Why: Misleading price reductions and aggressive selling.
   - Do: Compute a strike-through price from the lowest price of the last 30 days, and do not upsell by pressure.
   - AGCM, PS12706 · Codice del consumo (unfair commercial practices) · [source](https://www.agcm.it/media/comunicati-stampa/2025/7/PS12706-), read 2026-12-29
   - «un elevato sconto rispetto a un prezzo pieno (o valore di mercato) barrato che non risulta mai applicato»
-- NextMed (telehealth weight-loss membership, US, 2025-07) [settled] `cases/us/17`
-  - What: A monthly price was advertised without saying that the drug, the lab work and the consultation cost extra, with a hidden one-year commitment and early termination fee.
-  - Why: The advertised price and terms misled people about total cost and lock-in.
+- NextMed (telehealth weight-loss membership, US, 2025-07), **USD 150 000** [settled] `cases/us/17`
+  - What: The FTC alleged a monthly price was advertised without saying that the drug, the lab work and the consultation cost extra, and without adequately disclosing a one-year commitment and early termination fee.
+  - Why: The FTC alleged the price and terms misled people about total cost and lock-in.
   - Do: Show next to the price what it does not include, the minimum term and the exit fee.
   - FTC · FTC Act §5; ROSCA · [source](https://www.ftc.gov/news-events/news/press-releases/2025/07/ftc-takes-action-against-telemedicine-firm-nextmed-over-charges-it-used-misleading-prices-fake), read 2026-12-29
   - «without adequately disclosing that the price did not include the cost of the actual GLP-1 drug, the cost of the lab work»
@@ -157,7 +157,7 @@ Generated from the data files: do not edit.
   - «sanciones por prácticas abusivas contra cinco aerolíneas lowcost por un importe total cercano a los 179 millones de euros»
 - Invitation Homes (residential rentals, US, 2024-09), **USD 48 000 000** [settled] `cases/us/96`
   - What: Proposed settlement over advertised rents that left out mandatory fees and over withheld security deposits.
-  - Why: The advertised price did not include charges every tenant had to pay.
+  - Why: The FTC alleged the advertised rent left out mandatory fees every tenant had to pay.
   - Do: Put every mandatory fee in the first price shown.
   - FTC · FTC Act § 5 · [source](https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-takes-action-against-invitation-homes-deceiving-renters-charging-junk-fees-withholding-security), read 2026-12-29
   - «The complaint alleges that Invitation Homes advertised monthly rental rates that failed to include mandatory junk fee»

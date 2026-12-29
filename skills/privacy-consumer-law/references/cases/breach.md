@@ -5,9 +5,9 @@ Generated from the data files: do not edit.
 ## Done right
 
 - FTC (health and fitness apps, US, 2024) [unknown] `cases/us/91`
-  - What: FTC guidance explains that for health apps not covered by HIPAA an unauthorised share is a breach, not only a hack.
+  - What: FTC guidance explains that for health apps that keep personal health records and are not covered by HIPAA, an unauthorised share is a breach, not only a hack.
   - Why: Sharing without authorisation is unauthorised access under the Rule.
-  - Do: Treat an SDK or pixel that sends health data without authorisation as a notifiable breach and inventory every outbound flow.
+  - Do: If your app is covered by the Rule, treat an SDK or pixel that sends health data without the person's authorisation as a notifiable breach, and inventory every outbound flow.
   - FTC staff guidance · Health Breach Notification Rule, 16 CFR Part 318 · [source](https://www.ftc.gov/business-guidance/resources/complying-ftcs-health-breach-notification-rule-0), read 2026-12-29
   - «Incidents of unauthorized access, including a company’s disclosure of covered information without a person’s authorization, triggers notification obligations under the Rule.»
 
@@ -27,9 +27,9 @@ Generated from the data files: do not edit.
   - «ha inflitto una sanzione di 1.715.600 euro a Wind Tre Spa»
 - 23andMe (genetic testing, US-NY, 2026-07-14), **USD 18 000 000** [settled] `cases/us/79`
   - What: Credential-stuffing exposed data of 6.9 million customers; the company noticed months after data was public, denied it and blamed users. 43 attorneys general.
-  - Why: Missing MFA or password blocklists, rate limiting, monitoring and vulnerability fixes.
+  - Why: The states found no password blocklist or required MFA, too little rate limiting and monitoring, and known vulnerabilities left unfixed.
   - Do: Treat reused passwords as your problem: blocklist and MFA, alerts on login spikes, and an incident plan that does not start with denial.
-  - New York Attorney General · State consumer protection and data security laws · [source](https://ag.ny.gov/press-release/2026/attorney-general-james-secures-18-million-23andme-failing-protect-customers), read 2026-12-29
+  - New York Attorney General · not named in the announcement · [source](https://ag.ny.gov/press-release/2026/attorney-general-james-secures-18-million-23andme-failing-protect-customers), read 2026-12-29
   - «The company first denied a breach and then, once it confirmed the breach, blamed costumers for how their accounts were set up»
 - not named by the authority (housing community, PL, 2026-04-20), **PLN 5000** [unknown] `cases/east/17`
   - What: A property manager gave a resident's fee statement, with bank account and meter data, to a neighbour; the community did not report it because it was one person and 'ordinary' data.

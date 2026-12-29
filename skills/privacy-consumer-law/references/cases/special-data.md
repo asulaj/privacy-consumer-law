@@ -91,20 +91,20 @@ Generated from the data files: do not edit.
   - Do: Restrict free-text notes in CRM screens, warn staff not to record health facts, and review stored records.
   - AZOP · Art. 6, 9, 12, 13 and 32 GDPR · [source](https://azop.hr/debt-collection-agency-eos-matrix-d-o-o-imposed-with-administrative-fine-in-the-amount-of-5-47-million-euros/), read 2026-12-29
   - «The controller processed personal data of a special category (health data) of the data subject in its database»
-- BetterHelp (online therapy, US, 2023-07), **USD 7 800 000** `cases/us/28`
-  - What: A therapy service gave email addresses, IP addresses and intake questionnaire answers to ad platforms after promising privacy.
-  - Why: Health data was used for advertising against the promise; the order bans it and requires express consent for other disclosures and a retention schedule.
+- BetterHelp (online therapy, US, 2023-07), **USD 7 800 000** [settled] `cases/us/28`
+  - What: The FTC charged that a therapy service gave email addresses, IP addresses and health questionnaire information to ad platforms after promising privacy.
+  - Why: The FTC alleged health data was used for advertising against the promise; the order bans it and requires express consent for some other disclosures and a retention schedule.
   - Do: Never upload e-mails or questionnaire answers of a health service to ad platforms for targeting or retargeting.
   - FTC · FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2023/07/ftc-gives-final-approval-order-banning-betterhelp-sharing-sensitive-health-data-advertising), read 2026-12-29
   - «used and disclosed consumers’ email addresses, IP addresses, and health questionnaire information to Facebook, Snapchat, Criteo, and Pinterest for advertising purposes»
 - GoodRx (health app and prescription discounts, US, 2023-02), **USD 1 500 000** [settled] `cases/us/26`
-  - What: A health app promised never to share health data with advertisers, then sent medications and conditions to advertising platforms, and did not notify anyone.
-  - Why: The sharing broke its promise, and an unauthorised disclosure of health app data is a breach that the Health Breach Notification Rule requires to be notified.
+  - What: The FTC alleged a health platform promised never to share health data with advertisers, then sent medications and conditions to advertising platforms, and did not notify anyone. GoodRx agreed to a proposed order.
+  - Why: The FTC alleged the sharing broke its promise, and that an unauthorised disclosure by a personal health record app had to be notified under the Health Breach Notification Rule.
   - Do: Keep health data out of advertising SDKs and pixels. If it has been sent without authorisation, treat it as a breach and notify.
   - FTC · FTC Health Breach Notification Rule; FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2023/02/ftc-enforcement-action-bar-goodrx-sharing-consumers-sensitive-health-info-advertising), read 2026-12-29
   - «GoodRx repeatedly violated this promise by sharing sensitive personal health information—including its users’ prescription medications and personal health conditions»
 - New Vision Dental (dental practice, US, 2022), **USD 23 000** [settled] `cases/us/70`
-  - What: A small dental practice answered Yelp reviews with patients' names, visit details and insurance.
+  - What: A complaint said a small dental practice answered Yelp reviews with full names, visit details and insurance; HHS said its review confirmed disclosures. The practice settled without admitting liability.
   - Why: Disclosure without permission, also when the patient wrote first.
   - Do: Review replies must be generic and move the conversation to a private channel.
   - HHS Office for Civil Rights · HIPAA Privacy Rule · [source](https://www.hhs.gov/hipaa/for-professionals/compliance-enforcement/agreements/new-vision-ra-cap/index.html), read 2026-12-29

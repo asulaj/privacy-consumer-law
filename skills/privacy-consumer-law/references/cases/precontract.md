@@ -33,13 +33,13 @@ Generated from the data files: do not edit.
   - «Marketing: il Garante sanziona Altroconsumo Edizioni per 280mila euro»
 - Hopper (travel booking app, US, 2026-07), **USD 35 000 000** [settled] `cases/us/3`
   - What: The FTC alleged the app added a pre-selected tip and support fee below the fold, so the total shown next to the pay button was not what people paid.
-  - Why: Charging pre-selected extras that people did not see is charging without express informed consent; the company's own tests showed most would have declined them.
+  - Why: The FTC alleged charges without express informed consent, and that the company's own tests showed most people would have declined the fees if they were visible and not pre-selected.
   - Do: Never pre-select paid extras. The total next to the pay control must include every charge, visible without scrolling.
-  - FTC · FTC Act §5 (and related consumer protection statutes named in the complaint) · [source](https://www.ftc.gov/news-events/news/press-releases/2026/07/travel-app-hopper-pay-35-million-settle-ftc-allegations-it-charged-fees-without-consent-deceived), read 2026-12-29
+  - FTC · FTC Act §5; Rule on Unfair or Deceptive Fees (short-term lodging since 12 May 2025) · [source](https://www.ftc.gov/news-events/news/press-releases/2026/07/travel-app-hopper-pay-35-million-settle-ftc-allegations-it-charged-fees-without-consent-deceived), read 2026-12-29
   - «These “optional” fees were pre-selected and hidden on an app screen that only appeared if the consumer scrolled down.»
 - Xponential Fitness (fitness studio franchisor, US, 2026-03), **USD 17 000 000** [settled] `cases/us/7`
   - What: The FTC alleged the franchisor of fitness studio brands misstated how long openings took and left out required information about executives and closed studios.
-  - Why: The Franchise Rule requires true pre-sale disclosure so that buyers can judge cost and risk; studios typically took more than a year to open.
+  - Why: The Franchise Rule requires complete and timely pre-sale disclosure; the FTC alleged studios typically took more than a year to open, not six months.
   - Do: If you sell a franchise or a business licence with your software, state only timelines and results your own records show, and publish the required disclosures.
   - FTC · FTC Franchise Rule; FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2026/03/ftc-secures-settlement-against-xponential-fitness-franchise-rule-violations), read 2026-12-29
   - «Xponential falsely claimed that franchisees typically get their franchise studios up and running, with buildout complete, within six months»

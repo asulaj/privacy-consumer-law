@@ -21,7 +21,7 @@ Generated from the data files: do not edit.
 - not named by the authority (telecom and finance deliveries, ES, 2023) [unknown] `cases/south/11`
   - Asked: May delivery firms capture the image of the recipient’s ID document?
   - What: Asked about couriers capturing images of ID documents on delivery and onboarding, the Gabinete recalled EDPB guidance on copies of identity documents for verification.
-  - Why: Copying an ID is a security risk and is inadequate unless strictly necessary and allowed by law.
+  - Why: Taking a copy of the ID is in principle excessive and cannot be done by default; it depends on the legal basis, such as a statute requiring it, and on the risk.
   - Do: Check identity by looking or matching a few fields; store a copy of an ID only where a law needs it, with strong protection.
   - AEPD, Informe 0048/2023 · GDPR arts 5(1)(c), 12(2), 32 · [source](https://www.aepd.es/documento/2023-0048.pdf), read 2026-12-29
   - «crea un riesgo para la seguridad de los datos personales y puede dar lugar a un tratamiento no autorizado o ilícito, por lo que debe considerarse inadecuada»
@@ -69,7 +69,7 @@ Generated from the data files: do not edit.
   - «spracúvanie rodného čísla je zákonné podľa čl. 6 ods. 1 písm. c) Nariadenia»
 - not named by the authority (businesses answering requests, US-CA, 2024) [unknown] `cases/us/56`
   - What: Enforcement advisory with worked scenarios on how much a business may ask for when a consumer makes a privacy request.
-  - Why: Asking for more than the purpose needs is itself a breach of data minimisation, also in request forms. The advisory is not binding law.
+  - Why: The Enforcement Division says data minimisation applies to every purpose, including handling privacy requests. The advisory is not binding law.
   - Do: Match the request to data you already hold; do not demand an ID document for an opt-out.
   - CalPrivacy Enforcement Division, Enforcement Advisory 2024-01 · CCPA; 11 CCR § 7002(d); Enforcement Advisory 2024-01 · [source](https://cppa.ca.gov/pdf/enfadvisory202401.pdf), read 2026-12-29
   - «Data minimization principles apply to the processing of consumers’ CCPA requests.»
@@ -95,7 +95,7 @@ Generated from the data files: do not edit.
   - Garante per la protezione dei dati personali, provv. 619 · GDPR arts 5(1)(a), 5(1)(c), 5(1)(e) · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10294220), read 2026-12-29
   - «una sanzione di 8mila euro nei confronti dell’Azienda Speciale per la Gestione degli Impianti Sportivi del Comune di Trento (ASIS)»
 - General Motors (connected vehicles, US-CA, 2026-05), **USD 12 750 000** [settled] `cases/us/64`
-  - What: Driving and location data was sold to data brokers without drivers' knowledge, despite statements that it would not be.
+  - What: The Attorney General alleged driving and location data was sold to two data brokers without drivers' knowledge, despite statements that it would not be. GM settled, subject to court approval.
   - Why: Data may not be kept and reused for another purpose; this settlement is the first to stress data minimisation.
   - Do: Tie each dataset to one stated purpose and block any new use or sale until notice and consent are redone.
   - California Attorney General · CCPA; Unfair Competition Law · [source](https://oag.ca.gov/news/press-releases/when-it-comes-data-privacy-consumers-must-be-driver%E2%80%99s-seat-attorney-general), read 2026-12-29
@@ -125,8 +125,8 @@ Generated from the data files: do not edit.
   - ÚOOÚ, UOOU-01487/22 · Art. 5(1)(c) GDPR · [source](https://uoou.gov.cz/cinnost/ochrana-osobnich-udaju/ukoncene-kontroly/kontroly-za-rok-2025/kontrolni-cinnost-v-oblasti-ochrany-osobnich-udaju-2025/realitni-maklerka-uoou-0148722), read 2026-12-29
   - «Kontrolou bylo zjištěno porušení zásady minimalizace podle čl. 5 odst. 1 písm. c) GDPR.»
 - Blackbaud (software provider to nonprofits, US, 2024-02) [settled] `cases/us/33`
-  - What: A software vendor kept old data, including former customers', used weak passwords, did not segment its network and did not notice a three-month intrusion.
-  - Why: Keeping data that is not needed made the breach worse; the order requires deletion and a retention schedule.
+  - What: The FTC alleged a software vendor kept old data, including former customers', allowed weak passwords, did not segment its network and did not notice an intrusion for three months.
+  - Why: The FTC alleged that data was kept far longer than needed, among other security failures; the proposed order requires deletion and a retention schedule.
   - Do: When a customer leaves, delete their data on a set date; encrypt, separate tenants and require MFA.
   - FTC · FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2024/02/ftc-order-will-require-blackbaud-delete-unnecessary-data-boost-safeguards-settle-charges-its-lax), read 2026-12-29
   - «Blackbaud held onto data far longer than was necessary for the purpose for which it was maintained, including information belonging to former customers»

@@ -21,9 +21,9 @@ Generated from the data files: do not edit.
 
 ## Punished
 
-- FÚTBOL CLUB BARCELONA (sports club member app, ES, 2025), **EUR 500 000** [unknown] `cases/south/27`
+- FÚTBOL CLUB BARCELONA (sports club member app, ES, 2026-03-04), **EUR 500 000** [unknown] `cases/south/27`
   - What: The club updated its member register with face and optional voice recognition in its app and web, without an impact assessment; the art. 9 charge was dropped.
-  - Why: Its own risk reports said no DPIA was needed, but scale, new technology, automated decisions and minors pointed to high risk.
+  - Why: Its own risk reports said no DPIA was needed, but scale, new technology, automated decisions and minors pointed to high risk. Press reported that the club would challenge the fine; outcome not known.
   - Do: Do a DPIA before biometric or large-scale sign-up flows, even with an alternative and consent.
   - AEPD, PS/00450/2024 · GDPR art. 35 · [source](https://www.aepd.es/documento/ps-00450-2024.pdf), read 2026-12-29
   - «IMPONER a FÚTBOL CLUB BARCELONA, con NIF G08266298, por una infracción del artículo 35 del RGPD»

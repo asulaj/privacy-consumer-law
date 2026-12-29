@@ -50,12 +50,6 @@ Generated from the data files: do not edit.
   - Do: Map where every backend and support vendor stores data and do not ship data to a country without a valid safeguard.
   - AP · GDPR chapter V · [source](https://www.autoriteitpersoonsgegevens.nl/documenten/besluit-boete-yango), read 2026-12-29
   - «De Autoriteit Persoonsgegevens (AP) heeft MLU B.V. een boete van 100 miljoen euro opgelegd, voor het doorgeven van persoonsgegevens naar Rusland.»
-- OkCupid and Match Group Americas (dating app, US, 2026-03) [settled] `cases/us/6`
-  - What: The FTC alleged the app gave a company its founders had invested in millions of user photos and location data, against what the privacy policy said.
-  - Why: The recipient was not a service provider or partner named in the policy, users were not told and had no opt-out.
-  - Do: Share user data only with the kinds of recipients your privacy notice names, under a written contract that limits use. A founder's side investment is a third party.
-  - FTC · FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2026/03/ftc-takes-action-against-match-okcupid-deceiving-users-sharing-personal-data-third-party), read 2026-12-29
-  - «OkCupid provided the third party with access to nearly three million OkCupid user photos as well as location and other information without placing any formal or contractual restrictions»
 - not named by the authority (telecom operator, HR, 2025-11-14), **EUR 4 500 000** [unknown] `cases/east/50`
   - What: It sent data outside the EU without a valid transfer tool or telling people, copied staff ID cards and criminal record certificates without a ground, and did not check its processor first.
   - Why: Transfers need a valid instrument and transparency, and a processor must be checked before use.
@@ -68,21 +62,15 @@ Generated from the data files: do not edit.
   - Do: Map every country your staff or vendors access data from, assess it before access starts and name it in the notice.
   - Data Protection Commission, Inquiry into TikTok transfers · GDPR Art. 46(1), 13(1)(f) · [source](https://www.dataprotection.ie/en/news-media/latest-news/irish-data-protection-commission-fines-tiktok-eu530-million-and-orders-corrective-measures-following), read 2026-12-29
   - «finds that TikTok infringed the GDPR regarding its transfers of EEA User Data to China»
-- Hangzhou DeepSeek Artificial Intelligence and others (AI chatbot, IT, 2025-01-30) [unknown] `cases/south/42`
-  - What: Immediate definitive limitation on processing data of people in Italy.
-  - Why: The answers on legal basis, notice and storage were judged inadequate.
-  - Do: Before launching an AI service in the EU, have a notice, legal basis, representative and transfer answers ready.
-  - Garante per la protezione dei dati personali, doc. web 10098477 · GDPR arts 6, 12-14, 27, 31, 32 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10098477), read 2026-12-29
-  - «la misura della limitazione definitiva del trattamento di dati personali di interessati che si trovano nel territorio italiano»
 - Meta Ireland (social network, IE, 2023-05-12), **EUR 1 200 000 000** [appeal pending] `cases/eu/40`
   - What: Meta transferred Facebook users' data from the EU to the United States.
   - Why: The Irish authority imposed the fine following the EDPB's binding decision on these transfers.
   - Do: Map where personal data goes, use a valid transfer tool with real supplementary protection, and be able to switch a region off.
   - Data Protection Commission (Ireland), after EDPB binding decision 1/2023, Binding decision 1/2023 · GDPR Art. 46 and 65 · [source](https://www.edpb.europa.eu/system/files/documents/2024-04/edpb_ar_2023_executive_summary_en.pdf), read 2026-12-29
   - «€1.2 billion fine to Meta Ireland Limited issued by the Irish DPA following the EDPB's Binding Decision 1/2023»
-- Instituto Nacional de Estatística (national statistics census, PT, 2022-12-12), **EUR 4 300 000** [unknown] `cases/south/68`
+- Instituto Nacional de Estatística (national statistics census, PT, 2022-12-12), **EUR 4 300 000** [appeal pending] `cases/south/68`
   - What: Health and religion data processed unlawfully, optional questions not shown as optional, poor processor choice, US transfers and no DPIA.
-  - Why: Five GDPR infringements in an online census run over a US provider.
+  - Why: Five GDPR infringements in an online census run over a US provider. INE appealed in January 2023; no ruling found.
   - Do: Label optional sensitive questions, check where your CDN processes data and do a DPIA before mass collection.
   - CNPD, Deliberação/2022/1072 · GDPR arts 9, 13, 28, 35, 44 · [source](https://www.cnpd.pt/comunicacao-publica/noticias/cnpd-sanciona-ine-por-cinco-contraordenacoes/), read 2026-12-29
   - «tendo aplicado em cúmulo jurídico uma coima única no valor de 4,3 milhões de euros»

@@ -14,18 +14,18 @@ Generated from the data files: do not edit.
 
 ## Punished
 
-- CC Filson (outdoor clothing retail, US-CA, 2026-11), **USD 217 987** `cases/us/49`
-  - What: For systemic failures the board ordered a retailer to stop all device-based sales and shares to ad tech until it certifies compliance.
-  - Why: A regulator can switch off your advertising data flows, not only fine you; the fine was lowered for limited ability to pay.
-  - Do: Be able to turn off every ad-tech data flow with one configuration change, and keep proof that opt-outs work.
-  - CalPrivacy (California Privacy Protection Agency) · CCPA · [source](https://privacy.ca.gov/2026/11/vehicle-rental-services-company-hertz-to-pay-1-55-million-ccpa-fine-adjust-privacy-practices/), read 2026-12-29
-  - «stop all device-based sales and shares of Californians’ personal information to advertising technology companies within 30 days»
-- Polaris Industries (powersports vehicles, US-CA, 2026-11), **USD 910 986** `cases/us/50`
-  - What: Opt-out signals were not honoured, data went on being shared after people opted out, and opting out required verification. A joint case with Minnesota.
+- Polaris Industries (powersports vehicles, US-CA, 2026-11-19), **USD 910 986** [settled] `cases/us/50`
+  - What: The agency alleged opt-out signals were not honoured, data went on being sold and shared after people opted out, and opting out required verification. A joint investigation with Minnesota.
   - Why: An opt-out needs no identity check; sharing after it piles up violations.
   - Do: Apply an opt-out at once without asking to verify identity, and scan regularly that nothing is still sent.
   - CalPrivacy (California Privacy Protection Agency) · CCPA; Minnesota Consumer Data Privacy Act (separate settlement) · [source](https://privacy.ca.gov/2026/11/calprivacy-and-minnesota-attorney-general-collaborate-on-privacy-enforcement-against-powersports-leader-polaris/), read 2026-12-29
   - «by engaging in multiple prohibited sales and shares after consumer opt outs, and by requiring verification of opt-out requests»
+- CC Filson (outdoor clothing retail, US-CA, 2026-11-17), **USD 217 987** `cases/us/49`
+  - What: For what the agency calls systemic failures (the announcement does not list them), the board ordered a retailer to stop all device-based sales and shares to ad tech until it certifies compliance.
+  - Why: A regulator can switch off your advertising data flows, not only fine you; the fine was lowered for limited ability to pay.
+  - Do: Be able to turn off every ad-tech data flow with one configuration change, and keep proof that opt-outs work.
+  - CalPrivacy (California Privacy Protection Agency) · CCPA · [source](https://privacy.ca.gov/2026/11/vehicle-rental-services-company-hertz-to-pay-1-55-million-ccpa-fine-adjust-privacy-practices/), read 2026-12-29
+  - «stop all device-based sales and shares of Californians’ personal information to advertising technology companies within 30 days»
 - Xandr (online advertising, NO, 2026-10-12), **NOK 92 000 000** `cases/north/9`
   - What: The advertising intermediary relayed data of Grindr users in Norway, including data revealing sexual orientation, to potentially thousands of companies in real-time bidding, without a legal basis. It did not appeal.
   - Why: It could not rely on assuming that the app had collected consent: each company must itself be able to show its processing is lawful.
@@ -34,12 +34,12 @@ Generated from the data files: do not edit.
   - «Update 3rd November 2026 Xandr has not appealed and the decision is final.»
 - Kochava (data broker, US, 2026-05) [settled] `cases/us/5`
   - What: The FTC sued over the sale of precise location data from hundreds of millions of phones that could show visits to health facilities and places of worship.
-  - Why: People did not know their location was being sold and could not avoid the harm; the order bans selling sensitive location data without affirmative express consent.
+  - Why: The FTC alleged people did not know or consent and could not avoid the harm; the proposed order bans selling sensitive location data without affirmative express consent.
   - Do: Do not sell or pass on precise location. If a partner gets location, require proof of consent upstream, a list of sensitive places to drop, and a deletion schedule.
   - FTC, D. Idaho, FTC v. Kochava · FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-ban-kochava-subsidiary-selling-sensitive-location-data-settle-charges-they-sold-location-data), read 2026-12-29
   - «collection, use and disclosure of precise location data invaded consumers’ privacy by revealing their movements, including visits to sensitive locations»
 - Disney (streaming services, US-CA, 2026-02-11), **USD 2 750 000** [settled] `cases/us/62`
-  - What: An opt-out covered only one service and one device, so sharing continued elsewhere even for signed-in customers.
+  - What: The Attorney General alleged opt-outs often covered only one service or device, so sharing continued elsewhere even for signed-in customers. Disney settled.
   - Why: The opt-out right applies wherever and however the business sells data.
   - Do: Store the opt-out on the account and apply it across every device, app and ad partner.
   - California Attorney General · CCPA · [source](https://oag.ca.gov/news/press-releases/california-wont-let-it-go-attorney-general-bonta-announces-275-million), read 2026-12-29
@@ -74,15 +74,15 @@ Generated from the data files: do not edit.
   - Do: Do not buy lists without consent proof you can show for each person; the buyer is liable too.
   - Garante per la protezione dei dati personali, Newsletter n. 535 · GDPR arts 6, 14; Codice art. 130 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10135126), read 2026-12-29
   - «sanzionare prima la società fornitrice dei dati per 100mila euro e successivamente le prime nove agenzie coinvolte»
-- Avast (antivirus and browser extension, US, 2024-02), **USD 16 500 000** [settled] `cases/us/32`
-  - What: Privacy software collected browsing history, kept it indefinitely and sold re-identifiable data to over 100 companies.
-  - Why: No adequate notice or consent, and the product claimed to block tracking.
-  - Do: Never sell what your app sees to make it work. «Anonymised» click streams are personal data if they can be re-identified.
-  - FTC · FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2024/02/ftc-order-will-ban-avast-selling-browsing-data-advertising-purposes-require-it-pay-165-million-over), read 2026-12-29
-  - «Avast promised users that its products would protect the privacy of their browsing data but delivered the opposite»
-- DoorDash (food delivery app, US-CA, 2024) [settled] `cases/us/65`
-  - What: Customer names, addresses and purchase histories were given to a marketing co-op in exchange for advertising to other members' customers.
-  - Why: Exchanging data for advertising is a sale even with no money, so it needed notice and an opt-out.
+- DoorDash (food delivery app, US-CA, 2024-02-21), **USD 375 000** [settled] `cases/us/65`
+  - What: The Attorney General alleged customer names, addresses and purchase histories were given to a marketing co-op in exchange for advertising to other members' customers. DoorDash settled.
+  - Why: The Attorney General's position: exchanging data for advertising is a sale even with no money, so it needed notice and an opt-out.
   - Do: Treat co-ops, list swaps and «data for reach» deals as sales: disclose them and honour opt-outs.
   - California Attorney General · CCPA; CalOPPA · [source](https://oag.ca.gov/news/press-releases/attorney-general-bonta-announces-settlement-doordash-investigation-finds-company), read 2026-12-29
   - «DoorDash’s participation in a marketing cooperative is a sale under the CCPA»
+- Avast (antivirus and browser extension, US, 2024-02), **USD 16 500 000** [settled] `cases/us/32`
+  - What: The FTC alleged privacy software collected browsing history, kept it indefinitely and sold re-identifiable data to more than 100 third parties.
+  - Why: The FTC alleged no adequate notice or consent, while the product claimed to block tracking.
+  - Do: Never sell what your app sees to make it work, and do not call click streams anonymous if they can be traced back to a person.
+  - FTC · FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2024/02/ftc-order-will-ban-avast-selling-browsing-data-advertising-purposes-require-it-pay-165-million-over), read 2026-12-29
+  - «Avast promised users that its products would protect the privacy of their browsing data but delivered the opposite»

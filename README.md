@@ -41,11 +41,11 @@ A second reader then plays the opposing lawyer and tries to prove the rule wrong
 | Platforms, health, other EU acts | yes | done |
 | US federal law | yes | done |
 | Consent forms, codes and signatures | yes | in progress |
-| 30 European countries | yes | Austria, Czechia, Denmark, Finland, Germany, Hungary, Ireland, Italy, Netherlands, Poland, Portugal, Slovakia, Spain, Sweden done; France, Belgium, Luxembourg, Bulgaria, Romania, Croatia, Slovenia, Greece in progress; Cyprus, Malta, Estonia, Latvia, Lithuania, Iceland, Liechtenstein, Norway not started |
+| 30 European countries | yes | Austria, Belgium, Czechia, Denmark, Finland, France, Germany, Hungary, Ireland, Italy, Luxembourg, Netherlands, Poland, Portugal, Slovakia, Spain, Sweden done; Bulgaria, Romania, Croatia, Slovenia, Greece, Cyprus, Malta, Estonia, Latvia, Lithuania, Iceland, Liechtenstein, Norway in progress |
 | 50 US states and DC | 50 of 51; Nebraska missing | California, Colorado, Washington done; Alabama, Arizona, Arkansas, Connecticut, Delaware, District of Columbia, Florida, Georgia, Idaho, Illinois, Indiana, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Mississippi, Montana, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oregon, Pennsylvania, Rhode Island, South Carolina, Tennessee, Texas, Utah, Vermont, Virginia, Wyoming in progress; others not started |
 | Software duties, documents, guides | yes | done, except the guides on consent and on each thing |
 | DPO, document checker | yes, with tests | |
-| Real cases: answers of authorities, fines, good examples | 479 cases | European Union, western, northern and eastern Europe done; United States and southern Europe in progress |
+| Real cases: answers of authorities, fines, good examples | 479 cases | done |
 
 Not covered: the United Kingdom, Switzerland, the rest of the world, tax, employment and company law.
 
