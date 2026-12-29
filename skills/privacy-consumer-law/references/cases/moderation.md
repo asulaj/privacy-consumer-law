@@ -8,7 +8,7 @@ Generated from the data files: do not edit.
   - What: TikTok committed to show the full ad as seen by users with its links, within 24 hours, with targeting criteria, aggregate audience data and better search.
   - Why: Large platforms must keep a searchable ad repository to detect scams and fake ads.
   - Do: If you run ads at scale, store each creative, payer, targeting and reach in a searchable record from day one.
-  - European Commission (DSA), IP/25/2934 context · Digital Services Act (ad repository) · [source](https://digital-strategy.ec.europa.eu/en/news/commission-accepts-tiktoks-commitments-advertising-transparency-under-digital-services-act), read 2026-12-29
+  - European Commission (DSA), TikTok advertising transparency commitments · Digital Services Act (ad repository) · [source](https://digital-strategy.ec.europa.eu/en/news/commission-accepts-tiktoks-commitments-advertising-transparency-under-digital-services-act), read 2026-12-29
   - «TikTok will provide the full content of the advertisement as it appears in users' feeds, including the URLs in the link provided in the ad»
 
 ## Punished

@@ -14,6 +14,12 @@ Generated from the data files: do not edit.
 
 ## Done right
 
+- not named by the authority (e-scooter rental, DE, 2026-10-21) `cases/north/7`
+  - What: A consumer association sought a cancellation button in a rental app. The court held an app counts as a website, but giving data for a service is not paying, and the button duty starts only once a continuing contract is concluded. The claim failed.
+  - Why: Without a concluded continuing contract for payment there is nothing to cancel by button.
+  - Do: Build the cancel button into the mobile app as well as the website wherever a paid continuing contract can be concluded.
+  - Bundesgerichtshof, I ZR 243/25 · § 312k BGB · [source](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2025/I_ZR_243-25.pdf?__blob=publicationFile&v=1), read 2026-12-29
+  - «Eine auf einem Mobilgerät installierte Anwendungssoftware, die den Online-Austausch von Vertragsdaten ermöglicht (hier: eine Smartphone-App), stellt eine Webseite im Sinne von § 312k Abs. 1 Satz 1, Abs. 2 Satz 1 BGB dar.»
 - Amazon (Prime subscription, EU, 2022-07-01) `cases/eu/54`
   - What: Amazon replaced a long cancellation path full of warnings and nudges with two clicks and a clear cancel button on all devices.
   - Why: Cancellation hurdles breached the rules on unfair practices; unsubscribing should be as easy as subscribing.
@@ -23,6 +29,12 @@ Generated from the data files: do not edit.
 
 ## Punished
 
+- not named by the authority (fitness studios, DE, 2026-07-16) `cases/north/18`
+  - What: A consumer association sued a fitness studio operator whose cancellation confirmation page also offered alternatives such as pausing the membership. The court held that this breaks the rules on online cancellation.
+  - Why: The confirmation page is reserved for completing the cancellation.
+  - Do: On the page that confirms a cancellation, show only the cancellation form and button: no pause, discount or downgrade offers.
+  - Bundesgerichtshof, I ZR 200/25 · § 312k BGB · [source](https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026128.html), read 2026-12-29
+  - «Es verstößt gegen die verbraucherschützenden Vorgaben des § 312k BGB, wenn diese Bestätigungsseite nicht nur ein Formular»
 - Shutterstock (stock media subscriptions, US, 2026-05), **USD 35 000 000** [settled] `cases/us/4`
   - What: The FTC alleged that packs sold as «no commitment» renewed automatically, that annual plans paid monthly hid the cancellation fee, and that cancelling was hard.
   - Why: Renewal terms and early-cancellation fees are material terms: they must be disclosed before the charge, with express consent, and cancelling must be simple.
@@ -35,6 +47,18 @@ Generated from the data files: do not edit.
   - Do: Put «Cancel» in account settings, make the request stop billing at once, and test that a cancelled account is never charged again.
   - FTC · FTC Act §5; ROSCA · [source](https://www.ftc.gov/news-events/news/press-releases/2025/09/ed-tech-provider-chegg-pay-75-million-settle-ftc-allegations-concerning-unlawful-cancellation), read 2026-12-29
   - «Chegg has charged nearly 200,000 consumers after they had requested cancellation.»
+- Equinox Group (gym chain (Equinox, SoulCycle), US-NY, 2025-05-30), **USD 600 000** [settled] `cases/us/74`
+  - What: Gym terms were in fine print, no clear consent or acknowledgement after purchase, and cancelling was slow and complex.
+  - Why: New York requires clear renewal terms, affirmative consent, a post-purchase acknowledgement and an easy, cost-effective online cancellation.
+  - Do: For memberships: show term, renewal and cancellation above the pay button, send an acknowledgement with them, and offer online cancellation.
+  - New York Attorney General · New York automatic renewal law · [source](https://ag.ny.gov/press-release/2025/attorney-general-james-secures-600000-fitness-company-equinox-its-hard-cancel), read 2026-12-29
+  - «Equinox’s subscription terms were not clear and appeared in fine print disclosures or within a hard-to-understand terms and conditions document»
+- OTTO (mail order, DE, 2025-05-22) `cases/north/44`
+  - What: A consumer association sued over a paid delivery plan bought online for a single fee that ended by itself. The court held a cancellation button is still required.
+  - Why: The duty applies to continuing contracts even with a one-off price and automatic end.
+  - Do: Add the cancel button to every online-bought continuing contract, including prepaid fixed-term ones.
+  - Bundesgerichtshof, I ZR 161/24 · § 312k BGB · [source](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2024/I_ZR_161-24.pdf?__blob=publicationFile&v=1), read 2026-12-29
+  - «so muss er auf der Internetseite eine Kündigungsschaltfläche auch dann bereitstellen, wenn der Verbraucher für die vertraglichen Leistungen des Unternehmers ein einmaliges Entgelt zu entrichten hat»
 - Vonage (internet telephone service, US, 2022-11), **USD 100 000 000** [settled] `cases/us/25`
   - What: Customers could sign up online but could cancel only by phone with a retention agent, and were charged afterwards.
   - Why: Making cancellation far harder than sign-up is a dark pattern and continued charging is without consent.

@@ -25,6 +25,13 @@ Generated from the data files: do not edit.
   - Do: Keep a short role-based AI training record: what the tools do, their risks and who oversees them.
   - European Commission, AI literacy Q&A · AI Act Art. 4 · [source](https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers), read 2026-12-29
   - «Article 4 of the AI Act does not entail an obligation to measure the knowledge of AI of employees»
+- Familjens Jurist (legal services, SE, 2025-12-09) [unknown] `cases/north/32`
+  - Asked: May a firm reuse personal data from client cases to train an AI model?
+  - What: Asked about reusing client case data to train an AI model or create synthetic data, IMY doubted it was statistics or a compatible purpose, but held it could be allowed with an added opt-out given with the information to clients.
+  - Why: Data collected to handle a case is being put to a new use.
+  - Do: Before training on customer case data, assess compatibility, tell people and give a real opt-out.
+  - IMY regulatory sandbox, IMY-2025-23536 · GDPR Art. 5(1)(b), 6(4), 13(3), 14(4) · [source](https://www.imy.se/globalassets/dokument/rapporter/vidarebehandling-av-personuppgifter-i-vardnadsarenden-for-att-trana-en-ai-modell_2.pdf), read 2026-12-29
+  - «en tillåten vidarebehandling skulle kunna ske om ytterligare skyddsåtgärder i form av en opt-out lösning ges»
 - not named by the authority (retail chains, FR, 2025-05-06) [unknown] `cases/west/24`
   - Asked: May AI cameras detect missed scans and theft at self-checkouts?
   - What: Retailers wanted AI cameras to detect errors or theft at self-checkouts.
@@ -32,6 +39,13 @@ Generated from the data files: do not edit.
   - Do: Film only the checkout area, delete quickly, inform on screen, offer a way to object and test in real conditions before rollout.
   - CNIL · GDPR art. 6(1)(f) · [source](https://www.cnil.fr/fr/conformite-camera-augmentee-caisses-automatiques), read 2026-12-29
   - «Il peut être légalement mis en œuvre, mais il doit respecter les principes du RGPD»
+- not named by the authority (finance, IE, 2025) [unknown] `cases/north/61`
+  - Asked: Is it a personal data breach when an employee puts applicants' CVs into a free AI tool?
+  - What: A financial firm's data-loss tool flagged an employee uploading 32 CVs to a free AI service, and the firm notified it as a breach.
+  - Why: No processing agreement existed and the data left the firm's control; staff training and monitoring were lacking.
+  - Do: Block or monitor uploads to unapproved AI services and give staff an approved one with a processor contract.
+  - Data Protection Commission, Case Studies 2025, Case Study 28 · GDPR Art. 28, 32, 33 · [source](https://www.dataprotection.ie/sites/default/files/uploads/2026-06/DPC-Case-Studies-Booklet-2025-Final.pdf), read 2026-12-29
+  - «the personal data contained in the Curricula Vitae had been uploaded to a third-party site where there was no data processing agreement in place»
 - gemeente Haarlemmermeer (municipality, NL, 2025) [unknown] `cases/west/43`
   - Asked: May the municipality deploy Microsoft 365 Copilot as described?
   - What: Prior consultation on using Microsoft 365 Copilot.
@@ -46,6 +60,27 @@ Generated from the data files: do not edit.
   - Do: Before training or deploying a model, write the legitimate interest assessment, test whether personal data can be extracted and check the training data was lawfully obtained.
   - European Data Protection Board, Opinion 28/2024 · GDPR Art. 5, 6 and 64(2) · [source](https://www.edpb.europa.eu/system/files/2024-12/edpb_opinion_202428_ai-models_en.pdf), read 2026-12-29
   - «there is no hierarchy between the legal bases provided by the GDPR, and that it is for controllers to identify the appropriate legal basis for their processing activities»
+- HeHealth (AI health app, US, 2024-07-11) [unknown] `cases/us/37`
+  - Asked: FTC staff asked for the evidence behind the app's accuracy claims and about its privacy practices for intimate photos.
+  - What: An AI app claimed to detect sexually transmitted infections from photos; its study was small, partly unconfirmed by lab tests and written by its own people. Staff closed the inquiry after the company ended the app, refunded buyers and deleted their data.
+  - Why: Health claims about AI need competent and reliable scientific evidence that existed when the claim was made. The closing is not a finding either way.
+  - Do: Before claiming what an AI detects or how accurately, test it on confirmed cases for exactly those conditions. Do not market a guess as an answer.
+  - FTC staff, Closing letter, 2024-07-11 · FTC Act §5; substantiation doctrine · [source](https://www.ftc.gov/system/files/ftc_gov/pdf/hehealth-closing-letter.pdf), read 2026-12-29
+  - «the AI was trained and assessed to detect 4 STIs, but Calmara claims to detect 10 or more conditions»
+- not named by the authority (health care, SE, 2023-03-15) [unknown] `cases/north/76`
+  - Asked: Is there a legal basis to train a federated model locally on patient data?
+  - What: Healthcare providers and AI Sweden asked about federated learning. IMY saw an apparent legal basis for training locally on own patients' data, and examined the sharing of model learnings separately.
+  - Why: The healthcare purposes can be read dynamically and technology-neutrally.
+  - Do: Federated learning is not automatically outside the GDPR: assess each flow, including the model updates.
+  - IMY regulatory sandbox, Federated machine learning pilot · GDPR Art. 6, 9; Patient Data Act · [source](https://www.imy.se/globalassets/dokument/ovrigt/first-regulatory-sandbox-pilot---english-summary.pdf), read 2026-12-29
+  - «IMY's assessment is that there appears to be a legal basis for the local personal data processing.»
+- Ruter (public transport, NO, 2023) [unknown] `cases/north/78`
+  - Asked: How may app data collected for one service be used to develop AI, and what must users be told?
+  - What: A transport company asked how to inform users and reuse app data for an AI travel service. Layered information was advised and new purposes must be defined or assessed for compatibility.
+  - Why: Users must understand how suggestions arise and be able to withdraw consent.
+  - Do: Write down the original purpose before collecting data for an AI feature, and list other known purposes from the start.
+  - Datatilsynet (Norway) regulatory sandbox, Sandbox report: ruter-on-track-with-artificial-intelligence · GDPR Art. 5(1)(b), 6(4), 13 · [source](https://www.datatilsynet.no/en/regulations-and-tools/reports-on-specific-subjects/reports/ruter-on-track-with-artificial-intelligence/), read 2026-12-29
+  - «Ruter needs to clearly define what constitutes the original purpose of the data's collection»
 
 ## Done right
 
@@ -67,7 +102,13 @@ Generated from the data files: do not edit.
   - Do: Mark generated media in a machine-readable way and label deepfakes visibly, following the code.
   - European Commission and AI Board, AI content code · AI Act Art. 50(2), (4) and (5) · [source](https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content), read 2026-12-29
   - «The Commission and the AI Board have confirmed that the code is an adequate voluntary tool to demonstrate compliance with the AI Act transparency obligations»
-- General-Purpose AI Code of Practice (providers of general-purpose AI models, EU, 2025) `cases/eu/78`
+- Rytr (AI writing tool, US, 2025-12) `cases/us/47`
+  - What: The FTC set aside its 2024 order that had banned an AI writing tool from generating reviews.
+  - Why: A tool that could be misused was not by that alone breaking the law. The FTC said it will still pursue AI used to deceive.
+  - Do: A general writing tool is not unlawful just because it can draft a review, but do not build or advertise it to produce fake ones: the Consumer Review Rule still bans fake reviews.
+  - FTC · FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2025/12/ftc-reopens-sets-aside-rytr-final-order-response-trump-administrations-ai-action-plan), read 2026-12-29
+  - «the facts alleged in the complaint fail to support allegations that Rytr violated Section 5»
+- General-Purpose AI Code of Practice (providers of general-purpose AI models, EU, 2025-07-10) `cases/eu/78`
   - What: A voluntary code drafted by independent experts details safety, transparency and copyright duties of model providers.
   - Why: The Commission and AI Board confirmed it as an adequate voluntary way to show compliance.
   - Do: If you place a general-purpose model on the EU market, sign the code or be ready to prove compliance another way; users can ask their model vendor which.
@@ -94,6 +135,12 @@ Generated from the data files: do not edit.
   - Do: Do not say your AI does a professional's job unless you tested exactly that. Describe what it does.
   - FTC · FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2025/02/ftc-finalizes-order-donotpay-prohibits-deceptive-ai-lawyer-claims-imposes-monetary-relief-requires), read 2026-12-29
   - «the company did not test whether its “AI lawyer” operated to the level of a human lawyer when generating legal documents and giving advice»
+- Pieces Technologies (hospital generative AI, US-TX, 2024-09-18) [settled] `cases/us/82`
+  - What: A vendor advertised a hallucination rate below 1 in 100,000 for summaries used by hospitals. No money; it must disclose accuracy honestly and tell staff how far to rely on the product.
+  - Why: The metrics were likely inaccurate and may have deceived hospitals.
+  - Do: If you publish an error rate, publish how it is measured, and tell users inside the product when to check the output.
+  - Texas Attorney General · Texas Deceptive Trade Practices Act · [source](https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-reaches-settlement-first-its-kind-healthcare-generative-ai-investigation), read 2026-12-29
+  - «Pieces developed a series of metrics to claim that its healthcare AI products were “highly accurate,”»
 - NGL Labs (anonymous messaging app, US, 2024-07), **USD 5 000 000** [settled] `cases/us/36`
   - What: An app aimed at teens claimed AI moderation filtered bullying, sent fake messages that looked real and sold a subscription on a false promise.
   - Why: False safety claims and fake messages to drive paid sign-ups; the app is banned for under-18s.

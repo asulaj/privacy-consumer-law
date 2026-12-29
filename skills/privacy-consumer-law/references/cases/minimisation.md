@@ -32,6 +32,27 @@ Generated from the data files: do not edit.
   - Do: Show a preview before upload and a prompt that no other person may be visible.
   - CNIL · GDPR art. 25 · [source](https://www.cnil.fr/sites/cnil/files/2023-07/bilan_bac_a_sable_edtech.pdf), read 2026-12-29
   - «insérer un message « pop-up » rappelant qu’aucune tierce personne ne doit être visible»
+- not named by the authority (online retail, DE, 2022-03-24) [unknown] `cases/north/80`
+  - Asked: Must an online shop let customers order without creating a permanent account?
+  - What: The conference of German authorities answered whether online shops may force customers to open an account: a guest checkout must normally be offered.
+  - Why: A permanent account means processing more data than one order needs.
+  - Do: Offer guest checkout; make the account a separate, voluntary choice.
+  - Datenschutzkonferenz, DSK Beschluss 2022-03-24 · GDPR Art. 5-7, 25 · [source](https://www.datenschutzkonferenz-online.de/media/dskb/20222604_beschluss_datenminimierung_onlinehandel.pdf), read 2026-12-29
+  - «müssen ihren Kund*innen unabhängig davon, ob sie ihnen daneben einen registrierten Nutzungszugang (fortlaufendes Kund*innenkonto) zur Verfügung stellen, grundsätzlich einen Gastzugang»
+- Google (mapping and search, US, 2010-10-27) [unknown] `cases/us/43`
+  - Asked: Did the company's collection of Wi-Fi payload data by its street-mapping cars call for action?
+  - What: Mapping cars collected Wi-Fi traffic contents by mistake. Staff closed the inquiry after the company added privacy reviews in design, training and a privacy director, and promised to delete the data and not use it.
+  - Why: Internal review had not been good enough to notice what the software gathered; collect only what the purpose needs.
+  - Do: Before shipping code that gathers data, list exactly which fields it captures and check the live output, not only the design.
+  - FTC staff · FTC Act §5 · [source](https://www.ftc.gov/sites/default/files/documents/closing_letters/google-inquiry/101027googleletter.pdf), read 2026-12-29
+  - «the company did not discover that it had been collecting payload data until it responded to a request for information from a data protection authority»
+- Netflix (video streaming, US, 2010-03-12) [unknown] `cases/us/42`
+  - Asked: Would publishing an anonymised customer dataset break the company's privacy promises?
+  - What: The company planned to publish a second «anonymised» viewing dataset for a contest. After staff raised the risk of re-identification it cancelled the release, and staff closed the matter.
+  - Why: Researchers had re-identified people in the first dataset; replacing names with numbers did not anonymise viewing histories.
+  - Do: Treat behaviour data with ID numbers as personal data. Do not publish it; share only under contract with technical safeguards.
+  - FTC staff · FTC Act §5 · [source](https://www.ftc.gov/sites/default/files/documents/closing_letters/netflix-inc./100312netflixletter.pdf), read 2026-12-29
+  - «if it releases a second data set in the future, it would not do so publicly; rather, it would release such data only to researchers who contractually agree to specific limitations»
 
 ## Done right
 
@@ -41,6 +62,24 @@ Generated from the data files: do not edit.
   - Do: Choose or build proctoring without geolocation, face templates or behaviour analysis, with a set retention time.
   - Garante per la protezione dei dati personali, Newsletter n. 546, FAQ · GDPR art. 5(1)(c) · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10239073), read 2026-12-29
   - «che non consentano la raccolta di dati non pertinenti come la posizione geografica o i dati biometrici dei candidati»
+- DR (public broadcaster, DK, 2025-10-23) [unknown] `cases/north/33`
+  - What: After being asked why a name was required for its mandatory login, DR changed the field to a profile name that need not be real. The earlier collection was criticised.
+  - Why: DR itself said it did not need users' names.
+  - Do: Label a display-name field as a nickname unless you truly need the legal name.
+  - Datatilsynet (Denmark), 2024-432-0041 · GDPR Art. 5(1)(c) · [source](https://www.datatilsynet.dk/afgoerelser/afgoerelser/2025/okt/datatilsynet-har-undersoegt-dr%E2%80%99s-obligatoriske-login), read 2026-12-29
+  - «Vælg et profilnavn – Profilnavnet fungerer som et kaldenavn til din profil og du behøver derfor ikke at benytte dit rigtige navn»
+- not named by the authority (businesses answering requests, US-CA, 2024) [unknown] `cases/us/56`
+  - What: Enforcement advisory with worked scenarios on how much a business may ask for when a consumer makes a privacy request.
+  - Why: Asking for more than the purpose needs is itself a breach of data minimisation, also in request forms. The advisory is not binding law.
+  - Do: Match the request to data you already hold; do not demand an ID document for an opt-out.
+  - CalPrivacy Enforcement Division, Enforcement Advisory 2024-01 · CCPA; 11 CCR § 7002(d); Enforcement Advisory 2024-01 · [source](https://cppa.ca.gov/pdf/enfadvisory202401.pdf), read 2026-12-29
+  - «Data minimization principles apply to the processing of consumers’ CCPA requests.»
+- Doorkeeper (video monitoring, NO, 2023-11-27) [unknown] `cases/north/75`
+  - What: A company designed camera software that blurs faces and human shapes in the feed and saves fewer recordings, and tested it in the sandbox.
+  - Why: Less identifying material is processed than in traditional monitoring.
+  - Do: Mask people by default and record only on events.
+  - Datatilsynet (Norway) regulatory sandbox, Sandbox report: doorkeeper-intelligent-video-monitoring-with-data-protection-as-a-primary-focus · GDPR Art. 5(1)(c), 25 · [source](https://www.datatilsynet.no/en/regulations-and-tools/reports-on-specific-subjects/reports/doorkeeper-intelligent-video-monitoring-with-data-protection-as-a-primary-focus/), read 2026-12-29
+  - «to censor identifying information – such as faces and human shapes – in the video feed. They also want to ensure fewer recordings are saved»
 
 ## Punished
 
@@ -56,9 +95,39 @@ Generated from the data files: do not edit.
   - Do: Never put cameras in changing rooms; use lockers and staff checks against theft.
   - Garante per la protezione dei dati personali, provv. 619 · GDPR arts 5(1)(a), 5(1)(c), 5(1)(e) · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10294220), read 2026-12-29
   - «una sanzione di 8mila euro nei confronti dell’Azienda Speciale per la Gestione degli Impianti Sportivi del Comune di Trento (ASIS)»
+- General Motors (connected vehicles, US-CA, 2026-05), **USD 12 750 000** [settled] `cases/us/64`
+  - What: Driving and location data was sold to data brokers without drivers' knowledge, despite statements that it would not be.
+  - Why: Data may not be kept and reused for another purpose; this settlement is the first to stress data minimisation.
+  - Do: Tie each dataset to one stated purpose and block any new use or sale until notice and consent are redone.
+  - California Attorney General · CCPA; Unfair Competition Law · [source](https://oag.ca.gov/news/press-releases/when-it-comes-data-privacy-consumers-must-be-driver%E2%80%99s-seat-attorney-general), read 2026-12-29
+  - «its illegal sale of hundreds of thousands of Californians’ location and driving data to two data brokers»
+- not named by the authority (not named, MT, 2026) [unknown] `cases/east/54`
+  - What: It demanded a selfie holding a proof of address in front of the home.
+  - Why: That is more than needed to check an address.
+  - Do: Verify an address with a document or a code by post, not a selfie at the door.
+  - IDPC · Art. 5(1)(c) GDPR · [source](https://idpc.org.mt/decisions/), read 2026-12-29
+  - «the controller requested excessive information, specifically, a selfie holding proof of address in front of the residence»
+- not named by the authority (retail chain with a loyalty programme, CZ, 2025) [unknown] `cases/east/58`
+  - What: Its sign-up form forced people to choose male or female, and it based the programme on consent although membership is a contract.
+  - Why: Gender was not needed, even to address people correctly in Czech; a free choice of how to be addressed would do.
+  - Do: Make gender optional or ask how the person wants to be addressed; rest membership on the contract, and ask consent only for extras.
+  - ÚOOÚ, UOOU-03118/21 · Art. 5(1)(c), 6(1)(a)-(b) and 7(4) GDPR · [source](https://uoou.gov.cz/cinnost/ochrana-osobnich-udaju/ukoncene-kontroly/kontroly-za-rok-2025/kontrolni-cinnost-v-oblasti-ochrany-osobnich-udaju-2025/obchodni-retezec-uoou-0311821), read 2026-12-29
+  - «Dle Úřadu není pro účel gramaticky správného oslovení osobní údaj o pohlaví zcela nezbytný.»
+- not named by the authority (real estate broker, CZ, 2025) [unknown] `cases/east/60`
+  - What: She collected bank account, permanent address, birthplace and marital status from people who only wanted to view or rent, though no lease was drawn up.
+  - Why: Data must be asked when it is needed for the step actually being taken.
+  - Do: Ask for contract details only when the contract is being prepared, not at the enquiry or viewing stage.
+  - ÚOOÚ, UOOU-01487/22 · Art. 5(1)(c) GDPR · [source](https://uoou.gov.cz/cinnost/ochrana-osobnich-udaju/ukoncene-kontroly/kontroly-za-rok-2025/kontrolni-cinnost-v-oblasti-ochrany-osobnich-udaju-2025/realitni-maklerka-uoou-0148722), read 2026-12-29
+  - «Kontrolou bylo zjištěno porušení zásady minimalizace podle čl. 5 odst. 1 písm. c) GDPR.»
 - Blackbaud (software provider to nonprofits, US, 2024-02) [settled] `cases/us/33`
   - What: A software vendor kept old data, including former customers', used weak passwords, did not segment its network and did not notice a three-month intrusion.
   - Why: Keeping data that is not needed made the breach worse; the order requires deletion and a retention schedule.
   - Do: When a customer leaves, delete their data on a set date; encrypt, separate tenants and require MFA.
   - FTC · FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2024/02/ftc-order-will-require-blackbaud-delete-unnecessary-data-boost-safeguards-settle-charges-its-lax), read 2026-12-29
   - «Blackbaud held onto data far longer than was necessary for the purpose for which it was maintained, including information belonging to former customers»
+- not named by the authority (betting shop chain, HR, 2023-05-19), **EUR 380 000** [unknown] `cases/east/48`
+  - What: To pay winnings to a card it asked players to email a two-sided copy of the bank card, did not inform them and did not encrypt the data.
+  - Why: Card copies were not needed even for anti-money-laundering checks.
+  - Do: Never ask users to send a photo of their payment card; use the payment provider's tokens.
+  - AZOP · Art. 6(1), 13, 25 and 32 GDPR · [source](https://azop.hr/an-administrative-fine-of-380000-eur-imposed-to-the-sports-betting-company/), read 2026-12-29
+  - «collecting copies of bank cards is not necessary to comply with the legal obligations»

@@ -38,6 +38,18 @@ Generated from the data files: do not edit.
   - Do: If your product scores people from third party data, tell them, name the sources and check the legal basis for each.
   - AP · Art. 6 and 14 GDPR · [source](https://www.autoriteitpersoonsgegevens.nl/actueel/experian-krijgt-boete-van-27-miljoen-euro-voor-privacyovertredingen), read 2026-12-29
   - «Experian erkent de wet te hebben overtreden en gaat niet in beroep tegen de boete.»
+- TicketNetwork (ticket marketplace, US-CT, 2025-07), **USD 85 000** [settled] `cases/us/83`
+  - What: A cure notice listed the flaws; the company said they were fixed when they were not and was late to answer. First money settlement under Connecticut's law.
+  - Why: The notice must be readable and list the rights, and the request mechanisms must work.
+  - Do: Test your rights forms end to end and write the notice plainly; answer a regulator's cure notice with facts.
+  - Connecticut Attorney General · Connecticut Data Privacy Act · [source](https://portal.ct.gov/ag/press-releases/2025-press-releases/attorney-general-tong-announces-settlement-with-ticketnetwork), read 2026-12-29
+  - «the company’s privacy notice was largely unreadable, missing key data rights, and contained rights mechanisms that were misconfigured or inoperable»
+- Facebook (social network, DE, 2025-03-27) `cases/north/48`
+  - What: A consumer association challenged the notices in Facebook's app centre shown before playing games. The court found the information duties breached and that associations may sue for it.
+  - Why: Missing information about scope and purpose of data use is also an unfair commercial practice.
+  - Do: Before a button that shares data with a third-party app, say plainly what is collected, why and who receives it.
+  - Bundesgerichtshof, I ZR 186/17 · GDPR Art. 12-13; UWG · [source](https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2025/2025059.html), read 2026-12-29
+  - «ein Verstoß des Betreibers eines sozialen Netzwerks gegen die datenschutzrechtliche Verpflichtung, die Nutzer dieses Netzwerks über Umfang und Zweck der Erhebung und Verwendung ihrer personenbezogenen Daten zu unterrichten»
 - Netflix (streaming, NL, 2024-12-18), **EUR 4 750 000** [appeal pending] `cases/west/31`
   - What: Between 2018 and 2020 the privacy statement and the answers to access requests did not explain clearly enough what was done with customer data.
   - Why: Information must be clear and complete.

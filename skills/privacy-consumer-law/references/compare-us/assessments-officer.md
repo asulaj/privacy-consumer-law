@@ -40,6 +40,9 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Maine](../us/me.md) | no national rule found | | |
 | [Maryland](../us/md.md) | Regular data protection assessments, including for each algorithm, are required for targeted ads, sale, sensitive data and risky profiling (processing from October 1, 2025). No privacy officer is required. | Controllers | 14-4710(b), (h) |
 | [Maryland](../us/md.md) | Online products reasonably likely to be accessed by children need a data protection impact assessment (existing products by April 1, 2026). | Covered online product providers | 14-4804(a) |
+| [Massachusetts](../us/ma.md) | Keep a written information security program with administrative, technical and physical safeguards, sized to the business, and designate one or more employees to run it. | Anyone owning or licensing residents personal information, employers included | 201 CMR 17.03 |
+| [Massachusetts](../us/ma.md) | The program must identify and assess foreseeable risks and improve safeguards, including staff training, compliance and failure detection. There is no separate privacy impact assessment or data protection officer duty in the texts read. | Same | 201 CMR 17.03 |
+| [Massachusetts](../us/ma.md) | Pick service providers able to protect the data and require them by contract to keep appropriate security measures. | Same, when using vendors | 201 CMR 17.03 |
 | [Michigan](../us/mi.md) | **not read** | | |
 | [Minnesota](../us/mn.md) | Document compliance policies, naming the chief privacy officer or other person primarily responsible, including a data inventory and security practices. | Controllers | 325M.18(a) |
 | [Minnesota](../us/mn.md) | Do and document a data privacy and protection assessment for targeted advertising, sale, sensitive data, heightened-risk processing and risky profiling; give it to the attorney general on demand. | Controllers | 325M.18(b) |

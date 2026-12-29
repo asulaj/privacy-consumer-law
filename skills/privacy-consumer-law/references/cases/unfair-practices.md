@@ -4,6 +4,12 @@ Generated from the data files: do not edit.
 
 ## Done right
 
+- not named by the authority (influencer marketing, FI, 2026) [settled] `cases/north/31`
+  - What: Three influencers and one company committed to marking commercial posts more clearly; one case goes to the Market Court because the commitment was broken.
+  - Why: Marketing must be recognisable as marketing.
+  - Do: Give creator posts a mandatory, visible advertising label that cannot be edited out.
+  - Consumer Ombudsman (KKV), KKV press release · Finnish Consumer Protection Act · [source](https://www.kkv.fi/en/current/press-releases/consumer-ombudsman-required-clearer-advertising-disclosures-in-commercial-posts-by-three-social-media-influencers/), read 2026-12-29
+  - «All have committed to changing their practices, but one case is being taken to Market Court because the commitment was breached.»
 - Air France (21 European airlines, EU, 2025-11-06) `cases/eu/62`
   - What: Twenty-one airlines, Air France among them, agreed to stop saying a flight's CO2 can be offset by a passenger's payment and to avoid vague green language.
   - Why: Such claims misled passengers about environmental impact.
@@ -43,9 +49,21 @@ Generated from the data files: do not edit.
   - Do: Never add bids or raise prices with code that users believe are other buyers.
   - ACM · Unfair commercial practices law · [source](https://www.acm.nl/nl/publicaties/boete-house-tickets-voor-misleiding-bij-online-veilingen), read 2026-12-29
   - «werd de prijs van geveilde kavels met een algoritme onrechtmatig opgehoogd.»
+- Maskun Kalustetalo (furniture retail, FI, 2026), **EUR 300 000** [unknown] `cases/north/30`
+  - What: Ordered to pay a penalty for announcing discounts from prices it had not actually charged; sofas were discounted far more often than sold at the normal price.
+  - Why: The reference price was not real.
+  - Do: Compute reference prices from actual sales records and watch how long a product stays discounted.
+  - Market Court, KKV press release · Finnish Consumer Protection Act · [source](https://www.kkv.fi/en/current/press-releases/penalty-of-eur-300000-imposed-to-maskun-kalustetalo-for-misleading-discount-marketing/), read 2026-12-29
+  - «The Market Court has ordered Maskun Kalustetalo to pay a penalty payment of EUR 300,000 for misleading discount marketing.»
 - Apple (app store, EU, 2025-04-23), **EUR 500 000 000** [appeal pending] `cases/eu/72`
   - What: Apple restricted developers from telling users about cheaper offers outside the App Store and steering them there.
   - Why: Gatekeepers must let developers steer users free of charge; Apple did not show the limits were necessary.
   - Do: For developers: the DMA lets you point EU users to offers elsewhere; check the current store terms before you add the link.
   - European Commission (DMA), IP/25/1085 · Digital Markets Act Art. 5(4) · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_25_1085/IP_25_1085_EN.pdf), read 2026-12-29
   - «the Commission has fined Apple and Meta with €500 million and €200 million respectively»
+- Manasa Health Center (psychiatric practice, US, 2023), **USD 30 000** [settled] `cases/us/69`
+  - What: The practice answered bad online reviews by revealing patients' health information.
+  - Why: Patient information may not be disclosed to defend a reputation.
+  - Do: In a reply-to-review tool for health or gym businesses, never pull in the client's file, and warn staff not to confirm anyone is a client.
+  - HHS Office for Civil Rights · 45 CFR 164.502(a) · [source](https://www.hhs.gov/hipaa/for-professionals/compliance-enforcement/agreements/manasa-ra-cap/index.html), read 2026-12-29
+  - «Manasa impermissibly disclosed the PHI of four (4) patients in response to their negative reviews posted on Google Reviews.»

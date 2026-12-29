@@ -276,9 +276,9 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU co
   - Who: Online sellers
   - Law: Court of Justice of the EU, C-394/23 Mousse, 9 January 2025, operative part 1, second indent · [court](http://publications.europa.eu/resource/cellar/c3103eab-ce72-11ef-be2a-01aa75ed71a1.0005.05/DOC_1), read 2026-12-29
   - «those customers were not informed of the legitimate interest pursued when those data were collected»
-- EDPB: marketing based on tracking people across sites, devices or services will hardly ever pass the legitimate-interest test. Sending every existing customer the same catalogue passes more easily. `acts/eu-privacy/https-www-edpb-europa-eu-system/para-119`
+- EDPB: marketing based on tracking people across sites, devices or services will hardly ever pass the legitimate-interest test. Sending every existing customer the same catalogue passes more easily. `acts/eu-privacy/EDPB-1-2024/para-119`
   - Who: Marketing, ad tech
-  - Law: https://www.edpb.europa.eu/system/files/2026-11/edpb_guidelines_202401_legitimateinterest_v2_en.pdf, para 119 · [authority](https://www.edpb.europa.eu/system/files/2026-11/edpb_guidelines_202401_legitimateinterest_v2_en.pdf), read 2026-12-29
+  - Law: EDPB Guidelines 1/2024 on legitimate interest, v2.0 (10 November 2026), para 119 · [authority](https://www.edpb.europa.eu/system/files/2026-11/edpb_guidelines_202401_legitimateinterest_v2_en.pdf), read 2026-12-29
   - «practices which involve intrusive profiling and tracking practices, e.g. those based on large volumes of data for marketing purposes»
   - Note: For email and messages the consent rule of ePrivacy article 13 comes first.
 - EDPB draft: a shop should not force people to create an account for a one-time purchase: the contract does not need it. Offer a guest checkout. A subscription or truly exclusive offers can justify an account. **[proposal]** `acts/eu-privacy/EDPB-2-2025/para-23`
@@ -1459,9 +1459,9 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU co
   - Law: ePrivacy Directive 2002/58/EC (consolidated 2009-12-19), 9(1) · [official text](http://publications.europa.eu/resource/cellar/6def8269-d337-4373-83c1-8c57678fc93f.0006.03/DOC_3), read 2026-12-29
   - «such data may only be processed when they are made anonymous, or with the consent of the users or subscribers»
   - Note: For providers of networks and communication services. An app that reads the phone's own location is judged under article 5(3) and the GDPR. A directive: the binding rule is each country's transposition.
-- EDPB: if the law requires consent to read data from a device, the later use of that personal data normally needs consent too, not legitimate interest. `acts/eu-privacy/https-www-edpb-europa-eu-system/para-114`
+- EDPB: if the law requires consent to read data from a device, the later use of that personal data normally needs consent too, not legitimate interest. `acts/eu-privacy/EDPB-1-2024/para-114`
   - Who: Websites, apps, ad tech
-  - Law: https://www.edpb.europa.eu/system/files/2026-11/edpb_guidelines_202401_legitimateinterest_v2_en.pdf, para 114 · [authority](https://www.edpb.europa.eu/system/files/2026-11/edpb_guidelines_202401_legitimateinterest_v2_en.pdf), read 2026-12-29
+  - Law: EDPB Guidelines 1/2024 on legitimate interest, v2.0 (10 November 2026), para 114 · [authority](https://www.edpb.europa.eu/system/files/2026-11/edpb_guidelines_202401_legitimateinterest_v2_en.pdf), read 2026-12-29
   - «consent would likely constitute the appropriate legal basis both for storing and gaining access to information already stored on the user’s device and for the subsequent processing of personal data»
 - Council position, not law: cookie rules would stay in the ePrivacy Directive, with more uses free of consent, and after a refusal no new request for at least four months. Browser signals would be dropped. **[proposal]** `acts/eu-privacy/Omnibus-Council/ePrivacy-art-5(3)`
   - Who: Websites and apps
@@ -1518,9 +1518,9 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU co
   - Who: Email providers, advertisers
   - Law: Court of Justice of the EU, C-102/20 StWL, 25 November 2021, operative part 1 · [court](http://publications.europa.eu/resource/cellar/28a7836c-4dec-11ec-91ac-01aa75ed71a1.0006.05/DOC_1), read 2026-12-29
   - «the display, in the inbox of an electronic mail service user, of advertising messages in a form similar to that of real emails»
-- EDPB: marketing by SMS, MMS, RCS or messaging app follows the same consent rule as email. `acts/eu-privacy/https-www-edpb-europa-eu-system/para-113`
+- EDPB: marketing by SMS, MMS, RCS or messaging app follows the same consent rule as email. `acts/eu-privacy/EDPB-1-2024/para-113`
   - Who: Senders
-  - Law: https://www.edpb.europa.eu/system/files/2026-11/edpb_guidelines_202401_legitimateinterest_v2_en.pdf, para 113 · [authority](https://www.edpb.europa.eu/system/files/2026-11/edpb_guidelines_202401_legitimateinterest_v2_en.pdf), read 2026-12-29
+  - Law: EDPB Guidelines 1/2024 on legitimate interest, v2.0 (10 November 2026), para 113 · [authority](https://www.edpb.europa.eu/system/files/2026-11/edpb_guidelines_202401_legitimateinterest_v2_en.pdf), read 2026-12-29
   - «direct marketing by email, SMS, MMS, RCS, messenger and other kinds of similar applications can only t ake place with the prior consent of the individual recipient»
   - Note: The own-customer exception of article 13(2) still applies (para 115).
 - Proposed only: marketing to consumers would leave the ePrivacy Directive and move into the Digital Fairness Act. Article 13 would then cover only businesses. **[proposal]** `acts/eu-privacy/proposal-for-a-directive-com/2-new-ePrivacy-13(7)`

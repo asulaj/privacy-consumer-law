@@ -2,6 +2,32 @@
 
 Generated from the data files: do not edit.
 
+## Companies asked first: what the authority answered
+
+- not named by the authority (occupational health, IE, 2025) [unknown] `cases/north/59`
+  - Asked: Can a health provider refuse to erase medical notes?
+  - What: An occupational health provider was right to keep medical notes despite an erasure request, but broke the law by not answering within one month.
+  - Why: A valid ground to refuse does not remove the deadline to reply.
+  - Do: Put a one-month timer on every erasure request, including those you will refuse.
+  - Data Protection Commission, Case Studies 2025, Case Study 12 · GDPR Art. 9(2)(h), 12(3), 17 · [source](https://www.dataprotection.ie/sites/default/files/uploads/2026-06/DPC-Case-Studies-Booklet-2025-Final.pdf), read 2026-12-29
+  - «the organisation had a valid legal basis to refuse the erasure request. However, the DPC further found that the organisation failed to meet its obligation under Article 12(3)»
+- not named by the authority (recruitment, IE, 2025) [unknown] `cases/north/60`
+  - Asked: May an employer refuse to delete an unsuccessful job application before its retention period ends?
+  - What: An organisation kept unsuccessful job applications for 12 months and refused erasure without saying which legal exception it relied on.
+  - Why: A refusal must name the exception, here the defence of legal claims.
+  - Do: Make refusal templates state the exact Article 17(3) ground and the date the data will go.
+  - Data Protection Commission, Case Studies 2025, Case Study 14 · GDPR Art. 12, 17(3)(e) · [source](https://www.dataprotection.ie/sites/default/files/uploads/2026-06/DPC-Case-Studies-Booklet-2025-Final.pdf), read 2026-12-29
+  - «it had failed to properly rely on Article 17(3)(e) of the GDPR when responding to the complainant’s erasure request»
+
+## Done right
+
+- not named by the authority (gaming, IE, 2025) [unknown] `cases/north/62`
+  - What: A gaming company that had asked many extra identity questions before deleting an account agreed to delete on a request from the registered email, and pointed to its self-service deletion tool.
+  - Why: A simpler proof of ownership and an automated route were available.
+  - Do: Offer in-app account deletion, and verify by the registered email or existing two-factor before asking anything else.
+  - Data Protection Commission, Case Studies 2025, Case Study 39 · GDPR Art. 12, 17 · [source](https://www.dataprotection.ie/sites/default/files/uploads/2026-06/DPC-Case-Studies-Booklet-2025-Final.pdf), read 2026-12-29
+  - «prepared to delete the individual’s account if the individual contacted them from the email address registered with the account»
+
 ## Punished
 
 - Barbuti Spa (menswear retail, IT, 2026-09-23), **EUR 5 000** [unknown] `cases/south/60`

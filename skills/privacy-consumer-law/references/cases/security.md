@@ -32,6 +32,20 @@ Generated from the data files: do not edit.
   - Do: For sector-specific certainty, consider drafting an Art. 40 code of conduct instead of waiting for the guidance to change.
   - European Data Protection Board, OUT2022-0031 · GDPR Art. 40 and 70(1); Guidelines 06/2020 · [source](https://www.edpb.europa.eu/system/files/documents/2022-05/edpb_letter_out2022-0031_psd2guidelines_en.pdf), read 2026-12-29
   - «the EDPB considers it is not necessary to revise these Guidelines for the moment»
+- Morgan Stanley Smith Barney (wealth management, US, 2015-08-10) [unknown] `cases/us/39`
+  - Asked: Did the firm fail to secure client account information, so that an employee could take it?
+  - What: An employee copied client data to a personal website and devices. Staff closed the inquiry because the firm had need-to-know access, transfer monitoring, blocked USB and web apps, and fixed a misconfigured report quickly.
+  - Why: Reasonable security is judged by the controls in place and the reaction, not by the mere fact that an insider got data.
+  - Do: Give each role only the data it needs, watch bulk exports, block the obvious exits, test report permissions and fix fast when one is wrong.
+  - FTC staff · FTC Act §5 · [source](https://www.ftc.gov/system/files/documents/closing_letters/nid/150810morganstanleycltr.pdf), read 2026-12-29
+  - «the company established and implemented a policy allowing employees to access only the personal data for which they had a business need»
+- Verizon (internet service provider, US, 2014-11-12) [unknown] `cases/us/40`
+  - Asked: Did the company fail to secure the routers it gave customers?
+  - What: Routers were shipped with an outdated default encryption. Staff closed after the company changed the default on all new units, contacted affected customers and offered upgrades.
+  - Why: What counts as reasonable security changes over time; a default that was acceptable once may be unreasonable now.
+  - Do: Review security defaults every release; when a standard is deprecated change the default and tell the users who still have the old one.
+  - FTC staff · FTC Act §5 · [source](https://www.ftc.gov/system/files/documents/closing_letters/verizon-communications-inc./141112verizonclosingletter.pdf), read 2026-12-29
+  - «it would likely be unreasonable for Internet Service Providers ("ISPs") or router manufacturers to continue to default consumer routers to WEP encryption»
 
 ## Done right
 
@@ -50,12 +64,24 @@ Generated from the data files: do not edit.
 
 ## Punished
 
+- Yale New Haven Health (academic health system, US-NY, 2026-12-28), **USD 7 000 000** [settled] `cases/us/78`
+  - What: MFA on the VPN was switched off for a short time and attackers, already trying stolen passwords, got in and reached data of 5.8 million patients. Joint case with Connecticut and Massachusetts.
+  - Why: A brief lapse in a key control was enough; the states require new security practices.
+  - Do: Never disable MFA without a time limit, approval and an alert; watch for bursts of failed logins.
+  - New York Attorney General · State data security and health privacy laws · [source](https://ag.ny.gov/press-release/2026/attorney-general-james-secures-7-million-yale-new-haven-health-failing-protect), read 2026-12-29
+  - «a Yale New Haven Health firewall engineer temporarily disabled certain multi-factor authentication procedures, allowing the hacker to successfully access the system»
 - ALAB Laboratoria (medical laboratory chain, PL, 2026-12-10), **PLN 29 994 426** [unknown] `cases/east/10`
   - What: A ransomware attack encrypted and leaked health data of more than 200,000 people; the company had ignored critical weaknesses found by its own audits and first handed over only selected audit reports.
   - Why: Ignoring known critical vulnerabilities and not doing a thorough risk assessment breaks the duty to secure data.
   - Do: Track every audit or pentest finding to closure with an owner and date, and keep the risk assessment current for the systems that hold health data.
   - UODO · Articles 24, 25, 32 GDPR (as described) · [source](https://uodo.gov.pl/en/553/2349), read 2026-12-29
   - «despite processing the personal data of hundreds of thousands of patients, had failed to conduct a thorough risk assessment and had disregarded identified threats»
+- TURISM LOTUS FELIX SA (hotel and spa, RO, 2026-11-17), **EUR 5000** [unknown] `cases/east/39`
+  - What: Ransomware came in through a remote connection with no second factor, exposing booking data and spa and wellness appointments.
+  - Why: Remote access without multi-factor authentication is not adequate security.
+  - Do: Require multi-factor authentication on every remote and admin access, without exceptions.
+  - ANSPDCP · Art. 32(1)-(2) GDPR · [source](https://www.dataprotection.ro/?page=Comunicat_Presa_17_11_2026&lang=ro), read 2026-12-29
+  - «prin exploatarea unei conexiuni la distanță fără autentificare multifactorială»
 - Mazovian Voluntary Labour Corps (public employment body, PL, 2026-11-13), **PLN 15 000** [confirmed on appeal] `cases/east/13`
   - What: A manager's laptop with personal data, not encrypted although its own risk document recommended it, was stolen from a car.
   - Why: The fine was for the weak risk assessment and missing safeguards, not for the theft itself; two levels of courts upheld it.
@@ -68,12 +94,24 @@ Generated from the data files: do not edit.
   - Do: Store only salted slow hashes of passwords and security answers, and delete contact form data on a short, automated schedule.
   - CNIL · Art. 5(1)(e) and 32 GDPR · [source](https://www.cnil.fr/fr/conservation-des-mots-de-passe-sanction-5-millions-deuros), read 2026-12-29
   - «En novembre 2026, la CNIL a infligé une sanction de 5 millions d’euros à une société en raison de l’insuffisance des mesures prises pour assurer la sécurité des données de ses clients et d’une durée excessive de conservation»
+- MYCONNECTOR PLATFORM SRL (software platform, RO, 2026-10-16), **EUR 6000** [unknown] `cases/east/40`
+  - What: Attackers got users' names, emails and phones through the company's test server.
+  - Why: Test environments holding real data need the same protection; it had not secured how the application was tested.
+  - Do: Never put real user data on test servers; if unavoidable, protect them like production.
+  - ANSPDCP · Art. 32(1)(b) and (2) GDPR · [source](https://www.dataprotection.ro/?page=Comunicat_Presa_16.10.2026&lang=ro), read 2026-12-29
+  - «încălcarea securității prelucrării datelor s-a produs ca urmare a unui atac informatic asupra serverului de testare al operatorului»
 - Centro Radiologico Madonna della Bruna and MedStore Srl (medical reports online, IT, 2026-10-07), **EUR 16 000** [unknown] `cases/south/61`
   - What: Changing a number at the end of a report URL showed other patients’ reports; auto-delete failed. EUR 16 000 and EUR 12 000.
   - Why: Missing authorisation check and unchecked deletion job.
   - Do: Check ownership on every record request, use unguessable ids and monitor your deletion job.
   - Garante per la protezione dei dati personali, provv. 764 and 754 · GDPR arts 5(1)(f), 9, 25, 28, 32 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10319176), read 2026-12-29
   - «rispettivamente per 16mila (provvedimento n. 764 del 7 ottobre 2026) e 12mila euro»
+- Orange România SA (telecom operator app, RO, 2026-07-17), **EUR 100 000** [unknown] `cases/east/44`
+  - What: A sync error between two connected systems let a customer see and download other customers' equipment invoices in the mobile app.
+  - Why: Privacy by design was missing when the processing was designed and while it ran, and security was weak.
+  - Do: Add tests that log in as one user and try to read another's invoices, especially after any sync between systems.
+  - ANSPDCP · Art. 25(1) and 32 GDPR · [source](https://www.dataprotection.ro/?page=Comunicat_Presa_17.07.2026&lang=ro), read 2026-12-29
+  - «un client a putut accesa și descărca facturile de echipamente aparținând altor clienți»
 - not named by the authority (tax advisory firm, PL, 2026-07-06), **PLN 11 594** [unknown] `cases/east/16`
   - What: An outsider took over an employee mailbox holding data of clients, staff and children; the firm had no logs and could not tell whether data was taken.
   - Why: A breach is unauthorised access even without proof of copying, and a controller without safeguards or logs cannot show the data is safe.
@@ -86,6 +124,18 @@ Generated from the data files: do not edit.
   - Do: Hash passwords with a current algorithm, delete dead credentials and tell affected people promptly.
   - Garante per la protezione dei dati personali, Newsletter n. 547 · GDPR arts 5, 32, 34 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10252530), read 2026-12-29
   - «conservava una parte delle password in chiaro»
+- Your Consulting SRL (software provider with a web app, RO, 2026-02-19), **EUR 3000** [unknown] `cases/east/46`
+  - What: Its app exposed names, national ID numbers and holiday-voucher amounts of people without authorisation.
+  - Why: Security was not designed in and never regularly tested.
+  - Do: Run authorisation tests on every endpoint and schedule periodic security testing.
+  - ANSPDCP · Art. 25(1) and 32 GDPR · [source](https://www.dataprotection.ro/?page=Comunicat_Presa_19_02_2026&lang=ro), read 2026-12-29
+  - «nu a realizat testarea, evaluarea și aprecierea periodică ale eficacității măsurilor tehnice și organizatorice»
+- not named by the authority (hotel, MT, 2026) [unknown] `cases/east/55`
+  - What: A staff member used a guest's number for a message unrelated to the stay; the hotel let employees contact guests from their own channels.
+  - Why: The practice made misuse easy; it was ordered to use only official channels, write a policy and train staff.
+  - Do: Give staff a logged in-app channel to reach customers instead of showing them phone numbers.
+  - IDPC · GDPR purpose limitation and security (as described) · [source](https://idpc.org.mt/decisions/), read 2026-12-29
+  - «establish a new procedure for communicating with its guests which complies with the Regulation, and which utilises exclusively official communication channels»
 - HAN University of Applied Sciences (university, NL, 2025-12-17), **EUR 175 000** `cases/west/32`
   - What: A hacker used a web form to reach web and database servers and data of students and staff.
   - Why: Security was insufficient, including unrestricted account rights.
@@ -104,6 +154,12 @@ Generated from the data files: do not edit.
   - Do: Test security-relevant changes before release, publish a way to report vulnerabilities and keep an incident plan. Claim nothing about security you do not do.
   - FTC · FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2025/12/ftc-will-require-illusory-systems-return-money-stolen-hackers-implement-information-security-program), read 2026-12-29
   - «Nomad introduced inadequately tested code that included a significant vulnerability.»
+- Vodafone GmbH (telecom, DE, 2025-06-03), **EUR 30 000 000** `cases/north/43`
+  - What: Fined for weak authentication between the online portal and the hotline, which let third parties reach eSIM profiles. The company accepted and paid.
+  - Why: Authentication was not strong enough for what it unlocked.
+  - Do: Test account takeover across all channels together, including phone support, not one channel at a time.
+  - BfDI, Press release 6/2025 · GDPR Art. 32 · [source](https://www.bfdi.bund.de/SharedDocs/Pressemitteilungen/EN/2025/06_Geldbu%C3%9Fe-Vodafone.html), read 2026-12-29
+  - «A further fine of 30 million euros was imposed for security deficiencies in the authentication process»
 - GoDaddy (web hosting, US, 2025-05) `cases/us/19`
   - What: A host advertising «award-winning security» lacked MFA, monitoring and secured connections, and suffered several breaches.
   - Why: Security claims were false and the basic tools were missing; the order requires a security programme and independent assessments.
@@ -116,3 +172,9 @@ Generated from the data files: do not edit.
   - Do: Control which devices can capture or keep children’s images and log access; a signed consent form does not protect them.
   - AEPD, PS/00070/2025 · GDPR art. 32 · [source](https://www.aepd.es/documento/ps-00070-2025.pdf), read 2026-12-29
   - «el COLEGIO ha procedido al pago de la sanción en la cuantía de 24.000,00 euros haciendo uso de las dos reducciones»
+- Warby Parker (online eyewear retailer, US, 2024-12), **USD 1 500 000** `cases/us/68`
+  - What: Attackers logged into almost 200,000 customer accounts with passwords leaked elsewhere, and attacks recurred.
+  - Why: No adequate risk analysis, safeguards or log review under the Security Rule.
+  - Do: Protect logins against credential stuffing: rate limits, breached-password checks, MFA, and someone reading the login logs.
+  - HHS Office for Civil Rights · HIPAA Security Rule · [source](https://www.hhs.gov/about/news/2025/02/20/hhs-imposes-1500000-penalty-against-warby-parker-hipaa-hacking.html), read 2026-12-29
+  - «gained access to Warby Parker customer accounts by using usernames and passwords obtained from other, unrelated websites»

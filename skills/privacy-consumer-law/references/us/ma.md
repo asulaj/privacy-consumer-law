@@ -1,0 +1,912 @@
+# Massachusetts
+
+Checked on 2026-12-29. Generated from the data files: do not edit.
+
+Authorities: [Massachusetts Attorney General](https://www.mass.gov/orgs/office-of-the-attorney-general) (Consumer protection and privacy enforcement) · [Office of Consumer Affairs and Business Regulation](https://www.mass.gov/orgs/office-of-consumer-affairs-and-business-regulation) (Breach notices, data security rules, do-not-call list)
+
+**What surprises here**
+
+- N
+- o
+- 
+- c
+- o
+- m
+- p
+- r
+- e
+- h
+- e
+- n
+- s
+- i
+- v
+- e
+- 
+- p
+- r
+- i
+- v
+- a
+- c
+- y
+- 
+- l
+- a
+- w
+- 
+- y
+- e
+- t
+- :
+- 
+- H
+- o
+- u
+- s
+- e
+- 
+- a
+- n
+- d
+- 
+- S
+- e
+- n
+- a
+- t
+- e
+- 
+- b
+- i
+- l
+- l
+- s
+- 
+- w
+- e
+- r
+- e
+- 
+- i
+- n
+- 
+- c
+- o
+- n
+- f
+- e
+- r
+- e
+- n
+- c
+- e
+- ;
+- 
+- t
+- h
+- e
+- 
+- s
+- e
+- s
+- s
+- i
+- o
+- n
+- 
+- e
+- n
+- d
+- s
+- 
+- i
+- n
+- 
+- e
+- a
+- r
+- l
+- y
+- 
+- J
+- a
+- n
+- u
+- a
+- r
+- y
+- 
+- 2
+- 0
+- 2
+- 7
+- .
+- 
+- A
+- l
+- l
+- -
+- p
+- a
+- r
+- t
+- y
+- 
+- c
+- o
+- n
+- s
+- e
+- n
+- t
+- 
+- f
+- o
+- r
+- 
+- s
+- e
+- c
+- r
+- e
+- t
+- 
+- r
+- e
+- c
+- o
+- r
+- d
+- i
+- n
+- g
+- ,
+- 
+- b
+- u
+- t
+- 
+- t
+- h
+- e
+- 
+- h
+- i
+- g
+- h
+- 
+- c
+- o
+- u
+- r
+- t
+- 
+- h
+- e
+- l
+- d
+- 
+- w
+- e
+- b
+- s
+- i
+- t
+- e
+- 
+- t
+- r
+- a
+- c
+- k
+- i
+- n
+- g
+- 
+- i
+- s
+- 
+- o
+- u
+- t
+- s
+- i
+- d
+- e
+- 
+- t
+- h
+- e
+- 
+- w
+- i
+- r
+- e
+- t
+- a
+- p
+- 
+- a
+- c
+- t
+- .
+- 
+- S
+- t
+- r
+- i
+- c
+- t
+- 
+- w
+- r
+- i
+- t
+- t
+- e
+- n
+- 
+- d
+- a
+- t
+- a
+- 
+- s
+- e
+- c
+- u
+- r
+- i
+- t
+- y
+- 
+- p
+- r
+- o
+- g
+- r
+- a
+- m
+- 
+- (
+- 2
+- 0
+- 1
+- 
+- C
+- M
+- R
+- 
+- 1
+- 7
+- )
+- 
+- a
+- n
+- d
+- 
+- b
+- r
+- e
+- a
+- c
+- h
+- 
+- n
+- o
+- t
+- i
+- c
+- e
+- 
+- t
+- o
+- 
+- t
+- h
+- e
+- 
+- A
+- t
+- t
+- o
+- r
+- n
+- e
+- y
+- 
+- G
+- e
+- n
+- e
+- r
+- a
+- l
+- ,
+- 
+- c
+- o
+- n
+- s
+- u
+- m
+- e
+- r
+- 
+- a
+- f
+- f
+- a
+- i
+- r
+- s
+- 
+- a
+- n
+- d
+- 
+- r
+- e
+- s
+- i
+- d
+- e
+- n
+- t
+- s
+- .
+- 
+- C
+- h
+- a
+- p
+- t
+- e
+- r
+- 
+- 9
+- 3
+- A
+- 
+- l
+- e
+- t
+- s
+- 
+- c
+- o
+- n
+- s
+- u
+- m
+- e
+- r
+- s
+- 
+- s
+- u
+- e
+- 
+- f
+- o
+- r
+- 
+- d
+- o
+- u
+- b
+- l
+- e
+- 
+- o
+- r
+- 
+- t
+- r
+- e
+- b
+- l
+- e
+- 
+- d
+- a
+- m
+- a
+- g
+- e
+- s
+- .
+- 
+- J
+- u
+- n
+- k
+- 
+- f
+- e
+- e
+- 
+- a
+- n
+- d
+- 
+- s
+- u
+- b
+- s
+- c
+- r
+- i
+- p
+- t
+- i
+- o
+- n
+- 
+- r
+- u
+- l
+- e
+- s
+- 
+- a
+- p
+- p
+- l
+- y
+- 
+- s
+- i
+- n
+- c
+- e
+- 
+- S
+- e
+- p
+- t
+- e
+- m
+- b
+- e
+- r
+- 
+- 2
+- 0
+- 2
+- 5
+- .
+- 
+- S
+- o
+- c
+- i
+- a
+- l
+- 
+- m
+- e
+- d
+- i
+- a
+- 
+- l
+- a
+- w
+- :
+- 
+- n
+- o
+- 
+- a
+- c
+- c
+- o
+- u
+- n
+- t
+- s
+- 
+- u
+- n
+- d
+- e
+- r
+- 
+- 1
+- 4
+- ,
+- 
+- a
+- p
+- p
+- l
+- i
+- e
+- s
+- 
+- J
+- a
+- n
+- u
+- a
+- r
+- y
+- 
+- 2
+- 0
+- 2
+- 8
+- .
+
+## enforcer
+
+- The Attorney General can sue to stop unfair or deceptive practices, obtain restitution, and, for knowing violations, a civil penalty of up to $5,000 per violation plus investigation and legal costs. `us/ma/m-g-l-c-93a/s.-4`
+  - Who: Everyone in trade or commerce
+  - Law: M.G.L. c. 93A, s. 4 · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-93a-section-4), read 2026-12-29
+  - «the court may require such person to pay to the commonwealth a civil penalty of not more than five thousand dollars for each such violation»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- The data breach and data security chapter is enforced by the Attorney General through chapter 93A actions. `us/ma/m-g-l-c-93h/s.-6`
+  - Who: Holders of residents personal information
+  - Law: M.G.L. c. 93H, s. 6 · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-93h-section-6), read 2026-12-29
+  - «The attorney general may bring an action pursuant to section 4 of chapter 93A against a person or otherwise to remedy violations of this chapter»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+
+## comprehensive-privacy
+
+- No national rule found. None enacted as of 29 December 2026 in what was read and searched. S.2619 and H.5479 were in conference with the session ending in early January 2027: check again. The legislature site timed out. Looked in: [1](https://bytewire.news/advocates-urge-massachusetts-lawmakers-to-ban-data-sales-add-enforcement-in-privacy-bill/), [2](https://commonwealthbeacon.org/opinion/to-maximize-privacy-protection-new-data-privacy-law-must-include-a-private-right-of-action/), [3](https://img1.wsimg.com/blobby/go/78101863-b249-4d0f-a271-57ba1ec8710c/Letter%20from%20Privacy%20Scholars%20Supporting%20MA%20Pri.pdf)
+- *Opinion, not law.* Should the Massachusetts privacy bill give people a private right to sue? Woodrow Hartzog (Boston University School of Law (lead signatory), 2026-06-29): Privacy scholars urge keeping the House private right of action, arguing that rights people cannot enforce are illusory and that the Attorney General alone cannot police large companies. [Letter Urging the Committee of Conference to Retain the Private Right of Action in the Massachusetts Consumer Data Privacy Act](https://img1.wsimg.com/blobby/go/78101863-b249-4d0f-a271-57ba1ec8710c/Letter%20from%20Privacy%20Scholars%20Supporting%20MA%20Pri.pdf)
+
+## sensitive-data
+
+- HIV testing needs verbal informed consent; disclosing results or identifying the person needs written informed consent. Employers may not require HIV tests to hire. A violation also violates the consumer protection act. `us/ma/m-g-l-c-111/s.-70F`
+  - Who: Health facilities, doctors, providers, employers
+  - Law: M.G.L. c. 111, s. 70F · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-111-section-70f), read 2026-12-29
+  - «No employer shall require HIV antibody or antigen tests as a condition for employment. Whoever violates this section shall be considered to have violated section 2 of chapter 93A.»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- Genetic testing needs prior written consent, and disclosing a genetic test result to anyone but the subject needs informed written consent, with limited research and other exceptions. `us/ma/m-g-l-c-111/s.-70G`
+  - Who: Health facilities, doctors, providers
+  - Law: M.G.L. c. 111, s. 70G · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-111-section-70g), read 2026-12-29
+  - «test any person for genetic information without first obtaining the prior written consent;»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- Employers may not ask applicants or employees about arrests without conviction, certain first misdemeanors, or misdemeanor convictions older than three years (unless there was a later offence), or about some sealed or juvenile records. `us/ma/m-g-l-c-151b/s.-4`
+  - Who: Employers
+  - Law: M.G.L. c. 151B, s. 4 · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-151b-section-4), read 2026-12-29
+  - «an arrest, detention, or disposition regarding any violation of law in which no conviction resulted,»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- They may not answer out-of-state legal demands about lawful reproductive or gender-affirming care, unless federal law requires it or the requester swears the demand is not to enforce another state’s law against that care. `us/ma/shield-act-2-0-st-2025-c-16/s.-6`
+  - Who: Electronic communication and cloud services operating in Massachusetts
+  - Law: Shield Act 2.0, St. 2025, c. 16, s. 6 · [**secondary source, law not read**](https://www.insideprivacy.com/health-privacy/massachusetts-enacts-new-shield-law-expanding-protections-for-certain-health-data/), read 2026-12-29
+  - «from disclosing, in response to a civil or criminal legal request,»
+  - Note: Law firm alert; the act itself was not read (legislature site unreachable). It says section 6 took effect 5 November 2025.
+
+## minors-privacy
+
+- Addictive feeds, autoplay, infinite scroll and precise location sharing are off by default for minors, and push notifications stop from midnight to 6 a.m. **[adopted, applies 2028-01-01]** `us/ma/st-2026-s-3315-m-g-l-c-93m/c.-93M-s.-2(b)-(c)`
+  - Who: Social media platforms, users under 18
+  - Law: St. 2026, S.3315, M.G.L. c. 93M, c. 93M s. 2(b)-(c) · [**secondary source, law not read**](https://masslegalresources.com/2026/12/15/massachusetts-school-cellphone-ban-social-media-under-14/), read 2026-12-29
+  - «Covered platforms must turn off addictive feeds, autoplay, infinite scroll and precise location sharing by default for minors,»
+  - Note: Signed 17 December 2026 (S.3315, new chapter 93M). Secondary summary; the law itself was not read (legislature site unreachable, mass.gov refuses).
+
+## minors-online
+
+- Children under 14 may not create or hold accounts; a parent’s consent is no exception. **[adopted, applies 2028-01-01]** `us/ma/st-2026-s-3315-m-g-l-c-93m/c.-93M-s.-2(a)`
+  - Who: Social media platforms with addictive features and heavy minor use
+  - Law: St. 2026, S.3315, M.G.L. c. 93M, c. 93M s. 2(a) · [**secondary source, law not read**](https://masslegalresources.com/2026/12/15/massachusetts-school-cellphone-ban-social-media-under-14/), read 2026-12-29
+  - «covered platforms must keep anyone under 14 from creating or holding an account. A parent’s consent does not create an exception.»
+  - Note: Signed 17 December 2026 (S.3315, new chapter 93M). Secondary summary; the law itself was not read (legislature site unreachable, mass.gov refuses).
+- Platforms must use reasonable methods to tell whether a user is under 18. Anyone who declines the check keeps the minor default settings and cannot change them. **[adopted, applies 2028-01-01]** `us/ma/st-2026-s-3315-m-g-l-c-93m/c.-93M-s.-2(b)`
+  - Who: All Massachusetts users of social media platforms, adults too
+  - Law: St. 2026, S.3315, M.G.L. c. 93M, c. 93M s. 2(b) · [**secondary source, law not read**](https://masslegalresources.com/2026/12/21/massachusetts-social-media-law-adults-age-check/), read 2026-12-29
+  - «A user can decline that age check. But anyone who declines, of any age, gets the same default settings as a minor.»
+  - Note: Signed 17 December 2026 (S.3315, new chapter 93M). Secondary summary; the law itself was not read (legislature site unreachable, mass.gov refuses).
+- The Attorney General writes age-check rules: at least one method without government ID or biometrics that keeps the user anonymous to the platform; age-check data deleted right after the decision. **[adopted, applies 2028-01-01]** `us/ma/st-2026-s-3315-m-g-l-c-93m/c.-93M-s.-3`
+  - Who: Platforms; Attorney General
+  - Law: St. 2026, S.3315, M.G.L. c. 93M, c. 93M s. 3 · [**secondary source, law not read**](https://masslegalresources.com/2026/12/21/massachusetts-social-media-law-adults-age-check/), read 2026-12-29
+  - «at least 1 method that does not rely on government issued identification or a user’s biometric data»
+  - Note: Signed 17 December 2026 (S.3315, new chapter 93M). Secondary summary; the law itself was not read (legislature site unreachable, mass.gov refuses).
+- Only the Attorney General can enforce, with fines up to $5,000 per noncompliant account. **[adopted, applies 2028-01-01]** `us/ma/st-2026-s-3315-m-g-l-c-93m/enforcement`
+  - Who: Social media platforms
+  - Law: St. 2026, S.3315, M.G.L. c. 93M, enforcement · [**secondary source, law not read**](https://masslegalresources.com/2026/12/21/massachusetts-social-media-law-adults-age-check/), read 2026-12-29
+  - «Enforcement: Only the attorney general can sue. Fines run up to $5,000 per noncompliant account.»
+  - Note: Signed 17 December 2026 (S.3315, new chapter 93M). Secondary summary; the law itself was not read (legislature site unreachable, mass.gov refuses).
+
+## contract-capacity
+
+- Full legal capacity starts at 18. No general statute read gives a set period for a minor to cancel a contract; that is left to case law, which was not read. `us/ma/m-g-l-c-231/s.-85P`
+  - Who: Everyone
+  - Law: M.G.L. c. 231, s. 85P · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-231-section-85p), read 2026-12-29
+  - «any person who has reached the age of eighteen shall with respect to any transaction governed by the law of the commonwealth, be deemed of full legal capacity»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- In statutes, "minor" means under 18, and "adult" and "age of majority" mean 18. `us/ma/m-g-l-c-4/s.-7`
+  - Who: All Massachusetts statutes
+  - Law: M.G.L. c. 4, s. 7 · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-4-section-7), read 2026-12-29
+  - «shall mean any person under eighteen years of age. Forty-ninth, "Full age'' shall mean eighteen years of age or older.»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+
+## biometrics
+
+- No national rule found. No biometric privacy statute found; the breach law definition of personal information has no biometric element. Searches and the definitions read only. Looked in: [1](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-93h-section-1), [2](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-93h-section-3)
+
+## assessments-officer
+
+- Keep a written information security program with administrative, technical and physical safeguards, sized to the business, and designate one or more employees to run it. `us/ma/201-cmr-17-00/201-CMR-17.03`
+  - Who: Anyone owning or licensing residents personal information, employers included
+  - Law: 201 CMR 17.00, 201 CMR 17.03 · [private copy of the text](https://www.law.cornell.edu/regulations/massachusetts/201-CMR-17-03), read 2026-12-29
+  - «Designating one or more employees to maintain the comprehensive information security program;»
+  - Note: Read in the Legal Information Institute copy of the regulation; mass.gov refuses automated access.
+- The program must identify and assess foreseeable risks and improve safeguards, including staff training, compliance and failure detection. There is no separate privacy impact assessment or data protection officer duty in the texts read. `us/ma/201-cmr-17-00/201-CMR-17.03#2`
+  - Who: Same
+  - Law: 201 CMR 17.00, 201 CMR 17.03 · [private copy of the text](https://www.law.cornell.edu/regulations/massachusetts/201-CMR-17-03), read 2026-12-29
+  - «Identifying and assessing reasonably foreseeable internal and external risks to the security, confidentiality, and/or integrity of any electronic, paper or other records»
+  - Note: Read in the Legal Information Institute copy of the regulation; mass.gov refuses automated access.
+- Pick service providers able to protect the data and require them by contract to keep appropriate security measures. `us/ma/201-cmr-17-00/201-CMR-17.03#3`
+  - Who: Same, when using vendors
+  - Law: 201 CMR 17.00, 201 CMR 17.03 · [private copy of the text](https://www.law.cornell.edu/regulations/massachusetts/201-CMR-17-03), read 2026-12-29
+  - «Taking reasonable steps to select and retain third-party service providers that are capable of maintaining»
+  - Note: Read in the Legal Information Institute copy of the regulation; mass.gov refuses automated access.
+
+## opt-out-signals
+
+- No national rule found. No law requiring browser opt-out signals; it would depend on the pending privacy bill. Looked in: [1](https://bytewire.news/advocates-urge-massachusetts-lawmakers-to-ban-data-sales-add-enforcement-in-privacy-bill/), [2](https://commonwealthbeacon.org/opinion/to-maximize-privacy-protection-new-data-privacy-law-must-include-a-private-right-of-action/)
+
+## breach
+
+- Notify the Attorney General, the director of consumer affairs and each affected resident as soon as practicable and without unreasonable delay; no fixed number of days. Holders that do not own the data must tell the owner and cooperate. `us/ma/m-g-l-c-93h/s.-3`
+  - Who: Anyone owning or licensing residents personal information
+  - Law: M.G.L. c. 93H, s. 3 · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-93h-section-3), read 2026-12-29
+  - «to the attorney general, the director of consumer affairs and business regulation and to such resident, in accordance with this chapter.»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- The regulator notice states the nature of the breach, numbers affected, data types, whether a written security program exists and steps taken. The resident notice must explain police report and free security freeze, and must not state the nature of the breach or the number affected. `us/ma/m-g-l-c-93h/s.-3#2`
+  - Who: Same
+  - Law: M.G.L. c. 93H, s. 3 · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-93h-section-3), read 2026-12-29
+  - «right to obtain a police report;»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- "Personal information" is a name with a Social Security number, driver’s licence or state ID number, or financial account or card number. A breach needs a substantial risk of identity theft or fraud; encrypted data counts only if the key is also compromised. `us/ma/m-g-l-c-93h/s.-1`
+  - Who: Definition
+  - Law: M.G.L. c. 93H, s. 1 · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-93h-section-1), read 2026-12-29
+  - «in combination with any 1 or more of the following data elements that relate to such resident: (a) Social Security number;»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- Offer affected residents at least 18 months of free credit monitoring (42 months for consumer reporting agencies), without making them waive the right to sue. `us/ma/m-g-l-c-93h/s.-3A`
+  - Who: Anyone whose breach includes Social Security numbers
+  - Law: M.G.L. c. 93H, s. 3A · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-93h-section-3a), read 2026-12-29
+  - «credit monitoring services at no cost to said resident for a period of not less than 18 months;»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- Shred, burn or redact paper and destroy or erase electronic media so data cannot be reconstructed. Fines up to $100 per person affected, $50,000 per improper disposal, sued by the Attorney General. `us/ma/m-g-l-c-93i/s.-2`
+  - Who: Anyone disposing of records with personal information
+  - Law: M.G.L. c. 93I, s. 2 · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-93i-section-2), read 2026-12-29
+  - «shall be subject to a civil fine of not more than $100 per data subject affected, provided said fine shall not exceed $50,000 for each instance of improper disposal.»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- Computer security must include authentication controls, access restriction and encryption of personal information sent over public or wireless networks and stored on laptops and portable devices. `us/ma/201-cmr-17-00/201-CMR-17.04`
+  - Who: Anyone storing or sending personal information electronically
+  - Law: 201 CMR 17.00, 201 CMR 17.04 · [private copy of the text](https://www.law.cornell.edu/regulations/massachusetts/201-CMR-17-04), read 2026-12-29
+  - «Encryption of all transmitted records and files containing personal information that will travel across public networks,»
+  - Note: Read in the Legal Information Institute copy of the regulation; mass.gov refuses automated access.
+
+## tracking-notice
+
+- Secretly hearing or recording a wire or oral communication without prior authority from all parties is a crime; consent of one party is not enough. Aggrieved people can also sue. `us/ma/m-g-l-c-272/s.-99`
+  - Who: Everyone who records calls or conversations
+  - Law: M.G.L. c. 272, s. 99 · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-272-section-99), read 2026-12-29
+  - «means to secretly hear, secretly record, or aid another to secretly hear or secretly record the contents of any wire or oral communication»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- An aggrieved person can sue for actual damages, at least $100 per day of violation or $1,000, whichever is higher, punitive damages and reasonable legal fees. `us/ma/m-g-l-c-272/s.-99#2`
+  - Who: People recorded unlawfully
+  - Law: M.G.L. c. 272, s. 99 · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-272-section-99), read 2026-12-29
+  - «liquidated damages computed at the rate of $100 per day for each day of violation or $1000, whichever is higher;»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- The Supreme Judicial Court held that the wiretap act does not clearly reach tracking of a visitor’s browsing of published website information. It did not decide that tracking is lawful under other laws. `us/ma/vita-v-new-england-baptist/holding`
+  - Who: Website operators using pixels and trackers
+  - Law: Vita v. New England Baptist Hospital, SJC-13542 (24 October 2024), holding · [**secondary source, law not read**](https://www.pierceatwood.com/alerts/massachusetts-supreme-judicial-court-rejects-wiretap-claims-based-website-tracking), read 2026-12-29
+  - «the highest court in Massachusetts has rejected the theory that third-party website tracking technology violates»
+  - Note: Law firm alert; the opinion itself was not read (court and case-law sites refused access).
+- Anyone has a right against unreasonable, substantial or serious interference with privacy; the Superior Court can order it stopped and award damages. `us/ma/m-g-l-c-214/s.-1B`
+  - Who: Everyone
+  - Law: M.G.L. c. 214, s. 1B · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-214-section-1b), read 2026-12-29
+  - «A person shall have a right against unreasonable, substantial or serious interference with his privacy.»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- Do not write, or require the customer to write, personal identification such as an address or phone number on the card transaction form, unless the card issuer requires it; shipping, delivery, installation and voluntary warranty data are allowed. `us/ma/m-g-l-c-93/s.-105`
+  - Who: Businesses accepting credit cards
+  - Law: M.G.L. c. 93, s. 105 · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-93-section-105), read 2026-12-29
+  - «shall write, cause to be written or require that a credit card holder write personal identification information, not required by the credit card issuer, on the credit card transaction form.»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- *Opinion, not law.* How much exposure does website tracking still carry after Vita? Kirk J. Nahra (WilmerHale, 2024-11-05): Vita is a major win that should cut pixel wiretap suits, but other states and regulators may still pursue tracking, so the risk has not gone away. [Massachusetts Supreme Court Narrows Scope of State’s Wiretapping Law](https://www.wilmerhale.com/en/insights/blogs/wilmerhale-privacy-and-cybersecurity-law/20241105-massachusetts-supreme-court-narrows-scope-of-states-wiretapping-law)
+
+## data-brokers
+
+- No national rule found. No data broker registration or sale law found in web searches; advocates were still asking for a sales ban in the pending bill. Looked in: [1](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-93h-section-1), [2](https://bytewire.news/advocates-urge-massachusetts-lawmakers-to-ban-data-sales-add-enforcement-in-privacy-bill/)
+
+## auto-renewal
+
+- Before acceptance of a trial offer, state in writing the charges, products, how to cancel, the date to cancel by and the charge date. `us/ma/940-cmr-38-00/940-CMR-38.05`
+  - Who: Anyone selling to Massachusetts consumers with renewals, memberships, free trials
+  - Law: 940 CMR 38.00, 940 CMR 38.05 · [private copy of the text](https://www.law.cornell.edu/regulations/massachusetts/940-CMR-38-05), read 2026-12-29
+  - «the calendar date by which the consumer must reject or cancel the Trial Offer in order to avoid incurring a financial obligation;»
+  - Note: Read in the Legal Information Institute copy of the regulation; mass.gov refuses automated access. The regulation applies to conduct from 2 September 2025.
+- Before purchase, disclose in writing that the consumer will be charged, that charges recur unless stopped, and how to cancel. `us/ma/940-cmr-38-00/940-CMR-38.05#2`
+  - Who: Same, negative option features
+  - Law: 940 CMR 38.00, 940 CMR 38.05 · [private copy of the text](https://www.law.cornell.edu/regulations/massachusetts/940-CMR-38-05), read 2026-12-29
+  - «that the charges will occur on a recurring basis, unless the consumer timely takes steps to prevent or stop such charges;»
+  - Note: Read in the Legal Information Institute copy of the regulation; mass.gov refuses automated access.
+- Give a simple way to cancel that stops charges immediately and is at least as easy to access and use as the way the consumer signed up. `us/ma/940-cmr-38-00/940-CMR-38.05#3`
+  - Who: Same
+  - Law: 940 CMR 38.00, 940 CMR 38.05 · [private copy of the text](https://www.law.cornell.edu/regulations/massachusetts/940-CMR-38-05), read 2026-12-29
+  - «must be at least as easy to access and use as the method the consumer used to initiate the Negative Option Feature.»
+  - Note: Read in the Legal Information Institute copy of the regulation; mass.gov refuses automated access.
+- Send written notice 5 to 30 days before the cancel-by date, with obligations, products, cancellation method, deadline and charge date. `us/ma/940-cmr-38-00/940-CMR-38.05#4`
+  - Who: Terms longer than 31 days
+  - Law: 940 CMR 38.00, 940 CMR 38.05 · [private copy of the text](https://www.law.cornell.edu/regulations/massachusetts/940-CMR-38-05), read 2026-12-29
+  - «failing to provide the consumer written notice within no more than 30 and no fewer than five calendar days prior to the date upon which the consumer must cancel»
+  - Note: Read in the Legal Information Institute copy of the regulation; mass.gov refuses automated access.
+- Either give the pre-deadline notice, or each time the consumer is charged give the amount and how to cancel. `us/ma/940-cmr-38-00/940-CMR-38.05#5`
+  - Who: Terms of 31 days or less
+  - Law: 940 CMR 38.00, 940 CMR 38.05 · [private copy of the text](https://www.law.cornell.edu/regulations/massachusetts/940-CMR-38-05), read 2026-12-29
+  - «at least as frequently as the consumer is charged, the amount the consumer has been charged at auto renewal and instructions»
+  - Note: Read in the Legal Information Institute copy of the regulation; mass.gov refuses automated access.
+
+## memberships
+
+- "Health club" covers any facility offering instruction or training for fitness or well-being, including gyms, studios, tennis clubs and martial arts schools; contracts for these services follow sections 78A to 88. `us/ma/m-g-l-c-93/s.-78`
+  - Who: Gyms, studios, martial arts schools, weight control centres, instruction and coaching
+  - Law: M.G.L. c. 93, s. 78 · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-93-section-78), read 2026-12-29
+  - «Such term shall include, but not be limited to, health spas, sports, tennis, racquet ball, platform tennis and health clubs, figure salons, health studios, gymnasiums,»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- No lifetime contracts; maximum term 36 months (renewable up to 36). Payments may not run more than one month past the term, in equal instalments not more often than monthly; assignment to another club needs written consent. `us/ma/m-g-l-c-93/s.-80`
+  - Who: Health club sellers
+  - Law: M.G.L. c. 93, s. 80 · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-93-section-80), read 2026-12-29
+  - «No contract for health club services shall be for a term longer than thirty-six months,»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- The buyer can cancel within three business days of receiving the contract or payment receipt, by hand or certified or registered mail; all money is refunded within 15 business days. The notice must be in the contract in 10-point bold and posted. `us/ma/m-g-l-c-93/s.-81`
+  - Who: Members
+  - Law: M.G.L. c. 93, s. 81 · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-93-section-81), read 2026-12-29
+  - «such contract may be cancelled within three business days after the date of receipt by the buyer of a copy of the written contract»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- Later cancellation is allowed on death, disability of over three months, closure or substantial change of the club, or a move of home or workplace over 25 miles from the seller’s clubs without a substitute club. `us/ma/m-g-l-c-93/s.-82`
+  - Who: Members
+  - Law: M.G.L. c. 93, s. 82 · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-93-section-82), read 2026-12-29
+  - «the buyer may also cancel if he moves his residence to a location more than twenty-five miles from a health club operated by the seller»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- Keep a surety bond of $25,000 per location (contracts up to 24 months) or $100,000 (25 to 36 months), filed with the Secretary of State. `us/ma/m-g-l-c-93/s.-79`
+  - Who: Health clubs in their first five years
+  - Law: M.G.L. c. 93, s. 79 · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-93-section-79), read 2026-12-29
+  - «The principal sum of the bond shall be either twenty-five thousand dollars, for each health club location or facility that sells contracts for terms not greater than twenty-four months,»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- Misrepresenting facilities, staff, prices or cancellation rights, or failing to post all courses, membership prices and discounts on the premises, is an unfair practice. `us/ma/m-g-l-c-93/s.-84`
+  - Who: Health clubs
+  - Law: M.G.L. c. 93, s. 84 · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-93-section-84), read 2026-12-29
+  - «fail to clearly and conspicuously post on its health club premises all of its courses and membership prices, discounts, sales or offers;»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- Injured members can sue for damages, multiple damages and legal fees as under chapter 93A. `us/ma/m-g-l-c-93/s.-86`
+  - Who: Members and the Attorney General
+  - Law: M.G.L. c. 93, s. 86 · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-93-section-86), read 2026-12-29
+  - «may bring an action for recovery of damages or other relief, including injunctive relief, multiple damages and attorney»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+
+## cooling-off
+
+- The buyer may cancel until midnight of the third business day, in writing. The written agreement needs a ten-point bold notice and duplicate cancellation forms; services may not start in the window. `us/ma/m-g-l-c-93/s.-48`
+  - Who: Consumer sales over $25 signed away from the seller’s address
+  - Law: M.G.L. c. 93, s. 48 · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-93-section-48), read 2026-12-29
+  - «provided the buyer, not later than midnight of the third business day following execution of the agreement, notifies the seller or lessor that he is canceling,»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- The seller must also say orally at signing that the buyer can cancel; a missing term or copy keeps the right open; breach is also a chapter 93A violation. `us/ma/m-g-l-c-93/s.-48#2`
+  - Who: Same
+  - Law: M.G.L. c. 93, s. 48 · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-93-section-48), read 2026-12-29
+  - «The seller or lessor shall inform the buyer orally, at the time he signs the agreement, of his right to cancel»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- At first contact the seller may not hide the sales purpose; misleading claims about the product or the discount are unfair practices. `us/ma/940-cmr-3-00/940-CMR-3.09`
+  - Who: Door to door and home improvement sellers
+  - Law: 940 CMR 3.00, 940 CMR 3.09 · [private copy of the text](https://www.law.cornell.edu/regulations/massachusetts/940-CMR-3-09), read 2026-12-29
+  - «use any misrepresentation, or fail to state any material fact which has the capacity or tendency to disguise, hide, or fail to inform the purchaser of the purpose of the contact;»
+  - Note: Read in the Legal Information Institute copy of the regulation; mass.gov refuses automated access.
+
+## pricing
+
+- The junk fee, trial and subscription rules apply from 2 September 2025. `us/ma/940-cmr-38-00/effective-date`
+  - Who: Businesses advertising or selling into Massachusetts
+  - Law: 940 CMR 38.00, effective date · [**secondary source, law not read**](https://www.hinshawlaw.com/a/web/4pxziLEcdXzHntMkCzJ9dQ/law360-new-mass-junk-fee-regs-will-be-felt-across-industries.pdf), read 2026-12-29
+  - «The regulations are effective beginning September 2, 2025 for businesses engaged in advertising, marketing, solicitation, or offering»
+  - Note: Law firm article; the Attorney General page was refused.
+- Show the total price, with all mandatory fees, clearly from the first time any price is shown; taxes and shipping may be left out. `us/ma/940-cmr-38-00/940-CMR-38.04`
+  - Who: All consumer products, memberships and subscriptions included
+  - Law: 940 CMR 38.00, 940 CMR 38.04 · [private copy of the text](https://www.law.cornell.edu/regulations/massachusetts/940-CMR-38-04), read 2026-12-29
+  - «failing to disclose Clearly and Conspicuously, at the time of the initial presentation of the price of any Product, or any subsequent presentation thereafter, the Total Price»
+  - Note: Read in the Legal Information Institute copy of the regulation; mass.gov refuses automated access.
+- Disclose the total price before asking for any personal information, including billing details, except as needed for underwriting. `us/ma/940-cmr-38-00/940-CMR-38.04#2`
+  - Who: Same
+  - Law: 940 CMR 38.00, 940 CMR 38.04 · [private copy of the text](https://www.law.cornell.edu/regulations/massachusetts/940-CMR-38-04), read 2026-12-29
+  - «prior to requiring a consumer to provide any personal information, including billing information,»
+  - Note: Read in the Legal Information Institute copy of the regulation; mass.gov refuses automated access.
+- No surcharge may be added for paying by credit card; discounts for cash are allowed. `us/ma/m-g-l-c-140d/s.-28A`
+  - Who: All sellers
+  - Law: M.G.L. c. 140D, s. 28A · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-140d-section-28a), read 2026-12-29
+  - «No seller in any sales transaction may impose a surcharge on a cardholder who elects to use a credit card in lieu of payment by cash,»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- Stores may not require payment by credit and must accept legal tender. `us/ma/m-g-l-c-255d/s.-10A`
+  - Who: Retail establishments
+  - Law: M.G.L. c. 255D, s. 10A · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-255d-section-10a), read 2026-12-29
+  - «All such retail establishments must accept legal tender when offered as payment by the buyer.»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+
+## gift-cards
+
+- Cards stay valid at least 7 years, with issue and expiry date shown; without a marked or available expiry date they never expire. `us/ma/m-g-l-c-200a/s.-5D`
+  - Who: Sellers of gift certificates and gift cards
+  - Law: M.G.L. c. 200A, s. 5D · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-200a-section-5d), read 2026-12-29
+  - «shall be valid for not less than 7 years after its date of issuance.»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- Non-reloadable card used for 90 per cent or more: holder may take the rest in cash. Reloadable card with $5 or less left: same choice. `us/ma/m-g-l-c-200a/s.-5D#2`
+  - Who: Same
+  - Law: M.G.L. c. 200A, s. 5D · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-200a-section-5d), read 2026-12-29
+  - «has been redeemed for at least 90 per cent of its face value shall make an election to receive the balance in cash»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- Gift certificate includes stored-value cards and merchandise credits; cards usable with many unaffiliated sellers are excluded. `us/ma/m-g-l-c-255d/s.-1`
+  - Who: Definition
+  - Law: M.G.L. c. 255D, s. 1 · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-255d-section-1), read 2026-12-29
+  - «A gift certificate shall include an electronic card with a banked dollar value, a merchandise credit,»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+
+## marketing
+
+- No unsolicited sales calls to numbers on the state do-not-call list, between 8 p.m. and 8 a.m., by fax, or with recorded messages. `us/ma/m-g-l-c-159c/s.-3`
+  - Who: Telemarketing to residents
+  - Law: M.G.L. c. 159C, s. 3 · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-159c-section-3), read 2026-12-29
+  - «to be received between the hours of 8:00 p.m. and 8:00 a.m., local time, at the consumer's location;»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- Calls to an existing customer are not "unsolicited" until the customer says to stop; calls on request or about an open contract are also excluded. The definitions read speak of calls, not text messages. `us/ma/m-g-l-c-159c/s.-1`
+  - Who: Definition
+  - Law: M.G.L. c. 159C, s. 1 · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-159c-section-1), read 2026-12-29
+  - «to an existing customer unless such customer has stated to the telephone solicitor that such customer no longer wishes to receive the telephonic sales calls»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- Within the first minute and before any payment, say it is a sales call, name the telemarketer and seller and describe the goods; give total cost, conditions and refund policy before payment. `us/ma/m-g-l-c-159c/s.-5A`
+  - Who: Telemarketers
+  - Law: M.G.L. c. 159C, s. 5A · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-159c-section-5a), read 2026-12-29
+  - «shall disclose all of the following information within the first minute of a telephonic sales call»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- Attorney General penalties up to $5,000 per knowing violation (at least $1,500 if the consumer is 65 or older). A person called more than once in 12 months can sue for actual loss or up to $5,000. `us/ma/m-g-l-c-159c/s.-8`
+  - Who: Violators; people called twice or more in 12 months; Attorney General
+  - Law: M.G.L. c. 159C, s. 8 · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-159c-section-8), read 2026-12-29
+  - «A person who has received more than 1 unsolicited telephonic sales call within a 12–month period»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+
+## consumer-act
+
+- Unfair methods of competition and unfair or deceptive acts are unlawful, read with FTC Act case law as a guide. `us/ma/m-g-l-c-93a/s.-2`
+  - Who: All trade or commerce
+  - Law: M.G.L. c. 93A, s. 2 · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-93a-section-2), read 2026-12-29
+  - «Unfair methods of competition and unfair or deceptive acts or practices in the conduct of any trade or commerce are hereby declared unlawful.»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- Send a written demand at least 30 days before suing. Recovery is actual damages or $25, and two to three times that for willful or knowing violations or a bad-faith refusal to settle, plus legal fees; class actions possible. `us/ma/m-g-l-c-93a/s.-9`
+  - Who: Consumers and other non-business claimants
+  - Law: M.G.L. c. 93A, s. 9 · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-93a-section-9), read 2026-12-29
+  - «up to three but not less than two times such amount if the court finds that the use or employment of the act or practice was a willful or knowing violation»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- A business that loses money to another’s unfair practice can sue for damages and an injunction. `us/ma/m-g-l-c-93a/s.-11`
+  - Who: Businesses injured by other businesses
+  - Law: M.G.L. c. 93A, s. 11 · [private copy of the text](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-93a-section-11), read 2026-12-29
+  - «Any person who engages in the conduct of any trade or commerce and who suffers any loss of money or property,»
+  - Note: Read in a private consolidated copy (Servanda); the legislature site timed out.
+- Failing to disclose a fact that might have stopped the buyer, breaking a consumer protection rule of the state, or breaking federal consumer law is also a chapter 93A violation. `us/ma/940-cmr-3-00/940-CMR-3.16`
+  - Who: All trade or commerce
+  - Law: 940 CMR 3.00, 940 CMR 3.16 · [private copy of the text](https://www.law.cornell.edu/regulations/massachusetts/940-CMR-3-16), read 2026-12-29
+  - «fails to disclose to a buyer or prospective buyer any fact, the disclosure of which may have influenced the buyer or prospective buyer not to enter into the transaction;»
+  - Note: Read in the Legal Information Institute copy of the regulation; mass.gov refuses automated access.
+- No claim or omission that tends to deceive buyers in a material respect. `us/ma/940-cmr-3-00/940-CMR-3.05`
+  - Who: Sellers and advertisers
+  - Law: 940 CMR 3.00, 940 CMR 3.05 · [private copy of the text](https://www.law.cornell.edu/regulations/massachusetts/940-CMR-3-05), read 2026-12-29
+  - «No claim or representation shall be made by any means concerning a product which directly, or by implication, or by failure to adequately disclose additional relevant information,»
+  - Note: Read in the Legal Information Institute copy of the regulation; mass.gov refuses automated access.
+
+## ai
+
+- The Attorney General says existing law covers AI: false claims about a system, misleading deepfakes, voice cloning or chatbots, and unfit or defective systems can violate chapter 93A. `us/ma/attorney-general-advisory-on-ai/chapter-93A`
+  - Who: Developers, suppliers and users of AI systems
+  - Law: Attorney General Advisory on AI (April 2024), chapter 93A · [**secondary source, law not read**](https://www.manatt.com/insights/newsletters/client-alert/massachusetts-attorney-general-issues-advisory-on), read 2026-12-29
+  - «Misrepresenting a person’s audio or video content for the purpose of deceiving another, including the misleading use of deepfakes, voice cloning or chatbots;»
+  - Note: Attorney General advisory of 16 April 2024, read through a law firm summary; the advisory itself was not read (mass.gov refuses).
+- AI systems must meet the data security and breach law, and may not use discriminatory inputs or produce discriminatory results. `us/ma/attorney-general-advisory-on-ai/data-security-and-discrimination`
+  - Who: Same
+  - Law: Attorney General Advisory on AI (April 2024), data security and discrimination · [**secondary source, law not read**](https://www.manatt.com/insights/newsletters/client-alert/massachusetts-attorney-general-issues-advisory-on), read 2026-12-29
+  - «The Advisory makes clear that the state data security law applies to AI systems,»
+  - Note: Attorney General advisory of 16 April 2024, read through a law firm summary; the advisory itself was not read (mass.gov refuses).

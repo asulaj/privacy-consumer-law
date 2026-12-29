@@ -46,6 +46,8 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Louisiana](../us/la.md) | A contract by a person lacking capacity is relatively null and only that person or the legal representative may rescind it. | Same | Art. 1919 |
 | [Maine](../us/me.md) | In statutes, an adult is a person who has reached 18; full age is 18 and over. Under-18s are minors (the right to void contracts is case law, not read). | All ages | 1 M.R.S. 72(1), (2-B) |
 | [Maryland](../us/md.md) | Majority is 18; a person 18 or older has full legal capacity unless a statute says otherwise. A statutory rule on a minor's right to cancel was not found. | Everyone | 1-401(a) |
+| [Massachusetts](../us/ma.md) | Full legal capacity starts at 18. No general statute read gives a set period for a minor to cancel a contract; that is left to case law, which was not read. | Everyone | s. 85P |
+| [Massachusetts](../us/ma.md) | In statutes, "minor" means under 18, and "adult" and "age of majority" mean 18. | All Massachusetts statutes | s. 7 |
 | [Michigan](../us/mi.md) | A person is an adult for all purposes, including contracts, at 18. | everyone contracting with young people | MCL 722.52(1) |
 | [Minnesota](../us/mn.md) | A minor is under 18; adulthood begins at 18. | All | 645.451 subd. 2-3 |
 | [Mississippi](../us/ms.md) | From 1 July 2023 anyone 18 or older can make binding contracts affecting personal property, mortgages and real property, although the general age of majority in statutes remains 21. | all businesses contracting with 18-20 year olds | § 1; Miss. Code § 93-19-13 |

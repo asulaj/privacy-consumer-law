@@ -33,6 +33,12 @@ Generated from the data files: do not edit.
   - Do: When a price display is challenged, propose a concrete fix with a deadline; better, show the reference price and the real reduction from the start.
   - GVH · Hungarian Unfair Commercial Practices Act · [source](https://www.gvh.hu/en/press_room/press_releases/press-releases-2025/about-you-to-pay-more-than-one-billion-forints-to-hungarians), read 2026-12-29
   - «Investigations into CCC and Answear concluded with accepted commitments, under which both operators pledged to enhance price display practices»
+- Fitness24Seven (gym chain, FI, 2025) [unknown] `cases/north/68`
+  - What: While its two-month notice clause went to the Market Court, the chain undertook to stop advertising open-ended memberships by a zero joining fee or one price component alone and to state the monthly fee with it.
+  - Why: A highlighted part of the price gives a wrong picture without the recurring cost.
+  - Do: Wherever a joining fee discount appears, show the monthly fee beside it.
+  - Consumer Ombudsman (KKV), KKV press release · Finnish Consumer Protection Act · [source](https://www.kkv.fi/en/current/press-releases/consumer-ombudsman-takes-fitness24sevens-two-month-termination-clause-to-the-market-court/), read 2026-12-29
+  - «Fitness24Seven undertook to change its marketing so that open-ended gym memberships will no longer be advertised solely by»
 - Vinted (second-hand marketplace, EU, 2024-06-18) `cases/eu/59`
   - What: Vinted now shows the total price including the automatic buyer protection fee, drops 'free' ads and explains refunds, seller identity checks and ratings. It did not accept the request on delivery fees.
   - Why: A fee added at checkout without warning misled consumers.
@@ -54,6 +60,30 @@ Generated from the data files: do not edit.
   - Do: If a discount needs marketing consent or e-billing, show the base price, the discount and its condition on the first screen, not at the end of checkout.
   - UOKiK · Act on competition and consumer protection (unfair market practices) · [source](https://uokik.gov.pl/en/discounted-price-in-the-advert-but-not-on-the-bill-netia-fined-over-pln-16-million), read 2026-12-29
   - «The prices presented in advertisements and during conversations with sales consultants already include these discounts.»
+- not named by the authority (food delivery, DK, 2026-11-19), **DKK 1 500 000** [settled] `cases/north/3`
+  - What: A food delivery platform accepted a fine for advertising 25% off groceries by push message while a cap of 30 kroner made the percentage unreachable.
+  - Why: Consumers could not get the advertised discount because of the conditions.
+  - Do: If a discount is capped, lead with the amount or show the cap with equal prominence; validate the minimum basket against the percentage.
+  - Forbrugerombudsmanden, 25/08547 · Markedsføringsloven · [source](https://forbrugerombudsmanden.dk/find-sager/sager/markedsfoeringsloven/sager-efter-markedsfoeringsloven/prismarkedsfoering/2508547-virksomhed-vedtog-boede-paa-1-5-millioner-kroner-for-vildledende-rabat), read 2026-12-29
+  - «En madleveringsplatform vedtog en bøde på 1,5 millioner kroner for vildledende markedsføring af et rabattilbud.»
+- Apuls ApS (training equipment retail, DK, 2026-09-07), **DKK 425 000** [settled] `cases/north/17`
+  - What: Accepted a fine for offers that ran for months and referred to wrong previous prices; all ten monitored items had been on offer for months.
+  - Why: A price reduced for that long is no longer an offer.
+  - Do: Put an end date on every campaign and have the system stop a product from staying 'on sale' indefinitely.
+  - Forbrugerombudsmanden, Press release 2026-09-07 · Markedsføringsloven; prismærkningsbekendtgørelsen · [source](https://forbrugerombudsmanden.dk/pressemeddelelser/2026/20260907-apuls-betaler-boede-paa-425000-kroner-for-misvisende-tilbud-og-forkerte-foerpriser), read 2026-12-29
+  - «Virksomheden Apuls ApS har accepteret at betale en bøde på 425.000 kroner for vildledende markedsføring»
+- Brown Thomas Arnotts (department stores, IE, 2026-01-26), **EUR 1 000** `cases/north/22`
+  - What: Pleaded guilty to sales pricing breaches; ordered to pay EUR 1 000 to charity and costs, and the case was struck out on payment.
+  - Why: The prior price shown in a sale did not follow the 30-day rule.
+  - Do: Test sale labels against price history before each sale goes live.
+  - District Court (CCPC prosecution), CCPC news 2026-01-26 · Product price indication rules (30-day prior price) · [source](https://www.ccpc.ie/news-and-media/news/article/2026/01/26/brown-thomas-arnotts-pleads-guilty-to-sales-pricing-breaches), read 2026-12-29
+  - «pleaded guilty this morning in Dublin District Court to breaking sales pricing laws.»
+- Elisa Oyj (telecom, FI, 2026) [unknown] `cases/north/29`
+  - What: Prohibited from discount marketing without the 30-day lowest price, under threat of a conditional fine.
+  - Why: A campaign that gives the impression of lower prices is discount marketing even without saying so.
+  - Do: Apply the 30-day price rule to campaign names and Black Friday framing, not only to crossed-out prices.
+  - Market Court, MAO:45/2026 · Finnish Consumer Protection Act · [source](https://www.kkv.fi/en/current/press-releases/market-court-prohibits-elisa-from-circumventing-discount-sale-rules/), read 2026-12-29
+  - «Elisa must comply with the prohibitions under the threat of a 50 000 € fine.»
 - Leen Bakker (furniture webshop, NL, 2025-11-11), **EUR 130 000** [confirmed on appeal] `cases/west/47`
   - What: Advertised discounts against a from-price that was not the real lowest price of the previous 30 days.
   - Why: The discount was fake or smaller; the court confirmed the fine and it is now final.
@@ -66,6 +96,12 @@ Generated from the data files: do not edit.
   - Do: Block publishing a strike-through price that exceeds the 30 day low.
   - ACM · Price indication rules · [source](https://www.acm.nl/nl/publicaties/rechtbank-bevestigt-boetes-acm-voor-nepkortingen-leen-bakker-en-koopjedeal), read 2026-12-29
   - «Koopjedeal kunstmatig ‘van-prijzen’ heeft opgehoogd.»
+- not named by the authority (food retail, DE, 2025-10-09) `cases/north/35`
+  - What: A food discounter advertised a price cut and gave the 30-day lowest price only in a small footnote. The court held the advertising unlawful.
+  - Why: The lowest price of the previous 30 days must be unmistakable, clearly visible and easy to read.
+  - Do: Show the 30-day lowest price next to the discount, in readable size, and compute the percentage from it.
+  - Bundesgerichtshof, I ZR 183/24 · § 11 PAngV · [source](https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2025/2025184.html), read 2026-12-29
+  - «die Werbung mit einer Preisermäßigung unzulässig ist, wenn der niedrigste Gesamtpreis der letzten 30 Tage vor der Preisermäßigung nicht in einer für den Verbraucher unmissverständlichen, klar erkennbaren und gut lesbaren Weise angegeben wird»
 - Marion (mattress TV sales and home visits, IT, 2025-07-23), **EUR 3 000 000** [unknown] `cases/south/38`
   - What: A discount against a price never applied, no lowest price of the last 30 days, then pressure at home to buy more.
   - Why: Misleading price reductions and aggressive selling.
@@ -78,6 +114,12 @@ Generated from the data files: do not edit.
   - Do: Show next to the price what it does not include, the minimum term and the exit fee.
   - FTC · FTC Act §5; ROSCA · [source](https://www.ftc.gov/news-events/news/press-releases/2025/07/ftc-takes-action-against-telemedicine-firm-nextmed-over-charges-it-used-misleading-prices-fake), read 2026-12-29
   - «without adequately disclosing that the price did not include the cost of the actual GLP-1 drug, the cost of the lab work»
+- Lifestyle Sports, DID Electrical and Rath Wood Home & Garden World (retail, IE, 2025-03-10), **EUR 1 000** `cases/north/50`
+  - What: Three retailers pleaded guilty to sale prices not based on the lowest price of the previous 30 days. Each was ordered to give EUR 1 000 to charity and pay costs.
+  - Why: Irish law requires the earlier price shown with a discount to be the 30-day lowest.
+  - Do: Store price history per product and generate the 'was' price from it, never by hand.
+  - District Court (CCPC prosecution), CCPC news 2025-03-10 · European Union (Requirements to Indicate Product Prices) (Amendment) Regulations 2022 · [source](https://www.ccpc.ie/news-and-media/news/article/2025/03/10/lifestyle-sports--did-electrical-and-rath-wood-home---garden-world-plead-guilty-to-sales-pricing-breaches), read 2026-12-29
+  - «were ordered to pay €1,000 each to the Little Flower Penny Dinners charity and to pay the costs of the CCPC.»
 - Ryanair, Vueling, Easyjet, Norwegian and Volotea (low-cost airlines, ES, 2024-11-22), **EUR 178 933 631** [appeal pending] `cases/south/33`
   - What: Fined for cabin-bag surcharges, paid adjacent seats for dependants, no cash at airports, boarding-pass fees and unclear prices; told to stop.
   - Why: Very serious consumer infringements; the fine was based on the illicit profit. Courts have suspended some fines in interim orders.

@@ -4,6 +4,13 @@ Generated from the data files: do not edit.
 
 ## Companies asked first: what the authority answered
 
+- not named by the authority (employment, DK, 2026-09-24) [unknown] `cases/north/13`
+  - Asked: May an employer refuse access to messages it used to dismiss an employee?
+  - What: An employer could refuse a dismissed employee access to material used for the dismissal, but had not given adequate reasons for refusing.
+  - Why: Access can give way to weighty private or public interests, but the refusal must be explained.
+  - Do: When you withhold data from an access reply, record and state the concrete reason.
+  - Datatilsynet (Denmark), 2025-31-2078 · GDPR Art. 12, 15; Databeskyttelsesloven § 22 · [source](https://www.datatilsynet.dk/afgoerelser/afgoerelser/2026/sep/arbejdsgiver-kunne-afslaa-anmodning-om-indsigt), read 2026-12-29
+  - «Arbejdsgiveren havde dog ikke begrundet afslaget tilstrækkeligt over for medarbejderen.»
 - not named by the authority (employer, SI, 2026-07-01) [unknown] `cases/east/31`
   - Asked: May an employer charge a fee for a copy of a pay slip asked for under the right of access?
   - What: An employer asked whether it could charge for the copy.
@@ -25,6 +32,13 @@ Generated from the data files: do not edit.
   - Do: Log which inputs and rules produced each automated decision and be able to explain them in plain words.
   - Court of Justice of the EU, C-203/22 · GDPR Art. 15(1)(h) and 22 · [source](https://publications.europa.eu/resource/cellar/44fa73b1-f4ef-11ef-b7db-01aa75ed71a1.0010.05/DOC_1), read 2026-12-29
   - «the procedure and principles actually applied in order to use, by automated means, the personal data concerning that person with a view to obtaining a specific result»
+- not named by the authority (publishing, IE, 2025) [unknown] `cases/north/53`
+  - Asked: Can a small company refuse an access request because reviewing all the records takes too much work?
+  - What: A small publisher refused a very broad access request as excessive. The authority told it to release the data in batches instead.
+  - Why: A large volume and the work of reviewing it are not grounds for refusal.
+  - Do: Build export tools that can deliver large access requests in stages; volume alone is no defence.
+  - Data Protection Commission, Case Studies 2025, Case Study 3 · GDPR Art. 12(5), 15 · [source](https://www.dataprotection.ie/sites/default/files/uploads/2026-06/DPC-Case-Studies-Booklet-2025-Final.pdf), read 2026-12-29
+  - «The fact that a large volume of records containing personal data exists, and that its review requires a large dedication of resources, is not a valid reason for refusing a Subject Access Request»
 - not named by the Court (dental practice, EU, 2023-10-26) `cases/eu/15`
   - Asked: May a patient be charged for a first copy of medical records requested to prepare a claim?
   - What: A dentist would hand over a patient's records only if the patient paid the copying cost, as national law allowed.
@@ -46,6 +60,13 @@ Generated from the data files: do not edit.
   - Do: Keep a per-person log of which recipients got data, not just recipient categories, and include it in the access export.
   - Court of Justice of the EU, C-154/21 · GDPR Art. 15(1)(c) · [source](https://publications.europa.eu/resource/cellar/5fbe0370-925f-11ed-b508-01aa75ed71a1.0011.05/DOC_1), read 2026-12-29
   - «an obligation on the part of the controller to provide the data subject with the actual identity of those recipients»
+- unnamed state assemblymember (asked for the opinion) (businesses that profile consumers, US-CA, 2022-03-10) `cases/us/58`
+  - Asked: Does the right to know cover internally generated inferences?
+  - What: A legislator asked whether the right to know covers what a business infers about a person. The Attorney General said yes.
+  - Why: Inferences are personal information; trade-secret algorithms need not be disclosed, but the results about the person must be.
+  - Do: Include scores, segments and predictions about a person in the access export, unless a specific legal exception applies.
+  - California Attorney General, Opinion 20-303 · CCPA, Civil Code § 1798.110 · [source](https://oag.ca.gov/system/files/opinions/pdfs/20-303.pdf), read 2026-12-29
+  - «a consumer has the right to know internally generated inferences about that consumer, unless a business can demonstrate that a statutory exception to the Act applies»
 
 ## Done right
 
@@ -55,27 +76,81 @@ Generated from the data files: do not edit.
   - Do: Offer a redacted transcript export for recorded calls instead of refusing access.
   - Garante per la protezione dei dati personali, Newsletter n. 549 · GDPR art. 15 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10272004), read 2026-12-29
   - «può essere soddisfatta anche mediante la consegna della trascrizione della conversazione»
+- not named by the authority (healthcare, IE, 2025) [unknown] `cases/north/54`
+  - What: A doctor charged an administrative fee for a repeat request for identical records made shortly after the first. The authority accepted the reason.
+  - Why: The first copy is free; a fee for a manifestly unfounded or excessive repeat must be justified.
+  - Do: Keep a log of past exports so you can show a request repeats one already answered; never charge for the first.
+  - Data Protection Commission, Case Studies 2025, Case Study 5 · GDPR Art. 12(5) · [source](https://www.dataprotection.ie/sites/default/files/uploads/2026-06/DPC-Case-Studies-Booklet-2025-Final.pdf), read 2026-12-29
+  - «as this request was a repeat request for identical information, the DPC had established that the GP was charging the fee to cover the administrative costs in handling the repeat request»
+- not named by the authority (employment, IE, 2025) [unknown] `cases/north/55`
+  - What: An employer answered a former or current employee's access request with documents redacted down to that person's own data. The authority found this consistent with the law.
+  - Why: Access covers the requester's own personal data, not that of others.
+  - Do: Give support staff a redaction step for third-party data in exports, instead of withholding whole documents.
+  - Data Protection Commission, Case Studies 2025, Case Study 8 · GDPR Art. 15 · [source](https://www.dataprotection.ie/sites/default/files/uploads/2026-06/DPC-Case-Studies-Booklet-2025-Final.pdf), read 2026-12-29
+  - «the employer had redacted the documents so that only the requester’s personal data remained visible. This approach was consistent with GDPR requirements.»
 
 ## Punished
 
+- MTCH (dating apps, IE, 2026-11-13), **EUR 11 000 000** [unknown] `cases/north/4`
+  - What: Fined after an inquiry into how Tinder users' personal data was handled, including an incomplete self-service data download.
+  - Why: The download tool did not give users all the data they were entitled to.
+  - Do: Check your self-service export against the full data inventory; an export button that omits data does not satisfy access.
+  - Data Protection Commission, Inquiry into MTCH (Tinder) · GDPR Art. 15 · [source](https://www.dataprotection.ie/en/news-media/latest-news/data-protection-commission-fines-mtch-eu11-million-following-inquiry-tinder-users-personal-data), read 2026-12-29
+  - «This decision concerns MTCH’s failure to provide Tinder users with a complete copy of their personal data on request, pursuant to Article 15(3) GDPR.»
 - Techpartner Srl (IT company, IT, 2026-11), **EUR 25 500** [unknown] `cases/south/62`
   - What: An access request inside a wider work complaint was answered after nine months (EUR 9 500), and leavers’ accounts stayed open (EUR 16 000).
   - Why: Late reply and over-retention.
   - Do: Detect access requests inside other messages and start a one-month clock; close accounts at exit.
   - Garante per la protezione dei dati personali, Newsletter n. 556 · GDPR arts 5, 12(3), 15 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10319176), read 2026-12-29
   - «una richiesta di accesso ai dati personali deve ricevere riscontro nei termini previsti dalla normativa anche quando è inserita in un’istanza più ampia»
+- Plastic Surgery Center Helsinki Oy (clinic, FI, 2026-10-13), **EUR 20 200** [unknown] `cases/north/9`
+  - What: Fined for not giving a customer their medical records even after the authority ordered it.
+  - Why: The customer needed them to complain about the care received.
+  - Do: An access request stays due even when the person is in dispute with you; track authority orders with a deadline.
+  - Data Protection Ombudsman Sanctions Board, Plastic Surgery Center Helsinki · GDPR Art. 15, 58(2) · [source](https://www.tietosuoja.fi/en/news/news-archive/plastic-surgery-center-helsinki-fined-for-not-complying-with-an-order-of-the-office-of-the-data-protection-ombudsman/), read 2026-12-29
+  - «did not give a customer their medical records regardless of an order from the Office of the Data Protection Ombudsman to do so»
+- Spitalul Veterinar Tineretului SRL (veterinary clinic, RO, 2026-10-07), **EUR 1000** [unknown] `cases/east/42`
+  - What: A client asked for a copy of a phone call and of CCTV footage showing them; the clinic did not handle the request correctly.
+  - Why: Call recordings and camera footage are personal data the person may ask for.
+  - Do: Make your access-request process able to find and export call recordings and video by time and person before retention deletes them.
+  - ANSPDCP · Art. 15(1) and (3) GDPR · [source](https://www.dataprotection.ro/?page=Comunicat_Presa_07.10.2026&lang=ro), read 2026-12-29
+  - «a solicitat o copie a unei conversații telefonice purtate cu un angajat al Spitalului, precum și înregistrările video din incinta»
 - La Patria S.p.A. (security services, IT, 2026-08-06), **EUR 39 000** [unknown] `cases/south/58`
   - What: A former worker was refused his company-car GPS data without reasons and had no notice of the tracking.
   - Why: Access right and information duty breached.
   - Do: Make location data exportable to the person tracked and tell them before tracking.
   - Garante per la protezione dei dati personali, provv. 585 · GDPR arts 12, 13, 15 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10300466), read 2026-12-29
   - «negato l’accesso, tra l’altro, ai dati raccolti tramite il sistema di localizzazione satellitare GPS»
+- Azul Vision (eye care clinics, US, 2026-08), **USD 50 000** [settled] `cases/us/66`
+  - What: A patient asked for her records in January 2023 and got them two years later.
+  - Why: HIPAA requires timely access to records. Settled without admission.
+  - Do: Give every access request a due date and an alarm; for HIPAA data the limit is 30 days with one extension.
+  - HHS Office for Civil Rights · 45 CFR 164.524(b) · [source](https://www.hhs.gov/hipaa/for-professionals/compliance-enforcement/agreements/ra-cap-with-azul-vision/index.html), read 2026-12-29
+  - «Azul Vision did not fulfill the request for Complainant’s access to her PHI until January 6, 2025.»
+- Suomen Numerokeskus Oy (directory services, FI, 2026-03-25), **EUR 5 000** [unknown] `cases/north/20`
+  - What: Fined for systematically not giving customers recordings of their calls, and deleting recordings people had asked to hear.
+  - Why: Call recordings are personal data covered by the right of access.
+  - Do: Freeze deletion for any record under an open access request.
+  - Data Protection Ombudsman Sanctions Board, Suomen Numerokeskus · GDPR Art. 12, 15 · [source](https://www.tietosuoja.fi/en/news/news-archive/suomen-numerokeskus-fined-for-failing-to-provide-call-recordings/), read 2026-12-29
+  - «the company systematically failed to comply with customers’ right to access recordings of customer calls»
 - not named by the authority (insurance company, IT, 2026-03-12), **EUR 50 000** [unknown] `cases/south/53`
   - What: A former employee asked for his mailbox and PC files and got only strictly private messages; mail was kept 5 years and browsing 12 months.
   - Why: Access must cover the work account unless specific reasons exist; retention too long.
   - Do: Build an export for a leaver’s mailbox and files and justify any part you hold back.
   - Garante per la protezione dei dati personali, Newsletter n. 546, doc. web 10233328 · GDPR arts 5, 15 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10239073), read 2026-12-29
   - «Il lavoratore può accedere ai messaggi del proprio account email aziendale e ai documenti presenti nel pc dopo la fine del rapporto di lavoro»
+- Ford Motor Company (car maker, US-CA, 2026-03), **USD 375 703** `cases/us/51`
+  - What: Opt-outs were not processed until the person confirmed an e-mail link.
+  - Why: Opting out is not a request that may be verified; an extra step stops people from using the right.
+  - Do: Do not put e-mail confirmation in front of an opt-out. Process it on submit.
+  - CalPrivacy (California Privacy Protection Agency) · CCPA · [source](https://privacy.ca.gov/2026/03/ford-to-change-practices-pay-fine-for-adding-unnecessary-friction-to-opt-out-process/), read 2026-12-29
+  - «requiring consumers to verify their email address as part of the opt-out process, resulting in unnecessary friction»
+- Timegrip AS (time-tracking software, NO, 2026), **NOK 250 000** [unknown] `cases/north/27`
+  - What: A time-tracking supplier refused to release hours to employees of a bankrupt retail chain, though 80 of them had not been paid.
+  - Why: Having sole control of the data it was in practice controller and had no basis to refuse.
+  - Do: A SaaS processor needs a plan for a customer going bankrupt: who controls the data and how people get theirs.
+  - Datatilsynet (Norway), Timegrip decision · GDPR Art. 15, 28 · [source](https://www.datatilsynet.no/en/news/news-2026/administrative-fine-for-failure-to-provide-access-to-information/), read 2026-12-29
+  - «there was no valid legal basis for refusing the employees’ request for access»
 - NEXPUBLICA FRANCE (software vendor, FR, 2025-12-22), **EUR 1 700 000** [unknown] `cases/west/9`
   - What: Its case management software let users see documents of other people; the weaknesses were known from audits and fixed only after breaches.
   - Why: The software maker must apply security proportionate to the data it handles.
@@ -88,3 +163,9 @@ Generated from the data files: do not edit.
   - Do: Verify a rights request with the existing login or email, not with an ID scan.
   - AP · Art. 5(1)(c) and 12 GDPR · [source](https://www.autoriteitpersoonsgegevens.nl/documenten/boete-dpg-media-kopie-id-bij-inzageverzoek), read 2026-12-29
   - «omdat mensen die hun persoonsgegevens wilden inzien of laten verwijderen, daarvoor eerst een identiteitsbewijs moesten uploaden.»
+- Oregon Health & Science University (academic health centre, US, 2024-12), **USD 200 000** `cases/us/67`
+  - What: Records asked through a personal representative arrived only in part, and fully more than two years later, even after the regulator's first letter.
+  - Why: The right of access has deadlines, and they still apply when a vendor handles the requests.
+  - Do: Track requests until the full set is delivered, also when a supplier answers them for you; a partial answer is not done.
+  - HHS Office for Civil Rights · 45 CFR 164.524 · [source](https://www.hhs.gov/about/news/2025/03/06/hhs-office-civil-rights-imposes-200000-penalty-against-oregon-health-science-university-failure-provide-timely-access-patient-records.html), read 2026-12-29
+  - «OHSU did not provide all of the requested records until August 2021, which was nearly a year after OHSU received OCR’s September 2020 letter»

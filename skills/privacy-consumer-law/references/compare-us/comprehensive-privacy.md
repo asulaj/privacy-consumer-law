@@ -114,6 +114,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Maryland](../us/md.md) | Collection of personal data is limited to what is reasonably necessary and proportionate for the product or service the consumer asked for. | Controllers | 14-4707(b)(1)(i) |
 | [Maryland](../us/md.md) | A violation is an unfair or deceptive practice enforced under Title 13; the private action in § 13-408 does not apply. | Controllers and processors | 14-4713(a) |
 | [Maryland](../us/md.md) | For violations on or before April 1, 2027, the Division may offer a cure period of at least 60 days; it is discretionary. | Controllers and processors | 14-4714(a)-(c) |
+| [Massachusetts](../us/ma.md) | no national rule found | | |
 | [Michigan](../us/mi.md) | **not read** | | |
 | [Minnesota](../us/mn.md) | Applies to entities doing business in or targeting Minnesota that process data of 100,000 or more consumers a year (payment-only data excluded), or of 25,000 or more while earning over 25% of gross revenue from selling data. | Controllers and processors; nonprofits are covered; employee and B2B data excluded | 325M.12 subd. 1 |
 | [Minnesota](../us/mn.md) | SBA-defined small businesses are exempt, except that they must not sell sensitive data without the consumer's prior consent. Government, HIPAA health data, GLBA data, banks and insurers are among other exclusions. | Small businesses (13 CFR 121) | 325M.17 |

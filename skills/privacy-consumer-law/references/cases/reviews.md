@@ -2,8 +2,38 @@
 
 Generated from the data files: do not edit.
 
+## Companies asked first: what the authority answered
+
+- not named by the authority (rental, DK, 2023) [unknown] `cases/north/77`
+  - Asked: May terms forbid customers from posting negative reviews?
+  - What: A rental firm asked for a prior opinion, and the Ombudsman noticed a term barring customers from writing negative reviews. It found the term unfair.
+  - Why: It took away consumers' freedom to express dissatisfaction, for instance on Trustpilot.
+  - Do: Never put non-disparagement clauses in consumer terms; answer false reviews one by one instead.
+  - Forbrugerombudsmanden, Årsberetning 2023 · Markedsføringsloven § 3; Aftaleloven § 36, 38 c · [source](https://forbrugerombudsmanden.dk/media/orbbdywu/forbrugerombudsmandens-aarsberetning-2023.pdf), read 2026-12-29
+  - «virksomhedens tavshedsklausul fratog forbrugerne retten til frit at kunne ytre sig om deres utilfredshed med virksomheden og skrive negative anmeldelser»
+- Yotpo (review management software, US, 2020-11-17) [unknown] `cases/us/38`
+  - Asked: Did the vendor's star-rating and sentiment filters give shops the means to suppress negative reviews?
+  - What: A review software vendor was investigated over star-rating and sentiment filters that let shops hide bad reviews. Staff closed the case after it committed to guidance for shops and automatic posting of unanswered negative reviews.
+  - Why: A vendor can be liable for giving clients the means to deceive; a footnote says illegal, abusive or unrelated reviews may be withheld if the rule applies to all reviews alike.
+  - Do: In a review tool, publish low ratings on the same timer as high ones and apply moderation rules to every rating; do not offer a «hide by stars» switch.
+  - FTC staff, File 202-3039 · FTC Act §5 · [source](https://www.ftc.gov/system/files/documents/closing_letters/nid/202_3039_yotpo_closing_letter.pdf), read 2026-12-29
+  - «Yotpo will also automatically post negative reviews that have not been promptly reviewed and acted upon by its clients.»
+- Yahoo (technology company, app reviews, US, 2014-09-03) [unknown] `cases/us/41`
+  - Asked: Did employees' undisclosed app-store reviews of the company's apps break the law?
+  - What: Staff posted good app-store reviews of the company's own apps without saying who they were. Staff did not act: few employees, no incentive, free apps, and a better policy promised.
+  - Why: A material connection must be disclosed; a social media policy that employees do not know about is not enough.
+  - Do: Tell every employee not to review your app without saying they work for you, and train them; do not ask them to rate it.
+  - FTC staff, File 142-3092 · FTC Act §5; Endorsement Guides · [source](https://www.ftc.gov/system/files/documents/closing_letters/yahoo-app-reviews/140903zwillingerletter.pdf), read 2026-12-29
+  - «Yahoo employees posted positive reviews of Yahoo apps in the iTunes app store without disclosing their affiliation with Yahoo»
+
 ## Done right
 
+- not named by the authority (online advertising of ratings, DE, 2024-07-25) `cases/north/72`
+  - What: A competition association wanted average star ratings in advertising to be broken down by number of stars. The court rejected that demand.
+  - Why: With the total number of ratings and the period, the reader can judge how meaningful the average is.
+  - Do: Next to an average rating, show how many ratings it covers and over what period; a per-star breakdown is not required.
+  - Bundesgerichtshof, I ZR 143/23 · § 5a UWG · [source](https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2024/2024154.html), read 2026-12-29
+  - «Anhand der Gesamtzahl und des Zeitraums der berücksichtigten Bewertungen kann er abschätzen, wie aussagekräftig die angegebene Durchschnittsbewertung ist.»
 - Booking.com (accommodation booking, EU, 2019-12-20) `cases/eu/60`
   - What: Booking committed to stop presenting offers as time-limited when they are not, explain paid influence on ranking, show only genuine discounts and the total price, and mark private hosts.
   - Why: Pressure messages, hidden sponsorship and misleading rebates distort choices.
@@ -19,6 +49,12 @@ Generated from the data files: do not edit.
   - Do: Never buy, write or commission reviews. Only publish reviews linked to a verified booking or purchase, and say how you verify them.
   - UOKiK · Act on competition and consumer protection (unfair market practices) · [source](https://uokik.gov.pl/en/reviews-you-cannot-trust-further-decisions-by-the-president-of-uokik), read 2026-12-29
   - «UOKiK’s findings show that R4E employees neither tested the products nor used the services they reviewed.»
+- Obsidian Media ApS (affiliate websites, DK, 2026-10-15), **DKK 400 000** [settled] `cases/north/8`
+  - What: Accepted a fine for websites that looked like independent tests although the products were never tested and mentions rested on advertising deals.
+  - Why: Readers were misled and the advertising was hidden.
+  - Do: Label paid or affiliate rankings as advertising and call something a test only if you tested it.
+  - Forbrugerombudsmanden, Press release 2026-10-15 · Markedsføringsloven · [source](https://forbrugerombudsmanden.dk/pressemeddelelser/2026/20261015-obsidian-media-betaler-boede-paa-400000-kroner), read 2026-12-29
+  - «Obsidian Media ApS har accepteret at betale en bøde på 400.000 kroner for vildledende markedsføring og skjult reklame.»
 - Trustpilot Group Plc (review platform, IT, 2026-03-23), **EUR 4 000 000** [unknown] `cases/south/36`
   - What: Checks on reviews were too weak and businesses chose whom to invite, so ratings did not reflect real experience.
   - Why: Misleading information about consumer ratings.

@@ -20,6 +20,12 @@ Generated from the data files: do not edit.
   - Do: Remove countdowns, forced spin-the-wheel and unproven scarcity; label the pay button and keep real discounts apart from reference-price comparisons.
   - Consumer Protection Cooperation network with the European Commission, IP/26/2594 · EU consumer law (the release names the practices, not articles) · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2594/IP_26_2594_EN.pdf), read 2026-12-29
   - «An end to pressure selling messages that put consumers under pressure to complete purchases, such as ‘almost sold out', on Temu's main page and product listings»
+- not named by the authority (cookie and consent screens, US-CA, 2024-09-04) [unknown] `cases/us/57`
+  - What: Advisory with side-by-side examples of equal and unequal choices, for instance «Accept All» with «Decline All», and «yes» with «no» instead of «ask me later».
+  - Why: Consent obtained with dark patterns is not consent; effect counts, not intent.
+  - Do: Offer two equal buttons with plain words. Count taps: saying no must not take more than saying yes.
+  - CalPrivacy Enforcement Division, Enforcement Advisory 2024-02 · CCPA; 11 CCR §§ 7003, 7004; Enforcement Advisory 2024-02 · [source](https://cppa.ca.gov/pdf/enfadvisory202402.pdf), read 2026-12-29
+  - «The path for a consumer to exercise a more privacy-protective option shall not be longer or more difficult or time-consuming than the path to exercise a less privacy-protective option»
 - TikTok (TikTok Lite rewards, EU, 2024-08-05) `cases/eu/64`
   - What: TikTok permanently withdrew from the EU a programme giving points for watching and liking videos, and committed not to replace it with a workaround.
   - Why: It was launched without a risk assessment and could foster addictive use, especially by minors.
@@ -65,6 +71,18 @@ Generated from the data files: do not edit.
   - Do: Remove 'almost sold out' claims you cannot prove, label the payment button clearly and keep returns and refunds simple.
   - SPF Economie · EU consumer law · [source](https://news.economie.fgov.be/276212-protection-des-consommateurs-temu-s-engage-a-revoir-ses-pratiques-commerciales/), read 2026-12-29
   - «la plateforme s’est engagée à adapter plusieurs pratiques commerciales, notamment en matière de réductions de prix, de techniques de vente sous pression»
+- Coop (grocery apps, DK, 2026-11-02) [unknown] `cases/north/6`
+  - What: Seriously criticised for using phone location in shopping apps without valid consent and for a red accept-all button beside a white accept-selected one; the Meny app bundled several marketing purposes in one consent.
+  - Why: Location was not needed for scan-and-pay (a QR code would do) and the design pushed users to accept all.
+  - Do: Give equal button styling, one choice per purpose, and identify the store by QR code instead of tracking location.
+  - Datatilsynet (Denmark), 2025-41-0136 · GDPR Art. 6, 7 · [source](https://www.datatilsynet.dk/afgoerelser/afgoerelser/2026/nov/coop-danmark-as-alvorlig-kritik-af-brug-af-lokationsdata-i-indkoebsapps), read 2026-12-29
+  - «knappen “Accepter alle” været fremhævet med rød farve, mens knappen “Accepter valgte” har været hvid.»
+- Lyft (ride-hailing app, US-CA, 2026-10), **USD 1 800 000** [settled] `cases/us/63`
+  - What: An app-only service had no in-app opt-out: users went through the privacy policy to a web form and typed their details again.
+  - Why: A business that lives in an app must take the opt-out in the app; extra steps are unlawful barriers.
+  - Do: Ship «Do not sell or share» as a native setting that uses the signed-in identity.
+  - California Attorney General · CCPA; Unfair Competition Law · [source](https://oag.ca.gov/news/press-releases/privacy-rights-can%E2%80%99t-be-left-rearview-attorney-general-bonta-secures-18-million), read 2026-12-29
+  - «Instead, consumers had to detour through a privacy policy, re-enter personal information, and transfer from the app to webpage»
 - Deghi S.p.A. (online furniture shop, IT, 2026-06-25), **EUR 2 000 000** [unknown] `cases/south/37`
   - What: Countdown timers restarted with the same discount once they expired.
   - Why: A fake time limit that pushes people to buy.
@@ -95,6 +113,12 @@ Generated from the data files: do not edit.
   - Do: Use countdowns and stock warnings only when they are literally true and end; keep the rule that drives them in code you can show.
   - GVH, VJ/15/2023 · Hungarian Unfair Commercial Practices Act · [source](https://www.gvh.hu/en/press_room/press_releases/press-releases-2025/about-you-to-pay-more-than-one-billion-forints-to-hungarians), read 2026-12-29
   - «It applied psychological pressure through a continuously counting-down campaign timer highlighting limited time, and persistent messages during checkout emphasizing product scarcity.»
+- Sling TV and Dish Media Sales (streaming service, US-CA, 2025-10-30), **USD 530 000** [settled] `cases/us/60`
+  - What: The opt-out was mixed with cookie settings, hidden behind a webform and confirmation steps even for signed-in users; children's protections were weak.
+  - Why: The opt-out must be easy and need minimal steps; parents must get tools to limit children's data.
+  - Do: Do not call a cookie banner an opt-out of sale. For signed-in users, one toggle that applies to the account.
+  - California Attorney General · CCPA · [source](https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-530000-settlement-sling-tv-first-enforcement), read 2026-12-29
+  - «Sling TV combined cookie preferences with the CCPA opt-out, even though to truly opt-out, turning off cookies was insufficient.»
 - Amazon (online retail membership, US, 2025-09), **USD 2 500 000 000** [settled] `cases/us/14`
   - What: The FTC charged that checkout screens enrolled millions in a paid membership without consent and that cancelling was deliberately complex.
   - Why: ROSCA requires clear terms, express informed consent and simple cancellation. The settlement is a 1 billion dollar penalty plus 1.5 billion in refunds.
@@ -113,6 +137,24 @@ Generated from the data files: do not edit.
   - Do: Give accept and decline the same size and colour, and audit any third party form before using its leads.
   - CNIL · CPCE and art. 6 GDPR · [source](https://www.cnil.fr/fr/sanction-de-80-000-euros-societe-caloga), read 2026-12-29
   - «pour avoir démarché des prospects sans leur consentement et transmis leurs données à des partenaires sans base légale valable.»
+- Aktiebolaget Trav och Galopp (betting, SE, 2025-04-30) [unknown] `cases/north/46`
+  - What: Reprimanded: withdrawing cookie consent was not as easy as giving it, refusing was not possible on the first layer and the banner design misled.
+  - Why: Design that favours yes undermines free and informed consent.
+  - Do: Put refuse on the first layer and a permanent way to withdraw that takes as few taps as accepting.
+  - IMY, ATG decision · GDPR Art. 6, 7(3) · [source](https://www.imy.se/globalassets/dokument/beslut/2025/tillsynsbeslut-aktiebolaget-trav-och-galopp.pdf), read 2026-12-29
+  - «genom att inte ha gjort det lika lätt att återkalla samtycke som att lämna det och försvårat för klaganden att lämna ett informerat och frivilligt samtycke genom att använda vilseledande design av sin kakbanner»
+- American Honda Motor Co. (car maker, US-CA, 2025-03-12), **USD 632 500** `cases/us/54`
+  - What: Opting out required verification and too much data, the consent tool made refusing harder than accepting, authorised agents were hindered and ad-tech contracts lacked terms.
+  - Why: Choices must be symmetrical, and only the data needed for the request may be asked.
+  - Do: Put «Reject all» next to «Accept all» with the same weight, ask only what a request needs, and have a UX review of privacy screens.
+  - CalPrivacy (California Privacy Protection Agency) · CCPA · [source](https://cppa.ca.gov/announcements/2025/20250312.html), read 2026-12-29
+  - «failed to offer Californians their privacy choices in a symmetrical or equal way»
+- ORF (public broadcaster, AT, 2024-10-28) [unknown] `cases/north/70`
+  - What: Ordered to change its cookie banner: the accept-all button stood out far more than the necessary-only one, and non-necessary cookies were set before any choice.
+  - Why: With attention steered so strongly to accept, consent is not valid.
+  - Do: Check the contrast of both consent buttons with a tool and set no optional cookie before the choice.
+  - Datenschutzbehörde, DSB-D124.0507/24 · GDPR Art. 4(11), 7; § 165 TKG · [source](https://dsb.gv.at/sites/site0344/media/downloads/dsb-newsletter_mai_2025_-_bf.pdf), read 2026-12-29
+  - «die Option „Alle akzeptieren“ in optischer Hinsicht gleichwertig zu gestalten wie die Option „Nur notwendige Cookies“»
 - Booking.com B.V. (accommodation platform, HU, 2024-07-15), **HUF 382 500 000** `cases/east/22`
   - What: After a 2020 ban it still used urgency messages such as 'similar cannot be booked' and kept a 'free cancellation' claim while removing cheaper non-refundable offers.
   - Why: A ban on pressure messages must be fully applied; rewording the same pressure is not compliance.
@@ -125,7 +167,7 @@ Generated from the data files: do not edit.
   - Do: Do not show delivery timers or stock numbers you cannot guarantee, and say plainly, where the person orders, when the contract is formed.
   - UOKiK · Act on competition and consumer protection (unfair market practices) · [source](https://uokik.gov.pl/en/pln-31-million-fine-for-amazon), read 2026-12-29
   - «practices classified as dark patterns, i.e. putting pressure on consumers by displaying a countdown timer showing the time within which an order should be placed»
-- TikTok Technology Limited (video social network, IE, 2023-09), **EUR 345 000 000** [unknown] `cases/eu/41`
+- TikTok Technology Limited (video social network, IE, 2023), **EUR 345 000 000** [unknown] `cases/eu/41`
   - What: Sign-up pop-ups nudged 13 to 17 year olds to skip making the account private, and the posting pop-up made 'Post Now' stand out over 'Cancel'.
   - Why: Accounts were public by default and the design steered children; the EDPB required an added breach of the fairness principle.
   - Do: Default minors to private and give both choices equal weight: same size, colour and wording effort.

@@ -4,6 +4,12 @@ Generated from the data files: do not edit.
 
 ## Punished
 
+- Miljödata (IT supplier, SE, 2026-10-01), **SEK 1 800 000** [unknown] `cases/north/12`
+  - What: Fined after a cyberattack in which data, including sick-leave information, was taken and published; the company put the number affected at 2.2 million.
+  - Why: Security measures for the data processed were inadequate.
+  - Do: A supplier holding many customers' staff data needs monitoring and protection sized to the total, not to one customer.
+  - IMY, Miljödata decision · GDPR Art. 32 · [source](https://www.imy.se/en/news/administrative-fine-against-miljodata/), read 2026-12-29
+  - «Miljödata has failed to implement adequate security measures for the personal data the company processed»
 - HÔPITAL PRIVÉ DE LA LOIRE (private hospital, FR, 2026-09-03), **EUR 500 000** [unknown] `cases/west/4`
   - What: External doctors could log in without VPN or multi factor authentication, any account reached all patients and nothing detected the mass extraction of 524 867 patient records.
   - Why: Security was not adapted to health data.
@@ -16,6 +22,12 @@ Generated from the data files: do not edit.
   - Do: Use phishing-resistant multi-factor for partner and shop accounts and alert on bulk reads.
   - Garante per la protezione dei dati personali, provv. 14 May 2026, doc. web 10263796 · GDPR arts 5(1)(f), 32 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10272004), read 2026-12-29
   - «ha inflitto una sanzione di 1.715.600 euro a Wind Tre Spa»
+- 23andMe (genetic testing, US-NY, 2026-07-14), **USD 18 000 000** [settled] `cases/us/79`
+  - What: Credential-stuffing exposed data of 6.9 million customers; the company noticed months after data was public, denied it and blamed users. 43 attorneys general.
+  - Why: Missing MFA or password blocklists, rate limiting, monitoring and vulnerability fixes.
+  - Do: Treat reused passwords as your problem: blocklist and MFA, alerts on login spikes, and an incident plan that does not start with denial.
+  - New York Attorney General · State consumer protection and data security laws · [source](https://ag.ny.gov/press-release/2026/attorney-general-james-secures-18-million-23andme-failing-protect-customers), read 2026-12-29
+  - «The company first denied a breach and then, once it confirmed the breach, blamed costumers for how their accounts were set up»
 - not named by the authority (housing community, PL, 2026-04-20), **PLN 5000** [unknown] `cases/east/17`
   - What: A property manager gave a resident's fee statement, with bank account and meter data, to a neighbour; the community did not report it because it was one person and 'ordinary' data.
   - Why: One affected person and no special data do not remove the duty to report within 72 hours when there is a risk.

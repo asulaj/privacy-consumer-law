@@ -35,6 +35,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Maine](../us/me.md) | no national rule found | | |
 | [Maryland](../us/md.md) | A consumer may name an agent for opt-outs, including by browser setting, extension or global device setting, which controllers must honour once authenticated. | Controllers | 14-4706(a)-(b) |
 | [Maryland](../us/md.md) | The methods list says a controller 'may' use an opt-out link or, 'on or before October 1, 2025', a preference signal; whether signals are mandatory is disputed. | Controllers | 14-4707(f)(3) |
+| [Massachusetts](../us/ma.md) | no national rule found | | |
 | [Michigan](../us/mi.md) | **not read** | | |
 | [Minnesota](../us/mn.md) | Honour opt-out preference signals for targeted advertising and sale; an IP address is enough to estimate residence. Honouring signals approved by other states satisfies the duty. | Controllers | 325M.14 subd. 3 |
 | [Mississippi](../us/ms.md) | no national rule found | | |

@@ -2,14 +2,48 @@
 
 Generated from the data files: do not edit.
 
+## Companies asked first: what the authority answered
+
+- not named by the authority (schools, IE, 2025) [unknown] `cases/north/57`
+  - Asked: How should a school answer a police request for a student's personal data?
+  - What: A school asked how to respond to a police request for a pupil's data. The authority said it may seek clarification, verify the officer and the legal basis, then release what is necessary and proportionate.
+  - Why: The school stays responsible for justifying each disclosure.
+  - Do: Give staff a disclosure workflow for authority requests: written request, identity check, legal basis, minimal data, record kept.
+  - Data Protection Commission, Case Studies 2025, Case Study 10 · GDPR Art. 6, 9; Data Protection Act 2018 s. 41(b) · [source](https://www.dataprotection.ie/sites/default/files/uploads/2026-06/DPC-Case-Studies-Booklet-2025-Final.pdf), read 2026-12-29
+  - «the school was entitled to seek further clarification. As the Data Controller, the school needed to verify the requester’s identity and authority and confirm the lawful basis being relied upon»
+
 ## Punished
 
+- CC Filson (outdoor clothing retail, US-CA, 2026-11), **USD 217 987** `cases/us/49`
+  - What: For systemic failures the board ordered a retailer to stop all device-based sales and shares to ad tech until it certifies compliance.
+  - Why: A regulator can switch off your advertising data flows, not only fine you; the fine was lowered for limited ability to pay.
+  - Do: Be able to turn off every ad-tech data flow with one configuration change, and keep proof that opt-outs work.
+  - CalPrivacy (California Privacy Protection Agency) · CCPA · [source](https://privacy.ca.gov/2026/11/vehicle-rental-services-company-hertz-to-pay-1-55-million-ccpa-fine-adjust-privacy-practices/), read 2026-12-29
+  - «stop all device-based sales and shares of Californians’ personal information to advertising technology companies within 30 days»
+- Polaris Industries (powersports vehicles, US-CA, 2026-11), **USD 910 986** `cases/us/50`
+  - What: Opt-out signals were not honoured, data went on being shared after people opted out, and opting out required verification. A joint case with Minnesota.
+  - Why: An opt-out needs no identity check; sharing after it piles up violations.
+  - Do: Apply an opt-out at once without asking to verify identity, and scan regularly that nothing is still sent.
+  - CalPrivacy (California Privacy Protection Agency) · CCPA; Minnesota Consumer Data Privacy Act (separate settlement) · [source](https://privacy.ca.gov/2026/11/calprivacy-and-minnesota-attorney-general-collaborate-on-privacy-enforcement-against-powersports-leader-polaris/), read 2026-12-29
+  - «by engaging in multiple prohibited sales and shares after consumer opt outs, and by requiring verification of opt-out requests»
+- Xandr (online advertising, NO, 2026-10-12), **NOK 92 000 000** `cases/north/10`
+  - What: The advertising service processed and shared sensitive personal data unlawfully. It did not appeal.
+  - Why: Sensitive data was shared in the advertising chain in breach of data protection law.
+  - Do: Strip or block sensitive categories before any data enters ad bidding or data marketplaces.
+  - Datatilsynet (Norway), Xandr decision · GDPR Art. 6, 9 · [source](https://www.datatilsynet.no/en/regulations-and-tools/regulations/avgjorelser-fra-datatilsynet/2026/microsoft-company-fined-nok-92-million-for-unlawfully-sharing-personal-data/), read 2026-12-29
+  - «Update 3rd November 2026 Xandr has not appealed and the decision is final.»
 - Kochava (data broker, US, 2026-05) [settled] `cases/us/5`
   - What: The FTC sued over the sale of precise location data from hundreds of millions of phones that could show visits to health facilities and places of worship.
   - Why: People did not know their location was being sold and could not avoid the harm; the order bans selling sensitive location data without affirmative express consent.
   - Do: Do not sell or pass on precise location. If a partner gets location, require proof of consent upstream, a list of sensitive places to drop, and a deletion schedule.
   - FTC, D. Idaho, FTC v. Kochava · FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-ban-kochava-subsidiary-selling-sensitive-location-data-settle-charges-they-sold-location-data), read 2026-12-29
   - «collection, use and disclosure of precise location data invaded consumers’ privacy by revealing their movements, including visits to sensitive locations»
+- Disney (streaming services, US-CA, 2026-02-11), **USD 2 750 000** [settled] `cases/us/62`
+  - What: An opt-out covered only one service and one device, so sharing continued elsewhere even for signed-in customers.
+  - Why: The opt-out right applies wherever and however the business sells data.
+  - Do: Store the opt-out on the account and apply it across every device, app and ad partner.
+  - California Attorney General · CCPA · [source](https://oag.ca.gov/news/press-releases/california-wont-let-it-go-attorney-general-bonta-announces-275-million), read 2026-12-29
+  - «Disney only applied the request to the specific streaming service the user was watching, and often only the specific device»
 - not named by the authority (retailer with loyalty programme, FR, 2025-12-30), **EUR 3 500 000** [unknown] `cases/west/7`
   - What: Emails and phone numbers of loyalty members were sent to a social network to target ads, without valid consent.
   - Why: Consent to receive marketing by SMS or email does not cover sharing with a social network for targeting.
@@ -40,3 +74,9 @@ Generated from the data files: do not edit.
   - Do: Never sell what your app sees to make it work. «Anonymised» click streams are personal data if they can be re-identified.
   - FTC · FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2024/02/ftc-order-will-ban-avast-selling-browsing-data-advertising-purposes-require-it-pay-165-million-over), read 2026-12-29
   - «Avast promised users that its products would protect the privacy of their browsing data but delivered the opposite»
+- DoorDash (food delivery app, US-CA, 2024) [settled] `cases/us/65`
+  - What: Customer names, addresses and purchase histories were given to a marketing co-op in exchange for advertising to other members' customers.
+  - Why: Exchanging data for advertising is a sale even with no money, so it needed notice and an opt-out.
+  - Do: Treat co-ops, list swaps and «data for reach» deals as sales: disclose them and honour opt-outs.
+  - California Attorney General · CCPA; CalOPPA · [source](https://oag.ca.gov/news/press-releases/attorney-general-bonta-announces-settlement-doordash-investigation-finds-company), read 2026-12-29
+  - «DoorDash’s participation in a marketing cooperative is a sale under the CCPA»

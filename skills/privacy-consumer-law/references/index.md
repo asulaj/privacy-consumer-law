@@ -100,6 +100,7 @@ Compare all by question (EU and EEA countries):
 - [Louisiana](us/la.md): 56 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Maine](us/me.md): 43 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Maryland](us/md.md): 51 rules, 2 opinions, 0 not read. Checked 2026-12-29
+- [Massachusetts](us/ma.md): 61 rules, 2 opinions, 0 not read. Checked 2026-12-29
 - [Michigan](us/mi.md): 46 rules, 0 opinions, 7 not read. Checked 2026-12-29
 - [Minnesota](us/mn.md): 53 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Mississippi](us/ms.md): 40 rules, 1 opinions, 0 not read. Checked 2026-12-29

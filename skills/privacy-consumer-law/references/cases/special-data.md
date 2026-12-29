@@ -11,6 +11,13 @@ Generated from the data files: do not edit.
   - Do: A ban list feature must be visible to staff only and must not be shared between businesses without a permit.
   - AP · Art. 10 GDPR and UAVG · [source](https://www.autoriteitpersoonsgegevens.nl/nl/zelf-doen/zwarte-lijst), read 2026-12-29
   - «U mag de foto’s ophangen op een plek waar ze niet zichtbaar zijn voor het winkelend publiek.»
+- not named by the authority (organisations handling suspected offences (request of the Swedish authority), EU, 2026-12-16) `cases/eu/31`
+  - Asked: Does Article 10 GDPR apply to data about possible criminal behaviour not yet in any proceedings?
+  - What: Asked whether the special rules for criminal data cover information about possible offences with no proceedings yet.
+  - Why: Art. 10 covers only data about criminal legal proceedings; suspicions can still be high-risk and need care.
+  - Do: Fraud or abuse flags are not automatically Art. 10 data, but restrict access, justify the legal basis and allow people to contest them.
+  - European Data Protection Board, EDPB news of 2026-12-16 (Art. 10 opinion) · GDPR Art. 10 and 64(2) · [source](https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en), read 2026-12-29
+  - «the Board has concluded that Art. 10 GDPR only applies to the processing of personal data about criminal legal proceedings»
 - not named by the authority (organisation collecting children's data, SI, 2026-12-15) [unknown] `cases/east/28`
   - Asked: May children's health data be collected with an online form such as Google Forms?
   - What: Children's health data were being collected through online forms.
@@ -18,13 +25,6 @@ Generated from the data files: do not edit.
   - Do: Before using a third-party form builder for health data, check its processing terms and data location, and show the privacy notice above the consent box.
   - Informacijski pooblaščenec, 07121-1/2026/1332 · Art. 9(2)(a), 13 and 28 GDPR · [source](https://www.ip-rs.si/mnenja-zvop-2/zbiranje-zdravstvenih-osebnih-podatkov-v-spletnih-obrazcih-1797507394), read 2026-12-29
   - «Izbira ustreznega spletnega orodja za zbiranje zdravstvenih osebnih podatkov je odgovornost upravljavca»
-- not named by the authority (organisations handling suspected offences (request of the Swedish authority), EU, 2026-12-15) `cases/eu/31`
-  - Asked: Does Article 10 GDPR apply to data about possible criminal behaviour not yet in any proceedings?
-  - What: Asked whether the special rules for criminal data cover information about possible offences with no proceedings yet.
-  - Why: Art. 10 covers only data about criminal legal proceedings; suspicions can still be high-risk and need care.
-  - Do: Fraud or abuse flags are not automatically Art. 10 data, but restrict access, justify the legal basis and allow people to contest them.
-  - European Data Protection Board, Opinion 38/2026 · GDPR Art. 10 and 64(2) · [source](https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en), read 2026-12-29
-  - «the Board has concluded that Art. 10 GDPR only applies to the processing of personal data about criminal legal proceedings»
 - RATP (public transport sensors, FR, 2025-04) [unknown] `cases/west/29`
   - Asked: Are depth sensors acceptable instead of cameras, and are their data anonymous?
   - What: Sandbox on time of flight sensors instead of cameras.
@@ -54,6 +54,15 @@ Generated from the data files: do not edit.
   - AEPD, Informe 0036/2020 · GDPR arts 5(1)(c), 9 · [source](https://www.aepd.es/documento/2020-0036.pdf), read 2026-12-29
   - «implicarían un tratamiento excesivo para la finalidad pretendida por la universidad, como puede ser el análisis biométrico de las pulsaciones sobre el teclado»
 
+## Done right
+
+- not named by the authority (anti-doping controller, MT, 2025) [unknown] `cases/east/53`
+  - What: A person complained that their work address was used to carry out a doping test.
+  - Why: The Commissioner found no infringement.
+  - Do: A use of data that is part of a lawful testing duty can stand: write down that duty and use only the data it needs.
+  - IDPC · GDPR (as described) · [source](https://idpc.org.mt/decisions/), read 2026-12-29
+  - «alleged that the controller unlawfully processed her work address for the purpose of conducting an anti-doping test. No infringement.»
+
 ## Punished
 
 - IQVIA OPERATIONS FRANCE (health data studies, FR, 2026-05-26), **EUR 5 000 000** [unknown] `cases/west/6`
@@ -62,6 +71,36 @@ Generated from the data files: do not edit.
   - Do: Treat pseudonymised health data as personal data and implement every condition of the authorisation as a tested requirement.
   - CNIL · GDPR and loi Informatique et Libertés · [source](https://www.cnil.fr/fr/donnees-sante-sanction-5-millions-iqvia), read 2026-12-29
   - «la société IQVIA OPERATIONS FRANCE a été sanctionnée d’une amende de 5 millions d’euros, notamment pour non-respect des garanties visant à limiter les risques pour les personnes»
+- Social Garden AS (dating websites, NO, 2026), **NOK 140 000** [unknown] `cases/north/25`
+  - What: Fined for showing members' photos, names, ages and places on the public home pages of dating sites for years.
+  - Why: There was no valid legal basis for publishing the profiles.
+  - Do: Keep member profiles behind login by default; never use real members as front-page decoration without explicit consent.
+  - Datatilsynet (Norway), Social Garden decision · GDPR Art. 6, 9 · [source](https://www.datatilsynet.no/en/news/news-2026/administrative-fine-imposed-on-social-garden), read 2026-12-29
+  - «published the complainant’s and other members’ photos and profile information (including names, ages and places of residence) on the homepages of its dating websites»
+- Grindr (dating app, NO, 2025-10-21), **NOK 65 000 000** [unknown] `cases/north/34`
+  - What: The appeal court kept the fine for disclosing user data to advertising partners without valid consent.
+  - Why: The mere fact of using the app was data about sexual orientation or sex life.
+  - Do: Treat app identity itself as sensitive when the app's theme reveals it: no ad SDKs receiving it without explicit consent.
+  - Borgarting Court of Appeal, Grindr appeal · GDPR Art. 6, 9 · [source](https://www.datatilsynet.no/en/news/news-2025/the-court-of-appeal-upholds-the-fine-against-grindr/), read 2026-12-29
+  - «The Court of Appeal ruled that Grindr did not have valid consents to disclose personal data to advertising partners»
+- not named by the authority (private clinic, MT, 2025-04-07), **EUR 20 000** [unknown] `cases/east/51`
+  - What: It took a woman's data from the electoral register, never corrected her old address despite notices, so health data reached others, and had no data protection officer.
+  - Why: Public registers are not free to reuse, accuracy must be kept, and a large-scale health provider must appoint an officer.
+  - Do: Let users correct their address at once and apply it to every queued letter; do not fill records from public lists.
+  - IDPC · Art. 5(1)(a), 5(1)(d), 6(1), 14, 16, 37(1)(c) GDPR · [source](https://idpc.org.mt/news-latest/the-commissioner-imposed-an-administrative-fine-of-e20000-on-a-private-clinic/), read 2026-12-29
+  - «the controller had collected and processed the complainant’s personal data from the Electoral Register without a legal basis»
+- not named by the authority (online pharmacy sales, DE, 2025-03-27) `cases/north/49`
+  - What: Pharmacists sold pharmacy-only medicines through an online marketplace, collecting order data without explicit consent. The court held this breaks health data rules.
+  - Why: Order data for such medicines is data about health.
+  - Do: Treat orders that reveal a health condition as special-category data and get explicit consent before collecting them.
+  - Bundesgerichtshof, I ZR 222/19, I ZR 223/19 · GDPR Art. 9 · [source](https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2025/2025059.html), read 2026-12-29
+  - «dass ein Apotheker, der auf einer Internet-Verkaufsplattform Arzneimittel vertreibt, wobei ohne ausdrückliche Einwilligung von Kunden deren Bestelldaten … erhoben werden»
+- EOS Matrix d.o.o. (debt collection agency, HR, 2023-10-06), **EUR 5 470 000** [unknown] `cases/east/49`
+  - What: Its database held health notes and data on people who owed nothing, was poorly secured, and calls were recorded without clear information.
+  - Why: Health data typed into a free-text field still needs a legal ground and must be told to people.
+  - Do: Restrict free-text notes in CRM screens, warn staff not to record health facts, and review stored records.
+  - AZOP · Art. 6, 9, 12, 13 and 32 GDPR · [source](https://azop.hr/debt-collection-agency-eos-matrix-d-o-o-imposed-with-administrative-fine-in-the-amount-of-5-47-million-euros/), read 2026-12-29
+  - «The controller processed personal data of a special category (health data) of the data subject in its database»
 - BetterHelp (online therapy, US, 2023-07), **USD 7 800 000** `cases/us/28`
   - What: A therapy service gave email addresses, IP addresses and intake questionnaire answers to ad platforms after promising privacy.
   - Why: Health data was used for advertising against the promise; the order bans it and requires express consent for other disclosures and a retention schedule.
@@ -74,3 +113,9 @@ Generated from the data files: do not edit.
   - Do: Keep health data out of advertising SDKs and pixels. If it has been sent without authorisation, treat it as a breach and notify.
   - FTC · FTC Health Breach Notification Rule; FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2023/02/ftc-enforcement-action-bar-goodrx-sharing-consumers-sensitive-health-info-advertising), read 2026-12-29
   - «GoodRx repeatedly violated this promise by sharing sensitive personal health information—including its users’ prescription medications and personal health conditions»
+- New Vision Dental (dental practice, US, 2022), **USD 23 000** [settled] `cases/us/70`
+  - What: A small dental practice answered Yelp reviews with patients' names, visit details and insurance.
+  - Why: Disclosure without permission, also when the patient wrote first.
+  - Do: Review replies must be generic and move the conversation to a private channel.
+  - HHS Office for Civil Rights · HIPAA Privacy Rule · [source](https://www.hhs.gov/hipaa/for-professionals/compliance-enforcement/agreements/new-vision-ra-cap/index.html), read 2026-12-29
+  - «sometimes providing full names where only Yelp monikers were used by the patients and including detailed information about patient visits and insurance»

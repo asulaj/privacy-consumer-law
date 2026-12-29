@@ -44,6 +44,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Maine](../us/me.md) | no national rule found | | |
 | [Maryland](../us/md.md) | Biometric data is data from automatic measurement that can uniquely authenticate a consumer; photos and recordings are excluded unless processed to identify someone. It is sensitive data. | Controllers | 14-4701(d) |
 | [Maryland](../us/md.md) | No facial recognition template of a job applicant at interview without a signed waiver. | Employers | 3-717(b)-(c) |
+| [Massachusetts](../us/ma.md) | no national rule found | | |
 | [Michigan](../us/mi.md) | No recording or observing device in a private place without consent of those entitled to privacy there. | anyone, including premises with cameras in private areas | MCL 750.539d(1)(a) |
 | [Minnesota](../us/mn.md) | no national rule found | | |
 | [Mississippi](../us/ms.md) | no national rule found | | |

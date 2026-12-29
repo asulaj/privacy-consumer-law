@@ -21,11 +21,11 @@ Generated from the data files: do not edit.
 
 ## Done right
 
-- French DPA (GDPR Processor certification for processors, EU, 2026-12-15) `cases/eu/44`
+- French DPA (GDPR Processor certification for processors, EU, 2026-12-16) `cases/eu/44`
   - What: The French authority's criteria to certify companies acting as processors were submitted as a European seal.
   - Why: The Board approved them as a European Data Protection Seal for processors.
   - Do: As a SaaS or hosting vendor, consider this certification to show clients you handle their data as GDPR requires.
-  - European Data Protection Board, Opinion 39/2026 · GDPR Art. 42(5) · [source](https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en), read 2026-12-29
+  - European Data Protection Board, EDPB news of 2026-12-16 (certification criteria) · GDPR Art. 42(5) · [source](https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en), read 2026-12-29
   - «This certification helps organisations acting as processors across Europe demonstrate that personal data is handled responsibly, securely and in line with GDPR requirements»
 - European Commission (EU institution using Microsoft 365, EU, 2025-07-11) `cases/eu/47`
   - What: After a 2024 decision finding breaches, the Commission and Microsoft changed contracts and technical measures.
@@ -48,6 +48,12 @@ Generated from the data files: do not edit.
 
 ## Punished
 
+- BT Direct IFN SA (lender acting as processor for an insurer, RO, 2026-11-16), **EUR 3000** [unknown] `cases/east/41`
+  - What: As processor it sent insurance documents to people other than those entitled to them.
+  - Why: The processor itself answers for weak security, not only the controller who notified the breach.
+  - Do: Match every outgoing document to the recipient's account automatically, and require the same from vendors.
+  - ANSPDCP · Art. 32(1)(b) and (2) GDPR · [source](https://www.dataprotection.ro/?page=Comunicat_Presa_16_11_2026&lang=ro), read 2026-12-29
+  - «a transmis documentația de asigurare către alte persoane decât destinatarii îndreptățiți»
 - Comune di Piacenza and Engine Spa (traffic camera enforcement, IT, 2026-11-12), **EUR 4 000** [unknown] `cases/south/63`
   - What: No sign near the cameras, no automatic deletion and a processing contract signed years late. EUR 10 000 and EUR 4 000.
   - Why: Missing notice, retention control and processor agreement.
@@ -72,3 +78,27 @@ Generated from the data files: do not edit.
   - Do: Keep access to the admin side of every vendor system that holds your people's data, and test that no export folder is publicly reachable.
   - UODO · Articles 5, 24, 25, 28, 32 GDPR (as described) · [source](https://uodo.gov.pl/en/553/1980), read 2026-12-29
   - «The controller did not have the powers to manage the resources and configuration of the IT system containing the employee graphics module.»
+- Vodafone GmbH (telecom, DE, 2025-06-03), **EUR 15 000 000** `cases/north/42`
+  - What: Fined because partner agencies selling contracts for it were not adequately checked; some of their employees committed fraud against customers.
+  - Why: A controller must review and monitor its processors.
+  - Do: Audit and monitor resellers and agencies that write customer data into your systems, and log who created each contract.
+  - BfDI, Press release 6/2025 · GDPR Art. 28(1) · [source](https://www.bfdi.bund.de/SharedDocs/Pressemitteilungen/EN/2025/06_Geldbu%C3%9Fe-Vodafone.html), read 2026-12-29
+  - «Vodafone GmbH had not adequately reviewed and monitored partner agencies working on its behalf.»
+- Todd Snyder (clothing retailer, US-CA, 2025-05-06), **USD 345 178** `cases/us/55`
+  - What: A third-party privacy portal was misconfigured, so opt-outs were not processed for 40 days; people also had to verify identity and send too much data.
+  - Why: Using a consent management platform does not move responsibility to the vendor.
+  - Do: Monitor your consent tool: an automated test that submits an opt-out and checks the tags stop, with an alert when it fails.
+  - CalPrivacy (California Privacy Protection Agency) · CCPA · [source](https://cppa.ca.gov/announcements/2025/20250506.html), read 2026-12-29
+  - «Failing to oversee and configure properly the technical infrastructure of its privacy portal, resulting in a failure to process consumer requests»
+- not named by the authority (investment intermediary, CZ, 2025) [unknown] `cases/east/59`
+  - What: It processed client data passed on by an estate agent without a legal ground, told clients little, and its processor contracts missed almost every required clause.
+  - Why: Every processor contract must contain the items listed in Article 28(3), and data received from a partner needs its own ground and notice.
+  - Do: Use one processor agreement template with every Article 28(3) item and do not import partner contact lists without a ground and a notice.
+  - ÚOOÚ, UOOU-02489/22 · Art. 6(1), 13, 14 and 28(3) GDPR · [source](https://uoou.gov.cz/cinnost/ochrana-osobnich-udaju/ukoncene-kontroly/kontroly-za-rok-2025/kontrolni-cinnost-v-oblasti-ochrany-osobnich-udaju-2025/investicni-zprostredkovatel-uoou-0248922), read 2026-12-29
+  - «nedoložila, že by tak činila na základě některého z právních důvodů»
+- iHealth Solutions (Advantum Health) (health IT business associate, US, 2023), **USD 75 000** [settled] `cases/us/72`
+  - What: A vendor left data on a server that was open to unauthorised access.
+  - Why: Disclosure and no accurate risk analysis; business associates answer directly under HIPAA.
+  - Do: Scan for storage and servers reachable without authentication, and do a written risk analysis before holding health data for clients.
+  - HHS Office for Civil Rights · 45 CFR 164.502(a), 164.308(a)(1)(ii)(A) · [source](https://www.hhs.gov/hipaa/for-professionals/compliance-enforcement/agreements/ihealth-ra-cap/index.html), read 2026-12-29
+  - «the electronic protected health information (ePHI) of 267 individuals was exfiltrated from an iHealth insecure server»

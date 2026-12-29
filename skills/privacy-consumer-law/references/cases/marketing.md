@@ -18,6 +18,27 @@ Generated from the data files: do not edit.
   - Do: Do not scrape published addresses into a campaign: record a legal basis and the electronic-marketing consent rule for each list.
   - Informacijski pooblaščenec, 07121-1/2026/1009 · GDPR; ZEKom-2 · [source](https://www.ip-rs.si/mnenja-zvop-2/uporaba-javno-objavljenih-e-naslovov-zobozdravnikov-za-obveščanje-o-storitvah-digitalne-gospodarske-družbe-1794296387), read 2026-12-29
   - «Javna objava elektronskega naslova sama po sebi še ne pomeni, da je njegova nadaljnja uporaba dopustna za katerikoli namen»
+- not named by the authority (energy supply, DK, 2025) [unknown] `cases/north/65`
+  - Asked: May a company email all customers about an app included in their contract without marketing consent?
+  - What: An electricity company could email customers about its free app for usage, prices and bills: a service message, not marketing.
+  - Why: The service was already part of the customers' agreement.
+  - Do: Keep onboarding emails about features already paid for free of offers, so they stay service messages.
+  - Forbrugerombudsmanden, 25/09323, Årsberetning 2025 · Markedsføringsloven § 10 · [source](https://forbrugerombudsmanden.dk/media/l3xbby3o/20260813-forbrugerombudsmandens-aarsberetning-2025.pdf), read 2026-12-29
+  - «da henvendelsen var en servicemeddelelse. Forbrugerombudsmanden lagde i vurderingen vægt på, at elselskabet orienterede kunderne om en tjeneste, som allerede var inkluderet i kundernes aftale.»
+- not named by the authority (beauty retail, DK, 2025) [unknown] `cases/north/66`
+  - Asked: Are all beauty products similar products for marketing to existing customers?
+  - What: Unsolicited email about beauty products to a past customer was not covered by the similar-products exception.
+  - Why: The range held categories too different to count as similar.
+  - Do: Scope the existing-customer exception to the product category actually bought, not the whole shop.
+  - Forbrugerombudsmanden, 25/06966, Årsberetning 2025 · Markedsføringsloven § 10(2) · [source](https://forbrugerombudsmanden.dk/media/l3xbby3o/20260813-forbrugerombudsmandens-aarsberetning-2025.pdf), read 2026-12-29
+  - «da skønhedsprodukter som samlet kategori ikke kan anses for at være tilsvarende produkter»
+- not named by the authority (online business, DK, 2025) [unknown] `cases/north/67`
+  - Asked: Is it enough to mention newsletters and unsubscribing in the welcome email?
+  - What: Announcing newsletters and the opt-out in the first welcome email did not make later newsletters lawful.
+  - Why: That procedure does not meet the conditions of the existing-customer exception.
+  - Do: Offer the opt-out when you collect the email address, not afterwards in a welcome email.
+  - Forbrugerombudsmanden, 25/10802, Årsberetning 2025 · Markedsføringsloven § 10(2) · [source](https://forbrugerombudsmanden.dk/media/l3xbby3o/20260813-forbrugerombudsmandens-aarsberetning-2025.pdf), read 2026-12-29
+  - «i den første velkomstmail til kunden oplyste om kommende nyhedsbreve og muligheden for at framelde sig disse, da denne fremgangsmåde ikke er i overensstemmelse med markeds-føringslovens § 10, stk. 2.»
 - juris (legal database, EU, 2024-04-11) `cases/eu/25`
   - Asked: Is a company liable when staff ignore a customer's objection to marketing?
   - What: A client objected to direct marketing but kept receiving advertising leaflets addressed to him.
@@ -25,6 +46,13 @@ Generated from the data files: do not edit.
   - Do: Enforce objections in the system, with a suppression list checked by every campaign tool, instead of relying on staff to remember.
   - Court of Justice of the EU, C-741/21 · GDPR Art. 21, 29 and 82 · [source](https://publications.europa.eu/resource/cellar/bf026a15-f7e2-11ee-a251-01aa75ed71a1.0010.05/DOC_1), read 2026-12-29
   - «it is not sufficient for the controller, in order to be exempted from liability under paragraph 3 of that article, to claim that the damage in question was caused by the failure of a person acting under his or her authority»
+- not named by the authority (social media competitions, DK, 2024) [unknown] `cases/north/74`
+  - Asked: May a social media competition require participants to tag friends?
+  - What: Competitions that required entrants to tag friends, or to tell them in comments, fell under the spam ban.
+  - Why: A tag sends a notification, which is electronic mail to someone who did not ask for it.
+  - Do: Do not build contests or referral features that require users to tag or message others.
+  - Forbrugerombudsmanden, Årsberetning 2024 · Markedsføringsloven § 10 · [source](https://forbrugerombudsmanden.dk/media/bltmetpg/forbrugerombudsmandens-aarsberetning-2024-wa.pdf), read 2026-12-29
+  - «Konkurrencer på sociale medier med krav om tagging er derfor omfattet af spamforbuddet.»
 
 ## Done right
 
@@ -40,6 +68,12 @@ Generated from the data files: do not edit.
   - Do: You may e-mail your own account holders about similar services if you gave a free, easy way to object at collection and in every message.
   - Court of Justice of the EU, C-654/23 · Directive 2002/58 Art. 13(1) and (2); GDPR Art. 95 · [source](https://publications.europa.eu/resource/cellar/efe59dec-c073-11f0-a612-01aa75ed71a1.0006.05/DOC_1), read 2026-12-29
   - «constitutes a use of electronic mail ‘for the purposes of direct marketing’ for ‘similar products or services’ within the meaning of that provision»
+- not named by the authority (online comparison service, CZ, 2025) [unknown] `cases/east/63`
+  - What: It mailed its own registered customers about every two weeks with relevant content; checked campaigns met all the legal conditions.
+  - Why: The customer exception applied. The one gap: people could not refuse at registration, and the authority recommended adding that choice.
+  - Do: You may email customers about your own similar services, but put the opt-out box on the sign-up form and in every message.
+  - ÚOOÚ, UOOU-01091/25 · Act 480/2004, § 7(3)-(4) · [source](https://uoou.gov.cz/cinnost/ochrana-osobnich-udaju/ukoncene-kontroly/kontroly-za-rok-2025/kontroly-za-rok-2025/obchodni-spolecnost-uoou-0109125), read 2026-12-29
+  - «v případě vybraných hodnocených kampaních kontrolovaná osoba dodržela všechny podmínky uvedené v § 7 odst. 4»
 - TikTok (video social network, EU, 2022-06-21) `cases/eu/55`
   - What: TikTok added reporting of pushy ads and undisclosed branded content, a disclosure toggle, local-currency price for coins and 14-day withdrawal for coin purchases.
   - Why: Users, especially children, must be able to recognise advertising and understand what virtual coins cost.
@@ -55,12 +89,24 @@ Generated from the data files: do not edit.
   - Do: Make opt-out one source of truth read by every channel, and test the sync.
   - Garante per la protezione dei dati personali, Newsletter n. 551, doc. web 10291895 · GDPR arts 5, 7, 21 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10294220), read 2026-12-29
   - «Sanzionato Banco Bilbao Italia per 5,5 milioni di euro»
+- Dormeo Home SRL (bedding retailer, RO, 2026-09-08), **EUR 2000** [unknown] `cases/east/43`
+  - What: A person objected to marketing and kept getting calls and SMS.
+  - Why: An objection must work in every channel, also for vendors calling on your behalf.
+  - Do: Keep one suppression list checked by every channel and every call-centre vendor before sending.
+  - ANSPDCP · Art. 21 GDPR · [source](https://www.dataprotection.ro/?page=Comunicat_Presa_08_09_2026&lang=ro), read 2026-12-29
+  - «persoana vizată a continuat să primească apeluri telefonice și SMS-uri nesolicitate»
 - not named by the authority (telecom company, LU, 2026-06-15), **EUR 19 000** [unknown] `cases/west/68`
   - What: Marketing kept arriving after repeated objections because of a technical fault, and replying STOP to SMS did not stop emails.
   - Why: An objection to direct marketing must stop it, on every channel.
   - Do: Store one suppression flag per person checked by every sending channel, and test it.
   - CNPD, 5FR/2026 · Art. 21(2) and (3) GDPR · [source](https://cnpd.public.lu/content/dam/cnpd/fr/decisions-fr/2026/dlibration-n5fr-2026.pdf), read 2026-12-29
   - «19.000 EUR (dix-neuf mille euros)»
+- not named by the authority (insurance company, MT, 2026) [unknown] `cases/east/52`
+  - What: After an earlier decision a vendor phoned the same man again; his number had stayed on the call lists.
+  - Why: The company had not acted on the objection or made compliant arrangements with its processors. It was reprimanded and ordered to fix this.
+  - Do: An objection or erasure must be pushed to every vendor list, and the number suppressed at source.
+  - IDPC · Art. 21 GDPR · [source](https://idpc.org.mt/decisions/), read 2026-12-29
+  - «by allowing a third-party company to contact him again for marketing purposes»
 - not named by the authority (fitness club, BE, 2026) [unknown] `cases/west/61`
   - What: A member ticked 'keep me informed of news by email' for the sports club and then got promotions for the owner's nightclub events.
   - Why: Consent for the club's news did not cover unrelated events, the purposes were not separated and the privacy notice did not cover members; order to comply within one month.
@@ -73,6 +119,12 @@ Generated from the data files: do not edit.
   - Do: Give every sponsored or self-promotional post in your app an automatic, visible 'advertising' label that the author cannot remove.
   - GVH, VJ/14/2024 · Hungarian Unfair Commercial Practices Act · [source](https://www.gvh.hu/en/press_room/press_releases/press-releases-2025/prominent-influencer-collaborates-with-the-gvh-in-compliance-decision), read 2026-12-29
   - «disclosure remains mandatory even when influencers promote their own businesses, products, or services»
+- not named by the authority (retail, DE, 2025-09-30), **EUR 195 000** [unknown] `cases/north/37`
+  - What: After postal advertising sent by service providers, a retailer failed to meet recipients' data rights requests on time, in several cases and over a long period.
+  - Why: Outsourcing a mailing does not move the deadlines.
+  - Do: Before a campaign goes out, have a working intake and deadline tracking for the objections and access requests it will trigger.
+  - HmbBfDI, Zwischenbilanz 2025 · GDPR Art. 12, 15, 21 · [source](https://datenschutz-hamburg.de/news/zwischenbilanz-2025-hmbbfdi-verhaengt-bussgelder-von-insgesamt-775000-euro), read 2026-12-29
+  - «Die nach Erhalt des Werbeschreibens von den Empfänger:innen geltend gemachten Betroffenenrechte erfüllte das Unternehmen in mehreren Fällen und über einen längeren Zeitraum nicht fristgerecht.»
 - Google (email and accounts, FR, 2025-09-01), **EUR 325 000 000** [unknown] `cases/west/13`
   - What: Ads shaped like emails appeared between Gmail messages without consent, and the account creation flow set cookies without valid consent.
   - Why: Ads that look like messages are direct marketing needing consent.
@@ -91,6 +143,18 @@ Generated from the data files: do not edit.
   - Do: Screen against the opt-out register and check your agencies’ consent evidence yourself.
   - Garante per la protezione dei dati personali, doc. web 10114967 · GDPR arts 6, 7, 28; Codice art. 130 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10114967), read 2026-12-29
   - «debba applicarsi a Energia Pulita la sanzione amministrativa del pagamento di una somma di euro 300.000,00»
+- not named by the authority (accommodation business, CZ, 2025) [unknown] `cases/east/61`
+  - What: It mailed gift-voucher offers to addresses from a bought contact database, some without sender identity or a working unsubscribe.
+  - Why: Buying a list does not give consent, and every message must name the sender and allow a working opt-out; 30 complaints started the check.
+  - Do: Never upload a bought list into your sending tool; test the unsubscribe link on every campaign.
+  - ÚOOÚ, UOOU-05614/24 · Act 480/2004, § 7 · [source](https://uoou.gov.cz/cinnost/ochrana-osobnich-udaju/ukoncene-kontroly/kontroly-za-rok-2025/kontroly-za-rok-2025/obchodni-spolecnost-uoou-0561424), read 2026-12-29
+  - «Kontrolovaná osoba se mylně domnívala, že souhlas byl vyřešen v rámci zakoupené databáze.»
+- not named by the authority (photovoltaics company, CZ, 2025) [unknown] `cases/east/62`
+  - What: A contractor mailed offers for it to company addresses collected from websites and search engines, without consent.
+  - Why: Publicly listed addresses are not consent, and the company answers for what its mailer sends; a sanction was imposed.
+  - Do: Do not scrape emails for campaigns, including B2B ones, and check the source of every list your mail vendor uses.
+  - ÚOOÚ, UOOU-05287/24 · Act 480/2004, § 7(2) · [source](https://uoou.gov.cz/cinnost/ochrana-osobnich-udaju/ukoncene-kontroly/kontroly-za-rok-2025/kontroly-za-rok-2025/obchodni-spolecnost-uoou-0528724), read 2026-12-29
+  - «použila volně přístupné kontakty firem na internetu z jejich webových stránek nebo z různých vyhledávačů»
 - Verkada (security cameras, US, 2024-08), **USD 2 950 000** [settled] `cases/us/34`
   - What: Sales e-mails had no unsubscribe link or postal address and opt-outs were not honoured; separately, weak security let a hacker see customers' cameras.
   - Why: CAN-SPAM requires an opt-out that works and a physical address in commercial e-mail.
@@ -99,7 +163,7 @@ Generated from the data files: do not edit.
   - «flooding prospective customers with a barrage of commercial emails and failing to include the option to unsubscribe or opt-out»
 - Accor (hotels, FR, 2022-08-03), **EUR 600 000** [unknown] `cases/eu/37`
   - What: Booking and account forms sent the group newsletter with the consent box pre-ticked, and it failed to honour objections and access requests in time.
-  - Why: E-mail marketing needed prior consent; people's rights were not respected and data was not secured. The EDPB had required a more dissuasive GDPR fine.
+  - Why: E-mail marketing needed prior consent; people's rights were not respected and data was not secured. The EDPB had required a more dissuasive GDPR fine. The text the EDPB published is headed draft decision; its summary confirms the GDPR part rose to EUR 500 000.
   - Do: Leave marketing boxes empty, make unsubscribe work immediately, answer access requests within a month and never ask for ID copies by plain e-mail.
   - CNIL (France), after EDPB binding decision 01/2022, SAN-2022-017 · CPCE Art. L34-5; GDPR Art. 12, 13, 15, 21(2) and 32 · [source](https://www.edpb.europa.eu/system/files/2022-08/cnil_final_decision_redacted_20220819_en.pdf), read 2026-12-29
   - «€100,000 for the breach of the provisions of Article L. 34-5 of the CPCE and €500,000 for the Company's breaches of Articles 12.1, 12.3, 13, 15.1, 21.2 and 32»

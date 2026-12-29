@@ -45,6 +45,9 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Maine](../us/me.md) | Stored-value obligations carry no fees or expiry, except disclosed transaction fees at issue and reload; multi-merchant network cards are outside the fee limits. | Issuers of stored-value cards | 33 M.R.S. 2066(3) |
 | [Maryland](../us/md.md) | No expiry or fee within 4 years of purchase; later terms must be printed in at least 10-point type. Unpaid loyalty or promotional cards are excluded. | Retailers, gyms, studios | 14-1319(b)-(c) |
 | [Maryland](../us/md.md) | Merchants selling gift cards must show a fraud notice and use tamper-evident packaging for in-person sales, with limited exceptions. | Retailers selling gift cards | 14-4902(a)-(b) |
+| [Massachusetts](../us/ma.md) | Cards stay valid at least 7 years, with issue and expiry date shown; without a marked or available expiry date they never expire. | Sellers of gift certificates and gift cards | s. 5D |
+| [Massachusetts](../us/ma.md) | Non-reloadable card used for 90 per cent or more: holder may take the rest in cash. Reloadable card with $5 or less left: same choice. | Same | s. 5D |
+| [Massachusetts](../us/ma.md) | Gift certificate includes stored-value cards and merchandise credits; cards usable with many unaffiliated sellers are excluded. | Definition | s. 1 |
 | [Michigan](../us/mi.md) | Accept a gift card for part payment when its balance is lower than the price. | retail sellers of goods or services | MCL 445.903e(1)(g) |
 | [Michigan](../us/mi.md) | Terms of a gift card may not be changed after issue. | retail sellers of goods or services | MCL 445.903e(1)(c) |
 | [Michigan](../us/mi.md) | Terms must be printed conspicuously on the card, its packaging or a delivered document (with a toll-free number), and flagged in offers and ads. | gift card sellers | MCL 445.903e(1)(e) |

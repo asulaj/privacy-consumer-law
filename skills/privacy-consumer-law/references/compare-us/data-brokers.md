@@ -33,6 +33,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Louisiana](../us/la.md) | no national rule found | | |
 | [Maine](../us/me.md) | no national rule found | | |
 | [Maryland](../us/md.md) | no national rule found | | |
+| [Massachusetts](../us/ma.md) | no national rule found | | |
 | [Michigan](../us/mi.md) | **not read** | | |
 | [Minnesota](../us/mn.md) | no national rule found | | |
 | [Mississippi](../us/ms.md) | no national rule found | | |

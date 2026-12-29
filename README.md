@@ -49,29 +49,27 @@ Not covered: the United Kingdom, Switzerland, the rest of the world, tax, employ
 
 ## Install
 
-Needs Python 3.8+ to read the law (no packages) and internet access.
+Needs Python 3.8 or newer. No packages. Reading the law live needs internet; checking a live site needs Node 22 and Chrome.
 
 ### Any agent, one command
 
-The [`skills`](https://github.com/vercel-labs/skills) installer needs Node.js. It detects your agents and asks where to install:
+The [`skills`](https://github.com/vercel-labs/skills) installer finds your agents and asks where to install:
 
 ```bash
 npx skills add asulaj/privacy-consumer-law
 ```
 
-Add `-g` to install for every project, and `-a` to choose the agent:
+For every project, for one agent:
 
 ```bash
 npx skills add asulaj/privacy-consumer-law -g -a claude-code
 ```
 
-```bash
-npx skills add asulaj/privacy-consumer-law -g -a codex
-```
-
-Other names: `cursor`, `gemini-cli`, `github-copilot`, `opencode`. Update with `npx skills update`.
+Other names: `codex`, `cursor`, `gemini-cli`, `github-copilot`, `opencode`. Update with `npx skills update`.
 
 ### Claude Code, as a plugin
+
+It brings the DPO too.
 
 ```bash
 claude plugin marketplace add asulaj/privacy-consumer-law
@@ -91,11 +89,11 @@ gemini skills install https://github.com/asulaj/privacy-consumer-law.git --path 
 
 ### By hand
 
-Clone the repository and copy the folder `skills/privacy-consumer-law` to where your agent looks:
-
 ```bash
 git clone https://github.com/asulaj/privacy-consumer-law.git
 ```
+
+Copy `skills/privacy-consumer-law` to where your agent looks, then start a new session:
 
 | Agent | For one project | For every project |
 |---|---|---|
@@ -104,26 +102,28 @@ git clone https://github.com/asulaj/privacy-consumer-law.git
 | Gemini CLI | `.agents/skills/` or `.gemini/skills/` | `~/.agents/skills/` or `~/.gemini/skills/` |
 | Cursor, GitHub Copilot, OpenCode, Windsurf, Cline, Zed and [others](https://github.com/vercel-labs/skills/blob/main/docs/agents.md) | `.agents/skills/` | `~/.agents/skills/` |
 
-For example, for every agent above except Claude Code, in every project:
+### The DPO as a separate agent
 
-```bash
-mkdir -p ~/.agents/skills && cp -R privacy-consumer-law/skills/privacy-consumer-law ~/.agents/skills/
-```
+The DPO works best in its own agent: whoever wrote the code does not judge it. The Claude Code plugin has it already. Elsewhere copy one file from
+[`skills/privacy-consumer-law/dpo/agents`](skills/privacy-consumer-law/dpo/agents) (the skill must be installed too):
 
-For Claude Code:
+| Agent | File | Copy to (project, or everywhere) | Call it |
+|---|---|---|---|
+| Claude Code, without the plugin | `claude.md` | `.claude/agents/dpo.md`, `~/.claude/agents/dpo.md` | `@agent-dpo check this repository` |
+| [Codex](https://learn.chatgpt.com/docs/agent-configuration/subagents.md) | `codex.toml` | `.codex/agents/dpo.toml`, `~/.codex/agents/dpo.toml` | «Have dpo check this repository» |
+| [Gemini CLI](https://geminicli.com/docs/core/subagents/) | `gemini.md` | `.gemini/agents/dpo.md`, `~/.gemini/agents/dpo.md` | `@dpo check this repository` |
+| [Cursor](https://cursor.com/docs/subagents) | `cursor.md` | `.cursor/agents/dpo.md`, `~/.cursor/agents/dpo.md` | `/dpo check this repository` |
+| [OpenCode](https://opencode.ai/docs/agents/) | `opencode.md` | `.opencode/agents/dpo.md`, `~/.config/opencode/agents/dpo.md` | «Use the dpo subagent to check this repository» |
+| [GitHub Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/create-custom-agents) | `copilot.agent.md` | `.github/agents/dpo.agent.md` | choose `dpo` in the list of agents, or `/agent` in the CLI |
 
-```bash
-mkdir -p ~/.claude/skills && cp -R privacy-consumer-law/skills/privacy-consumer-law ~/.claude/skills/
-```
-
-Start a new session afterwards.
+The formats come from the documentation of each agent, read on 29 December 2026. Only the Claude Code one was run. Tell us if another does not load.
 
 ### An agent without skills
 
 Keep the folder in your project and add this to the file the agent always reads (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, or its rules file):
 
 ```markdown
-Before changing anything about personal data, consent, minors, marketing, checkout, prices, renewals, cancellation or refunds,
+Before changing anything about personal data, consent, minors, marketing, AI, checkout, prices, renewals, cancellation or refunds,
 read `<path>/privacy-consumer-law/SKILL.md` and follow it.
 ```
 
@@ -142,12 +142,32 @@ The skill loads by itself when a task touches these subjects. To call it by name
 
 Things to ask:
 
-- «Check our checkout for EU consumers.»
-- «We want to add a free trial that becomes a yearly plan, in Italy and California. What must the screens do?»
-- «Review this pull request: it stores sleep and heart rate.»
-- «Can children use this feature in the US?»
+- «We are a gym in Austria with an app. What do we need? A DPO?»
+- «Can the terms, the newsletter and the health questionnaire share one checkbox?»
+- «We want a free trial that becomes a yearly plan, in Italy and California. What must the screens do?»
+- «Write our privacy notice from this repository.»
+- «Which companies were fined for their cookie banner, and why?»
+- «DPO: check everything before the launch.»
 
-It answers with a verdict, then each finding with the article, a short quote, the official link, where the problem is, and what it did not check.
+It answers with a verdict, then each finding with the rule, a short quote, the official link, where the problem is, and what it did not check.
+
+## The scripts, without an agent
+
+```bash
+cd skills/privacy-consumer-law
+```
+
+| To | Command |
+|---|---|
+| read the rules on a subject | `python3 scripts/rules.py cancellation renewal --in it,de,us-ca` |
+| read one rule | `python3 scripts/rules.py "GDPR 7(2)"` |
+| find words | `python3 scripts/rules.py --find "pre-ticked" --in acts,it` |
+| see real cases | `python3 scripts/rules.py --cases cookies --in fr` |
+| look for problems in a repository | `python3 dpo/scan.py /path/to/project` |
+| look for problems in a live site | `node dpo/site.mjs https://example.com` |
+| check documents before a lawyer reads them | `python3 documents/check.py privacy-notice.md --facts facts.json` |
+
+They run on your computer and send your code and documents nowhere. `site.mjs` opens the site you name. A clean result is not a certificate: it means that these checks found nothing.
 
 ## Read the law yourself
 
@@ -171,9 +191,18 @@ python3 skills/privacy-consumer-law/scripts/law.py cfr 16 318.2
 
 It sends only the law you ask for, to those sites. It reads and writes no files.
 
+## How far to trust it
+
+- Each quote was found, word for word, on the page it links to. The sentence above the quote is our summary: it can be wrong. Open the link.
+- Laws change. Every page has the day it was checked; [What is coming](skills/privacy-consumer-law/references/coming.md) has the dates we know of.
+- `Not read` and `none found` mean that we do not know.
+- Some texts come from private copies, because the official site refused or has no consolidated version. The rule says so.
+- Opinions of lawyers are summaries of what they published. They did not take part in this project and do not endorse it.
+- Cases name companies as the authority published them. The state of the appeal is written when we found it.
+
 ## Contribute
 
-Corrections are welcome, most of all from lawyers. Rules in [AGENTS.md](AGENTS.md): every change cites the official text and the date it was read.
+Corrections are welcome, most of all from lawyers: open an issue with the rule, the article and the link. Rules in [AGENTS.md](AGENTS.md).
 
 ## License
 

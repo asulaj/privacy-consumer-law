@@ -93,6 +93,11 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Maryland](../us/md.md) | Cancelling must be at least as easy as signing up, in the same medium; online by a prominent button or ready email, without a required chat with a representative. | Subscription sellers | 14-1329(b)(3) |
 | [Maryland](../us/md.md) | Notify before renewal: trials over 14 days 3-21 days ahead; initial terms of a year or more 15-45 days ahead. | Subscription sellers | 14-1329(c) |
 | [Maryland](../us/md.md) | No private action; violations are enforced as unfair or deceptive practices. Regulated insurers, service-contract firms and utilities are excluded. | Subscription sellers | 14-1329(f)-(h) |
+| [Massachusetts](../us/ma.md) | Before acceptance of a trial offer, state in writing the charges, products, how to cancel, the date to cancel by and the charge date. | Anyone selling to Massachusetts consumers with renewals, memberships, free trials | 940 CMR 38.05 |
+| [Massachusetts](../us/ma.md) | Before purchase, disclose in writing that the consumer will be charged, that charges recur unless stopped, and how to cancel. | Same, negative option features | 940 CMR 38.05 |
+| [Massachusetts](../us/ma.md) | Give a simple way to cancel that stops charges immediately and is at least as easy to access and use as the way the consumer signed up. | Same | 940 CMR 38.05 |
+| [Massachusetts](../us/ma.md) | Send written notice 5 to 30 days before the cancel-by date, with obligations, products, cancellation method, deadline and charge date. | Terms longer than 31 days | 940 CMR 38.05 |
+| [Massachusetts](../us/ma.md) | Either give the pre-deadline notice, or each time the consumer is charged give the amount and how to cancel. | Terms of 31 days or less | 940 CMR 38.05 |
 | [Michigan](../us/mi.md) | no national rule found | | |
 | [Minnesota](../us/mn.md) | Before acceptance, show the renewal or continuous-service terms (cancellation policy, charges, term, minimum purchase) clearly and next to the offer. | Sellers to consumers, including health clubs; exemptions for some regulated businesses | 325G.57 subd. 1 |
 | [Minnesota](../us/mn.md) | After acceptance send a retainable confirmation with the offer terms, free-trial cancellation information and easy termination options. | Sellers | 325G.57 subd. 2 |

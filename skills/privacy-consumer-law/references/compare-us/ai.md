@@ -72,6 +72,8 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Maine](../us/me.md) | If a chatbot or other technology could make a reasonable consumer think they deal with a human, give a clear and conspicuous notice that they do not. A violation is an unfair trade practice. | Anyone using chatbots in trade or commerce | 10 M.R.S. 1500-DD(2) |
 | [Maine](../us/me.md) | Do not provide, advertise or offer therapy or psychotherapy, including via AI, unless a licensed professional provides it; IRB research is exempt. | Health and wellbeing apps and providers | 10 M.R.S. 1500-EE(2) |
 | [Maryland](../us/md.md) | no national rule found | | |
+| [Massachusetts](../us/ma.md) | The Attorney General says existing law covers AI: false claims about a system, misleading deepfakes, voice cloning or chatbots, and unfit or defective systems can violate chapter 93A. | Developers, suppliers and users of AI systems | chapter 93A |
+| [Massachusetts](../us/ma.md) | AI systems must meet the data security and breach law, and may not use discriminatory inputs or produce discriminatory results. | Same | data security and discrimination |
 | [Michigan](../us/mi.md) | **not read** | | |
 | [Minnesota](../us/mn.md) | Since 1 August 2026 operators of sites and apps may not let users “nudify” an identifiable person's image; depicted persons may sue and the AG may seek up to $500,000 per unlawful access, download or use. | Owners of websites, apps and services | 325E.91 subd. 2 |
 | [Minnesota](../us/mn.md) | A person depicted in an intimate or sexual deep fake disseminated without consent has a civil action. | Anyone disseminating | 604.32 subd. 2 |

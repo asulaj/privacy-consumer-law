@@ -4,6 +4,13 @@ Generated from the data files: do not edit.
 
 ## Companies asked first: what the authority answered
 
+- not named by the authority (fitness studios, DE, 2026-09-23) [unknown] `cases/north/14`
+  - Asked: Can a gym base video surveillance on members' consent?
+  - What: Draft guidance on gym video surveillance: walking into a marked area, a contract clause or a mandatory checkbox is not valid consent to being filmed.
+  - Why: Consent must be freely given; it cannot be a condition of getting in.
+  - Do: Do not collect video consent in the membership sign-up flow; find another legal basis or do not film.
+  - Datenschutzkonferenz, Orientierungshilfe Videoüberwachung in Fitnessstudios (Entwurf) · GDPR Art. 4(11), 6, 7 · [source](https://www.datenschutzkonferenz-online.de/media/oh/OH_Orientierungshilfe_zur_Videoueberwachung_in_Fitnessstudios.pdf), read 2026-12-29
+  - «Auch verpflichtende anzuklickende oder auszufüllende Checkboxen o.ä. führen nicht zu einer wirksamen Einwilligung.»
 - not named by the authority (company, SI, 2026-09-01) [unknown] `cases/east/34`
   - Asked: May proof of consent be stored by a third party?
   - What: A company asked whether consent evidence may sit outside its own systems.
@@ -11,6 +18,13 @@ Generated from the data files: do not edit.
   - Do: Store a consent record (who, what text, when, how) that you can produce at once, even if a vendor holds it.
   - Informacijski pooblaščenec, 07120-1/2026/364 · Art. 7(1) and 28 GDPR · [source](https://www.ip-rs.si/mnenja-zvop-2/dokazovanje-privolitve-in-mesto-njene-hrambe-1791373671), read 2026-12-29
   - «Bistveno je, da je upravljavec zmožen dokazati obstoj privolitve v trenutku začetka obdelave osebnih podatkov»
+- not named by the authority (businesses restructuring, DK, 2025) [unknown] `cases/north/64`
+  - Asked: Can recurring payment agreements be transferred to another company without asking the consumer again?
+  - What: Several firms asked to move consumers' recurring payment agreements to another company after mergers or reorganisations. A change of creditor normally needs new consent; some full mergers were treated differently.
+  - Why: The payer is protected against agreements being moved one-sidedly.
+  - Do: Before moving stored payment mandates to another legal entity, plan for re-consent; silence does not count.
+  - Forbrugerombudsmanden, Årsberetning 2025, payment agreements · Betalingsloven § 82 · [source](https://forbrugerombudsmanden.dk/media/l3xbby3o/20260813-forbrugerombudsmandens-aarsberetning-2025.pdf), read 2026-12-29
+  - «Dette samtykke kan ikke gives stiltiende eller passivt.»
 - not named by the authority (large online platforms (request of three supervisory authorities), EU, 2024-04-17) `cases/eu/28`
   - Asked: Is consent valid in a 'consent or pay' model used for behavioural advertising by large platforms?
   - What: Asked whether platforms may offer only a choice between consent to behavioural advertising and paying a fee.
@@ -39,9 +53,29 @@ Generated from the data files: do not edit.
   - Do: Store evidence of the user's own action for each consent. Leave boxes empty, make no look as easy as yes, and say that the contract can be signed without it.
   - Court of Justice of the EU, C-61/19 · GDPR Art. 4(11) and 6(1)(a) · [source](https://publications.europa.eu/resource/cellar/e0efd353-2402-11eb-b57e-01aa75ed71a1.0010.05/DOC_1), read 2026-12-29
   - «the box referring to that clause has been ticked by the data controller before the contract was signed, or … the terms of that contract are capable of misleading the data subject»
+- not named by the authority (loyalty programme, DK, 2019-06-21) [unknown] `cases/north/82`
+  - Asked: May membership of a loyalty programme be made conditional on consenting to marketing?
+  - What: A company asked whether it may require marketing consent to join its benefits club. The Ombudsman said yes, but the consent box must not be pre-ticked.
+  - Why: Joining was voluntary and marketing was what the club offered; consent still had to be an active act.
+  - Do: If marketing is the substance of a club, say so up front and leave the box unticked.
+  - Forbrugerombudsmanden, 19/07653 · Markedsføringsloven § 10 · [source](https://forbrugerombudsmanden.dk/find-sager/sager/markedsfoeringsloven/sager-efter-markedsfoeringsloven/spam/tilladt-at-betinge-indmeldelse-i-fordelsprogram-af-samtykke-til-markedsfoering), read 2026-12-29
+  - «Samtykke-feltet måtte derfor ikke være forhåndsafkrydset.»
+- not named by the authority (competition website, DK, 2017-07-28) [unknown] `cases/north/83`
+  - Asked: Can a competition page collect valid consent to marketing?
+  - What: A business asked about collecting marketing consents through a competition. The site could not be used for it.
+  - Why: Visitors saw a contest and prize; that consent was being collected appeared only in the terms, and no active choice was required.
+  - Do: Do not hide marketing consent inside contest terms; ask for it on the page with its own unticked choice.
+  - Forbrugerombudsmanden, 17/07725 · Markedsføringsloven § 10 · [source](https://forbrugerombudsmanden.dk/find-sager/sager/markedsfoeringsloven/sager-efter-markedsfoeringsloven/spam/konkurrence-kunne-ikke-anvendes-til-at-indhente-samtykker), read 2026-12-29
+  - «Fokus var alene på konkurrencen og præmien, da oplysningerne om indhentelsen af samtykket ikke blev nævnt på kampagnens forside»
 
 ## Done right
 
+- not named by the authority (fitness studios, DE, 2026-09-23) [unknown] `cases/north/15`
+  - What: The same draft gives one case where consent can work: a camera aimed only at one machine, switched on knowingly by the person using it.
+  - Why: The member decides actively and can train without being filmed.
+  - Do: Make training-analysis cameras off by default, limited to one station and started by the member.
+  - Datenschutzkonferenz, Orientierungshilfe Videoüberwachung in Fitnessstudios (Entwurf) · GDPR Art. 6(1)(a) · [source](https://www.datenschutzkonferenz-online.de/media/oh/OH_Orientierungshilfe_zur_Videoueberwachung_in_Fitnessstudios.pdf), read 2026-12-29
+  - «Eine wirksame und freiwillige Einwilligung ist ausnahmsweise dann denkbar, wenn eine Kamera ausschließlich auf ein bestimmtes Trainingsgerät ausgerichtet ist»
 - Google (email and accounts, FR, 2026-09-23) `cases/west/20`
   - What: After the fine Google added at account creation that the account requires ad cookies and made Gmail ads clearly distinct from emails; the injunction was closed.
   - Why: The changes met the injunction.
@@ -63,6 +97,12 @@ Generated from the data files: do not edit.
   - Do: Verify consent with double opt-in and keep service calls free of upsell for those who refused.
   - Garante per la protezione dei dati personali, Newsletter n. 545 · GDPR arts 6, 7, 24 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10233427), read 2026-12-29
   - «oltre alla sanzione di 563.052 euro, il Garante ha ordinato a Enel»
+- PlayOn Sports (school event ticketing, US-CA, 2026-03), **USD 1 100 000** `cases/us/52`
+  - What: Students had to accept ad tracking to show their event tickets, the company pointed to industry opt-out sites instead of offering its own, and ignored opt-out signals.
+  - Why: Using the service cannot require agreeing to advertising tracking; the business must give its own opt-out method.
+  - Do: Never gate a ticket, booking or QR code behind «agree to tracking». Offer your own opt-out, not a link to an ad-industry site.
+  - CalPrivacy (California Privacy Protection Agency) · CCPA · [source](https://privacy.ca.gov/2026/03/youth-sports-media-company-to-pay-1-1-million-fine-change-practices-over-privacy-violations/), read 2026-12-29
+  - «forced Californians to click “agree” to these tracking technologies before they could use their tickets»
 - General Motors (connected vehicles, US, 2026-01) `cases/us/8`
   - What: GM and OnStar enrolled drivers through a misleading flow and did not clearly say that precise location and driving behaviour were sold, including to consumer reporting agencies.
   - Why: Collection and sale without clear notice and affirmative consent; the order bans disclosure to consumer reporting agencies for five years and requires consent, access, deletion and an off switch.
@@ -87,6 +127,12 @@ Generated from the data files: do not edit.
   - Do: Do not treat inserting an ID card as consent; collect only the fields you need, one consent per purpose, withdrawable as easily.
   - APD/GBA · Art. 4(11), 7 and 5 GDPR · [source](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2025/12/08/dossier-freedelity-l-apd-donne-plus-de-temps-a-freedelity-et-ses-enseignes-clientes), read 2026-12-29
   - «si la Cour suit le raisonnement de l’APD sur le fond du dossier, elle estime que le délai de 4 mois accordé à Freedelity pour se mettre en conformité est trop court»
+- Posti (postal service, FI, 2024-11-15), **EUR 2 400 000** [unknown] `cases/north/69`
+  - What: Fined for creating electronic mailboxes for customers without their asking, with settings such as a pre-ticked box.
+  - Why: Services must be built from the start to process only what is necessary and what the person chose.
+  - Do: Never create a second service for a customer automatically; defaults off, boxes unticked.
+  - Data Protection Ombudsman Sanctions Board, Posti OmaPosti · GDPR Art. 6, 25 · [source](https://www.tietosuoja.fi/en/news/news-archive/administrative-fine-imposed-on-posti-for-data-protection-shortcomings-in-the-omaposti-service/), read 2026-12-29
+  - «Posti had automatically created an electronic OmaPosti mailbox for customers without a separate request.»
 - Monument (alcohol addiction telehealth, US, 2024-04) [settled] `cases/us/29`
   - What: An addiction service promised data was «100% confidential» and HIPAA compliant while sharing it with Meta and Google ad systems.
   - Why: Disclosure without affirmative consent and false confidentiality and HIPAA claims.
@@ -99,7 +145,7 @@ Generated from the data files: do not edit.
   - Do: When a regulator says your legal basis is wrong, change the flow at once; a ban can follow across the whole EEA.
   - European Data Protection Board (urgent decision, request of Norway), Urgent Binding Decision 01/2023 · GDPR Art. 6(1)(b) and (f) and 66(2) · [source](https://www.edpb.europa.eu/system/files/documents/2023-12/edpb_urgentbindingdecision_202301_no_metaplatformsireland_en_0.pdf), read 2026-12-29
   - «the EDPB considers that the ban should refer to Meta IE’s processing of personal data collected on Meta’s products for behavioural advertising purposes on the basis of Article 6(1)(b) GDPR and Article 6(1)(f) GDPR across the entire EEA»
-- Meta Platforms Ireland Limited (social network (Facebook), IE, 2022-12), **EUR 210 000 000** [unknown] `cases/eu/39`
+- Meta Platforms Ireland Limited (social network (Facebook), IE, 2022), **EUR 210 000 000** [unknown] `cases/eu/39`
   - What: It processed users' data for behavioural advertising on the basis of its terms of use; Instagram got a separate EUR 180 million fine.
   - Why: The EDPB found contract was the wrong legal basis and demanded much higher fines than the drafts proposed.
   - Do: Do not hide advertising profiling behind 'necessary for the contract'; ask consent for it.

@@ -267,6 +267,22 @@ def cases():
     return pages
 
 
+def agent_files():
+    """The DPO as a sub-agent of the other coding agents: the same text as agents/dpo.md, in the format each of them reads."""
+    _, head, body = (ROOT / "agents/dpo.md").read_text().split("---\n", 2)
+    about = re.search(r'^description: "(.*)"$', head, re.M).group(1)
+    where = ("Find the folder of the skill: `privacy-consumer-law` inside `.agents/skills`, `.claude/skills` or your own skills folder, first in the project, then in the home of the user. In what follows it is `SKILL`.\n\n"
+             "Read `SKILL/references/dpo.md` now and follow it to the letter: your character, the eight steps, the report, the gate.\n")
+    body, count = re.subn(r"Read `\$\{CLAUDE_PLUGIN_ROOT\}.*?`\.agents/skills`\.\n", lambda _: where, body.strip() + "\n", flags=re.S)
+    if count != 1 or "CLAUDE_PLUGIN" in body or '"""' in body or "\\" in body:
+        sys.exit("agents/dpo.md changed shape: agent_files() in tools/build.py does not know how to translate it")
+    heads = {"claude.md": f'name: dpo\ndescription: "{about}"\ntools: Read, Grep, Glob, Bash, WebFetch, WebSearch', "gemini.md": f'name: dpo\ndescription: "{about}"\nmax_turns: 200\ntimeout_mins: 60', "cursor.md": f'name: dpo\ndescription: "{about}"',
+             "opencode.md": f'description: "{about}"\nmode: subagent', "copilot.agent.md": f'name: dpo\ndescription: "{about}"\ntools: ["read", "search", "execute", "web"]'}
+    pages = {f"../dpo/agents/{name}": f"---\n{lines}\n---\n\n{body}" for name, lines in heads.items()}
+    pages["../dpo/agents/codex.toml"] = f'name = "dpo"\ndescription = "{about}"\ndeveloper_instructions = """\n{body}"""\n'
+    return pages
+
+
 def entry(item):
     mark = f'<a id="{anchor(item["id"])}"></a>' if item["id"] in CITED else ""
     lines = [f"- {mark}{cell(item['rule'])}{state(item)} `{item['id']}`", f"  - Who: {cell(item['applies_to'])}",
@@ -355,6 +371,7 @@ def build():
     pages["index.md"] = "\n".join(index).rstrip() + "\n"
     pages["coming.md"] = coming(every)
     pages.update(cases())
+    pages.update(agent_files())
     if lost:
         sys.exit("These cite rules that are not in the data:\n  " + "\n  ".join(lost))
     return pages

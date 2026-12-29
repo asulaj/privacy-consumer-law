@@ -36,6 +36,18 @@ Generated from the data files: do not edit.
 
 ## Punished
 
+- not named by the authority (online advertising, DE, 2026-12-17) [unknown] `cases/north/1`
+  - What: A user sued a company that provides third-party cookies on other firms' websites. The court held it can be liable under conditions when its cookies are stored without consent, and sent the case back.
+  - Why: Responsibility does not stop at the site operator who embeds the service.
+  - Do: If your SDK or tag sets cookies on customers' sites, check that consent reaches you before you store anything; do not rely only on the contract with the site owner.
+  - Bundesgerichtshof, I ZR 5/26 · § 25 TDDDG · [source](https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026256.html), read 2026-12-29
+  - «ein Unternehmen, das als Drittanbieter auf von anderen Unternehmen betriebenen Webseiten Cookies bereitstellt, unter bestimmten Voraussetzungen haftet»
+- VIZIERO S.R.L (website owner, RO, 2026-06-26), **RON 5000** [unknown] `cases/east/45`
+  - What: Its site set cookies that were not technically needed without proper information and prior consent.
+  - Why: Anything stored on the device beyond what is strictly needed requires information first and consent first.
+  - Do: Load analytics and advertising scripts only after the visitor accepts.
+  - ANSPDCP · Law 506/2004 art. 4(5) · [source](https://www.dataprotection.ro/?page=Comunicat_Presa_26.06.2026&lang=ro), read 2026-12-29
+  - «utiliza module cookie care nu erau necesare din punct de vedere tehnic»
 - AMERICAN EXPRESS CARTE FRANCE (payment cards, FR, 2025-11-27), **EUR 1 500 000** [unknown] `cases/west/11`
   - What: Trackers were set before any choice or despite refusal, and were still read after consent was withdrawn.
   - Why: Refusal and withdrawal must stop both writing and reading.
@@ -60,6 +72,12 @@ Generated from the data files: do not edit.
   - Do: Leave all non essential toggles off by default and put reject on the first screen.
   - AP · Art. 6 and 9 GDPR; Telecommunicatiewet · [source](https://www.autoriteitpersoonsgegevens.nl/documenten/besluit-op-bezwaar-as-watson-kruidvat), read 2026-12-29
   - «De AP heeft het bezwaar van AS Watson gegrond verklaard en de opgelegde boete verlaagd naar 50.000 euro.»
+- not named by the authority (media website, AT, 2025-01-16) [confirmed on appeal] `cases/north/51`
+  - What: The data protection authority ordered a website to add, on the first layer of its cookie banner, an equally visible way to close it without consenting. The lower court upheld the order and the highest administrative court rejected the further appeal.
+  - Why: Refusing had to be as available as accepting.
+  - Do: Put a reject or close-without-consent button on the first layer, with the same visual weight as accept.
+  - Verwaltungsgerichtshof, Ra 2024/04/0424 · GDPR Art. 7; § 165 TKG · [source](https://ris.bka.gv.at/Dokumente/Vwgh/JWT_2024040424_20250116L00/JWT_2024040424_20250116L00.pdf), read 2026-12-29
+  - «auf der ersten Ebene des Cookie-Banners zusätzlich zur Option ‚Akzeptieren‘ eine optisch gleichwertige Option vorhanden ist, um den Cookie-Banner ohne Abgabe einer Einwilligung schließen zu können.»
 - SEAT S.A. (car maker website, ES, 2024-10-08), **EUR 12 000** [settled] `cases/south/31`
   - What: Non-necessary cookies loaded before consent, rejecting did not remove them and consent could not be withdrawn; paid with reductions.
   - Why: Breach of the cookie rule.
