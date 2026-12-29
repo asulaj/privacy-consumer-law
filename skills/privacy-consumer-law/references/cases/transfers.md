@@ -74,7 +74,7 @@ Generated from the data files: do not edit.
   - Do: Before launching an AI service in the EU, have a notice, legal basis, representative and transfer answers ready.
   - Garante per la protezione dei dati personali, doc. web 10098477 · GDPR arts 6, 12-14, 27, 31, 32 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10098477), read 2026-12-29
   - «la misura della limitazione definitiva del trattamento di dati personali di interessati che si trovano nel territorio italiano»
-- Meta Ireland (social network, IE, 2023), **EUR 1 200 000 000** [unknown] `cases/eu/40`
+- Meta Ireland (social network, IE, 2023-05-12), **EUR 1 200 000 000** [appeal pending] `cases/eu/40`
   - What: Meta transferred Facebook users' data from the EU to the United States.
   - Why: The Irish authority imposed the fine following the EDPB's binding decision on these transfers.
   - Do: Map where personal data goes, use a valid transfer tool with real supplementary protection, and be able to switch a region off.

@@ -6,19 +6,19 @@ Generated from the data files: do not edit.
 
 - Air France (21 European airlines, EU, 2025-11-06) `cases/eu/62`
   - What: Twenty-one airlines, Air France among them, agreed to stop saying a flight's CO2 can be offset by a passenger's payment and to avoid vague green language.
-  - Why: Such claims misled passengers about environmental impact.
+  - Why: The consumer authorities considered such claims misleading about environmental impact.
   - Do: Do not sell a checkout add-on as neutralising emissions; give concrete, evidenced statements only.
   - Consumer Protection Cooperation network with the European Commission, IP/25/2608 · Unfair Commercial Practices Directive Art. 5, 6 and 7 · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_25_2608/IP_25_2608_EN.pdf), read 2026-12-29
   - «committed to stop claiming that the CO ₂ emissions of a specific flight could be neutralised, offset, or directly reduced by consumer financial contributions»
 - Apple (user choice of apps and defaults, EU, 2025-04-23) `cases/eu/75`
   - What: Apple worked early with the Commission on a solution for the duty to let users choose apps and defaults.
   - Why: The investigation was closed thanks to that engagement.
-  - Do: Raise a compliance design with the authority early and iterate; a working choice screen can close a case.
+  - Do: Raise a compliance design with the authority early and iterate; it can close a case.
   - European Commission (DMA), IP/25/1085 · Digital Markets Act (user choice obligations) · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_25_1085/IP_25_1085_EN.pdf), read 2026-12-29
   - «closed the investigation on Apple's user choice obligations, thanks to early and proactive engagement by Apple on a compliance solution»
 - Zalando (online fashion retail, EU, 2024-02-22) `cases/eu/61`
-  - What: Zalando removed leaf-like icons and the 'sustainability' flag and filter and now states facts such as the share of recycled material.
-  - Why: Vague green icons can mislead about a product's environmental qualities.
+  - What: Zalando committed to remove leaf-like icons and the 'sustainability' flag and filter and now states facts such as the share of recycled material.
+  - Why: Vague green icons can mislead about a product's environmental qualities. (Commitment to the authorities, not a court finding.)
   - Do: Replace eco badges with a specific, checkable fact on each product page and in filters.
   - Consumer Protection Cooperation network with the European Commission, IP/24/948 · Unfair Commercial Practices Directive · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_24_948/IP_24_948_EN.pdf), read 2026-12-29
   - «removing all misleading environmental icons that were displayed next to products (such as a leaf or a tree)»
@@ -31,9 +31,9 @@ Generated from the data files: do not edit.
   - Do: Never claim data sources, AI abilities or consent that do not exist; verify them before selling a vendor's product.
   - FTC · FTC Act § 5 · [source](https://www.ftc.gov/news-events/news/press-releases/2026/08/ftc-finalizes-orders-cox-media-group-two-other-firms-settling-charges-they-deceived-customers-about), read 2026-12-29
   - «falsely claiming to offer an AI-powered service that could target localized ads based on conversations captured from consumers’ smart devices»
-- Google (search and app store, EU, 2026-07-23), **EUR 460 000 000** [unknown] `cases/eu/76`
+- Google (search and app store, EU, 2026-07-23), **EUR 890 000 000** [unknown] `cases/eu/76`
   - What: Google favoured its own shopping, hotel, transport and sports results and restricted developers from steering users outside Google Play; the second fine of EUR 430 million was for steering.
-  - Why: Gatekeepers may not rank their own services better, and developers must be able to promote offers and contract elsewhere.
+  - Why: Two fines: EUR 460 million for ranking, EUR 430 million for steering. Gatekeepers may not rank their own services better, and developers must be able to promote offers and contract elsewhere.
   - Do: Rank your own products by the same rules as others and do not block users from buying elsewhere if you are a gatekeeper.
   - European Commission (DMA), IP/26/1670 · Digital Markets Act (self-preferencing and anti-steering) · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1670/IP_26_1670_EN.pdf), read 2026-12-29
   - «the Commission issued Google a fine of €460 million and a fine of €430 million respectively»
@@ -49,6 +49,12 @@ Generated from the data files: do not edit.
   - Do: Never add bids or raise prices with code that users believe are other buyers.
   - ACM · Unfair commercial practices law · [source](https://www.acm.nl/nl/publicaties/boete-house-tickets-voor-misleiding-bij-online-veilingen), read 2026-12-29
   - «werd de prijs van geveilde kavels met een algoritme onrechtmatig opgehoogd.»
+- not named by the authority (mobile operator, BG, 2026-03-11) [unknown] `cases/east/82`
+  - What: A Black Friday campaign advertised devices with 'up to -70%' while some of those shown were not discounted at all. The commission found an unfair practice and will ban it; the fine amount was not yet set.
+  - Why: A general discount headline made every item look reduced.
+  - Do: In sale screens mark exactly which items are reduced, and from what price; do not let a banner cover full-price items.
+  - Комисия за защита на потребителите (KZP) · Bulgarian Consumer Protection Act, unfair commercial practices · [source](https://kzp.bg/bg/novini/394), read 2026-12-29
+  - «Комисията приема, че липсата на ясно разграничение между стоките с намаление и тези без отстъпка може да въведе потребителите в заблуждение»
 - Maskun Kalustetalo (furniture retail, FI, 2026), **EUR 300 000** [unknown] `cases/north/25`
   - What: Ordered to pay a penalty for announcing discounts from prices it had not actually charged; sofas were discounted far more often than sold at the normal price.
   - Why: The reference price was not real.

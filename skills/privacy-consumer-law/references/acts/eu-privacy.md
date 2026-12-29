@@ -183,12 +183,12 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU co
   - Who: Processors and staff
   - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 29 · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
   - «who has access to personal data, shall not process those data except on instructions from the controller»
-- A site that embeds a social plugin which sends visitors' data to the provider is a controller, together with the provider, for collecting and sending that data, not for what the provider does later. `acts/eu-privacy/C-40-17/operative-part-2`
+- <a id="c-40-17-operative-part-2"></a>A site that embeds a social plugin which sends visitors' data to the provider is a controller, together with the provider, for collecting and sending that data, not for what the provider does later. `acts/eu-privacy/C-40-17/operative-part-2`
   - Who: Sites and apps with social buttons, pixels or similar SDKs
   - Law: Court of Justice of the EU, C-40/17 Fashion ID, 29 July 2019, operative part 2 · [court](http://publications.europa.eu/resource/cellar/22815873-b1e5-11e9-9d01-01aa75ed71a1.0017.05/DOC_1), read 2026-12-29
   - «That liability is, however, limited to the operation or set of operations involving the processing of personal data in respect of which it actually determines the purposes and means»
   - Note: Decided under the directive before the GDPR; the definition of controller is the same.
-- The site that embeds the plugin, not only the provider, must inform visitors and get the consent needed for collecting and sending their data. `acts/eu-privacy/C-40-17/operative-part-4`
+- <a id="c-40-17-operative-part-4"></a>The site that embeds the plugin, not only the provider, must inform visitors and get the consent needed for collecting and sending their data. `acts/eu-privacy/C-40-17/operative-part-4`
   - Who: Sites and apps with social buttons, pixels or similar SDKs
   - Law: Court of Justice of the EU, C-40/17 Fashion ID, 29 July 2019, operative part 4 · [court](http://publications.europa.eu/resource/cellar/22815873-b1e5-11e9-9d01-01aa75ed71a1.0017.05/DOC_1), read 2026-12-29
   - «the duty to inform laid down in that provision is incumbent also on that operator, but the information that the latter must provide to the data subject need relate only to the operation»
@@ -365,7 +365,7 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU co
   - Who: Websites and apps
   - Law: EDPB Guidelines 05/2020 on consent, v1.1, para 114 · [authority](https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_202005_consent_en.pdf), read 2026-12-29
   - «data subjects must, in practice, be able to withdraw that consent equally as easily»
-- EDPB: if consent turns out to be invalid or is withdrawn, you cannot switch to another legal basis afterwards to go on with the same use. `acts/eu-privacy/EDPB-05-2020/para-123`
+- <a id="edpb-05-2020-para-123"></a>EDPB: if consent turns out to be invalid or is withdrawn, you cannot switch to another legal basis afterwards to go on with the same use. `acts/eu-privacy/EDPB-05-2020/para-123`
   - Who: Controllers
   - Law: EDPB Guidelines 05/2020 on consent, v1.1, para 123 · [authority](https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_202005_consent_en.pdf), read 2026-12-29
   - «the controller cannot swap from consent to other lawful bases»
@@ -483,7 +483,7 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU co
   - Who: Controllers
   - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 22(4) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
   - «Decisions referred to in paragraph 2 shall not be based on special categories of personal data referred to in Article 9(1), unless point (a) or (g) of Article 9(2) applies»
-- Sensitive data needs two legal grounds at the same time: an article 9(2) exception and an article 6 basis. `acts/eu-privacy/C-667-21/operative-part-3`
+- <a id="c-667-21-operative-part-3"></a>Sensitive data needs two legal grounds at the same time: an article 9(2) exception and an article 6 basis. `acts/eu-privacy/C-667-21/operative-part-3`
   - Who: Controllers of health and other special data
   - Law: Court of Justice of the EU, C-667/21, 21 December 2023, operative part 3 · [court](http://publications.europa.eu/resource/cellar/e203c171-9fe8-11ee-b164-01aa75ed71a1.0023.05/DOC_1), read 2026-12-29
   - «must also satisfy at least one of the conditions of lawfulness set out in Article 6(1) of that regulation»
@@ -535,7 +535,7 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU co
   - Who: Controllers
   - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 14(3) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
   - «within a reasonable period after obtaining the personal data, but at the latest within one month»
-- For data got from others, no notice is needed where it is impossible or would take a disproportionate effort. Then protect people in another way, such as publishing the information. `acts/eu-privacy/GDPR/14(5)(b)`
+- <a id="gdpr-14-5-b"></a>For data got from others, no notice is needed where it is impossible or would take a disproportionate effort. Then protect people in another way, such as publishing the information. `acts/eu-privacy/GDPR/14(5)(b)`
   - Who: Controllers
   - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 14(5)(b) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
   - «the provision of such information proves impossible or would involve a disproportionate effort»
@@ -548,7 +548,7 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU co
   - Who: Controllers
   - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 13(4) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
   - «shall not apply where and insofar as the data subject already has the information»
-- For data got from someone else, the notice must also say which kinds of data you hold and where they came from, including whether from public sources. `acts/eu-privacy/GDPR/14(1)-(2)`
+- <a id="gdpr-14-1-2"></a>For data got from someone else, the notice must also say which kinds of data you hold and where they came from, including whether from public sources. `acts/eu-privacy/GDPR/14(1)-(2)`
   - Who: Controllers who buy, import or receive data
   - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 14(1)-(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
   - «from which source the personal data originate, and if applicable, whether it came from publicly accessible sources»
@@ -614,7 +614,7 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU co
   - Who: Controllers
   - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 12(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
   - «The controller shall facilitate the exercise of data subject rights under Articles 15 to 22.»
-- If the person asks who received their data, give the actual names. Categories are enough only if the recipients cannot be identified or you prove that the request is unfounded or excessive. `acts/eu-privacy/C-154-21/operative-part`
+- <a id="c-154-21-operative-part"></a>If the person asks who received their data, give the actual names. Categories are enough only if the recipients cannot be identified or you prove that the request is unfounded or excessive. `acts/eu-privacy/C-154-21/operative-part`
   - Who: Controllers
   - Law: Court of Justice of the EU, C-154/21, 12 January 2023, operative part · [court](http://publications.europa.eu/resource/cellar/5fbe0370-925f-11ed-b508-01aa75ed71a1.0011.05/DOC_1), read 2026-12-29
   - «an obligation on the part of the controller to provide the data subject with the actual identity of those recipients, unless it is impossible to identify those recipients»
@@ -668,7 +668,7 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU co
   - Who: Controllers
   - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 18(1)-(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
   - «Where processing has been restricted under paragraph 1, such personal data shall, with the exception of storage, only be processed with the data subject's consent»
-- When someone withdraws consent, the authority can require you to tell the companies that gave you the data and those you gave it to. `acts/eu-privacy/C-129-21/operative-part-3`
+- <a id="c-129-21-operative-part-3"></a>When someone withdraws consent, the authority can require you to tell the companies that gave you the data and those you gave it to. `acts/eu-privacy/C-129-21/operative-part-3`
   - Who: Directories, data sharers, partners
   - Law: Court of Justice of the EU, C-129/21 Proximus, 27 October 2022, operative part 3 · [court](http://publications.europa.eu/resource/cellar/eeeabbdd-55d1-11ed-92ed-01aa75ed71a1.0023.05/DOC_1), read 2026-12-29
   - «take appropriate technical and organisational measures to inform third-party controllers»
@@ -923,7 +923,7 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU co
   - Who: Controllers
   - Law: EDPB Guidelines 9/2022 on breach notification, v2.0, para 44 · [authority](https://www.edpb.europa.eu/system/files/2023-04/edpb_guidelines_202209_personal_data_breach_notification_v2.0_en.pdf), read 2026-12-29
   - «in principle, the controller should be considered as “aware” once the processor has informed it of the breach»
-- The message to the people affected says, in plain words, what happened, a contact point, the likely consequences, and what you did and they can do. `acts/eu-privacy/GDPR/34(2)`
+- <a id="gdpr-34-2"></a>The message to the people affected says, in plain words, what happened, a contact point, the likely consequences, and what you did and they can do. `acts/eu-privacy/GDPR/34(2)`
   - Who: Controllers
   - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 34(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
   - «shall describe in clear and plain language the nature of the personal data breach and contain at least the information and measures referred to in points (b), (c) and (d) of Article 33(3)»
@@ -1481,7 +1481,7 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU co
   - Law: ePrivacy Directive 2002/58/EC (consolidated 2009-12-19), 13(2) · [official text](http://publications.europa.eu/resource/cellar/6def8269-d337-4373-83c1-8c57678fc93f.0006.03/DOC_3), read 2026-12-29
   - «may use these electronic contact details for direct marketing of its own similar products or services provided that customers clearly and distinctly are given the opportunity to object»
   - Note: A directive: the binding rule is each country's transposition.
-- Other marketing (e.g. live calls): each country chooses opt-in or opt-out. `acts/eu-privacy/ePrivacy/13(3)`
+- <a id="eprivacy-13-3"></a>Other marketing (e.g. live calls): each country chooses opt-in or opt-out. `acts/eu-privacy/ePrivacy/13(3)`
   - Who: Senders
   - Law: ePrivacy Directive 2002/58/EC (consolidated 2009-12-19), 13(3) · [official text](http://publications.europa.eu/resource/cellar/6def8269-d337-4373-83c1-8c57678fc93f.0006.03/DOC_3), read 2026-12-29
   - «the choice between these options to be determined by national legislation»

@@ -26,7 +26,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [France](../europe/fr.md) | Renewal and cancellation rules (chapter L. 215) also apply between professionals and non-professionals. | Non-professional legal persons | L. 215-3 |
 | [Germany](../europe/de.md) | A consumer is a natural person acting mainly outside their trade or self-employed profession. | All contracts | 13 |
 | [Germany](../europe/de.md) | For collective actions, businesses with fewer than 10 employees and turnover or balance sheet up to 2 million euros are treated as consumers. | Collective redress claims | 1(2) |
-| [Germany](../europe/de.md) | Consumer-contract rules also apply where the consumer provides or promises personal data instead of paying, with statutory exceptions. | Free services paid with data | 312(1a) |
+| [Germany](../europe/de.md) | The consumer-contract rules also apply where the consumer gives personal data instead of paying, except if the trader uses the data only to perform the contract or to meet legal duties. | Free services paid with data | 312(1a) |
 | [Greece](../europe/gr.md) | A consumer is a natural person acting outside their trade, business, craft or liberal profession. | All consumer rules | art. 1α(1), as replaced by ν. 4933/2022 |
 | [Hungary](../europe/hu.md) | Civil Code consumer: a natural person acting outside their trade, profession or business. | all businesses | 8:1. § (1) 3 |
 | [Hungary](../europe/hu.md) | The Consumer Protection Act also treats civil organisations, church bodies, condominiums, and micro, small and medium enterprises (in retail or utility purchases) as consumers. | sellers to SMEs and associations | 2. § 10 |

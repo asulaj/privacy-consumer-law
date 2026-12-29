@@ -22,9 +22,9 @@ Generated from the data files: do not edit.
 ## Done right
 
 - CPC Network (video games using virtual currencies, EU, 2026-09-30) `cases/eu/63`
-  - What: The network's principles for games with virtual currency were published as the standard it is now enforcing against nine companies.
+  - What: The network published its principles on in-game virtual currencies as the standard for coordinated actions against nine game companies; no breach has been decided.
   - Why: Players must see real-money prices, not be forced to buy more currency than needed, and keep the 14-day withdrawal right.
-  - Do: Show each in-game item's price in euros, sell currency in any amount, offer refunds of unused currency and protect children by default.
+  - Do: Show the real-money price of in-game items, do not force players to buy more currency than they need, tell them about the 14-day withdrawal right, also for unused currency, and protect children.
   - Consumer Protection Cooperation network with the European Commission, IP/26/2018 · EU consumer law; Key Principles on in-game virtual currencies · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2018/IP_26_2018_EN.pdf), read 2026-12-29
   - «Clear and transparent pricing : show the real-world price of in-game items and currencies that consumers need to buy to play the game»
 - CCC and Answear (online clothing and footwear shops, HU, 2025-11-19) [settled] `cases/east/19`
@@ -41,7 +41,7 @@ Generated from the data files: do not edit.
   - «Fitness24Seven undertook to change its marketing so that open-ended gym memberships will no longer be advertised solely by»
 - Vinted (second-hand marketplace, EU, 2024-06-18) `cases/eu/59`
   - What: Vinted now shows the total price including the automatic buyer protection fee, drops 'free' ads and explains refunds, seller identity checks and ratings. It did not accept the request on delivery fees.
-  - Why: A fee added at checkout without warning misled consumers.
+  - Why: Authorities had received complaints that a fee was added at checkout without being shown up front.
   - Do: Include every mandatory fee in the price shown on listings and say up front that delivery comes on top, with the minimum amount.
   - Consumer Protection Cooperation network with the European Commission, IP/24/3292 · Unfair Commercial Practices, Consumer Rights and Unfair Contract Terms Directives · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_24_3292/IP_24_3292_EN.pdf), read 2026-12-29
   - «Informing consumers upfront about the total price of goods offered for sale on Vinted, including the so-called ‘ buyer protection fee»
@@ -60,18 +60,36 @@ Generated from the data files: do not edit.
   - Do: If a discount needs marketing consent or e-billing, show the base price, the discount and its condition on the first screen, not at the end of checkout.
   - UOKiK · Act on competition and consumer protection (unfair market practices) · [source](https://uokik.gov.pl/en/discounted-price-in-the-advert-but-not-on-the-bill-netia-fined-over-pln-16-million), read 2026-12-29
   - «The prices presented in advertisements and during conversations with sales consultants already include these discounts.»
+- Google (video and music subscriptions, PL, 2026-12-14) [settled] `cases/east/84`
+  - What: Subscription prices were raised unless the user cancelled. During the preliminary investigation the company moved to opt-in for price rises and agreed to refund about PLN 33 million, so the case was closed with no fine.
+  - Why: Doing nothing is not consent to pay more.
+  - Do: On a price rise ask for an explicit yes; with no answer let the subscription end.
+  - UOKiK (President of the Office of Competition and Consumer Protection) · Polish consumer protection law · [source](https://uokik.gov.pl/en/google-to-refund-pln-33-million-to-consumers-following-intervention-by-the-president-of-uokik), read 2026-12-29
+  - «requires the consumer’s explicit consent. If the consumer does not give their consent, the subscription will automatically expire»
 - not named by the authority (food delivery, DK, 2026-11-19), **DKK 1 500 000** [settled] `cases/north/3`
   - What: A food delivery platform accepted a fine for advertising 25% off groceries by push message while a cap of 30 kroner made the percentage unreachable.
   - Why: Consumers could not get the advertised discount because of the conditions.
   - Do: If a discount is capped, lead with the amount or show the cap with equal prominence; validate the minimum basket against the percentage.
   - Forbrugerombudsmanden, 25/08547 · Markedsføringsloven · [source](https://forbrugerombudsmanden.dk/find-sager/sager/markedsfoeringsloven/sager-efter-markedsfoeringsloven/prismarkedsfoering/2508547-virksomhed-vedtog-boede-paa-1-5-millioner-kroner-for-vildledende-rabat), read 2026-12-29
   - «En madleveringsplatform vedtog en bøde på 1,5 millioner kroner for vildledende markedsføring af et rabattilbud.»
+- not named by the authority (clothing and footwear chain, BG, 2026-11-18), **EUR 25 000** [unknown] `cases/east/83`
+  - What: A store of a large chain advertised lower prices on goods that had cost the same a month earlier; inspectors checked seven items and all showed a false discount. The commission is imposing the maximum sanction.
+  - Why: The claimed reduction did not exist.
+  - Do: Compute any crossed-out price from real price history; never show a discount your data cannot prove.
+  - Комисия за защита на потребителите (KZP) · Bulgarian Consumer Protection Act, unfair commercial practices · [source](https://kzp.bg/bg/novini/500), read 2026-12-29
+  - «търговецът е посочил невярна и подвеждаща информация за несъществуващо намаление»
 - Apuls ApS (training equipment retail, DK, 2026-09-07), **DKK 425 000** [settled] `cases/north/14`
   - What: Accepted a fine for offers that ran for months and referred to wrong previous prices; all ten monitored items had been on offer for months.
   - Why: A price reduced for that long is no longer an offer.
   - Do: Put an end date on every campaign and have the system stop a product from staying 'on sale' indefinitely.
   - Forbrugerombudsmanden, Press release 2026-09-07 · Markedsføringsloven; prismærkningsbekendtgørelsen · [source](https://forbrugerombudsmanden.dk/pressemeddelelser/2026/20260907-apuls-betaler-boede-paa-425000-kroner-for-misvisende-tilbud-og-forkerte-foerpriser), read 2026-12-29
   - «Virksomheden Apuls ApS har accepteret at betale en bøde på 425.000 kroner for vildledende markedsføring»
+- NUMISSHOP s.r.o. (online coin shop, SK, 2026-04-21), **EUR 200** `cases/east/77`
+  - What: A shop confirmed an order for a gold coin and took payment, then cancelled it the same day because the price shown was wrong.
+  - Why: Showing one price and cancelling the paid order for another was a misleading practice.
+  - Do: Validate prices before the order is confirmed and payment taken; a pricing bug is the seller's risk to prevent.
+  - Slovenská obchodná inšpekcia, PP/0145/05/2025 · Slovak Consumer Protection Act No. 108/2024, ss. 4(2)(a), 9 · [source](https://www.soi.sk/files/documents/pravoplatne-rozhodnutie/prvostupnove/zilinsky-kraj/2026/pravoplatne-rozhodnutia-za-19.-tyzden-2026.pdf), read 2026-12-29
+  - «následným stornovaním objednávky z dôvodu nesprávnej ceny»
 - Elisa Oyj (telecom, FI, 2026) [unknown] `cases/north/24`
   - What: Prohibited from discount marketing without the 30-day lowest price, under threat of a conditional fine.
   - Why: A campaign that gives the impression of lower prices is discount marketing even without saying so.

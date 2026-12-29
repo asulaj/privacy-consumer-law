@@ -28,8 +28,8 @@ Generated from the data files: do not edit.
 - not named by the authority (airports and airlines (request of the French authority), EU, 2024-05-23) `cases/eu/29`
   - Asked: Can face recognition for airport passenger flow comply with the GDPR, depending on where the face template is stored?
   - What: Asked whether face recognition may be used to speed passengers through airport checkpoints under four storage designs.
-  - Why: A template kept only on the passenger's own device can be acceptable; central databases identifying people one-to-many do not meet necessity, proportionality and data protection by design.
-  - Do: Keep biometric templates on the user's device and compare one-to-one; avoid a central face database and offer a way without biometrics.
+  - Why: A template kept only with the passenger, or stored centrally under a key only the passenger holds, can be acceptable with safeguards; central storage without that control was found incompatible.
+  - Do: Keep biometric templates on the user's device, or encrypted with a key only the user holds, and compare one-to-one; avoid a database the operator can search.
   - European Data Protection Board, Opinion 11/2024 · GDPR Art. 5(1)(e) and (f), 25 and 32 · [source](https://www.edpb.europa.eu/system/files/2024-05/edpb_opinion_202411_facialrecognitionairports_en.pdf), read 2026-12-29
   - «the processing cannot meet the necessity and proportionality principles. On this basis, the Board concludes that the processing envisaged in the third scenario cannot be compatible with Article 25 GDPR»
 - not named by the authority (sports: state anti-violence commission, ES, 2022) [unknown] `cases/south/8`
@@ -128,7 +128,7 @@ Generated from the data files: do not edit.
   - «provádět identifikaci a monitorovat odpracovaný čas zaměstnanců lze i jinými způsoby bez využití biometrických údajů»
 - European Personnel Selection Office (EU recruitment office using remote exam proctoring, EU, 2024-11-27) [unknown] `cases/eu/49`
   - What: Candidates were watched during online exams by a contractor that processed their faces, and data reached non-EU countries.
-  - Why: Consent was the wrong basis, biometrics had no legal basis, information was poor and the subcontractor was not controlled.
+  - Why: Consent was the wrong basis, biometrics had no legal basis, information was poor and the subcontractor was not controlled. The supervisor issued a reprimand.
   - Do: For proctoring or face checks, find a real legal basis (not consent from applicants who cannot refuse), offer a non-biometric way and control the whole vendor chain.
   - European Data Protection Supervisor, EPSO remote testing complaints · Regulation (EU) 2018/1725 · [source](https://www.edps.europa.eu/system/files/2025-04/edps_annual_report-2024_en.pdf), read 2026-12-29
   - «EPSO had incorrectly relied on consent as legal basis for processing personal data in the context of remote proctored testing»

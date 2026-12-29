@@ -22,14 +22,35 @@
    "role": "EU-wide consumer infringements and fines",
    "name": "Bundesamt für Justiz",
    "url": "https://www.bundesjustizamt.de"
+  },
+  {
+   "role": "AI in regulated financial services",
+   "name": "Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin)",
+   "url": "https://www.bafin.de"
+  },
+  {
+   "role": "youth protection in online media (Länder)",
+   "name": "Kommission für Jugendmedienschutz (KJM)",
+   "url": "https://www.kjm-online.de"
+  },
+  {
+   "role": "minors on online platforms (DSA art. 28)",
+   "name": "Bundeszentrale für Kinder- und Jugendmedienschutz (BzKJ)",
+   "url": "https://www.bzkj.de"
+  },
+  {
+   "role": "approval of distance courses",
+   "name": "Staatliche Zentralstelle für Fernunterricht (ZFU)",
+   "url": "https://www.zfu.de"
   }
  ],
  "summary": [
-  "A DPO is mandatory from 20 people regularly doing automated processing, and regardless of headcount where a DPIA is needed.",
-  "Children consent alone to online services only from 16; a social media age limit of 13 is only a government plan.",
-  "Online subscriptions need a cancel button (apps included) and an online withdrawal button; after the first term consumers can leave with at most one month notice.",
-  "Cookies need consent unless strictly necessary; email advertising needs consent unless the narrow existing-customer exception applies.",
-  "Unapproved online courses can be void under the distance teaching act, even between businesses."
+  "A data protection officer is mandatory from 20 people regularly doing automated processing, and whatever the headcount where a DPIA is needed, but only for companies the BDSG covers (section 1(4)): not one established only in another EU country and processing elsewhere.",
+  "Children consent alone to online services only from 16 and contract alone only from 18. A social-network age limit of 13 is a government plan, not law.",
+  "Online subscriptions need a cancel button, in apps too, and since 19 June 2026 a withdrawal function. In standard terms the first term is at most two years; after it consumers can leave with at most one month's notice.",
+  "Cookies need consent unless strictly necessary. Advertising by email needs prior express consent, businesses included, unless all four conditions of the existing-customer exception are met.",
+  "Ending an employment contract needs paper. Most consumer contracts need no form, but where the law asks for writing only a hand signature or a qualified electronic signature counts, never an OTP.",
+  "Unapproved online courses can be void under the distance-teaching act, even between businesses; a bill to repeal it is pending. New since 20 November 2026: limits on scoring and on pay-later offers."
  ],
  "entries": [
   {
@@ -58,7 +79,7 @@
   },
   {
    "topic": "authorities",
-   "rule": "The Federal Network Agency is the market surveillance authority for the EU AI Act unless the German AI implementation act says otherwise.",
+   "rule": "The Federal Network Agency (Bundesnetzagentur) supervises the EU AI Act by default and takes complaints from anyone. The financial regulator BaFin supervises AI directly tied to regulated financial services; the existing product authorities supervise AI in products listed in annex I, section A, of the AI Act.",
    "applies_to": "Providers and deployers of AI systems",
    "law": "KI-Marktüberwachungsgesetz (KI-MIG)",
    "article": "2",
@@ -66,7 +87,8 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/ki-mig/__2.html",
    "quote": "Die Bundesnetzagentur ist die für die Einhaltung der Verordnung (EU) 2024/1689 zuständige Marktüberwachungsbehörde, soweit in diesem Gesetz nichts anderes bestimmt ist.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Also read: § 2(2)-(3) and § 8(1)."
   },
   {
    "topic": "consent-age",
@@ -77,7 +99,7 @@
    "status": "in force",
    "source": "regulator",
    "url": "https://www.bfdi.bund.de/DE/Service/Inhalte/Flyer/Kinderschutz/7-Verantwortlichkeit.html",
-   "quote": "Für Dienste der Informationsgesellschaft, wie soziale Netzwerke, Messenger oder Foren, gilt eine feste Altersgrenze. Hier ist bis zum 16. Geburtstag des Kindes die Einwilligung der Eltern notwendig. Erst ab Vollendung des 16. Lebensjahres darf Ihr Kind selbst der Nutzung seiner Daten für diese Dienste zustimmen.",
+   "quote": "Hier ist bis zum 16. Geburtstag des Kindes die Einwilligung der Eltern notwendig. Erst ab Vollendung des 16. Lebensjahres darf Ihr Kind selbst der Nutzung seiner Daten für diese Dienste zustimmen.",
    "read": "2026-12-29",
    "note": "No German act setting a lower age was found; the page states the age of 16."
   },
@@ -95,7 +117,7 @@
   },
   {
    "topic": "contract-capacity",
-   "rule": "A child under 7 has no legal capacity; its declarations of intent are void.",
+   "rule": "A child under 7 cannot make a contract: its declarations are void. Contract with the parents, who represent the child.",
    "applies_to": "Any contract with a child",
    "law": "Bürgerliches Gesetzbuch (BGB)",
    "article": "104",
@@ -103,7 +125,8 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bgb/__104.html",
    "quote": "Geschäftsunfähig ist: 1. wer nicht das siebente Lebensjahr vollendet hat",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "The nullity is in § 105(1), representation in § 1629(1)."
   },
   {
    "topic": "contract-capacity",
@@ -131,15 +154,16 @@
   },
   {
    "topic": "contract-capacity",
-   "rule": "If the other party asks the representative to ratify, ratification can only be declared to that party, within two weeks of the request; silence counts as refusal.",
+   "rule": "A contract signed by a minor without consent is on hold until the parents ratify it. If you ask the parents, they must answer to you within two weeks; silence counts as refusal. Once the minor is 18, their own ratification replaces the parents'.",
    "applies_to": "Businesses holding a contract signed by a minor",
    "law": "Bürgerliches Gesetzbuch (BGB)",
    "article": "108(2)",
    "status": "in force",
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bgb/__108.html",
-   "quote": "Fordert der andere Teil den Vertreter zur Erklärung über die Genehmigung auf, so kann die Erklärung nur ihm gegenüber erfolgen; eine vor der Aufforderung dem Minderjährigen gegenüber erklärte Genehmigung oder Verweigerung der Genehmigung wird unwirksam. Die Genehmigung kann nur bis zum Ablauf von zwei Wochen nach dem Empfang der Aufforderung erklärt werden; wird sie nicht erklärt, so gilt sie als verweigert.",
-   "read": "2026-12-29"
+   "quote": "Die Genehmigung kann nur bis zum Ablauf von zwei Wochen nach dem Empfang der Aufforderung erklärt werden; wird sie nicht erklärt, so gilt sie als verweigert.",
+   "read": "2026-12-29",
+   "note": "Also read: § 108(1) and (3)."
   },
   {
    "topic": "contract-capacity",
@@ -150,13 +174,13 @@
    "status": "in force",
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bgb/__110.html",
-   "quote": "Ein von dem Minderjährigen ohne Zustimmung des gesetzlichen Vertreters geschlossener Vertrag gilt als von Anfang an wirksam, wenn der Minderjährige die vertragsmäßige Leistung mit Mitteln bewirkt, die ihm zu diesem Zweck oder zu freier Verfügung von dem Vertreter oder mit dessen Zustimmung von einem Dritten überlassen worden sind.",
+   "quote": "gilt als von Anfang an wirksam, wenn der Minderjährige die vertragsmäßige Leistung mit Mitteln bewirkt, die ihm zu diesem Zweck oder zu freier Verfügung von dem Vertreter oder mit dessen Zustimmung von einem Dritten überlassen worden sind.",
    "read": "2026-12-29",
    "note": "The text requires the performance to have been made (\"bewirkt\")."
   },
   {
    "topic": "contract-capacity",
-   "rule": "Parents represent their child jointly; a declaration addressed to the child needs to reach only one parent.",
+   "rule": "Both parents represent the child together, so a contract for a child normally needs both. One parent alone is enough with sole custody, if a court gave that parent the decision, or in urgent danger. A message sent to one parent counts for both.",
    "applies_to": "Contracts for children",
    "law": "Bürgerliches Gesetzbuch (BGB)",
    "article": "1629(1)",
@@ -167,6 +191,110 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "contract-capacity",
+   "rule": "Parents need the family court's approval for a contract that binds the child to recurring payments for more than one year after the 18th birthday. Not for training or work contracts, contracts of small value, or if the child can leave without disadvantage before turning 19.",
+   "applies_to": "Long subscriptions and memberships for minors",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "1643(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__1643.html",
+   "quote": "wenn das Vertragsverhältnis länger als ein Jahr nach dem Eintritt der Volljährigkeit des Kindes fortdauern soll",
+   "read": "2026-12-29",
+   "note": "«Spätestens zum Ablauf des 19. Lebensjahres» means up to the 19th birthday. A plan that ends or can be cancelled monthly at 18 avoids the question."
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "Until the parents ratify, the business may also withdraw from the contract. If it knew the customer was a minor, only when the minor falsely claimed to have consent and the business did not know this was untrue.",
+   "applies_to": "Businesses holding a contract signed by a minor",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "109",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__109.html",
+   "quote": "Bis zur Genehmigung des Vertrags ist der andere Teil zum Widerruf berechtigt.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "One-sided legal acts of a minor without the parents' prior consent, such as cancelling a contract, are void; later approval does not help.",
+   "applies_to": "Cancellations sent by minors",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "111",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__111.html",
+   "quote": "Ein einseitiges Rechtsgeschäft, das der Minderjährige ohne die erforderliche Einwilligung des gesetzlichen Vertreters vornimmt, ist unwirksam.",
+   "read": "2026-12-29",
+   "note": "The example of cancelling is ours. Consent is needed only for acts that are not purely an advantage for the minor (§ 107)."
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "Where German law requires written form, a hand signature is needed or, if the law allows it, a document with the name and a qualified electronic signature. A tick, a drawn signature or an OTP code is not enough.",
+   "applies_to": "Contracts that need written form",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "126a(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__126a.html",
+   "quote": "das elektronische Dokument mit seiner qualifizierten elektronischen Signatur versehen",
+   "read": "2026-12-29",
+   "note": "Most consumer contracts, gym memberships included, need no form in the texts read. Hand signature and replacement by electronic form: § 126(1), (3)."
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "Text form is enough for many notices: a readable statement on a durable medium, such as an email or PDF, that names who makes it. No signature is needed.",
+   "applies_to": "Notices, terms, cancellations",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "126b",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__126b.html",
+   "quote": "eine lesbare Erklärung, in der die Person des Erklärenden genannt ist, auf einem dauerhaften Datenträger",
+   "read": "2026-12-29",
+   "note": "The examples of email and PDF are ours."
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "If only the parties agreed on written form, an email or an exchange of emails is normally enough, unless they clearly wanted more. Either side can later ask for a signed document.",
+   "applies_to": "Contracts with a written-form clause",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "127(2)-(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__127.html",
+   "quote": "genügt, soweit nicht ein anderer Wille anzunehmen ist, die telekommunikative Übermittlung und bei einem Vertrag der Briefwechsel",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "In court, only a document with a qualified electronic signature has the same proof value as a signed private paper. Other proof, such as an OTP log or a drawn signature, is weighed freely by the judge, so keep the full record.",
+   "applies_to": "Anyone signing online",
+   "law": "Zivilprozessordnung (ZPO)",
+   "article": "371a(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/zpo/__371a.html",
+   "quote": "kann nur durch Tatsachen erschüttert werden, die ernstliche Zweifel daran begründen",
+   "read": "2026-12-29",
+   "note": "The section speaks only of the qualified signature; the sentence on OTP and drawn signatures is the consequence, not its text."
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "A guarantee for someone else's debt needs the guarantor's hand signature on paper; an online form or electronic signature is not valid.",
+   "applies_to": "Contracts with a guarantor, for example a parent",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "766",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__766.html",
+   "quote": "Die Erteilung der Bürgschaftserklärung in elektronischer Form ist ausgeschlossen.",
+   "read": "2026-12-29",
+   "note": "The defect is healed once the guarantor pays. Special rules for merchants were not read."
+  },
+  {
    "topic": "minors-online",
    "rule": "Government plan of October 2026, not law: until the EU sets an age, under-13s would in principle be barred from social networks, child-appropriate services excepted, with graduated limits for 13 to 18.",
    "applies_to": "Social networks",
@@ -175,12 +303,12 @@
    "status": "proposal",
    "source": "official",
    "url": "https://www.bmbfsfj.bund.de/bmbfsfj/aktuelles/pressemitteilungen/bundesregierung-beschliesst-eckpunkte-fuer-besseren-kinder-und-jugendmedienschutz-298288",
-   "quote": "Solange auf europäischer Ebene kein Mindestalter für die Nutzung sozialer Netzwerke festgelegt ist, will die Bundesregierung eine nationale Übergangsregelung schaffen. Diese soll Kindern unter 13 Jahren die Nutzung sozialer Netzwerke grundsätzlich untersagen. Ausgenommen sein sollen nachweislich kindgerechte Angebote. Für Jugendliche zwischen 13 und 18 Jahren sind abgestufte Nutzungsbeschränkungen vorgesehen.",
+   "quote": "will die Bundesregierung eine nationale Übergangsregelung schaffen. Diese soll Kindern unter 13 Jahren die Nutzung sozialer Netzwerke grundsätzlich untersagen. Ausgenommen sein sollen nachweislich kindgerechte Angebote.",
    "read": "2026-12-29"
   },
   {
    "topic": "minors-online",
-   "rule": "Data a digital service collects to protect minors, such as age-verification data, must not be processed for commercial purposes.",
+   "rule": "Data a digital service collects, or obtains in another way, to protect minors (for example age checks) must not be processed for commercial purposes.",
    "applies_to": "Digital services verifying age",
    "law": "Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz (TDDDG)",
    "article": "20",
@@ -216,7 +344,7 @@
   },
   {
    "topic": "minors-online",
-   "rule": "Advertising in broadcasting and telemedia must not directly urge children or adolescents to buy or rent by exploiting their inexperience and credulity.",
+   "rule": "Online advertising must not urge minors to buy by exploiting their inexperience, urge them to get parents or others to buy, exploit their trust in parents or teachers, or show them in danger without good reason. Alcohol advertising must not address minors or especially attract them.",
    "applies_to": "Online media and advertisers",
    "law": "Jugendmedienschutz-Staatsvertrag (JMStV)",
    "article": "6(2)",
@@ -224,44 +352,138 @@
    "source": "official",
    "url": "https://www.gesetze-bayern.de/Content/Document/JMStV-6",
    "quote": "direkte Aufrufe zum Kaufen oder Mieten von Waren oder Dienstleistungen an Kinder oder Jugendliche enthalten, die deren Unerfahrenheit und Leichtgläubigkeit ausnutzen",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Also read: § 6(5) for alcohol."
   },
   {
    "topic": "minors-online",
-   "rule": "Providers of content likely to impair children's or adolescents' development must ensure the affected age group does not normally see it; levels are 6, 12, 16 and 18.",
+   "rule": "Content likely to harm minors' development must be kept out of reach of the affected age group (levels 6, 12, 16, 18). Contact and purchase functions, gambling-like mechanics and design that drives excessive use also count. Accepted ways: a technical barrier, a machine-readable age label, or a time window.",
    "applies_to": "Online content providers",
    "law": "Jugendmedienschutz-Staatsvertrag (JMStV)",
    "article": "5(1)",
    "status": "in force",
    "source": "official",
    "url": "https://www.gesetze-bayern.de/Content/Document/JMStV-5",
-   "quote": "Sofern Anbieter Angebote, die geeignet sind, die Entwicklung von Kindern oder Jugendlichen zu einer eigenverantwortlichen und gemeinschaftsfähigen Persönlichkeit zu beeinträchtigen, verbreiten oder zugänglich machen, haben sie dafür Sorge zu tragen, dass Kinder oder Jugendliche der betroffenen Altersstufen sie üblicherweise nicht wahrnehmen.",
-   "read": "2026-12-29"
+   "quote": "haben sie dafür Sorge zu tragen, dass Kinder oder Jugendliche der betroffenen Altersstufen sie üblicherweise nicht wahrnehmen.",
+   "read": "2026-12-29",
+   "note": "Ways in § 5(3). If only under-14s are affected, keeping the content separate from children's content is enough (§ 5(5)). News is outside (§ 5(6)). Fine up to 500,000 euro (§ 24(3))."
   },
   {
    "topic": "minors-online",
-   "rule": "German law names precautions for platforms open to minors (DSA art. 28): reporting tools, age checks for adult content, and defaults keeping profiles, location and contacts private unless expressly agreed.",
+   "rule": "German law lists examples of precautions for platforms open to minors (DSA art. 28): reporting tools, age checks for adult content, and default settings that keep profiles, location and contacts private unless the user expressly agrees otherwise.",
    "applies_to": "Online platforms accessible to minors",
    "law": "Jugendschutzgesetz (JuSchG)",
    "article": "24a(1)-(2)",
    "status": "in force",
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/juschg/__24a.html",
-   "quote": "die Einrichtung von Voreinstellungen, die Nutzungsrisiken für Kinder und Jugendliche unter Berücksichtigung ihres Alters begrenzen, indem insbesondere ohne ausdrückliche anderslautende Einwilligung a) Nutzerprofile weder durch Suchdienste aufgefunden werden können noch für nicht angemeldete Personen einsehbar sind",
+   "quote": "indem insbesondere ohne ausdrückliche anderslautende Einwilligung a) Nutzerprofile weder durch Suchdienste aufgefunden werden können noch für nicht angemeldete Personen einsehbar sind",
    "read": "2026-12-29",
-   "note": "The Federal Centre for Child and Youth Media Protection enforces DSA art. 28(1)."
+   "note": "The list is not closed («kommen insbesondere in Betracht»). The Federal Agency for Child and Youth Protection in the Media (BzKJ) enforces DSA art. 28(1)."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Providers showing their own films, series or games must display an existing age rating clearly before or at the start. Not needed for content only adults can reach.",
+   "applies_to": "Streaming, video and game services",
+   "law": "Jugendmedienschutz-Staatsvertrag (JMStV)",
+   "article": "5c(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-bayern.de/Content/Document/JMStV-5c",
+   "quote": "durch eine deutlich wahrnehmbare Kennzeichnung vor oder mit Beginn des Angebots hinweisen",
+   "read": "2026-12-29",
+   "note": "In force since 1 June 2026 (§ 25(4)). The main reasons for the rating should be shown as well."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Commercial online services with content that may harm minors need a youth protection officer, with contact details easy to find. Under 50 staff or under ten million visits a month, a self-regulation body can do this instead. Not for intermediary services.",
+   "applies_to": "Online content providers",
+   "law": "Jugendmedienschutz-Staatsvertrag (JMStV)",
+   "article": "7(1)-(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-bayern.de/Content/Document/JMStV-7",
+   "quote": "wenn die Angebote entwicklungsbeeinträchtigende oder jugendgefährdende Inhalte enthalten",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Pornography and certain other content seriously harmful to minors may be offered online only in closed groups, where the provider makes sure that only adults have access. A simple «I am 18» click does not ensure that.",
+   "applies_to": "Online content providers",
+   "law": "Jugendmedienschutz-Staatsvertrag (JMStV)",
+   "article": "4(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-bayern.de/Content/Document/JMStV-4",
+   "quote": "wenn von Seiten des Anbieters sichergestellt ist, dass sie nur Erwachsenen zugänglich gemacht werden",
+   "read": "2026-12-29",
+   "note": "The sentence on the click is our conclusion from «ensured»."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "The German youth media rules also apply to providers from other countries whose content is meant for use in Germany, within the limits of EU law.",
+   "applies_to": "Foreign online content providers",
+   "law": "Jugendmedienschutz-Staatsvertrag (JMStV)",
+   "article": "2(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-bayern.de/Content/Document/JMStV-2",
+   "quote": "soweit die Angebote zur Nutzung in Deutschland bestimmt sind",
+   "read": "2026-12-29",
+   "note": "For providers in other EU countries the country-of-origin rules limit this."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Apps with a recognised youth protection programme or their own suitable technical means will have to respect the age set in the phone's youth protection setting. Age data read from it may be used only for this and must be deleted after each access.",
+   "applies_to": "App providers",
+   "law": "Jugendmedienschutz-Staatsvertrag (JMStV)",
+   "article": "12a(2), 12b(1)",
+   "status": "adopted, start date not set",
+   "source": "official",
+   "url": "https://www.gesetze-bayern.de/Content/Document/JMStV-12a",
+   "quote": "Anbieter von Apps nach Absatz 1 stellen sicher, dass die in der Jugendschutzvorrichtung eingestellte Altersangabe angemessen berücksichtigt wird.",
+   "read": "2026-12-29",
+   "note": "Start tied to the KJM decision on operating systems (§ 25(1)); see the entry on § 12."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Film and game platforms run for profit may offer a title only with a German age label. Exempt: platforms proven to have fewer than one million users in Germany, and titles only adults can reach. Applies to foreign platforms too.",
+   "applies_to": "Film and game platforms",
+   "law": "Jugendschutzgesetz (JuSchG)",
+   "article": "14a(1)-(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/juschg/__14a.html",
+   "quote": "Der Diensteanbieter ist von der Pflicht nach Absatz 1 Satz 2 befreit, wenn die Film- oder Spielplattform im Inland nachweislich weniger als eine Million Nutzerinnen und Nutzer hat.",
+   "read": "2026-12-29",
+   "note": "For providers in other EU countries DDG §§ 2 and 3 stay unaffected."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Platforms that ignore a binding order to protect minors (DSA art. 28) can be fined up to 5 million euro; other breaches of the youth protection act up to 50,000 euro.",
+   "applies_to": "Online platforms, venues, shops",
+   "law": "Jugendschutzgesetz (JuSchG)",
+   "article": "28(5)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/juschg/__28.html",
+   "quote": "mit einer Geldbuße bis zu fünf Millionen Euro und in den übrigen Fällen mit einer Geldbuße bis zu fünfzigtausend Euro",
+   "read": "2026-12-29",
+   "note": "The order is in § 24b(4). The high fine applies also to acts abroad (§ 28(6))."
   },
   {
    "topic": "dpo",
-   "rule": "A DPO is mandatory when as a rule at least 20 people are constantly engaged in automated processing of personal data.",
+   "rule": "A data protection officer is mandatory when as a rule at least 20 people are constantly engaged in automated processing of personal data. This comes on top of the cases in GDPR art. 37.",
    "applies_to": "Private controllers and processors",
    "law": "Bundesdatenschutzgesetz (BDSG)",
    "article": "38(1) sentence 1",
    "status": "in force",
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bdsg_2018/__38.html",
-   "quote": "Ergänzend zu Artikel 37 Absatz 1 Buchstabe b und c der Verordnung (EU) 2016/679 benennen der Verantwortliche und der Auftragsverarbeiter eine Datenschutzbeauftragte oder einen Datenschutzbeauftragten, soweit sie in der Regel mindestens 20 Personen ständig mit der automatisierten Verarbeitung personenbezogener Daten beschäftigen.",
-   "read": "2026-12-29"
+   "quote": "soweit sie in der Regel mindestens 20 Personen ständig mit der automatisierten Verarbeitung personenbezogener Daten beschäftigen.",
+   "read": "2026-12-29",
+   "note": "Only for companies to which the BDSG applies: see the entry on § 1(4), which decides about companies established only in another EU country."
   },
   {
    "topic": "dpo",
@@ -272,12 +494,13 @@
    "status": "in force",
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bdsg_2018/__38.html",
-   "quote": "Nehmen der Verantwortliche oder der Auftragsverarbeiter Verarbeitungen vor, die einer Datenschutz-Folgenabschätzung nach Artikel 35 der Verordnung (EU) 2016/679 unterliegen, oder verarbeiten sie personenbezogene Daten geschäftsmäßig zum Zweck der Übermittlung, der anonymisierten Übermittlung oder für Zwecke der Markt- oder Meinungsforschung",
-   "read": "2026-12-29"
+   "quote": "Nehmen der Verantwortliche oder der Auftragsverarbeiter Verarbeitungen vor, die einer Datenschutz-Folgenabschätzung nach Artikel 35 der Verordnung (EU) 2016/679 unterliegen",
+   "read": "2026-12-29",
+   "note": "Only for companies to which the BDSG applies: see § 1(4). The official DPIA list includes services that store fitness-tracker data centrally to improve training (no 17), so such an app normally needs an officer whatever its headcount."
   },
   {
    "topic": "dpo",
-   "rule": "The special protection against dismissal of the DPO applies to private bodies only where appointing one was mandatory.",
+   "rule": "A mandatory data protection officer can be removed only for a serious cause, and cannot be dismissed from the job, during the role and for one year after it, except for such a cause. This protection does not apply where appointing the officer was voluntary.",
    "applies_to": "Employers with a DPO",
    "law": "Bundesdatenschutzgesetz (BDSG)",
    "article": "38(2)",
@@ -285,7 +508,21 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bdsg_2018/__38.html",
    "quote": "6 Absatz 4, 5 Satz 2 und Absatz 6 finden Anwendung, § 6 Absatz 4 jedoch nur, wenn die Benennung einer oder eines Datenschutzbeauftragten verpflichtend ist.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "The protection is in § 6(4)."
+  },
+  {
+   "topic": "dpo",
+   "rule": "The BDSG, and so the 20-person rule, applies to a private company only if it processes personal data in Germany, processes them through a German establishment, or has no EU/EEA establishment but falls under the GDPR. A company established only in another EU country and processing outside Germany follows GDPR art. 37, not section 38.",
+   "applies_to": "Companies from other EU countries with users in Germany",
+   "law": "Bundesdatenschutzgesetz (BDSG)",
+   "article": "1(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bdsg_2018/__1.html",
+   "quote": "Sofern dieses Gesetz nicht gemäß Satz 2 Anwendung findet, gelten für den Verantwortlichen oder Auftragsverarbeiter nur die §§ 8 bis 21, 39 bis 44.",
+   "read": "2026-12-29",
+   "note": "Three alternative cases; one is enough. § 38 (officer), § 26 (employees), § 22 and § 37a are not among the sections that apply otherwise. Processing on servers or by staff in Germany can be enough."
   },
   {
    "topic": "special-data",
@@ -301,7 +538,7 @@
   },
   {
    "topic": "special-data",
-   "rule": "Health data may be processed for preventive or occupational medicine, diagnosis, care or treatment if done by medical staff or others under a duty of secrecy.",
+   "rule": "Health data may be processed for preventive or occupational medicine, diagnosis, care or treatment only by medical staff, by others under an equivalent secrecy duty, or under their responsibility. An ordinary gym or fitness app does not normally qualify and needs another GDPR art. 9 condition, usually explicit consent.",
    "applies_to": "Health care providers",
    "law": "Bundesdatenschutzgesetz (BDSG)",
    "article": "22(1) no 1(b)",
@@ -309,7 +546,60 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bdsg_2018/__22.html",
    "quote": "zum Zweck der Gesundheitsvorsorge, für die Beurteilung der Arbeitsfähigkeit des Beschäftigten, für die medizinische Diagnostik",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "The sentence on gyms and fitness apps is our reading of the text, not a decision."
+  },
+  {
+   "topic": "special-data",
+   "rule": "Federal Court of Justice: the data of an online order for a medicine (name, address, product) are health data, even without a prescription. Collecting them without the customer's explicit consent breaks GDPR art. 9, and a competitor can sue.",
+   "applies_to": "Online sellers of medicines, marketplaces",
+   "law": "BGH I ZR 222/19 and I ZR 223/19, 27 March 2025",
+   "article": "GDPR art. 9(1); § 3a UWG",
+   "status": "in force",
+   "source": "court",
+   "url": "https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2025/2025059.html",
+   "quote": "ein Apotheker, der auf einer Internet-Verkaufsplattform Arzneimittel vertreibt, wobei ohne ausdrückliche Einwilligung von Kunden deren Bestelldaten",
+   "read": "2026-12-29",
+   "note": "Read in the court's press release. The decision is about medicines sold by pharmacists; it does not say the same of other health or fitness products."
+  },
+  {
+   "topic": "special-data",
+   "rule": "The German authorities say an online shop may not run a credit check before the customer has chosen a payment method, and then only if that method carries a credit risk for the shop, such as purchase on invoice.",
+   "applies_to": "Online shops offering pay later or invoice",
+   "law": "DSK decision on credit checks at checkout, 26 November 2026",
+   "article": "decision",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.datenschutzkonferenz-online.de/media/dskb/20261126_Beschluss_DSK_Antizipierte-Zahlartensteuerung_Keine-Bonitaetspr%C3%BCfung-vor-Auswahl-der-Zahlart.pdf",
+   "quote": "eine Bonitätsprüfung kann nur und erst dann zulässig sein, wenn die betroffene Person eine konkrete Zahlart ausgewählt hat und diese Zahlart zu einem kreditorischen Risiko für das Unternehmen führen kann",
+   "read": "2026-12-29",
+   "note": "Position of the authorities, not a law. The example of purchase on invoice is ours."
+  },
+  {
+   "topic": "special-data",
+   "rule": "Doctors, therapists of regulated professions, psychologists and their helpers commit a crime if they reveal a patient's secret. They may share with a software provider only what its work requires, and must bind the provider to secrecy; the provider's own staff can also be punished.",
+   "applies_to": "Health software and cloud providers",
+   "law": "Strafgesetzbuch (StGB)",
+   "article": "203(1), (3)-(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/stgb/__203.html",
+   "quote": "soweit dies für die Inanspruchnahme der Tätigkeit der sonstigen mitwirkenden Personen erforderlich ist",
+   "read": "2026-12-29",
+   "note": "Up to one year's prison or a fine. The list of professions is in § 203(1)."
+  },
+  {
+   "topic": "special-data",
+   "rule": "Providers paid by statutory health insurance, health funds and their processors may keep health data in a cloud only in Germany, the EU or an equivalent or adequate country, with an establishment in Germany and a current C5 security attestation. Ordinary gyms and fitness apps are outside.",
+   "applies_to": "Health care providers, health funds and their cloud suppliers",
+   "law": "Sozialgesetzbuch V (SGB V)",
+   "article": "393(1)-(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/sgb_5/__393.html",
+   "quote": "ein aktuelles C5-Testat der datenverarbeitenden Stelle im Hinblick auf die C5-Basiskriterien",
+   "read": "2026-12-29",
+   "note": "C5 type 2 since 1 July 2025; a new system may use type 1 for its first 18 months. Certain equivalent certificates are accepted. The sentence on gyms is our reading of who is named."
   },
   {
    "topic": "dpia-list",
@@ -372,8 +662,86 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "dpia-list",
+   "rule": "Large-scale processing of data on where people are needs a DPIA, for example car-sharing and mobility services or following customers' phone signals in shops.",
+   "applies_to": "Apps and services using location at scale",
+   "law": "DSK DPIA list, v1.1",
+   "article": "no 4",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.datenschutzkonferenz-online.de/media/ah/20181017_ah_DSK_DSFA_Muss-Liste_Version_1.1_Deutsch.pdf",
+   "quote": "Umfangreiche Verarbeitung von personenbe- zogenen Daten über den Aufenthalt von natür- lichen Personen",
+   "read": "2026-12-29",
+   "note": "The list is not exhaustive: other high-risk processing needs a DPIA too."
+  },
+  {
+   "topic": "dpia-list",
+   "rule": "Combining at large scale personal data from several sources, not all from the person, with algorithms people cannot follow, to decide about them needs a DPIA. The list names a shop's risk score deciding who may pay by invoice.",
+   "applies_to": "Online shops using fraud or credit scores",
+   "law": "DSK DPIA list, v1.1",
+   "article": "no 5",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.datenschutzkonferenz-online.de/media/ah/20181017_ah_DSK_DSFA_Muss-Liste_Version_1.1_Deutsch.pdf",
+   "quote": "ist ein Risikowert, der da r- über entscheidet",
+   "read": "2026-12-29",
+   "note": "The list is not exhaustive: other high-risk processing needs a DPIA too."
+  },
+  {
+   "topic": "dpia-list",
+   "rule": "Big-data analysis of customer data enriched with third-party data, at large scale and to find unknown links, needs a DPIA; the list's example is a shop joining purchases, credit data and social-media advertising data.",
+   "applies_to": "Online shops and platforms analysing customers",
+   "law": "DSK DPIA list, v1.1",
+   "article": "no 10",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.datenschutzkonferenz-online.de/media/ah/20181017_ah_DSK_DSFA_Muss-Liste_Version_1.1_Deutsch.pdf",
+   "quote": "Big-Data-Analyse von Kundendaten, die mit Angaben aus Dritt quellen angere i- chert wurden",
+   "read": "2026-12-29",
+   "note": "The list is not exhaustive: other high-risk processing needs a DPIA too."
+  },
+  {
+   "topic": "dpia-list",
+   "rule": "Building broad profiles of people's interests, personal network or personality needs a DPIA; the list names dating and contact services and large social networks.",
+   "applies_to": "Dating apps, social networks, communities",
+   "law": "DSK DPIA list, v1.1",
+   "article": "no 9",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.datenschutzkonferenz-online.de/media/ah/20181017_ah_DSK_DSFA_Muss-Liste_Version_1.1_Deutsch.pdf",
+   "quote": "Betrieb von Dating - und Kontaktporta- len Betrieb von großen Sozialen Netzwe r- ken",
+   "read": "2026-12-29",
+   "note": "The list is not exhaustive: other high-risk processing needs a DPIA too."
+  },
+  {
+   "topic": "dpia-list",
+   "rule": "Building broad profiles of people's movements and buying behaviour needs a DPIA; the list's example is a loyalty card with points whose data are used for full customer profiles.",
+   "applies_to": "Shops and apps with loyalty programmes",
+   "law": "DSK DPIA list, v1.1",
+   "article": "no 14",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.datenschutzkonferenz-online.de/media/ah/20181017_ah_DSK_DSFA_Muss-Liste_Version_1.1_Deutsch.pdf",
+   "quote": "Ein Unternehmen verwendet Kundenka r- ten, welche das Einkaufsverhalten der Kunden erfassen.",
+   "read": "2026-12-29",
+   "note": "The list is not exhaustive: other high-risk processing needs a DPIA too."
+  },
+  {
+   "topic": "dpia-list",
+   "rule": "Repeated collection of health or other special data through sensors or mobile apps, sent to and prepared at a central place, needs a DPIA, for example telemedicine. Fitness-tracker data are in no 17.",
+   "applies_to": "Health apps and wearables",
+   "law": "DSK DPIA list, v1.1",
+   "article": "no 16",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.datenschutzkonferenz-online.de/media/ah/20181017_ah_DSK_DSFA_Muss-Liste_Version_1.1_Deutsch.pdf",
+   "quote": "sofern eine nicht einmalige Datenerhebung mittels der innovativen Nutzung von Sensoren oder mob i- len Anwendungen stattfindet und diese Daten von einer zentralen Stelle empfangen und aufbereitet werden",
+   "read": "2026-12-29",
+   "note": "The list is not exhaustive: other high-risk processing needs a DPIA too."
+  },
+  {
    "topic": "employees",
-   "rule": "Text allows employee data processing where necessary for hiring, performing or ending employment. Its validity is doubted since CJEU C-34/21: see the opinions and rely on Art. 6 GDPR as well.",
+   "rule": "The text allows processing employee data where necessary for hiring, performing or ending employment. Its validity is in doubt since CJEU C-34/21, so always state a legal basis in GDPR art. 6 as well.",
    "applies_to": "Employers",
    "law": "Bundesdatenschutzgesetz (BDSG)",
    "article": "26(1) sentence 1",
@@ -382,11 +750,11 @@
    "url": "https://www.gesetze-im-internet.de/bdsg_2018/__26.html",
    "quote": "Personenbezogene Daten von Beschäftigten dürfen für Zwecke des Beschäftigungsverhältnisses verarbeitet werden, wenn dies für die Entscheidung über die Begründung eines Beschäftigungsverhältnisses oder nach Begründung des Beschäftigungsverhältnisses für dessen Durchführung oder Beendigung",
    "read": "2026-12-29",
-   "note": "The national text is still published; a widely held view is that it no longer applies."
+   "note": "The national text is still published. See the DSK resolution of 11 May 2023 and the opinions."
   },
   {
    "topic": "employees",
-   "rule": "Employee consent must be given in writing or electronically unless another form is appropriate; the employer must explain the purpose and right to withdraw in text form.",
+   "rule": "Employee consent counts only if really free: look at the dependence and the circumstances. A legal or economic advantage for the employee, or shared interests, speak for freedom. It must be written or electronic unless another form is appropriate, with purpose and right to withdraw explained in text form.",
    "applies_to": "Employers",
    "law": "Bundesdatenschutzgesetz (BDSG)",
    "article": "26(2)",
@@ -421,6 +789,136 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "employees",
+   "rule": "The German authorities say national rules on employee data that do not meet GDPR art. 88 must not be applied. Employers then need a basis in GDPR art. 6 or a collective agreement that respects art. 88.",
+   "applies_to": "Employers",
+   "law": "DSK resolution on employee data, 11 May 2023",
+   "article": "resolution",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.datenschutzkonferenz-online.de/media/en/2023-05-11_DSK-Entschliessung_Beschaeftigtendatenschutz.pdf",
+   "quote": "Nationale Regelungen im Beschäftigtenkontext, die nicht den Vorgaben der DS‐GVO entsprechen,  müssen unangewendet  bleiben",
+   "read": "2026-12-29",
+   "note": "Position of the authorities, not a law."
+  },
+  {
+   "topic": "employees",
+   "rule": "Employee data may be used to uncover a crime at work only if documented facts raise a suspicion against that person, the processing is necessary, and the person's interests do not prevail. No general monitoring «just in case».",
+   "applies_to": "Employers",
+   "law": "Bundesdatenschutzgesetz (BDSG)",
+   "article": "26(1) sentence 2",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bdsg_2018/__26.html",
+   "quote": "wenn zu dokumentierende tatsächliche Anhaltspunkte den Verdacht begründen, dass die betroffene Person im Beschäftigungsverhältnis eine Straftat begangen hat",
+   "read": "2026-12-29",
+   "note": "The words on general monitoring are our conclusion from the text."
+  },
+  {
+   "topic": "employees",
+   "rule": "Health and other special data of employees may be used where needed for duties under labour or social-security law, if the person's interests do not prevail. If the employer relies on consent, the consent must name these data expressly.",
+   "applies_to": "Employers",
+   "law": "Bundesdatenschutzgesetz (BDSG)",
+   "article": "26(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bdsg_2018/__26.html",
+   "quote": "die Einwilligung muss sich dabei ausdrücklich auf diese Daten beziehen",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "employees",
+   "rule": "Collective agreements, works-council agreements included, can be a basis for processing employee data, special data too, if they respect GDPR art. 88(2).",
+   "applies_to": "Employers with collective agreements",
+   "law": "Bundesdatenschutzgesetz (BDSG)",
+   "article": "26(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bdsg_2018/__26.html",
+   "quote": "ist auf der Grundlage von Kollektivvereinbarungen zulässig",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "employees",
+   "rule": "Staff questionnaires, and general rules for judging staff, need the works council's agreement. A works council exists only where staff elected one, which is possible from five employees.",
+   "applies_to": "Employers with a works council",
+   "law": "Betriebsverfassungsgesetz (BetrVG)",
+   "article": "94(1)-(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/betrvg/__94.html",
+   "quote": "Personalfragebogen bedürfen der Zustimmung des Betriebsrats.",
+   "read": "2026-12-29",
+   "note": "Five permanent employees entitled to vote: § 1(1)."
+  },
+  {
+   "topic": "employees",
+   "rule": "Employers with as a rule at least 50 employees must run an internal channel for reporting wrongdoing. Those with 50 to 249 may share one. Certain finance companies need it whatever their size.",
+   "applies_to": "Employers with 50 or more staff",
+   "law": "Hinweisgeberschutzgesetz (HinSchG)",
+   "article": "12(1)-(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/hinschg/__12.html",
+   "quote": "Die Pflicht nach Absatz 1 Satz 1 gilt nur für Beschäftigungsgeber mit jeweils in der Regel mindestens 50 Beschäftigten.",
+   "read": "2026-12-29",
+   "note": "Sharing: § 14(2). Fines in § 40, up to 50,000 euro for the gravest breaches, up to 20,000 euro for having no channel."
+  },
+  {
+   "topic": "employees",
+   "rule": "The channel must confirm a report within seven days, answer within three months of that, keep the reporter's identity secret, and delete the file three years after the procedure ends.",
+   "applies_to": "Employers running a whistleblower channel",
+   "law": "Hinweisgeberschutzgesetz (HinSchG)",
+   "article": "17(1)-(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/hinschg/__17.html",
+   "quote": "bestätigt der hinweisgebenden Person den Eingang einer Meldung spätestens nach sieben Tagen",
+   "read": "2026-12-29",
+   "note": "Secrecy: § 8. Deletion: § 11(5), longer only where necessary and proportionate."
+  },
+  {
+   "topic": "employees",
+   "rule": "Ending an employment contract, by notice or by agreement, needs a hand-signed paper. Email, a tick, an OTP and even a qualified electronic signature are not valid.",
+   "applies_to": "Employers and staff apps",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "623",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__623.html",
+   "quote": "bedürfen zu ihrer Wirksamkeit der Schriftform; die elektronische Form ist ausgeschlossen",
+   "read": "2026-12-29",
+   "note": "The law excludes the electronic form; email, tick and OTP follow from that."
+  },
+  {
+   "topic": "employees",
+   "rule": "A fixed term in an employment contract is valid only in written form: hand signature of both sides, or a qualified electronic signature. Without it the contract counts as open-ended.",
+   "applies_to": "Employers hiring for a fixed term",
+   "law": "Teilzeit- und Befristungsgesetz (TzBfG)",
+   "article": "14(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/tzbfg/__14.html",
+   "quote": "Die Befristung eines Arbeitsvertrages bedarf zu ihrer Wirksamkeit der Schriftform.",
+   "read": "2026-12-29",
+   "note": "Electronic form replaces writing unless a law excludes it (BGB § 126(3)); here no exclusion is written. Consequence in § 16."
+  },
+  {
+   "topic": "employees",
+   "rule": "The written statement of the main employment terms may be sent electronically if the employee can open, save and print it and is asked to confirm receipt. On request it must be given signed on paper. Not electronically in sectors listed for undeclared work.",
+   "applies_to": "Employers",
+   "law": "Nachweisgesetz (NachwG)",
+   "article": "2(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/nachwg/__2.html",
+   "quote": "sofern das Dokument für den Arbeitnehmer zugänglich ist, gespeichert und ausgedruckt werden kann und der Arbeitgeber den Arbeitnehmer mit der Übermittlung auffordert, einen Empfangsnachweis zu erteilen",
+   "read": "2026-12-29",
+   "note": "Deadlines: name, pay and hours on the first day of work, other main points within seven days, the rest within one month. Excluded sectors: § 2a(1) SchwarzArbG."
+  },
+  {
    "topic": "deceased",
    "rule": "Publishing a portrait of a dead person needs the relatives' consent for 10 years after death.",
    "applies_to": "Anyone publishing images of people",
@@ -441,7 +939,7 @@
    "status": "in force",
    "source": "court",
    "url": "https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2018/2018115.html",
-   "quote": "der Vertrag über ein Benutzerkonto bei einem sozialen Netzwerk grundsätzlich im Wege der Gesamtrechtsnachfolge auf die Erben des ursprünglichen Kontoberechtigten übergeht und diese einen Anspruch gegen den Netzwerkbetreiber auf Zugang zu dem Konto einschließlich der darin vorgehaltenen Kommunikationsinhalte haben.",
+   "quote": "grundsätzlich im Wege der Gesamtrechtsnachfolge auf die Erben des ursprünglichen Kontoberechtigten übergeht und diese einen Anspruch gegen den Netzwerkbetreiber auf Zugang zu dem Konto einschließlich der darin vorgehaltenen Kommunikationsinhalte haben.",
    "read": "2026-12-29"
   },
   {
@@ -458,27 +956,29 @@
   },
   {
    "topic": "privacy-sanctions",
-   "rule": "Up to three years' prison for knowingly passing on or making accessible non-public personal data of a large number of people without authority, acting commercially.",
+   "rule": "Up to three years' prison or a fine for knowingly passing on or making accessible non-public personal data of a large number of people without authority, acting commercially. Prosecuted only on request of the person, the controller or the authority.",
    "applies_to": "All controllers",
    "law": "Bundesdatenschutzgesetz (BDSG)",
    "article": "42(1)",
    "status": "in force",
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bdsg_2018/__42.html",
-   "quote": "Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer wissentlich nicht allgemein zugängliche personenbezogene Daten einer großen Zahl von Personen, ohne hierzu berechtigt zu sein, 1. einem Dritten übermittelt oder 2. auf andere Art und Weise zugänglich macht und hierbei gewerbsmäßig",
-   "read": "2026-12-29"
+   "quote": "wer wissentlich nicht allgemein zugängliche personenbezogene Daten einer großen Zahl von Personen, ohne hierzu berechtigt zu sein, 1. einem Dritten übermittelt oder 2. auf andere Art und Weise zugänglich macht und hierbei gewerbsmäßig",
+   "read": "2026-12-29",
+   "note": "The request is in § 42(3)."
   },
   {
    "topic": "privacy-sanctions",
-   "rule": "Up to two years' prison or a fine for unauthorised processing or obtaining data by deception, for payment or intent to enrich or harm.",
+   "rule": "Up to two years' prison or a fine for unauthorised processing of non-public personal data, or obtaining them by deception, for payment or with intent to enrich or harm. Prosecuted only on request.",
    "applies_to": "All controllers",
    "law": "Bundesdatenschutzgesetz (BDSG)",
    "article": "42(2)",
    "status": "in force",
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bdsg_2018/__42.html",
-   "quote": "Mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe wird bestraft, wer personenbezogene Daten, die nicht allgemein zugänglich sind, 1. ohne hierzu berechtigt zu sein, verarbeitet oder 2. durch unrichtige Angaben erschleicht und hierbei gegen Entgelt oder in der Absicht handelt, sich oder einen anderen zu bereichern oder einen anderen zu schädigen.",
-   "read": "2026-12-29"
+   "quote": "ohne hierzu berechtigt zu sein, verarbeitet oder 2. durch unrichtige Angaben erschleicht und hierbei gegen Entgelt oder in der Absicht handelt, sich oder einen anderen zu bereichern oder einen anderen zu schädigen.",
+   "read": "2026-12-29",
+   "note": "The request is in § 42(3)."
   },
   {
    "topic": "privacy-sanctions",
@@ -506,7 +1006,7 @@
   },
   {
    "topic": "privacy-sanctions",
-   "rule": "Qualified associations can sue over breaches of consumer protection law, which includes listed data protection rules, without a complaint from each person.",
+   "rule": "Registered consumer bodies, trade associations and chambers can sue a business to stop and undo breaches of consumer protection law, without a complaint from any person. That law includes the GDPR rules on processing consumers' data, the cookie act TDDDG and BDSG sections 30 and 37a.",
    "applies_to": "Businesses processing consumer data",
    "law": "Unterlassungsklagengesetz (UKlaG)",
    "article": "2",
@@ -514,7 +1014,47 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/uklag/__2.html",
    "quote": "Verbraucherschutzgesetze im Sinne dieser Vorschrift sind insbesondere … Datenschutz-Grundverordnung)",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Lists in § 2(2) nos 4, 13 and 14; who may sue in § 3(1)."
+  },
+  {
+   "topic": "privacy-sanctions",
+   "rule": "What a company reports in a data-breach notice may be used against it, or its people, in a fine or criminal procedure only with its consent. So reporting a breach does not by itself hand over the evidence.",
+   "applies_to": "All controllers",
+   "law": "Bundesdatenschutzgesetz (BDSG)",
+   "article": "43(4), 42(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bdsg_2018/__43.html",
+   "quote": "darf in einem Verfahren nach dem Gesetz über Ordnungswidrigkeiten gegen den Meldepflichtigen … nur mit Zustimmung des Meldepflichtigen oder Benachrichtigenden verwendet werden",
+   "read": "2026-12-29",
+   "note": "Same rule for criminal cases in § 42(4)."
+  },
+  {
+   "topic": "privacy-sanctions",
+   "rule": "People can sue a company over data protection in the court of the place where they normally live, or where the company has an establishment.",
+   "applies_to": "All controllers and processors",
+   "law": "Bundesdatenschutzgesetz (BDSG)",
+   "article": "44(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bdsg_2018/__44.html",
+   "quote": "können auch bei dem Gericht des Ortes erhoben werden, an dem die betroffene Person ihren gewöhnlichen Aufenthaltsort hat",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "privacy-sanctions",
+   "rule": "Secretly taking or sharing pictures of a person in a home or in a room specially protected from view, such as a changing room, in a way that violates their most private sphere, is a crime: up to two years' prison or a fine.",
+   "applies_to": "Gyms, pools, venues, apps with cameras",
+   "law": "Strafgesetzbuch (StGB)",
+   "article": "201a(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/stgb/__201a.html",
+   "quote": "einem gegen Einblick besonders geschützten Raum befindet, unbefugt eine Bildaufnahme herstellt oder überträgt",
+   "read": "2026-12-29",
+   "note": "The example of the changing room is ours."
   },
   {
    "topic": "cookies",
@@ -551,6 +1091,58 @@
    "url": "https://www.gesetze-im-internet.de/ttdsg/__19.html",
    "quote": "die Nutzung von digitalen Diensten und ihre Bezahlung anonym oder unter Pseudonym zu ermöglichen, soweit dies technisch möglich und zumutbar ist.",
    "read": "2026-12-29"
+  },
+  {
+   "topic": "cookies",
+   "rule": "The cookie act applies to every company that has an establishment in Germany, provides or helps provide services there, or puts goods on the market there. So a foreign app offered in Germany is covered.",
+   "applies_to": "Websites and apps offered in Germany",
+   "law": "Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz (TDDDG)",
+   "article": "1(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/ttdsg/__1.html",
+   "quote": "Diesem Gesetz unterliegen alle Unternehmen und Personen, die im Geltungsbereich dieses Gesetzes eine Niederlassung haben oder Dienstleistungen erbringen oder daran mitwirken",
+   "read": "2026-12-29",
+   "note": "The country-of-origin rule of DDG § 3 stays unaffected, but it does not cover data protection law."
+  },
+  {
+   "topic": "cookies",
+   "rule": "Federal Court of Justice: the third-party company whose cookies are placed through other firms' websites must itself respect section 25. It can owe users an order to stop and damages if cookies were stored without consent, depending on who did what and whether it could reasonably have obtained consent.",
+   "applies_to": "Providers of analytics, advertising tags and SDKs",
+   "law": "BGH I ZR 5/26, 17 December 2026",
+   "article": "§ 25 TDDDG",
+   "status": "in force",
+   "source": "court",
+   "url": "https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026256.html",
+   "quote": "ein Unternehmen, das als Drittanbieter auf von anderen Unternehmen betriebenen Webseiten Cookies bereitstellt, unter bestimmten Voraussetzungen haftet",
+   "read": "2026-12-29",
+   "note": "Read in the court's press release. The case was sent back: how far this company is liable is not decided yet. The site operator stays bound too."
+  },
+  {
+   "topic": "cookies",
+   "rule": "The German authorities accept «consent or pay» walls if the paid version without tracking offers an equivalent service at a usual market price, and if consent can be given separately for each purpose.",
+   "applies_to": "Publishers and free apps with paid versions",
+   "law": "DSK decision on pay-or-consent models, 22 March 2023",
+   "article": "decision",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.datenschutzkonferenz-online.de/media/pm/DSK_Beschluss_Bewertung_von_Pur-Abo-Modellen_auf_Websites.pdf",
+   "quote": "wenn alternativ ein trackingfreies Modell an- geboten wird, auch wenn dies bezahlpflichtig ist",
+   "read": "2026-12-29",
+   "note": "Position of the authorities, not a law. For large platforms see also EDPB opinion 08/2024."
+  },
+  {
+   "topic": "cookies",
+   "rule": "Users of a digital service must be able to stop using it at any time, use it protected from others looking in, and be told when they are passed on to another provider. Commercial services must be protected with state-of-the-art security, in particular encryption, where reasonable.",
+   "applies_to": "Digital service providers",
+   "law": "Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz (TDDDG)",
+   "article": "19(1), (3)-(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/ttdsg/__19.html",
+   "quote": "insbesondere die Anwendung eines als sicher anerkannten Verschlüsselungsverfahrens",
+   "read": "2026-12-29",
+   "note": ""
   },
   {
    "topic": "marketing",
@@ -590,7 +1182,7 @@
   },
   {
    "topic": "marketing",
-   "rule": "Consent to advertising calls to consumers must be documented when given and kept for five years.",
+   "rule": "Consent to advertising calls to consumers must be documented in a suitable form when given and kept for five years from the consent and again from each use. The Bundesnetzagentur can ask to see it.",
    "applies_to": "Telephone marketing",
    "law": "Gesetz gegen den unlauteren Wettbewerb (UWG)",
    "article": "7a",
@@ -598,11 +1190,12 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/uwg_2004/__7a.html",
    "quote": "ab Erteilung der Einwilligung sowie nach jeder Verwendung der Einwilligung fünf Jahre aufbewahren.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Duty to show the proof: § 7a(2)."
   },
   {
    "topic": "marketing",
-   "rule": "Images of a person may be spread or shown publicly only with that person's consent, presumed if the person was paid.",
+   "rule": "Pictures of a person may be published only with that person's consent, presumed if they were paid. Exceptions: contemporary history, people who appear only beside a scene, gatherings and events, art; never against the person's legitimate interests. Breach: up to one year's prison or a fine, on request.",
    "applies_to": "Businesses using photos of members or staff",
    "law": "Kunsturhebergesetz (KunstUrhG)",
    "article": "22",
@@ -610,7 +1203,60 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/kunsturhg/__22.html",
    "quote": "Bildnisse dürfen nur mit Einwilligung des Abgebildeten verbreitet oder öffentlich zur Schau gestellt werden.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Exceptions in § 23, penalty in § 33."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Always unfair: persistent and unwanted contact with a consumer by phone, email or other remote means, except to lawfully enforce a contract duty.",
+   "applies_to": "All traders using messages and calls",
+   "law": "Gesetz gegen den unlauteren Wettbewerb (UWG)",
+   "article": "Annex no 26",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html",
+   "quote": "hartnäckiges und unerwünschtes Ansprechen des Verbrauchers mittels Telefonanrufen",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "marketing",
+   "rule": "Every advertising message must show who sends it and give a valid address where the recipient can ask to stop, at no more than basic transmission cost. This applies also where consent was given.",
+   "applies_to": "Email, SMS, push and chat marketing",
+   "law": "Gesetz gegen den unlauteren Wettbewerb (UWG)",
+   "article": "7(2) no 3",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/uwg_2004/__7.html",
+   "quote": "bei der keine gültige Adresse vorhanden ist, an die der Empfänger eine Aufforderung zur Einstellung solcher Nachrichten richten kann",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "marketing",
+   "rule": "In advertising emails, neither the sender nor the commercial nature may be hidden in the header or subject line.",
+   "applies_to": "Email marketing",
+   "law": "Digitale-Dienste-Gesetz (DDG)",
+   "article": "6(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/ddg/__6.html",
+   "quote": "darf in der Kopf- und in der Betreffzeile weder der Absender noch der kommerzielle Charakter der Nachricht verschleiert oder verheimlicht werden",
+   "read": "2026-12-29",
+   "note": "Fine up to 300,000 euro if done on purpose: § 33(1) and (6) no 1(a)."
+  },
+  {
+   "topic": "marketing",
+   "rule": "In online advertising, discounts, free gifts, prize games and the name of who pays for the advertising must be clearly recognisable, and the conditions easy to find, clear and unambiguous.",
+   "applies_to": "Websites and apps with promotions",
+   "law": "Digitale-Dienste-Gesetz (DDG)",
+   "article": "6(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/ddg/__6.html",
+   "quote": "Preisausschreiben oder Gewinnspiele mit Werbecharakter klar als solche erkennbar sein müssen und die Teilnahmebedingungen leicht zugänglich sein sowie klar und unzweideutig angegeben werden müssen",
+   "read": "2026-12-29",
+   "note": ""
   },
   {
    "topic": "consumer-definition",
@@ -638,7 +1284,7 @@
   },
   {
    "topic": "consumer-definition",
-   "rule": "Consumer-contract rules also apply where the consumer provides or promises personal data instead of paying, with statutory exceptions.",
+   "rule": "The consumer-contract rules also apply where the consumer gives personal data instead of paying, except if the trader uses the data only to perform the contract or to meet legal duties.",
    "applies_to": "Free services paid with data",
    "law": "Bürgerliches Gesetzbuch (BGB)",
    "article": "312(1a)",
@@ -650,7 +1296,7 @@
   },
   {
    "topic": "precontract",
-   "rule": "Consumer web shops must say, at the latest when ordering starts, whether delivery restrictions exist and which payment methods are accepted.",
+   "rule": "Consumer web shops must say, at the latest when ordering starts, whether delivery restrictions exist and which payment methods are accepted. Not for financial services.",
    "applies_to": "Online sellers",
    "law": "Bürgerliches Gesetzbuch (BGB)",
    "article": "312j(1)",
@@ -658,11 +1304,12 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bgb/__312j.html",
    "quote": "spätestens bei Beginn des Bestellvorgangs klar und deutlich anzugeben, ob Lieferbeschränkungen bestehen und welche Zahlungsmittel akzeptiert werden.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Exception in § 312j(5)."
   },
   {
    "topic": "precontract",
-   "rule": "The order button must show only the words 'zahlungspflichtig bestellen' or an equally unambiguous wording; otherwise no contract is formed for the consumer.",
+   "rule": "The order button must show only the words «zahlungspflichtig bestellen» or an equally clear wording; otherwise no contract is formed. Not for contracts made only by individual communication, such as an exchange of emails.",
    "applies_to": "Online sellers",
    "law": "Bürgerliches Gesetzbuch (BGB)",
    "article": "312j(3)-(4)",
@@ -670,7 +1317,8 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bgb/__312j.html",
    "quote": "nichts anderem als den Wörtern „zahlungspflichtig bestellen … Ein Vertrag nach Absatz 2 kommt nur zustande",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Exception in § 312j(5); the example of emails is ours."
   },
   {
    "topic": "precontract",
@@ -710,7 +1358,7 @@
   },
   {
    "topic": "precontract",
-   "rule": "Standard terms bind a consumer only if the trader expressly points to them, lets the consumer read them reasonably, and the consumer agrees.",
+   "rule": "Standard terms bind a consumer only if, when the contract is made, the trader expressly points to them, the consumer can reasonably read them, and agrees. A clearly visible notice at the place of contract is enough where pointing expressly would be disproportionately hard.",
    "applies_to": "Traders contracting with consumers",
    "law": "Bürgerliches Gesetzbuch (BGB)",
    "article": "305(2)",
@@ -721,8 +1369,281 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "precontract",
+   "rule": "The German authorities say an online shop must as a rule let people order as guests, without a lasting customer account. Building profiles from orders, or saving card data for later purchases, needs separate consent.",
+   "applies_to": "Online shops",
+   "law": "DSK decision on guest checkout, 24 March 2022",
+   "article": "decision",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.datenschutzkonferenz-online.de/media/dskb/20222604_beschluss_datenminimierung_onlinehandel.pdf",
+   "quote": "grundsätzlich einen Gastzugang (Online-Geschäft ohne Anlegen eines fortlaufenden Kund*innenkontos) für die Bestellung bereitstellen",
+   "read": "2026-12-29",
+   "note": "Position of the authorities, not a law. Exceptions in special circumstances, for example trade dealers."
+  },
+  {
+   "topic": "precontract",
+   "rule": "Some contracts fall outside most of the distance-selling rules, withdrawal included: medical treatment, passenger transport, vending machines and automated premises, regular food rounds, small off-premises sales up to 40 euro paid at once. The ban on hidden extra payments and payment fees still applies.",
+   "applies_to": "Traders contracting with consumers",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "312(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__312.html",
+   "quote": "Von den Vorschriften der Kapitel 1 und 2 dieses Untertitels ist nur § 312a Absatz 1, 3, 4 und 6 auf folgende Verträge anzuwenden",
+   "read": "2026-12-29",
+   "note": "List is not complete here: 14 cases, among them land, building, rental and care contracts. Childcare and other social services keep the withdrawal right and its information (§ 312(3))."
+  },
+  {
+   "topic": "precontract",
+   "rule": "For open-ended contracts and subscriptions, state the total price before the contract: all costs per billing period and, for fixed amounts, also the total monthly cost.",
+   "applies_to": "Subscriptions and memberships sold at a distance",
+   "law": "EGBGB",
+   "article": "Art. 246a § 1(1) no 8",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgbeg/art_246a__1.html",
+   "quote": "im Falle eines unbefristeten Vertrags oder eines Abonnement-Vertrags den Gesamtpreis; dieser umfasst die pro Abrechnungszeitraum anfallenden Gesamtkosten",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "precontract",
+   "rule": "Before the contract, state how long it runs, how to end open-ended or automatically renewing contracts, and the minimum time the consumer is bound.",
+   "applies_to": "Subscriptions and memberships sold at a distance",
+   "law": "EGBGB",
+   "article": "Art. 246a § 1(1) nos 14-15",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgbeg/art_246a__1.html",
+   "quote": "die Laufzeit des Vertrags oder die Bedingungen der Kündigung unbefristeter Verträge oder sich automatisch verlängernder Verträge",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "precontract",
+   "rule": "Sellers of goods must show the legal guarantee, at least two years, prominently with the EU's standard notice, and use the EU label if the maker gives a free durability guarantee longer than two years for the whole product.",
+   "applies_to": "Online sellers of goods",
+   "law": "EGBGB",
+   "article": "Art. 246a § 1(1) nos 11-11a",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgbeg/art_246a__1.html",
+   "quote": "in hervorgehobener Weise unter Verwendung der harmonisierten Mitteilung nach Anhang I der Durchführungsverordnung (EU) 2025/1960",
+   "read": "2026-12-29",
+   "note": "The label is needed only if the maker gives the seller this information."
+  },
+  {
+   "topic": "precontract",
+   "rule": "For apps, digital services and smart goods, state for how long at least software updates will be provided, as a period or a date, if the maker or provider supplies that information.",
+   "applies_to": "Apps, digital services, smart goods",
+   "law": "EGBGB",
+   "article": "Art. 246a § 1(1) no 11c",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgbeg/art_246a__1.html",
+   "quote": "die Mindestdauer, ausgedrückt als Zeitraum oder durch Angabe eines Datums, für die der Hersteller oder der Anbieter Softwareaktualisierungen bereitstellt",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "precontract",
+   "rule": "Directly before the order button, show again, prominently: main features, total price, extra costs, subscription cost, whether the price was personalised by automated decision, durability guarantee, contract length, how to end it and minimum commitment.",
+   "applies_to": "Online sellers",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "312j(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__312j.html",
+   "quote": "unmittelbar bevor der Verbraucher seine Bestellung abgibt, klar und verständlich in hervorgehobener Weise zur Verfügung stellen",
+   "read": "2026-12-29",
+   "note": "The list is EGBGB art. 246a § 1(1) nos 1, 5-8, 11a, 14 and 15. Not for financial services or contracts made only by individual communication (§ 312j(5))."
+  },
+  {
+   "topic": "precontract",
+   "rule": "Every online shop must let customers spot and correct typing errors before ordering, confirm the order at once electronically, and let them open and save the contract with its terms. Businesses may agree otherwise between themselves, except for saving the terms.",
+   "applies_to": "All online sellers, also business-to-business",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "312i(1)-(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__312i.html",
+   "quote": "deren Hilfe der Kunde Eingabefehler vor Abgabe seiner Bestellung erkennen und berichtigen kann",
+   "read": "2026-12-29",
+   "note": "Not for contracts made only by individual communication, except for saving the terms."
+  },
+  {
+   "topic": "precontract",
+   "rule": "After a distance contract, send a confirmation with the contract content on a durable medium, such as an email, at the latest on delivery or before the service starts.",
+   "applies_to": "Online and phone sellers",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "312f(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__312f.html",
+   "quote": "spätestens jedoch bei der Lieferung der Ware oder bevor mit der Ausführung der Dienstleistung begonnen wird, auf einem dauerhaften Datenträger",
+   "read": "2026-12-29",
+   "note": "It must hold the prescribed pre-contract information unless already given on a durable medium."
+  },
+  {
+   "topic": "precontract",
+   "rule": "Delivery and other extra costs can be charged only if the consumer was told about them before the contract.",
+   "applies_to": "Online and phone sellers",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "312e",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__312e.html",
+   "quote": "Der Unternehmer kann von dem Verbraucher Fracht-, Liefer- oder Versandkosten und sonstige Kosten nur verlangen, soweit er den Verbraucher über diese Kosten",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "precontract",
+   "rule": "Whoever phones a consumer to conclude a contract must say at the start who is calling, for whom, and that the call is commercial.",
+   "applies_to": "Telephone sales",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "312a(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__312a.html",
+   "quote": "hat der Anrufer zu Beginn des Gesprächs seine Identität … sowie den geschäftlichen Zweck des Anrufs offenzulegen",
+   "read": "2026-12-29",
+   "note": "Prior express consent for the call is a separate duty: UWG § 7(2) no 1."
+  },
+  {
+   "topic": "precontract",
+   "rule": "In a dispute, the trader must prove that the prescribed information was given, so keep a record of what was shown and sent.",
+   "applies_to": "Traders contracting with consumers",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "312m(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__312m.html",
+   "quote": "Der Unternehmer trägt gegenüber dem Verbraucher die Beweislast für die Erfüllung der in diesem Untertitel geregelten Informationspflichten.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "precontract",
+   "rule": "An online marketplace must tell consumers how offers are ranked, whether the seller says it is a business, that consumer rights do not apply if it is not, who does what in the contract, and links between it and the seller.",
+   "applies_to": "Online marketplaces",
+   "law": "EGBGB",
+   "article": "Art. 246d § 1",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgbeg/art_246d__1.html",
+   "quote": "darüber, dass die besonderen Vorschriften für Verbraucherverträge auf den Vertrag nicht anzuwenden sind",
+   "read": "2026-12-29",
+   "note": "Duty and definition of marketplace in BGB § 312l. For resold tickets: whether and what original price the organiser set."
+  },
+  {
+   "topic": "precontract",
+   "rule": "A consumer owes nothing for goods or services they did not order.",
+   "applies_to": "Traders contracting with consumers",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "241a(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__241a.html",
+   "quote": "wenn der Verbraucher die Waren oder sonstigen Leistungen nicht bestellt hat",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "precontract",
+   "rule": "If a price is split into parts, the total price must stand out.",
+   "applies_to": "Traders contracting with consumers",
+   "law": "Preisangabenverordnung (PAngV)",
+   "article": "3(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/pangv_2022/__3.html",
+   "quote": "Wird ein Preis aufgegliedert, ist der Gesamtpreis hervorzuheben.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "precontract",
+   "rule": "In distance selling, say that prices include VAT and other components, whether delivery or other costs are added, and how much if they can be calculated.",
+   "applies_to": "Online and phone sellers",
+   "law": "Preisangabenverordnung (PAngV)",
+   "article": "6(1)-(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/pangv_2022/__6.html",
+   "quote": "dass die für Waren oder Leistungen geforderten Preise die Umsatzsteuer und sonstige Preisbestandteile enthalten",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "precontract",
+   "rule": "Businesses offering services must display a price list for their main services at the premises, and in the window if there is one. Not for services usually sold on individual written quotes.",
+   "applies_to": "Gyms, studios and other service providers with premises",
+   "law": "Preisangabenverordnung (PAngV)",
+   "article": "12(1)-(2), (4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/pangv_2022/__12.html",
+   "quote": "Das Preisverzeichnis nach Absatz 1 ist in den Geschäftsräumen oder am sonstigen Ort des Leistungsangebots anzubringen.",
+   "read": "2026-12-29",
+   "note": "Also outside: artistic, scientific and teaching services not given in schools, institutes, theatres or similar places. Where a list is too long to display, keep it ready to consult."
+  },
+  {
+   "topic": "precontract",
+   "rule": "Since 20 November 2026, letting a consumer pay later is mostly treated like consumer credit. Free deferral by the trader itself is outside if payment is due within 50 days of delivery and late costs are limited; for large online traders, within 14 days and without a third party buying the claim.",
+   "applies_to": "Shops and services offering pay later or instalments",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "506(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__506.html",
+   "quote": "von höchstens 50 Tagen nach Lieferung der Ware oder Erbringung der Leistung einräumt",
+   "read": "2026-12-29",
+   "note": "Start: EGBGB art. 229 § 71(1). Also outside: free deferral of a claim that already exists (no 3). «Large» means not a small or medium-sized enterprise under Recommendation 2003/361/EC. How this treats monthly payment of a running membership was not verified: ask a lawyer."
+  },
+  {
+   "topic": "precontract",
+   "rule": "A consumer credit contract needs text form, and pre-ticked boxes do not count as agreement. Before ticking, the consumer must be told what the box means.",
+   "applies_to": "Shops and services offering credit or instalments",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "492(1)-(1a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__492.html",
+   "quote": "reicht es für den Vertragsschluss nicht aus, wenn die Erklärung des Darlehensnehmers über voreingestellte Optionen im Vertrag",
+   "read": "2026-12-29",
+   "note": "Applies to deferred payment through § 506(1)."
+  },
+  {
+   "topic": "precontract",
+   "rule": "A consumer contract for regular deliveries of goods, or for buying goods again and again, needs written form unless the consumer can open and save the contract and terms when concluding it. The content must be sent in text form.",
+   "applies_to": "Subscription boxes and refills",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "510(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__510.html",
+   "quote": "die Vertragsbestimmungen einschließlich der Allgemeinen Geschäftsbedingungen bei Vertragsschluss abzurufen und in wiedergabefähiger Form zu speichern",
+   "read": "2026-12-29",
+   "note": "Goods only, not services."
+  },
+  {
+   "topic": "precontract",
+   "rule": "Federal Court of Justice, notice order: a «start free trial» button that only leads to the app store is not itself the order button, because the binding order is placed later in the store. It did not decide whether the last step in the store met the rule.",
+   "applies_to": "Apps selling subscriptions through app stores",
+   "law": "BGH I ZR 260/24, 12 February 2026",
+   "article": "§ 312j(3) BGB",
+   "status": "in force",
+   "source": "court",
+   "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2024/I_ZR_260-24.pdf?__blob=publicationFile",
+   "quote": "erst nach der Weiterleitung zum Apple App -Store durch zweifaches Betätigen der Seitentaste rechts oben am Mobiltelefon",
+   "read": "2026-12-29",
+   "note": "A notice of the court's preliminary view, not a judgment."
+  },
+  {
    "topic": "withdrawal",
-   "rule": "The withdrawal period is 14 days.",
+   "rule": "The withdrawal period is 14 days: from the contract for services and digital content, from receipt for goods. It never starts before the trader has given the prescribed withdrawal information.",
    "applies_to": "Distance and off-premises consumer contracts",
    "law": "Bürgerliches Gesetzbuch (BGB)",
    "article": "355(2)",
@@ -730,23 +1651,25 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bgb/__355.html",
    "quote": "Die Widerrufsfrist beträgt 14 Tage.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Start in § 355(2) sentence 2 and § 356(2)-(3)."
   },
   {
    "topic": "withdrawal",
-   "rule": "Without proper information the right of withdrawal still ends at the latest 12 months and 14 days after the normal starting point.",
+   "rule": "If the withdrawal information is missing or wrong, the right to withdraw still ends at the latest 12 months and 14 days after the normal starting point.",
    "applies_to": "Distance and off-premises consumer contracts",
    "law": "Bürgerliches Gesetzbuch (BGB)",
-   "article": "356(3)",
+   "article": "356(4)",
    "status": "in force",
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bgb/__356.html",
    "quote": "Das Widerrufsrecht erlischt spätestens zwölf Monate und 14 Tage",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Different for financial services."
   },
   {
    "topic": "withdrawal",
-   "rule": "No statutory withdrawal for leisure-activity services where the contract fixes a specific date or period, for example a booked class or event.",
+   "rule": "No statutory withdrawal for leisure services where the contract fixes a specific date or period, for example a booked class or event, unless agreed otherwise. The trader must tell the consumer before the contract that there is no right to withdraw.",
    "applies_to": "Leisure, sport and event bookings",
    "law": "Bürgerliches Gesetzbuch (BGB)",
    "article": "312g(2) no 9",
@@ -754,11 +1677,12 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bgb/__312g.html",
    "quote": "im Zusammenhang mit Freizeitbetätigungen, wenn der Vertrag für die Erbringung einen spezifischen Termin oder Zeitraum vorsieht",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Duty to tell: EGBGB art. 246a § 1(3) no 1. Do not use this for an ordinary running membership: no decision on it was read here, and the safe reading is that the right exists."
   },
   {
    "topic": "withdrawal",
-   "rule": "Contracts concluded on an online interface need an electronic withdrawal function labelled 'Vertrag widerrufen' or equivalent, permanently available and prominent during the withdrawal period.",
+   "rule": "Since 19 June 2026, contracts made on a website or in an app need an electronic withdrawal function labelled «Vertrag widerrufen» or equally clear, always available, prominent and easy to reach during the whole withdrawal period. Only where a withdrawal right exists.",
    "applies_to": "Online traders",
    "law": "Bürgerliches Gesetzbuch (BGB)",
    "article": "356a(1)",
@@ -770,7 +1694,7 @@
   },
   {
    "topic": "withdrawal",
-   "rule": "The consumer confirms with a button 'Widerruf bestätigen', and receipt must be confirmed at once on a durable medium with date and time.",
+   "rule": "In the withdrawal function the consumer gives or confirms name, contract and an electronic contact for the receipt, then presses «Widerruf bestätigen». The trader must at once confirm receipt on a durable medium, with the content, date and time.",
    "applies_to": "Online traders",
    "law": "Bürgerliches Gesetzbuch (BGB)",
    "article": "356a(3)-(4)",
@@ -778,11 +1702,12 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bgb/__356a.html",
    "quote": "Diese Bestätigungsfunktion muss gut lesbar und mit „Widerruf bestätigen",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "The details asked are in § 356a(2)."
   },
   {
    "topic": "withdrawal",
-   "rule": "After withdrawal, payments received must be returned at the latest within 14 days.",
+   "rule": "After withdrawal, return payments within 14 days, standard delivery included, by the same means of payment unless agreed otherwise at no cost. For goods, the trader may wait for the goods or proof of dispatch. The consumer pays return costs only if told before.",
    "applies_to": "Traders contracting with consumers",
    "law": "Bürgerliches Gesetzbuch (BGB)",
    "article": "357(1)",
@@ -790,11 +1715,12 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bgb/__357.html",
    "quote": "Die empfangenen Leistungen sind spätestens nach 14 Tagen zurückzugewähren.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Also read: § 357(2)-(5)."
   },
   {
    "topic": "withdrawal",
-   "rule": "A consumer who withdraws from a service owes pro-rata value only if they expressly asked for performance to start early and were properly informed.",
+   "rule": "A consumer who withdraws from a service pays for the part already received only if they expressly asked the trader to start early and were properly informed. Otherwise they owe nothing.",
    "applies_to": "Services started during the withdrawal period",
    "law": "Bürgerliches Gesetzbuch (BGB)",
    "article": "357a(2)",
@@ -802,7 +1728,99 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bgb/__357a.html",
    "quote": "der Verbraucher von dem Unternehmer ausdrücklich verlangt hat, dass mit der Leistung vor Ablauf der Widerrufsfrist begonnen",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "For contracts made off the trader's premises, the request must be on a durable medium. The amount follows the agreed price, or market value if that price is excessive."
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "The withdrawal information must cover conditions, deadline, procedure, the model form and, for contracts made online, that the withdrawal function exists and where it is placed.",
+   "applies_to": "Online traders",
+   "law": "EGBGB",
+   "article": "Art. 246a § 1(2) no 1",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgbeg/art_246a__1.html",
+   "quote": "über das Bestehen und die Platzierung der Widerrufsfunktion nach § 356a des Bürgerlichen Gesetzbuchs",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "For a paid service, the withdrawal right ends early only when the service is completely performed, and only if the consumer expressly agreed to an early start and confirmed knowing that the right ends with full performance. A membership that has just started is not fully performed.",
+   "applies_to": "Services sold at a distance",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "356(5) no 2",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__356.html",
+   "quote": "seine Kenntnis davon bestätigt hat, dass sein Widerrufsrecht mit vollständiger Vertragserfüllung durch den Unternehmer erlischt",
+   "read": "2026-12-29",
+   "note": "For contracts made off the trader's premises, the agreement must be on a durable medium. The sentence on memberships is our conclusion."
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "For paid downloads and streaming content, the right ends when supply begins, but only if the consumer expressly agreed to the early start, confirmed losing the right, and received the contract confirmation on a durable medium.",
+   "applies_to": "Digital content sold online",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "356(6) no 2",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__356.html",
+   "quote": "seine Kenntnis davon bestätigt hat, dass durch seine Zustimmung nach Buchstabe b mit Beginn der Vertragserfüllung sein Widerrufsrecht erlischt",
+   "read": "2026-12-29",
+   "note": "For digital content, not for digital services such as an app account, which follow § 356(5)."
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "If the consumer withdraws from a contract for digital content, they owe nothing for what they already used.",
+   "applies_to": "Digital content sold online",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "357a(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__357a.html",
+   "quote": "so hat er keinen Wertersatz zu leisten",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "The consumer pays for loss in value of returned goods only if they handled them more than needed to check them and were told about the withdrawal right.",
+   "applies_to": "Online sellers of goods",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "357a(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__357a.html",
+   "quote": "der zur Prüfung der Beschaffenheit, der Eigenschaften und der Funktionsweise der Waren nicht notwendig war",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "When the consumer withdraws, linked add-on contracts end too, for example an extra service from the same trader or from a partner under an agreement with it.",
+   "applies_to": "Traders contracting with consumers",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "360(1)-(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__360.html",
+   "quote": "so ist er auch an seine auf den Abschluss eines damit zusammenhängenden Vertrags gerichtete Willenserklärung nicht mehr gebunden",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "If it is disputed when the withdrawal period began, the trader must prove it.",
+   "applies_to": "Traders contracting with consumers",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "361(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__361.html",
+   "quote": "Ist der Beginn der Widerrufsfrist streitig, so trifft die Beweislast den Unternehmer.",
+   "read": "2026-12-29",
+   "note": ""
   },
   {
    "topic": "renewal",
@@ -814,19 +1832,21 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bgb/__309.html",
    "quote": "eine den anderen Vertragsteil länger als zwei Jahre bindende Laufzeit",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Standard terms only. For contracts since 1 March 2022 (EGBGB art. 229 § 60). Not for insurance or goods sold as a set."
   },
   {
    "topic": "renewal",
-   "rule": "Tacit renewal is valid only as an open-ended contract that the consumer can terminate at any time with at most one month's notice.",
+   "rule": "In consumer standard terms, automatic renewal is valid only if the contract becomes open-ended and the consumer can then end it at any time with at most one month's notice.",
    "applies_to": "Subscriptions and memberships",
    "law": "Bürgerliches Gesetzbuch (BGB)",
    "article": "309 no 9(b)",
    "status": "in force",
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bgb/__309.html",
-   "quote": "stillschweigende Verlängerung des Vertragsverhältnisses, es sei denn das Vertragsverhältnis wird nur auf unbestimmte Zeit verlängert und dem anderen Vertragsteil wird das Recht eingeräumt, das verlängerte Vertragsverhältnis jederzeit mit einer Frist von höchstens einem Monat zu kündigen, oder c) eine zu Lasten des anderen Vertragsteils längere Kündigungsfrist als einen Monat",
-   "read": "2026-12-29"
+   "quote": "es sei denn das Vertragsverhältnis wird nur auf unbestimmte Zeit verlängert und dem anderen Vertragsteil wird das Recht eingeräumt, das verlängerte Vertragsverhältnis jederzeit mit einer Frist von höchstens einem Monat zu kündigen",
+   "read": "2026-12-29",
+   "note": "Standard terms only. For contracts since 1 March 2022 (EGBGB art. 229 § 60)."
   },
   {
    "topic": "renewal",
@@ -838,11 +1858,12 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bgb/__309.html",
    "quote": "längere Kündigungsfrist als einen Monat vor Ablauf der zunächst vorgesehenen Vertragsdauer;",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Standard terms only. For contracts since 1 March 2022 (EGBGB art. 229 § 60)."
   },
   {
    "topic": "cancellation",
-   "rule": "Consumers who can conclude a paid continuing contract online must be given a cancellation button labelled 'Verträge hier kündigen' or equivalent, leading to a confirmation page.",
+   "rule": "If consumers can conclude a paid continuing contract online, the site or app needs a cancel button «Verträge hier kündigen» leading to a page with the details and a button «jetzt kündigen». Both always available, directly and easily reachable. Not for financial services.",
    "applies_to": "Online subscriptions",
    "law": "Bürgerliches Gesetzbuch (BGB)",
    "article": "312k(1)-(2)",
@@ -850,7 +1871,8 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bgb/__312k.html",
    "quote": "Die Kündigungsschaltfläche muss gut lesbar mit nichts anderem als den Wörtern „Verträge hier kündigen",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Also for contracts made before 1 July 2022 (EGBGB art. 229 § 60). Fields: type of cancellation (and reason if for cause), name, contract, end date, contact for the confirmation. Not where law requires a stricter form than text form. Free or data-paid contracts are outside (BGH I ZR 243/25)."
   },
   {
    "topic": "cancellation",
@@ -866,7 +1888,7 @@
   },
   {
    "topic": "cancellation",
-   "rule": "Either party may end a continuing obligation without notice for good cause.",
+   "rule": "Either party may end a continuing contract at once for a serious reason: when, weighing both sides' interests, going on until the normal end cannot be expected. For a breach of duty, a deadline or warning comes first as a rule. Cancel within a reasonable time after learning the reason.",
    "applies_to": "All continuing contracts",
    "law": "Bürgerliches Gesetzbuch (BGB)",
    "article": "314(1)",
@@ -874,11 +1896,12 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bgb/__314.html",
    "quote": "aus wichtigem Grund ohne Einhaltung einer Kündigungsfrist kündigen.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Also read: § 314(2)-(3)."
   },
   {
    "topic": "cancellation",
-   "rule": "Federal Court of Justice: the online cancellation confirmation page may show nothing beyond the required details and button, not even an offer to pause instead.",
+   "rule": "Federal Court of Justice, in a case against a gym operator: the online cancellation confirmation page may show nothing beyond the required details and button, not even an offer to pause for free instead.",
    "applies_to": "Online subscriptions",
    "law": "BGH I ZR 200/25, 16 July 2026",
    "article": "§ 312k(2) BGB",
@@ -890,7 +1913,7 @@
   },
   {
    "topic": "cancellation",
-   "rule": "Federal Court of Justice: a smartphone app that exchanges contract data online counts as a website, so the cancellation button duty applies in apps too.",
+   "rule": "Federal Court of Justice: a smartphone app that exchanges contract data online counts as a website, so the cancel-button duty applies in apps too. It covers only contracts where the consumer must pay money: a free sign-up or paying with personal data is not enough.",
    "applies_to": "Apps selling subscriptions",
    "law": "BGH I ZR 243/25, 21 October 2026",
    "article": "§ 312k BGB",
@@ -898,7 +1921,86 @@
    "source": "court",
    "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2025/I_ZR_243-25.pdf?__blob=publicationFile",
    "quote": "eine Webseite im Sinne von § 312k Abs. 1 Satz 1, Abs. 2 Satz 1 BGB dar.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "The duty in principle arises once a continuing contract has been concluded. The consumer body lost the case."
+  },
+  {
+   "topic": "cancellation",
+   "rule": "Federal Court of Justice: the cancel button is needed also when the consumer pays once for a continuing contract that ends by itself, for example a prepaid yearly plan. The consumer may still need to end it early for a serious reason.",
+   "applies_to": "Prepaid and fixed-term plans sold online",
+   "law": "BGH I ZR 161/24, 22 May 2025",
+   "article": "§ 312k(1)-(2) BGB",
+   "status": "in force",
+   "source": "court",
+   "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2024/I_ZR_161-24.pdf?__blob=publicationFile",
+   "quote": "für die vertraglichen Leistungen des Unter- nehmers ein einmaliges Entgelt zu entrichten hat und der Vertrag nach der vereinbar- ten Laufzeit automatisch endet.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "cancellation",
+   "rule": "After an online cancellation, confirm at once in text form the content, date and time received, and the end date. The consumer must be able to save the declaration with date and time. If no date is given, the contract ends at the earliest possible moment.",
+   "applies_to": "Online subscriptions",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "312k(3)-(5)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__312k.html",
+   "quote": "sofort auf elektronischem Wege in Textform zu bestätigen",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "cancellation",
+   "rule": "Making it hard to cancel or switch, with burdensome or disproportionate obstacles, counts towards an aggressive and so unfair practice.",
+   "applies_to": "Traders contracting with consumers",
+   "law": "Gesetz gegen den unlauteren Wettbewerb (UWG)",
+   "article": "4a(2) no 4",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/uwg_2004/__4a.html",
+   "quote": "belastende oder unverhältnismäßige Hindernisse nichtvertraglicher Art … wozu auch das Recht gehört, den Vertrag zu kündigen",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "cancellation",
+   "rule": "After such a contract ends, give the consumer on request the content they created or uploaded, free, within a reasonable time and in a common machine-readable format. Content other than personal data may no longer be used, with a few exceptions.",
+   "applies_to": "Apps and digital services",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "327p(2)-(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__327p.html",
+   "quote": "unentgeltlich, ohne Behinderung durch den Unternehmer, innerhalb einer angemessenen Frist und in einem gängigen und maschinenlesbaren Format bereitgestellt werden",
+   "read": "2026-12-29",
+   "note": "Exceptions: content useful only inside the service, only about its use, merged with other data, or made jointly with others who still use it. Also after withdrawal (§ 357(8))."
+  },
+  {
+   "topic": "cancellation",
+   "rule": "Withdrawing consent or using data-protection rights does not end the contract. The trader may end a continuous digital contract for that reason only if going on would be unreasonable, and may never claim compensation for it.",
+   "applies_to": "Free apps paid with data",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "327q",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__327q.html",
+   "quote": "Die Ausübung von datenschutzrechtlichen Betroffenenrechten und die Abgabe datenschutzrechtlicher Erklärungen des Verbrauchers nach Vertragsschluss lassen die Wirksamkeit des Vertrags unberührt.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "cancellation",
+   "rule": "Participants in a distance course can cancel without reasons: first at the end of the first half-year with six weeks' notice, then at any time with three months' notice. They pay only for what was delivered.",
+   "applies_to": "Online course providers",
+   "law": "Fernunterrichtsschutzgesetz (FernUSG)",
+   "article": "5(1), (3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/fernusg/__5.html",
+   "quote": "erstmals zum Ablauf des ersten Halbjahres nach Vertragsschluss mit einer Frist von sechs Wochen, nach Ablauf des ersten Halbjahres jederzeit mit einer Frist von drei Monaten kündigen",
+   "read": "2026-12-29",
+   "note": "Text form is enough (§ 5(2))."
   },
   {
    "topic": "price-change",
@@ -915,7 +2017,7 @@
   },
   {
    "topic": "price-change",
-   "rule": "A trader may change a continuously supplied digital product beyond what conformity needs only with a contract clause, a valid reason, no extra cost and clear information.",
+   "rule": "A trader may change a continuously supplied digital product beyond what conformity needs only if the contract allows it for a valid reason, it costs nothing extra and the consumer is clearly told. If access or use gets worse, tell the consumer in good time beforehand on a durable medium.",
    "applies_to": "Digital services and content",
    "law": "Bürgerliches Gesetzbuch (BGB)",
    "article": "327r(1)",
@@ -923,11 +2025,12 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bgb/__327r.html",
    "quote": "der Vertrag diese Möglichkeit vorsieht und einen triftigen Grund dafür enthält",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Advance notice: § 327r(2)."
   },
   {
    "topic": "price-change",
-   "rule": "If such a change more than trivially impairs access or use, the consumer may terminate free of charge within 30 days.",
+   "rule": "If such a change makes access or use worse in more than a trivial way, the consumer may end the contract free of charge within 30 days of the notice, or of the change if later. Not if the unchanged product stays available at no extra cost.",
    "applies_to": "Digital services and content",
    "law": "Bürgerliches Gesetzbuch (BGB)",
    "article": "327r(3)",
@@ -935,11 +2038,51 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bgb/__327r.html",
    "quote": "so kann der Verbraucher den Vertrag innerhalb von 30 Tagen unentgeltlich beenden.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Exception in § 327r(4)."
+  },
+  {
+   "topic": "price-change",
+   "rule": "Federal Court of Justice: a clause raising a subscription fee is invalid if customers cannot tell whether they may refuse and keep the old price, or only cancel. Say clearly which rights the customer has when the price goes up.",
+   "applies_to": "Subscriptions and memberships",
+   "law": "BGH III ZR 205/25, 1 October 2026",
+   "article": "§ 307(1) BGB",
+   "status": "in force",
+   "source": "court",
+   "url": "https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026184.html",
+   "quote": "die von einem Anbieter eines Abonnements über verschiedene Dienstleistungen in seinen Allgemeinen Geschäftsbedingungen verwendeten Bestimmungen zur Erhöhung der \"Mitgliedsgebühr\" wegen Verstoßes gegen das Transparenzgebot unwirksam sind",
+   "read": "2026-12-29",
+   "note": "Read in the court's press release. The terms gave 30 days' notice by email, silence as consent and a free way out; they failed because they could be read in two ways. The court did not say that every silence clause is void: for that see § 308 no 5."
+  },
+  {
+   "topic": "price-change",
+   "rule": "A clause treating silence as consent is valid towards consumers only if they get a reasonable time to object and are told specifically, at the start of that time, what silence will mean. It must also pass the general fairness test of section 307.",
+   "applies_to": "Subscriptions and memberships",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "308 no 5",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__308.html",
+   "quote": "der Verwender sich verpflichtet, den Vertragspartner bei Beginn der Frist auf die vorgesehene Bedeutung seines Verhaltens besonders hinzuweisen",
+   "read": "2026-12-29",
+   "note": "For price rises ask for an active yes where possible; see BGH III ZR 205/25."
+  },
+  {
+   "topic": "price-change",
+   "rule": "A clause letting the trader change the promised service is valid towards consumers only if the change is reasonable for them, taking the trader's interests into account, for example when moving courses or closing rooms.",
+   "applies_to": "Gyms, courses, subscriptions",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "308 no 4",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__308.html",
+   "quote": "wenn nicht die Vereinbarung der Änderung oder Abweichung unter Berücksichtigung der Interessen des Verwenders für den anderen Vertragsteil zumutbar ist",
+   "read": "2026-12-29",
+   "note": "The example is ours. For digital products § 327r is stricter."
   },
   {
    "topic": "price-reduction",
-   "rule": "A price reduction announcement must state the lowest total price applied to consumers in the 30 days before the reduction.",
+   "rule": "Announcing a price reduction for goods requires the lowest total price applied to consumers in the 30 days before. For step-by-step increasing discounts, the lowest price before the first step may be used. Not for individual discounts or for goods marked down because they are about to expire.",
    "applies_to": "Sellers of goods",
    "law": "Preisangabenverordnung (PAngV)",
    "article": "11(1)",
@@ -947,7 +2090,21 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/pangv_2022/__11.html",
    "quote": "den niedrigsten Gesamtpreis anzugeben, den er innerhalb der letzten 30 Tage vor der Anwendung der Preisermäßigung gegenüber Verbrauchern angewendet hat.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "The text speaks of goods («Ware»), not services such as memberships. Exceptions in § 11(2) and (4)."
+  },
+  {
+   "topic": "price-reduction",
+   "rule": "Federal Court of Justice: the lowest price of the last 30 days must be shown so that it is unmistakable, clearly visible and easy to read. A small footnote at the bottom of the page is not enough.",
+   "applies_to": "Sellers of goods advertising discounts",
+   "law": "BGH I ZR 183/24, 9 October 2025",
+   "article": "§ 11(1), § 1(3) PAngV",
+   "status": "in force",
+   "source": "court",
+   "url": "https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2025/2025184.html",
+   "quote": "die Werbung mit einer Preisermäßigung unzulässig ist, wenn der niedrigste Gesamtpreis der letzten 30 Tage vor der Preisermäßigung nicht in einer für den Verbraucher unmissverständlichen, klar erkennbaren und gut lesbaren Weise angegeben wird",
+   "read": "2026-12-29",
+   "note": "Read in the court's press release. In the case, the crossed-out price was higher than the real 30-day lowest price, which stood only in the footnote."
   },
   {
    "topic": "unfair-terms",
@@ -963,7 +2120,7 @@
   },
   {
    "topic": "unfair-terms",
-   "rule": "The strict clause blacklists of sections 308 and 309 do not apply to terms used towards businesses, though section 307 does.",
+   "rule": "Between businesses, sections 305(2)-(3), 309 and most of 308 do not apply, but section 307 does. Section 308 nos 1a and 1b still apply: payment periods above 30 days and acceptance checks above 15 days are normally unreasonable.",
    "applies_to": "Business-to-business terms",
    "law": "Bürgerliches Gesetzbuch (BGB)",
    "article": "310(1)",
@@ -975,7 +2132,7 @@
   },
   {
    "topic": "unfair-terms",
-   "rule": "A clause requiring a stricter form than text form (for example a signed letter) for consumer notices is invalid, so cancellation by email must be accepted.",
+   "rule": "A clause that asks consumers for a stricter form than text form (for example a signed letter), or for a special way of delivery, is invalid. So cancellation by email must be accepted.",
    "applies_to": "Consumer standard terms",
    "law": "Bürgerliches Gesetzbuch (BGB)",
    "article": "309 no 13",
@@ -983,11 +2140,129 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bgb/__309.html",
    "quote": "strengere Form als die Textform",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Does not concern notices ending an employment contract: those need paper (§ 623)."
+  },
+  {
+   "topic": "unfair-terms",
+   "rule": "A clause fixing a flat amount of damages is invalid if it exceeds the usual loss or does not expressly let the consumer prove that there was no loss or a much lower one.",
+   "applies_to": "Late fees, no-show fees",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "309 no 5",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__309.html",
+   "quote": "dem anderen Vertragsteil nicht ausdrücklich der Nachweis gestattet wird, ein Schaden oder eine Wertminderung sei überhaupt nicht entstanden",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "unfair-terms",
+   "rule": "Standard terms may not make a consumer pay a penalty for not taking up the service, for late payment or for leaving the contract.",
+   "applies_to": "Gyms, courses, bookings",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "309 no 6",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__309.html",
+   "quote": "für den Fall, dass der andere Vertragsteil sich vom Vertrag löst, Zahlung einer Vertragsstrafe versprochen wird",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "unfair-terms",
+   "rule": "Standard terms may not exclude or limit liability for injury to life, body or health caused by at least negligence, nor for other damage caused by gross negligence or intent.",
+   "applies_to": "Gyms, sport and event providers",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "309 no 7",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__309.html",
+   "quote": "ein Ausschluss oder eine Begrenzung der Haftung für Schäden aus der Verletzung des Lebens, des Körpers oder der Gesundheit",
+   "read": "2026-12-29",
+   "note": "So a waiver «train at your own risk» does not free the operator from its own negligence; that example is ours."
+  },
+  {
+   "topic": "unfair-terms",
+   "rule": "A clause letting another company take over the contract is invalid towards consumers unless that company is named or the consumer may then leave the contract.",
+   "applies_to": "Businesses selling or merging customer contracts",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "309 no 10",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__309.html",
+   "quote": "der Dritte namentlich bezeichnet oder b) dem anderen Vertragsteil das Recht eingeräumt, sich vom Vertrag zu lösen",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "unfair-terms",
+   "rule": "Terms may not make the consumer confirm facts, such as «I have read and understood» or «I am in good health». Allowed only: a receipt signed separately by hand or with a separate qualified electronic signature. A tick or an OTP does not meet this.",
+   "applies_to": "Sign-up forms and declarations",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "309 no 12(b)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__309.html",
+   "quote": "Buchstabe b gilt nicht für Empfangsbekenntnisse, die gesondert unterschrieben oder mit einer gesonderten qualifizierten elektronischen Signatur versehen sind",
+   "read": "2026-12-29",
+   "note": "The ban covers clauses that shift the burden of proof to the consumer's disadvantage. The examples, and the sentence on tick and OTP, are our conclusions. Asking a health question whose answer is free is different."
+  },
+  {
+   "topic": "unfair-terms",
+   "rule": "Terms may not force the consumer to try out-of-court settlement before going to court.",
+   "applies_to": "Terms and contracts with consumers",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "309 no 14",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__309.html",
+   "quote": "nachdem er eine gütliche Einigung in einem Verfahren zur außergerichtlichen Streitbeilegung versucht hat",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "unfair-terms",
+   "rule": "Clauses so unusual that the customer need not expect them, also because of where they are hidden, do not become part of the contract. Doubts about the meaning go against whoever wrote the terms.",
+   "applies_to": "All users of standard terms",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "305c",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__305c.html",
+   "quote": "so ungewöhnlich sind, dass der Vertragspartner des Verwenders mit ihnen nicht zu rechnen braucht, werden nicht Vertragsbestandteil",
+   "read": "2026-12-29",
+   "note": "Also between businesses: § 310(1) does not exclude it."
+  },
+  {
+   "topic": "unfair-terms",
+   "rule": "What was agreed individually with a customer, for example a promise by staff, prevails over the standard terms.",
+   "applies_to": "All users of standard terms",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "305b",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__305b.html",
+   "quote": "Individuelle Vertragsabreden haben Vorrang vor Allgemeinen Geschäftsbedingungen.",
+   "read": "2026-12-29",
+   "note": "The example is ours."
+  },
+  {
+   "topic": "unfair-terms",
+   "rule": "In consumer contracts the unfair-terms rules apply also to terms written for a single use, if the consumer could not influence them; all terms count as set by the trader unless the consumer brought them in.",
+   "applies_to": "Traders contracting with consumers",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "310(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__310.html",
+   "quote": "auch dann Anwendung, wenn diese nur zur einmaligen Verwendung bestimmt sind",
+   "read": "2026-12-29",
+   "note": ""
   },
   {
    "topic": "guarantee",
-   "rule": "Claims for defects in ordinary movable goods are time-barred after two years.",
+   "rule": "Claims for defects in ordinary movable goods are time-barred two years after delivery. If the seller deliberately hid the defect, the longer ordinary period applies.",
    "applies_to": "Sellers of goods",
    "law": "Bürgerliches Gesetzbuch (BGB)",
    "article": "438(1) no 3",
@@ -995,11 +2270,12 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bgb/__438.html",
    "quote": "und dessen Mangelhaftigkeit verursacht hat, und 3. im Übrigen in zwei Jahren.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Start in § 438(2), hidden defects in § 438(3)."
   },
   {
    "topic": "guarantee",
-   "rule": "In consumer sales, a defect showing within one year of delivery is presumed to have existed then.",
+   "rule": "In consumer sales, a defect that shows within one year of delivery is presumed to have existed at delivery, unless that does not fit the goods or the defect. For goods with continuously supplied digital elements the presumption covers the whole supply period, at least two years.",
    "applies_to": "Sellers of goods to consumers",
    "law": "Bürgerliches Gesetzbuch (BGB)",
    "article": "477(1)",
@@ -1007,7 +2283,8 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bgb/__477.html",
    "quote": "innerhalb eines Jahres seit Gefahrübergang",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Living animals: six months. Digital elements: § 477(2)."
   },
   {
    "topic": "guarantee",
@@ -1023,7 +2300,7 @@
   },
   {
    "topic": "guarantee",
-   "rule": "Where a consumer sale defect is repaired, the limitation period is extended once by twelve months.",
+   "rule": "For consumer sales since 31 July 2026, repairing a defect extends the limitation period once by twelve months. Before repairing or replacing, the seller must tell the consumer about the choice between the two and about this extension.",
    "applies_to": "Sellers of goods to consumers",
    "law": "Bürgerliches Gesetzbuch (BGB)",
    "article": "475e(5)",
@@ -1031,11 +2308,12 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bgb/__475e.html",
    "quote": "verlängert sich die ursprüngliche Verjährungsfrist von Ansprüchen wegen eines Mangels einmalig um zwölf Monate.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Duty to inform: § 475(4). Start date: EGBGB art. 229 § 72."
   },
   {
    "topic": "guarantee",
-   "rule": "Claims for defects in digital products are time-barred after two years.",
+   "rule": "Claims for defects in digital products are time-barred two years after supply. For continuous supply, not before twelve months after the supply period ends. If a defect shows within the period, not before four months after it first showed.",
    "applies_to": "Digital content and services",
    "law": "Bürgerliches Gesetzbuch (BGB)",
    "article": "327j(1)",
@@ -1043,11 +2321,12 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bgb/__327j.html",
    "quote": "Ansprüche verjähren in zwei Jahren. Die Verjährung beginnt mit der Bereitstellung.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Also read: § 327j(2)-(4)."
   },
   {
    "topic": "guarantee",
-   "rule": "For digital products, a defect showing within one year of supply is presumed to have existed then; for continuous supply the presumption covers the whole period.",
+   "rule": "For digital products, a defect that shows within one year of supply is presumed to have existed then; for continuous supply the presumption covers the whole period. Not if the consumer's own system was incompatible, or if the consumer refused the help needed to check it, after being told of these consequences.",
    "applies_to": "Digital content and services",
    "law": "Bürgerliches Gesetzbuch (BGB)",
    "article": "327k",
@@ -1055,7 +2334,125 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bgb/__327k.html",
    "quote": "innerhalb eines Jahres seit seiner Bereitstellung",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Exceptions in § 327k(3)-(4)."
+  },
+  {
+   "topic": "guarantee",
+   "rule": "Digital products must be kept up to date, security updates included, and the consumer told about updates: for the whole supply period, or for one-off supply as long as the consumer can expect.",
+   "applies_to": "Apps, digital content and services",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "327f(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__327f.html",
+   "quote": "Zu den erforderlichen Aktualisierungen gehören auch Sicherheitsaktualisierungen.",
+   "read": "2026-12-29",
+   "note": "Also where the consumer pays with personal data (§ 327(3)); with exceptions stated there."
+  },
+  {
+   "topic": "guarantee",
+   "rule": "A digital product may fall below what consumers normally expect only if they were told specifically about that feature before ordering and agreed expressly and separately. A line in the terms is not enough.",
+   "applies_to": "Apps, beta versions, digital services",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "327h",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__327h.html",
+   "quote": "diese Abweichung im Vertrag ausdrücklich und gesondert vereinbart wurde",
+   "read": "2026-12-29",
+   "note": "The sentence on the terms is our conclusion from «expressly and separately»."
+  },
+  {
+   "topic": "guarantee",
+   "rule": "If a digital product is not supplied at once after the consumer asks for it, the consumer may end the contract. No request is needed if the trader refuses or a fixed date was essential.",
+   "applies_to": "Digital content and services",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "327c(1), (3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__327c.html",
+   "quote": "auf Aufforderung des Verbrauchers nicht unverzüglich nach, so kann der Verbraucher den Vertrag beenden",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "guarantee",
+   "rule": "When a consumer ends a contract for a faulty digital product, payments must be refunded; for a continuous service, the price for the time in which it was faulty.",
+   "applies_to": "Digital content and services",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "327o(2)-(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__327o.html",
+   "quote": "jedoch nur für denjenigen Teil des Bereitstellungszeitraums, in dem das digitale Produkt mangelhaft war",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "guarantee",
+   "rule": "For defective goods the buyer chooses between repair and a new item, and the seller pays transport, labour and material. The seller may refuse the chosen way only if its cost is disproportionate.",
+   "applies_to": "Sellers of goods",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "439(1)-(2), (4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__439.html",
+   "quote": "Der Käufer kann als Nacherfüllung nach seiner Wahl die Beseitigung des Mangels oder die Lieferung einer mangelfreien Sache verlangen.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "guarantee",
+   "rule": "If no delivery date was agreed, goods must be handed over to the consumer without delay and within 30 days of the contract at the latest.",
+   "applies_to": "Sellers of goods to consumers",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "475(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__475.html",
+   "quote": "spätestens 30 Tage nach Vertragsschluss übergeben",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "guarantee",
+   "rule": "Sellers of smart goods must make sure that updates needed to keep them working and safe are provided, and that the consumer is told, for as long as the consumer can expect.",
+   "applies_to": "Sellers of goods with digital elements",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "475b(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__475b.html",
+   "quote": "Aktualisierungen bereitgestellt werden, die für den Erhalt der Vertragsmäßigkeit der Ware erforderlich sind",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "guarantee",
+   "rule": "A voluntary guarantee must be simple and clear, say that the statutory rights stay free of charge and unrestricted, name the guarantor, the product, duration, territory and how to claim, and be given on a durable medium by delivery.",
+   "applies_to": "Makers and sellers giving a guarantee",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "479(1)-(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__479.html",
+   "quote": "Eine Garantieerklärung (§ 443) muss einfach und verständlich abgefasst sein.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "guarantee",
+   "rule": "Makers of the product types listed in the EU repair directive (annex II) must repair them on the consumer's request, free or for a reasonable price, when the consumer has no claim against the seller. The duty lasts as long as EU rules require the product to be repairable. For goods bought since 31 July 2026.",
+   "applies_to": "Makers of listed household and electronic goods",
+   "law": "Bürgerliches Gesetzbuch (BGB)",
+   "article": "479a-479e",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgb/__479b.html",
+   "quote": "Der Hersteller einer Ware, die in den Anwendungsbereich des § 479a fällt, ist verpflichtet, die Ware auf Verlangen eines Verbrauchers zu reparieren.",
+   "read": "2026-12-29",
+   "note": "Scope in § 479a, start in EGBGB art. 229 § 72."
   },
   {
    "topic": "unfair-practices",
@@ -1083,7 +2480,7 @@
   },
   {
    "topic": "unfair-practices",
-   "rule": "Where consumers can search offers from several sellers, the main ranking parameters and their weight must be given.",
+   "rule": "Where consumers can search offers from several sellers, the main ranking parameters and their weight must be given, easy to reach from the results page. Not for general online search engines.",
    "applies_to": "Marketplaces and comparison services",
    "law": "Gesetz gegen den unlauteren Wettbewerb (UWG)",
    "article": "5b(2)",
@@ -1107,7 +2504,7 @@
   },
   {
    "topic": "unfair-practices",
-   "rule": "Consumers have their own damages claim against a business whose unfair practice led them to a decision they would not otherwise have made.",
+   "rule": "Consumers have their own damages claim against a business that, intentionally or negligently, used an unfair practice that led them to a decision they would not otherwise have made. Some practices are excluded, for example a mere breach of another law under section 3a.",
    "applies_to": "Traders contracting with consumers",
    "law": "Gesetz gegen den unlauteren Wettbewerb (UWG)",
    "article": "9(2)",
@@ -1118,8 +2515,190 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "unfair-practices",
+   "rule": "Federal Court of Justice: not telling users in plain words, at the start of use, which data are collected, why, on what legal basis and who receives them is also an unfair practice. Consumer associations can sue over it without a complaint from any user.",
+   "applies_to": "Apps, platforms and sites collecting personal data",
+   "law": "BGH I ZR 186/17, 27 March 2025",
+   "article": "GDPR arts. 12-13; § 5a(1) UWG",
+   "status": "in force",
+   "source": "court",
+   "url": "https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2025/2025059.html",
+   "quote": "ein Verstoß des Betreibers eines sozialen Netzwerks gegen die datenschutzrechtliche Verpflichtung, die Nutzer dieses Netzwerks über Umfang und Zweck der Erhebung und Verwendung ihrer personenbezogenen Daten zu unterrichten, wettbewerbsrechtliche Unterlassungsansprüche begründet",
+   "read": "2026-12-29",
+   "note": "Read in the court's press release. The case was about a button starting third-party games that received the users' data."
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Advertising must be recognisable as such. Posts praising someone else's product count as advertising if there is payment or another benefit; a benefit is presumed unless the author shows there was none.",
+   "applies_to": "Influencers, coaches, apps with sponsored content",
+   "law": "Gesetz gegen den unlauteren Wettbewerb (UWG)",
+   "article": "5a(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/uwg_2004/__5a.html",
+   "quote": "wer den kommerziellen Zweck einer geschäftlichen Handlung nicht kenntlich macht",
+   "read": "2026-12-29",
+   "note": "Not needed where the commercial purpose is plain from the circumstances."
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Advertising a price cut is presumed misleading if the old price was asked only for an unreasonably short time; in a dispute the advertiser must prove how long. This covers services and memberships too.",
+   "applies_to": "All traders, also gyms and studios",
+   "law": "Gesetz gegen den unlauteren Wettbewerb (UWG)",
+   "article": "5(5)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/uwg_2004/__5.html",
+   "quote": "mit der Herabsetzung eines Preises zu werben, sofern der Preis nur für eine unangemessen kurze Zeit gefordert worden ist",
+   "read": "2026-12-29",
+   "note": "The text is not limited to goods, unlike PAngV § 11."
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Promises about future environmental performance, such as «climate neutral by 2030», are misleading without clear, public and verifiable commitments in a detailed, realistic plan that an independent expert checks regularly.",
+   "applies_to": "All traders using green claims",
+   "law": "Gesetz gegen den unlauteren Wettbewerb (UWG)",
+   "article": "5(3) no 4",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/uwg_2004/__5.html",
+   "quote": "ohne klare, objektive, öffentlich einsehbare und überprüfbare Verpflichtungen",
+   "read": "2026-12-29",
+   "note": "In force since 27 September 2026. The example is ours."
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Always unfair: a sustainability label that rests neither on a certification scheme nor on a public authority.",
+   "applies_to": "All traders using green labels",
+   "law": "Gesetz gegen den unlauteren Wettbewerb (UWG)",
+   "article": "Annex no 2a",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html",
+   "quote": "das Anbringen eines Nachhaltigkeitssiegels, das weder auf einem Zertifizierungssystem beruht noch von staatlichen Stellen festgesetzt wurde",
+   "read": "2026-12-29",
+   "note": "In force since 27 September 2026."
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Always unfair: a general environmental claim, such as «eco-friendly», without proof of recognised excellent environmental performance behind it.",
+   "applies_to": "All traders using green claims",
+   "law": "Gesetz gegen den unlauteren Wettbewerb (UWG)",
+   "article": "Annex no 4a",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html",
+   "quote": "wenn der Unternehmer keine ihr zugrunde liegende anerkannte hervorragende Umweltleistung nachweisen kann",
+   "read": "2026-12-29",
+   "note": "In force since 27 September 2026. The example is ours."
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Always unfair: claiming that a product has a neutral, reduced or positive climate effect because emissions are compensated elsewhere.",
+   "applies_to": "All traders using green claims",
+   "law": "Gesetz gegen den unlauteren Wettbewerb (UWG)",
+   "article": "Annex no 4c",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html",
+   "quote": "das Treffen einer Aussage, die sich auf die Kompensation von Treibhausgasemissionen gründet",
+   "read": "2026-12-29",
+   "note": "In force since 27 September 2026."
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Always unfair: false countdowns. Saying untruthfully that an offer is available only for a very short time, to push the consumer to decide at once.",
+   "applies_to": "All traders, also apps and gyms",
+   "law": "Gesetz gegen den unlauteren Wettbewerb (UWG)",
+   "article": "Annex no 7",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html",
+   "quote": "nur für einen sehr begrenzten Zeitraum verfügbar, um den Verbraucher zu einer sofortigen geschäftlichen Entscheidung zu veranlassen",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Always unfair: search results shown without clearly marking paid advertising, or payments made to rank higher.",
+   "applies_to": "Marketplaces, directories, booking platforms",
+   "law": "Gesetz gegen den unlauteren Wettbewerb (UWG)",
+   "article": "Annex no 11a",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html",
+   "quote": "ohne dass etwaige bezahlte Werbung oder spezielle Zahlungen … eindeutig offengelegt werden",
+   "read": "2026-12-29",
+   "note": "No 11 bans in the same way paid editorial content that is not recognisable as advertising."
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Always unfair: claiming untruthfully that a product or service can cure illnesses, dysfunctions or malformations.",
+   "applies_to": "Health, fitness and wellness providers",
+   "law": "Gesetz gegen den unlauteren Wettbewerb (UWG)",
+   "article": "Annex no 17",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html",
+   "quote": "eine Ware oder Dienstleistung könne Krankheiten, Funktionsstörungen oder Missbildungen heilen",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Always unfair: calling something free («gratis», «kostenfrei») when the consumer still has to pay, except unavoidable costs of answering the offer or collecting or receiving it.",
+   "applies_to": "Free trials and free offers",
+   "law": "Gesetz gegen den unlauteren Wettbewerb (UWG)",
+   "article": "Annex no 20",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html",
+   "quote": "wenn für die Ware oder Dienstleistung gleichwohl Kosten zu tragen sind",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Always unfair: saying that reviews come from real customers without reasonable steps to check it.",
+   "applies_to": "Sites and apps showing reviews",
+   "law": "Gesetz gegen den unlauteren Wettbewerb (UWG)",
+   "article": "Annex no 23b",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html",
+   "quote": "ohne dass angemessene und verhältnismäßige Maßnahmen zur Überprüfung ergriffen wurden",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Always unfair for goods, smart goods included: hiding that a software update will make the product or digital service work worse, or presenting an update as necessary when it only improves features.",
+   "applies_to": "Makers and sellers of devices and connected products",
+   "law": "Gesetz gegen den unlauteren Wettbewerb (UWG)",
+   "article": "Annex no 23d",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html",
+   "quote": "dass sich eine Softwareaktualisierung negativ auf das Funktionieren von Waren mit digitalen Elementen oder auf die Nutzung digitaler Inhalte oder digitaler Dienstleistungen auswirken wird",
+   "read": "2026-12-29",
+   "note": "In force since 27 September 2026."
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Advertising consumer credit, paid deferral included, needs a clear and striking warning: «Achtung! Kreditaufnahme kostet Geld» or equal words. It may not suggest that credit improves someone's finances.",
+   "applies_to": "Shops advertising credit or instalments",
+   "law": "Gesetz gegen den unlauteren Wettbewerb (UWG)",
+   "article": "Annex no 23e",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html",
+   "quote": "„Achtung! Kreditaufnahme kostet Geld“ oder eine gleichwertige Formulierung",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
    "topic": "complaints",
-   "rule": "Website and standard terms must say whether the trader is willing or obliged to take part in consumer arbitration, and name the body if so.",
+   "rule": "A trader with a website or standard terms must say there, easily findable, whether it is willing or obliged to take part in consumer arbitration, and name the body if so. Traders with 10 or fewer employees are exempt from the notice about willingness.",
    "applies_to": "Traders contracting with consumers",
    "law": "Verbraucherstreitbeilegungsgesetz (VSBG)",
    "article": "36(1)",
@@ -1127,11 +2706,12 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/vsbg/__36.html",
    "quote": "inwieweit er bereit ist oder verpflichtet ist, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Exemption: § 36(3)."
   },
   {
    "topic": "complaints",
-   "rule": "Traders with 10 or fewer employees on 31 December of the previous year are exempt from the general website notice.",
+   "rule": "Traders with 10 or fewer employees on 31 December of the previous year need not say whether they are willing to take part in arbitration. If they are bound to take part, they must still name the body.",
    "applies_to": "Small businesses",
    "law": "Verbraucherstreitbeilegungsgesetz (VSBG)",
    "article": "36(3)",
@@ -1166,8 +2746,21 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "language",
+   "rule": "No general duty to use German. But if a business negotiated in a language that is not an official language of its own country, it must give customer service in that language too, unless it told the consumer otherwise before the contract.",
+   "applies_to": "Traders selling in several languages",
+   "law": "Gesetz gegen den unlauteren Wettbewerb (UWG)",
+   "article": "Annex no 8",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html",
+   "quote": "Kundendienstleistungen in einer anderen Sprache als derjenigen, in der die Verhandlungen vor dem Abschluss des Geschäfts geführt worden sind",
+   "read": "2026-12-29",
+   "note": "That there is no general duty rests on the texts listed under «none found»."
+  },
+  {
    "topic": "imprint",
-   "rule": "Commercial digital services need an imprint that is easily recognisable, directly reachable and always available: name, address, legal form, representative, email, register and VAT numbers.",
+   "rule": "Commercial digital services need an imprint, easy to recognise, directly reachable and always available: name, address, legal form and representative, email and fast contact, supervisory authority if a licence is needed, register number, regulated-profession details, VAT or business number, any winding-up.",
    "applies_to": "Commercial websites and apps",
    "law": "Digitale-Dienste-Gesetz (DDG)",
    "article": "5(1)",
@@ -1175,7 +2768,8 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/ddg/__5.html",
    "quote": "Diensteanbieter haben für geschäftsmäßige, in der Regel gegen Entgelt angebotene digitale Dienste folgende Informationen, die leicht erkennbar und unmittelbar erreichbar sein müssen, ständig verfügbar zu halten:",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "For providers established in another EU country see the entry on § 3 (country of origin)."
   },
   {
    "topic": "imprint",
@@ -1190,8 +2784,21 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "imprint",
+   "rule": "Country of origin: a provider established in another EU country may offer its digital service in Germany under its home country's imprint rules; section 5 is for providers established in Germany, who follow German law also when they serve other EU countries.",
+   "applies_to": "Websites and apps from other EU countries",
+   "law": "Digitale-Dienste-Gesetz (DDG)",
+   "article": "3(1)-(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/ddg/__3.html",
+   "quote": "Der freie Verkehr von digitalen Diensten, die … in Deutschland von Diensteanbietern, die in einem anderen Mitgliedstaat niedergelassen sind, geschäftsmäßig angeboten oder verbreitet werden, wird vorbehaltlich der Absätze 5 bis 7 nicht eingeschränkt.",
+   "read": "2026-12-29",
+   "note": "Outside this principle, so German law can still apply: consumer contracts (§ 3(3) no 2: cancel button, withdrawal), data protection (no 4), unsolicited email advertising (§ 3(4) no 3), gambling, copyright. Authorities can make exceptions under § 3(5)-(7)."
+  },
+  {
    "topic": "accessibility",
-   "rule": "The Accessibility Strengthening Act covers, among others, e-commerce services provided to consumers after 28 June 2025.",
+   "rule": "The accessibility act covers, among others, e-commerce services for consumers after 28 June 2025: services on websites and in apps, provided electronically at a consumer's individual request, with a view to a consumer contract. So shops, sign-up and booking pages are in.",
    "applies_to": "Online shops and booking sites",
    "law": "Barrierefreiheitsstärkungsgesetz (BFSG)",
    "article": "1(3)",
@@ -1199,11 +2806,12 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bfsg/__1.html",
    "quote": "nach dem 28. Juni 2025 … Dienstleistungen im elektronischen Geschäftsverkehr.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Definition: § 2 no 26. Outside, among others: old recordings, archives and third-party content not under the provider's control (§ 1(4))."
   },
   {
    "topic": "accessibility",
-   "rule": "Micro-enterprises providing services are exempt from the accessibility duty.",
+   "rule": "Micro-enterprises are exempt for services, not for products: fewer than 10 people and at most 2 million euro yearly turnover or balance sheet total.",
    "applies_to": "Micro-enterprises",
    "law": "Barrierefreiheitsstärkungsgesetz (BFSG)",
    "article": "3(3)",
@@ -1211,11 +2819,12 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bfsg/__3.html",
    "quote": "gilt nicht für Kleinstunternehmen, die Dienstleistungen anbieten oder erbringen.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Definition: § 2 no 17."
   },
   {
    "topic": "accessibility",
-   "rule": "Breaches can be fined up to 100,000 euros in the serious cases listed, otherwise up to 10,000 euros.",
+   "rule": "Offering or providing a covered service that does not meet the accessibility requirements can be fined up to 100,000 euro; other breaches, such as missing information to authorities, up to 10,000 euro.",
    "applies_to": "Covered economic operators",
    "law": "Barrierefreiheitsstärkungsgesetz (BFSG)",
    "article": "37(2)",
@@ -1223,7 +2832,86 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bfsg/__37.html",
    "quote": "mit einer Geldbuße bis zu hunderttausend Euro und in den übrigen Fällen mit einer Geldbuße bis zu zehntausend Euro",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "List of breaches: § 37(1)."
+  },
+  {
+   "topic": "accessibility",
+   "rule": "A covered service may be offered only if it meets the accessibility requirements and the provider has published, in accessible form, how it meets them. If it does not meet them, fix it and inform the authority at once.",
+   "applies_to": "Online shops, booking and sign-up services",
+   "law": "Barrierefreiheitsstärkungsgesetz (BFSG)",
+   "article": "14(1), (4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bfsg/__14.html",
+   "quote": "diese Informationen für die Allgemeinheit in barrierefreier Form zugänglich gemacht hat",
+   "read": "2026-12-29",
+   "note": "Content of the information: annex 3 no 1."
+  },
+  {
+   "topic": "accessibility",
+   "rule": "Websites, online applications and mobile apps of a covered service must be perceivable, operable, understandable and robust.",
+   "applies_to": "Online shops, booking and sign-up services",
+   "law": "Verordnung zum Barrierefreiheitsstärkungsgesetz (BFSGV)",
+   "article": "12 no 3",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bfsgv/__12.html",
+   "quote": "auf Mobilgeräten angebotenen Dienstleistungen, einschließlich mobiler Apps, auf konsistente und angemessene Weise wahrnehmbar, bedienbar, verständlich und robust gestaltet werden",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "accessibility",
+   "rule": "In e-commerce, login, security, electronic signature and payment steps must be accessible too, and accessibility information the maker supplies about products must be passed on.",
+   "applies_to": "Online shops, booking and sign-up services",
+   "law": "Verordnung zum Barrierefreiheitsstärkungsgesetz (BFSGV)",
+   "article": "19",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bfsgv/__19.html",
+   "quote": "Identifizierungsmethoden, Authentifizierungsmethoden, elektronische Signaturen und Zahlungsdienste, wenn diese bereitgestellt werden, wahrnehmbar, bedienbar, verständlich und robust gestaltet werden",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "accessibility",
+   "rule": "A business may skip a requirement that would be a disproportionate burden, but must assess this in writing, keep it five years, repeat it at least every five years for services, and tell the authority at once.",
+   "applies_to": "Covered service providers",
+   "law": "Barrierefreiheitsstärkungsgesetz (BFSG)",
+   "article": "17(1)-(3), (5)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bfsg/__17.html",
+   "quote": "nimmt seine Beurteilung nach Absatz 1 Satz 2 für jede Dienstleistungskategorie oder -art mindestens alle fünf Jahre vor",
+   "read": "2026-12-29",
+   "note": "Not available to a business that received outside money to improve accessibility (§ 17(4)). Micro-enterprises need not tell the authority (§ 17(5)); for services they are exempt altogether (§ 3(3))."
+  },
+  {
+   "topic": "accessibility",
+   "rule": "Service contracts made before 28 June 2025 may run unchanged until their term ends, at the latest until 27 June 2030.",
+   "applies_to": "Covered service providers with old contracts",
+   "law": "Barrierefreiheitsstärkungsgesetz (BFSG)",
+   "article": "38(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bfsg/__38.html",
+   "quote": "allerdings nicht länger als bis zum 27. Juni 2030 unverändert fortbestehen",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "accessibility",
+   "rule": "A consumer who cannot properly use a product or service because it breaks the accessibility rules can make the authority open a procedure; recognised associations can too.",
+   "applies_to": "Covered businesses",
+   "law": "Barrierefreiheitsstärkungsgesetz (BFSG)",
+   "article": "32(1)-(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bfsg/__32.html",
+   "quote": "Auf Antrag eines Verbrauchers hat die Marktüberwachungsbehörde ein Verfahren zur Durchführung von Maßnahmen",
+   "read": "2026-12-29",
+   "note": ""
   },
   {
    "topic": "memberships",
@@ -1251,15 +2939,55 @@
   },
   {
    "topic": "memberships",
-   "rule": "In a case against a gym operator the Federal Court held that offering a free pause on the cancellation confirmation page is unlawful.",
-   "applies_to": "Gyms selling online",
-   "law": "BGH I ZR 200/25, 16 July 2026",
-   "article": "§ 312k(2) BGB",
+   "rule": "The German authorities say cameras in changing rooms, showers, saunas and similar areas are never allowed, not even against theft. Use lockers, valuables lockers outside the changing area and staff rounds.",
+   "applies_to": "Gyms, studios, pools",
+   "law": "DSK guidance on cameras in fitness studios, 1 September 2026",
+   "article": "changing areas",
    "status": "in force",
-   "source": "court",
-   "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2025/I_ZR_200-25.pdf?__blob=publicationFile",
-   "quote": "die Möglichkeit, statt den Ver- trag zu kündigen, ihn kostenlos pausieren zu lassen",
-   "read": "2026-12-29"
+   "source": "regulator",
+   "url": "https://www.datenschutzkonferenz-online.de/media/oh/OH_Orientierungshilfe_zur_Videoueberwachung_in_Fitnessstudios.pdf",
+   "quote": "Die Videoüberwachung ist in diesen Bereichen daher stets unzulässig.",
+   "read": "2026-12-29",
+   "note": "Position of the authorities, not a law. The pages of the published file still carry the word «ENTWURF» (draft)."
+  },
+  {
+   "topic": "memberships",
+   "rule": "The German authorities say filming training areas to investigate crimes is as a rule not allowed. Only special cases, such as documented repeated serious crimes, may justify it, strictly limited.",
+   "applies_to": "Gyms and studios",
+   "law": "DSK guidance on cameras in fitness studios, 1 September 2026",
+   "article": "training areas",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.datenschutzkonferenz-online.de/media/oh/OH_Orientierungshilfe_zur_Videoueberwachung_in_Fitnessstudios.pdf",
+   "quote": "eine Videoüberwachung der Trainingsbereiche zu diesem Zweck unzulässig ist",
+   "read": "2026-12-29",
+   "note": "Position of the authorities, not a law. The pages of the published file still carry the word «ENTWURF» (draft)."
+  },
+  {
+   "topic": "memberships",
+   "rule": "The German authorities say unstaffed gyms must use milder means first for members' safety: emergency buttons, fall wristbands, panic buttons or emergency phones. Entering a marked area or signing the membership contract is not consent to be filmed.",
+   "applies_to": "Gyms open without staff",
+   "law": "DSK guidance on cameras in fitness studios, 1 September 2026",
+   "article": "unstaffed hours and consent",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.datenschutzkonferenz-online.de/media/oh/OH_Orientierungshilfe_zur_Videoueberwachung_in_Fitnessstudios.pdf",
+   "quote": "Dazu zählen insbesondere Notrufknöpfe, Sturzarmbänder, Panikknöpfe oder Notfalltelefone.",
+   "read": "2026-12-29",
+   "note": "Position of the authorities, not a law. The pages of the published file still carry the word «ENTWURF» (draft)."
+  },
+  {
+   "topic": "memberships",
+   "rule": "The German authorities say that when the gym is closed and nobody may be inside, cameras may as a rule cover the whole interior.",
+   "applies_to": "Gyms and studios",
+   "law": "DSK guidance on cameras in fitness studios, 1 September 2026",
+   "article": "outside opening hours",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.datenschutzkonferenz-online.de/media/oh/OH_Orientierungshilfe_zur_Videoueberwachung_in_Fitnessstudios.pdf",
+   "quote": "außerhalb der allgemeinen Arbeits - und Öffnungszeiten … flächendeckend grundsätzlich zulässig",
+   "read": "2026-12-29",
+   "note": "Position of the authorities, not a law. The pages of the published file still carry the word «ENTWURF» (draft)."
   },
   {
    "topic": "sector-duties",
@@ -1271,11 +2999,12 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/fernusg/__1.html",
    "quote": "entgeltliche Vermittlung von Kenntnissen und Fähigkeiten, bei der 1. der Lehrende und der Lernende ausschließlich oder überwiegend räumlich getrennt sind und 2. der Lehrende oder sein Beauftragter den Lernerfolg überwach",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Monitoring is read widely: BGH III ZR 109/24 found it enough that participants could, under the contract, ask questions about their understanding. A bill to repeal this act is pending, see the entry on the repeal bill."
   },
   {
    "topic": "sector-duties",
-   "rule": "Distance courses need state approval before being offered, except those serving only leisure or entertainment.",
+   "rule": "Distance courses need approval by the state authority (ZFU) before being offered. Courses serving only leisure or entertainment need no approval but must be notified to it. Offering without approval can be fined up to 10,000 euro, not notifying up to 1,000 euro.",
    "applies_to": "Online course providers",
    "law": "Fernunterrichtsschutzgesetz (FernUSG)",
    "article": "12(1)",
@@ -1283,7 +3012,8 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/fernusg/__12.html",
    "quote": "Fernlehrgänge bedürfen der Zulassung. … Keiner Zulassung bedürfen Fernlehrgänge, die nach Inhalt und Ziel ausschließlich der Freizeitgestaltung",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Fines: § 21."
   },
   {
    "topic": "sector-duties",
@@ -1299,7 +3029,7 @@
   },
   {
    "topic": "sector-duties",
-   "rule": "Federal Court of Justice: the distance-teaching protection also applies to business customers, and asynchronous content that predominates counts as separation.",
+   "rule": "Federal Court of Justice: the distance-teaching act also protects business customers. Teaching counts as separated when content not followed live prevails, and live sessions that are also recorded for later viewing count as not live.",
    "applies_to": "Online coaching sold to consumers or businesses",
    "law": "BGH III ZR 109/24, 12 June 2025",
    "article": "§ 1(1) FernUSG",
@@ -1319,19 +3049,21 @@
    "source": "court",
    "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/III_ZS/2025/III_ZR_137-25.pdf?__blob=publicationFile&v=1",
    "quote": "mittels einer bid irektionalen - synchronen - Kommunikation",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "The case was sent back to the lower court."
   },
   {
    "topic": "sector-duties",
-   "rule": "From December 2025 operating system providers commonly used by children must build in a youth protection setting with age selection.",
+   "rule": "Providers of operating systems commonly used by minors will have to build in a youth protection setting with an age choice. The duty starts one year after the media regulator KJM publishes its decision naming the systems; devices already in production get longer.",
    "applies_to": "Operating system providers",
    "law": "Jugendmedienschutz-Staatsvertrag (JMStV)",
    "article": "12",
-   "status": "in force",
+   "status": "adopted, start date not set",
    "source": "official",
-   "url": "https://www.gesetze-bayern.de/Content/Document/JMStV-12",
-   "quote": "stellen sicher, dass ihre Betriebssysteme über eine den nachfolgenden Absätzen entsprechende Jugendschutzvorrichtung verfügen.",
-   "read": "2026-12-29"
+   "url": "https://www.gesetze-bayern.de/Content/Document/JMStV-25",
+   "quote": "Die §§ 12 und 12a sind ein Jahr nach Bekanntgabe der Entscheidung der KJM über die Bestimmung der von Kindern und Jugendlichen üblicherweise genutzten Betriebssysteme",
+   "read": "2026-12-29",
+   "note": "Duty in § 12, start in § 25(1)-(3): up to three years for devices in the production cycle; not for devices already on the market whose system cannot be updated. No publication date of the KJM decision was found."
   },
   {
    "topic": "sector-duties",
@@ -1370,6 +3102,136 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "sector-duties",
+   "rule": "Organisers and businesses must check a person's age when in doubt, wherever the youth protection act sets an age limit.",
+   "applies_to": "Venues, events, shops",
+   "law": "Jugendschutzgesetz (JuSchG)",
+   "article": "2(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/juschg/__2.html",
+   "quote": "Veranstalter und Gewerbetreibende haben in Zweifelsfällen das Lebensalter zu überprüfen.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "At public dance events without a parent or a person the parents appointed, under-16s may not be present and 16-17s only until midnight. Longer for events by recognised youth-welfare bodies or for artistic or traditional dance: under-14s until 22:00, under-16s until midnight.",
+   "applies_to": "Dance schools, clubs, event organisers",
+   "law": "Jugendschutzgesetz (JuSchG)",
+   "article": "5(1)-(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/juschg/__5.html",
+   "quote": "unter 16 Jahren nicht und Jugendlichen ab 16 Jahren längstens bis 24 Uhr gestattet werden",
+   "read": "2026-12-29",
+   "note": "«Children» are under 14, «adolescents» 14 to 17 (§ 1(1)). The rule is about public dance events, not lessons."
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "Digital services that distribute films and games must point clearly to an existing age label.",
+   "applies_to": "Film and game services",
+   "law": "Jugendschutzgesetz (JuSchG)",
+   "article": "12(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/juschg/__12.html",
+   "quote": "Anbieter von digitalen Diensten, die Filme und Spielprogramme verbreiten, müssen auf eine vorhandene Kennzeichnung in ihrem Angebot deutlich hinweisen.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "For distance courses, payment may be asked only in instalments covering at most three months each, in proportion to the course. Higher instalments and advance payment may be neither agreed nor asked.",
+   "applies_to": "Online course providers",
+   "law": "Fernunterrichtsschutzgesetz (FernUSG)",
+   "article": "2(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/fernusg/__2.html",
+   "quote": "Höhere Teilleistungen sowie Vorauszahlungen dürfen weder vereinbart noch gefordert werden.",
+   "read": "2026-12-29",
+   "note": "Exception for physical goods that are not teaching material (§ 2(3)). The same goes for enrolment fees and commissions (§ 2(4)); penalties and flat damages are barred (§ 2(5))."
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "The participant's order for a distance course must be in text form, and disputes go only to the court of the participant's home.",
+   "applies_to": "Online course providers",
+   "law": "Fernunterrichtsschutzgesetz (FernUSG)",
+   "article": "3(1), 26(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/fernusg/__3.html",
+   "quote": "Die auf den Vertragsschluss gerichtete Willenserklärung des Teilnehmers bedarf der Textform.",
+   "read": "2026-12-29",
+   "note": "Court: § 26(1), with narrow exceptions agreed in writing after a dispute has begun or if the participant moves abroad."
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "Plan, not law: on 2 December 2026 the federal cabinet adopted a bill to repeal the distance-teaching act. Until parliament passes it the act applies in full, so courses still need approval.",
+   "applies_to": "Online course providers",
+   "law": "Bill to modernise distance teaching",
+   "article": "cabinet decision, 2 December 2026",
+   "status": "proposal",
+   "source": "regulator",
+   "url": "https://www.zfu.de/zfu/aktuelles",
+   "quote": "Das Fernunterrichtsschutzgesetz ist weiterhin in der bislang geltenden Fassung in Kraft (Stand Dezember 2026).",
+   "read": "2026-12-29",
+   "note": "The earlier ministry draft foresaw 1 July 2027 as start. The text adopted by the cabinet was not read."
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "Health advertising may not claim effects that a product, method or treatment does not have, nor falsely suggest that success is certain. This covers any claim about recognising, removing or easing illness, also by gyms, coaches and apps.",
+   "applies_to": "Health, fitness and wellness advertising",
+   "law": "Heilmittelwerbegesetz (HWG)",
+   "article": "3",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/heilmwerbg/__3.html",
+   "quote": "wenn Arzneimitteln, Verfahren, Behandlungen, Gegenständen oder anderen Mitteln eine therapeutische Wirksamkeit oder Wirkungen beigelegt werden, die sie nicht haben",
+   "read": "2026-12-29",
+   "note": "Scope: § 1(1). Pure fitness claims without reference to illness are outside the text of § 1(1) no 2(a). Fines up to 50,000 euro: § 15."
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "Advertising diagnosis or treatment at a distance is banned, except by communication media where recognised professional standards do not require seeing the patient in person.",
+   "applies_to": "Telemedicine and health apps",
+   "law": "Heilmittelwerbegesetz (HWG)",
+   "article": "9",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/heilmwerbg/__9.html",
+   "quote": "die nicht auf eigener Wahrnehmung an dem zu behandelnden Menschen oder Tier beruht (Fernbehandlung)",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "Advertising treatments to the public may not use patient stories or testimonials in an abusive, repellent or misleading way, nor be aimed only or mainly at children under 14.",
+   "applies_to": "Health and wellness advertising",
+   "law": "Heilmittelwerbegesetz (HWG)",
+   "article": "11(1) nos 3, 11, 12",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/heilmwerbg/__11.html",
+   "quote": "die sich ausschließlich oder überwiegend an Kinder unter 14 Jahren richten",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "Cameras in places open to the public are allowed only if necessary for house rules or a concrete legitimate purpose and people's interests do not prevail. Show as early as possible that there is a camera, who runs it and how to reach them. Delete recordings as soon as no longer needed.",
+   "applies_to": "Shops, venues, gyms",
+   "law": "Bundesdatenschutzgesetz (BDSG)",
+   "article": "4",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bdsg_2018/__4.html",
+   "quote": "Der Umstand der Beobachtung und der Name und die Kontaktdaten des Verantwortlichen sind durch geeignete Maßnahmen zum frühestmöglichen Zeitpunkt erkennbar zu machen.",
+   "read": "2026-12-29",
+   "note": "In large sports venues, protecting life, health and freedom counts as an especially important interest (§ 4(1)). The authorities test private cameras under GDPR art. 6(1)(f)."
+  },
+  {
    "topic": "ai",
    "rule": "Germany allows fully automated decisions in insurance benefit cases under set conditions, beyond the GDPR exceptions.",
    "applies_to": "Insurers",
@@ -1394,8 +3256,47 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "ai",
+   "rule": "Since 20 November 2026, a score predicting how a person will behave in a contract, or whether they will pay, must not use special-category data, age, gender, name, address, social-network data or bank account movements. It must not concern minors and must rest on a recognised statistical method.",
+   "applies_to": "Businesses scoring customers or applicants for contracts",
+   "law": "Bundesdatenschutzgesetz (BDSG)",
+   "article": "37a(1)-(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bdsg_2018/__37a.html",
+   "quote": "das Alter, das Geschlecht, der Name der betroffenen Person oder personenbezogene Daten aus der Nutzung sozialer Netzwerke",
+   "read": "2026-12-29",
+   "note": "Start date read in the DSK decision of 26 November 2026. The scores may not be used for other purposes. Credit agencies may count only certain unpaid claims (§ 37a(3))."
+  },
+  {
+   "topic": "ai",
+   "rule": "Who builds such a score must, on request and within the GDPR time limit, explain the data and criteria used, their weight, what the score means and who received it, and keep this information for one year. The person can contest a decision and have a human decide.",
+   "applies_to": "Businesses scoring customers or applicants for contracts",
+   "law": "Bundesdatenschutzgesetz (BDSG)",
+   "article": "37a(4)-(5)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bdsg_2018/__37a.html",
+   "quote": "Die hierfür erforderlichen Informationen sind für ein Jahr zu speichern.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "topic": "ai",
+   "rule": "The German AI act adds its own fines for some breaches of the EU AI Act, up to 50,000 euro, for example a deployer of a high-risk system who does not explain a decision to the person who asks.",
+   "applies_to": "Providers and deployers of AI systems",
+   "law": "KI-Marktüberwachungsgesetz (KI-MIG)",
+   "article": "15(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/ki-mig/__15.html",
+   "quote": "Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu fünfzigtausend Euro geahndet werden.",
+   "read": "2026-12-29",
+   "note": "Breaches listed in § 15(2). The fines of the EU AI Act itself are separate."
+  },
+  {
    "topic": "consumer-sanctions",
-   "rule": "Widespread EU-dimension consumer law infringements can be fined up to 50,000 euros.",
+   "rule": "Breaches of the listed EU consumer-contract rules that spread over several EU countries can be fined up to 50,000 euro. For a business with yearly turnover above 1.25 million euro the limit is higher: see section 2(3). Only within coordinated EU enforcement.",
    "applies_to": "Traders contracting with consumers",
    "law": "EGBGB",
    "article": "Art. 246e § 2(2)",
@@ -1403,19 +3304,21 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bgbeg/art_246e__2.html",
    "quote": "Die Ordnungswidrigkeit nach Absatz 1 kann mit einer Geldbuße bis zu fünfzigtausend Euro geahndet werden.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Only coordinated action: § 2(5)."
   },
   {
    "topic": "consumer-sanctions",
-   "rule": "For widespread unfair practices, traders with turnover above 1.25 million euros can be fined up to 4% of annual turnover in the affected states.",
+   "rule": "For unfair practices spread over several EU countries, a business with turnover above 1.25 million euro can be fined up to 4 % of yearly turnover in those countries, or up to 2 million euro if turnover cannot be estimated; others up to 50,000 euro. Only within coordinated EU enforcement.",
    "applies_to": "Traders contracting with consumers",
    "law": "Gesetz gegen den unlauteren Wettbewerb (UWG)",
    "article": "19(3)",
    "status": "in force",
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/uwg_2004/__19.html",
-   "quote": "Gegenüber einem Unternehmer mit einem Jahresumsatz von mehr als 1,25 Millionen Euro kann abweichend von Absatz 2, auch in Verbindung mit § 30 Absatz 2 Satz 2 des Gesetzes über Ordnungswidrigkeiten, die Ordnungswidrigkeit nach Absatz 1 mit einer Geldbuße bis zu 4 Prozent des Jahresumsatzes",
-   "read": "2026-12-29"
+   "quote": "mit einer Geldbuße bis zu 4 Prozent des Jahresumsatzes geahndet werden. Jahresumsatz nach Satz 1 ist die Summe aller Umsatzerlöse",
+   "read": "2026-12-29",
+   "note": "Also read: § 19(2) and (5)."
   },
   {
    "topic": "consumer-sanctions",
@@ -1431,19 +3334,19 @@
   },
   {
    "topic": "consumer-sanctions",
-   "rule": "Associations can claim the profit made from intentional unfair practices that harm many customers, paid to the federal budget.",
+   "rule": "Associations and chambers can claim, for the federal budget, the profit a business made at the cost of many customers through an unfair practice or unlawful advertising (section 7), done intentionally or with gross negligence.",
    "applies_to": "Traders contracting with consumers",
    "law": "Gesetz gegen den unlauteren Wettbewerb (UWG)",
    "article": "10(1)",
    "status": "in force",
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/uwg_2004/__10.html",
-   "quote": "hierdurch zu Lasten einer Vielzahl von Abnehmern einen Gewinn erzielt",
+   "quote": "Wer vorsätzlich oder grob fahrlässig eine nach § 3 oder § 7 unzulässige geschäftliche Handlung vornimmt und hierdurch zu Lasten einer Vielzahl von Abnehmern einen Gewinn erzielt",
    "read": "2026-12-29"
   },
   {
    "topic": "consumer-sanctions",
-   "rule": "Qualified consumer bodies can bring collective redress actions and model declaratory actions against traders.",
+   "rule": "Registered consumer bodies can sue a trader for many consumers at once, asking for performance or money (Abhilfeklage) or for a declaration. They must show that at least 50 consumers may be affected.",
    "applies_to": "Traders contracting with consumers",
    "law": "Verbraucherrechtedurchsetzungsgesetz (VDuG)",
    "article": "1(1)",
@@ -1451,30 +3354,59 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/vdug/__1.html",
    "quote": "Abhilfeklagen und 2. Musterfeststellungsklagen.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Who may sue: § 2; threshold: § 4(1)."
+  },
+  {
+   "topic": "consumer-sanctions",
+   "rule": "Competitors, registered business and consumer associations, and chambers can demand that an unfair practice or unlawful advertising stops, usually first by a warning letter with costs. The owner answers also for staff and agents.",
+   "applies_to": "All businesses",
+   "law": "Gesetz gegen den unlauteren Wettbewerb (UWG)",
+   "article": "8(1)-(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/uwg_2004/__8.html",
+   "quote": "Die Ansprüche aus Absatz 1 stehen zu: 1. jedem Mitbewerber",
+   "read": "2026-12-29",
+   "note": "A competitor must sell comparable volumes regularly, not only occasionally. Warning letter and its costs: § 13. Abusive claims are barred: § 8c."
+  },
+  {
+   "topic": "consumer-sanctions",
+   "rule": "Breaking the EU geo-blocking rules can be fined up to 300,000 euro: blocking or limiting a customer's access to a website or app, redirecting them to another version, or applying different terms or payment conditions.",
+   "applies_to": "Online sellers in several EU countries",
+   "law": "Digitale-Dienste-Gesetz (DDG)",
+   "article": "33(2a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/ddg/__33.html",
+   "quote": "einen Zugang zur Online-Benutzeroberfläche sperrt oder beschränkt",
+   "read": "2026-12-29",
+   "note": "Which customers are protected, and the exceptions, are in regulation (EU) 2018/302, arts. 3 to 5: read it before blocking a country. Amount: § 33(6) no 1(a)."
+  },
+  {
+   "topic": "consumer-sanctions",
+   "rule": "For EU-wide breaches of the main consumer-contract rules, a business with turnover above 1.25 million euro can be fined up to 4 % of yearly turnover in the countries concerned, or up to 2 million euro if turnover cannot be estimated.",
+   "applies_to": "Traders contracting with consumers",
+   "law": "EGBGB",
+   "article": "Art. 246e § 2(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/bgbeg/art_246e__2.html",
+   "quote": "mit einer Geldbuße bis zu 4 Prozent des Jahresumsatzes geahndet werden",
+   "read": "2026-12-29",
+   "note": "Only for the breaches of § 1(2) nos 1 to 14a and 15, and only within coordinated EU enforcement (§ 2(5))."
   }
  ],
  "opinions": [
   {
    "topic": "employees",
    "question": "Does section 26(1) BDSG still apply after CJEU C-34/21?",
-   "view": "No: the judgment on the near-identical Hessian rule means section 26(1) no longer applies; employers should rely on Art. 6(1)(b) and (f) GDPR and update notices and records. Other paragraphs may survive.",
+   "view": "No: the judgment on the near-identical Hessian rule means section 26(1) no longer applies; employers should rely on Art. 6(1)(b) and (f) GDPR and update notices and records. Other paragraphs may survive. Written with Dr. Felix Glocker.",
    "author": "Maren Hoffmann",
    "firm": "CMS",
    "title": "EuGH: keine Generalklauseln im Beschäftigtendatenschutz",
    "url": "https://cms.law/de/deu/legal-updates/eugh-keine-generalklauseln-im-beschaeftigtendatenschutz",
-   "date": "undated",
-   "read": "2026-12-29"
-  },
-  {
-   "topic": "employees",
-   "question": "Does section 26(1) BDSG still apply after CJEU C-34/21?",
-   "view": "No: the judgment on the near-identical Hessian rule means section 26(1) no longer applies; employers should rely on Art. 6(1)(b) and (f) GDPR and update notices and records. Other paragraphs may survive.",
-   "author": "Dr. Felix Glocker",
-   "firm": "CMS",
-   "title": "EuGH: keine Generalklauseln im Beschäftigtendatenschutz",
-   "url": "https://cms.law/de/deu/legal-updates/eugh-keine-generalklauseln-im-beschaeftigtendatenschutz",
-   "date": "undated",
+   "date": "2023-04-03",
    "read": "2026-12-29"
   },
   {
@@ -1504,23 +3436,47 @@
   {
    "topic": "sector-duties",
    "tried": [
-    "https://www.gesetze-im-internet.de/fernusg/__1.html"
+    "https://www.gesetze-im-internet.de/heilmwerbg/__1.html",
+    "https://www.zfu.de/zfu/aktuelles"
    ],
-   "why": "A draft repeal of the FernUSG (August 2026) is reported by a law firm; no official page for it was opened. Sports, fitness and health-app specific rules of the Länder were not read."
-  },
-  {
-   "topic": "minors-online",
-   "tried": [
-    "https://www.gesetze-bayern.de/Content/Document/JMStV-12"
-   ],
-   "why": "The JuSchG sections 24b-28 and most of the JMStV were not read in full; no draft bill for the social media age limit was found."
+   "why": "Rules of the Länder on gyms, sport and trainers, and the federal rules on prescribed health apps (DiGA), were not read. The text of the distance-teaching repeal bill as adopted by the cabinet on 2 December 2026 was not found, only the ministry draft."
   },
   {
    "topic": "special-data",
    "tried": [
-    "https://www.gesetze-im-internet.de/bdsg_2018/__22.html"
+    "https://www.gesetze-im-internet.de/bdsg_2018/__22.html",
+    "https://www.gesetze-im-internet.de/sgb_5/__393.html"
    ],
-   "why": "Sector health rules (for example social code and state hospital laws) and genetic diagnostics law were not read."
+   "why": "State hospital laws and the genetic diagnostics act were not read."
+  },
+  {
+   "topic": "minors-online",
+   "tried": [
+    "https://www.gesetze-bayern.de/Content/Document/JMStV-25",
+    "https://www.kjm-online.de"
+   ],
+   "why": "No date of the KJM decision that starts the operating-system duty was found, and no draft bill for the social-network age limit."
+  },
+  {
+   "topic": "precontract",
+   "tried": [
+    "https://www.gesetze-im-internet.de/bgb/__506.html"
+   ],
+   "why": "How the credit rules in force since 20 November 2026 treat a yearly membership paid monthly was not found in an official text or decision."
+  },
+  {
+   "topic": "withdrawal",
+   "tried": [
+    "https://www.gesetze-im-internet.de/bgb/__312g.html"
+   ],
+   "why": "No decision was read on whether a gym membership with a fixed period falls under the leisure exception of § 312g(2) no 9."
+  },
+  {
+   "topic": "marketing",
+   "tried": [
+    "https://www.datenschutzkonferenz-online.de"
+   ],
+   "why": "Several papers of the authorities were not opened: digital services, direct marketing (2022), general camera guidance (2020), health apps in the cloud (2023), customer data in asset deals (2024), AI (2024)."
   }
  ]
 }

@@ -64,7 +64,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Vermont](../us/vt.md) | From 2027, register within 30 days of qualifying and by July 1 yearly, pay $900 and keep a $20,000 bond. **[adopted, applies 2027-01-01]** | Data brokers | 9 V.S.A. 2446(a) (from 2027) |
 | [Vermont](../us/vt.md) | From 2027, brokers must vet users' identity and purpose before disclosing and refuse suspected unlawful use. **[adopted, applies 2027-01-01]** | Data brokers | 9 V.S.A. 2431(b) (from 2027) |
 | [Virginia](../us/va.md) | no national rule found | | |
-| [Washington](../us/wa.md) | no national rule found | | |
+| [Washington](../us/wa.md) | Publishers of phone directories must check at least every 30 days whether a Washington number is a mobile number, and may list or sell a mobile number only with the subscriber's express opt-in consent given on a separate page. | Directory providers and mobile phone companies | 19.250.010; 19.250.020 |
 | [West Virginia](../us/wv.md) | no national rule found | | |
 | [Wisconsin](../us/wi.md) | no national rule found | | |
 | [Wyoming](../us/wy.md) | no national rule found | | |

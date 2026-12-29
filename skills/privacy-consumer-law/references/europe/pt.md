@@ -190,8 +190,8 @@ Authorities: [Comissão Nacional de Proteção de Dados (CNPD)](https://www.cnpd
 - A DPIA is always required for: health data sent by connected devices; combining special or very personal data; large-scale profiling; tracking location or behaviour to rate people, unless they asked for that service; special data with new technology; biometrics or genetics of vulnerable people. `europe/pt/cnpd-regulamento-n-o-798-2018/items-1-9-of-the-list-(Regulamento-n.º-1/2018)`
   - Who: Health and fitness apps, wearables, trackers, large profilers and any controller in a listed case
   - Law: CNPD Regulamento n.º 798/2018, items 1-9 of the list (Regulamento n.º 1/2018) · [authority](https://www.cnpd.pt/umbraco/surface/cnpdDecision/download/121818), read 2026-12-29
-  - «1 — Tratamento de informação decorrente da utilização de dispositivos eletrónicos que transmitam, por redes de comunicação, dados pessoais relativos à saúde;»
-  - Note: Read whole in the official PDF, which is encrypted, so the checker cannot open it. The other two items are special data collected indirectly when people cannot be informed, and special data for archives, research or statistics. The list adds to GDPR art. 35(3) and says it is not exhaustive. The CNPD page confirming it: https://www.cnpd.pt/organizacoes/outras-obrigacoes/avaliacao-de-impacto/
+  - «Tratamento de informação decorrente da utilização de dispositivos eletrónicos que transmitam, por redes de comunicação, dados pessoais relativos à saúde»
+  - Note: The quote is item 1. The other two items are special data collected indirectly when people cannot be informed, and special data for archives, research or statistics. The list adds to GDPR art. 35(3) and says it is not exhaustive.
 - Whoever drafts a law or regulation must send the CNPD a data protection impact study together with the request for its opinion. This does not concern companies. `europe/pt/lei-n-o-43-2004-cnpd/Lei-43/2004-art.-18(4)-in-Lei-58/2019-art.-63`
   - Who: Legislator and rule-making bodies
   - Law: Lei n.º 43/2004 (CNPD organisation law), as rewritten by Lei n.º 58/2019, Lei 43/2004, art. 18(4), in Lei 58/2019, art. 63 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
@@ -1095,27 +1095,27 @@ Authorities: [Comissão Nacional de Proteção de Dados (CNPD)](https://www.cnpd
   - Who: Gyms, academies, health clubs, whatever their name
   - Law: Lei n.º 39/2012 (technical responsibility in gyms and health clubs), 1 and 4 · [official text](https://files.diariodarepublica.pt/1s/2012/08/16600/0474804753.pdf), read 2026-12-29
   - «Pelo menos um diretor técnico (DT) que assuma a direção e responsabilidade pelas atividades desportivas que decorrem na instalação»
-  - Note: Read in the 2012 official text, with the changes made by DL 102/2017 and DL 9/2021. The PDF is encrypted, so the quote was checked by eye. A consolidated text could not be opened.
+  - Note: Changes by DL 102/2017 and DL 9/2021 were read too; no consolidated text could be opened.
 - Display clearly in the gym: the name of the technical director and the hours they are present, proof that there is insurance, the house rules (at reception and at the entrance to the activity areas) and the operations manual. `europe/pt/lei-n-o-39-2012-technical/16-17(2)-19(2)-and-21(2)`
   - Who: Gyms, academies, health clubs
   - Law: Lei n.º 39/2012 (technical responsibility in gyms and health clubs), 16, 17(2), 19(2) and 21(2) · [official text](https://files.diariodarepublica.pt/1s/2012/08/16600/0474804753.pdf), read 2026-12-29
   - «devem ser afixados, em local bem visível para os utentes, a identificação do ou dos DT e o horário de permanência daquele ou daqueles na mesma»
-  - Note: Read in the 2012 official text, with the changes made by DL 102/2017 and DL 9/2021. The PDF is encrypted, so the quote was checked by eye. A consolidated text could not be opened.
+  - Note: Changes by DL 102/2017 and DL 9/2021 were read too; no consolidated text could be opened.
 - A gym must have the sports insurance required by law for its users. `europe/pt/lei-n-o-39-2012-technical/17(1)`
   - Who: Gyms, academies, health clubs
   - Law: Lei n.º 39/2012 (technical responsibility in gyms and health clubs), 17(1) · [official text](https://files.diariodarepublica.pt/1s/2012/08/16600/0474804753.pdf), read 2026-12-29
   - «As instalações desportivas onde decorram atividades abrangidas pela presente lei devem dispor de um seguro nos termos do disposto no artigo 14.º do Decreto-Lei n.º 10/2009, de 12 de janeiro»
-  - Note: The cover is set in DL 10/2009, not opened here. Read in the 2012 official text, with the changes made by DL 102/2017 and DL 9/2021. The PDF is encrypted, so the quote was checked by eye. A consolidated text could not be opened.
+  - Note: Changes by DL 102/2017 and DL 9/2021 were read too; no consolidated text could be opened. The cover is set in DL 10/2009, not opened here.
 - A gym may refuse entry or ask someone to leave if they refuse to pay without a good reason, behave badly, cause disturbance, steal or are violent. `europe/pt/lei-n-o-39-2012-technical/20`
   - Who: Gyms, academies, health clubs
   - Law: Lei n.º 39/2012 (technical responsibility in gyms and health clubs), 20 · [official text](https://files.diariodarepublica.pt/1s/2012/08/16600/0474804753.pdf), read 2026-12-29
   - «pode ser impedido o acesso ou permanência nas instalações desportivas a quem se recuse, sem causa legítima, pagar os serviços utilizados ou consumidos»
-  - Note: Read in the 2012 official text, with the changes made by DL 102/2017 and DL 9/2021. The PDF is encrypted, so the quote was checked by eye. A consolidated text could not be opened.
+  - Note: Changes by DL 102/2017 and DL 9/2021 were read too; no consolidated text could be opened.
 - A gym must not recommend or sell doping substances or methods. `europe/pt/lei-n-o-39-2012-technical/18`
   - Who: Gyms, academies, health clubs, their staff
   - Law: Lei n.º 39/2012 (technical responsibility in gyms and health clubs), 18 · [official text](https://files.diariodarepublica.pt/1s/2012/08/16600/0474804753.pdf), read 2026-12-29
   - «é vedado recomendar ou comercializar quaisquer substâncias ou métodos que constem da lista de substâncias e métodos proibidos»
-  - Note: Read in the 2012 official text, with the changes made by DL 102/2017 and DL 9/2021. The PDF is encrypted, so the quote was checked by eye. A consolidated text could not be opened.
+  - Note: Changes by DL 102/2017 and DL 9/2021 were read too; no consolidated text could be opened.
 - Opening a gym without a qualified technical director, hiring instructors without a title, or having no insurance is a very serious economic offence. Selling doping substances is serious. Not displaying the required documents is light. `europe/pt/lei-n-o-39-2012-art-23-as/23(1)-(3)`
   - Who: Gyms, academies, health clubs
   - Law: Lei n.º 39/2012, art. 23, as rewritten by DL n.º 9/2021, art. 6, 23(1)-(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3420&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
@@ -1134,8 +1134,8 @@ Authorities: [Comissão Nacional de Proteção de Dados (CNPD)](https://www.cnpd
 - Technical directors and fitness instructors need the professional title issued by IPDJ. It lasts five years and is renewed with at least 5 training credits earned in that time. A contract with an instructor or director who has no valid title is void. `europe/pt/lei-n-o-39-2012-and-portaria-n-o/Lei-39/2012-arts-9-11(1)-14(2);-Portaria-36/2014-art.-4`
   - Who: Gyms and fitness instructors
   - Law: Lei n.º 39/2012 and Portaria n.º 36/2014, Lei 39/2012, arts 9, 11(1), 14(2); Portaria 36/2014, art. 4 · [authority](https://ipdj.gov.pt/desporto/formacao-e-certificacao/tecnico-de-exercicio-fisico), read 2026-12-29
-  - «é um documento oficial, individual e pessoal (em formato digital) que habilita e regula o exercício das funções»
-  - Note: Quote from the IPDJ page; the law and the Portaria were read in their official, encrypted PDFs. Not covered (art. 2): federations, schools, health and spa units under medical supervision, hotel gyms for guests only.
+  - «tem a validade de 5 anos, renovável por períodos idênticos, através da obtenção de unidades de crédito de formação continua»
+  - Note: Quote from the IPDJ page. The law and the Portaria were read in their official, encrypted PDFs. One credit is 5 hours in person or 10 at a distance. Not covered (art. 2): federations, schools, health and spa units under medical supervision, hotel gyms for guests only.
 - The gym's house rules must be signed by the technical director, unless they are produced through the official electronic platform. `europe/pt/decreto-lei-n-o-102-2017-art-2/2`
   - Who: Gyms, fitness facilities
   - Law: Decreto-Lei n.º 102/2017, art. 2 (new art. 19(3) of Lei n.º 39/2012), 2 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2763&tabela=leis&nversao=&so_miolo=S), read 2026-12-29

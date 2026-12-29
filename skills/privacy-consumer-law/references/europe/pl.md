@@ -11,7 +11,7 @@ Authorities: [Prezes Urzędu Ochrony Danych Osobowych (UODO)](https://uodo.gov.p
 - Prior consent for any marketing by electronic message or call, with no own-customer exception; UKE fines up to 3% of revenue or PLN 1,000,000.
 - A consumer complaint not answered within 14 days counts as accepted; unfair terms carry UOKiK fines up to 10% of turnover.
 - Sole traders buying outside their profession get consumer withdrawal, conformity and unfair terms protection.
-- The online withdrawal button (directive 2023/2673) was not yet transposed on the reading date; a government bill (UC169) is pending.
+- The online withdrawal function (directive 2023/2673) is not yet in Polish law; government draft UC169 is planned for adoption in early 2027.
 
 ## authorities
 
@@ -22,7 +22,7 @@ Authorities: [Prezes Urzędu Ochrony Danych Osobowych (UODO)](https://uodo.gov.p
 
 ## consent-age
 
-- No national rule found. The data protection act sets no lower age than GDPR art. 8, so 16 applies; no national provision found in the act read. Looked in: [1](https://api.sejm.gov.pl/eli/acts/DU/2019/1781/text.pdf), [2](https://api.sejm.gov.pl/eli/acts/DU/2024/1221/text.pdf), [3](https://api.sejm.gov.pl/eli/acts/DU/2019/1781/text.pdf)
+- No national rule found. The data protection act sets no lower age than GDPR art. 8, so 16 applies; no national provision found in the act read. Looked in: [1](https://api.sejm.gov.pl/eli/acts/DU/2019/1781/text.pdf), [2](https://api.sejm.gov.pl/eli/acts/DU/2024/1221/text.pdf)
 
 ## contract-capacity
 
@@ -42,14 +42,14 @@ Authorities: [Prezes Urzędu Ochrony Danych Osobowych (UODO)](https://uodo.gov.p
   - Who: Contracts and subscriptions with minors aged 13 to 17.
   - Law: Kodeks cywilny (t.j. Dz.U. 2026 poz. 795), 18 · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf), read 2026-12-29
   - «Ważność umowy, która została zawarta przez osobę ograniczoną w zdolności do czynności prawnych bez wymaganej zgody przedstawiciela ustawowego, zależy od potwierdzenia umowy przez tego przedstawiciela.»
-- A 13-17 year old may alone make everyday small purchases, spend their own earnings, and deal freely with items a parent gave them to use. `europe/pl/kodeks-cywilny-t-j-dz-u-2026-poz/20-22`
+- From 13, a minor may dispose of their own earnings unless the guardianship court decides otherwise, and freely of things a parent gave them for free use. `europe/pl/kodeks-cywilny-t-j-dz-u-2026-poz/20-22`
   - Who: Minors aged 13 to 17.
   - Law: Kodeks cywilny (t.j. Dz.U. 2026 poz. 795), 20-22 · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf), read 2026-12-29
   - «Osoba ograniczona w zdolności do czynności prawnych może bez zgody przedstawiciela ustawowego zawierać umowy należące do umów powszechnie zawieranych w drobnych bieżących sprawach życia codziennego.»
 
 ## minors-online
 
-- Since 1 September 2026, pupils in primary schools may not use phones or other recording or communication devices at school, save for listed exceptions (teacher or head consent). `europe/pl/prawo-oswiatowe-amendment-of-3/98a(1)`
+- Since 1 September 2026, pupils in primary schools may not use phones or other recording or communication devices at school, save for listed exceptions (teacher or head consent). Preschools ban them too. `europe/pl/prawo-oswiatowe-amendment-of-3/98a(1)`
   - Who: Primary schools and their pupils; secondary school statutes set their own rules.
   - Law: Prawo oświatowe, amendment of 3 July 2026 (Dz.U. 2026 poz. 1036), 98a(1) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1036/text.pdf), read 2026-12-29
   - «W szkołach podstawowych dla dzieci i młodzieży oraz szkołach artystycznych realizujących kształcenie ogólne w zakresie szkoły podstawowej zakazane jest korzystanie przez uczniów z telefonów komórkowych»
@@ -58,7 +58,7 @@ Authorities: [Prezes Urzędu Ochrony Danych Osobowych (UODO)](https://uodo.gov.p
   - Law: Ustawa o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druk 2697), 1 · [official text](https://api.sejm.gov.pl/sejm/term10/processes/2697/attachment/2697_u3.pdf), read 2026-12-29
   - «obowiązki usługodawców świadczących usługi drogą elektroniczną w zakresie ochrony małoletnich przed dostępem do treści pornograficznych w internecie»
   - Note: Text sent to the Senate; check Senate, President and Dz.U. before relying.
-- Government draft in consultation (23 November 2026): no social media accounts under 15 and mandatory effective age verification by platforms, with fines. Not law. **[proposal]** `europe/pl/draft-law-on-social-media-for/draft`
+- Government draft in consultation (23 November 2026): no social media accounts under 15 and mandatory effective age verification by platforms, with fines. Not law. Planned fines: up to 6% of yearly worldwide turnover. **[proposal]** `europe/pl/draft-law-on-social-media-for/draft`
   - Who: Social networking services; messengers and educational platforms excluded.
   - Law: Draft law on social media for minors (MEN and Ministry of Digital Affairs), draft · [official text](https://www.gov.pl/web/cyfryzacja/media-spolecznosciowe-od-15-roku-zycia-projekt-ustawy-skierowany-do-konsultacji), read 2026-12-29
   - «osoby poniżej 15. roku życia nie będą mogły zakładać ani korzystać z kont w serwisach społecznościowych objętych nowymi przepisami»
@@ -71,9 +71,9 @@ Authorities: [Prezes Urzędu Ochrony Danych Osobowych (UODO)](https://uodo.gov.p
   - Who: Entities bound by art. 22b.
   - Law: Ustawa o przeciwdziałaniu zagrożeniom przestępczością na tle seksualnym i ochronie małoletnich (t.j. Dz.U. 2026 poz. 110), 22c(7) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/110/text.pdf), read 2026-12-29
   - «udostępniają standardy na swojej stronie internetowej oraz wywieszają w widocznym miejscu w swoim lokalu, w wersji zupełnej oraz skróconej, przeznaczonej dla małoletnich»
-- Before admitting anyone to work or activity with minors, the organiser must check the sex offender registers; the person must hand in a criminal record certificate. `europe/pl/ustawa-o-przeciwdziaaniu/21(1)-(3)`
+- Before admitting anyone to work or activity with minors, the organiser must check the sex offender registers; the person must hand in a criminal record certificate. Admitting someone unchecked is punished by arrest, restriction of liberty or a fine of at least PLN 1,000. People who lived abroad also give foreign records. `europe/pl/ustawa-o-przeciwdziaaniu/21(1)-(5)-23(2)`
   - Who: Employers and organisers of activities for minors, including sport and courses.
-  - Law: Ustawa o przeciwdziałaniu zagrożeniom przestępczością na tle seksualnym i ochronie małoletnich (t.j. Dz.U. 2026 poz. 110), 21(1)-(3) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/110/text.pdf), read 2026-12-29
+  - Law: Ustawa o przeciwdziałaniu zagrożeniom przestępczością na tle seksualnym i ochronie małoletnich (t.j. Dz.U. 2026 poz. 110), 21(1)-(5), 23(2) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/110/text.pdf), read 2026-12-29
   - «Pracodawca lub inny organizator uzyskuje informacje, czy dane osoby, o której mowa w ust. 1, są zamieszczone w Rejestrze z dostępem ograniczonym»
 - Not adopting the child protection standards is punished with a fine of up to PLN 250 or a reprimand; repeat offence: at least PLN 1,000. `europe/pl/ustawa-o-przeciwdziaaniu/23b`
   - Who: Entities bound by art. 22b.
@@ -109,9 +109,9 @@ Authorities: [Prezes Urzędu Ochrony Danych Osobowych (UODO)](https://uodo.gov.p
   - Who: Employers.
   - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[1b](1) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
   - «może stanowić podstawę przetwarzania przez pracodawcę danych osobowych, o których mowa w art. 9 ust. 1 rozporządzenia 2016/679, wyłącznie w przypadku, gdy przekazanie tych danych osobowych następuje z inicjatywy»
-- Employee biometric data may be processed without consent only if needed to control access to particularly important information or to rooms needing special protection. `europe/pl/kodeks-pracy-t-j-dz-u-2026-poz/22[1b](2)`
+- Employee biometrics may be processed if the employee offers them on their own initiative, or, without consent, only where needed to control access to especially important information or specially protected rooms. `europe/pl/kodeks-pracy-t-j-dz-u-2026-poz/22[1b](1)-(2)`
   - Who: Employers.
-  - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[1b](2) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
+  - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[1b](1)-(2) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
   - «Przetwarzanie danych biometrycznych pracownika jest dopuszczalne także wtedy, gdy podanie takich danych jest niezbędne ze względu na kontrolę dostępu do szczególnie ważnych informacji»
 - An employer cannot rely on consent to process criminal conviction data (GDPR art. 10). `europe/pl/kodeks-pracy-t-j-dz-u-2026-poz/22[1a](1)`
   - Who: Employers.
@@ -128,7 +128,7 @@ Authorities: [Prezes Urzędu Ochrony Danych Osobowych (UODO)](https://uodo.gov.p
   - Who: Gyms, apps, employers using biometrics.
   - Law: Komunikat Prezesa UODO z 17 czerwca 2019 r. (M.P. 2019 poz. 666), DPIA list, Załącznik, pkt 5 · [authority](https://api.sejm.gov.pl/eli/acts/MP/2019/666/text.pdf), read 2026-12-29
   - «Przetwarzanie danych biometrycznych wyłącznie w celu identyfikacji osoby fizycznej bądź w celu kontroli dostępu … systemy kontroli wejść do klubów fitness, hoteli itp.»
-- Apps collecting data from wearables or mobile devices and sending it to a provider are listed as innovative technology use; services and toys for children too. `europe/pl/komunikat-prezesa-uodo-z-17/Załącznik-pkt-10`
+- Apps collecting data from wearables or mobile devices and sending it to a provider are listed as innovative technology use; services and toys for children too. The list usually requires two of its criteria. `europe/pl/komunikat-prezesa-uodo-z-17/Załącznik-pkt-10`
   - Who: Health, fitness and children's apps.
   - Law: Komunikat Prezesa UODO z 17 czerwca 2019 r. (M.P. 2019 poz. 666), DPIA list, Załącznik, pkt 10 · [authority](https://api.sejm.gov.pl/eli/acts/MP/2019/666/text.pdf), read 2026-12-29
   - «Systemy stosowane do analizy i przekazywania danych dostawcom usługi przy użyciu aplikacji mobilnych z urządzeń przenośnych typu: smartwatch, inteligentne opaski»
@@ -151,14 +151,26 @@ Authorities: [Prezes Urzędu Ochrony Danych Osobowych (UODO)](https://uodo.gov.p
   - Who: Employers.
   - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[2](1), (3) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
   - «przechowuje przez okres nieprzekraczający 3 miesięcy od dnia nagrania»
-- Employees must be told of workplace monitoring at least 2 weeks before it starts; goals and scope go in the collective agreement, work rules or notice. `europe/pl/kodeks-pracy-t-j-dz-u-2026-poz/22[2](6)-(7)`
+- Tell employees of camera monitoring at least 2 weeks before it starts, and mark monitored areas visibly at least 1 day before. Goals and scope go in the collective agreement, work rules or notice. `europe/pl/kodeks-pracy-t-j-dz-u-2026-poz/22[2](6)-(9)`
   - Who: Employers.
-  - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[2](6)-(7) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
+  - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[2](6)-(9) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
   - «Pracodawca informuje pracowników o wprowadzeniu monitoringu, w sposób przyjęty u danego pracodawcy, niepóźniej niż 2 tygodnie przed jego uruchomieniem.»
 - Monitoring of work e-mail is allowed only to organise working time and proper use of work tools, without breaching secrecy of correspondence. `europe/pl/kodeks-pracy-t-j-dz-u-2026-poz/22[3](1)-(2)`
   - Who: Employers.
   - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[3](1)-(2) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
   - «pracodawca może wprowadzić kontrolę służbowej poczty elektronicznej pracownika (monitoring poczty elektronicznej)»
+- Cameras may not cover toilets, changing rooms, canteens or smoking rooms unless necessary and dignity is preserved, e.g. by making people unrecognisable. Toilet monitoring needs prior consent of the union or employee representatives. `europe/pl/kodeks-pracy-t-j-dz-u-2026-poz/22[2](2)`
+  - Who: Employers.
+  - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[2](2) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
+  - «Monitoring nie obejmuje pomieszczeń sanitarnych, szatni, stołówek oraz palarni, chyba że stosowanie monitoringu w tych pomieszczeniach jest niezbędne»
+- The same limits apply to other kinds of employee monitoring (for example location tracking) where needed for the same purposes as email monitoring. `europe/pl/kodeks-pracy-t-j-dz-u-2026-poz/22[3](4)`
+  - Who: Employers.
+  - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[3](4) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
+  - «Przepisy § 1 –3 stosuje się odpowiednio do innych form monitoringu niż określone w § 1»
+- Employers may test sobriety only if needed to protect life or health of people, or property, with a calibrated device and respect for dignity. `europe/pl/kodeks-pracy-t-j-dz-u-2026-poz/22[1c]-22[1h]`
+  - Who: Employers, also for non-employee workers.
+  - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[1c], 22[1h] · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
+  - «Jeżeli jest to niezbędne do zapewnienia ochrony życia i zdrowia pracowników lub innych osób lub ochrony mienia, pracodawca może wprowadzić kontrolę trzeźwości pracowników»
 
 ## deceased
 
@@ -201,6 +213,10 @@ Authorities: [Prezes Urzędu Ochrony Danych Osobowych (UODO)](https://uodo.gov.p
   - Who: Any entity storing on devices.
   - Law: Prawo komunikacji elektronicznej (Dz.U. 2024 poz. 1221), 444(1)(82), 446(1) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2024/1221/text.pdf), read 2026-12-29
   - «Kary pieniężne, o których mowa w art. 444 ust. 1 i 2, nakłada Prezes UKE, w drodze decyzji, w wysokości do 3 % przychodu»
+- Installing or using software on a user's device for a service needs prior direct information on its purpose, use and removal, and consent. `europe/pl/prawo-komunikacji-elektronicznej/399(4)`
+  - Who: Telecom and electronic service providers.
+  - Law: Prawo komunikacji elektronicznej (Dz.U. 2024 poz. 1221), 399(4) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2024/1221/text.pdf), read 2026-12-29
+  - «mogą instalować oprogramowanie w telekomunikacyjnym urządzeniu końcowym abonenta lub użytkownika końcowego przeznaczonym do korzystania z tych usług»
 
 ## marketing
 
@@ -208,10 +224,6 @@ Authorities: [Prezes Urzędu Ochrony Danych Osobowych (UODO)](https://uodo.gov.p
   - Who: Any sender, to consumers and businesses alike.
   - Law: Prawo komunikacji elektronicznej (Dz.U. 2024 poz. 1221), 398(1) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2024/1221/text.pdf), read 2026-12-29
   - «do celów przesyłania informacji handlowej w rozumieniu przepisów ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną»
-- Consent is required before sending. `europe/pl/prawo-komunikacji-elektronicznej/398(1)#2`
-  - Who: All electronic marketing.
-  - Law: Prawo komunikacji elektronicznej (Dz.U. 2024 poz. 1221), 398(1) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2024/1221/text.pdf), read 2026-12-29
-  - «do abonenta lub użytkownika końcowego, chyba że uprzednio wyraził on na to zgodę»
 - Consent may be given by the recipient providing an electronic address for the purpose of receiving commercial information at it. `europe/pl/prawo-komunikacji-elektronicznej/398(2)`
   - Who: All electronic marketing.
   - Law: Prawo komunikacji elektronicznej (Dz.U. 2024 poz. 1221), 398(2) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2024/1221/text.pdf), read 2026-12-29
@@ -266,6 +278,18 @@ Authorities: [Prezes Urzędu Ochrony Danych Osobowych (UODO)](https://uodo.gov.p
   - Who: Distance contracts.
   - Law: Ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244), 21(1) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf), read 2026-12-29
   - «Przedsiębiorca ma obowiązek przekazać konsumentowi potwierdzenie zawarcia umowy na odległość na trwałym nośniku w rozsądnym czasie po jej zawarciu»
+- If the price is personalised by automated decision-making, say so before the consumer is bound. `europe/pl/ustawa-o-prawach-konsumenta-t-j/12(1)(5a)`
+  - Who: Distance and off-premises contracts.
+  - Law: Ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244), 12(1)(5a) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf), read 2026-12-29
+  - «indywidualnym dostosowaniu ceny na podstawie zautomatyzowanego podejmowania decyzji, jeżeli przedsiębiorca takie stosuje»
+- A contract proposed by phone must be confirmed on paper or another durable medium; the consumer's acceptance counts only if recorded after receiving that confirmation. `europe/pl/ustawa-o-prawach-konsumenta-t-j/20(2)`
+  - Who: Telephone sales.
+  - Law: Ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244), 20(2) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf), read 2026-12-29
+  - «Oświadczenie konsumenta o zawarciu umowy jest skuteczne, jeżeli zostało utrwalone na papierze lub innym trwałym nośniku po otrzymaniu potwierdzenia»
+- From 27 September 2027, traders must also give the EU harmonised legal guarantee notice and, where a producer offers one, the durability guarantee label, among other new information. **[adopted, applies 2027-09-27]** `europe/pl/act-amending-the-unfair/1-3`
+  - Who: Traders selling to consumers.
+  - Law: Act amending the unfair practices and consumer rights acts (Dz.U. 2026 poz. 1353), 1-3 · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1353/text.pdf), read 2026-12-29
+  - «zharmonizowana informacja dotycząca zgodności towaru z umową – informację o zasadach przewidzianej przez prawo odpowiedzialności przedsiębiorcy za zgodność towaru z umową»
 
 ## withdrawal
 
@@ -277,9 +301,9 @@ Authorities: [Prezes Urzędu Ochrony Danych Osobowych (UODO)](https://uodo.gov.p
   - Who: Distance and off-premises contracts.
   - Law: Ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244), 29(1) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf), read 2026-12-29
   - «prawo to wygasa po upływie 12 miesięcy od dnia upływu terminu, o którym mowa w art. 27 ust. 1 albo 2»
-- Refund all payments, including delivery, within 14 days of receiving the withdrawal, by the same means unless agreed otherwise at no cost. `europe/pl/ustawa-o-prawach-konsumenta-t-j/32(1)-(2)`
+- Refund all payments, including delivery, within 14 days of the withdrawal, by the same means unless agreed otherwise at no cost. For goods, unless the trader collects them, it may wait until they or proof of dispatch arrive. `europe/pl/ustawa-o-prawach-konsumenta-t-j/32(1)-(3)`
   - Who: Traders.
-  - Law: Ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244), 32(1)-(2) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf), read 2026-12-29
+  - Law: Ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244), 32(1)-(3) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf), read 2026-12-29
   - «Przedsiębiorca ma obowiązek niezwłocznie, niepóźniej niż w terminie 14 dni od dnia otrzymania oświadczenia konsumenta o odstąpieniu od umowy, zwrócić konsumentowi wszystkie dokonane przez niego płatności»
 - No withdrawal from leisure, sport, cultural or entertainment services whose date or period of performance is set in the contract. `europe/pl/ustawa-o-prawach-konsumenta-t-j/38(1)(12)`
   - Who: Bookings and dated passes.
@@ -289,15 +313,22 @@ Authorities: [Prezes Urzędu Ochrony Danych Osobowych (UODO)](https://uodo.gov.p
   - Who: Apps and digital content sold for a price.
   - Law: Ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244), 38(1)(13) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf), read 2026-12-29
   - «rozpoczął świadczenie za wyraźną i uprzednią zgodą konsumenta, który został poinformowany przed rozpoczęciem świadczenia, że po spełnieniu świadczenia przez przedsiębiorcę utraci prawo odstąpienia od umowy»
-- If the consumer asked for performance to start early and then withdraws, they pay a proportionate part of the price. `europe/pl/ustawa-o-prawach-konsumenta-t-j/35`
+- A consumer who expressly asked for a service to start within the withdrawal period and then withdraws pays a proportionate part of the price. They pay nothing if the trader skipped the required request or information. `europe/pl/ustawa-o-prawach-konsumenta-t-j/35-36`
   - Who: Services started within the 14 days.
-  - Law: Ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244), 35 · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf), read 2026-12-29
+  - Law: Ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244), 35, 36 · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf), read 2026-12-29
   - «Kwotę zapłaty oblicza się proporcjonalnie do zakresu spełnionego świadczenia»
-- Draft only: the EU online withdrawal function (directive 2023/2673) is not yet in Polish law; the government bill UC169 was still pending. **[proposal]** `europe/pl/trade-article-on-the-uc169-bill/UC169`
-  - Who: Online interfaces.
-  - Law: Trade article on the UC169 bill, UC169 · [**secondary source, law not read**](https://commerce.legal/pl/prawo-e-commerce/przycisk-odstap-od-umowy-tutaj-co-musi-wdrozyc-sklep-internetowy-i-od-kiedy/), read 2026-12-29
-  - «Polska nie wdrożyła go jeszcze do ustawy o prawach konsumenta, ale prace legislacyjne trwają.»
-  - Note: Secondary source; the consolidated consumer act (Dz.U. 2026 poz. 1244) read here contains no withdrawal function. Verify UC169 status.
+- Not yet Polish law: draft UC169 would require a "withdraw from contract here" function for every distance contract. The government planned to adopt the draft in the first quarter of 2027. **[proposal]** `europe/pl/draft-amendment-of-the-consumer/UC169-(directive-2023/2673-CRD-art.-11a)`
+  - Who: Traders contracting through online interfaces.
+  - Law: Draft amendment of the Consumer Rights Act (UC169), UC169 (directive 2023/2673, CRD art. 11a) · [official text](https://www.gov.pl/web/premier/projekt-ustawy-o-zmianie-ustawy-o-prawach-konsumenta-oraz-ustawy-o-konsumenckiej-pozyczce-lombardowej), read 2026-12-29
+  - «funkcję odstąpienia od umowy, oznaczonej wyrazami „odstąp od umowy tutaj” lub w sposób równoznaczny»
+- No withdrawal for a paid service already fully performed with the consumer's prior express consent, after being told they would lose the right and acknowledging it. `europe/pl/ustawa-o-prawach-konsumenta-t-j/38(1)(1)`
+  - Who: Services bought at a distance or off premises.
+  - Law: Ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244), 38(1)(1) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf), read 2026-12-29
+  - «jeżeli przedsiębiorca wykonał w pełni usługę za wyraźną i uprzednią zgodą konsumenta, który został poinformowany przed rozpoczęciem świadczenia»
+- If withdrawal can be sent electronically, the consumer may also use the statutory form or a statement on the website, and the trader must confirm receipt on a durable medium without delay. `europe/pl/ustawa-o-prawach-konsumenta-t-j/30(3)-(4)`
+  - Who: Traders accepting electronic withdrawal.
+  - Law: Ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244), 30(3)-(4) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf), read 2026-12-29
+  - «Przedsiębiorca ma obowiązek niezwłocznie przesłać konsumentowi na trwałym nośniku potwierdzenie otrzymania»
 - *Opinion, not law.* Does a Polish online shop have to offer the withdrawal button from 19 June 2026 although Poland has not transposed directive 2023/2673? Maciej Tabert (Kancelaria Radców Prawnych Tabert Przyniczka (radca prawny), 2026-06-16): No: until a Polish act implements it, the duty does not bind traders, since an untransposed directive has no direct effect between private parties; shops should still prepare the interface. [Przycisk „Odstąp od umowy” od 19 czerwca 2026 — czy polski e-sklep musi go mieć?](https://tabert.pl/przycisk-odstap-od-umowy-2026-dyrektywa-2023-2673/)
 
 ## renewal
@@ -322,7 +353,7 @@ Authorities: [Prezes Urzędu Ochrony Danych Osobowych (UODO)](https://uodo.gov.p
   - Who: Open-ended contracts.
   - Law: Kodeks cywilny (t.j. Dz.U. 2026 poz. 795), 365[1] · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf), read 2026-12-29
   - «Zobowiązanie bezterminowe o charakterze ciągłym wygasa po wypowiedzeniu przez dłużnika lub wierzyciela z zachowaniem terminów umownych, ustawowych lub zwyczajowych»
-- For service contracts not otherwise regulated, mandate rules apply by analogy: the client may terminate at any time, paying for work done and, without important reason, damage. `europe/pl/kodeks-cywilny-t-j-dz-u-2026-poz/746(1)-750`
+- Services not otherwise regulated follow mandate rules by analogy. Unless the contract validly says otherwise, the client may terminate at any time, paying costs and for work done, plus damage if there is no important reason. `europe/pl/kodeks-cywilny-t-j-dz-u-2026-poz/746(1)-750`
   - Who: Services such as courses or training, unless a special regime applies.
   - Law: Kodeks cywilny (t.j. Dz.U. 2026 poz. 795), 746(1), 750 · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf), read 2026-12-29
   - «Dający zlecenie może je wypowiedzieć w każdym czasie.»
@@ -349,7 +380,7 @@ Authorities: [Prezes Urzędu Ochrony Danych Osobowych (UODO)](https://uodo.gov.p
   - Who: Consumer contracts.
   - Law: Kodeks cywilny (t.j. Dz.U. 2026 poz. 795), 385[3](10) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf), read 2026-12-29
   - «uprawniają kontrahenta konsumenta do jednostronnej zmiany umowy bez ważnej przyczyny wskazanej w tej umowie»
-- Digital content or services may be changed beyond conformity only if the contract allows it for stated reasons, free of charge; a significant negative change gives 30 days to terminate. `europe/pl/ustawa-o-prawach-konsumenta-t-j/43p-43q`
+- Digital content or services may be changed beyond conformity only if the contract allows it for stated reasons, free of charge; a significant negative change gives 30 days to terminate. The trader must announce it in advance on a durable medium; no termination right if the consumer may keep the unchanged version free. `europe/pl/ustawa-o-prawach-konsumenta-t-j/43p-43q`
   - Who: Apps and digital services.
   - Law: Ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244), 43p, 43q · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf), read 2026-12-29
   - «konsument może wypowiedzieć umowę bez zachowania terminu wypowiedzenia w ciągu 30 dni od dnia dokonania zmiany»
@@ -358,6 +389,11 @@ Authorities: [Prezes Urzędu Ochrony Danych Osobowych (UODO)](https://uodo.gov.p
   - Law: UOKiK press release of 25 August 2025, press release · [authority](https://uokik.gov.pl/en/price-hikes-on-autopilot-netflix-to-raise-fees-without-users-clear-approval), read 2026-12-29
   - «Absence of reaction to the fee increase message on consumer’s part was treated by Netflix as a consent to a higher fee.»
   - Note: Charges; decision not found.
+- New standard terms issued during a continuing contract bind only if properly delivered and the other party does not terminate at the next notice date. `europe/pl/kodeks-cywilny-t-j-dz-u-2026-poz/384[1]`
+  - Who: Subscriptions and other continuing contracts.
+  - Law: Kodeks cywilny (t.j. Dz.U. 2026 poz. 795), 384[1] · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf), read 2026-12-29
+  - «Wzorzec wydany w czasie trwania stosunku umownego o charakterze ciągłym wiąże drugą stronę, jeżeli zostały zachowane wymagania określone w art. 384»
+  - Note: Against consumers, unilateral change clauses must also survive the unfair terms rules.
 
 ## price-reduction
 
@@ -390,19 +426,15 @@ Authorities: [Prezes Urzędu Ochrony Danych Osobowych (UODO)](https://uodo.gov.p
   - «Zakazane jest stosowanie we wzorcach umów zawieranych z konsumentami niedozwolonych postanowień umownych»
 - UOKiK may fine up to 10% of the previous year's turnover for using unfair terms or harming collective consumer interests. `europe/pl/ustawa-o-ochronie-konkurencji-i/106(1)(3a)-(4)`
   - Who: Traders.
-  - Law: Ustawa o ochronie konkurencji i konsumentów (t.j. Dz.U. 2025 poz. 1714), 106(1)(3a), (4) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2025/1714/text.pdf), read 2026-12-29
-  - «3a) dopuścił się naruszenia zakazu określonego w art. 23a; 4) dopuścił się naruszenia zakazu określonego w art. 24.»
+  - Law: Ustawa o ochronie konkurencji i konsumentów (t.j. Dz.U. 2025 poz. 1714), 106(1)(3a)-(4) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2025/1714/text.pdf), read 2026-12-29
+  - «karę pieniężną w wysokości nie większej niż 10 % obrotu osiągniętego w roku obrotowym poprzedzającym rok nałożenia kary»
 
 ## guarantee
 
-- Goods: the trader is liable for non-conformity showing within 2 years of delivery, presumed to exist at delivery for those full 2 years. `europe/pl/ustawa-o-prawach-konsumenta-t-j/43c(1)`
+- Goods: the trader is liable for non-conformity showing within 2 years of delivery (longer if a longer use-by period was stated). A defect showing within 2 years is presumed present at delivery unless disproved or incompatible with the goods or defect. `europe/pl/ustawa-o-prawach-konsumenta-t-j/43c(1)`
   - Who: Sale and similar contracts for movables.
   - Law: Ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244), 43c(1) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf), read 2026-12-29
   - «Przedsiębiorca ponosi odpowiedzialność za brak zgodności towaru z umową istniejący w chwili jego dostarczenia i ujawniony w ciągu dwóch lat od tej chwili»
-- The presumption for goods lasts the two years, unless incompatible with the goods or the defect. `europe/pl/ustawa-o-prawach-konsumenta-t-j/43c(1)#2`
-  - Who: Goods.
-  - Law: Ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244), 43c(1) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf), read 2026-12-29
-  - «Domniemywa się, że brak zgodności towaru z umową, który ujawnił się przed upływem dwóch lat od chwili dostarczenia towaru, istniał w chwili jego dostarczenia»
 - One-off digital content or services: liable for defects showing within 2 years, presumed present at supply if showing within 1 year. `europe/pl/ustawa-o-prawach-konsumenta-t-j/43l(1)`
   - Who: Digital content and services.
   - Law: Ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244), 43l(1) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf), read 2026-12-29
@@ -431,6 +463,14 @@ Authorities: [Prezes Urzędu Ochrony Danych Osobowych (UODO)](https://uodo.gov.p
   - Who: Off-premises sellers.
   - Law: Ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244), 17a · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf), read 2026-12-29
   - «Przedsiębiorca nie może przyjąć płatności przed upływem terminu, o którym mowa w art. 27 ust. 1 albo 2»
+- From 27 September 2027, claims about future environmental performance need a public, verifiable plan checked regularly by an independent expert. **[adopted, applies 2027-09-27]** `europe/pl/act-amending-the-unfair/1-(art.-5(2)(6))`
+  - Who: All traders marketing to consumers.
+  - Law: Act amending the unfair practices and consumer rights acts (Dz.U. 2026 poz. 1353), 1 (art. 5(2)(6)) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1353/text.pdf), read 2026-12-29
+  - «formułowanie twierdzeń środowiskowych związanych z efektywnością środowiskową, która ma zostać osiągnięta w przyszłości, bez jasnych, obiektywnych»
+- Calling a product free is always unfair if the consumer has to pay anything beyond the unavoidable cost of responding, collecting or delivery. `europe/pl/ustawa-o-przeciwdziaaniu/7(20)`
+  - Who: All traders, including free trials and free classes.
+  - Law: Ustawa o przeciwdziałaniu nieuczciwym praktykom rynkowym (t.j. Dz.U. 2023 poz. 845), 7(20) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2023/845/text.pdf), read 2026-12-29
+  - «prezentowanie produktu jako „gratis”, „darmowy”, „bezpłatny” lub w podobny sposób, jeżeli konsument musi uiścić jakąkolwiek należność»
 
 ## complaints
 
@@ -494,10 +534,14 @@ Authorities: [Prezes Urzędu Ochrony Danych Osobowych (UODO)](https://uodo.gov.p
   - Who: Service providers.
   - Law: Ustawa o zapewnianiu spełniania wymagań dostępności niektórych produktów i usług przez podmioty gospodarcze (Dz.U. 2024 poz. 731), 85(1) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2024/731/text.pdf), read 2026-12-29
   - «mogą nadal obowiązywać w niezmienionej treści do dnia ich wygaśnięcia, jednak nie dłużej niż do dnia 28 czerwca 2030 r.»
-- Breaches carry fines of up to ten times the average monthly wage. `europe/pl/ustawa-o-zapewnianiu-speniania/73`
+- Breaches carry fines of up to ten times the average monthly wage, capped at 10% of the previous year's turnover. `europe/pl/ustawa-o-zapewnianiu-speniania/73`
   - Who: Economic operators.
   - Law: Ustawa o zapewnianiu spełniania wymagań dostępności niektórych produktów i usług przez podmioty gospodarcze (Dz.U. 2024 poz. 731), 73 · [official text](https://api.sejm.gov.pl/eli/acts/DU/2024/731/text.pdf), read 2026-12-29
-  - «w wysokości do dziesięciokrotności przeciętnego wynagrodzenia miesięcznego w gospodarce narodowej za rok poprzedzający»
+  - «w wysokości do dziesięciokrotności przeciętnego wynagrodzenia miesięcznego w gospodarce narodowej za rok poprzedzający … jednak nie większej niż 10 % obrotu»
+- E-commerce and other covered services must also give accessible information and keep websites and mobile apps perceivable, operable, understandable and robust, unless this is a disproportionate burden. `europe/pl/ustawa-o-zapewnianiu-speniania/12(2)-21`
+  - Who: Service providers other than micro-enterprises.
+  - Law: Ustawa o zapewnianiu spełniania wymagań dostępności niektórych produktów i usług przez podmioty gospodarcze (Dz.U. 2024 poz. 731), 12(2), 21 · [official text](https://api.sejm.gov.pl/eli/acts/DU/2024/731/text.pdf), read 2026-12-29
+  - «jednolitość stron internetowych i aplikacji mobilnych przez zapewnienie ich postrzegalności, funkcjonalności, zrozumiałości i kompatybilności»
 
 ## memberships
 
@@ -517,6 +561,10 @@ Authorities: [Prezes Urzędu Ochrony Danych Osobowych (UODO)](https://uodo.gov.p
   - Who: Health apps with professional care.
   - Law: Ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244), 3a · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf), read 2026-12-29
   - «Przepisów ustawy nie stosuje się do umów dotyczących usług zdrowotnych, które są świadczone przez pracowników służby zdrowia»
+- Since 5 November 2026 the UKE President is the Digital Services Act coordinator; UOKiK and KRRiT also supervise. Fines reach 6% of the provider's yearly worldwide turnover. `europe/pl/act-amending-the-act-on/15b-and-penalty-provisions`
+  - Who: Intermediary services: hosting, platforms, marketplaces.
+  - Law: Act amending the act on electronic services (Dz.U. 2026 poz. 1296), 15b and penalty provisions · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1296/text.pdf), read 2026-12-29
+  - «Koordynatorem do spraw usług cyfrowych jest Prezes UKE»
 
 ## ai
 

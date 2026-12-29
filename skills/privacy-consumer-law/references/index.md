@@ -23,7 +23,7 @@ Generated from the data files: do not edit.
 - [Estonia](europe/ee.md): 80 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Finland](europe/fi.md): 81 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [France](europe/fr.md): 251 rules, 5 opinions, 4 not read. Checked 2026-12-29
-- [Germany](europe/de.md): 118 rules, 3 opinions, 3 not read. Checked 2026-12-29
+- [Germany](europe/de.md): 262 rules, 2 opinions, 6 not read. Checked 2026-12-29
 - [Greece](europe/gr.md): 94 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Hungary](europe/hu.md): 91 rules, 2 opinions, 0 not read. Checked 2026-12-29
 - [Iceland](europe/is.md): 79 rules, 1 opinions, 2 not read. Checked 2026-12-29
@@ -36,7 +36,7 @@ Generated from the data files: do not edit.
 - [Malta](europe/mt.md): 77 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Netherlands](europe/nl.md): 112 rules, 1 opinions, 1 not read. Checked 2026-12-29
 - [Norway](europe/no.md): 94 rules, 2 opinions, 0 not read. Checked 2026-12-29
-- [Poland](europe/pl.md): 107 rules, 1 opinions, 0 not read. Checked 2026-12-29
+- [Poland](europe/pl.md): 119 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Portugal](europe/pt.md): 223 rules, 3 opinions, 4 not read. Checked 2026-12-29
 - [Romania](europe/ro.md): 101 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Slovakia](europe/sk.md): 84 rules, 1 opinions, 1 not read. Checked 2026-12-29
@@ -82,7 +82,7 @@ Compare all by question (EU and EEA countries):
 - [Alabama](us/al.md): 45 rules, 1 opinions, 1 not read. Checked 2026-12-29
 - [Alaska](us/ak.md): 31 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Arizona](us/az.md): 42 rules, 1 opinions, 0 not read. Checked 2026-12-29
-- [Arkansas](us/ar.md): 45 rules, 1 opinions, 0 not read. Checked 2026-12-29
+- [Arkansas](us/ar.md): 57 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [California](us/ca.md): 227 rules, 3 opinions, 2 not read. Checked 2026-12-29
 - [Colorado](us/co.md): 76 rules, 1 opinions, 1 not read. Checked 2026-12-29
 - [Connecticut](us/ct.md): 57 rules, 1 opinions, 0 not read. Checked 2026-12-29
@@ -103,14 +103,14 @@ Compare all by question (EU and EEA countries):
 - [Massachusetts](us/ma.md): 61 rules, 2 opinions, 0 not read. Checked 2026-12-29
 - [Michigan](us/mi.md): 46 rules, 0 opinions, 7 not read. Checked 2026-12-29
 - [Minnesota](us/mn.md): 53 rules, 1 opinions, 0 not read. Checked 2026-12-29
-- [Mississippi](us/ms.md): 40 rules, 1 opinions, 0 not read. Checked 2026-12-29
+- [Mississippi](us/ms.md): 41 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Missouri](us/mo.md): 30 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Montana](us/mt.md): 44 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Nevada](us/nv.md): 49 rules, 2 opinions, 2 not read. Checked 2026-12-29
 - [New Hampshire](us/nh.md): 25 rules, 0 opinions, 9 not read. Checked 2026-12-29
 - [New Jersey](us/nj.md): 44 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [New Mexico](us/nm.md): 34 rules, 1 opinions, 0 not read. Checked 2026-12-29
-- [New York](us/ny.md): 59 rules, 2 opinions, 0 not read. Checked 2026-12-29
+- [New York](us/ny.md): 69 rules, 2 opinions, 0 not read. Checked 2026-12-29
 - [North Carolina](us/nc.md): 44 rules, 0 opinions, 2 not read. Checked 2026-12-29
 - [North Dakota](us/nd.md): 27 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Ohio](us/oh.md): 31 rules, 0 opinions, 9 not read. Checked 2026-12-29
@@ -125,7 +125,7 @@ Compare all by question (EU and EEA countries):
 - [Utah](us/ut.md): 67 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Vermont](us/vt.md): 42 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Virginia](us/va.md): 55 rules, 1 opinions, 0 not read. Checked 2026-12-29
-- [Washington](us/wa.md): 54 rules, 1 opinions, 1 not read. Checked 2026-12-29
+- [Washington](us/wa.md): 85 rules, 1 opinions, 1 not read. Checked 2026-12-29
 - [West Virginia](us/wv.md): 31 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Wisconsin](us/wi.md): 34 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Wyoming](us/wy.md): 30 rules, 0 opinions, 0 not read. Checked 2026-12-29

@@ -8,11 +8,11 @@ Generated from tools/software.json: do not edit.
 
 **Must**
 
-- Every field has a purpose written down before it is collected, and only what that purpose needs is asked. [GDPR 5(1)](../acts/eu-privacy.md#gdpr-5-1)
+- Every field has a purpose decided before it is collected, only what that purpose needs is asked, and you can show it. [GDPR 5(1)](../acts/eu-privacy.md#gdpr-5-1), [GDPR 5(2)](../acts/eu-privacy.md#gdpr-5-2)
 - Every purpose has one legal basis: consent, contract, legal obligation, vital interest, public task or legitimate interest. [GDPR 6(1)](../acts/eu-privacy.md#gdpr-6-1)
-- Using old data for something new needs a compatibility test or a new consent, and people are told before. [GDPR 6(4)](../acts/eu-privacy.md#gdpr-6-4), [GDPR 13(3)](../acts/eu-privacy.md#gdpr-13-3)
+- Using old data for something new needs a compatibility test, a new consent or a law that allows it, and people are told before. [GDPR 6(4)](../acts/eu-privacy.md#gdpr-6-4), [GDPR 13(3)](../acts/eu-privacy.md#gdpr-13-3)
 - Keep a record of the processing, unless the exemption for smaller companies really covers you. [GDPR 30(1)](../acts/eu-privacy.md#gdpr-30-1), [GDPR 30(5) (current text)](../acts/eu-privacy.md#gdpr-30-5-current-text), [GDPR-2026-2835 1(2), new GDPR 30(5)](../acts/eu-privacy.md#gdpr-2026-2835-1-2-new-gdpr-30-5)
-- Assess the impact before starting anything likely to be of high risk: large amounts of health data, systematic scoring or tracking, new technology on vulnerable people. [GDPR 35(1)](../acts/eu-privacy.md#gdpr-35-1), [GDPR 35(3)](../acts/eu-privacy.md#gdpr-35-3), [GDPR 35(7)](../acts/eu-privacy.md#gdpr-35-7)
+- Assess the impact before starting anything likely to be of high risk: health data on a large scale, profiles that lead to serious decisions about people, watching public places. The authorities add other signs, such as new technology on children, patients or staff. [GDPR 35(1)](../acts/eu-privacy.md#gdpr-35-1), [GDPR 35(3)](../acts/eu-privacy.md#gdpr-35-3), [GDPR 35(7)](../acts/eu-privacy.md#gdpr-35-7), [WP248 III.B.a](../acts/eu-privacy.md#wp248-iii-b-a)
 
 **How we would build it**
 
@@ -38,10 +38,10 @@ The DPO asks: ROLE-1, ROLE-2, ROLE-3, ROLE-4, ROLE-5. National law: dpo, dpia-li
 
 **Must**
 
-- The notice is there when the data is collected, not after the form. [GDPR 13(1)](../acts/eu-privacy.md#gdpr-13-1), [GDPR 13(2)](../acts/eu-privacy.md#gdpr-13-2)
+- The notice is there when the data is collected, not after the form. It says who you are, why you use the data and on which legal basis, who receives it, whether it leaves the EEA, how long you keep it and which rights people have. [GDPR 13(1)](../acts/eu-privacy.md#gdpr-13-1), [GDPR 13(2)](../acts/eu-privacy.md#gdpr-13-2)
 - Plain words, easy to reach, readable by a child if children use the product. [GDPR 12(1)](../acts/eu-privacy.md#gdpr-12-1)
-- Data that came from somebody else (an import, a coach, an employer, an address book): tell the person at the first contact and at the latest within a month. [GDPR 14(3)](../acts/eu-privacy.md#gdpr-14-3)
-- The right to object is shown on its own, separate from the rest, at the first contact. [GDPR 21(4)](../acts/eu-privacy.md#gdpr-21-4)
+- Data that came from somebody else (an import, a coach, an employer, an address book): tell the person what you hold and where it came from. At the latest within a month, or before that in your first message to them or when you pass the data on. The exceptions are few. [GDPR 14(3)](../acts/eu-privacy.md#gdpr-14-3), [GDPR 14(1)-(2)](../acts/eu-privacy.md#gdpr-14-1-2), [GDPR 14(5)(b)](../acts/eu-privacy.md#gdpr-14-5-b)
+- The right to object is shown on its own, separate from the rest, at the latest at the first contact. [GDPR 21(4)](../acts/eu-privacy.md#gdpr-21-4)
 
 **How we would build it**
 
@@ -68,13 +68,14 @@ The DPO asks: INFO-1, INFO-2, INFO-3, SHOP-18. National law: language.
 
 - A clear act of the person: nothing ticked, switched on, assumed from silence or from scrolling. [GDPR 4(11)](../acts/eu-privacy.md#gdpr-4-11), [GDPR-recitals recital 32](../acts/eu-privacy.md#gdpr-recitals-recital-32), [EDPB-05-2020 para 86](../acts/eu-privacy.md#edpb-05-2020-para-86)
 - One yes for each purpose, apart from the terms and from the other purposes. [GDPR 7(2)](../acts/eu-privacy.md#gdpr-7-2), [EDPB-05-2020 para 60](../acts/forms-signatures.md#edpb-05-2020-para-60)
+- Before the yes, say who asks, for what, which data, and that it can be taken back. Name every other company that will use the data for itself: «our partners» is not enough. [GDPR 7(3)](../acts/eu-privacy.md#gdpr-7-3), [EDPB-05-2020 para 64](../acts/forms-signatures.md#edpb-05-2020-para-64), [EDPB-05-2020 para 65](../acts/forms-signatures.md#edpb-05-2020-para-65)
 - Saying no costs nothing that does not depend on that data. [GDPR 7(4)](../acts/eu-privacy.md#gdpr-7-4), [C-252-21 para 150](../acts/eu-privacy.md#c-252-21-para-150)
 - For health and other special data the yes is explicit: a sentence that says it, and an act that answers exactly that sentence. [GDPR 9(2)(a)](../acts/eu-privacy.md#gdpr-9-2-a), [EDPB-05-2020 para 93](../acts/eu-privacy.md#edpb-05-2020-para-93)
 - You can show who agreed, when, and to which words. [GDPR 7(1)](../acts/eu-privacy.md#gdpr-7-1), [EDPB-05-2020 para 108](../acts/forms-signatures.md#edpb-05-2020-para-108)
 
 **How we would build it**
 
-- A table where rows are only added: person, purpose, version of the text, language, given or withdrawn, time, screen and app version. Never a true or false on the profile alone.
+- A table where rows are only added: person, purpose, version of the text, language, given or withdrawn, time, screen and app version. Never a true or false on the profile alone. Rows end too: keep them while you use the consent, then only as long as a law or a claim needs the proof.
 - The texts live in versions and are never edited. A new text is a new version.
 - The current state is computed from the last row. Whoever sends or shares asks for that state in the same moment, not from a copied list.
 - A code by email or SMS strengthens the proof of who agreed. It is not required for a simple consent, and it does not repair a bad question.
@@ -100,8 +101,8 @@ The DPO asks: CONS-1, CONS-2, CONS-3, CONS-5, CONS-11. National law: marketing, 
 **Must**
 
 - Withdrawing is as easy as giving, in the same place, and people know it before they say yes. [GDPR 7(3)](../acts/eu-privacy.md#gdpr-7-3), [EDPB-05-2020 para 114-115](../acts/forms-signatures.md#edpb-05-2020-para-114-115)
-- The processing stops, and the data goes unless another basis, chosen from the start, covers it. [GDPR 17(1)](../acts/eu-privacy.md#gdpr-17-1)
-- Whoever received the data is told. [GDPR 19](../acts/eu-privacy.md#gdpr-19)
+- The processing stops, and the data goes unless another basis, chosen from the start, covers it. [GDPR 17(1)](../acts/eu-privacy.md#gdpr-17-1), [EDPB-05-2020 para 123](../acts/eu-privacy.md#edpb-05-2020-para-123)
+- Whoever received the data is told, unless that is impossible or out of proportion. [GDPR 19](../acts/eu-privacy.md#gdpr-19), [C-129-21 operative part 3](../acts/eu-privacy.md#c-129-21-operative-part-3)
 
 **How we would build it**
 
@@ -111,7 +112,7 @@ The DPO asks: CONS-1, CONS-2, CONS-3, CONS-5, CONS-11. National law: marketing, 
 **Done when**
 
 - Withdraw while a campaign is being sent: the person receives nothing more.
-- Count the taps to give and to withdraw. They match.
+- Count the taps to give and to withdraw. Withdrawing takes no more.
 
 **Seen too often**
 
@@ -128,7 +129,8 @@ The DPO asks: CONS-4.
 - Before writing or reading anything on the device, ask, unless it is strictly necessary for what the person requested. Apps and pixels too, not only cookies. [ePrivacy 5(3)](../acts/eu-privacy.md#eprivacy-5-3), [ePrivacy 5(3) second sentence](../acts/eu-privacy.md#eprivacy-5-3-second-sentence), [EDPB-2-2023 section 3.1](../acts/eu-privacy.md#edpb-2-2023-section-3-1)
 - It does not matter whether the information is personal data. [C-673-17 operative part 2](../acts/eu-privacy.md#c-673-17-operative-part-2)
 - Say what each one is for, how long it lasts and who else reads it. [C-673-17 operative part 3](../acts/eu-privacy.md#c-673-17-operative-part-3)
-- No wall that forces a yes. [EDPB-05-2020 para 39](../acts/eu-privacy.md#edpb-05-2020-para-39)
+- The authorities' reading: a wall that opens only with «accept» gives no valid consent, unless you also offer a really equivalent service without it. [EDPB-05-2020 para 39](../acts/eu-privacy.md#edpb-05-2020-para-39), [C-252-21 para 150](../acts/eu-privacy.md#c-252-21-para-150)
+- Changing one's mind is as easy as saying yes, at any time. [GDPR 7(3)](../acts/eu-privacy.md#gdpr-7-3)
 
 **How we would build it**
 
@@ -158,26 +160,26 @@ The DPO asks: CONS-8, CONS-9. National law: cookies.
 
 - When consent is the basis of an online service offered to a child, below the national age (between 13 and 16) a parent says yes. [GDPR 8(1)](../acts/eu-privacy.md#gdpr-8-1), [GDPR 8(1) second subparagraph](../acts/eu-privacy.md#gdpr-8-1-second-subparagraph)
 - Make a reasonable effort to check that it is the parent, in proportion to the risk. [GDPR 8(2)](../acts/eu-privacy.md#gdpr-8-2), [EDPB-05-2020 para 137, footnote 68](../acts/forms-signatures.md#edpb-05-2020-para-137-footnote-68)
-- The age for data consent says nothing about who can sign a contract. That is national law, and it is nearly always 18. [GDPR 8(3)](../acts/eu-privacy.md#gdpr-8-3)
-- Online platforms, unless micro or small, do not show minors adverts based on profiling. [DSA 28(2)](../acts/eu-platforms-ai-health.md#dsa-28-2), [DSA 19(1)](../acts/eu-platforms-ai-health.md#dsa-19-1)
+- The age for data consent says nothing about who can sign a contract. That is national law: read the national page. [GDPR 8(3)](../acts/eu-privacy.md#gdpr-8-3)
+- Online platforms, unless micro or small, show no adverts based on profiling to somebody who is minor with reasonable certainty. [DSA 28(2)](../acts/eu-platforms-ai-health.md#dsa-28-2), [DSA 19(1)](../acts/eu-platforms-ai-health.md#dsa-19-1)
 
 **How we would build it**
 
-- Ask the date of birth or the year with an empty field, before anything else is collected. Never «I am over 16».
+- Ask the date or the year of birth with an empty field, before anything else is collected, and keep only what you need from it. A bare «I am over 16» is for low risk only.
 - A table country → age of consent, with the date it was checked. Use the country of the person, not of the server.
-- Two different links to an adult: who consents for the data, who signs and pays. Often the same person, never the same record.
+- The age for contracts is nearly always 18, often with room for small everyday purchases. Two different links to an adult: who consents for the data, who signs and pays. Often the same person, never the same record.
 - The parent acts from their own address or device, sees what the child will share, and can see and stop it later.
-- On the birthday that changes the rules, ask the young person again.
+- On the birthday that changes the rules, write to the young person: the yes of the parent still holds, and now they can confirm it, change it or take it back.
 
 **Done when**
 
 - One account for each age and country at the border: 13, 14, 15, 16, 17, 18.
-- A child cannot reach the payment, and cannot go back and type another age.
+- A child cannot sign a subscription alone, and cannot go back and type another age.
 
 **Seen too often**
 
 - One age for the whole of Europe.
-- A child's subscription signed with the child's tick. The family can undo it.
+- A child's subscription signed with the child's tick. In many countries the family can undo it.
 
 The DPO asks: CONS-7, KIDS-1, KIDS-3, KIDS-4. National law: consent-age, contract-capacity, minors-online.
 
@@ -187,7 +189,7 @@ The DPO asks: CONS-7, KIDS-1, KIDS-3, KIDS-4. National law: consent-age, contrac
 
 **Must**
 
-- It is forbidden unless one of the listed exceptions applies. For an app it is nearly always explicit consent. [GDPR 9(1)](../acts/eu-privacy.md#gdpr-9-1), [GDPR 9(2)(a)](../acts/eu-privacy.md#gdpr-9-2-a)
+- It is forbidden unless one of the listed exceptions applies: for an app nearly always explicit consent. One of the ordinary legal bases is needed as well. [GDPR 9(1)](../acts/eu-privacy.md#gdpr-9-1), [GDPR 9(2)(a)](../acts/eu-privacy.md#gdpr-9-2-a), [C-667-21 operative part 3](../acts/eu-privacy.md#c-667-21-operative-part-3)
 - «Needed for the contract» is not one of the exceptions. [EDPB-05-2020 para 99](../acts/forms-signatures.md#edpb-05-2020-para-99)
 - Data that reveals health indirectly counts too: an order, a note, a pattern. [C-21-23 operative part 2](../acts/eu-privacy.md#c-21-23-operative-part-2), [GDPR 4(15)](../acts/eu-privacy.md#gdpr-4-15)
 - On a large scale it needs an impact assessment and, when it is at the heart of what you do, a data protection officer. [GDPR 35(3)](../acts/eu-privacy.md#gdpr-35-3), [GDPR 37(1)(c)](../acts/eu-privacy.md#gdpr-37-1-c)
@@ -197,7 +199,7 @@ The DPO asks: CONS-7, KIDS-1, KIDS-3, KIDS-4. National law: consent-age, contrac
 
 - Separate tables, separate permission, every read recorded with who and why.
 - Off by default for everybody, staff included. The person decides who sees it, one by one, with an end date.
-- Never in notifications, emails, logs, analytics events, crash reports, search indexes or prompts.
+- Never in notifications, emails, logs, analytics events, crash reports or search indexes. In the prompt of a model only if the person agreed to exactly that.
 - Ask at the moment of use («Do you want to add an injury?»), not at sign-up.
 
 **Done when**
@@ -218,11 +220,11 @@ The DPO asks: CONS-6, RISK-1, BIO-1, HEALTH-1. National law: special-data, dpia-
 
 **Must**
 
-- Answer within a month of the request, free. Two more months only for complex cases, and saying so within the first. [GDPR 12(3)](../acts/eu-privacy.md#gdpr-12-3), [GDPR 12(5)](../acts/eu-privacy.md#gdpr-12-5)
-- Give the data, why it is used, who received it, how long it stays, where it came from. [GDPR 15(1), (3)](../acts/eu-privacy.md#gdpr-15-1-3)
+- Answer within a month of the request, free. Two more months only for complex or many requests, and saying so within the first. [GDPR 12(3)](../acts/eu-privacy.md#gdpr-12-3), [GDPR 12(5)](../acts/eu-privacy.md#gdpr-12-5)
+- Give the data, why it is used, who received it (with the names, if the person asks), how long it stays, where it came from. [GDPR 15(1), (3)](../acts/eu-privacy.md#gdpr-15-1-3), [C-154-21 operative part](../acts/eu-privacy.md#c-154-21-operative-part)
 - What the person provided, handled on consent or contract, comes in a format another machine can read. [GDPR 20(1)](../acts/eu-privacy.md#gdpr-20-1), [GDPR 20(2)](../acts/eu-privacy.md#gdpr-20-2)
 - Do not reveal other people's data while doing it. [GDPR 15(4)](../acts/eu-privacy.md#gdpr-15-4)
-- Do not ask for an identity document from somebody already signed in. [EDPB-01-2022 para 73](../acts/eu-privacy.md#edpb-01-2022-para-73)
+- In real doubt about who is asking, ask only what is missing to recognise them. The authorities' reading: no copy of a document from somebody already signed in. [GDPR 12(6)](../acts/eu-privacy.md#gdpr-12-6), [EDPB-01-2022 para 73](../acts/eu-privacy.md#edpb-01-2022-para-73)
 
 **How we would build it**
 
@@ -247,11 +249,11 @@ The DPO asks: RIGHT-3.
 
 **Must**
 
-- Correct wrong data without delay. [GDPR 16](../acts/eu-privacy.md#gdpr-16)
-- Freeze data while a dispute about it is open. [GDPR 18(1)-(2)](../acts/eu-privacy.md#gdpr-18-1-2)
+- Correct wrong data and complete what is missing, without undue delay. [GDPR 16](../acts/eu-privacy.md#gdpr-16)
+- Freeze data when the person asks: while you check whether it is right, while an objection is open, or when they need it kept for a claim. [GDPR 18(1)-(2)](../acts/eu-privacy.md#gdpr-18-1-2)
 - Stop marketing at once when a person objects. No reasons, no balancing. [GDPR 21(2)-(3)](../acts/eu-privacy.md#gdpr-21-2-3)
-- For anything based on legitimate interest, stop unless you have compelling reasons for that person's case. [GDPR 21(1)](../acts/eu-privacy.md#gdpr-21-1)
-- Tell those who received the data. [GDPR 19](../acts/eu-privacy.md#gdpr-19)
+- For anything based on legitimate interest, when a person objects because of their own situation, stop unless you can show compelling reasons that weigh more or a legal claim needs it. [GDPR 21(1)](../acts/eu-privacy.md#gdpr-21-1)
+- After correcting, freezing or deleting, tell those who received the data, unless that is impossible or out of proportion. [GDPR 19](../acts/eu-privacy.md#gdpr-19)
 
 **How we would build it**
 
@@ -275,14 +277,14 @@ The DPO asks: RIGHT-4.
 **Must**
 
 - Erase without undue delay when the data is no longer needed, consent is withdrawn, the person objects and is right, or the use was unlawful. [GDPR 17(1)](../acts/eu-privacy.md#gdpr-17-1)
-- Keep only what a law obliges you to keep, or what a legal claim needs. Say which. [GDPR 17(3)](../acts/eu-privacy.md#gdpr-17-3)
-- Tell every recipient, and whoever copied what you made public. [GDPR 19](../acts/eu-privacy.md#gdpr-19), [GDPR 17(2)](../acts/eu-privacy.md#gdpr-17-2)
+- Keep only what a law obliges you to keep, what a legal claim needs or what another exception of the law covers. Tell the person which, within a month. [GDPR 17(3)](../acts/eu-privacy.md#gdpr-17-3), [GDPR 12(4)](../acts/eu-privacy.md#gdpr-12-4)
+- Tell every recipient, unless that is impossible or out of proportion. If you made the data public, take reasonable steps to tell whoever copied it or links to it. [GDPR 19](../acts/eu-privacy.md#gdpr-19), [GDPR 17(2)](../acts/eu-privacy.md#gdpr-17-2)
 
 **How we would build it**
 
 - Delete by the data map: tables, files, thumbnails, search index, caches, queues, logs, analytics, every vendor. Each one confirms, and what fails is tried again.
 - Rows a law makes you keep (invoices) move apart, stripped of what the law does not ask for, with their own end date and no access from the product.
-- Backups: do not open them to erase one person. Keep them for a short, stated time, and keep a list of deleted ids to apply again after a restore.
+- Backups: many teams do not open them to erase one person. Then keep them for a short time, tell the person how long, and keep a list of deleted ids to apply again after a restore.
 - Inside the app, not by email: the big app stores ask for it too.
 
 **Done when**
@@ -332,8 +334,8 @@ The DPO asks: KEEP-1.
 
 - Protection in proportion to the risk: encryption, pseudonyms, resilience, recovery, regular tests. [GDPR 32(1)](../acts/eu-privacy.md#gdpr-32-1), [GDPR 32(2)](../acts/eu-privacy.md#gdpr-32-2)
 - People who work for you touch data only on instruction. [GDPR 29](../acts/eu-privacy.md#gdpr-29), [GDPR 32(4)](../acts/eu-privacy.md#gdpr-32-4)
-- The most private setting is the default, and nothing becomes public without the person doing it. [GDPR 25(1)](../acts/eu-privacy.md#gdpr-25-1), [GDPR 25(2)](../acts/eu-privacy.md#gdpr-25-2)
-- A product with digital elements on the EU market reports exploited flaws and serious incidents since 11 September 2026. The other duties of the Cyber Resilience Act start on 11 December 2027. [CRA 14(1)-(2)](../acts/eu-platforms-ai-health.md#cra-14-1-2), [CRA 14(3)-(4)](../acts/eu-platforms-ai-health.md#cra-14-3-4), [CRA 71(2)](../acts/eu-platforms-ai-health.md#cra-71-2)
+- By default only the data each purpose needs is collected, used, kept and shown. Nothing opens to everybody unless the person does it. [GDPR 25(1)](../acts/eu-privacy.md#gdpr-25-1), [GDPR 25(2)](../acts/eu-privacy.md#gdpr-25-2)
+- Whoever makes an app, a program or a connected object for the EU market reports exploited flaws and severe incidents since 11 September 2026, with a first warning within 24 hours. The other duties of the Cyber Resilience Act start on 11 December 2027. [CRA 14(1)-(2)](../acts/eu-platforms-ai-health.md#cra-14-1-2), [CRA 14(3)-(4)](../acts/eu-platforms-ai-health.md#cra-14-3-4), [CRA 69(3)](../acts/eu-platforms-ai-health.md#cra-69-3), [CRA 71(2)](../acts/eu-platforms-ai-health.md#cra-71-2)
 
 **How we would build it**
 
@@ -363,7 +365,7 @@ The DPO asks: SAFE-1, SAFE-2, SAFE-3, SAFE-4, SAFE-6, SAFE-7.
 
 - Tell the authority within 72 hours of knowing, unless a risk for people is unlikely. In stages, if not everything is known. [GDPR 33(1)](../acts/eu-privacy.md#gdpr-33-1), [GDPR 33(3)-(4)](../acts/eu-privacy.md#gdpr-33-3-4)
 - A processor tells the controller without undue delay. [GDPR 33(2)](../acts/eu-privacy.md#gdpr-33-2)
-- If the risk is high, tell the people too, in plain words. [GDPR 34(1)](../acts/eu-privacy.md#gdpr-34-1)
+- If the risk is high, tell the people too, without undue delay and in plain words: what happened, what may follow, what you did, what they can do, whom to ask. [GDPR 34(1)](../acts/eu-privacy.md#gdpr-34-1), [GDPR 34(2)](../acts/eu-privacy.md#gdpr-34-2), [GDPR 34(3)](../acts/eu-privacy.md#gdpr-34-3)
 - Write down every breach, also those you do not notify. [GDPR 33(5)](../acts/eu-privacy.md#gdpr-33-5)
 
 **How we would build it**
@@ -389,10 +391,11 @@ The DPO asks: SAFE-5. National law: authorities, privacy-sanctions.
 
 **Must**
 
-- A binding contract with each processor: documented instructions, secrecy, security, sub-processors, help, deletion, audits. [GDPR 28(3)](../acts/eu-privacy.md#gdpr-28-3), [GDPR 28(3)(a)](../acts/eu-privacy.md#gdpr-28-3-a), [GDPR 28(3)(b)-(f)](../acts/eu-privacy.md#gdpr-28-3-b-f), [GDPR 28(3)(g)-(h)](../acts/eu-privacy.md#gdpr-28-3-g-h)
+- Only processors that offer sufficient guarantees, and a binding written contract with each: documented instructions, secrecy, security, sub-processors, help, deletion, audits. [GDPR 28(1)](../acts/eu-privacy.md#gdpr-28-1), [GDPR 28(9)](../acts/eu-privacy.md#gdpr-28-9), [GDPR 28(3)](../acts/eu-privacy.md#gdpr-28-3), [GDPR 28(3)(a)](../acts/eu-privacy.md#gdpr-28-3-a), [GDPR 28(3)(b)-(f)](../acts/eu-privacy.md#gdpr-28-3-b-f), [GDPR 28(3)(g)-(h)](../acts/eu-privacy.md#gdpr-28-3-g-h)
 - No sub-processor without your authorisation, and time to object to a new one. [GDPR 28(2)](../acts/eu-privacy.md#gdpr-28-2), [GDPR 28(4)](../acts/eu-privacy.md#gdpr-28-4)
-- Outside the EEA only with an adequacy decision, standard clauses or another tool of the law, and a real look at that country. [GDPR 44](../acts/eu-privacy.md#gdpr-44), [GDPR 45(1)](../acts/eu-privacy.md#gdpr-45-1), [GDPR 46(1)-(2)](../acts/eu-privacy.md#gdpr-46-1-2), [C-311-18 operative part 2](../acts/eu-privacy.md#c-311-18-operative-part-2)
-- A vendor that uses the data for its own purposes is not a processor: it needs its own basis, and people must know. [GDPR 28(10)](../acts/eu-privacy.md#gdpr-28-10)
+- Outside the EEA only to a country the Commission recognises, or with standard clauses or another tool of the law and a real look at that country. [GDPR 44](../acts/eu-privacy.md#gdpr-44), [GDPR 45(1)](../acts/eu-privacy.md#gdpr-45-1), [GDPR 46(1)-(2)](../acts/eu-privacy.md#gdpr-46-1-2), [C-311-18 operative part 2](../acts/eu-privacy.md#c-311-18-operative-part-2)
+- A vendor that uses the data for its own purposes is not a processor for that use: giving it the data needs a legal basis, and people must know. [GDPR 28(10)](../acts/eu-privacy.md#gdpr-28-10), [GDPR 6(1)](../acts/eu-privacy.md#gdpr-6-1), [GDPR 13(1)](../acts/eu-privacy.md#gdpr-13-1)
+- A social button, a pixel or a similar piece of others' code that sends your visitors' data to its maker: you answer together with them for collecting and sending it. You inform, and you ask for the consent. [C-40-17 operative part 2](../acts/eu-privacy.md#c-40-17-operative-part-2), [C-40-17 operative part 4](../acts/eu-privacy.md#c-40-17-operative-part-4)
 
 **How we would build it**
 
@@ -417,9 +420,11 @@ The DPO asks: INFO-4, VEND-1, VEND-2, VEND-3, VEND-4.
 **Must**
 
 - No decision with legal or similarly serious effects by software alone, except for a contract, a law or explicit consent. [GDPR 22(1)](../acts/eu-privacy.md#gdpr-22-1), [GDPR 22(2)-(3)](../acts/eu-privacy.md#gdpr-22-2-3)
-- A score that others follow almost always is already a decision. [C-634-21 operative part](../acts/eu-privacy.md#c-634-21-operative-part)
-- Explain in plain words the procedure and the criteria really applied to that person. [C-203-22 operative part 1](../acts/eu-privacy.md#c-203-22-operative-part-1)
-- Not on children, and not on health data without explicit consent. [GDPR-recitals recital 71](../acts/eu-privacy.md#gdpr-recitals-recital-71), [GDPR 22(4)](../acts/eu-privacy.md#gdpr-22-4)
+- With a contract or a consent, the person can reach a human, say what they think and contest the result. [GDPR 22(2)-(3)](../acts/eu-privacy.md#gdpr-22-2-3)
+- A score is already a decision when whoever receives it relies strongly on it. The Court said it of a credit score. [C-634-21 operative part](../acts/eu-privacy.md#c-634-21-operative-part)
+- When the person asks, explain in plain words the procedure and the criteria really applied to them. [C-203-22 operative part 1](../acts/eu-privacy.md#c-203-22-operative-part-1)
+- Health and other special data only with explicit consent or a law for a substantial public interest. [GDPR 22(4)](../acts/eu-privacy.md#gdpr-22-4)
+- The authorities' reading: as a rule, no such decisions about children. [GDPR-recitals recital 71](../acts/eu-privacy.md#gdpr-recitals-recital-71), [WP251 section V](../acts/eu-privacy.md#wp251-section-v)
 
 **How we would build it**
 
@@ -446,6 +451,7 @@ The DPO asks: RIGHT-5. National law: ai.
 - Consent before email, SMS, automated calls and similar messages. [ePrivacy 13(1)](../acts/eu-privacy.md#eprivacy-13-1)
 - Exception: your own customers, their address taken during a sale, your own similar products, a way out offered then and in every message. [ePrivacy 13(2)](../acts/eu-privacy.md#eprivacy-13-2)
 - Say who writes, with a valid address to say stop. [ePrivacy 13(4)](../acts/eu-privacy.md#eprivacy-13-4)
+- Calls made by a person: some countries ask for a yes before, others for a way to say no. Read the national page. [ePrivacy 13(3)](../acts/eu-privacy.md#eprivacy-13-3)
 
 **How we would build it**
 

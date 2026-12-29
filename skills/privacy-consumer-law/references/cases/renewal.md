@@ -43,3 +43,9 @@ Generated from the data files: do not edit.
   - Do: Index price-change clauses only to factors outside your control, and make them work downwards too.
   - Oberster Gerichtshof, 8 Ob 145/24t · § 6 Abs 1 Z 5 KSchG · [source](https://www.ris.bka.gv.at/Dokumente/Justiz/JJT_20250328_OGH0002_0080OB00145_24T0000_000/JJT_20250328_OGH0002_0080OB00145_24T0000_000.html), read 2026-12-29
   - «Die Lizenzvergabe erfolgt durch regelmäßige Ausschreibungen. Die Beklagte entscheidet selbst, welchen Sparten sie Priorität einräumt und wie viel sie für Lizenzen bietet.»
+- Amazon EU (Prime and video subscriptions, PL, 2023-12-06) [settled] `cases/east/85`
+  - What: Terms let the company change the price and other conditions for the next subscription period on its own. It agreed to stop using those clauses and to tell existing customers.
+  - Why: A new price or material term can apply to the next period only with the consumer's prior consent.
+  - Do: Do not auto-charge a renewal at a new price on the basis of a notice alone.
+  - UOKiK (President of the Office of Competition and Consumer Protection) · Polish consumer protection law, unfair contract terms · [source](https://uokik.gov.pl/en/change-in-subscription-terms-only-with-your-permission), read 2026-12-29
+  - «a new price or other new material terms of the contract may be introduced into the next subscription period only with the prior consent of the consumer»

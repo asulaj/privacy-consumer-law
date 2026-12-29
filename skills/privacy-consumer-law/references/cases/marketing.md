@@ -88,7 +88,7 @@ Generated from the data files: do not edit.
   - FTC staff guidance · FTC Act § 5; 16 CFR Part 255 · [source](https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking), read 2026-12-29
   - «you should disclose next to every overall or other summary rating that it includes reviewers who were given free products»
 - TikTok (video social network, EU, 2022-06-21) `cases/eu/55`
-  - What: TikTok added reporting of pushy ads and undisclosed branded content, a disclosure toggle, local-currency price for coins and 14-day withdrawal for coin purchases.
+  - What: TikTok committed to add reporting of pushy ads and undisclosed branded content, a disclosure toggle, local-currency price for coins and 14-day withdrawal for coin purchases.
   - Why: Users, especially children, must be able to recognise advertising and understand what virtual coins cost.
   - Do: Label sponsored content with a built-in toggle and show real-money prices next to virtual currency.
   - Consumer Protection Cooperation network with the European Commission, IP/22/3823 · Unfair Commercial Practices, Consumer Rights and Unfair Contract Terms Directives · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_22_3823/IP_22_3823_EN.pdf), read 2026-12-29
@@ -176,7 +176,7 @@ Generated from the data files: do not edit.
   - «flooding prospective customers with a barrage of commercial emails and failing to include the option to unsubscribe or opt-out»
 - Accor (hotels, FR, 2022-08-03), **EUR 600 000** [unknown] `cases/eu/37`
   - What: Booking and account forms sent the group newsletter with the consent box pre-ticked, and it failed to honour objections and access requests in time.
-  - Why: E-mail marketing needed prior consent; people's rights were not respected and data was not secured. The EDPB had required a more dissuasive GDPR fine. The text the EDPB published is headed draft decision; its summary confirms the GDPR part rose to EUR 500 000.
+  - Why: E-mail marketing needed prior consent, people's rights were not respected and data was not secured. The EDPB had required a more dissuasive fine.
   - Do: Leave marketing boxes empty, make unsubscribe work immediately, answer access requests within a month and never ask for ID copies by plain e-mail.
-  - CNIL (France), after EDPB binding decision 01/2022, SAN-2022-017 · CPCE Art. L34-5; GDPR Art. 12, 13, 15, 21(2) and 32 · [source](https://www.edpb.europa.eu/system/files/2022-08/cnil_final_decision_redacted_20220819_en.pdf), read 2026-12-29
-  - «€100,000 for the breach of the provisions of Article L. 34-5 of the CPCE and €500,000 for the Company's breaches of Articles 12.1, 12.3, 13, 15.1, 21.2 and 32»
+  - CNIL (France), after EDPB binding decision 01/2022, SAN-2022-017 · CPCE Art. L34-5; GDPR Art. 12, 13, 15, 21(2) and 32 · [source](https://www.cnil.fr/sites/default/files/atoms/files/deliberation_de_la_formation_restreinte_no_san-2022-017_du_3_aout_2022_concernant_la_societe_accor_sa.pdf), read 2026-12-29
+  - «100 000 (cent mille) euros au titre du manquement de la société à l’article L. 34- 5 du Code des postes et des communications électroniques»

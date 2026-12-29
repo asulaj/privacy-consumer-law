@@ -68,6 +68,12 @@ Generated from the data files: do not edit.
   - Do: Label a display-name field as a nickname unless you truly need the legal name.
   - Datatilsynet (Denmark), 2024-432-0041 · GDPR Art. 5(1)(c) · [source](https://www.datatilsynet.dk/afgoerelser/afgoerelser/2025/okt/datatilsynet-har-undersoegt-dr%E2%80%99s-obligatoriske-login), read 2026-12-29
   - «Vælg et profilnavn – Profilnavnet fungerer som et kaldenavn til din profil og du behøver derfor ikke at benytte dit rigtige navn»
+- not named by the authority (motor insurer, SK, 2025) [unknown] `cases/east/76`
+  - What: An applicant objected to being asked for the national identification number just to get an online car insurance quote. The authority rejected the complaint.
+  - Why: A statute on compulsory motor insurance lets insurers ask for it at quote stage to check vehicle data, claims history and fraud.
+  - Do: A sensitive identifier at quote stage needs a specific legal provision; write down which one before making the field required.
+  - Úrad na ochranu osobných údajov SR · GDPR Art. 6(1)(c); Act No. 381/2001 · [source](https://dataprotection.gov.sk/files/annual-reports/uoou_sprava-stave-ochrany-osobnych-udajov_2025.pdf), read 2026-12-29
+  - «spracúvanie rodného čísla je zákonné podľa čl. 6 ods. 1 písm. c) Nariadenia»
 - not named by the authority (businesses answering requests, US-CA, 2024) [unknown] `cases/us/56`
   - What: Enforcement advisory with worked scenarios on how much a business may ask for when a consumer makes a privacy request.
   - Why: Asking for more than the purpose needs is itself a breach of data minimisation, also in request forms. The advisory is not binding law.

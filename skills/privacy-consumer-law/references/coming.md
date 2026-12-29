@@ -143,8 +143,11 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - US-LA · The attorney general alone enforces the privacy act, as an unfair trade practice without private action. `us/la/louisiana-data-privacy-act-r-s/51:1780.15(A)-(C)`
 - US-LA · Under the privacy act, data of a known child under 13 is sensitive and is processed under COPPA rules. `us/la/louisiana-data-privacy-act-r-s/51:1780.11-and-1780.14(A)(2)(d)`
 - US-NH · From 1 January 2027 a controller may not sell a child's personal data. `us/nh/rsa-507-h/507-H:6-I(e-1)`
-- US-NY · Age assurance before private messaging and other listed features; by default unconnected adults cannot contact or view minors. Under 13, a parent approves connections. `us/ny/safe-by-design-act-ch-58-of-2026/GBS-art.-45-B-s-1540`
+- US-NY · Age assurance before private messaging, profile viewing, tagging, location and similar features; by default unconnected adults cannot contact or view a minor. Under 13, a parent approves every connection. `us/ny/safe-by-design-act-ch-58-of-2026/GBS-art.-45-B-s-1540`
 - US-NY · For minors, parents get a way to set a monthly spending limit (or opt out of setting one) and to see the transaction history. `us/ny/safe-by-design-act/GBS-s-1540(9)`
+- US-NY · From 2027, platforms with algorithmic feeds, autoplay or infinite scroll must show every New York user a mental health warning: 10 seconds on first use each day, 30 seconds after three hours and then hourly, with no skip. `us/ny/general-business-law-art-45-a/ss-1521-1522`
+- US-NY · Integrated AI companions must be off by default for minors and need age assurance first; only a parent can turn them on. `us/ny/safe-by-design-act/GBS-s-1540(7)`
+- US-NY · Large frontier AI developers must publish a framework for managing catastrophic risks (RAISE Act). It does not apply to businesses that only use such models. `us/ny/general-business-law-art-44-b/s-1421`
 - US-NY · No unsafe features (claiming to be human, personal relationship, flattery, old personal data) unless age assurance shows the user is not under 18. `us/ny/unsafe-ai-companion-features-for/GBS-art.-48-s-1801`
 - US-OK · A child is under 13. Known child data is sensitive data processed under COPPA; COPPA verifiable parental consent satisfies parental consent. The act gives teens no extra protection. `us/ok/sb-546-2026-oklahoma-data/§§-300(5)-316`
 - US-OK · Answer requests within 45 days, extendable once by 45 days; free up to twice a year. `us/ok/sb-546-2026-oklahoma-data/§-302`
@@ -183,10 +186,11 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - US-VT · From 2027, register within 30 days of qualifying and by July 1 yearly, pay $900 and keep a $20,000 bond. `us/vt/vermont-data-broker-law-act-138/9-V.S.A.-2446(a)-(from-2027)`
 - US-VT · Give the Attorney General (or Financial Regulation for its licensees) a preliminary notice within 14 business days, or when consumers are told if sooner. `us/vt/vermont-security-breach-notice/9-V.S.A.-2435(b)(3)` (a rule in force that changes)
 - US-VT · Notify consumers as fast as possible and no later than 45 days after discovery. `us/vt/vermont-security-breach-notice/9-V.S.A.-2435(b)(1)` (a rule in force that changes)
+- US-WA · From 2027, breaking the companion chatbot chapter is a Consumer Protection Act violation, so both the attorney general and people injured in business or property can sue. `us/wa/ai-companion-chatbots-rcw-19-440/19.440.060`
 - US-WA · From 2027, companion chatbot operators must disclose clearly that it is AI and not human at the start and at least every three hours, and stop it claiming to be human. `us/wa/ai-companion-chatbots-rcw-19-440/19.440.030`
 - US-WA · From 2027, companion chatbots must not use manipulative engagement on minors, such as prompting them to return for emotional support, guilt when they leave, or purchases to keep the relationship. `us/wa/ai-companion-chatbots-rcw-19-440/19.440.040(1)(c)`
-- US-WA · From 2027, companion chatbots need a published protocol that detects suicidal ideation or self-harm, refers users to crisis resources and prevents encouraging content. `us/wa/ai-companion-chatbots-rcw-19-440/19.440-(2026-c-168-s-5)`
-- US-WA · From 2027, where the operator knows the user is a minor or the chatbot is directed to minors: AI notice at start and at least hourly, and reasonable measures against sexually explicit or suggestive content. `us/wa/ai-companion-chatbots-rcw-19-440/19.440.040`
+- US-WA · From 2027, companion chatbots need a published protocol that detects suicidal thoughts and self-harm (eating disorders included), refers users to a crisis line, and prevents content that encourages or describes self-harm. Without it the chatbot may not be offered. `us/wa/ai-companion-chatbots-rcw-19-440/19.440.050`
+- US-WA · From 2027, where the operator knows the user is a minor or the chatbot is directed to minors: AI notice at start and at least hourly, and reasonable measures against sexually explicit or suggestive content. `us/wa/ai-companion-chatbots-rcw-19-440/19.440.040(1)(a)-(b)`
 
 ## 2027-01-02
 
@@ -212,11 +216,11 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - ES · From 25 January 2027 new consumer credit rules cover instalments and pay-later. Outside them: a delay given by the seller alone, with no interest or cost, paid within 50 days (14 days for large firms selling online). `europe/es/rdl-44-2026-on-consumer-credit/4(h)-(i)-and-final-provision-14`
 - US-NY · Only the Attorney General enforces the feed rules: injunction, restitution and up to $5,000 per violation. `us/ny/general-business-law/s-1508`
 - US-NY · The SAFE for Kids Act covers platforms where a personalised feed of user content is a significant part of the service; a minor is anyone under 18. `us/ny/general-business-law/s-1500`
-- US-NY · Under-18s get no algorithmic feed without parental consent, and no notifications from midnight to 6 a.m. without it. Final rules apply with the Act. `us/ny/safe-for-kids-act-and-attorney/GBS-art.-45`
+- US-NY · Under-18s get no algorithmic feed without verifiable parental consent, and no notifications about the feed from midnight to 6 a.m. (Eastern) without it. Age data is deleted right after the check. `us/ny/safe-for-kids-act-and-attorney/GBS-art.-45`
 
 ## 2027-02-01
 
-- US-WA · From 1 February 2027, providers of generative image, video or audio systems with over 1,000,000 monthly users must embed provenance data in what their system creates or materially alters. `us/wa/ai-content-provenance-rcw-19-435/19.435-(2026-c-167-s-2)`
+- US-WA · From 1 February 2027, providers of generative image, video or audio systems with over 1,000,000 monthly users must, as far as commercially and technically reasonable, embed provenance data in what the system creates or materially alters, and make it hard to remove. `us/wa/ai-content-provenance-rcw-19-435/19.435.020`
 
 ## 2027-02-05
 
@@ -327,6 +331,7 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - US-LA · From 1 July 2027, developers check age category and parental consent through the store, apply age limits and notify stores of significant changes; they must not sell age data or enforce terms against unconsented minors. `us/la/r-s-51-1771-1775/51:1773`
 - US-MN · From 1 July 2027 a child or parent may sue; for reckless or knowing violations, actual damages or $10,000, whichever is greater. `us/mn/prohibiting-social-media/325M.40-subd.-9`
 - US-MN · From 1 July 2027 covered platforms must estimate users' age, get verifiable parental consent for accounts of children 15 and under, default to most private settings and show them no addictive features or targeted ads. `us/mn/prohibiting-social-media/325M.40-subd.-3-5`
+- US-NY · Show the total ticket cost with all fees in the listing before the ticket is selected. `us/ny/arts-and-cultural-affairs-law/s-25.07(4)` (a rule in force that changes)
 - US-SD · From 1 July 2027 a social media service with over 100 million monthly active users must give residents, on request, a portable copy of their personal data and offer an interoperability interface. No age-specific rule. `us/sd/sdcl-ch-53-12-as-amended-by-2026/53-12-(new-sections-SB-111-§§-3-4-9)`
 
 ## 2027-08-01
@@ -343,6 +348,8 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 
 ## 2027-09-27
 
+- PL · From 27 September 2027, claims about future environmental performance need a public, verifiable plan checked regularly by an independent expert. `europe/pl/act-amending-the-unfair/1-(art.-5(2)(6))`
+- PL · From 27 September 2027, traders must also give the EU harmonised legal guarantee notice and, where a producer offers one, the durability guarantee label, among other new information. `europe/pl/act-amending-the-unfair/1-3`
 - PL · From 27 September 2027: generic environmental claims without proven performance, offset-based neutrality claims and uncertified sustainability labels are banned. `europe/pl/ustawa-z-4-wrzesnia-2026-r-o/1(5)-3`
 
 ## 2027-10-01
@@ -518,6 +525,8 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 
 ## Adopted, no date yet
 
+- DE · Apps with a recognised youth protection programme or their own suitable technical means will have to respect the age set in the phone's youth protection setting. Age data read from it may be used only for this and must be deleted after each access. `europe/de/jugendmedienschutz-staatsvertrag/12a(2)-12b(1)`
+- DE · Providers of operating systems commonly used by minors will have to build in a youth protection setting with an age choice. The duty starts one year after the media regulator KJM publishes its decision naming the systems; devices already in production get longer. `europe/de/jugendmedienschutz-staatsvertrag/12`
 - IE · Not yet in force: once commenced, gambling licensees may not advertise with material likely to be attractive to children or to encourage them to gamble. `europe/ie/gambling-regulation-act-2024/148`
 - IE · Not yet in force: once commenced, gambling licensees may not offer an inducement to a specific person or group, and general inducements are restricted. `europe/ie/gambling-regulation-act-2024/157(1)-(2)`
 - IT · Adopted, not yet operative: AGCOM can fine platforms that do not follow the age limit, order them to comply within 20 days and then block the site or platform. `europe/it/d-l-190-2026-as-converted/7-bis(7)`
@@ -541,9 +550,7 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 
 ## Stopped by a court
 
-- US-AR · Act 689's age verification and parental consent duties for social media were permanently enjoined on 31 March 2025; Arkansas appealed (8th Cir. No. 25-1889). `us/ar/social-media-safety-act-act-689/§-4-88-1401-et-seq.`
-- US-AR · Act 900 would require under-16 age verification, addictive-practice limits, night notification silence, quarterly audits and parent dashboards; enforcement against NetChoice members was preliminarily enjoined on 20 April 2026. `us/ar/social-media-safety-act-act-689/Act-900-of-2025;-NetChoice-v.-Griffin-No.-5:25-cv-5140`
-- US-AR · Act 901 creates liability for designs or algorithms that cause under-16s to buy drugs, develop eating disorders, attempt suicide or become addicted; enforcement against NetChoice members was preliminarily enjoined on 15 December 2025. `us/ar/act-901-of-2025/§§-4-88-1501-to-1503`
+- US-AR · A federal court permanently enjoined the 2023 age verification and parental consent law on 31 March 2025; the state appealed. The injunction protects the plaintiff's members (NetChoice), not every company. `us/ar/social-media-safety-act-act-689/§-4-88-1401-et-seq.`
 - US-CA · Four Design Code limits on using children's data (harmful use, default profiling, unnecessary data, new purposes) and its dark pattern ban are blocked by a federal court. The limits on location data and on reusing age data are not blocked. `us/ca/california-age-appropriate/Civ.-Code-1798.99.31(b)(1)-(4)-(7)`
 - US-CA · The Design Code duty to write a data protection impact assessment for services likely used by children cannot be enforced: a federal court has blocked it since 2024. `us/ca/california-age-appropriate/Civ.-Code-1798.99.31(a)(1)-(2)`
 - US-CA · The ban on sending minors notifications at night (midnight to 6 am) and in school hours (8 am to 3 pm, Monday to Friday, September to May) without a parent's consent is blocked by a federal court. `us/ca/sb-976/HSC-27002(a)`
@@ -571,6 +578,7 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - CZ · Digital economy act (DSA; ČTÚ supervision) was passed on 15 December 2026 and signed on 21 December; publication was pending. `europe/cz/government-bill-on-the-digital/print-69`
 - CZ · The Czech AI act (ČTÚ as main market surveillance authority) was approved by the government in November 2026 but not adopted. `europe/cz/government-ai-bill/bill`
 - DE · Government plan of October 2026, not law: until the EU sets an age, under-13s would in principle be barred from social networks, child-appropriate services excepted, with graduated limits for 13 to 18. `europe/de/federal-government-key-points-on/press-release-14-October-2026`
+- DE · Plan, not law: on 2 December 2026 the federal cabinet adopted a bill to repeal the distance-teaching act. Until parliament passes it the act applies in full, so courses still need approval. `europe/de/bill-to-modernise-distance/cabinet-decision-2-December-2026`
 - DK · A national 15-year age limit for access to the large social media services was put out for public consultation on 7 September 2026, expected to be introduced in early 2027 and to apply from 1 July 2027. It is not law. `europe/dk/udkast-til-lov-om-en-aldersgrnse/Press-release-of-7-September-2026`
 - FI · A December 2026 working group proposal would raise the social media age limit above 13 (GDPR allows up to 16); the minister expects a later government to decide. Not law. `europe/fi/stm-working-group-report-as/21.12.2026`
 - FI · No social media age ban is in force. A ministry working group's June 2026 interim report discusses options, including a separate act, which it notes could likely target only children and guardians, not platforms. `europe/fi/stm-working-group-interim-report/5.1.1.1`
@@ -599,8 +607,8 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - NO · Government position stated in the Storting (20 October 2026): the social media limit applies from 1 January of the year the child turns 16. `europe/no/stortinget-debate-20-october-2026/speech`
 - NO · Proposal (consultation of 7 July 2025) to raise the age for a child's own consent from 13 to 15, also for providers established in other EEA states; not enacted. `europe/no/justisdepartementet-hringsnotat/§-5-(draft)`
 - PL · Bill passed by the Sejm on 18 December 2026, not yet law: services sharing pornography must verify age so minors cannot access it; UKE keeps a blocking register. `europe/pl/ustawa-o-ochronie-maoletnich/1`
-- PL · Draft only: the EU online withdrawal function (directive 2023/2673) is not yet in Polish law; the government bill UC169 was still pending. `europe/pl/trade-article-on-the-uc169-bill/UC169`
-- PL · Government draft in consultation (23 November 2026): no social media accounts under 15 and mandatory effective age verification by platforms, with fines. Not law. `europe/pl/draft-law-on-social-media-for/draft`
+- PL · Government draft in consultation (23 November 2026): no social media accounts under 15 and mandatory effective age verification by platforms, with fines. Not law. Planned fines: up to 6% of yearly worldwide turnover. `europe/pl/draft-law-on-social-media-for/draft`
+- PL · Not yet Polish law: draft UC169 would require a "withdraw from contract here" function for every distance contract. The government planned to adopt the draft in the first quarter of 2027. `europe/pl/draft-amendment-of-the-consumer/UC169-(directive-2023/2673-CRD-art.-11a)`
 - PT · Bill, not law: social networks alone only from 16; from 13 to 15 with express and verified parental consent. Approved in general, still in committee. In December 2026 the European Commission blocked it for 12 months because of its own proposal, the EU Kids Act. `europe/pt/projeto-de-lei-sobre-protecao-de/Projeto-de-Lei-398/XVII/1.ª-(PSD)-not-yet-law`
 - RO · Proposal, not law: a deepfake content bill passed the Senate and was sent back to Chamber of Deputies committees. No national AI Act implementing law was found. `europe/ro/pl-x-nr-471-2023-on-deepfake/bill`
 - RO · Proposal, not law: platforms would have to keep under-16s out of public social features, with age checks. `europe/ro/propunere-legislativa-pl-x-364/title-and-art.-1`

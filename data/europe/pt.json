@@ -441,10 +441,10 @@
    "article": "items 1-9 of the list (Regulamento n.º 1/2018)",
    "status": "in force",
    "source": "regulator",
-   "url": "https://www.cnpd.pt/organizacoes/outras-obrigacoes/avaliacao-de-impacto/",
-   "quote": "É ainda obrigatória a realização de uma AIPD nas situações listadas no Regulamento 798/2018 da CNPD, de acordo com o n.º 4 do artigo 35.º do RGPD.",
+   "url": "https://www.cnpd.pt/umbraco/surface/cnpdDecision/download/121818",
+   "quote": "Tratamento de informação decorrente da utilização de dispositivos eletrónicos que transmitam, por redes de comunicação, dados pessoais relativos à saúde",
    "read": "2026-12-29",
-   "note": "The quote proves the duty; the nine items were read whole in the official PDF, which is encrypted: https://www.cnpd.pt/umbraco/surface/cnpdDecision/download/121818. The other two items are special data collected indirectly when people cannot be informed, and special data for archives, research or statistics. The list adds to GDPR art. 35(3) and says it is not exhaustive."
+   "note": "The quote is item 1. The other two items are special data collected indirectly when people cannot be informed, and special data for archives, research or statistics. The list adds to GDPR art. 35(3) and says it is not exhaustive."
   },
   {
    "topic": "dpia-list",
@@ -2622,11 +2622,11 @@
    "law": "Lei n.º 39/2012 (technical responsibility in gyms and health clubs)",
    "article": "1 and 4",
    "status": "in force",
-   "source": "regulator",
-   "url": "https://ipdj.gov.pt/desporto/formacao-e-certificacao/tecnico-de-exercicio-fisico",
-   "quote": "aprova o regime da responsabilidade técnica pela direção e orientação das atividades desportivas desenvolvidas nas instalações desportivas que prestam serviços desportivos na área da manutenção da condição física (fitness)",
+   "source": "official",
+   "url": "https://files.diariodarepublica.pt/1s/2012/08/16600/0474804753.pdf",
+   "quote": "Pelo menos um diretor técnico (DT) que assuma a direção e responsabilidade pelas atividades desportivas que decorrem na instalação",
    "read": "2026-12-29",
-   "note": "The quote only names the law. Article read in the official PDF, which is encrypted (https://files.diariodarepublica.pt/1s/2012/08/16600/0474804753.pdf): «Pelo menos um diretor técnico (DT) que assuma a direção e responsabilidade pelas atividades desportivas que decorrem na instalação». Changes by DL 102/2017 and DL 9/2021 were read too; no consolidated text could be opened."
+   "note": "Changes by DL 102/2017 and DL 9/2021 were read too; no consolidated text could be opened."
   },
   {
    "topic": "memberships",
@@ -2635,11 +2635,11 @@
    "law": "Lei n.º 39/2012 (technical responsibility in gyms and health clubs)",
    "article": "16, 17(2), 19(2) and 21(2)",
    "status": "in force",
-   "source": "regulator",
-   "url": "https://ipdj.gov.pt/desporto/formacao-e-certificacao/tecnico-de-exercicio-fisico",
-   "quote": "aprova o regime da responsabilidade técnica pela direção e orientação das atividades desportivas desenvolvidas nas instalações desportivas que prestam serviços desportivos na área da manutenção da condição física (fitness)",
+   "source": "official",
+   "url": "https://files.diariodarepublica.pt/1s/2012/08/16600/0474804753.pdf",
+   "quote": "devem ser afixados, em local bem visível para os utentes, a identificação do ou dos DT e o horário de permanência daquele ou daqueles na mesma",
    "read": "2026-12-29",
-   "note": "The quote only names the law. Article read in the official PDF, which is encrypted (https://files.diariodarepublica.pt/1s/2012/08/16600/0474804753.pdf): «devem ser afixados, em local bem visível para os utentes, a identificação do ou dos DT e o horário de permanência daquele ou daqueles na mesma». Changes by DL 102/2017 and DL 9/2021 were read too; no consolidated text could be opened."
+   "note": "Changes by DL 102/2017 and DL 9/2021 were read too; no consolidated text could be opened."
   },
   {
    "topic": "memberships",
@@ -2648,11 +2648,11 @@
    "law": "Lei n.º 39/2012 (technical responsibility in gyms and health clubs)",
    "article": "17(1)",
    "status": "in force",
-   "source": "regulator",
-   "url": "https://ipdj.gov.pt/desporto/formacao-e-certificacao/tecnico-de-exercicio-fisico",
-   "quote": "aprova o regime da responsabilidade técnica pela direção e orientação das atividades desportivas desenvolvidas nas instalações desportivas que prestam serviços desportivos na área da manutenção da condição física (fitness)",
+   "source": "official",
+   "url": "https://files.diariodarepublica.pt/1s/2012/08/16600/0474804753.pdf",
+   "quote": "As instalações desportivas onde decorram atividades abrangidas pela presente lei devem dispor de um seguro nos termos do disposto no artigo 14.º do Decreto-Lei n.º 10/2009, de 12 de janeiro",
    "read": "2026-12-29",
-   "note": "The quote only names the law. Article read in the official PDF, which is encrypted (https://files.diariodarepublica.pt/1s/2012/08/16600/0474804753.pdf): «As instalações desportivas onde decorram atividades abrangidas pela presente lei devem dispor de um seguro nos termos do disposto no artigo 14.º do Decreto-Lei n.º 10/2009, de 12 de janeiro». Changes by DL 102/2017 and DL 9/2021 were read too; no consolidated text could be opened. The cover is set in DL 10/2009, not opened here."
+   "note": "Changes by DL 102/2017 and DL 9/2021 were read too; no consolidated text could be opened. The cover is set in DL 10/2009, not opened here."
   },
   {
    "topic": "memberships",
@@ -2661,11 +2661,11 @@
    "law": "Lei n.º 39/2012 (technical responsibility in gyms and health clubs)",
    "article": "20",
    "status": "in force",
-   "source": "regulator",
-   "url": "https://ipdj.gov.pt/desporto/formacao-e-certificacao/tecnico-de-exercicio-fisico",
-   "quote": "aprova o regime da responsabilidade técnica pela direção e orientação das atividades desportivas desenvolvidas nas instalações desportivas que prestam serviços desportivos na área da manutenção da condição física (fitness)",
+   "source": "official",
+   "url": "https://files.diariodarepublica.pt/1s/2012/08/16600/0474804753.pdf",
+   "quote": "pode ser impedido o acesso ou permanência nas instalações desportivas a quem se recuse, sem causa legítima, pagar os serviços utilizados ou consumidos",
    "read": "2026-12-29",
-   "note": "The quote only names the law. Article read in the official PDF, which is encrypted (https://files.diariodarepublica.pt/1s/2012/08/16600/0474804753.pdf): «pode ser impedido o acesso ou permanência nas instalações desportivas a quem se recuse, sem causa legítima, pagar os serviços utilizados ou consumidos». Changes by DL 102/2017 and DL 9/2021 were read too; no consolidated text could be opened."
+   "note": "Changes by DL 102/2017 and DL 9/2021 were read too; no consolidated text could be opened."
   },
   {
    "topic": "memberships",
@@ -2674,11 +2674,11 @@
    "law": "Lei n.º 39/2012 (technical responsibility in gyms and health clubs)",
    "article": "18",
    "status": "in force",
-   "source": "regulator",
-   "url": "https://ipdj.gov.pt/desporto/formacao-e-certificacao/tecnico-de-exercicio-fisico",
-   "quote": "aprova o regime da responsabilidade técnica pela direção e orientação das atividades desportivas desenvolvidas nas instalações desportivas que prestam serviços desportivos na área da manutenção da condição física (fitness)",
+   "source": "official",
+   "url": "https://files.diariodarepublica.pt/1s/2012/08/16600/0474804753.pdf",
+   "quote": "é vedado recomendar ou comercializar quaisquer substâncias ou métodos que constem da lista de substâncias e métodos proibidos",
    "read": "2026-12-29",
-   "note": "The quote only names the law. Article read in the official PDF, which is encrypted (https://files.diariodarepublica.pt/1s/2012/08/16600/0474804753.pdf): «é vedado recomendar ou comercializar quaisquer substâncias ou métodos que constem da lista de substâncias e métodos proibidos». Changes by DL 102/2017 and DL 9/2021 were read too; no consolidated text could be opened."
+   "note": "Changes by DL 102/2017 and DL 9/2021 were read too; no consolidated text could be opened."
   },
   {
    "topic": "memberships",

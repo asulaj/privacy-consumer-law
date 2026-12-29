@@ -13,7 +13,6 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Arizona](../us/az.md) | An adult is a person who has attained 18; a minor is under 18. | All statutes unless context requires otherwise | 1-215(3) and (21) |
 | [Arizona](../us/az.md) | A minor married to an adult can contract and cannot void the contract for minority. | Married minors | 44-131(B) |
 | [Arkansas](../us/ar.md) | Eighteen is the age of majority for all purposes; alcohol, tobacco and vapor products stay at 21. | everyone | Ark. Code § 9-25-101 |
-| [Arkansas](../us/ar.md) | For this privacy act a child is 12 or under and a teen is 13 to 16; consent for teens may come from the teen. | operators | § 4-88-1502 |
 | [California](../us/ca.md) | From 2027 a contract term, terms of service included, that a child or parent accepted because of a design feature of a service likely used by children can be cancelled by the child. **[adopted, applies 2027-01-01]** | CCPA-size businesses with online services likely used by children | Civ. Code 1798.99.31 |
 | [California](../us/ca.md) | A minor is anyone under 18. | Anyone contracting | Fam. Code 6500 |
 | [California](../us/ca.md) | Minors can make contracts like adults but may cancel them (disaffirm). The contracts listed in section 6701 have no effect at all. | Anyone contracting with minors | Fam. Code 6700 |

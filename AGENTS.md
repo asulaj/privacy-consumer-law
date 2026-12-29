@@ -6,7 +6,7 @@ For people and agents who change the skill. To **use** the skill, read [README.m
 |---|---|
 | `data/` | **the source**: one JSON file per act, country and state, with quotes and official links |
 | `tools/*.json`, `tools/guides/` | the source of the software duties, documents, DPO questions and guides |
-| `tools/check.py` | opens every official page and checks that the quote is there |
+| `tools/check.py` | opens every official page and checks that the quote is there (needs `pip install pypdf cryptography` for PDF laws) |
 | `tools/build.py` | writes the pages; stops when a citation points to a rule that does not exist |
 | `tools/official.py` | takes the official forms and button words from the directive, in 24 languages |
 | `skills/privacy-consumer-law/` | what people install: `SKILL.md`, pages, scripts, DPO, documents |

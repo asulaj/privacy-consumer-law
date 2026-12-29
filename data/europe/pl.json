@@ -25,7 +25,7 @@
   "Prior consent for any marketing by electronic message or call, with no own-customer exception; UKE fines up to 3% of revenue or PLN 1,000,000.",
   "A consumer complaint not answered within 14 days counts as accepted; unfair terms carry UOKiK fines up to 10% of turnover.",
   "Sole traders buying outside their profession get consumer withdrawal, conformity and unfair terms protection.",
-  "The online withdrawal button (directive 2023/2673) was not yet transposed on the reading date; a government bill (UC169) is pending."
+  "The online withdrawal function (directive 2023/2673) is not yet in Polish law; government draft UC169 is planned for adoption in early 2027."
  ],
  "entries": [
   {
@@ -90,7 +90,7 @@
   },
   {
    "topic": "contract-capacity",
-   "rule": "A 13-17 year old may alone make everyday small purchases, spend their own earnings, and deal freely with items a parent gave them to use.",
+   "rule": "From 13, a minor may dispose of their own earnings unless the guardianship court decides otherwise, and freely of things a parent gave them for free use.",
    "applies_to": "Minors aged 13 to 17.",
    "law": "Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
    "article": "20-22",
@@ -102,7 +102,7 @@
   },
   {
    "topic": "minors-online",
-   "rule": "Since 1 September 2026, pupils in primary schools may not use phones or other recording or communication devices at school, save for listed exceptions (teacher or head consent).",
+   "rule": "Since 1 September 2026, pupils in primary schools may not use phones or other recording or communication devices at school, save for listed exceptions (teacher or head consent). Preschools ban them too.",
    "applies_to": "Primary schools and their pupils; secondary school statutes set their own rules.",
    "law": "Prawo oświatowe, amendment of 3 July 2026 (Dz.U. 2026 poz. 1036)",
    "article": "98a(1)",
@@ -127,7 +127,7 @@
   },
   {
    "topic": "minors-online",
-   "rule": "Government draft in consultation (23 November 2026): no social media accounts under 15 and mandatory effective age verification by platforms, with fines. Not law.",
+   "rule": "Government draft in consultation (23 November 2026): no social media accounts under 15 and mandatory effective age verification by platforms, with fines. Not law. Planned fines: up to 6% of yearly worldwide turnover.",
    "applies_to": "Social networking services; messengers and educational platforms excluded.",
    "law": "Draft law on social media for minors (MEN and Ministry of Digital Affairs)",
    "article": "draft",
@@ -164,10 +164,10 @@
   },
   {
    "topic": "minors-online",
-   "rule": "Before admitting anyone to work or activity with minors, the organiser must check the sex offender registers; the person must hand in a criminal record certificate.",
+   "rule": "Before admitting anyone to work or activity with minors, the organiser must check the sex offender registers; the person must hand in a criminal record certificate. Admitting someone unchecked is punished by arrest, restriction of liberty or a fine of at least PLN 1,000. People who lived abroad also give foreign records.",
    "applies_to": "Employers and organisers of activities for minors, including sport and courses.",
    "law": "Ustawa o przeciwdziałaniu zagrożeniom przestępczością na tle seksualnym i ochronie małoletnich (t.j. Dz.U. 2026 poz. 110)",
-   "article": "21(1)-(3)",
+   "article": "21(1)-(5), 23(2)",
    "status": "in force",
    "source": "official",
    "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/110/text.pdf",
@@ -260,10 +260,10 @@
   },
   {
    "topic": "special-data",
-   "rule": "Employee biometric data may be processed without consent only if needed to control access to particularly important information or to rooms needing special protection.",
+   "rule": "Employee biometrics may be processed if the employee offers them on their own initiative, or, without consent, only where needed to control access to especially important information or specially protected rooms.",
    "applies_to": "Employers.",
    "law": "Kodeks pracy (t.j. Dz.U. 2026 poz. 1245)",
-   "article": "22[1b](2)",
+   "article": "22[1b](1)-(2)",
    "status": "in force",
    "source": "official",
    "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf",
@@ -308,7 +308,7 @@
   },
   {
    "topic": "dpia-list",
-   "rule": "Apps collecting data from wearables or mobile devices and sending it to a provider are listed as innovative technology use; services and toys for children too.",
+   "rule": "Apps collecting data from wearables or mobile devices and sending it to a provider are listed as innovative technology use; services and toys for children too. The list usually requires two of its criteria.",
    "applies_to": "Health, fitness and children's apps.",
    "law": "Komunikat Prezesa UODO z 17 czerwca 2019 r. (M.P. 2019 poz. 666), DPIA list",
    "article": "Załącznik, pkt 10",
@@ -368,10 +368,10 @@
   },
   {
    "topic": "employees",
-   "rule": "Employees must be told of workplace monitoring at least 2 weeks before it starts; goals and scope go in the collective agreement, work rules or notice.",
+   "rule": "Tell employees of camera monitoring at least 2 weeks before it starts, and mark monitored areas visibly at least 1 day before. Goals and scope go in the collective agreement, work rules or notice.",
    "applies_to": "Employers.",
    "law": "Kodeks pracy (t.j. Dz.U. 2026 poz. 1245)",
-   "article": "22[2](6)-(7)",
+   "article": "22[2](6)-(9)",
    "status": "in force",
    "source": "official",
    "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf",
@@ -496,18 +496,6 @@
    "source": "official",
    "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1221/text.pdf",
    "quote": "do celów przesyłania informacji handlowej w rozumieniu przepisów ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną",
-   "read": "2026-12-29"
-  },
-  {
-   "topic": "marketing",
-   "rule": "Consent is required before sending.",
-   "applies_to": "All electronic marketing.",
-   "law": "Prawo komunikacji elektronicznej (Dz.U. 2024 poz. 1221)",
-   "article": "398(1)",
-   "status": "in force",
-   "source": "official",
-   "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1221/text.pdf",
-   "quote": "do abonenta lub użytkownika końcowego, chyba że uprzednio wyraził on na to zgodę",
    "read": "2026-12-29"
   },
   {
@@ -680,10 +668,10 @@
   },
   {
    "topic": "withdrawal",
-   "rule": "Refund all payments, including delivery, within 14 days of receiving the withdrawal, by the same means unless agreed otherwise at no cost.",
+   "rule": "Refund all payments, including delivery, within 14 days of the withdrawal, by the same means unless agreed otherwise at no cost. For goods, unless the trader collects them, it may wait until they or proof of dispatch arrive.",
    "applies_to": "Traders.",
    "law": "Ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244)",
-   "article": "32(1)-(2)",
+   "article": "32(1)-(3)",
    "status": "in force",
    "source": "official",
    "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf",
@@ -716,10 +704,10 @@
   },
   {
    "topic": "withdrawal",
-   "rule": "If the consumer asked for performance to start early and then withdraws, they pay a proportionate part of the price.",
+   "rule": "A consumer who expressly asked for a service to start within the withdrawal period and then withdraws pays a proportionate part of the price. They pay nothing if the trader skipped the required request or information.",
    "applies_to": "Services started within the 14 days.",
    "law": "Ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244)",
-   "article": "35",
+   "article": "35, 36",
    "status": "in force",
    "source": "official",
    "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf",
@@ -728,16 +716,15 @@
   },
   {
    "topic": "withdrawal",
-   "rule": "Draft only: the EU online withdrawal function (directive 2023/2673) is not yet in Polish law; the government bill UC169 was still pending.",
-   "applies_to": "Online interfaces.",
-   "law": "Trade article on the UC169 bill",
-   "article": "UC169",
+   "rule": "Not yet Polish law: draft UC169 would require a \"withdraw from contract here\" function for every distance contract. The government planned to adopt the draft in the first quarter of 2027.",
+   "applies_to": "Traders contracting through online interfaces.",
+   "law": "Draft amendment of the Consumer Rights Act (UC169)",
+   "article": "UC169 (directive 2023/2673, CRD art. 11a)",
    "status": "proposal",
-   "source": "secondary",
-   "url": "https://commerce.legal/pl/prawo-e-commerce/przycisk-odstap-od-umowy-tutaj-co-musi-wdrozyc-sklep-internetowy-i-od-kiedy/",
-   "quote": "Polska nie wdrożyła go jeszcze do ustawy o prawach konsumenta, ale prace legislacyjne trwają.",
-   "read": "2026-12-29",
-   "note": "Secondary source; the consolidated consumer act (Dz.U. 2026 poz. 1244) read here contains no withdrawal function. Verify UC169 status."
+   "source": "official",
+   "url": "https://www.gov.pl/web/premier/projekt-ustawy-o-zmianie-ustawy-o-prawach-konsumenta-oraz-ustawy-o-konsumenckiej-pozyczce-lombardowej",
+   "quote": "funkcję odstąpienia od umowy, oznaczonej wyrazami „odstąp od umowy tutaj” lub w sposób równoznaczny",
+   "read": "2026-12-29"
   },
   {
    "topic": "renewal",
@@ -790,7 +777,7 @@
   },
   {
    "topic": "cancellation",
-   "rule": "For service contracts not otherwise regulated, mandate rules apply by analogy: the client may terminate at any time, paying for work done and, without important reason, damage.",
+   "rule": "Services not otherwise regulated follow mandate rules by analogy. Unless the contract validly says otherwise, the client may terminate at any time, paying costs and for work done, plus damage if there is no important reason.",
    "applies_to": "Services such as courses or training, unless a special regime applies.",
    "law": "Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
    "article": "746(1), 750",
@@ -862,7 +849,7 @@
   },
   {
    "topic": "price-change",
-   "rule": "Digital content or services may be changed beyond conformity only if the contract allows it for stated reasons, free of charge; a significant negative change gives 30 days to terminate.",
+   "rule": "Digital content or services may be changed beyond conformity only if the contract allows it for stated reasons, free of charge; a significant negative change gives 30 days to terminate. The trader must announce it in advance on a durable medium; no termination right if the consumer may keep the unchanged version free.",
    "applies_to": "Apps and digital services.",
    "law": "Ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244)",
    "article": "43p, 43q",
@@ -962,16 +949,16 @@
    "rule": "UOKiK may fine up to 10% of the previous year's turnover for using unfair terms or harming collective consumer interests.",
    "applies_to": "Traders.",
    "law": "Ustawa o ochronie konkurencji i konsumentów (t.j. Dz.U. 2025 poz. 1714)",
-   "article": "106(1)(3a), (4)",
+   "article": "106(1)(3a)-(4)",
    "status": "in force",
    "source": "official",
    "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/1714/text.pdf",
-   "quote": "3a) dopuścił się naruszenia zakazu określonego w art. 23a; 4) dopuścił się naruszenia zakazu określonego w art. 24.",
+   "quote": "karę pieniężną w wysokości nie większej niż 10 % obrotu osiągniętego w roku obrotowym poprzedzającym rok nałożenia kary",
    "read": "2026-12-29"
   },
   {
    "topic": "guarantee",
-   "rule": "Goods: the trader is liable for non-conformity showing within 2 years of delivery, presumed to exist at delivery for those full 2 years.",
+   "rule": "Goods: the trader is liable for non-conformity showing within 2 years of delivery (longer if a longer use-by period was stated). A defect showing within 2 years is presumed present at delivery unless disproved or incompatible with the goods or defect.",
    "applies_to": "Sale and similar contracts for movables.",
    "law": "Ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244)",
    "article": "43c(1)",
@@ -979,18 +966,6 @@
    "source": "official",
    "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf",
    "quote": "Przedsiębiorca ponosi odpowiedzialność za brak zgodności towaru z umową istniejący w chwili jego dostarczenia i ujawniony w ciągu dwóch lat od tej chwili",
-   "read": "2026-12-29"
-  },
-  {
-   "topic": "guarantee",
-   "rule": "The presumption for goods lasts the two years, unless incompatible with the goods or the defect.",
-   "applies_to": "Goods.",
-   "law": "Ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244)",
-   "article": "43c(1)",
-   "status": "in force",
-   "source": "official",
-   "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf",
-   "quote": "Domniemywa się, że brak zgodności towaru z umową, który ujawnił się przed upływem dwóch lat od chwili dostarczenia towaru, istniał w chwili jego dostarczenia",
    "read": "2026-12-29"
   },
   {
@@ -1215,14 +1190,14 @@
   },
   {
    "topic": "accessibility",
-   "rule": "Breaches carry fines of up to ten times the average monthly wage.",
+   "rule": "Breaches carry fines of up to ten times the average monthly wage, capped at 10% of the previous year's turnover.",
    "applies_to": "Economic operators.",
    "law": "Ustawa o zapewnianiu spełniania wymagań dostępności niektórych produktów i usług przez podmioty gospodarcze (Dz.U. 2024 poz. 731)",
    "article": "73",
    "status": "in force",
    "source": "official",
    "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/731/text.pdf",
-   "quote": "w wysokości do dziesięciokrotności przeciętnego wynagrodzenia miesięcznego w gospodarce narodowej za rok poprzedzający",
+   "quote": "w wysokości do dziesięciokrotności przeciętnego wynagrodzenia miesięcznego w gospodarce narodowej za rok poprzedzający … jednak nie większej niż 10 % obrotu",
    "read": "2026-12-29"
   },
   {
@@ -1322,6 +1297,175 @@
    "url": "https://api.sejm.gov.pl/eli/acts/DU/2023/845/text.pdf",
    "quote": "Kto stosuje agresywną praktykę rynkową, podlega karze grzywny.",
    "read": "2026-12-29"
+  },
+  {
+   "topic": "employees",
+   "rule": "Cameras may not cover toilets, changing rooms, canteens or smoking rooms unless necessary and dignity is preserved, e.g. by making people unrecognisable. Toilet monitoring needs prior consent of the union or employee representatives.",
+   "applies_to": "Employers.",
+   "law": "Kodeks pracy (t.j. Dz.U. 2026 poz. 1245)",
+   "article": "22[2](2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf",
+   "quote": "Monitoring nie obejmuje pomieszczeń sanitarnych, szatni, stołówek oraz palarni, chyba że stosowanie monitoringu w tych pomieszczeniach jest niezbędne",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "employees",
+   "rule": "The same limits apply to other kinds of employee monitoring (for example location tracking) where needed for the same purposes as email monitoring.",
+   "applies_to": "Employers.",
+   "law": "Kodeks pracy (t.j. Dz.U. 2026 poz. 1245)",
+   "article": "22[3](4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf",
+   "quote": "Przepisy § 1 –3 stosuje się odpowiednio do innych form monitoringu niż określone w § 1",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "employees",
+   "rule": "Employers may test sobriety only if needed to protect life or health of people, or property, with a calibrated device and respect for dignity.",
+   "applies_to": "Employers, also for non-employee workers.",
+   "law": "Kodeks pracy (t.j. Dz.U. 2026 poz. 1245)",
+   "article": "22[1c], 22[1h]",
+   "status": "in force",
+   "source": "official",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf",
+   "quote": "Jeżeli jest to niezbędne do zapewnienia ochrony życia i zdrowia pracowników lub innych osób lub ochrony mienia, pracodawca może wprowadzić kontrolę trzeźwości pracowników",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cookies",
+   "rule": "Installing or using software on a user's device for a service needs prior direct information on its purpose, use and removal, and consent.",
+   "applies_to": "Telecom and electronic service providers.",
+   "law": "Prawo komunikacji elektronicznej (Dz.U. 2024 poz. 1221)",
+   "article": "399(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1221/text.pdf",
+   "quote": "mogą instalować oprogramowanie w telekomunikacyjnym urządzeniu końcowym abonenta lub użytkownika końcowego przeznaczonym do korzystania z tych usług",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "If the price is personalised by automated decision-making, say so before the consumer is bound.",
+   "applies_to": "Distance and off-premises contracts.",
+   "law": "Ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244)",
+   "article": "12(1)(5a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf",
+   "quote": "indywidualnym dostosowaniu ceny na podstawie zautomatyzowanego podejmowania decyzji, jeżeli przedsiębiorca takie stosuje",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "A contract proposed by phone must be confirmed on paper or another durable medium; the consumer's acceptance counts only if recorded after receiving that confirmation.",
+   "applies_to": "Telephone sales.",
+   "law": "Ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244)",
+   "article": "20(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf",
+   "quote": "Oświadczenie konsumenta o zawarciu umowy jest skuteczne, jeżeli zostało utrwalone na papierze lub innym trwałym nośniku po otrzymaniu potwierdzenia",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "From 27 September 2027, traders must also give the EU harmonised legal guarantee notice and, where a producer offers one, the durability guarantee label, among other new information.",
+   "applies_to": "Traders selling to consumers.",
+   "law": "Act amending the unfair practices and consumer rights acts (Dz.U. 2026 poz. 1353)",
+   "article": "1-3",
+   "status": "adopted, applies 2027-09-27",
+   "source": "official",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1353/text.pdf",
+   "quote": "zharmonizowana informacja dotycząca zgodności towaru z umową – informację o zasadach przewidzianej przez prawo odpowiedzialności przedsiębiorcy za zgodność towaru z umową",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "From 27 September 2027, claims about future environmental performance need a public, verifiable plan checked regularly by an independent expert.",
+   "applies_to": "All traders marketing to consumers.",
+   "law": "Act amending the unfair practices and consumer rights acts (Dz.U. 2026 poz. 1353)",
+   "article": "1 (art. 5(2)(6))",
+   "status": "adopted, applies 2027-09-27",
+   "source": "official",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1353/text.pdf",
+   "quote": "formułowanie twierdzeń środowiskowych związanych z efektywnością środowiskową, która ma zostać osiągnięta w przyszłości, bez jasnych, obiektywnych",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Calling a product free is always unfair if the consumer has to pay anything beyond the unavoidable cost of responding, collecting or delivery.",
+   "applies_to": "All traders, including free trials and free classes.",
+   "law": "Ustawa o przeciwdziałaniu nieuczciwym praktykom rynkowym (t.j. Dz.U. 2023 poz. 845)",
+   "article": "7(20)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2023/845/text.pdf",
+   "quote": "prezentowanie produktu jako „gratis”, „darmowy”, „bezpłatny” lub w podobny sposób, jeżeli konsument musi uiścić jakąkolwiek należność",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "No withdrawal for a paid service already fully performed with the consumer's prior express consent, after being told they would lose the right and acknowledging it.",
+   "applies_to": "Services bought at a distance or off premises.",
+   "law": "Ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244)",
+   "article": "38(1)(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf",
+   "quote": "jeżeli przedsiębiorca wykonał w pełni usługę za wyraźną i uprzednią zgodą konsumenta, który został poinformowany przed rozpoczęciem świadczenia",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "If withdrawal can be sent electronically, the consumer may also use the statutory form or a statement on the website, and the trader must confirm receipt on a durable medium without delay.",
+   "applies_to": "Traders accepting electronic withdrawal.",
+   "law": "Ustawa o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244)",
+   "article": "30(3)-(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf",
+   "quote": "Przedsiębiorca ma obowiązek niezwłocznie przesłać konsumentowi na trwałym nośniku potwierdzenie otrzymania",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "price-change",
+   "rule": "New standard terms issued during a continuing contract bind only if properly delivered and the other party does not terminate at the next notice date.",
+   "applies_to": "Subscriptions and other continuing contracts.",
+   "law": "Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+   "article": "384[1]",
+   "status": "in force",
+   "source": "official",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf",
+   "quote": "Wzorzec wydany w czasie trwania stosunku umownego o charakterze ciągłym wiąże drugą stronę, jeżeli zostały zachowane wymagania określone w art. 384",
+   "read": "2026-12-29",
+   "note": "Against consumers, unilateral change clauses must also survive the unfair terms rules."
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "Since 5 November 2026 the UKE President is the Digital Services Act coordinator; UOKiK and KRRiT also supervise. Fines reach 6% of the provider's yearly worldwide turnover.",
+   "applies_to": "Intermediary services: hosting, platforms, marketplaces.",
+   "law": "Act amending the act on electronic services (Dz.U. 2026 poz. 1296)",
+   "article": "15b and penalty provisions",
+   "status": "in force",
+   "source": "official",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1296/text.pdf",
+   "quote": "Koordynatorem do spraw usług cyfrowych jest Prezes UKE",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "accessibility",
+   "rule": "E-commerce and other covered services must also give accessible information and keep websites and mobile apps perceivable, operable, understandable and robust, unless this is a disproportionate burden.",
+   "applies_to": "Service providers other than micro-enterprises.",
+   "law": "Ustawa o zapewnianiu spełniania wymagań dostępności niektórych produktów i usług przez podmioty gospodarcze (Dz.U. 2024 poz. 731)",
+   "article": "12(2), 21",
+   "status": "in force",
+   "source": "official",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/731/text.pdf",
+   "quote": "jednolitość stron internetowych i aplikacji mobilnych przez zapewnienie ich postrzegalności, funkcjonalności, zrozumiałości i kompatybilności",
+   "read": "2026-12-29"
   }
  ],
  "opinions": [
@@ -1342,8 +1486,7 @@
    "topic": "consent-age",
    "looked_in": [
     "https://api.sejm.gov.pl/eli/acts/DU/2019/1781/text.pdf",
-    "https://api.sejm.gov.pl/eli/acts/DU/2024/1221/text.pdf",
-    "https://api.sejm.gov.pl/eli/acts/DU/2019/1781/text.pdf"
+    "https://api.sejm.gov.pl/eli/acts/DU/2024/1221/text.pdf"
    ],
    "note": "The data protection act sets no lower age than GDPR art. 8, so 16 applies; no national provision found in the act read."
   },

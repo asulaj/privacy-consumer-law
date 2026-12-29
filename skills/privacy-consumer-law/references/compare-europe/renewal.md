@@ -31,7 +31,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [France](../europe/fr.md) | Renewal articles (L. 215-1 to L. 215-3, L. 241-3) must be reproduced in full in the contracts concerned. | Service contracts | L. 215-4 |
 | [France](../europe/fr.md) | TV and on-demand audiovisual media subscriptions: free termination any time after first renewal when the consumer moves or tax household changes. | Streaming and TV providers | L. 215-1 |
 | [Germany](../europe/de.md) | In consumer standard terms for recurring goods or services, a term binding the customer for more than two years is invalid. | Subscriptions and memberships | 309 no 9(a) |
-| [Germany](../europe/de.md) | Tacit renewal is valid only as an open-ended contract that the consumer can terminate at any time with at most one month's notice. | Subscriptions and memberships | 309 no 9(b) |
+| [Germany](../europe/de.md) | In consumer standard terms, automatic renewal is valid only if the contract becomes open-ended and the consumer can then end it at any time with at most one month's notice. | Subscriptions and memberships | 309 no 9(b) |
 | [Germany](../europe/de.md) | The notice needed to stop renewal at the end of the first term may not exceed one month in standard terms. | Subscriptions and memberships | 309 no 9(c) |
 | [Greece](../europe/gr.md) | A standard term that renews or extends a contract for an excessively long time unless the consumer terminates by a set date is abusive. | Subscriptions, gym memberships | art. 2(7)(δ) |
 | [Greece](../europe/gr.md) | Before a consumer is bound, in-store sellers must state the duration or, for open-ended or auto-renewing contracts, the conditions for ending it. | Sellers contracting in person, e.g. gyms | art. 4(1)(στ) |

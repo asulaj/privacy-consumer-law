@@ -20,7 +20,7 @@ Generated from the data files: do not edit.
   - «a first request for access to personal data made by the data subject to the controller pursuant to Article 15 of that regulation may be regarded as ‘excessive’»
 - D & B (credit information, EU, 2025-02-27) `cases/eu/12`
   - Asked: What must a company disclose about the logic of an automated credit assessment, and can trade secrets block it?
-  - What: A mobile operator refused a contract after its automated credit assessment, and it declined to explain the logic, citing trade secrets.
+  - What: A mobile operator refused a woman a contract because of an automated credit assessment made by D & B, which did not explain the logic to her and cited trade secrets.
   - Why: The person can ask for an intelligible explanation of the procedure and principles actually applied. Claimed trade secrets go to the authority or court to be weighed, not kept back.
   - Do: Log which inputs and rules produced each automated decision and be able to explain them in plain words.
   - Court of Justice of the EU, C-203/22 · GDPR Art. 15(1)(h) and 22 · [source](https://publications.europa.eu/resource/cellar/44fa73b1-f4ef-11ef-b7db-01aa75ed71a1.0010.05/DOC_1), read 2026-12-29
@@ -69,6 +69,12 @@ Generated from the data files: do not edit.
   - Do: Offer a redacted transcript export for recorded calls instead of refusing access.
   - Garante per la protezione dei dati personali, Newsletter n. 549 · GDPR art. 15 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10272004), read 2026-12-29
   - «può essere soddisfatta anche mediante la consegna della trascrizione della conversazione»
+- Wargaming Group Limited (online games, CY, 2024-07-18) `cases/east/89`
+  - What: A games company asked a user for a phone number before answering an access request. It changed the process, later met the request, and the case was closed without corrective measures.
+  - Why: Collecting a new number only to verify a requester was excessive, but the company meant to protect the data, cooperated and fixed it.
+  - Do: Verify requesters with data you already hold, such as the account email or a logged-in session.
+  - Office of the Commissioner for Personal Data Protection (Cyprus), 11.17.001.010.089 · GDPR Art. 12(6), 15 · [source](https://www.edpb.europa.eu/system/files/2025-01/cy-2024-07-decisionpublic.pdf), read 2026-12-29
+  - «collecting a telephone number solely to satisfy the data subject’s rights is excessive»
 
 ## Punished
 
@@ -113,7 +119,7 @@ Generated from the data files: do not edit.
   - Why: Not giving the authority the information it asks for is its own infringement, punished apart from the underlying complaint.
   - Do: Make sure letters from a regulator reach someone who answers them.
   - Datu valsts inspekcija · GDPR Art. 58(1), 83(5)(e) · [source](https://www.dvi.gov.lv/lv/media/4718/download?attachment), read 2026-12-29
-  - «par SIA rīcību, nesniedzot informāciju Inspekcijai uz Pieprasījumu Nr. 1, Pieprasījumu Nr. 2 un Pieprasījumu Nr. 3»
+  - «par SIA rīcību, nesniedzot informāciju Inspekcijai uz Pieprasījumu#1, Pieprasījumu#2 un Pieprasījumu#3»
 - not named by the authority (insurance company, IT, 2026-03-12), **EUR 50 000** [unknown] `cases/south/53`
   - What: A former employee asked for his mailbox and PC files and got only strictly private messages; mail was kept 5 years and browsing 12 months.
   - Why: Access must cover the work account unless specific reasons exist; retention too long.
@@ -132,6 +138,12 @@ Generated from the data files: do not edit.
   - Do: A SaaS processor needs a plan for a customer going bankrupt: who controls the data and how people get theirs.
   - Datatilsynet (Norway), Timegrip decision · GDPR Art. 15, 28 · [source](https://www.datatilsynet.no/en/news/news-2026/administrative-fine-for-failure-to-provide-access-to-information/), read 2026-12-29
   - «there was no valid legal basis for refusing the employees’ request for access»
+- Δημόσια Επιχείρηση Ηλεκτρισμού Ανώνυμη Εταιρεία (ΔΕΗ ΑΕ) (energy supplier, GR, 2025-12-23), **EUR 30 000** [unknown] `cases/east/81`
+  - What: Many customers complained that their requests about their data went unanswered. The supplier was fined and ordered to reorganise its procedures and train staff.
+  - Why: It repeatedly missed the duty to answer in time or to say why it would not act.
+  - Do: Route every rights request to a tracked queue with deadlines and train front-line staff to recognise one.
+  - Hellenic Data Protection Authority, 42/2025 · GDPR Art. 12(3), 12(4) · [source](https://www.dpa.gr/sites/default/files/2026-01/42_2025%20anonym.pdf), read 2026-12-29
+  - «προέβη ως υπεύθυνος επεξεργασίας σε αυτοτελείς παραβάσεις του άρθρου 12 π αρ. 3 και 4 του ΓΚΠΔ»
 - NEXPUBLICA FRANCE (software vendor, FR, 2025-12-22), **EUR 1 700 000** [unknown] `cases/west/9`
   - What: Its case management software let users see documents of other people; the weaknesses were known from audits and fixed only after breaches.
   - Why: The software maker must apply security proportionate to the data it handles.
@@ -144,6 +156,18 @@ Generated from the data files: do not edit.
   - Do: Verify a rights request with the existing login or email, not with an ID scan.
   - AP · Art. 5(1)(c) and 12 GDPR · [source](https://www.autoriteitpersoonsgegevens.nl/documenten/boete-dpg-media-kopie-id-bij-inzageverzoek), read 2026-12-29
   - «omdat mensen die hun persoonsgegevens wilden inzien of laten verwijderen, daarvoor eerst een identiteitsbewijs moesten uploaden.»
+- Εθνική Τράπεζα της Ελλάδος Α.Ε. (bank, GR, 2025-01-09), **EUR 200 000** [unknown] `cases/east/79`
+  - What: A bank was fined after many complaints that customers got no or very late copies of their data, such as recordings of phone calls about fraud. It also received EUR 20 000 and a reprimand on single complaints.
+  - Why: Its procedures did not make access easy and had not been designed to do so.
+  - Do: Build one intake and tracking flow for access requests, including call recordings, before volume arrives.
+  - Hellenic Data Protection Authority, 1/2025 · GDPR Art. 12(2), 15, 25(1) · [source](https://www.dpa.gr/sites/default/files/2025-03/1_2025%20anonym.pdf), read 2026-12-29
+  - «ευρώ, για τ η διαπιστωθείσα παράβαση των άρθρων 12 παρ. 2 και 25 παρ. 1 ΓΚΠΔ»
+- doValue Greece Ανώνυμη Εταιρεία Διαχείρισης Απαιτήσεων από Δάνεια και Πιστώσεις (debt servicing, GR, 2025-01-07), **EUR 2 000** [unknown] `cases/east/80`
+  - What: A person asking for recordings of their own calls was told to come to the company's office to collect them, and got them late. Two fines of EUR 1 000 and 2 000 and an order to change the policy.
+  - Why: The internal rule on how to hand over call recordings made exercising the right harder.
+  - Do: Deliver data exports remotely and securely; never require a visit to get your own data.
+  - Hellenic Data Protection Authority, 4/2025 · GDPR Art. 12(2), 12(3), 15 · [source](https://www.dpa.gr/sites/default/files/2025-02/4_2025%20anonym.pdf), read 2026-12-29
+  - «η εσωτερική πολιτική της εταιρείας σχετικά με τον τρόπο ικανοποίησης του δικαιώματος πρόσβασης σε ηχογραφημένες συνομιλίες παραβιάζει»
 - Oregon Health & Science University (academic health centre, US, 2024-12), **USD 200 000** `cases/us/67`
   - What: Records asked through a personal representative arrived only in part, and fully more than two years later, even after the regulator's first letter.
   - Why: The right of access has deadlines, and they still apply when a vendor handles the requests.

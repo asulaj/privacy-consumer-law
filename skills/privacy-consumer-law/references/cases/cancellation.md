@@ -21,8 +21,8 @@ Generated from the data files: do not edit.
   - Bundesgerichtshof, I ZR 243/25 · § 312k BGB · [source](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2025/I_ZR_243-25.pdf?__blob=publicationFile&v=1), read 2026-12-29
   - «Eine auf einem Mobilgerät installierte Anwendungssoftware, die den Online-Austausch von Vertragsdaten ermöglicht (hier: eine Smartphone-App), stellt eine Webseite im Sinne von § 312k Abs. 1 Satz 1, Abs. 2 Satz 1 BGB dar.»
 - Amazon (Prime subscription, EU, 2022-07-01) `cases/eu/54`
-  - What: Amazon replaced a long cancellation path full of warnings and nudges with two clicks and a clear cancel button on all devices.
-  - Why: Cancellation hurdles breached the rules on unfair practices; unsubscribing should be as easy as subscribing.
+  - What: Amazon committed to replace a long cancellation path full of warnings and nudges with two clicks and a clear cancel button on all devices.
+  - Why: Consumer authorities held the change necessary to comply with the rules on unfair practices; unsubscribing should be as easy as subscribing.
   - Do: Put a clearly labelled cancel button in account settings and finish in two steps, without distracting offers or confusing labels.
   - Consumer Protection Cooperation network with the European Commission, IP/22/4186 · Unfair Commercial Practices Directive · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_22_4186/IP_22_4186_EN.pdf), read 2026-12-29
   - «unsubscribe from Amazon Prime with just two clicks, using a prominent and clear “cancel button”»

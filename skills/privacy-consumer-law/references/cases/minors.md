@@ -113,24 +113,30 @@ Generated from the data files: do not edit.
   - Do: Show prices in real money, publish real odds, and require parental consent for purchases by under-16s.
   - FTC · COPPA Rule; FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2025/01/genshin-impact-game-developer-will-be-banned-selling-lootboxes-teens-under-16-without-parental), read 2026-12-29
   - «the confusing virtual currency system that players had to navigate to open loot boxes»
+- not named by the authority (primary school, SK, 2025) [unknown] `cases/east/74`
+  - What: A school had cameras in classrooms and a toilet washroom area, filmed beyond its grounds, gave no notice and let a private TV station have the footage.
+  - Why: No valid legal basis, more was filmed than needed, keeping recordings over 72 hours was not justified and access was not controlled.
+  - Do: For cameras around children: narrow views, short retention, a notice at the door and logged access to footage.
+  - Úrad na ochranu osobných údajov SR · GDPR Art. 5(1)(a), (c), (e), 13, 32 · [source](https://dataprotection.gov.sk/files/annual-reports/uoou_sprava-stave-ochrany-osobnych-udajov_2025.pdf), read 2026-12-29
+  - «záznamov z kamerového systému v lehote dlhšej ako 72 hodín»
 - Worldcoin Foundation (iris scanning, PT, 2024-03-25) [unknown] `cases/south/69`
   - What: Urgent temporary limitation on collecting biometric data in Portugal.
   - Why: Complaints about data of minors without parental authorisation, poor information and no way to withdraw.
   - Do: Verify age before any biometric capture and give a working way to delete and withdraw.
   - CNPD, Deliberação/2024/137 · GDPR arts 9, 58(2)(f), 66 · [source](https://www.cnpd.pt/comunicacao-publica/noticias/cnpd-suspende-recolha-de-dados-biometricos/), read 2026-12-29
   - «ordenar à Worldcoin Foundation a limitação temporária da recolha de dados biométricos através do “Orb” no território nacional»
+- Meta Platforms Ireland Limited (social network (Instagram), IE, 2022-09-02), **EUR 405 000 000** [appeal pending] `cases/eu/38`
+  - What: Instagram kept children's profiles public by default and required contact details of some child business accounts to be published.
+  - Why: The EDPB required an added finding of no legal basis; the final fine reached the top of the proposed range.
+  - Do: Make minors' accounts private by default and never publish their phone or e-mail as a condition of a feature.
+  - Data Protection Commission (Ireland), after EDPB binding decision 2/2022, Binding decision 2/2022 · GDPR Art. 6(1) and 65 · [source](https://www.edpb.europa.eu/system/files/documents/2023-04/edpb_ar_2022_-_executive_summary_en.pdf), read 2026-12-29
+  - «companies processing children’s data have to take special precautions when doing so»
 - WW International (Weight Watchers) and Kurbo (weight-loss app for children, US, 2022-03-03), **USD 1 500 000** [settled] `cases/us/23`
   - What: A health app for children as young as eight had a sign-up that nudged them to say they were over 13, so no parent was asked.
   - Why: Collection without parental consent; the order requires deleting the data and the algorithms built from it, plus 1.5 million dollars.
   - Do: Use a neutral age question that does not reveal which answer unlocks sign-up, and keep a parent's path that really involves the parent.
   - FTC · COPPA Rule · [source](https://www.ftc.gov/news-events/news/press-releases/2022/03/ftc-takes-action-against-company-formerly-known-weight-watchers-illegally-collecting-kids-sensitive), read 2026-12-29
   - «Kurbo by WW’s signup process encouraged younger users to falsely claim they were over the age of 13»
-- Meta Platforms Ireland Limited (social network (Instagram), IE, 2022), **EUR 405 000 000** [unknown] `cases/eu/38`
-  - What: Instagram kept children's profiles public by default and required contact details of some child business accounts to be published.
-  - Why: The EDPB required an added finding of no legal basis; the final fine reached the top of the proposed range.
-  - Do: Make minors' accounts private by default and never publish their phone or e-mail as a condition of a feature.
-  - Data Protection Commission (Ireland), after EDPB binding decision 2/2022, Binding decision 2/2022 · GDPR Art. 6(1) and 65 · [source](https://www.edpb.europa.eu/system/files/documents/2023-04/edpb_ar_2022_-_executive_summary_en.pdf), read 2026-12-29
-  - «companies processing children’s data have to take special precautions when doing so»
 - TikTok (social app, NL, 2021-07-22), **EUR 750 000** [unknown] `cases/west/38`
   - What: The privacy information shown to Dutch users, many of them children, was only in English.
   - Why: Children must be able to understand what happens with their data.

@@ -84,6 +84,12 @@ Generated from the data files: do not edit.
   - Do: Set short default retention for mail metadata and browsing logs and get the required agreement before collecting more.
   - Garante per la protezione dei dati personali, provv. 243 · GDPR arts 5, 6, 88; Statuto lavoratori art. 4 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10134221), read 2026-12-29
   - «di pagare la somma di euro 50.000,00 (cinquantamila/00) a titolo di sanzione amministrativa pecuniaria»
+- not named by the authority (employer with home office staff, SK, 2025) [unknown] `cases/east/73`
+  - What: An employer recorded where staff were when they logged their start and end of work from outside the office. The authority imposed a fine (amount not published) and corrective measures.
+  - Why: Labour law asks for a record of working time, not of location, so there was no legal basis, and staff were not fully informed.
+  - Do: A time clock in an app should not capture GPS unless you have a separate, documented reason.
+  - Úrad na ochranu osobných údajov SR · GDPR Art. 6(1), 12(1), 13(1)(c) · [source](https://dataprotection.gov.sk/files/annual-reports/uoou_sprava-stave-ochrany-osobnych-udajov_2025.pdf), read 2026-12-29
+  - «času svojich zamestnancov, nie zaznamenávanie ich polohy»
 - Yakima Valley Memorial Hospital (community hospital, US, 2023), **USD 240 000** [settled] `cases/us/71`
   - What: Settlement after a breach report about staff looking into medical records (security guards snooping, as HHS titles it).
   - Why: Policies did not stop staff from reading records they had no job reason to open.

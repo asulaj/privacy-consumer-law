@@ -16,9 +16,9 @@ Generated from the data files: do not edit.
 
 - Temu (online marketplace, EU, 2026-11-26) `cases/eu/53`
   - What: Temu committed to end fake discounts and reviews, 'almost sold out' pressure and compulsory games, check reviews before publication, refund within 14 days and use a clear 'order and pay' button.
-  - Why: The practices misled or unduly pushed consumers; the commitments also bind future designs.
-  - Do: Remove countdowns, forced spin-the-wheel and unproven scarcity; label the pay button and keep real discounts apart from reference-price comparisons.
-  - Consumer Protection Cooperation network with the European Commission, IP/26/2594 · EU consumer law (the release names the practices, not articles) · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2594/IP_26_2594_EN.pdf), read 2026-12-29
+  - Why: The authorities held that the practices misled or unduly pushed consumers. These are commitments, not a court finding; they also bind future designs.
+  - Do: Remove forced spin-the-wheel and unproven scarcity; label the pay button and keep real discounts apart from reference-price comparisons.
+  - Consumer Protection Cooperation network with the European Commission, IP/26/2594 · Unfair Commercial Practices, Consumer Rights and Price Indication Directives; DSA also cited · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2594/IP_26_2594_EN.pdf), read 2026-12-29
   - «An end to pressure selling messages that put consumers under pressure to complete purchases, such as ‘almost sold out', on Temu's main page and product listings»
 - not named by the authority (cookie and consent screens, US-CA, 2024-09-04) [unknown] `cases/us/57`
   - What: Advisory with side-by-side examples of equal and unequal choices, for instance «Accept All» with «Decline All», and «yes» with «no» instead of «ask me later».
@@ -28,7 +28,7 @@ Generated from the data files: do not edit.
   - «The path for a consumer to exercise a more privacy-protective option shall not be longer or more difficult or time-consuming than the path to exercise a less privacy-protective option»
 - TikTok (TikTok Lite rewards, EU, 2024-08-05) `cases/eu/64`
   - What: TikTok permanently withdrew from the EU a programme giving points for watching and liking videos, and committed not to replace it with a workaround.
-  - Why: It was launched without a risk assessment and could foster addictive use, especially by minors.
+  - Why: The Commission was concerned that it had been launched without a risk assessment and could foster addictive use, especially by minors.
   - Do: Assess the addiction risk before launching reward loops; do not pay users for watching.
   - European Commission (DSA), IP/24/4161 · Digital Services Act Art. 71 · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_24_4161/IP_24_4161_EN.pdf), read 2026-12-29
   - «A commitment to withdraw the TikTok Lite Rewards programme from the EU, permanently»
@@ -44,7 +44,7 @@ Generated from the data files: do not edit.
 - TikTok (video social network, EU, 2026-12-17), **EUR 1 910 000 000** [unknown] `cases/eu/70`
   - What: Infinite scroll, autoplay and highly personalised feeds drove compulsive use, and screen-time limits did not work; many minors used it at night.
   - Why: TikTok neither assessed nor reduced the harm of its design; it must disable key addictive features.
-  - Do: Offer real stopping points: no endless feed for minors, night-time blocks and breaks that are not dismissed with one tap.
+  - Do: If you run a very large platform, let endless feeds be switched off or remove them, make screen-time breaks effective and keep minors off at night.
   - European Commission (DSA), IP/26/2854 · Digital Services Act Art. 34 and 35 · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2854/IP_26_2854_EN.pdf), read 2026-12-29
   - «disabling key addictive features such as infinite scroll, implementing effective ‘screen time breaks', and preventing minors from using the service at night»
 - Capital Service (consumer lender, PL, 2026-12-10), **PLN 31 478 000** [appeal pending] `cases/east/4`
@@ -101,7 +101,7 @@ Generated from the data files: do not edit.
   - Do: Never start a paid subscription from one tap or from a silently identified user: require an explicit confirmation step showing price, provider and how to cancel, and name the service on the invoice.
   - UOKiK · Act on competition and consumer protection (unfair market practices) · [source](https://uokik.gov.pl/en/compensation-for-subscriptions-obtained-through-the-back-door-the-decision-of-the-president-of-uokik-regarding-t-mobile), read 2026-12-29
   - «accidentally clicking on an advertisement, could result in the activation of a paid subscription without the user’s explicit consent»
-- X (social network, EU, 2025-12-05), **EUR 120 000 000** [unknown] `cases/eu/71`
+- X (social network, EU, 2025-12-05), **EUR 120 000 000** [appeal pending] `cases/eu/71`
   - What: Anyone could pay for the 'verified' blue checkmark without real verification; the ad repository was deficient and researchers were blocked.
   - Why: The DSA bans deceptive design and requires ad transparency and data access.
   - Do: Never show a 'verified' badge that only proves payment; say exactly what was checked.
@@ -167,7 +167,7 @@ Generated from the data files: do not edit.
   - Do: Do not show delivery timers or stock numbers you cannot guarantee, and say plainly, where the person orders, when the contract is formed.
   - UOKiK · Act on competition and consumer protection (unfair market practices) · [source](https://uokik.gov.pl/en/pln-31-million-fine-for-amazon), read 2026-12-29
   - «practices classified as dark patterns, i.e. putting pressure on consumers by displaying a countdown timer showing the time within which an order should be placed»
-- TikTok Technology Limited (video social network, IE, 2023), **EUR 345 000 000** [unknown] `cases/eu/41`
+- TikTok Technology Limited (video social network, IE, 2023-09-01), **EUR 345 000 000** [appeal pending] `cases/eu/41`
   - What: Sign-up pop-ups nudged 13 to 17 year olds to skip making the account private, and the posting pop-up made 'Post Now' stand out over 'Cancel'.
   - Why: Accounts were public by default and the design steered children; the EDPB required an added breach of the fairness principle.
   - Do: Default minors to private and give both choices equal weight: same size, colour and wording effort.

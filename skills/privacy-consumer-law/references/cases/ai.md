@@ -119,7 +119,7 @@ Generated from the data files: do not edit.
 
 - Google (Android and Google Search, EU, 2026-07-16) [unknown] `cases/eu/77`
   - What: Rival AI assistants had restricted access to Android functions and rival search engines could not use Google's search data.
-  - Why: The Commission ordered how Google must open access, with privacy and security safeguards and anonymised data.
+  - Why: No breach or fine is decided here: the Commission ordered how Google must open access, with privacy and security safeguards and anonymised data.
   - Do: If you build an Android assistant in the EU, plan for the access due from July 2027; shared search data must be anonymised.
   - European Commission (DMA specification), IP/26/1634 · Digital Markets Act (specification decisions) · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1634/IP_26_1634_EN.pdf), read 2026-12-29
   - «Google must start sharing search data with eligible search engine providers from January 2027»

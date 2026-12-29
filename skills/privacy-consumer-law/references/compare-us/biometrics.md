@@ -54,8 +54,8 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [New Hampshire](../us/nh.md) | Biometric data used to identify someone is sensitive data needing opt-in consent. No separate biometric statute covers private businesses; employee data is outside the act. | private businesses | RSA 507-H:6 I(d) |
 | [New Jersey](../us/nj.md) | Biometric data used to identify a person is sensitive data needing consent; photos and recordings count only when processed to identify. No standalone biometric law read. | Controllers under the act | s 1 and s 9(a)(4) |
 | [New Mexico](../us/nm.md) | Biometric data (fingerprint, voice, iris, retina, face, hand geometry used to authenticate) is breach-notification data under the security duties; no consent or retention statute found. | Owners and licensors of name plus biometric data | 57-12C-2(A) |
-| [New York](../us/ny.md) | Employers may not require fingerprinting as a condition of getting or keeping a job, except as other law allows. | Employers | s 201-a |
-| [New York](../us/ny.md) | Public and nonpublic elementary and secondary schools may not buy or use biometric identifying technology, with limited exceptions. | Schools | s 106-b |
+| [New York](../us/ny.md) | Employers may not require fingerprinting to get or keep a job, except as other law allows. State and local government and many hospitals are outside this rule. | Employers | s 201-a |
+| [New York](../us/ny.md) | Public and nonpublic elementary and secondary schools may not buy or use facial recognition. Since 27 September 2023 each school decides on other biometric technology after weighing privacy, civil rights, effectiveness and parents' views. | Schools | s 106-b and Commissioner of Education determination of 27 September 2023 |
 | [North Carolina](../us/nc.md) | Biometric data, fingerprints and passwords are identifying information, so with a name they fall under breach notice. | businesses holding residents' biometrics | G.S. 14-113.20(b) |
 | [North Dakota](../us/nd.md) | no national rule found | | |
 | [Ohio](../us/oh.md) | **not read** | | |
@@ -76,9 +76,11 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Virginia](../us/va.md) | Under the privacy act, biometric data used to identify someone is sensitive data needing consent; photos, video and audio are excluded. No separate biometric statute with private action was found. | Covered controllers | 59.1-575 |
 | [Virginia](../us/va.md) | Fingerprints required for a business transaction must be returned or destroyed within 21 days of its completion, unless agreed otherwise. | Any person requiring fingerprints | 59.1-478 |
 | [Washington](../us/wa.md) | Do not enroll a biometric identifier in a database for a commercial purpose without first giving notice, obtaining consent, or offering a way to stop later commercial use. | Persons and companies (not government) | 19.375.020(1) |
+| [Washington](../us/wa.md) | Do not sell, lease or disclose an enrolled biometric identifier for a commercial purpose without the person's consent, unless an exception applies, such as providing a service the person asked for or a payment the person started. | Persons and companies (not government) | 19.375.020(3) |
 | [Washington](../us/wa.md) | Keep enrolled identifiers no longer than reasonably necessary for legal duties, fraud or liability protection, or the service, and guard them with reasonable care. | Persons holding identifiers enrolled for a commercial purpose | 19.375.020(4) |
 | [Washington](../us/wa.md) | No notice or consent is needed to enroll biometrics for a security purpose such as fraud or theft prevention. | Persons and companies | 19.375.020(7) |
 | [Washington](../us/wa.md) | Only the attorney general enforces the biometric chapter. | All covered persons | 19.375.030(2) |
+| [Washington](../us/wa.md) | Employers may not ask or push an employee to have a microchip implanted, for any reason. The employee can sue for damages, including punitive damages. | Employers | 49.44.235 |
 | [West Virginia](../us/wv.md) | no national rule found | | |
 | [Wisconsin](../us/wi.md) | no national rule found | | |
 | [Wyoming](../us/wy.md) | Biometric data used for authentication is breach data; no law requiring biometric consent was found. | Holders of computerized data | 6-3-901(b)(xiii) |

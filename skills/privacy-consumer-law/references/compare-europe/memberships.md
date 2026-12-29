@@ -62,7 +62,10 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [France](../europe/fr.md) | Paid matchmaking: written contract of one year at most, no tacit renewal, seven days to change one's mind with no payment taken before. | Marriage and long-term matchmaking agencies | L. 224-90 and L. 224-91 |
 | [Germany](../europe/de.md) | Federal Court of Justice: a job-related move generally gives no right to end a long fitness studio contract without notice. | Gyms and studios | §§ 313, 314 BGB |
 | [Germany](../europe/de.md) | Federal Court of Justice: fees paid for a period when an authority closed the gym must be repaid; the studio could not extend the term instead. | Gyms and studios | §§ 275, 326, 346 BGB |
-| [Germany](../europe/de.md) | In a case against a gym operator the Federal Court held that offering a free pause on the cancellation confirmation page is unlawful. | Gyms selling online | § 312k(2) BGB |
+| [Germany](../europe/de.md) | The German authorities say cameras in changing rooms, showers, saunas and similar areas are never allowed, not even against theft. Use lockers, valuables lockers outside the changing area and staff rounds. | Gyms, studios, pools | changing areas |
+| [Germany](../europe/de.md) | The German authorities say filming training areas to investigate crimes is as a rule not allowed. Only special cases, such as documented repeated serious crimes, may justify it, strictly limited. | Gyms and studios | training areas |
+| [Germany](../europe/de.md) | The German authorities say unstaffed gyms must use milder means first for members' safety: emergency buttons, fall wristbands, panic buttons or emergency phones. Entering a marked area or signing the membership contract is not consent to be filmed. | Gyms open without staff | unstaffed hours and consent |
+| [Germany](../europe/de.md) | The German authorities say that when the gym is closed and nobody may be inside, cameras may as a rule cover the whole interior. | Gyms and studios | outside opening hours |
 | [Greece](../europe/gr.md) | no national rule found | | |
 | [Hungary](../europe/hu.md) | no national rule found | | |
 | [Iceland](../europe/is.md) | no national rule found | | |

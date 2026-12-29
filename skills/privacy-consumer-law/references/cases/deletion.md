@@ -21,12 +21,24 @@ Generated from the data files: do not edit.
 
 ## Done right
 
+- not named by the authority (website operator, SK, 2025) [unknown] `cases/east/75`
+  - What: A person complained that their email address stayed published despite three erasure requests. The operator removed it and the authority set the complaint aside as manifestly unfounded.
+  - Why: The person had given the address knowing it would be published, and the operator then honoured the request.
+  - Do: Delete published contact details as soon as someone asks, even if you were allowed to publish them.
+  - Úrad na ochranu osobných údajov SR · GDPR Art. 17 · [source](https://dataprotection.gov.sk/files/annual-reports/uoou_sprava-stave-ochrany-osobnych-udajov_2025.pdf), read 2026-12-29
+  - «prevádzkovateľ vyhovel žiadosti dotknutej osoby o výmaz»
 - not named by the authority (gaming, IE, 2025) [unknown] `cases/north/52`
   - What: A gaming company that had asked many extra identity questions before deleting an account agreed to delete on a request from the registered email, and pointed to its self-service deletion tool.
   - Why: A simpler proof of ownership and an automated route were available.
   - Do: Offer in-app account deletion, and verify by the registered email or existing two-factor before asking anything else.
   - Data Protection Commission, Case Studies 2025, Case Study 39 · GDPR Art. 12, 17 · [source](https://www.dataprotection.ie/sites/default/files/uploads/2026-06/DPC-Case-Studies-Booklet-2025-Final.pdf), read 2026-12-29
   - «prepared to delete the individual’s account if the individual contacted them from the email address registered with the account»
+- Crowd Tech (trading platform, CY, 2021) [unknown] `cases/east/91`
+  - What: An erasure request was lost because the employee who received it did not forward it. It was handled once the complaint arrived and the case was closed with no further measure.
+  - Why: A short delay that was then cured, with cooperation and a request register, was a minor infringement.
+  - Do: Keep a register of rights requests and make any staff inbox forward them automatically.
+  - Office of the Commissioner for Personal Data Protection (Cyprus), 11.17.001.008.076 · GDPR Art. 17 · [source](https://www.edpb.europa.eu/system/files/2022-04/cy_2021-08_decisionpublic.pdf), read 2026-12-29
+  - «the controller eventually complied with the erasure request, Cyprus SA is of the view that the mere delay appears to be a minor infringement»
 
 ## Punished
 
@@ -48,9 +60,21 @@ Generated from the data files: do not edit.
   - Do: A deletion or withdrawal must remove identifiers and exclude the data from model training, not just hide ads.
   - Conseil d'État, CE 482872 · Art. 7 and 17 GDPR · [source](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-03-04/482872), read 2026-12-29
   - «mais ne supprimait pas de ses bases les identifiants individuels qu'elle leur avait précédemment attribués»
+- Vinted, UAB (second-hand marketplace app, LT, 2024-07-02), **EUR 2 385 276** [unknown] `cases/east/88`
+  - What: Users' erasure and access requests were mishandled and some accounts were silently 'shadow blocked'.
+  - Why: It refused erasure because the user gave no ground, did not say what it would keep, hid the blocking and could not prove what it had done.
+  - Do: Do not make users justify erasure, say what stays and why, and never restrict an account without telling the person.
+  - Valstybinė duomenų apsaugos inspekcija · GDPR Art. 5(1)(a), 5(2), 6(1), 12(1), 12(4) · [source](https://www.edpb.europa.eu/news/lithuanian-sa-fine-of-eu-2-385-276-on-vinted-uab-company_en), read 2026-12-29
+  - «processing of personal data with the intention that a person who allegedly violates the company’s platform’s principles of operation should leave the platform without being aware»
 - Ambitious People Group (recruitment agency, NL, 2024-06-04), **EUR 6 000** [unknown] `cases/west/34`
   - What: Data of three people stayed in the database after they asked for deletion, and they were contacted again about vacancies.
   - Why: The right to erasure was not honoured.
   - Do: A deleted contact must disappear from search, outreach lists and imports, not only from the screen.
   - AP · Art. 17 GDPR · [source](https://www.autoriteitpersoonsgegevens.nl/actueel/boete-voor-recruitmentbedrijf-om-negeren-verwijderverzoeken), read 2026-12-29
   - «APG krijgt deze boete omdat het bedrijf de gegevens van 3 verschillende mensen niet had verwijderd nadat zij dat hadden gevraagd.»
+- Towards Mars LTD (mobile game app, CY, 2023-10-09) [unknown] `cases/east/90`
+  - What: A mobile game deleted an account on request but never told the user. The company received a warning to review how it handles rights requests.
+  - Why: Doing what was asked is not enough; the person must be informed.
+  - Do: Send a confirmation when you delete an account.
+  - Office of the Commissioner for Personal Data Protection (Cyprus), 11.17.001.010.149 · GDPR Art. 12(3), 17 · [source](https://www.edpb.europa.eu/system/files/2024-01/cy_2023-10_decisionpublic.pdf), read 2026-12-29
+  - «the Controller did not inform the complainant that his request was satisfied, in line with Article 12(3) GDPR»

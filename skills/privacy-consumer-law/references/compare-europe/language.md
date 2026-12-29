@@ -26,7 +26,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [France](../europe/fr.md) | French is mandatory to name, offer, present, describe use and guarantee terms of goods and services, and on invoices and receipts. | All goods and services marketed in France, including e-commerce | 2 |
 | [France](../europe/fr.md) | French is mandatory in all written, spoken and audiovisual advertising (translations may be added). | Advertisers | 2 |
 | [France](../europe/fr.md) | Internal rules and any document that creates duties for an employee or is needed to do the job must be in French; translations may be added. | Employers in France, software given to staff | L. 1321-6 |
-| [Germany](../europe/de.md) | no national rule found | | |
+| [Germany](../europe/de.md) | No general duty to use German. But if a business negotiated in a language that is not an official language of its own country, it must give customer service in that language too, unless it told the consumer otherwise before the contract. | Traders selling in several languages | Annex no 8 |
 | [Greece](../europe/gr.md) | Standard terms drawn up in Greece must be written in Greek, clearly and legibly; international terms used on the Greek market must also be given in Greek. | All traders using standard terms | art. 2(2) |
 | [Hungary](../europe/hu.md) | Shop notices informing consumers, in the shop and its window, must be in Hungarian (names and brands excepted). | shops | 2. § (1) |
 | [Hungary](../europe/hu.md) | Commercial advertising in Hungarian media and outdoor advertising must show the text, including slogans, in Hungarian. | advertisers | 1. § (1) |

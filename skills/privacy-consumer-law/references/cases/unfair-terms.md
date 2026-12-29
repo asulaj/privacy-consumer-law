@@ -43,14 +43,14 @@ Generated from the data files: do not edit.
 ## Done right
 
 - PayPal (payments, EU, 2023-12-20) `cases/eu/58`
-  - What: PayPal rewrote its user agreement: removed 'to the extent permitted by law' wording, unexplained legal jargon and clauses making consumers check accuracy.
-  - Why: Terms were unreasonably hard to understand and unfair.
+  - What: PayPal committed to amend its user agreement, removing 'to the extent permitted by law' wording, unexplained legal jargon and clauses making consumers check accuracy.
+  - Why: The consumer authorities considered the terms unreasonably hard to understand and unfair.
   - Do: Write consumer terms in plain words; drop 'to the extent permitted by law', US warranty jargon and liability for faults that are not the user's.
   - Consumer Protection Cooperation network with the European Commission, IP/23/6587 · Unfair Contract Terms Directive 93/13 · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_23_6587/IP_23_6587_EN.pdf), read 2026-12-29
   - «remove the provisions which require consumers to check the compliance with the law (for example, wording such as ‘to the extent permitted by law')»
 - WhatsApp (messaging, EU, 2023-03-06) `cases/eu/56`
-  - What: WhatsApp committed to explain changes to its terms, make rejecting as prominent as accepting, and let users dismiss or delay the notice.
-  - Why: Repeated prompts and unclear updates pushed users to accept.
+  - What: WhatsApp committed, for future updates, to explain changes to its terms, make rejecting as prominent as accepting, and let users dismiss or delay the notice.
+  - Why: Consumer associations had complained that repeated prompts and unclear updates pushed users to accept; the authorities asked for these changes.
   - Do: On a terms update, show what changes, an equal reject button and a 'later' option, then stop asking.
   - Consumer Protection Cooperation network with the European Commission, IP/23/1302 · EU consumer law · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_23_1302/IP_23_1302_EN.pdf), read 2026-12-29
   - «include the possibility to reject updated terms of service as prominently as the possibility to accept them»
@@ -63,6 +63,18 @@ Generated from the data files: do not edit.
 
 ## Punished
 
+- T-Mobile (telecom, PL, 2026-02-19) [unknown] `cases/east/86`
+  - What: Paying late cost the customer a monthly discount on every service on the next bill. A commitment decision obliges the operator to compensate those affected.
+  - Why: Losing a discount for late payment worked as a forbidden penalty on top of interest.
+  - Do: Do not build billing logic that removes a discount when a payment is late.
+  - UOKiK (President of the Office of Competition and Consumer Protection) · Polish Civil Code Art. 481(1), 483(1) · [source](https://uokik.gov.pl/en/discount-lost-consumers-will-receive-a-refund-binding-decision-against-t-mobile), read 2026-12-29
+  - «Withdrawing discounts and increasing subscription fees is therefore unlawful»
+- P4 (telecom (Play), PL, 2025-12-12), **PLN 108 000 000** [appeal pending] `cases/east/87`
+  - What: The same late-payment mechanism, discount lost and higher next bill, led to a fine of over PLN 108 million and an order to refund customers.
+  - Why: It was an unlawful contractual penalty for late payment of money.
+  - Do: A conditional discount tied to on-time payment is a penalty in disguise; price the discount on e-invoicing alone.
+  - UOKiK (President of the Office of Competition and Consumer Protection) · Polish Civil Code Art. 481(1), 483(1) · [source](https://uokik.gov.pl/public/index.php/en/discount-and-penalty-play-unduly-charges-customers-decision-of-the-president-of-uokik), read 2026-12-29
+  - «such a mechanism acts as an unlawful contractual penalty for late payment»
 - Vectra (TV and internet provider, PL, 2025-12-05), **PLN 80 000 000** [unknown] `cases/east/3`
   - What: It inserted a change clause into running contracts and used it to raise monthly fees on its own.
   - Why: A seller cannot rewrite an agreed price mid-contract without a lawful ground; repeating it after an earlier decision made the fine heavier. The page says over PLN 80 million, plus compensation to customers.

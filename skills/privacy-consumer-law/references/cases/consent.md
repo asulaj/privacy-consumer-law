@@ -32,11 +32,11 @@ Generated from the data files: do not edit.
   - Do: Before moving stored payment mandates to another legal entity, plan for re-consent; silence does not count.
   - Forbrugerombudsmanden, Årsberetning 2025, payment agreements · Betalingsloven § 82 · [source](https://forbrugerombudsmanden.dk/media/l3xbby3o/20260813-forbrugerombudsmandens-aarsberetning-2025.pdf), read 2026-12-29
   - «Dette samtykke kan ikke gives stiltiende eller passivt.»
-- not named by the authority (large online platforms (request of three supervisory authorities), EU, 2024-04-17) `cases/eu/28`
+- not named by the authority (large online platforms (request of three supervisory authorities), EU, 2024-04-17) [unknown] `cases/eu/28`
   - Asked: Is consent valid in a 'consent or pay' model used for behavioural advertising by large platforms?
   - What: Asked whether platforms may offer only a choice between consent to behavioural advertising and paying a fee.
-  - Why: In most cases a binary choice does not give valid consent; platforms should consider a free alternative without behavioural advertising.
-  - Do: Do not ship a bare accept-or-pay wall at large scale: add a free option with less data, explain the effect of each choice and do not price refusal out of reach.
+  - Why: In most cases a binary choice does not give valid consent; platforms should consider a free alternative without behavioural advertising. Meta's challenge to the opinion was dismissed by the General Court on 29 April 2025 (T-319/24); it appealed (C-454/25 P).
+  - Do: Do not ship a bare accept-or-pay wall at large scale: consider a free option with less data, explain the effect of each choice and do not price refusal out of reach.
   - European Data Protection Board, Opinion 08/2024 · GDPR Art. 4(11), 6(1)(a) and 7 · [source](https://www.edpb.europa.eu/system/files/2024-04/edpb_opinion_202408_consentorpay_en.pdf), read 2026-12-29
   - «it will not be possible for large online platforms to comply with the requirements for valid consent if they confront users only with a binary choice»
 - IAB Europe (advertising trade association, EU, 2024-03-07) `cases/eu/20`
@@ -62,7 +62,7 @@ Generated from the data files: do not edit.
   - «the French Court did not take a position on whether “cookie walls” are lawful or not on the merits»
 - Orange România (mobile telecom, EU, 2020-11-11) `cases/eu/2`
   - Asked: Does a signed contract with a consent clause and a ticked box prove the customer consented?
-  - What: It kept copies of customers' identity documents, relying on a contract clause saying the customer agreed; the box had been ticked before signature and refusing needed an extra form.
+  - What: It kept copies of customers' identity documents, relying on a contract clause saying the customer agreed; according to the referring court, sales staff had ticked the box before customers signed, and refusing needed an extra form.
   - Why: The company must prove an active, informed and free choice. A box ticked by the company, unclear terms or a harder way to say no do not prove it.
   - Do: Store evidence of the user's own action for each consent. Leave boxes empty, make no look as easy as yes, and say that the contract can be signed without it.
   - Court of Justice of the EU, C-61/19 · GDPR Art. 4(11) and 6(1)(a) · [source](https://publications.europa.eu/resource/cellar/e0efd353-2402-11eb-b57e-01aa75ed71a1.0010.05/DOC_1), read 2026-12-29
@@ -117,11 +117,17 @@ Generated from the data files: do not edit.
   - FTC · FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2026/01/ftc-finalizes-order-settling-allegations-gm-onstar-collected-sold-geolocation-data-without-consumers), read 2026-12-29
   - «GM used a misleading enrollment process to get consumers to sign up for its OnStar connected vehicle service and OnStar Smart Driver feature»
 - Meta (social networks, EU, 2025-04-23), **EUR 200 000 000** [appeal pending] `cases/eu/73`
-  - What: EU users had to accept the combination of their data for personalised ads or pay a subscription.
+  - What: From March to November 2024, EU users had to accept the combination of their data for personalised ads or pay a subscription.
   - Why: Users who refuse must get a less personalised but equivalent service; the binary choice was not freely given consent.
   - Do: Where you combine data across services, offer a no-combination version that works the same, not only a paid one.
   - European Commission (DMA), IP/25/1085 · Digital Markets Act Art. 5(2) · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_25_1085/IP_25_1085_EN.pdf), read 2026-12-29
   - «it did not give users the required specific choice to opt for a service that uses less of their personal data»
+- not named by the authority (telecom and IT reseller, loyalty card, SK, 2025) [unknown] `cases/east/72`
+  - What: An inspection found that a loyalty card was issued only to people who also agreed to receive newsletters and offers, and that applicants were not told clearly how their data were used.
+  - Why: Consent tied to getting the card is not freely given; marketing consent has to be collected separately.
+  - Do: Never make sign-up to a loyalty or membership card depend on a marketing tick box.
+  - Úrad na ochranu osobných údajov SR · GDPR Art. 4(11), 5(1)(a), 12(1) · [source](https://dataprotection.gov.sk/files/annual-reports/uoou_sprava-stave-ochrany-osobnych-udajov_2025.pdf), read 2026-12-29
+  - «podmieňoval poskytnutie vydania vernostnej karty udelením súhlasu s odoberaním noviniek»
 - YOTI LTD (identity and age verification app, ES, 2025), **EUR 950 000** [unknown] `cases/south/28`
   - What: Users’ biometric data, children’s included, fed research and development by default, and were kept too long.
   - Why: A default-on setting is no valid consent for special data.
@@ -152,7 +158,7 @@ Generated from the data files: do not edit.
   - Do: When a regulator says your legal basis is wrong, change the flow at once; a ban can follow across the whole EEA.
   - European Data Protection Board (urgent decision, request of Norway), Urgent Binding Decision 01/2023 · GDPR Art. 6(1)(b) and (f) and 66(2) · [source](https://www.edpb.europa.eu/system/files/documents/2023-12/edpb_urgentbindingdecision_202301_no_metaplatformsireland_en_0.pdf), read 2026-12-29
   - «the EDPB considers that the ban should refer to Meta IE’s processing of personal data collected on Meta’s products for behavioural advertising purposes on the basis of Article 6(1)(b) GDPR and Article 6(1)(f) GDPR across the entire EEA»
-- Meta Platforms Ireland Limited (social network (Facebook), IE, 2022), **EUR 210 000 000** [unknown] `cases/eu/39`
+- Meta Platforms Ireland Limited (social network (Facebook), IE, 2022-12-31), **EUR 210 000 000** [appeal pending] `cases/eu/39`
   - What: It processed users' data for behavioural advertising on the basis of its terms of use; Instagram got a separate EUR 180 million fine.
   - Why: The EDPB found contract was the wrong legal basis and demanded much higher fines than the drafts proposed.
   - Do: Do not hide advertising profiling behind 'necessary for the contract'; ask consent for it.

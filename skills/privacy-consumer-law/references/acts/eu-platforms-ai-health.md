@@ -912,7 +912,7 @@ Authorities: [European Commission, Digital Services Act](https://digital-strateg
   - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
   - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 69(2) · [official text](https://eur-lex.europa.eu/eli/reg/2024/2847/2024-11-20/eng), read 2026-12-29
   - «placed on the market before 11 December 2027 shall be subject to the requirements set out in this Regulation only if»
-- The reporting duties of Art. 14 apply to all in-scope products, including those placed before 11 December 2027. `acts/eu-platforms-ai-health/CRA/69(3)`
+- <a id="cra-69-3"></a>The reporting duties of Art. 14 apply to all in-scope products, including those placed before 11 December 2027. `acts/eu-platforms-ai-health/CRA/69(3)`
   - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
   - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 69(3) · [official text](https://eur-lex.europa.eu/eli/reg/2024/2847/2024-11-20/eng), read 2026-12-29
   - «the obligations laid down in Article 14 shall apply to all products with digital elements»

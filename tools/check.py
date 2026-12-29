@@ -4,7 +4,8 @@
   python3 tools/check.py data/europe/it.json [more files]     check and refetch pages
   python3 tools/check.py --offline data/europe/*.json         structure only
 
-A quote passes only if its words, in order, are in the text of the cited page. Needs curl, and pypdf for PDF sources.
+A quote passes only if its words, in order, are in the text of the cited page. Needs curl; for PDF sources also pypdf, and cryptography
+when the PDF is protected (pip install pypdf cryptography).
 """
 import concurrent.futures
 import datetime
@@ -52,7 +53,10 @@ def page(url):
     body = stored.read_bytes()
     if body[:5] == b"%PDF-":
         import pypdf
-        return words("\n".join(sheet.extract_text() or "" for sheet in pypdf.PdfReader(io.BytesIO(body)).pages)), None
+        try:
+            return words("\n".join(sheet.extract_text() or "" for sheet in pypdf.PdfReader(io.BytesIO(body)).pages)), None
+        except pypdf.errors.DependencyError:
+            return None, "protected PDF, run: pip install cryptography"
     declared = re.search(rb"charset=[\"']?([\w-]+)", body[:3000])
     text = None
     for charset in ([declared.group(1).decode()] if declared else []) + ["utf-8", "cp1252"]:

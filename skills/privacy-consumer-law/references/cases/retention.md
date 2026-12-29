@@ -13,7 +13,7 @@ Generated from the data files: do not edit.
   - «Delodajalec mora ob prenehanju delovnega razmerja deaktivirati elektronski poštni predal bivšega delavca.»
 - ILVA (furniture store chain, EU, 2025-02-13) `cases/eu/26`
   - Asked: Is a GDPR fine on a subsidiary calculated on its own turnover or the group's?
-  - What: A subsidiary of a group was prosecuted for keeping the data of at least 350000 former customers too long, and the fine was calculated using group turnover.
+  - What: A furniture chain in a larger group was charged with keeping data of at least 350000 former customers too long. Prosecutors sought a fine based on group turnover; the first court fined it far less, on its own figures, and the appeal court asked the EU Court.
   - Why: The fine ceiling and the economic capacity look at the whole corporate group, not only the subsidiary.
   - Do: Set automatic deletion for former customers; size the risk on the group's turnover, not on the small company's.
   - Court of Justice of the EU, C-383/23 · GDPR Art. 83(4)-(6); recital 150 · [source](https://publications.europa.eu/resource/cellar/525d3ba3-e9ec-11ef-b5e9-01aa75ed71a1.0006.05/DOC_1), read 2026-12-29
