@@ -68,6 +68,12 @@ Generated from the data files: do not edit.
   - Do: Do not buy lists without consent proof you can show for each person; the buyer is liable too.
   - Garante per la protezione dei dati personali, Newsletter n. 535 · GDPR arts 6, 14; Codice art. 130 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10135126), read 2026-12-29
   - «sanzionare prima la società fornitrice dei dati per 100mila euro e successivamente le prime nove agenzie coinvolte»
+- Avast Software s. r. o. (security software, CZ, 2025), **CZK 351 000 000** [annulled] `cases/east/64`
+  - What: The company passed browsing histories of antivirus users to a sister analytics firm as anonymous data. The court agreed the data were personal and the breach stood, but it cancelled the confirmation of the fine amount, so the figure is not final.
+  - Why: Only parts of the identifiers had been removed, so people could still be identified by combining the data with other sources.
+  - Do: Do not call data anonymous because you stripped some identifiers; test whether rows can be linked back before sharing or selling them.
+  - Městský soud v Praze (on a fine of the Úřad pro ochranu osobních údajů), 5 A 56/2024-206 · GDPR Art. 6(1), 13 · [source](https://msp.gov.cz/documents/d/mestsky-soud-v-praze/5a_56_2024_57), read 2026-12-29
+  - «Osobní údaje tak nebyly dostatečně anonymizovány a s využitím veřejně dostupných informací či při spojení s jinými data sety mohly být subjekty údajů identifikovány»
 - Avast (antivirus and browser extension, US, 2024-02), **USD 16 500 000** [settled] `cases/us/32`
   - What: Privacy software collected browsing history, kept it indefinitely and sold re-identifiable data to over 100 companies.
   - Why: No adequate notice or consent, and the product claimed to block tracking.

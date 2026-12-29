@@ -71,6 +71,12 @@ Generated from the data files: do not edit.
   - Do: Treat pseudonymised health data as personal data and implement every condition of the authorisation as a tested requirement.
   - CNIL · GDPR and loi Informatique et Libertés · [source](https://www.cnil.fr/fr/donnees-sante-sanction-5-millions-iqvia), read 2026-12-29
   - «la société IQVIA OPERATIONS FRANCE a été sanctionnée d’une amende de 5 millions d’euros, notamment pour non-respect des garanties visant à limiter les risques pour les personnes»
+- Fullgevity OÜ (dental clinic, EE, 2026-04-16) [unknown] `cases/east/66`
+  - What: A clinic offering an aligner treatment was ordered to redo its contract with the US maker, rewrite its consent form and give a privacy notice explaining the transfer.
+  - Why: The roles with the maker were not defined and the consent form did not meet the standard for consent to health data.
+  - Do: Before sending patient data to a treatment vendor, settle who is controller or processor and make the consent screen specific and understandable.
+  - Andmekaitse Inspektsioon, 2.1-1/24/397-890-38 · GDPR Art. 4(11), 5(1)(a), 7, 9(2)(a), 26 · [source](https://www.aki.ee/sites/default/files/documents/2026-07/Ettekirjutus-hoiatus%20isikuandmete%20kaitse%20asjas%20(17).pdf), read 2026-12-29
+  - «nõusolekuvorm viia vastavusse IKÜM art 4 p-s 11»
 - Social Garden AS (dating websites, NO, 2026), **NOK 140 000** [unknown] `cases/north/20`
   - What: Fined for showing members' photos, names, ages and places on the public home pages of dating sites for years.
   - Why: There was no valid legal basis for publishing the profiles.

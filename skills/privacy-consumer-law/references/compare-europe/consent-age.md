@@ -48,8 +48,8 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Norway](../europe/no.md) | A child can consent to processing for information society services from age 13; below that, parental consent is needed. | apps and online services offered to children, ages under 13 | § 5 |
 | [Norway](../europe/no.md) | Proposal (consultation of 7 July 2025) to raise the age for a child's own consent from 13 to 15, also for providers established in other EEA states; not enacted. **[proposal]** | online services offered to children aged 13-14 | § 5 (draft) |
 | [Poland](../europe/pl.md) | no national rule found | | |
-| [Portugal](../europe/pt.md) | Information society services offered directly to a child may rely on the child's own consent only from age 13. | Online services offered directly to children; age 13 | 16(1) |
-| [Portugal](../europe/pt.md) | Under 13, consent must be given by the legal representatives, preferably using secure authentication. | Children under 13 | 16(2) |
+| [Portugal](../europe/pt.md) | An online service offered directly to a child can rely on the child's own consent to data use only from the 13th birthday. | Online services offered directly to children; age 13 | 16(1) |
+| [Portugal](../europe/pt.md) | Under 13, consent counts only if the child's legal representatives give it, if possible with a secure login or identity check. | Children under 13 | 16(2) |
 | [Romania](../europe/ro.md) | no national rule found | | |
 | [Slovakia](../europe/sk.md) | Until 31 December 2026 a child can consent alone to information society services from age 16; below that the legal representative must give or approve consent. **[in force, changes 2027-01-01]** | online services, apps for children | § 15 ods. 1 |
 | [Slovakia](../europe/sk.md) | The controller must make reasonable efforts to verify that the legal representative gave or approved the child's consent, taking available technology into account. **[in force, changes 2027-01-01]** | online services, apps for children | § 15 ods. 2 |

@@ -4,53 +4,36 @@
  "checked": "2026-12-29",
  "authorities": [
   {
-   "role": "Data protection",
-   "name": "Autorité de protection des données / Gegevensbeschermingsautoriteit",
+   "role": "data protection (loi du 3 décembre 2017, art. 4)",
+   "name": "Autorité de protection des données / Gegevensbeschermingsautoriteit (APD/GBA)",
    "url": "https://www.autoriteprotectiondonnees.be"
   },
   {
-   "role": "Consumer protection",
-   "name": "SPF Economie, Inspection économique",
+   "role": "consumer protection, prices, online shops, fitness contracts, accessibility of e-commerce (CDE, art. XV.2)",
+   "name": "SPF Economie, Inspection économique / FOD Economie, Economische Inspectie",
    "url": "https://economie.fgov.be"
   },
   {
-   "role": "Consumer disputes",
-   "name": "Service de médiation pour le consommateur",
+   "role": "consumer disputes out of court (CDE, art. XVI.5)",
+   "name": "Service de médiation pour le consommateur / Consumentenombudsdienst",
    "url": "https://mediationconsommateur.be"
+  },
+  {
+   "role": "telecoms; coordinator for online platforms under the Digital Services Act",
+   "name": "Institut belge des services postaux et des télécommunications (IBPT/BIPT)",
+   "url": "https://www.ibpt.be"
   }
  ],
  "summary": [
-  "Digital consent age 13 (law of 30 July 2018, art. 7); contracts need 18, and a self-declared majority does not protect the business.",
-  "Fitness and other fixed-term contracts: bold boxed renewal clause, two months' notice after renewal, and from 1 May 2027 a 15-day renewal warning.",
-  "Online withdrawal button mandatory since 14 August 2026.",
-  "E-mail marketing needs consent (soft opt-in by royal decree); live calls are opt-out through the 'Ne m'appelez plus!' list.",
-  "Camera use needs police notification, a register and a pictogram."
+  "Digital consent age 13. Contracts need 18, and a ticked box « I am 18 » does not protect the business. A Flemish draft decree would set a minimum age of 13 on listed social networks; nothing is adopted.",
+  "Fixed-term services and gyms: bold boxed renewal clause on page one, free exit after renewal with two months' notice at most, and from 1 May 2027 a reminder at least 15 days before the deadline.",
+  "Online contracts need a withdrawal button since 14 August 2026, and green claims and software-update practices are policed since 27 September 2026.",
+  "Unpaid bills: the first reminder is free, then 14 days, then capped penalties (Book XIX).",
+  "Email marketing needs consent; sales calls must respect the « Ne m'appelez plus ! » list. Fines go up to 4 or 6 % of turnover.",
+  "French-speaking region: gyms and organisers need a signed health statement from everyone before sport, a doctor's certificate in listed cases.",
+  "Customers can be served in any language, but staff documents follow the language of the region."
  ],
  "entries": [
-  {
-   "topic": "authorities",
-   "rule": "The Data Protection Authority (APD/GBA) supervises GDPR and data-protection laws across Belgium.",
-   "applies_to": "All controllers and processors",
-   "law": "Loi du 3 décembre 2017 portant création de l'Autorité de protection des données",
-   "article": "4 § 1",
-   "status": "in force",
-   "source": "official",
-   "url": "https://www.ejustice.just.fgov.be/eli/loi/2017/12/03/2017031916/justel",
-   "quote": "L'Autorité de protection des données est responsable du contrôle de l'application du Règlement 2016/679",
-   "read": "2026-12-29"
-  },
-  {
-   "topic": "authorities",
-   "rule": "Anyone may file a written, dated and signed complaint with the Data Protection Authority.",
-   "applies_to": "Data subjects and others",
-   "law": "Loi du 3 décembre 2017 (APD)",
-   "article": "58",
-   "status": "in force",
-   "source": "official",
-   "url": "https://www.ejustice.just.fgov.be/eli/loi/2017/12/03/2017031916/justel",
-   "quote": "Toute personne peut déposer une plainte ou une requête écrite, datée et signée auprès de l'Autorité de protection des données.",
-   "read": "2026-12-29"
-  },
   {
    "topic": "consent-age",
    "rule": "For information society services offered directly to a child, consent is valid from age 13; under 13 the legal representative must consent.",
@@ -125,14 +108,14 @@
   },
   {
    "topic": "contract-capacity",
-   "rule": "Children remain under parental authority until majority or emancipation; parents act for them.",
-   "applies_to": "Services for minors",
+   "rule": "Parents who share parental authority represent the child together. A third party in good faith may assume that one parent acting alone has the other's agreement.",
+   "applies_to": "Services that contract with parents for a child",
    "law": "Ancien Code civil, Livre I",
-   "article": "372",
+   "article": "376",
    "status": "in force",
    "source": "official",
    "url": "https://www.ejustice.just.fgov.be/eli/loi/1804/03/21/1804032150/justel",
-   "quote": "L'enfant reste sous l'autorité de ses père et mère jusqu'à sa majorité ou son émancipation.",
+   "quote": "ils administrent ensemble ses biens et le représentent ensemble",
    "read": "2026-12-29"
   },
   {
@@ -149,7 +132,7 @@
   },
   {
    "topic": "minors-online",
-   "rule": "No adopted Belgian age limit for social media was found; a January 2026 Chamber proposal for a resolution asks the government to study a ban up to age 15.",
+   "rule": "Proposal only: a January 2026 resolution asks the federal government to study a ban on social media up to age 15. No federal age limit has been adopted.",
    "applies_to": "Social networks",
    "law": "Proposition de résolution DOC 56 1260/001",
    "article": "DOC 56 1260/001",
@@ -158,7 +141,20 @@
    "url": "https://www.lachambre.be/FLWB/PDF/56/1260/56K1260001.pdf",
    "quote": "de déterminer comment la Belgique pourrait orga-niser elle-même une interdiction nationale jusqu’à l’âge de quinze ans",
    "read": "2026-12-29",
-   "note": "Resolution proposals do not create duties. Press reports (not read in full) say government preliminary drafts and a Flemish text were being prepared."
+   "note": "A resolution creates no duty. The Flemish draft decree is a separate entry."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Draft only: the Flemish government wants a minimum age of 13 for social networks it lists as harmful, with real age checks by the platforms. Approved in principle on 3 April 2026; not adopted.",
+   "applies_to": "Social networks with users in Flanders or Brussels",
+   "law": "Flemish draft decree on harmful social media (press report)",
+   "article": "Flemish draft decree, minimum age 13",
+   "status": "proposal",
+   "source": "secondary",
+   "url": "https://www.bruzz.be/actua/samenleving/vlaanderen-voert-leeftijdsgrens-van-13-jaar-voor-schadelijke-sociale-media-2026-04-03",
+   "quote": "wil de regering een lijst opmaken van \"schadelijke sociale media\". Van de betrokken platformen wordt dan verwacht dat ze een doeltreffende leeftijdscontrole voorzien",
+   "read": "2026-12-29",
+   "note": "Second approval in principle on 26 June 2026, then sent to the Council of State, according to a Belgian specialist's page (xavierdegraux.be). The Flemish Parliament site refuses automated access."
   },
   {
    "topic": "dpo",
@@ -245,6 +241,43 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "special-data",
+   "rule": "Before collecting data for research or statistics, record why you use pseudonymised or raw data, why people's rights would block the project, and the DPIA if sensitive data are used.",
+   "applies_to": "Research and statistics projects that rely on the research exceptions",
+   "law": "Loi du 30 juillet 2018 (protection des données)",
+   "article": "191",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2018/07/30/2018040581/justel",
+   "quote": "la justification de l'utilisation des données pseudonymisées ou non",
+   "read": "2026-12-29",
+   "note": "Title 4 of the law (arts 186 and following) applies when the controller limits people's rights for research."
+  },
+  {
+   "topic": "special-data",
+   "rule": "Research and statistics use anonymous data. Only if that cannot work, pseudonymised data; only if that cannot work either, identifiable data.",
+   "applies_to": "Research and statistics projects that rely on the research exceptions",
+   "law": "Loi du 30 juillet 2018 (protection des données)",
+   "article": "197",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2018/07/30/2018040581/justel",
+   "quote": "Le responsable du traitement à des fins de recherche ou statistiques utilise des données anonymes.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "special-data",
+   "rule": "Read an electronic identity card only with the holder's free consent, and if a service works with the card, offer another way too. The national register number and the photo may be used only when a law allows it.",
+   "applies_to": "Check-in desks, sign-up flows, age checks",
+   "law": "Loi du 19 juillet 1991 (registres de la population, cartes d'identité)",
+   "article": "6 § 4",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/1991/07/19/1991000380/justel",
+   "quote": "une alternative ne nécessitant pas le recours à la carte d'identité électronique, doit également être proposée à la personne concernée",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "dpia-list",
    "rule": "DPIA required for biometric identification of people in public places or private places open to the public.",
    "applies_to": "Gyms, venues, shops using biometrics",
@@ -317,6 +350,32 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "dpia-list",
+   "rule": "DPIA required when health data are collected automatically by an active implantable medical device.",
+   "applies_to": "Health apps and devices",
+   "law": "APD, list of processing requiring a DPIA (decision 01/2019)",
+   "article": "point 6, 3)",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.autoriteprotectiondonnees.be/publications/decision-n-01-2019-du-16-janvier-2019.pdf",
+   "quote": "lorsque des données de santé d’une personne concernée sont collectées par voie automatisée à l’aide d’un dispositif médical implantable actif",
+   "read": "2026-12-29",
+   "note": "GDPR art. 35(4). The list is not exhaustive."
+  },
+  {
+   "topic": "dpia-list",
+   "rule": "DPIA required for large-scale or systematic use of phone, internet or location data that lead to people (wifi tracking for example), when not strictly necessary for a service they asked for.",
+   "applies_to": "Apps using location, venues with wifi counting",
+   "law": "APD, list of processing requiring a DPIA (decision 01/2019)",
+   "article": "point 6, 7)",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.autoriteprotectiondonnees.be/publications/decision-n-01-2019-du-16-janvier-2019.pdf",
+   "quote": "données de localisation de personnes physiques ou permettant de mener  à des personnes physiques (par  exemple le wifi -tracking",
+   "read": "2026-12-29",
+   "note": "GDPR art. 35(4). The list is not exhaustive."
+  },
+  {
    "topic": "employees",
    "rule": "Network communication data of workers may be monitored only for listed purposes: unlawful or indecent acts, confidential company interests, IT security and operation, or respect of usage rules.",
    "applies_to": "Private-sector employers",
@@ -343,10 +402,10 @@
   },
   {
    "topic": "employees",
-   "rule": "Camera surveillance at work is allowed only for listed purposes, with purpose defined explicitly; permanent filming of the worker's work is excluded.",
+   "rule": "Cameras at work serve only four aims: health and safety, protecting company goods, checking the production process, checking work. For the first two and for machines alone they may run permanently; filming to check workers may only be temporary.",
    "applies_to": "Employers using cameras",
    "law": "CCT n° 68 (16 June 1998)",
-   "article": "art. 4",
+   "article": "4 and 6",
    "status": "in force",
    "source": "official",
    "url": "https://cnt-nar.be/sites/default/files/documents/CCT-COORD/cct-068.pdf",
@@ -355,20 +414,145 @@
   },
   {
    "topic": "employees",
-   "rule": "Employer documents must be in French for operating sites in the French-speaking region, Dutch in the Dutch-speaking region.",
-   "applies_to": "Employers",
-   "law": "Decrees of 30 June 1982 and 19 July 1973; coordinated laws of 18 July 1966 (as summarised by the employment ministry)",
-   "article": "ministry summary",
+   "rule": "Businesses with an operating site in the French-speaking region use French with their staff and in documents the law requires. Another language may be added. A document without French is void until a French version exists.",
+   "applies_to": "Employers with a site in the French-speaking region",
+   "law": "Décret de la Communauté française du 30 juin 1982 (langue des relations sociales)",
+   "article": "1-3",
    "status": "in force",
-   "source": "regulator",
-   "url": "https://emploi.belgique.be/fr/themes/contrats-de-travail/conclusion-du-contrat-de-travail/comment-conclure-valablement-un-3",
-   "quote": "il faudra en principe faire usage du néerlandais en application du décret du Conseil flamand du 19 juillet 1973",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/decret/1982/06/30/1982001285/justel",
+   "quote": "La langue à utiliser pour les relations sociales entre employeurs et travailleurs ainsi que pour les actes et documents des entreprises prescrits par la loi et les règlements est le français",
    "read": "2026-12-29",
-   "note": "Ministry guidance; the decrees themselves were not opened."
+   "note": "The Constitutional Court (then Cour d'arbitrage) struck out the wider wording of art. 1 in 1986."
+  },
+  {
+   "topic": "employees",
+   "rule": "Documents required by law and staff documents use the language of the region of the operating site. In Brussels: French for French-speaking staff, Dutch for Dutch-speaking staff. Translations may be added when the staff needs them.",
+   "applies_to": "Employers in Brussels, the German-speaking region and communes with language facilities",
+   "law": "Lois coordonnées du 18 juillet 1966 sur l'emploi des langues en matière administrative",
+   "article": "52",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/1966/07/18/1966071850/justel",
+   "quote": "Dans Bruxelles-Capitale, ces documents destinés au personnel d'expression française sont rédigés en français et ceux destinés au personnel d'expression néerlandaise en néerlandais",
+   "read": "2026-12-29",
+   "note": "In the Dutch- and French-speaking regions the decrees of 1973 and 1982 apply instead."
+  },
+  {
+   "topic": "employees",
+   "rule": "Calls in a call centre may be listened to or recorded only to check quality, after telling the people working there beforehand; recordings are kept one month at most.",
+   "applies_to": "Call centres and customer support",
+   "law": "Loi du 30 juillet 2018 (protection des données)",
+   "article": "10/1 § 2",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2018/07/30/2018040581/justel",
+   "quote": "qui visent uniquement à contrôler la qualité du service dans les call centers sont autorisés, à condition que les personnes qui travaillent dans le call center soient informées au préalable",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "employees",
+   "rule": "Before switching cameras on, tell the works council (or safety committee, union delegation, workers) and each worker: purpose, whether images are kept, number and place of cameras, when they run.",
+   "applies_to": "Private-sector employers using cameras",
+   "law": "CCT n° 68 (16 June 1998)",
+   "article": "9",
+   "status": "in force",
+   "source": "official",
+   "url": "https://cnt-nar.be/sites/default/files/documents/CCT-COORD/cct-068.pdf",
+   "quote": "le fait que des images sont ou non conservées",
+   "read": "2026-12-29",
+   "note": "Collective labour agreement of the National Labour Council, binding by royal decree."
+  },
+  {
+   "topic": "employees",
+   "rule": "The notice on internet and email monitoring states: who monitors and how, the purposes, whether data are kept, where and how long, whether it is permanent, the rules of use and the sanctions.",
+   "applies_to": "Private-sector employers",
+   "law": "CCT n° 81 (26 April 2002)",
+   "article": "9",
+   "status": "in force",
+   "source": "official",
+   "url": "https://cnt-nar.be/sites/default/files/documents/CCT-COORD/cct-081.pdf",
+   "quote": "le caractère permanent ou non du contrôle",
+   "read": "2026-12-29",
+   "note": "Collective labour agreement of the National Labour Council, binding by royal decree."
+  },
+  {
+   "topic": "employees",
+   "rule": "Data may be traced to a named worker directly for unlawful acts, company secrets or IT security. For breaches of house rules: first warn everybody, then hear the worker before any decision.",
+   "applies_to": "Private-sector employers",
+   "law": "CCT n° 81 (26 April 2002)",
+   "article": "15-17",
+   "status": "in force",
+   "source": "official",
+   "url": "https://cnt-nar.be/sites/default/files/documents/CCT-COORD/cct-081.pdf",
+   "quote": "Cet entretien est préalable à toute décision ou évaluation susceptible d'affecter individuellement",
+   "read": "2026-12-29",
+   "note": "Collective labour agreement of the National Labour Council, binding by royal decree."
+  },
+  {
+   "topic": "employees",
+   "rule": "Businesses with an operating site in the Dutch-speaking region use Dutch with their staff, job applicants included, and in legally required documents. Documents in another language are void, but that cannot harm the worker.",
+   "applies_to": "Employers with a site in the Dutch-speaking region",
+   "law": "Décret flamand du 19 juillet 1973 (langues dans les relations sociales)",
+   "article": "2, 5 and 10",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/decret/1973/07/19/1973071902/justel",
+   "quote": "La langue à utiliser pour les relations sociales entre employeurs et travailleurs, ainsi que pour les actes et documents d'entreprise prescrits par la loi et les règlements et pour tous les documents destinés à leur personnel, est le néerlandais",
+   "read": "2026-12-29",
+   "note": "Fine of 50 to 500 € per worker concerned (art. 12)."
+  },
+  {
+   "topic": "employees",
+   "rule": "An extra version of an employment contract with legal force may exist in another EU or EEA language both sides understand, if the worker lives abroad or used free movement. The Dutch version prevails.",
+   "applies_to": "Employers with a site in the Dutch-speaking region",
+   "law": "Décret flamand du 19 juillet 1973 (langues dans les relations sociales)",
+   "article": "5 § 2",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/decret/1973/07/19/1973071902/justel",
+   "quote": "une version ayant force de loi peut être établie pour des contrats de travail individuels dans une des langues suivantes comprises par toutes les parties intéressées",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "employees",
+   "rule": "Private employers with 50 workers or more set up an internal reporting channel after consulting the unions or staff: confirm receipt within 7 days, answer within 3 months, keep the reporter's identity confidential.",
+   "applies_to": "Employers with 50 or more workers; financial services at any size",
+   "law": "Loi du 28 novembre 2022 (lanceurs d’alerte, secteur privé)",
+   "article": "11-12",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2022/11/28/2022042980/justel",
+   "quote": "Les entités juridiques du secteur privé établissent des canaux et des procédures pour le signalement interne et pour le suivi, après consultation des partenaires sociaux.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "employees",
+   "rule": "Blocking a report, retaliating against a whistleblower or revealing their identity is a crime: six months to three years in prison, or a fine of 600 to 6 000 €, or both.",
+   "applies_to": "Private employers and their staff",
+   "law": "Loi du 28 novembre 2022 (lanceurs d’alerte, secteur privé)",
+   "article": "33 § 2",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2022/11/28/2022042980/justel",
+   "quote": "manque à l'obligation de préserver la confidentialité de l'identité des auteurs de signalement",
+   "read": "2026-12-29"
   },
   {
    "topic": "privacy-sanctions",
-   "rule": "Criminal fine up to 120 000 € (before surcharges) for processing without legal basis, unlawful transfers, ignoring corrective measures and similar offences.",
+   "rule": "Anyone may complain to the data protection authority, free of charge: in writing, dated and signed, in a national language, after trying the company first where possible.",
+   "applies_to": "Data subjects and others",
+   "law": "Loi du 3 décembre 2017 (APD)",
+   "article": "58-60",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2017/12/03/2017031916/justel",
+   "quote": "Toute personne peut déposer une plainte ou une requête écrite, datée et signée auprès de l'Autorité de protection des données.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "privacy-sanctions",
+   "rule": "Crime with a fine of up to 120 000 €: processing without a legal basis, ignoring a valid objection, unlawful transfers outside the EU or breaking GDPR art. 5 (both by gross negligence or malice), ignoring or obstructing the authority.",
    "applies_to": "All controllers and processors",
    "law": "Loi du 30 juillet 2018 (protection des données)",
    "article": "222",
@@ -376,7 +560,8 @@
    "source": "official",
    "url": "https://www.ejustice.just.fgov.be/eli/loi/2018/07/30/2018040581/justel",
    "quote": "l'amende maximale est 120.000 euros",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Wording in force since 1 September 2026 (new Criminal Code)."
   },
   {
    "topic": "privacy-sanctions",
@@ -424,6 +609,66 @@
    "source": "official",
    "url": "https://www.ejustice.just.fgov.be/eli/loi/2017/12/03/2017031916/justel",
    "quote": "sans que le montant total puisse excéder le double du montant d'amende le plus élevé applicable aux infractions commises",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "privacy-sanctions",
+   "rule": "Anyone affected can ask the president of the court of first instance, in fast proceedings, to order the end of an unlawful processing or access, correction or deletion of data.",
+   "applies_to": "All controllers and processors",
+   "law": "Loi du 30 juillet 2018 (protection des données)",
+   "article": "209",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2018/07/30/2018040581/justel",
+   "quote": "le président du tribunal de première instance, siégeant comme en référé, constate l'existence d'un traitement constituant une violation",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "privacy-sanctions",
+   "rule": "A person may mandate a non-profit body to complain or sue for them, if it has legal personality, a public-interest purpose and at least three years of data protection work.",
+   "applies_to": "All controllers and processors",
+   "law": "Loi du 30 juillet 2018 (protection des données)",
+   "article": "220",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2018/07/30/2018040581/justel",
+   "quote": "être actif dans le domaine de la protection des droits et libertés des personnes concernées dans le cadre de la protection des données à caractère personnel depuis au moins trois ans",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "privacy-sanctions",
+   "rule": "A breach of the GDPR can lead to a class action for damages by a recognised group of consumers.",
+   "applies_to": "Businesses holding consumers' data",
+   "law": "Code de droit économique",
+   "article": "XVII.37, 10°/1",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "le Règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "privacy-sanctions",
+   "rule": "Pay a fine within 30 days of its notification. Decisions can be appealed to the Market Court in Brussels within 30 days, but apply at once unless the chamber says otherwise.",
+   "applies_to": "All controllers and processors",
+   "law": "Loi du 3 décembre 2017 (APD)",
+   "article": "102 and 108",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2017/12/03/2017031916/justel",
+   "quote": "la décision est exécutoire par provision, nonobstant recours",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "privacy-sanctions",
+   "rule": "The authority can act on facts for five years; each act of investigation or prosecution starts a new five-year period.",
+   "applies_to": "All controllers and processors",
+   "law": "Loi du 3 décembre 2017 (APD)",
+   "article": "105",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2017/12/03/2017031916/justel",
+   "quote": "Les faits sont prescrits cinq ans après leur commission.",
    "read": "2026-12-29"
   },
   {
@@ -496,6 +741,54 @@
    "source": "regulator",
    "url": "https://www.dataprotectionauthority.be/professionnel/themes/internet/cookies",
    "quote": "durée de vie de 6 mois est en principe raisonnable",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cookies",
+   "rule": "Scrolling on, accepting the terms, a pre-ticked box or browser settings are not consent to cookies.",
+   "applies_to": "Websites, apps",
+   "law": "APD, guidance on cookies (loi du 30 juillet 2018, art. 10/2)",
+   "article": "cookie guidance",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.dataprotectionauthority.be/professionnel/themes/internet/cookies",
+   "quote": "la poursuite de la navigation ou l'acceptation des conditions d'utilisation ne peut pas non plus être considérée comme un consentement valable",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cookies",
+   "rule": "Withdrawing consent must be as easy as giving it, at any time: for example a fixed button or a link at the foot of every page.",
+   "applies_to": "Websites, apps",
+   "law": "APD, guidance on cookies (loi du 30 juillet 2018, art. 10/2)",
+   "article": "cookie guidance",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.dataprotectionauthority.be/professionnel/themes/internet/cookies",
+   "quote": "pour que la personne puisse retirer, à tout moment, son consentement aussi facilement qu'elle a pu le donner",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cookies",
+   "rule": "Publish a cookie policy, easy to reach and in the language of your public. Date it, number it and keep earlier versions.",
+   "applies_to": "Websites, apps",
+   "law": "APD, guidance on cookies (loi du 30 juillet 2018, art. 10/2)",
+   "article": "cookie guidance",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.dataprotectionauthority.be/professionnel/themes/internet/cookies",
+   "quote": "vous devez adopter et publier sur votre site Internet ou votre application mobile une \"politique/déclaration en matière de cookies\"",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cookies",
+   "rule": "Ask consent purpose by purpose, not all or nothing. Your own advertising and that of third parties are different purposes.",
+   "applies_to": "Websites, apps",
+   "law": "APD, guidance on cookies (loi du 30 juillet 2018, art. 10/2)",
+   "article": "cookie guidance",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.dataprotectionauthority.be/professionnel/themes/internet/cookies",
+   "quote": "Le RGPD exige un choix plus détaillé qu'un simple \"tout ou rien\"",
    "read": "2026-12-29"
   },
   {
@@ -607,6 +900,42 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "marketing",
+   "rule": "Online advertising must be recognisable as such at once, or carry the word 'publicité', and show for whom it is made. Conditions of discounts and contests must be easy to find and clear.",
+   "applies_to": "Sites, apps, influencers, email senders",
+   "law": "Code de droit économique",
+   "article": "XII.12",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "A défaut, elle comporte la mention \"publicité \"de manière lisible, apparente et non équivoque",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Advertising emails may not hide or fake where they come from, nor use someone else's address or identity.",
+   "applies_to": "Email and message senders",
+   "law": "Code de droit économique",
+   "article": "XII.13 § 3",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "de falsifier ou de masquer toute information permettant d'identifier l'origine du message de courrier électronique",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Advertising by email without consent is a level 3 offence: up to 25 000 € or 6 % of yearly turnover.",
+   "applies_to": "Email and message senders",
+   "law": "Code de droit économique",
+   "article": "XV.120",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "Sont punis d'une sanction du niveau 3, ceux qui envoient des publicités par courrier électronique en infraction aux dispositions de l'article XII.13.",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "consumer-definition",
    "rule": "A consumer is a natural person acting outside their commercial, industrial, craft or liberal-profession activity.",
    "applies_to": "Businesses selling to consumers",
@@ -632,8 +961,8 @@
   },
   {
    "topic": "precontract",
-   "rule": "Online orders: the button must be labelled only 'order with obligation to pay' or an unambiguous equivalent, otherwise the consumer is not bound.",
-   "applies_to": "Online and distance sellers",
+   "rule": "Online orders: show product, total price, duration and minimum term directly before the order. The button says only 'order with obligation to pay' or equally clear words; otherwise the consumer is not bound.",
+   "applies_to": "Online sellers and paid subscriptions",
    "law": "Code de droit économique",
    "article": "VI.46 § 2",
    "status": "in force",
@@ -727,8 +1056,215 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "precontract",
+   "rule": "In a shop or gym, before the contract, tell the consumer: main features, your identity and phone, full price, duration or how to end the contract, complaints, and the two-year legal guarantee on the EU model notice.",
+   "applies_to": "Every business selling to consumers on the premises",
+   "law": "Code de droit économique",
+   "article": "VI.2 and VI.2/2",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "un rappel de l'existence de la garantie légale de conformité pour les biens, les contenus numériques et les services numériques",
+   "read": "2026-12-29",
+   "note": "The harmonised notice (Regulation (EU) 2025/1960) is required since 27 September 2026."
+  },
+  {
+   "topic": "precontract",
+   "rule": "Prices of goods and of standard services are shown in writing, easy to read, visible and unambiguous, at least in euro.",
+   "applies_to": "Every business selling to consumers",
+   "law": "Code de droit économique",
+   "article": "VI.3 and VI.5",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "Toute entreprise qui offre au consommateur des services homogènes en indique le prix par écrit d'une manière lisible, apparente et non équivoque.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "Before a distance contract give, among others: identity, address, phone and email, full price, delivery, withdrawal conditions with the model form, legal guarantee, duration and how to end it, minimum term, out-of-court body, software-update period.",
+   "applies_to": "Online and distance sellers",
+   "law": "Code de droit économique",
+   "article": "VI.45 § 1",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "le cas échéant, l'application d'un prix personnalisé sur la base d'une prise de décision automatisée",
+   "read": "2026-12-29",
+   "note": "The quote is point 21°: say so when an algorithm sets a personal price."
+  },
+  {
+   "topic": "precontract",
+   "rule": "For subscriptions the total price is the total per billing period. Costs you did not disclose, return costs included, are not owed.",
+   "applies_to": "Online and distance sellers",
+   "law": "Code de droit économique",
+   "article": "VI.45 § 1, 5° and § 5",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "Si l'entreprise n'a pas respecté les obligations d'information relatives aux frais supplémentaires et aux autres frais visés au paragraphe 1er, 5°",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "You must be able to prove that you gave the information, respected the deadlines and got the consumer's consent.",
+   "applies_to": "Online and distance sellers",
+   "law": "Code de droit économique",
+   "article": "VI.45 § 6 and VI.62",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "Il incombe à l'entreprise de fournir la preuve qu'elle a satisfait aux obligations concernant l'information du consommateur",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "Confirm the distance contract on a durable medium (email, PDF) with all the required information, at the latest on delivery or before the service starts.",
+   "applies_to": "Online and distance sellers",
+   "law": "Code de droit économique",
+   "article": "VI.46 § 7",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "L'entreprise fournit au consommateur la confirmation du contrat conclu, sur un support durable et dans un délai raisonnable après la conclusion du contrat",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "When you phone a consumer to sell, say at the start who you are, for whom you call and that it is a sales call.",
+   "applies_to": "Phone sellers",
+   "law": "Code de droit économique",
+   "article": "VI.46 § 5",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "elle décline, au début de la conversation avec le consommateur, son identité",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "After a sales call for regular deliveries of goods to a new customer, or for gas and electricity, the consumer is bound only after signing or accepting your offer on a durable medium.",
+   "applies_to": "Phone sellers of goods subscriptions and energy",
+   "law": "Code de droit économique",
+   "article": "VI.46 § 6/1",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "Lorsqu'un contrat est conclu par téléphone, l'entreprise doit confirmer l'offre au consommateur, qui n'est lié qu'après avoir signé l'offre",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "Before the contract a marketplace says: how offers are ranked, whether the seller is a business, that consumer rights do not apply if not, and who is responsible for what.",
+   "applies_to": "Online marketplaces",
+   "law": "Code de droit économique",
+   "article": "VI.44/3",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "si le tiers proposant les biens, les services ou les contenus numériques est une entreprise ou non, sur la base de la déclaration de ce tiers",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "Online sales of goods delivered in Belgium: offer at least two delivery options, or explain why only one is possible. Not for pick-up only, nor for businesses younger than three years.",
+   "applies_to": "Online sellers of goods",
+   "law": "Code de droit économique",
+   "article": "VI.45/2",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "au moins deux options de livraison différentes pour les biens qu'elle offre à la vente",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "Deliver goods within 30 days unless otherwise agreed. If late, the consumer gives a reasonable extra time and may then end the contract, at once if the date was essential.",
+   "applies_to": "Sellers of goods",
+   "law": "Code de droit économique",
+   "article": "VI.43",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "sans retard injustifié, mais au plus tard 30 jours après la conclusion du contrat",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "When the customer pays in person, accept cash and also offer at least one electronic means of payment. Cash may be refused for a time only for justified security reasons, shown at the door and the till.",
+   "applies_to": "Shops, gyms, studios",
+   "law": "Code de droit économique",
+   "article": "VI.7/4 and VI.7/5",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "l'entreprise met également à la disposition du consommateur un moyen de paiement électronique",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "If the customer pays a deposit and gets the goods or service later, give an order form; what it says binds you, whatever your terms say.",
+   "applies_to": "Every business selling to consumers",
+   "law": "Code de droit économique",
+   "article": "VI.88",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "toute entreprise est tenue de délivrer un bon de commande lorsque la livraison du bien ou la fourniture du service est différée, en tout ou partie, et qu'un acompte est payé",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "Do not charge customers for the content of calls about an existing contract (no premium-rate help line).",
+   "applies_to": "Every business selling to consumers",
+   "law": "Code de droit économique",
+   "article": "VI.40",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "Il est interdit à l'entreprise de facturer des appels téléphoniques pour lesquels le consommateur paie le contenu du message",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "Before an online order explain the technical steps, the languages, whether the contract is stored, and give a way to correct mistakes. Terms must be easy to save and print.",
+   "applies_to": "Online sellers and apps",
+   "law": "Code de droit économique",
+   "article": "XII.7-XII.8",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "Les clauses contractuelles et les conditions générales communiquées au destinataire doivent l'être d'une manière qui lui permette de les conserver et de les reproduire.",
+   "read": "2026-12-29",
+   "note": "Between businesses the parties may agree otherwise (art. XII.10)."
+  },
+  {
+   "topic": "precontract",
+   "rule": "Confirm every online order without delay by electronic means, with a summary of the order.",
+   "applies_to": "Online sellers and apps",
+   "law": "Code de droit économique",
+   "article": "XII.9",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "le prestataire accuse réception de la commande du destinataire sans délai injustifié et par voie électronique",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "Away from your premises give the same information on paper, or by email if the consumer agrees, and a copy of the signed contract.",
+   "applies_to": "Doorstep sellers, stands, sales at events",
+   "law": "Code de droit économique",
+   "article": "VI.64-VI.65",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "L'entreprise fournit au consommateur une copie du contrat signé ou la confirmation du contrat sur papier",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "withdrawal",
-   "rule": "Distance contracts: 14 days to withdraw, without reasons; for services from conclusion, for goods from delivery.",
+   "rule": "Distance contracts: 14 days to withdraw without a reason. Services: from the contract. Goods: from delivery, the last item for split orders, the first item for regular deliveries. The exceptions are listed in art. VI.53.",
    "applies_to": "Online and distance sellers",
    "law": "Code de droit économique",
    "article": "VI.47",
@@ -740,7 +1276,7 @@
   },
   {
    "topic": "withdrawal",
-   "rule": "Since 14 August 2026, online interfaces must offer a withdrawal function labelled 'renoncer au contrat ici' or equivalent, available throughout the period.",
+   "rule": "Contracts concluded online: since 14 August 2026 the site or app needs a withdrawal function labelled 'renoncer au contrat ici' or equally clear, easy to see and reach, during the whole withdrawal period.",
    "applies_to": "Websites and apps concluding contracts",
    "law": "Code de droit économique",
    "article": "VI.61/2 § 1",
@@ -748,7 +1284,8 @@
    "source": "official",
    "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
    "quote": "La fonction de rétractation porte une mention comportant les mots \"renoncer au contrat ici\" ou une formule analogue",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Also for distance financial services (art. VI.61/1)."
   },
   {
    "topic": "withdrawal",
@@ -764,7 +1301,7 @@
   },
   {
    "topic": "withdrawal",
-   "rule": "If the consumer is not told of the right, the period ends twelve months after the initial period.",
+   "rule": "If the consumer was not told of the right to withdraw, the period ends 12 months after the first one. If told during those 12 months, 14 days run from that day.",
    "applies_to": "Online and distance sellers",
    "law": "Code de droit économique",
    "article": "VI.48",
@@ -776,7 +1313,7 @@
   },
   {
    "topic": "withdrawal",
-   "rule": "Refund within 14 days of being informed of withdrawal.",
+   "rule": "After withdrawal, refund everything within 14 days, standard delivery included, by the same means of payment. For goods you may wait until they are back or proof of dispatch arrives.",
    "applies_to": "Online and distance sellers",
    "law": "Code de droit économique",
    "article": "VI.50",
@@ -788,10 +1325,10 @@
   },
   {
    "topic": "withdrawal",
-   "rule": "To start a service within the withdrawal period, the business needs the consumer's express request and acknowledgement that the right is lost once fully performed.",
+   "rule": "A paid service may start within the 14 days only at the consumer's express request, with acknowledgement that the right ends once fully performed. If they withdraw meanwhile they pay pro rata; without that request, nothing.",
    "applies_to": "Service providers, subscriptions",
    "law": "Code de droit économique",
-   "article": "VI.46 § 8",
+   "article": "VI.46 § 8 and VI.51 §§ 3-4",
    "status": "in force",
    "source": "official",
    "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
@@ -800,7 +1337,7 @@
   },
   {
    "topic": "withdrawal",
-   "rule": "Off-premises (doorstep) contracts also carry 14 days to withdraw.",
+   "rule": "Contracts signed away from your premises also carry 14 days to withdraw. Not covered: regular food rounds, insurance, non-commercial charity sales up to 50 €, credit contracts.",
    "applies_to": "Doorstep and off-premises sellers",
    "law": "Code de droit économique",
    "article": "VI.67",
@@ -811,9 +1348,82 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "withdrawal",
+   "rule": "No right to withdraw from leisure services booked for a specific date or period: a class, a court, an event ticket. An open membership is not in that list.",
+   "applies_to": "Gyms, studios, courses, events",
+   "law": "Code de droit économique",
+   "article": "VI.53, 12°",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "de restauration ou de services liés à des activités de loisirs si le contrat prévoit une date ou une période d'exécution spécifique",
+   "read": "2026-12-29",
+   "note": "The second sentence is our reading of the text; no Belgian decision on gym memberships was found."
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "Downloads and streaming: the right ends when supply starts only if the consumer agreed to start, acknowledged losing the right and received the confirmation.",
+   "applies_to": "Digital content, apps, online courses",
+   "law": "Code de droit économique",
+   "article": "VI.53, 13°",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "le consommateur a reconnu qu'il perdra ainsi son droit de rétractation",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "No withdrawal once a service is fully performed at the consumer's request, nor for custom-made goods, goods that spoil quickly, or sealed hygiene goods once opened.",
+   "applies_to": "Online and distance sellers",
+   "law": "Code de droit économique",
+   "article": "VI.53, 1° and 3°-5°",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "la fourniture de biens scellés ne pouvant être renvoyés pour des raisons de protection de la santé ou d'hygiène",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "The consumer returns goods within 14 days and pays only the return, unless you did not say so. They answer for wear only beyond normal testing, and not at all if you hid the right to withdraw.",
+   "applies_to": "Online sellers of goods",
+   "law": "Code de droit économique",
+   "article": "VI.51 §§ 1-2",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "Le consommateur supporte uniquement les coûts directs engendrés par le renvoi des biens",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "After withdrawal, stop using what the user created in your service and give it back on request, free, in a common machine-readable format. You may close the account.",
+   "applies_to": "Digital services and apps",
+   "law": "Code de droit économique",
+   "article": "VI.50 §§ 5-8",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "dans un délai raisonnable et dans un format couramment utilisé et lisible par machine",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "A contract obtained by the worst unfair practices (false cures, fake prizes, not letting people leave): the consumer gets the money back and keeps the product. For other unfair practices a judge may order the same.",
+   "applies_to": "Every business selling to consumers",
+   "law": "Code de droit économique",
+   "article": "VI.38",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "exiger le remboursement des sommes payées, sans restitution du produit livré",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "renewal",
-   "rule": "A tacit-renewal clause in a fixed-term consumer contract must be in bold, boxed separately, on the front of page one.",
-   "applies_to": "Service contracts, gyms, subscriptions",
+   "rule": "A tacit-renewal clause in a fixed-term service contract stands in bold, in a separate box, on the front of page one, and states what renewal means, the last date to object and how.",
+   "applies_to": "Services, and sales combining goods and services: gyms, courses, subscriptions",
    "law": "Code de droit économique",
    "article": "VI.91 § 1",
    "status": "in force",
@@ -824,7 +1434,7 @@
   },
   {
    "topic": "renewal",
-   "rule": "From 1 May 2027, except contracts of one month or less, warn the consumer on a durable medium at least 15 days before the deadline for objecting to renewal.",
+   "rule": "From 1 May 2027 remind the consumer, on a durable medium and at least 15 days before the last date to object, that the contract is about to renew and that they can refuse. Not for contracts of one month or less.",
    "applies_to": "Fixed-term contracts with tacit renewal",
    "law": "Code de droit économique",
    "article": "VI.91 § 1er/1",
@@ -833,7 +1443,7 @@
    "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
    "quote": "au plus tard quinze jours avant la date limite",
    "read": "2026-12-29",
-   "note": "Loi du 20 avril 2026, art. 5 and 47 (published 7 May 2026)."
+   "note": "Law of 20 April 2026, arts 5 and 47: first day of the twelfth month after publication (7 May 2026). One lawyer's article says 1 June 2027; the official database gives 1 May 2027."
   },
   {
    "topic": "renewal",
@@ -848,15 +1458,27 @@
    "read": "2026-12-29"
   },
   {
-   "topic": "cancellation",
-   "rule": "A clause exempting a debtor from liability for intentional fault, or for harm to life or physical integrity, or that empties the contract of substance, is deemed unwritten.",
-   "applies_to": "All contracts, sports liability waivers",
+   "topic": "renewal",
+   "rule": "Void: clauses that extend a supply of goods for an unreasonable time, or set a date to refuse renewal that is far too long before the end of the contract.",
+   "applies_to": "Subscriptions and fixed-term contracts",
+   "law": "Code de droit économique",
+   "article": "VI.83, 19° and 20°",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "alors qu'une date excessivement éloignée de la fin du contrat a été fixée comme date limite pour exprimer cette volonté de non-prorogation",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "renewal",
+   "rule": "If both sides simply go on after the end date, the contract renews on the same terms but for an open period, unless law or contract says otherwise.",
+   "applies_to": "All contracts",
    "law": "Code civil, Livre 5",
-   "article": "5.89 § 1",
+   "article": "5.78",
    "status": "in force",
    "source": "official",
    "url": "https://www.ejustice.just.fgov.be/eli/loi/2022/04/28/2022A32058/justel",
-   "quote": "lorsque cette faute cause une atteinte à la vie ou à l'intégrité physique d'une personne",
+   "quote": "Il y a renouvellement tacite du contrat lorsqu'à l'échéance du terme extinctif, une partie continue d'exécuter ses obligations sans opposition de l'autre.",
    "read": "2026-12-29"
   },
   {
@@ -869,6 +1491,67 @@
    "source": "official",
    "url": "https://www.ejustice.just.fgov.be/eli/loi/2022/04/28/2022A32058/justel",
    "quote": "Le contrat synallagmatique peut être résolu lorsque l'inexécution du débiteur est suffisamment grave",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cancellation",
+   "rule": "An open-ended contract can be ended by either side at any time, with the notice in the law or the contract, or else reasonable notice.",
+   "applies_to": "Memberships and subscriptions without an end date",
+   "law": "Code civil, Livre 5",
+   "article": "5.75",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2022/04/28/2022A32058/justel",
+   "quote": "Chaque partie peut le résilier à tout moment, en respectant les conditions prévues par la loi ou par le contrat",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cancellation",
+   "rule": "A fixed-term contract cannot be ended early unless law, contract or custom allows it.",
+   "applies_to": "Fixed-term memberships and subscriptions",
+   "law": "Code civil, Livre 5",
+   "article": "5.76",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2022/04/28/2022A32058/justel",
+   "quote": "Un contrat à durée déterminée ne peut être résilié, sauf les exceptions prévues par la loi, le contrat ou les usages.",
+   "read": "2026-12-29",
+   "note": "Belgium has no general right for consumers to leave a fixed-term gym contract early; see the fitness code of conduct and art. 1701/17 for digital services."
+  },
+  {
+   "topic": "cancellation",
+   "rule": "Void: an open-ended commitment without a stated, reasonable notice period.",
+   "applies_to": "Memberships and subscriptions",
+   "law": "Code de droit économique",
+   "article": "VI.83, 18°",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "engager le consommateur pour une durée indéterminée, sans spécification d'un délai raisonnable de résiliation",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cancellation",
+   "rule": "Obstacles or costs you put in the way of someone who wants to end the contract count as pressure when a practice is judged aggressive.",
+   "applies_to": "Subscriptions, gyms, apps",
+   "law": "Code de droit économique",
+   "article": "VI.102, 4°",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "tout obstacle non contractuel, payant ou disproportionné, imposé par l'entreprise lorsque le consommateur souhaite faire valoir ses droits contractuels",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cancellation",
+   "rule": "Void: clauses letting you end a fixed-term contract without compensation, or an open-ended one without reasonable notice, except for force majeure or the customer's breach.",
+   "applies_to": "Every business selling to consumers",
+   "law": "Code de droit économique",
+   "article": "VI.83, 10° and 11°",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "autoriser l'entreprise à mettre fin unilatéralement au contrat à durée déterminée, sans dédommagement pour le consommateur, hormis le cas de force majeure",
    "read": "2026-12-29"
   },
   {
@@ -908,8 +1591,33 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "price-change",
+   "rule": "You may change a running digital service beyond upkeep only if the contract gives a valid reason, at no cost and with clear notice. If it harms the user, warn in advance; they may leave free within 30 days.",
+   "applies_to": "Sellers of digital content and services, apps, subscriptions",
+   "law": "Ancien Code civil, Livre III",
+   "article": "1701/17",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/1804/03/21/1804032154/justel",
+   "quote": "le contrat autorise une telle modification et en fournit une raison valable",
+   "read": "2026-12-29",
+   "note": "Not if the user can keep the service unchanged at no extra cost (§ 4)."
+  },
+  {
+   "topic": "price-change",
+   "rule": "Void: charging more because the customer refuses direct debit or refuses invoices by email.",
+   "applies_to": "Every business selling to consumers",
+   "law": "Code de droit économique",
+   "article": "VI.83, 32° and 33°",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "augmenter le prix annoncé d'un produit en raison du refus du consommateur de payer par domiciliation bancaire",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "price-reduction",
-   "rule": "A price-reduction announcement must show the prior price: the lowest charged in the 30 days before the reduction.",
+   "rule": "Goods: every announced price cut shows the earlier price, meaning the lowest price you charged in the 30 days before, in the same shop or sales channel. Not for goods that spoil quickly.",
    "applies_to": "Sellers of goods",
    "law": "Code de droit économique",
    "article": "VI.18 § 1",
@@ -917,7 +1625,8 @@
    "source": "official",
    "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
    "quote": "Le prix antérieur désigne le prix le plus bas appliqué par l'entreprise au cours d'une période de trente jours",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Law of 20 April 2026, in force since 17 May 2026: the section now covers goods, not services."
   },
   {
    "topic": "price-reduction",
@@ -942,6 +1651,56 @@
    "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
    "quote": "lorsque la réduction de prix est progressivement augmentée pendant une période ininterrompue de trente jours maximum",
    "read": "2026-12-29"
+  },
+  {
+   "topic": "price-reduction",
+   "rule": "The word 'soldes' (sales) for goods may be used only from 3 to 31 January and in July, for goods you already offered for at least 30 days.",
+   "applies_to": "Sellers of goods",
+   "law": "Code de droit économique",
+   "article": "VI.25-VI.27",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "ne sont autorisées que pour l'offre en vente et la vente de biens à prix réduits pendant les périodes suivantes",
+   "read": "2026-12-29",
+   "note": "The period starts a day earlier when the 3rd or the 1st is a Sunday."
+  },
+  {
+   "topic": "price-reduction",
+   "rule": "Clothes, leather goods and shoes: no announcing of price cuts in the month before the sales, nor handing out vouchers for that month.",
+   "applies_to": "Sellers of clothes, bags and shoes, sportswear included",
+   "law": "Code de droit économique",
+   "article": "VI.29",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "Pour les secteurs de l'habillement, des articles de maroquinerie et des chaussures, il est interdit d'annoncer des réductions de prix",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "price-reduction",
+   "rule": "A misleading price or a fake discount is a level 3 offence, even without bad faith: up to 25 000 € or 6 % of turnover. In bad faith level 4: 50 000 €.",
+   "applies_to": "Every business selling to consumers",
+   "law": "Code de droit économique",
+   "article": "VI.97, 4° and XV.85, 5°",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "ceux qui enfreignent les dispositions de l'article VI.97, 4°, concernant la tromperie relative au prix, le calcul du prix ou l'avantage quant au prix",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-terms",
+   "rule": "Between any parties a clause may exclude liability even for gross fault, but never for intentional fault or for harming someone's life or body, nor may it empty the contract of meaning.",
+   "applies_to": "All contracts, sports waivers included",
+   "law": "Code civil, Livre 5",
+   "article": "5.89 § 1",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2022/04/28/2022A32058/justel",
+   "quote": "lorsque cette faute cause une atteinte à la vie ou à l'intégrité physique d'une personne",
+   "read": "2026-12-29",
+   "note": "With consumers the stricter list of art. VI.83 CDE applies (13° and 25°)."
   },
   {
    "topic": "unfair-terms",
@@ -992,6 +1751,91 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "unfair-terms",
+   "rule": "Void: excluding your liability for intent or gross fault, for not delivering a main service, or for a consumer's death or injury. Waivers for sport injuries fall here.",
+   "applies_to": "Gyms, sport events, all businesses",
+   "law": "Code de droit économique",
+   "article": "VI.83, 13° and 25°",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "la responsabilité légale de l'entreprise en cas de mort du consommateur ou de dommages corporels causés à celui-ci et résultant d'un acte ou d'une omission de cette entreprise",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-terms",
+   "rule": "Void: a penalty on the consumer without a similar one on you, or one clearly higher than the harm you can suffer.",
+   "applies_to": "Every business selling to consumers",
+   "law": "Code de droit économique",
+   "article": "VI.83, 17° and 24°",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "sans prévoir une indemnité du même ordre à charge de l'entreprise qui n'exécute pas les siennes",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-terms",
+   "rule": "Void: keeping a deposit when the customer gives up without equal compensation when you give up, or keeping payments when you end the contract.",
+   "applies_to": "Every business selling to consumers",
+   "law": "Code de droit économique",
+   "article": "VI.83, 27° and 28°",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "permettre à l'entreprise de retenir les sommes versées par le consommateur lorsque c'est l'entreprise elle-même qui résilie le contrat",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-terms",
+   "rule": "Void: stating that the consumer accepted terms they had no real chance to read before the contract.",
+   "applies_to": "Every business selling to consumers",
+   "law": "Code de droit économique",
+   "article": "VI.83, 26°",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "constater de manière irréfragable l'adhésion du consommateur à des clauses dont il n'a pas eu, effectivement, l'occasion de prendre connaissance avant la conclusion du contrat",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-terms",
+   "rule": "Void: making the consumer give up legal action, or choosing a court other than those the Judicial Code gives them.",
+   "applies_to": "Every business selling to consumers",
+   "law": "Code de droit économique",
+   "article": "VI.83, 22° and 23°",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "faire renoncer le consommateur, en cas de conflit, à tout moyen de recours contre l'entreprise",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-terms",
+   "rule": "Late payment by a consumer: the first reminder is free, on a durable medium, and gives 14 days before any penalty. For regular services the reminders for three missed due dates a year are free; further ones cost at most 7.50 € plus postage.",
+   "applies_to": "Every business with consumer debts: gyms, subscriptions",
+   "law": "Code de droit économique",
+   "article": "XIX.2",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "Aucun frais ne peut être facturé au consommateur pour le premier rappel lié à une échéance impayée.",
+   "read": "2026-12-29",
+   "note": "By letter the 14 days start on the third working day after sending, electronically on the next day. Book XIX is in force since 2023."
+  },
+  {
+   "topic": "unfair-terms",
+   "rule": "Caps on late-payment penalties: 20 € for a debt up to 150 €; 30 € plus 10 % of the part from 150 to 500 €; 65 € plus 5 % above, 2 000 € at most; interest within the legal rate for commercial debts. Anything more is void.",
+   "applies_to": "Every business with consumer debts",
+   "law": "Code de droit économique",
+   "article": "XIX.4",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "30 euros augmentés de 10 % du montant dû sur la tranche comprise entre 150,01 et 500 euros si le montant restant dû est compris entre 150,01 et 500 euros",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "guarantee",
    "rule": "Seller is liable for lack of conformity existing at delivery and appearing within two years (one year for animals).",
    "applies_to": "Sellers of goods",
@@ -1017,7 +1861,7 @@
   },
   {
    "topic": "guarantee",
-   "rule": "A defect appearing within two years of delivery is presumed to have existed at delivery, unless incompatible with the goods or defect.",
+   "rule": "A defect appearing within two years of delivery is presumed to have been there at delivery, unless that does not fit the goods or the defect. For animals: one year.",
    "applies_to": "Sellers of goods",
    "law": "Ancien Code civil, Livre III",
    "article": "1649quater § 4",
@@ -1049,6 +1893,102 @@
    "source": "official",
    "url": "https://www.ejustice.just.fgov.be/eli/loi/1804/03/21/1804032154/justel",
    "quote": "Lorsque le contrat prévoit une fourniture continue pendant plus de deux ans",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "guarantee",
+   "rule": "First repair or replacement, free, in reasonable time. If that fails, is refused or the defect is serious: price cut or refund. No refund for a minor defect; you must prove it is minor.",
+   "applies_to": "Sellers of goods",
+   "law": "Ancien Code civil, Livre III",
+   "article": "1649quinquies",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/1804/03/21/1804032154/justel",
+   "quote": "le consommateur a le droit d'exiger du vendeur la réparation du bien de consommation ou son remplacement, dans les deux cas sans frais",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "guarantee",
+   "rule": "Clauses that reduce the legal guarantee before the consumer reports the defect are void.",
+   "applies_to": "Sellers of goods",
+   "law": "Ancien Code civil, Livre III",
+   "article": "1649octies",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/1804/03/21/1804032154/justel",
+   "quote": "Sont nuls les clauses contractuelles ou les accords conclus avant que le défaut de conformité ne soit porté à l'attention du vendeur par le consommateur",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "guarantee",
+   "rule": "A commercial guarantee binds as advertised. Give it on a durable medium by delivery, in plain words, saying that the legal guarantee stays and is free.",
+   "applies_to": "Sellers and makers offering a guarantee",
+   "law": "Ancien Code civil, Livre III",
+   "article": "1649septies",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/1804/03/21/1804032154/justel",
+   "quote": "Toute garantie commerciale lie le garant conformément aux conditions prévues dans la déclaration de garantie commerciale ou dans la publicité correspondante",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "guarantee",
+   "rule": "Goods with software: tell the consumer about the updates, security included, needed to keep them working as promised, and supply them for as long as the consumer can reasonably expect.",
+   "applies_to": "Sellers of connected goods",
+   "law": "Ancien Code civil, Livre III",
+   "article": "1649ter § 5",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/1804/03/21/1804032154/justel",
+   "quote": "le vendeur veille à ce que le consommateur soit informé des mises à jour, y compris des mises à jour de sécurité, qui sont nécessaires au maintien de la conformité de ce bien",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "guarantee",
+   "rule": "The rules on digital content and services also protect users who pay with personal data, unless you use the data only to supply the service or obey the law.",
+   "applies_to": "Sellers of digital content and services, apps, subscriptions",
+   "law": "Ancien Code civil, Livre III",
+   "article": "1701/2",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/1804/03/21/1804032154/justel",
+   "quote": "et le consommateur fournit ou s'engage à fournir des données à caractère personnel au professionnel",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "guarantee",
+   "rule": "A subscription app or digital service must work as promised for the whole contract; if a fault appears during it, you must prove that the service was fine.",
+   "applies_to": "Sellers of digital content and services, apps, subscriptions",
+   "law": "Ancien Code civil, Livre III",
+   "article": "1701/8 § 3",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/1804/03/21/1804032154/justel",
+   "quote": "qui survient ou apparaît au cours de la période durant laquelle le contenu numérique ou le service numérique est fourni en vertu du contrat",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "guarantee",
+   "rule": "One-off digital content: you answer for faults appearing within two years; for the first year you must prove that it was fine when supplied. The consumer has one year from discovery to sue.",
+   "applies_to": "Sellers of digital content and services, apps, subscriptions",
+   "law": "Ancien Code civil, Livre III",
+   "article": "1701/8 § 2",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/1804/03/21/1804032154/justel",
+   "quote": "qui existe au moment de la fourniture et qui apparaît dans un délai de deux ans à compter de celle-ci",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "guarantee",
+   "rule": "If a digital service stays faulty, the user may get a price cut or end the contract; refund within 14 days by the same means of payment, for the whole period in which it did not work properly.",
+   "applies_to": "Sellers of digital content and services, apps, subscriptions",
+   "law": "Ancien Code civil, Livre III",
+   "article": "1701/12-1701/15",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/1804/03/21/1804032154/justel",
+   "quote": "le professionnel rembourse au consommateur toutes les sommes reçues au titre du contrat",
    "read": "2026-12-29"
   },
   {
@@ -1085,6 +2025,140 @@
    "source": "official",
    "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
    "quote": "elle compare objectivement une ou plusieurs caractéristiques essentielles, pertinentes, vérifiables et représentatives",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Banned: falsely saying that an offer lasts only a very short time to push a quick decision (fake countdowns).",
+   "applies_to": "Every business selling to consumers",
+   "law": "Code de droit économique",
+   "article": "VI.100, 7°",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "déclarer faussement que le produit ne sera disponible que pendant une période très limitée",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Banned: paid editorial content or posts that promote a product without saying clearly that they are paid for.",
+   "applies_to": "Advertisers, media, influencers",
+   "law": "Code de droit économique",
+   "article": "VI.100, 11°",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "utiliser un contenu rédactionnel dans les médias pour faire la promotion d'un produit, alors que l'entreprise a financé celle-ci elle-même, sans l'indiquer clairement",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Banned: calling something 'free' when the consumer must pay more than the unavoidable cost of answering, collection or delivery.",
+   "applies_to": "Every business selling to consumers",
+   "law": "Code de droit économique",
+   "article": "VI.100, 20°",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "décrire un produit comme étant \"gratuit\", \"à titre gracieux\", \"sans frais\" ou autres termes similaires",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Banned: search results with paid placement not clearly marked. Where people can search offers of several sellers, explain the main ranking criteria.",
+   "applies_to": "Marketplaces, comparison and booking platforms",
+   "law": "Code de droit économique",
+   "article": "VI.100, 24° and VI.99 § 6",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "sans l'informer clairement de toute publicité payante ou tout paiement effectué spécifiquement pour obtenir un meilleur classement",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Banned: fake or distorted reviews, and saying that reviews come from real customers without checking. If you show reviews, say whether and how you check them.",
+   "applies_to": "Anyone showing reviews",
+   "law": "Code de droit économique",
+   "article": "VI.100, 25°-26° and VI.99 § 7",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "envoyer ou charger une autre personne morale ou physique d'envoyer de faux avis ou de fausses recommandations de consommateurs",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Banned in every case: falsely claiming that a product or service can cure illness, dysfunction or malformation.",
+   "applies_to": "Health, wellness and fitness offers",
+   "law": "Code de droit économique",
+   "article": "VI.100, 17°",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "affirmer faussement qu'un produit est de nature à guérir des maladies, des dysfonctionnements ou des malformations",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Banned: green labels without certification, vague green claims you cannot prove, 'climate neutral' based on offsets, and boasting of what the law already requires.",
+   "applies_to": "Every business selling to consumers",
+   "law": "Code de droit économique",
+   "article": "VI.100, 2° and 28°-32°",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "présenter une allégation environnementale générique au sujet de laquelle l'entreprise n'est pas en mesure de démontrer l'excellente performance environnementale",
+   "read": "2026-12-29",
+   "note": "Added by the law transposing Directive (EU) 2024/825; in force since 27 September 2026."
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Banned: hiding that a software update will make a device or digital service work worse, or calling an update necessary when it only improves features.",
+   "applies_to": "Apps, connected devices",
+   "law": "Code de droit économique",
+   "article": "VI.100, 33° and 34°",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "présenter une mise à jour logicielle comme étant nécessaire lorsqu'elle ne fait qu'améliorer des fonctionnalités",
+   "read": "2026-12-29",
+   "note": "In force since 27 September 2026."
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "If you say you follow a code of conduct, breaking its firm and checkable commitments is a misleading practice.",
+   "applies_to": "Signatories of codes of conduct, fitness included",
+   "law": "Code de droit économique",
+   "article": "VI.98, 2°",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "que l'entreprise, dans le cadre d'une pratique commerciale, indique qu'elle est liée par le code",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Nobody has to pay for, return or keep goods or services they did not order. Silence is not consent.",
+   "applies_to": "Every business selling to consumers",
+   "law": "Code de droit économique",
+   "article": "VI.103, 6° and VI.109/3",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "l'absence de réponse du destinataire concernant la prestation de service ou la fourniture du bien ne valant pas consentement de celui-ci",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "If customers dealt with you in a language that is not a national language and after-sales service comes only in another one, tell them clearly before they commit.",
+   "applies_to": "Sellers to foreign-language customers",
+   "law": "Code de droit économique",
+   "article": "VI.100, 8°",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "dans une langue qui n'est pas une des langues nationales et, ensuite, assurer ce service uniquement dans une autre langue",
    "read": "2026-12-29"
   },
   {
@@ -1161,26 +2235,39 @@
   },
   {
    "topic": "language",
-   "rule": "Employer documents: French in the French-speaking region, Dutch in the Dutch region, German in the German region, staff's Dutch or French in Brussels.",
-   "applies_to": "Employers",
-   "law": "Coordinated laws of 18 July 1966 (ministry summary)",
-   "article": "ministry summary",
+   "rule": "Invoices of businesses in the Dutch-speaking region are in Dutch. A version in another EU or EEA language has legal force only for customers established outside Belgium, in the EU or EEA.",
+   "applies_to": "Businesses with a site in the Dutch-speaking region",
+   "law": "Décret flamand du 19 juillet 1973 (langues dans les relations sociales)",
+   "article": "5 § 1 and § 2/1",
    "status": "in force",
-   "source": "regulator",
-   "url": "https://emploi.belgique.be/fr/themes/contrats-de-travail/conclusion-du-contrat-de-travail/comment-conclure-valablement-un-3",
-   "quote": "doivent rédiger les documents en néerlandais pour leur personnel néerlandophone et en français pour leur personnel francophone",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/decret/1973/07/19/1973071902/justel",
+   "quote": "une version ayant force de loi peut être établie pour des factures dans une des langues suivantes comprises par toutes les parties intéressées",
    "read": "2026-12-29"
   },
   {
+   "topic": "language",
+   "rule": "Between business and customer the language is free: letters, advertising and the contract itself. Language law covers staff documents and documents the law requires.",
+   "applies_to": "All businesses",
+   "law": "Adjunct of the Governor of Flemish Brabant, language duties of businesses",
+   "article": "ministry-level guidance",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.adjunctvandegouverneur.be/fr/information/la-legislation-linguistique-et-les-entreprises/exigences-linguistiques-les-entreprises",
+   "quote": "ce prescrit ne s'applique pas à la correspondance avec les clients ou fournisseurs, ni à la publicité ou à la langue utilisée dans une transaction commerciale",
+   "read": "2026-12-29",
+   "note": "Freedom of language: Constitution, art. 30. Consumer law still asks for information the consumer understands (CDE, arts VI.8, VI.37, VI.45)."
+  },
+  {
    "topic": "imprint",
-   "rule": "Every enterprise publishes name, legal form, address, contacts including e-mail, company number, registered office, activity, prices and general terms.",
+   "rule": "Make available, on paper, on your premises, online or in your brochures: name, legal form, address, contact details, company number, registered office, activity, terms and their languages, governing-law and court clauses, and the price of a service when fixed in advance.",
    "applies_to": "All enterprises",
    "law": "Code de droit économique",
-   "article": "III.74",
+   "article": "III.74-III.75",
    "status": "in force",
    "source": "official",
    "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
-   "quote": "les conditions générales et les clauses générales dans le cas où l'entreprise en utilise, ainsi que les langues dans lesquelles",
+   "quote": "Sans préjudice des exigences légales et réglementaires particulières, toute entreprise met à disposition, de l'une des manières visée à l'article III.75, les informations suivantes",
    "read": "2026-12-29"
   },
   {
@@ -1197,8 +2284,8 @@
   },
   {
    "topic": "accessibility",
-   "rule": "Since 28 June 2025 consumer banking and e-commerce services must meet accessibility requirements.",
-   "applies_to": "E-commerce and consumer banking providers",
+   "rule": "Since 28 June 2025 online shops and consumer banking services must meet the accessibility requirements of annex 1 of Book VIII. Not covered: videos and office files published before, archives, third-party content you do not control.",
+   "applies_to": "E-commerce (any site or app selling to consumers) and consumer banking",
    "law": "Code de droit économique",
    "article": "VIII.58-VIII.59",
    "status": "in force",
@@ -1230,6 +2317,42 @@
    "source": "official",
    "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
    "quote": "avant le 28 juin 2030 si le service est fourni par une micro-entreprise",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "accessibility",
+   "rule": "Publish, in writing and orally and in an accessible form, how your service meets the accessibility requirements, and keep that statement as long as the service exists.",
+   "applies_to": "E-commerce and consumer banking providers",
+   "law": "Code de droit économique",
+   "article": "VIII.60",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "expliquent comment les services satisfont ou non aux exigences applicables en matière d'accessibilité",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "accessibility",
+   "rule": "You may leave out a requirement that would change the service fundamentally or be a disproportionate burden. Write the assessment down, tell the inspectors, repeat it at least every five years.",
+   "applies_to": "E-commerce and consumer banking providers",
+   "law": "Code de droit économique",
+   "article": "VIII.62",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "n'entraîne pas l'imposition d'une charge disproportionnée aux prestataires de services concernés",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "accessibility",
+   "rule": "Breaking the accessibility rules is a level 2 offence (10 000 € or 4 % of turnover), level 3 in bad faith (25 000 € or 6 %).",
+   "applies_to": "E-commerce and consumer banking providers",
+   "law": "Code de droit économique",
+   "article": "XV.101/1",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "Sont punis d'une sanction de niveau 2, ceux qui commettent une infraction aux articles VIII.59 à VIII.62.",
    "read": "2026-12-29"
   },
   {
@@ -1282,7 +2405,7 @@
   },
   {
    "topic": "memberships",
-   "rule": "Fixed-term sports memberships renew tacitly only with a bold boxed clause on page one; after renewal the member may leave with at most two months' notice.",
+   "rule": "Fixed-term gym contracts renew by themselves only with a bold, boxed clause on page one that states the consequences and the time limit to object. After renewal the member may leave with two months' notice at most.",
    "applies_to": "Gyms and clubs",
    "law": "SPF Economie guidance (CDE art. VI.91)",
    "article": "guidance",
@@ -1294,7 +2417,7 @@
   },
   {
    "topic": "memberships",
-   "rule": "Surveillance cameras in places open to the public: notify the police at the latest the day before use, keep a register and post a pictogram at the entrance.",
+   "rule": "Cameras in places open to the public: notify the police at the latest the day before use and after every change, keep a register, and put the pictogram at the entrance.",
    "applies_to": "Gyms, shops, venues",
    "law": "Loi du 21 mars 2007 (caméras)",
    "article": "6",
@@ -1305,9 +2428,227 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "memberships",
+   "rule": "Signatories say so on their website with the text or a link, mention it in their terms and keep a copy at reception.",
+   "applies_to": "Fitness businesses that signed the code",
+   "law": "Code of conduct for the fitness sector (published by SPF Economie)",
+   "article": "point 1",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://economie.fgov.be/sites/default/files/Files/Ventes/Code-de-conduite-fitness.pdf",
+   "quote": "par une mention dans leurs conditions générales, faisant état des différentes manières dont le consommateur peut obtenir ou consulter le code de conduite",
+   "read": "2026-12-29",
+   "note": "Binds only the fitness businesses that signed it; for them a breach is an unfair commercial practice (CDE, art. VI.98, 2°)."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Signatories publish a dated price list of all services, on the website too, in one document that can be read without giving personal data. For fixed terms it shows the total for the whole term, joining and admin fees included.",
+   "applies_to": "Fitness businesses that signed the code",
+   "law": "Code of conduct for the fitness sector (published by SPF Economie)",
+   "article": "point 2",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://economie.fgov.be/sites/default/files/Files/Ventes/Code-de-conduite-fitness.pdf",
+   "quote": "le prix pour la durée totale du contrat est mentionné, y compris tous les suppléments que le consommateur est obligé de payer",
+   "read": "2026-12-29",
+   "note": "Binds only the fitness businesses that signed it; for them a breach is an unfair commercial practice (CDE, art. VI.98, 2°)."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Signatories offer at least: an open-ended contract, 6 months, 12 months and a one-off contract of up to one month. No fixed term is longer than 18 months.",
+   "applies_to": "Fitness businesses that signed the code",
+   "law": "Code of conduct for the fitness sector (published by SPF Economie)",
+   "article": "point 3",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://economie.fgov.be/sites/default/files/Files/Ventes/Code-de-conduite-fitness.pdf",
+   "quote": "En aucun cas, la durée des contrats à durée déterminée n’excèdera 18 mois.",
+   "read": "2026-12-29",
+   "note": "Binds only the fitness businesses that signed it; for them a breach is an unfair commercial practice (CDE, art. VI.98, 2°)."
+  },
+  {
+   "topic": "memberships",
+   "rule": "For every service of a signatory there is a way to pay other than direct debit.",
+   "applies_to": "Fitness businesses that signed the code",
+   "law": "Code of conduct for the fitness sector (published by SPF Economie)",
+   "article": "point 5",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://economie.fgov.be/sites/default/files/Files/Ventes/Code-de-conduite-fitness.pdf",
+   "quote": "le consommateur dispose de la faculté de régler sa dette d’une manière autre que la domiciliation",
+   "read": "2026-12-29",
+   "note": "Binds only the fitness businesses that signed it; for them a breach is an unfair commercial practice (CDE, art. VI.98, 2°)."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Members may leave at once and free when changed opening hours make training impossible, when essential terms change to their harm, or when a medical certificate says they can never train again.",
+   "applies_to": "Fitness businesses that signed the code",
+   "law": "Code of conduct for the fitness sector (published by SPF Economie)",
+   "article": "point 6",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://economie.fgov.be/sites/default/files/Files/Ventes/Code-de-conduite-fitness.pdf",
+   "quote": "peut mettre fin à un contrat à durée déterminée ou indéterminée sans délai et sans indemnité",
+   "read": "2026-12-29",
+   "note": "Binds only the fitness businesses that signed it; for them a breach is an unfair commercial practice (CDE, art. VI.98, 2°)."
+  },
+  {
+   "topic": "memberships",
+   "rule": "With a medical certificate of at least one month the member may pause the contract and pays nothing, except perhaps a small admin fee.",
+   "applies_to": "Fitness businesses that signed the code",
+   "law": "Code of conduct for the fitness sector (published by SPF Economie)",
+   "article": "point 6",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://economie.fgov.be/sites/default/files/Files/Ventes/Code-de-conduite-fitness.pdf",
+   "quote": "Durant la période de suspension, le consommateur n’est redevable d’aucun paiement, à l’exception éventuelle d’un coût administratif réduit.",
+   "read": "2026-12-29",
+   "note": "Binds only the fitness businesses that signed it; for them a breach is an unfair commercial practice (CDE, art. VI.98, 2°)."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Members can cancel or pause at the desk, by letter or by email. No formality, no reasons, no proof other than the medical certificate.",
+   "applies_to": "Fitness businesses that signed the code",
+   "law": "Code of conduct for the fitness sector (published by SPF Economie)",
+   "article": "point 7",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://economie.fgov.be/sites/default/files/Files/Ventes/Code-de-conduite-fitness.pdf",
+   "quote": "peut au moins le faire sur place, par lettre ou par courriel",
+   "read": "2026-12-29",
+   "note": "Binds only the fitness businesses that signed it; for them a breach is an unfair commercial practice (CDE, art. VI.98, 2°)."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Signatories answer every question or complaint in writing within 7 calendar days, accept out-of-court settlement and say so in their terms.",
+   "applies_to": "Fitness businesses that signed the code",
+   "law": "Code of conduct for the fitness sector (published by SPF Economie)",
+   "article": "point 8",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://economie.fgov.be/sites/default/files/Files/Ventes/Code-de-conduite-fitness.pdf",
+   "quote": "dans les 7 jours calendrier de leur réception",
+   "read": "2026-12-29",
+   "note": "Binds only the fitness businesses that signed it; for them a breach is an unfair commercial practice (CDE, art. VI.98, 2°)."
+  },
+  {
+   "topic": "memberships",
+   "rule": "A gym must accept cash from people who pay at the desk. For memberships taken out online it may accept direct debit only.",
+   "applies_to": "Gyms and clubs",
+   "law": "SPF Economie guidance on fitness contracts (23 January 2025)",
+   "article": "guidance, question 5",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://news.economie.fgov.be/246211-un-corps-d-athlete-en-2025-attention-aux-contrats-de-fitness-trop-muscles/",
+   "quote": "Si le paiement est effectué en présence physique du client et de l’entreprise, c'est-à-dire dans le centre de fitness, les espèces doivent également être acceptées.",
+   "read": "2026-12-29",
+   "note": "General rules, valid for every fitness centre."
+  },
+  {
+   "topic": "memberships",
+   "rule": "A gym's website must show prices only if people can sign up there.",
+   "applies_to": "Gyms and clubs",
+   "law": "SPF Economie guidance on fitness contracts (23 January 2025)",
+   "article": "guidance, question 2",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://news.economie.fgov.be/246211-un-corps-d-athlete-en-2025-attention-aux-contrats-de-fitness-trop-muscles/",
+   "quote": "Une entreprise n'est tenue d'afficher ses prix sur son site internet que s’il est possible de conclure un contrat/un abonnement par l'intermédiaire du site web.",
+   "read": "2026-12-29",
+   "note": "Signatories of the code of conduct must always show them (point 2). General rules, valid for every fitness centre."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Let nobody take part in a sport activity before you have their statement that nothing in their health prevents it. The person signs it; a parent signs for a minor.",
+   "applies_to": "Whoever organises sport, free or paid, in the French-speaking region (and French-speaking bodies in Brussels)",
+   "law": "Décret de la Communauté française du 3 avril 2014 (risques pour la santé dans le sport)",
+   "article": "10 and 13",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/decret/2014/04/03/2014029396/justel",
+   "quote": "ne peuvent pas autoriser à un sportif de participer à une activité sportive qui les concerne, si ce dernier ne leur a pas préalablement remis une attestation d'absence de contre-indication à la pratique d'un sport",
+   "read": "2026-12-29",
+   "note": "« Organiser » means any person or company organising a sport activity open to the public, paid or not (art. 1, 12°): gyms and studios are not named, but fit the words. The statement is health data under the GDPR."
+  },
+  {
+   "topic": "memberships",
+   "rule": "A doctor's certificate, valid 12 months at most, is needed for risky and combat sports, competitions and mass events with rankings, people who never did sport or restart after a long break, and people with health doubts.",
+   "applies_to": "Whoever organises sport, free or paid, in the French-speaking region (and French-speaking bodies in Brussels)",
+   "law": "Décret de la Communauté française du 3 avril 2014 (risques pour la santé dans le sport)",
+   "article": "11",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/decret/2014/04/03/2014029396/justel",
+   "quote": "Une attestation médicale d'absence de contre-indication est requise préalablement à la pratique du sport",
+   "read": "2026-12-29",
+   "note": "Other cases, such as age or frequency limits, are set by the government of the French Community."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Minors may not do extreme-risk sports. Extreme or combat sport events outside recognised federations need prior authorisation.",
+   "applies_to": "Whoever organises sport, free or paid, in the French-speaking region (and French-speaking bodies in Brussels)",
+   "law": "Décret de la Communauté française du 3 avril 2014 (risques pour la santé dans le sport)",
+   "article": "19 and 20",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/decret/2014/04/03/2014029396/justel",
+   "quote": "aucune activité de sports à risque extrême ou de sports de combat ne peut débuter, pour un organisateur, sans l'autorisation de la Commission",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Breaking the sport-health decree costs up to 10 000 € (30 000 € for events without authorisation), double if repeated within five years, and activities can be banned for 8 days to 1 year.",
+   "applies_to": "Whoever organises sport, free or paid, in the French-speaking region (and French-speaking bodies in Brussels)",
+   "law": "Décret de la Communauté française du 3 avril 2014 (risques pour la santé dans le sport)",
+   "article": "23",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/decret/2014/04/03/2014029396/justel",
+   "quote": "Ces amendes administratives ne peuvent être supérieures à dix mille euros. Lorsqu'un organisateur viole l'article 20, l'amende maximale est portée à trente mille euros.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Tell members, in an accessible way, how to prevent the risks of the sport and what you do for safe practice. With under-18 groups, adapt it to children and give it to parents.",
+   "applies_to": "Organisations whose main purpose is offering sport, in the Flemish Community",
+   "law": "Décret flamand du 15 mars 2024 (environnement sportif sûr)",
+   "article": "3-5",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/decret/2024/03/15/2024003477/justel",
+   "quote": "Si l'organisation sportive dispose d'une catégorie réservée aux sportifs mineurs, les informations visées à l'alinéa 1er sont adaptées aux sportifs mineurs et sont également mises à la disposition des parents",
+   "read": "2026-12-29",
+   "note": "Failing to inform about specific risks: fine of 100 to 10 000 € or a ban of up to 12 months (art. 36)."
+  },
+  {
+   "topic": "memberships",
+   "rule": "You may ask members for a medical fitness check, not a duty by itself. Only a doctor does it, only to judge fitness for that sport, and you must explain what it covers.",
+   "applies_to": "Organisations whose main purpose is offering sport, in the Flemish Community",
+   "law": "Décret flamand du 15 mars 2024 (environnement sportif sûr)",
+   "article": "6-7",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/decret/2024/03/15/2024003477/justel",
+   "quote": "a pour seul but d'évaluer l'aptitude physique du sportif en vue de la pratique du sport",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Voluntary quality label for gyms: qualified coaches, insurance, house rules against doping, defibrillator, and under-12s only in supervised classes or with a responsible adult.",
+   "applies_to": "Gyms in the French-speaking region that ask for the label",
+   "law": "Décret de la Communauté française du 10 mai 2013 (label des salles de fitness)",
+   "article": "3-4 and 9",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/decret/2013/05/10/2013029364/justel",
+   "quote": "Ne pas autoriser l'accès de la salle de fitness aux sportifs de moins de 12 ans",
+   "read": "2026-12-29",
+   "note": "Not a duty for other gyms. Whether labels are being granted today was not checked."
+  },
+  {
    "topic": "sector-duties",
-   "rule": "Camera images that do not help prove an offence, damage or incivility or identify a person may not be kept more than one month.",
-   "applies_to": "Camera operators",
+   "rule": "Camera images that do not help prove an offence, damage or incivility, or identify someone, are deleted within one month. Three months only for places with a special security risk listed by royal decree.",
+   "applies_to": "Camera operators, gyms and shops",
    "law": "Loi du 21 mars 2007 (caméras)",
    "article": "6",
    "status": "in force",
@@ -1341,15 +2682,52 @@
    "read": "2026-12-29"
   },
   {
-   "topic": "consumer-sanctions",
-   "rule": "Criminal sanction levels run 1 to 6; level 2 goes up to 10 000 € or 4 % of annual turnover if higher.",
-   "applies_to": "Businesses selling to consumers",
+   "topic": "sector-duties",
+   "rule": "Letting consumers pay later is credit law unless you give the delay yourself, free, with no third party, for at most 50 days. Large online sellers: at most 14 days.",
+   "applies_to": "Sellers and apps offering pay later or instalments",
    "law": "Code de droit économique",
-   "article": "XV.70",
+   "article": "VII.3 § 2, 3°",
    "status": "in force",
    "source": "official",
    "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
-   "quote": "26 euros à un montant maximum de 10 000 euros ou de 4 % du chiffre d'affaires annuel total",
+   "quote": "le paiement est entièrement exécuté dans un délai de cinquante jours à compter de la fourniture des biens ou la prestation des services",
+   "read": "2026-12-29",
+   "note": "Wording in force since 20 November 2026 (law of 20 July 2026). Services paid in instalments while they are supplied stay outside credit law (§ 2, 1°)."
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "Collecting consumer debts for others needs registration with SPF Economie, and starts with a formal notice listing the exact amounts. Lawyers and bailiffs need no registration.",
+   "applies_to": "Debt collectors and businesses that hire them",
+   "law": "Code de droit économique",
+   "article": "XIX.6 and XIX.7",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "Aucune activité de recouvrement amiable de dettes ne peut être exercée sans inscription préalable auprès du SPF Economie.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "Never chase a debt with anyone other than the debtor, such as family, employer or neighbours.",
+   "applies_to": "Every business with consumer debts",
+   "law": "Code de droit économique",
+   "article": "XIX.5",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "le recouvrement amiable de dettes par une entreprise auprès d'une personne qui n'est pas le débiteur est interdit",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-sanctions",
+   "rule": "Criminal fines have six levels, as amount or share of yearly turnover, whichever is higher: 5 000 €/4 %, 10 000 €/4 %, 25 000 €/6 %, 50 000 €/6 %, then 100 000 €/6 % with prison. No turnover data: up to 2 million €.",
+   "applies_to": "Businesses selling to consumers",
+   "law": "Code de droit économique",
+   "article": "XV.70 §§ 1-2",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "Si aucune information n'est disponible concernant le chiffre d'affaires total visé au paragraphe 1er, le montant maximum de l'amende s'élève à 2 millions d'euros.",
    "read": "2026-12-29"
   },
   {
@@ -1378,8 +2756,8 @@
   },
   {
    "topic": "consumer-sanctions",
-   "rule": "Aggressive practices such as keeping people in premises or ignoring a request to leave are level 6.",
-   "applies_to": "Businesses selling to consumers",
+   "rule": "Level 6 (up to 100 000 € or 6 % of turnover, and prison): false claims to cure illness, scaring people about safety, pyramid schemes, fake prizes, not letting people leave or refusing to leave their home.",
+   "applies_to": "Every business, health and fitness offers included",
    "law": "Code de droit économique",
    "article": "XV.86",
    "status": "in force",
@@ -1423,6 +2801,43 @@
    "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
    "quote": "peuvent rendre la décision d'infliger une amende administrative publique",
    "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-sanctions",
+   "rule": "Missing online business details, order steps, order confirmation or ad labels is a level 2 offence (10 000 € or 4 %); in bad faith level 4 (50 000 € or 6 %).",
+   "applies_to": "Sites and apps",
+   "law": "Code de droit économique",
+   "article": "XV.119 and XV.121",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "Sont punis d'une sanction du niveau 2, ceux qui commettent une infraction aux dispositions des articles XII.6 à XII.9 et XII.12.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-sanctions",
+   "rule": "Breaking the duties on complaints and on information about out-of-court bodies is a level 2 offence, level 3 in bad faith.",
+   "applies_to": "Every business selling to consumers",
+   "law": "Code de droit économique",
+   "article": "XV.125",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "Sont punis d'une sanction du niveau 2, ceux qui enfreignent les",
+   "read": "2026-12-29",
+   "note": "Covers arts XVI.2 to XVI.4."
+  },
+  {
+   "topic": "consumer-sanctions",
+   "rule": "The inspectors may offer a settlement: paying the sum ends the criminal case.",
+   "applies_to": "Every business selling to consumers",
+   "law": "Code de droit économique",
+   "article": "XV.61",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+   "quote": "peuvent proposer une somme, dont le paiement volontaire par l'auteur de l'infraction éteint l'action publique",
+   "read": "2026-12-29"
   }
  ],
  "opinions": [
@@ -1451,6 +2866,15 @@
  ],
  "none_found": [
   {
+   "topic": "authorities",
+   "looked_in": [
+    "https://www.autoriteprotectiondonnees.be",
+    "https://economie.fgov.be",
+    "https://mediationconsommateur.be"
+   ],
+   "note": "Not a rule of conduct: the authorities, what each one is in charge of and their sites are in this file's `authorities` list."
+  },
+  {
    "topic": "deceased",
    "looked_in": [
     "https://www.ejustice.just.fgov.be/eli/loi/2018/07/30/2018040581/justel",
@@ -1461,25 +2885,27 @@
   {
    "topic": "ai",
    "looked_in": [
-    "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel"
+    "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
+    "https://economie.fgov.be/fr/themes/line/intelligence-artificielle",
+    "https://www.lalibre.be/belgique/societe/2026/12/01/les-outils-dia-permettant-de-nudifier-des-personnes-bientot-interdits-JU4BJXO5UFHONBAQ4SIMAJ4IR4/"
    ],
-   "note": "No Belgian statute designating AI Act authorities found; only secondary trackers report a draft. Gazette and BIPT pages not checked."
+   "note": "No Belgian law naming the AI Act authorities or adding national AI duties was found on 29 December 2026. On 1 December 2026 the press reported that the telecom regulator (IBPT/BIPT) will lead, but that Parliament still has to vote the bill, with no date."
   }
  ],
  "not_read": [
   {
-   "topic": "memberships",
+   "topic": "minors-online",
    "tried": [
-    "https://consumerconnect.be/fr/themes/achat-produit-ou-service/abonnements/abonnements/resiliation"
+    "https://www.vlaamsparlement.be/nl/actueel/nieuws-uit-het-vlaams-parlement/hoe-wil-vlaanderen-een-minimumleeftijd-van-13-jaar-voor"
    ],
-   "why": "Text of the sector code of conduct for fitness centres not found (page is script-rendered; ministry PDF not located)."
+   "why": "The text of the Flemish draft decree (minimum age 13) was not found: the Flemish Parliament site refuses automated access (403)."
   },
   {
-   "topic": "language",
+   "topic": "consumer-sanctions",
    "tried": [
-    "https://emploi.belgique.be/fr/themes/contrats-de-travail/conclusion-du-contrat-de-travail/comment-conclure-valablement-un-3"
+    "https://www.ejustice.just.fgov.be/eli/loi/1952/03/05/1952030502/justel"
    ],
-   "why": "Flemish decree 1973 and French Community decree 1982 read only through the ministry summary."
+   "why": "The law of 5 March 1952 on criminal-fine surcharges does not open, so it is not proven by how much fines are multiplied since the new Criminal Code (1 September 2026)."
   }
  ]
 }

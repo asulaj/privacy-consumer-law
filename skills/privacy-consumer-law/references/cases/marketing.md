@@ -114,6 +114,12 @@ Generated from the data files: do not edit.
   - Do: Store one suppression flag per person checked by every sending channel, and test it.
   - CNPD, 5FR/2026 · Art. 21(2) and (3) GDPR · [source](https://cnpd.public.lu/content/dam/cnpd/fr/decisions-fr/2026/dlibration-n5fr-2026.pdf), read 2026-12-29
   - «19.000 EUR (dix-neuf mille euros)»
+- SIA OC VISION (optician, LV, 2026-02-05) [unknown] `cases/east/68`
+  - What: An optician phoned customers to remind them of eye checks, without provable consent. It was ordered to fix its legal bases, consent records and privacy policy.
+  - Why: A check-up reminder is commercial communication, not protection of vital interests, and consent evidence was deleted before the calls stopped.
+  - Do: Treat service reminders that sell a visit as marketing: require recorded consent and keep the proof as long as you use it.
+  - Datu valsts inspekcija, 2-2.2/5 · GDPR Art. 5(1)(a), 5(2), 6(1)(a), 9(2)(a); Latvian Information Society Services Law · [source](https://www.dvi.gov.lv/lv/media/4724/download?attachment), read 2026-12-29
+  - «Atgādinājums par redzes pārbaudi ir komerciāls paziņojums, kura mērķis ir veicināt pakalpojuma izmantošanu»
 - not named by the authority (insurance company, MT, 2026) [unknown] `cases/east/52`
   - What: After an earlier decision a vendor phoned the same man again; his number had stayed on the call lists.
   - Why: The company had not acted on the objection or made compliant arrangements with its processors. It was reprimanded and ordered to fix this.

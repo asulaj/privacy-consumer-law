@@ -48,6 +48,12 @@ Generated from the data files: do not edit.
   - Do: Load analytics and advertising scripts only after the visitor accepts.
   - ANSPDCP · Law 506/2004 art. 4(5) · [source](https://www.dataprotection.ro/?page=Comunicat_Presa_26.06.2026&lang=ro), read 2026-12-29
   - «utiliza module cookie care nu erau necesare din punct de vedere tehnic»
+- SIA DP Concept (furniture e-commerce, LV, 2026-03-30), **EUR 800** [unknown] `cases/east/71`
+  - What: A cookie check found problems on a web shop; the company then ignored the authority's letters and was fined.
+  - Why: It did not cooperate, filed no explanation and left the request unanswered.
+  - Do: Answer a regulator's cookie letter and fix the banner; silence turns a warning into a fine.
+  - Datu valsts inspekcija · GDPR Art. 58(1), 83(5)(e) · [source](https://www.dvi.gov.lv/lv/media/5116/download?attachment), read 2026-12-29
+  - «SIA nesadarbojās ar Inspekciju, nesniedza Lietā savus paskaidrojumus»
 - AMERICAN EXPRESS CARTE FRANCE (payment cards, FR, 2025-11-27), **EUR 1 500 000** [unknown] `cases/west/11`
   - What: Trackers were set before any choice or despite refusal, and were still read after consent was withdrawn.
   - Why: Refusal and withdrawal must stop both writing and reading.

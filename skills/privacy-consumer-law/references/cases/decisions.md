@@ -20,6 +20,12 @@ Generated from the data files: do not edit.
   - Do: Give reviewers the inputs, time and an override button, log overrides and watch for rubber-stamping.
   - European Data Protection Supervisor, TechDispatch 2/2025 · Regulation (EU) 2018/1725; AI Act context · [source](https://www.edps.europa.eu/data-protection/our-work/publications/techdispatch/2025-09-23-techdispatch-22025-human-oversight-automated-making_en), read 2026-12-29
   - «simply adding a human within the decision-making process does not inherently ensure better outcomes, nor should it serve as a means to deflect accountability»
+- controller not named by the authority (ride-hailing platform) (transport app, EE, 2025-05-30) [unknown] `cases/east/67`
+  - What: After years of dispute over drivers rating passengers, the company produced a complete legitimate interest assessment, fixed its notices and deleted old ratings; the case ended with a reprimand and no fine.
+  - Why: Rating users can rest on legitimate interest only with a real, documented balancing test, access to one's ratings and an easy way to object.
+  - Do: If your app scores users, write the balancing test first, set retention, show people their rating and let them object in the app.
+  - Andmekaitse Inspektsioon, 2.1.-1/23/1109-1754-1 · GDPR Art. 6(1)(f), 13 · [source](https://www.edpb.europa.eu/system/files/2025-08/ee-sa-05-25-decisionpublic_.pdf), read 2026-12-29
+  - «this requires a proper legitimate interest assessment (LIA) to be carried out, including additional safeguards»
 
 ## Punished
 

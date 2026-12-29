@@ -339,6 +339,14 @@ Authorities: [Österreichische Datenschutzbehörde](https://dsb.gv.at) (data pro
   - Who: Consumer contracts
   - Law: Konsumentenschutzgesetz (KSchG), § 6(2) no. 3 · [official text](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002462&Paragraf=6), read 2026-12-29
   - «der Unternehmer eine von ihm zu erbringende Leistung einseitig ändern oder von ihr abweichen kann, es sei denn, die Änderung beziehungsweise Abweichung ist dem Verbraucher zumutbar»
+- A clause that raises the price when the company's costs rise is not valid if the company itself decides those costs. Here: how much a streaming service bids for sports rights. The reason for the change must come from outside. `europe/at/ogh-8-ob-145-24t-28-march-2025/para-76`
+  - Who: Subscriptions with consumers
+  - Law: OGH 8 Ob 145/24t (28 March 2025), sports streaming terms, para 76 · [official text](https://www.ris.bka.gv.at/Dokumente/Justiz/JJT_20250328_OGH0002_0080OB00145_24T0000_000/JJT_20250328_OGH0002_0080OB00145_24T0000_000.html), read 2026-12-29
+  - «Weil er vom Willen der Beklagten abhängig ist, somit gerade nicht (nur) „von außen“ kommt, verstößt die Klausel gegen § 6 Abs 1 Z 5 KSchG.»
+- A clause that follows an index must lower the price when the index falls, as clearly as it raises it. An unclear clause is read in the way that is worst for the customer, and the whole clause falls. `europe/at/ogh-8-ob-145-24t-28-march-2025/paras-84-86`
+  - Who: Subscriptions with consumers
+  - Law: OGH 8 Ob 145/24t (28 March 2025), sports streaming terms, paras 84-86 · [official text](https://www.ris.bka.gv.at/Dokumente/Justiz/JJT_20250328_OGH0002_0080OB00145_24T0000_000/JJT_20250328_OGH0002_0080OB00145_24T0000_000.html), read 2026-12-29
+  - «Die Klausel ist damit wegen Verletzung des Erfordernisses der Zweiseitigkeit von Preisgleitklauseln nach § 6 Abs 1 Z 5 KSchG unzulässig»
 
 ## price-reduction
 

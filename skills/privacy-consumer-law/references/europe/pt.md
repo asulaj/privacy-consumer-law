@@ -2,80 +2,81 @@
 
 Checked on 2026-12-29. Generated from the data files: do not edit.
 
-Authorities: [Comissão Nacional de Proteção de Dados (CNPD)](https://www.cnpd.pt) (data protection) · [Direção-Geral do Consumidor (DGC)](https://www.consumidor.gov.pt) (consumer policy, opt-out list) · [Autoridade de Segurança Alimentar e Económica (ASAE)](https://www.asae.gov.pt) (economic enforcement) · [ANACOM](https://www.anacom.pt) (electronic communications) · [Instituto Português do Desporto e Juventude (IPDJ)](https://ipdj.gov.pt) (sports, fitness titles)
+Authorities: [Comissão Nacional de Proteção de Dados (CNPD)](https://www.cnpd.pt) (data protection) · [Direção-Geral do Consumidor (DGC)](https://www.consumidor.gov.pt) (consumer policy, opt-out list) · [Autoridade de Segurança Alimentar e Económica (ASAE)](https://www.asae.gov.pt) (economic enforcement) · [Autoridade Nacional de Comunicações (ANACOM)](https://www.anacom.pt) (e-commerce, telecoms, Digital Services Coordinator, accessibility of online shops) · [Instituto Português do Desporto e Juventude (IPDJ)](https://ipdj.gov.pt) (sports, fitness titles) · [Entidade Reguladora para a Comunicação Social (ERC)](https://www.erc.pt) (media, minors on online platforms)
 
 **What surprises here**
 
-- Digital consent age is 13 (Lei 58/2019); contractual majority is 18, with limited capacity for everyday small purchases and, from 16, own earnings.
-- DPO duty mirrors GDPR art. 37 for private bodies; public bodies always need one. The CNPD disapplies parts of Lei 58/2019.
-- Consumer rules add national specifics: double refund when reimbursement is late, a physical and electronic complaints book, an 11 pt minimum for consumer terms, three-year guarantee.
-- Price reductions are measured against the lowest price of the previous 30 days; saldos are capped at 124 days a year.
-- A bill on children and social networks (16, parental consent 13-15) is not law; its final vote is postponed.
+- Children consent alone from 13. Contracts need 18, except small everyday purchases. A bill on children and social networks (16, or 13 to 15 with parents) is not law: the European Commission's objection holds it back.
+- Late refunds cost double: after a withdrawal, for an order you cannot deliver, or when goods come late and the customer cancels. Goods are guaranteed for 3 years, with a new item or the money back in the first 30 days.
+- Every business serving consumers needs the complaints book, on paper at the premises and online, and answers within 15 working days. Gyms are named in the law.
+- Standard terms: letters of at least 11 (or 2.5 mm) and line spacing of 1.15, handed over in advance. Always-banned clauses are fined. Information and adverts must be in Portuguese.
+- Discounts, on goods and services, count from the lowest price of the last 30 days. «Saldos» need a notice to ASAE and stop at 124 days a year.
+- Gyms need a technical director and instructors with the IPDJ title, insurance and documents on display. No Portuguese law on the online withdrawal button, green claims or the AI Act authorities was found by 29 December 2026.
 
 ## authorities
 
-- The CNPD is the national data protection supervisory authority under the GDPR and Lei 58/2019. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/3`
+- The CNPD is the data protection authority in Portugal, under the GDPR and Lei 58/2019. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/3`
   - Who: All controllers and processors
   - Law: Lei n.º 58/2019 (execução do RGPD), 3 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «a autoridade de controlo nacional para efeitos do RGPD e da presente lei.»
+  - «A Comissão Nacional de Proteção de Dados (CNPD) é a autoridade de controlo nacional para efeitos do RGPD e da presente lei.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- ASAE (or the sector authority) inspects and prosecutes unfair commercial practices; for advertising offences the fine is imposed by the Director-General of the Consumer. `europe/pt/decreto-lei-n-o-57-2008-praticas/21(8)-21(10)`
+- ASAE, or the authority of the sector, inspects and prosecutes unfair commercial practices. Fines are set by the head of ASAE or of the sector authority, and for advertising by the Director-General of the Consumer (DGC). `europe/pt/decreto-lei-n-o-57-2008-praticas/21(8)-and-21(10)`
   - Who: All traders
-  - Law: Decreto-Lei n.º 57/2008 (práticas comerciais desleais), 21(8), 21(10) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1067&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «compete ao inspetor-geral da ASAE e, no que respeita a il … de publicidade, ao diretor-geral da»
+  - Law: Decreto-Lei n.º 57/2008 (práticas comerciais desleais), 21(8) and 21(10) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1067&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «A fiscalização do cumprimento do disposto no presente decreto-lei, bem como a instrução dos respectivos processos de contra-ordenação, compete à ASAE»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
 
 ## consent-age
 
-- Information society services offered directly to a child may rely on the child's own consent only from age 13. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/16(1)`
+- An online service offered directly to a child can rely on the child's own consent to data use only from the 13th birthday. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/16(1)`
   - Who: Online services offered directly to children; age 13
   - Law: Lei n.º 58/2019 (execução do RGPD), 16(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «quando as mesmas j … tenham completado 13 anos de idade. 2 - Caso a»
+  - «os dados pessoais de crianças só podem ser objeto de tratamento com base no consentimento previsto na alínea a) do n.º 1 do artigo 6.º do RGPD e relativo à oferta direta de serviços da sociedade de informação quando as mesmas já tenham completado 13 anos de idade.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Under 13, consent must be given by the legal representatives, preferably using secure authentication. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/16(2)`
+- Under 13, consent counts only if the child's legal representatives give it, if possible with a secure login or identity check. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/16(2)`
   - Who: Children under 13
   - Law: Lei n.º 58/2019 (execução do RGPD), 16(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «tenha idade inferior a 13 anos, o tratamento … se o consentimento for dado pelos representantes legais desta, de»
+  - «Caso a criança tenha idade inferior a 13 anos, o tratamento só é lícito se o consentimento for dado pelos representantes legais desta, de preferência com recurso a meios de autenticação segura.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- *Opinion, not law.* Is 13 the right age for a child's own consent to online services? Maria de Fátima Magalhães da Rocha (Instituto Superior de Ciências Policiais e Segurança Interna (lecturer, doctorate in law), 2026-04): Argues 13 is too permissive given children's vulnerability and immaturity; the age should rise to 16, with better safeguards, education and public policy. [A Lei de Execução do Regulamento Geral da Proteção de Dados: quem protege as crianças no mundo digital?](https://politeia-online.pt/wp-content/uploads/2026/04/Lei-de-Execucao-do-Regulamento-Geral-da-Protecao.pdf)
+- *Opinion, not law.* Is 13 the right age for a child's own consent to online services? Maria de Fátima Magalhães da Rocha (Police superintendent, doctorate from the Lisbon law faculty, lecturer at the Instituto Superior de Ciências Policiais e Segurança Interna, 2026-04): Argues 13 is too permissive given children's vulnerability and immaturity; the age should rise to 16, with better safeguards, education and public policy. [A Lei de Execução do Regulamento Geral da Proteção de Dados: quem protege as crianças no mundo digital?](https://politeia-online.pt/wp-content/uploads/2026/04/Lei-de-Execucao-do-Regulamento-Geral-da-Protecao.pdf)
 - *Opinion, not law.* Is 13 reasonable, and is Lei 58/2019 a clear implementation of the GDPR? Ângela Afonso (SLCM / Serra Lopes, Cortes Martins & Associados (advogada associada), 2019-07-13): Finds 13 matches how early children go online but doubts it is reasonable, and criticises gaps and contradictions in the law, including the employee consent and biometrics rules. [A nova lei de protecção de dados pessoais: esperávamos mais. Era exigível mais](https://observador.pt/opiniao/a-nova-lei-de-proteccao-de-dados-pessoais-esperavamos-mais-era-exigivel-mais/)
 
 ## contract-capacity
 
-- A minor is anyone who has not completed 18 years. `europe/pt/codigo-civil/122`
+- A minor is anyone who has not yet turned 18. `europe/pt/codigo-civil/122`
   - Who: Everyone; age 18
   - Law: Código Civil, 122 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?ficha=101&artigo_id=&nid=775&pagina=2&tabela=leis&nversao=&so_miolo=), read 2026-12-29
-  - «menor quem n … tiver ainda completado dezoito anos de idade. … dos seguintes diplomas: - DL»
+  - «É menor quem não tiver ainda completado dezoito anos de idade.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Unless the law says otherwise, minors lack capacity to exercise rights. `europe/pt/codigo-civil/123`
+- Unless the law says otherwise, minors cannot make binding contracts on their own. `europe/pt/codigo-civil/123`
   - Who: Minors under 18
   - Law: Código Civil, 123 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?ficha=101&artigo_id=&nid=775&pagina=2&tabela=leis&nversao=&so_miolo=), read 2026-12-29
-  - «os menores carecem de capacidade para o … de direitos.»
+  - «Salvo disposição em contrário, os menores carecem de capacidade para o exercício de direitos.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- A minor aged 16 or over may validly manage and dispose of goods acquired through their own work. `europe/pt/codigo-civil/127(1)(a)`
+- From 16, a minor can validly manage and spend what they earned with their own work. `europe/pt/codigo-civil/127(1)(a)`
   - Who: Ages 16 and 17 with earnings
   - Law: Código Civil, 127(1)(a) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?ficha=101&artigo_id=&nid=775&pagina=2&tabela=leis&nversao=&so_miolo=), read 2026-12-29
-  - «de bens que o maior de dezasseis anos haja adquirido por seu trabalho; b) Os»
+  - «Os actos de administração ou disposição de bens que o maior de dezasseis anos haja adquirido por seu trabalho;»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- A minor's everyday transactions within their natural capacity, involving only small expenses, are valid. `europe/pt/codigo-civil/127(1)(b)`
-  - Who: Traders selling low-value everyday items to minors (13, 14, 15, 16, 17)
+- A minor can validly make small everyday purchases that they are mature enough to understand. The law sets no age and no amount: a yearly gym contract or a costly subscription is not «small». `europe/pt/codigo-civil/127(1)(b)`
+  - Who: Traders selling low-value everyday things to minors of any age
   - Law: Código Civil, 127(1)(b) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?ficha=101&artigo_id=&nid=775&pagina=2&tabela=leis&nversao=&so_miolo=), read 2026-12-29
-  - «de bens, de pequena import … relativos … que o menor tenha sido autorizado a exercer, ou os praticados no»
-  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- A minor's contract can be annulled by the parent or guardian within one year of learning of it (never after majority), or by the minor within one year of turning 18. `europe/pt/codigo-civil/125(1)`
+  - «Os negócios jurídicos próprios da vida corrente do menor que, estando ao alcance da sua capacidade natural, só impliquem despesas, ou disposições de bens, de pequena importância;»
+  - Note: The example is a reading of the words «pequena importância»; no judgment was opened.
+- A minor's contract can be cancelled by a parent or guardian within one year of learning of it, until the minor turns 18, or by the minor within one year of turning 18. It becomes safe if a parent, or the minor once 18, confirms it. `europe/pt/codigo-civil/125(1)-(2)`
   - Who: Traders contracting with minors
-  - Law: Código Civil, 125(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?ficha=101&artigo_id=&nid=775&pagina=2&tabela=leis&nversao=&so_miolo=), read 2026-12-29
-  - «celebrados pelo menor podem ser anulados: a) A requerimento, conforme os casos, do progenitor que exer … menor, no prazo de um ano a contar da sua maioridade; c) A requerimento de qualquer herdeiro do menor, no prazo de um ano a contar da morte deste»
+  - Law: Código Civil, 125(1)-(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?ficha=101&artigo_id=&nid=775&pagina=2&tabela=leis&nversao=&so_miolo=), read 2026-12-29
+  - «A requerimento, conforme os casos, do progenitor que exerça as responsabilidades parentais, do tutor … A requerimento do próprio menor, no prazo de um ano a contar da sua maioridade;»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- A minor who deceitfully passed as an adult to make the contract cannot ask for its annulment. `europe/pt/codigo-civil/126`
+- A minor who tricked the trader into believing they were an adult cannot ask to cancel the contract. A simple false tick may not be enough: the law asks for deceit. `europe/pt/codigo-civil/126`
   - Who: Traders misled about age
   - Law: Código Civil, 126 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?ficha=101&artigo_id=&nid=775&pagina=2&tabela=leis&nversao=&so_miolo=), read 2026-12-29
-  - «tem o direito de invocar a anulabilidade o menor que para praticar o ato tenha usado de dolo com o fim de se fazer passar por maior.»
-  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Turning 18 gives full capacity to exercise rights and to dispose of one's person and property. `europe/pt/codigo-civil/130`
+  - «Não tem o direito de invocar a anulabilidade o menor que para praticar o ato tenha usado de dolo com o fim de se fazer passar por maior.»
+  - Note: The second sentence is a reading of «dolo com o fim de se fazer passar por maior»; no judgment was opened.
+- From 18 a person can make any contract alone. `europe/pt/codigo-civil/130`
   - Who: Everyone; age 18
   - Law: Código Civil, 130 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?ficha=101&artigo_id=&nid=775&pagina=2&tabela=leis&nversao=&so_miolo=), read 2026-12-29
-  - «(Efeitos da maioridade) Aquele que perfizer dezoito anos de idade adquire plena capacidade de»
+  - «Aquele que perfizer dezoito anos de idade adquire plena capacidade de exercício de direitos, ficando habilitado a reger a sua pessoa e a dispor dos seus bens.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
 
 ## minors-online
@@ -83,688 +84,1148 @@ Authorities: [Comissão Nacional de Proteção de Dados (CNPD)](https://www.cnpd
 - Advertising aimed at minors must not directly incite them to buy or to persuade parents or others to buy. `europe/pt/codigo-da-publicidade-decreto/14(1)(a)-(b)`
   - Who: All advertisers
   - Law: Código da Publicidade (Decreto-Lei n.º 330/90), 14(1)(a)-(b) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=390&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «b) Incitar directamente os menores a persuadirem os seus pais ou terceiros a comprarem os produtos ou»
+  - «Incitar directamente os menores, explorando a sua inexperiência ou credulidade, a adquirir um determinado bem ou serviço; b) Incitar directamente os menores a persuadirem os seus pais ou terceiros a comprarem os produtos ou serviços em questão;»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
 - Directly urging children in an advertisement to buy, or to persuade adults to buy for them, is an aggressive practice in all circumstances. `europe/pt/decreto-lei-n-o-57-2008-praticas/12(e)`
   - Who: All traders
   - Law: Decreto-Lei n.º 57/2008 (práticas comerciais desleais), 12(e) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1067&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «directa … no sentido de comprarem ou convencerem os pais ou outros adultos a comprar-lhes os bens ou»
+  - «Incluir em anúncio publicitário uma exortação directa às crianças no sentido de comprarem ou convencerem os pais ou outros adultos a comprar-lhes os bens ou serviços anunciados;»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- A practice likely to distort the behaviour of an identifiable group made vulnerable by age or credulity is unfair if the trader could reasonably foresee it. `europe/pt/decreto-lei-n-o-57-2008-praticas/6(a)`
+- A practice that is likely to mislead a clearly identifiable group made vulnerable by age, illness or credulity, such as children, is unfair if the trader could reasonably have foreseen it. `europe/pt/decreto-lei-n-o-57-2008-praticas/6(a)`
   - Who: All traders
   - Law: Decreto-Lei n.º 57/2008 (práticas comerciais desleais), 6(a) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1067&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «ticas comerciais suscept … de distorcer substancialmente o comportamento … subjacentes, se o profissional pudesse razoavelmente ter previsto que a sua conduta era»
+  - «consumidores particularmente vulneráveis, em razão da sua doença mental ou física, idade ou credulidade … se o profissional pudesse razoavelmente ter previsto que a sua conduta era susceptível de provocar essa distorção;»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Bill: autonomous access to social networks from 16, access from 13 to 15 only with express, verified parental consent. Approved at first reading in February 2026; final vote postponed in December 2026 because of the EU Kids Act proposal. Not law. **[proposal]** `europe/pt/projeto-de-lei-sobre-protecao-de/Projeto-de-Lei-398/XVII/1.ª-(PSD)-not-yet-law`
+- Bill, not law: social networks alone only from 16; from 13 to 15 with express and verified parental consent. Approved in general, still in committee. In December 2026 the European Commission blocked it for 12 months because of its own proposal, the EU Kids Act. **[proposal]** `europe/pt/projeto-de-lei-sobre-protecao-de/Projeto-de-Lei-398/XVII/1.ª-(PSD)-not-yet-law`
   - Who: Social networks and platforms used by children; ages 13 to 16
   - Law: Projeto de Lei sobre proteção de crianças em ambientes digitais, Projeto de Lei 398/XVII/1.ª (PSD), not yet law · [**secondary source, law not read**](https://www.noticiasaominuto.com/politica/3101993/psd-lamenta-adiamento-da-regulacao-do-acesso-de-criancas-as-redes-sociais-por-decisao-europeia), read 2026-12-29
   - «o PSD propõe a fixação nos 16 anos da idade mínima para o acesso autónomo às redes sociais e a possibilidade de acesso entre os 13 e os 15 anos mediante consentimento parental expresso e verificado»
-  - Note: News report quoting the party; the bill text itself was not opened (parliament site did not resolve here).
-- Ads for food and drinks high in energy, salt, sugar, saturated or trans fats are banned on websites, social networks and mobile apps whose content is aimed at under-16s. `europe/pt/lei-n-o-30-2019-publicidade/20-A(3)(d)-of-the-Advertising-Code-added-by-Lei-30/2019`
+  - Note: News report of 18 December 2026 quoting the party. The bill number and the February 2026 date were not confirmed on the parliament site (not reachable), so the bill text itself was not read.
+- Ads for food and drinks high in energy, salt, sugar, saturated or trans fat are banned on websites, social networks and mobile apps whose content is aimed at children under 16. `europe/pt/codigo-da-publicidade-decreto/20-A(3)(d)-added-by-Lei-n.º-30/2019`
   - Who: Advertisers and apps aimed at children under 16
-  - Law: Lei n.º 30/2019 (publicidade alimentar a menores), art. 20-A(3)(d) of the Advertising Code, added by Lei 30/2019 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3243&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «veis destinadas a dispositivos que utilizem a internet, quando os seus conte … rios os menores de 16 anos. 4 - A publicidade a … e bebidas de elevado valor»
+  - Law: Código da Publicidade (Decreto-Lei n.º 330/90), 20-A(3)(d), added by Lei n.º 30/2019 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=390&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Na internet, através de sítios páginas ou redes sociais, bem como em aplicações móveis destinadas a dispositivos que utilizem a internet, quando os seus conteúdos tenham como destinatários os menores de 16 anos.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- A minor can be the main person in an ad only if there is a direct link between them and the product or service. `europe/pt/codigo-da-publicidade-decreto/14(2)`
+  - Who: Anyone using children in adverts
+  - Law: Código da Publicidade (Decreto-Lei n.º 330/90), 14(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=390&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Os menores só podem ser intervenientes principais nas mensagens publicitárias em que se verifique existir uma relação directa entre eles e o produto ou serviço veiculado.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Online platforms: the CNPD checks the EU ban on adverts to minors based on profiling, and the media regulator ERC checks the duty to protect minors. `europe/pt/lei-n-o-12-a-2026-execucao-do/5(5)-(6)`
+  - Who: Online platforms used by minors
+  - Law: Lei n.º 12-A/2026 (execução do Regulamento dos Serviços Digitais), 5(5)-(6) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=4004&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «A Comissão Nacional de Proteção de Dados (CNPD) é designada como autoridade administrativa competente responsável pela supervisão e execução do disposto no n.º 3 do artigo 26.º e no n.º 2 do artigo 28.º do Regulamento.»
+  - Note: The duties are in the EU Digital Services Act, arts 26 and 28.
+- **Not read.** The text of the bill could not be opened. Only the press was read: do not build on its details.
 
 ## dpo
 
-- A private controller or processor must appoint a DPO when its core activity requires regular and systematic monitoring of people on a large scale, or large-scale processing of special or criminal data. This mirrors GDPR art. 37; no extra private category. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/13`
+- A private company must appoint a data protection officer (DPO) when its main activity involves regular and systematic monitoring of people on a large scale, or large-scale use of health or other special data or of criminal data. Portugal adds no other private case. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/13`
   - Who: Private businesses, apps, clubs, gyms, marketplaces
   - Law: Lei n.º 58/2019 (execução do RGPD), 13 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «de dados sempre que a atividade privada desenvolvida, a … principal, implique: a)»
+  - «O responsável pelo tratamento e o subcontratante designam um encarregado de proteção de dados sempre que a atividade privada desenvolvida, a título principal, implique … exijam um controlo regular e sistemático dos titulares dos dados em grande escala; ou»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- All public bodies must appoint a DPO, including parishes where justified, notably those with more than 750 inhabitants. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/12(2)-(3)`
+- Every public body must have a DPO. Parishes need one where justified, in particular those with more than 750 inhabitants. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/12(1)-(3)`
   - Who: Public bodies only
-  - Law: Lei n.º 58/2019 (execução do RGPD), 12(2)-(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «em qualquer vereador; d) Nas freguesias em que tal se justifique, nomeadamente naquelas com mais de 750 habitantes, sendo designado pela junta de freguesia, com faculdade de»
+  - Law: Lei n.º 58/2019 (execução do RGPD), 12(1)-(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «é obrigatória a designação de encarregados de proteção de dados nas entidades públicas … Nas freguesias em que tal se justifique, nomeadamente naquelas com mais de 750 habitantes»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Besides the GDPR tasks, the DPO ensures audits, raises awareness on early detection of security incidents, and deals with data subjects on data protection matters. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/11`
+- In Portugal the DPO also has audits done, planned and unplanned, teaches users to spot and report security incidents quickly, and handles contacts with the people whose data is used. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/11`
   - Who: Any organisation with a DPO
   - Law: Lei n.º 58/2019 (execução do RGPD), 11 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «de dados: a) Assegurar a realiza … de auditorias, quer … programadas; b) Sensibilizar os utilizadores para a»
+  - «Assegurar a realização de auditorias, quer periódicas, quer não programadas; b) Sensibilizar os utilizadores para a importância da deteção atempada de incidentes de segurança e para a necessidade de informar imediatamente o responsável pela segurança;»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
 
 ## special-data
 
-- Health and genetic data may be accessed only on a need-to-know basis. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/29(1)`
+- Only those who need to know may access health and genetic data. Limit access by role. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/29(1)`
   - Who: Health apps, clinics, gyms holding health data
   - Law: Lei n.º 58/2019 (execução do RGPD), 29(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «pio da necessidade de conhecer a … 2 - Nos casos previstos nas … 2 do artigo»
+  - «Nos tratamentos de dados de saúde e de dados genéticos, o acesso a dados pessoais rege-se pelo princípio da necessidade de conhecer a informação.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Processing health or genetic data for medicine or public health purposes must be done by a professional bound by secrecy or another person under a duty of confidentiality, with adequate security. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/29(2)`
-  - Who: Health care and public health processing
+- When health or genetic data is used for health care, occupational medicine or public health, a professional bound by secrecy, or another person under a duty of confidentiality, must do it, with proper security. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/29(2)`
+  - Who: Health care, occupational medicine and public health (GDPR art. 9(2)(h) and (i))
   - Law: Lei n.º 58/2019 (execução do RGPD), 29(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «1 do mesmo artigo deve ser efetuado por um profissional obrigado a sigilo ou por outra pessoa sujeita a dever de confidencialidade, devendo ser garantidas medidas adequadas de»
+  - «deve ser efetuado por um profissional obrigado a sigilo ou por outra pessoa sujeita a dever de confidencialidade, devendo ser garantidas medidas adequadas de segurança da informação.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- The data subject must be notified of any access to their health or genetic data; the controller must provide the traceability and notification mechanism. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/29(6)`
+- People must be told of every access to their health or genetic data. The controller must provide the system that logs accesses and sends the notice. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/29(6)`
   - Who: Controllers of health and genetic data
   - Law: Lei n.º 58/2019 (execução do RGPD), 29(6) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «6 - O titular dos dados deve ser notificado de qualquer acesso realizado aos seus dados pessoais, cabendo ao»
-  - Note: Technical measures are left to a ministerial order (art. 29(7)). Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Employee biometrics may be used only for attendance and access control, with templates only, collected so the original data cannot be reconstructed. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/28(6)`
+  - «O titular dos dados deve ser notificado de qualquer acesso realizado aos seus dados pessoais, cabendo ao responsável pelo tratamento assegurar a disponibilização desse mecanismo de rastreabilidade e notificação.»
+  - Note: The technical rules are left to a ministerial order (art. 29(7)); none was found. The article does not say if it covers only health care or also a wellness app: ask a lawyer before leaving the notices out. Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Staff fingerprints or face data may be used only for clocking in and for access to the employer's premises. Store only a template, never the image, taken so that the original cannot be rebuilt. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/28(6)`
   - Who: Employers
   - Law: Lei n.º 58/2019 (execução do RGPD), 28(6) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «para controlo de assiduidade e para controlo de acessos … do empregador, devendo assegurar-se que apenas se utilizem»
+  - «O tratamento de dados biométricos dos trabalhadores só é considerado legítimo para controlo de assiduidade e para controlo de acessos às instalações do empregador … não permita a reversibilidade dos referidos dados.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Video cameras must not film areas reserved to customers where privacy must be respected (toilets, waiting areas, changing rooms), nor workers' changing rooms, gyms, toilets or rest areas. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/19(2)(c)-(d)`
+- Cameras must not film toilets, waiting areas and changing rooms of customers, or staff canteens, changing rooms, gyms, toilets and rest areas. No street or neighbours beyond what is needed to cover the entrance, no card keypads. Schools: only outside, entrances and special rooms. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/19(2)(a)-(d)-and-19(3)`
   - Who: Anyone with CCTV: shops, gyms, clubs, employers
-  - Law: Lei n.º 58/2019 (execução do RGPD), 19(2)(c)-(d) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «zonas de espera e provadores de … d) O interior de … reservadas aos trabalhadores, designadamente zonas de»
+  - Law: Lei n.º 58/2019 (execução do RGPD), 19(2)(a)-(d) and 19(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «O interior de áreas reservadas a clientes ou utentes onde deva ser respeitada a privacidade, designadamente instalações sanitárias, zonas de espera e provadores de vestuário; … O interior de áreas reservadas aos trabalhadores, designadamente zonas de refeição, vestiários, ginásios»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Where video surveillance is allowed, recording sound is banned except while premises are closed or with prior CNPD authorisation. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/19(4)`
+- Cameras must not record sound, except while the place is closed or with the CNPD's prior authorisation. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/19(4)`
   - Who: Anyone with CCTV
   - Law: Lei n.º 58/2019 (execução do RGPD), 19(4) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «o de som, exceto no per … em que as … vigiadas estejam encerradas ou mediante»
+  - «Nos casos em que é admitida a videovigilância, é proibida a captação de som, exceto no período em que as instalações vigiadas estejam encerradas ou mediante autorização prévia da CNPD.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Keep personal data only for the time set by law or, if none is set, as long as the purpose needs it. Then destroy or anonymise it. Data that proves a contract was respected may be kept until claims can no longer be brought. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/21(1)-21(3)-and-21(4)`
+  - Who: Everyone holding personal data
+  - Law: Lei n.º 58/2019 (execução do RGPD), 21(1), 21(3) and 21(4) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Quando cesse a finalidade que motivou o tratamento, inicial ou posterior, de dados pessoais, o responsável pelo tratamento deve proceder à sua destruição ou anonimização.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- A user's device location may be used only with the user's consent or when a law allows it. `europe/pt/lei-n-o-27-2021-carta-portuguesa/17(2)`
+  - Who: Apps using location
+  - Law: Lei n.º 27/2021 (Carta Portuguesa de Direitos Humanos na Era Digital), 17(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3446&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «A utilização dos dados da posição geográfica do equipamento de um utilizador só pode ser feita com o seu consentimento ou autorização legal.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Do not use QR codes or similar codes to process or spread information about a person's health, biometrics, genetics, sex life, origin, beliefs or union membership, unless a law allows it. `europe/pt/lei-n-o-27-2021-carta-portuguesa/12(3)`
+  - Who: Access passes, health and gym apps
+  - Law: Lei n.º 27/2021 (Carta Portuguesa de Direitos Humanos na Era Digital), 12(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3446&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «é proibida qualquer forma de utilização de código bidimensional ou de dimensão superior para tratar e difundir informação sobre o estado de saúde»
+  - Note: An access QR code with only a random identifier does not carry such data; that is a reading, not text of the law.
+- No national rule found. The ministerial order that should set minimum security measures for health and genetic data was not found. Looked in: [1](T), [2](h), [3](e), [4]( ), [5](c), [6](o), [7](n), [8](s), [9](o), [10](l), [11](i), [12](d), [13](a), [14](t), [15](e), [16](d), [17]( ), [18](t), [19](e), [20](x), [21](t), [22]( ), [23](o), [24](f), [25]( ), [26](L), [27](e), [28](i), [29]( ), [30](5), [31](8), [32](/), [33](2), [34](0), [35](1), [36](9), [37]( ), [38]((), [39](a), [40](r), [41](t), [42](.), [43]( ), [44](2), [45](9), [46]((), [47](7), [48]()), [49]()), [50]( ), [51](a), [52](n), [53](d), [54]( ), [55](t), [56](h), [57](e), [58]( ), [59](C), [60](N), [61](P), [62](D), [63]( ), [64](p), [65](a), [66](g), [67](e), [68](s), [69]( ), [70](o), [71](p), [72](e), [73](n), [74](e), [75](d), [76]( ), [77](f), [78](o), [79](r), [80]( ), [81](t), [82](h), [83](i), [84](s), [85]( ), [86](f), [87](i), [88](l), [89](e)
 
 ## dpia-list
 
-- Besides GDPR art. 35(3), an impact assessment is mandatory in the cases of CNPD Regulation 798/2018 (health data from connected devices, large-scale profiling, location or behaviour tracking that evaluates people, biometrics or genetics of vulnerable people, special data with new technology, and others). `europe/pt/cnpd-regulamento-n-o-798-2018/CNPD-Regulamento-798/2018`
-  - Who: All controllers meeting a listed case
-  - Law: CNPD Regulamento n.º 798/2018, CNPD Regulamento 798/2018 · [authority](https://www.cnpd.pt/organizacoes/outras-obrigacoes/avaliacao-de-impacto/), read 2026-12-29
-  - «É ainda obrigatória a realização de uma AIPD nas situações listadas no Regulamento 798/2018 da CNPD, de acordo com o n.º 4 do artigo 35.º do RGPD.»
-  - Note: The nine items were read in the official PDF (health data from networked electronic devices; interconnection of special, criminal or highly personal data; such data collected indirectly when informing is impossible; large-scale profiling; location/behaviour tracking leading to evaluation, unless indispensable to a requested service; archiving/research of special data without legal safeguards; biometric identification of vulnerable persons; genetic data of vulnerable persons; special or highly personal data with new technology). The checker cannot decrypt that PDF.
-- A data protection impact assessment is also required in legislative or regulatory procedures and must be sent to the CNPD with the request for its opinion. `europe/pt/lei-n-o-58-2019/Lei-n.º-58/2019-art.-18(4)-as-cited-by-the-CNPD`
+- A DPIA is always required for: health data sent by connected devices; combining special or very personal data; large-scale profiling; tracking location or behaviour to rate people, unless they asked for that service; special data with new technology; biometrics or genetics of vulnerable people. `europe/pt/cnpd-regulamento-n-o-798-2018/items-1-9-of-the-list-(Regulamento-n.º-1/2018)`
+  - Who: Health and fitness apps, wearables, trackers, large profilers and any controller in a listed case
+  - Law: CNPD Regulamento n.º 798/2018, items 1-9 of the list (Regulamento n.º 1/2018) · [authority](https://www.cnpd.pt/umbraco/surface/cnpdDecision/download/121818), read 2026-12-29
+  - «1 — Tratamento de informação decorrente da utilização de dispositivos eletrónicos que transmitam, por redes de comunicação, dados pessoais relativos à saúde;»
+  - Note: Read whole in the official PDF, which is encrypted, so the checker cannot open it. The other two items are special data collected indirectly when people cannot be informed, and special data for archives, research or statistics. The list adds to GDPR art. 35(3) and says it is not exhaustive. The CNPD page confirming it: https://www.cnpd.pt/organizacoes/outras-obrigacoes/avaliacao-de-impacto/
+- Whoever drafts a law or regulation must send the CNPD a data protection impact study together with the request for its opinion. This does not concern companies. `europe/pt/lei-n-o-43-2004-cnpd/Lei-43/2004-art.-18(4)-in-Lei-58/2019-art.-63`
   - Who: Legislator and rule-making bodies
-  - Law: Lei n.º 58/2019, Lei n.º 58/2019, art. 18(4) as cited by the CNPD · [authority](https://www.cnpd.pt/organizacoes/outras-obrigacoes/avaliacao-de-impacto/), read 2026-12-29
-  - «É também obrigatória a realização de uma AIPD no âmbito do procedimento legislativo ou regulamentar, a qual deve ser remetida à CNPD a acompanhar o pedido de parecer»
-- **Not read.** The CNPD Regulation 798/2018 PDF is AES-encrypted, so its items cannot be quoted by the checker; the entry relies on the CNPD web page and lists the items in a note.
+  - Law: Lei n.º 43/2004 (CNPD organisation law), as rewritten by Lei n.º 58/2019, Lei 43/2004, art. 18(4), in Lei 58/2019, art. 63 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Os pedidos de parecer sobre disposições legais e regulamentares em preparação devem ser remetidos à CNPD pelo titular do órgão com poder legiferante ou regulamentar, instruídos com o respetivo estudo de impacto sobre a proteção de dados pessoais.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
 
 ## employees
 
-- Unless the law says otherwise, an employee's consent does not legitimise processing that brings the employee a legal or economic advantage or that rests on the employment contract. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/28(3)`
+- Do not rely on an employee's consent when the processing gives the employee a legal or economic advantage, or when it is needed for the employment contract: the consent has no value there. Use another legal ground. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/28(3)`
   - Who: Employers
   - Law: Lei n.º 58/2019 (execução do RGPD), 28(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «o consentimento do trabalhador n … constitui requisito de legitimidade do tratamento dos seus dados pessoais: a) Se do tratamento resultar uma vantagem»
-  - Note: CNPD Deliberação 494/2019 says it disapplies art. 28(3)(a). Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Images and data from remote surveillance at work may be used only in criminal proceedings (and in disciplinary ones within them). `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/28(4)-(5)`
+  - «Salvo norma legal em contrário, o consentimento do trabalhador não constitui requisito de legitimidade do tratamento dos seus dados pessoais: a) Se do tratamento resultar uma vantagem jurídica ou económica para o trabalhador; ou»
+  - Note: CNPD Deliberação 494/2019 says it will not apply art. 28(3)(a), the «advantage» case: for the CNPD free consent stays possible there. Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Workplace camera footage and similar monitoring data may be used only in criminal proceedings. It may also support a disciplinary case, but only to the extent it is used in the criminal one. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/28(4)-(5)`
   - Who: Employers
   - Law: Lei n.º 58/2019 (execução do RGPD), 28(4)-(5) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «o do processo penal. 5 - Nos casos previstos no … anterior, as imagens gravadas e outros dados pessoais podem»
+  - «só podem ser utilizados no âmbito do processo penal. … as imagens gravadas e outros dados pessoais podem também ser utilizados para efeitos de apuramento de responsabilidade disciplinar, na medida em que o sejam no âmbito do processo penal.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Employers may not require information on private life or health or pregnancy unless strictly necessary or justified by the job and grounded in writing; health data goes to a doctor who only reports fitness. `europe/pt/codigo-do-trabalho-lei-n-o-7-2009/17(1)-(2)`
+- Employers may not ask staff or applicants about private life, health or pregnancy unless the job strictly requires it and the reasons are given in writing. Health answers go to a doctor, who tells the employer only «fit» or «not fit». `europe/pt/codigo-do-trabalho-lei-n-o-7-2009/17(1)-(2)-and-17(5)`
   - Who: Employers and job applicants
-  - Law: Código do Trabalho (Lei n.º 7/2009), 17(1)-(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1047&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «o pode exigir a candidato a emprego ou a trabalhador que preste … dico, que s … pode comunicar ao empregador se o trabalhador … apto a desempenhar a actividade. 3 - O candidato a emprego ou o trabalhador que haja fornecido»
+  - Law: Código do Trabalho (Lei n.º 7/2009), 17(1)-(2) and 17(5) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1047&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «O empregador não pode exigir a candidato a emprego ou a trabalhador que preste informações relativas: a) À sua vida privada … As informações previstas na alínea b) do número anterior são prestadas a médico, que só pode comunicar ao empregador se o trabalhador está ou não apto a desempenhar a actividade.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Employers may never require a job applicant or worker to take or present pregnancy tests. `europe/pt/codigo-do-trabalho-lei-n-o-7-2009/19(2)`
+- Employers may never ask an applicant or a worker to take or show a pregnancy test. `europe/pt/codigo-do-trabalho-lei-n-o-7-2009/19(2)`
   - Who: Employers
   - Law: Código do Trabalho (Lei n.º 7/2009), 19(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1047&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «de testes ou exames de gravidez. 3 - O … pelos testes e exames … pode comunicar ao empregador se o trabalhador»
+  - «O empregador não pode, em circunstância alguma, exigir a candidata a emprego ou a trabalhadora a realização ou apresentação de testes ou exames de gravidez.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Remote surveillance equipment may not be used to monitor a worker's performance; it is lawful to protect people and property, with notice to workers and signs. `europe/pt/codigo-do-trabalho-lei-n-o-7-2009/20(1)-(3)`
+- Cameras, GPS or similar tools may not be used to check how staff perform. They are allowed to protect people and property, or if the work itself requires it. Tell staff that they exist and why, and put up the sign. `europe/pt/codigo-do-trabalho-lei-n-o-7-2009/20(1)-(4)`
   - Who: Employers
-  - Law: Código do Trabalho (Lei n.º 7/2009), 20(1)-(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1047&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «com a finalidade de controlar o desempenho profissional do trabalhador. 2 - A»
+  - Law: Código do Trabalho (Lei n.º 7/2009), 20(1)-(4) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1047&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «O empregador não pode utilizar meios de vigilância a distância no local de trabalho, mediante o emprego de equipamento tecnológico, com a finalidade de controlar o desempenho profissional do trabalhador.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- The Labour Code allows biometric processing of workers only after notification to the CNPD, and data must be destroyed on transfer or termination. `europe/pt/codigo-do-trabalho-lei-n-o-7-2009/18(1)-18(3)`
+- Staff biometrics must be necessary, adequate and proportionate. Keep them only as long as needed and destroy them when the worker changes workplace or leaves. Not destroying them is a serious offence. `europe/pt/codigo-do-trabalho-lei-n-o-7-2009/18(2)-(3)-and-18(5)`
   - Who: Employers
-  - Law: Código do Trabalho (Lei n.º 7/2009), 18(1), 18(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1047&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «O empregador s … pode tratar dados biom … tricos do trabalhador … o Nacional de Protec»
-  - Note: Lei 58/2019 art. 62(2) says earlier prior notifications and authorisations to the CNPD lapse; apply the GDPR and art. 28(6) of Lei 58/2019 first. Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+  - Law: Código do Trabalho (Lei n.º 7/2009), 18(2)-(3) and 18(5) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1047&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «O tratamento de dados biométricos só é permitido se os dados a utilizar forem necessários, adequados e proporcionais aos objectivos a atingir.»
+  - Note: Arts. 18(1) and 21(1) still speak of a notification to the CNPD for biometrics and an authorisation for cameras. Lei 58/2019 art. 62(2) ended such duties, but the CNPD says it will not apply art. 62(2) (Deliberação 494/2019). The GDPR has no such duty; ask the CNPD if in doubt. Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Staff's personal messages and private browsing are confidential, even on work email. The employer can set rules for the use of work tools, but not read them. `europe/pt/codigo-do-trabalho-lei-n-o-7-2009/22(1)-(2)`
+  - Who: Every employer
+  - Law: Código do Trabalho (Lei n.º 7/2009), 22(1)-(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1047&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «O trabalhador goza do direito de reserva e confidencialidade relativamente ao conteúdo das mensagens de natureza pessoal e acesso a informação de carácter não profissional que envie, receba ou consulte, nomeadamente através do correio electrónico.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Equal treatment also applies to decisions about hiring, pay, promotion or dismissal taken with algorithms or artificial intelligence. `europe/pt/codigo-do-trabalho-lei-n-o-7-2009/24(1)-(3)`
+  - Who: Employers using AI or scoring for staff
+  - Law: Código do Trabalho (Lei n.º 7/2009), 24(1)-(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1047&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «O disposto nos números anteriores também se aplica no caso de tomada de decisões baseadas em algoritmos ou outros sistemas de inteligência artificial»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Tell each employee the parameters, criteria and rules of any algorithm or AI that affects access to the job, keeping it, or working conditions, profiling and monitoring included. Not doing so is a serious offence. `europe/pt/codigo-do-trabalho-lei-n-o-7-2009/106(3)(s)-and-106(5)`
+  - Who: Employers using AI, rating or monitoring tools
+  - Law: Código do Trabalho (Lei n.º 7/2009), 106(3)(s) and 106(5) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?ficha=101&artigo_id=&nid=1047&pagina=2&tabela=leis&nversao=&so_miolo=), read 2026-12-29
+  - «Os parâmetros, os critérios, as regras e as instruções em que se baseiam os algoritmos ou outros sistemas de inteligência artificial que afetam a tomada de decisões sobre o acesso e a manutenção do emprego»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- People working through a digital platform are presumed to be employees when some signs are there: the platform sets the pay, directs or monitors the work, limits their freedom, can block the account or owns the tools. The platform can prove the opposite. `europe/pt/codigo-do-trabalho-lei-n-o-7-2009/12-A(1)-(2)-and-(4)`
+  - Who: Platforms that organise work by individuals
+  - Law: Código do Trabalho (Lei n.º 7/2009), 12-A(1), (2) and (4) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1047&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «presume-se a existência de contrato de trabalho quando, na relação entre o prestador de atividade e a plataforma digital se verifiquem algumas das seguintes características:»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- The employer cannot ask an applicant or worker for medical tests of fitness, except those set by safety law, those needed to protect people, or those the job itself requires, with written reasons. The doctor says only «fit» or «not fit». `europe/pt/codigo-do-trabalho-lei-n-o-7-2009/19(1)-and-19(3)`
+  - Who: Every employer
+  - Law: Código do Trabalho (Lei n.º 7/2009), 19(1) and 19(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1047&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «O médico responsável pelos testes e exames médicos só pode comunicar ao empregador se o trabalhador está ou não apto para desempenhar a actividade.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Before hiring anyone for regular contact with minors, paid or not, ask for their criminal record certificate and weigh it. Ask again every year. Not asking: fine up to EUR 3,740.98, or 44,891.81 for companies. Knowingly hiring a person banned from such work is a crime. `europe/pt/lei-n-o-113-2009-protection-of/2(1)-2(2)-2(8)-and-2(13)`
+  - Who: Gyms, clubs, schools, camps, coaches' employers
+  - Law: Lei n.º 113/2009 (protection of minors), 2(1), 2(2), 2(8) and 2(13) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1139&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «a entidade recrutadora está obrigada a pedir ao candidato a apresentação de certificado de registo criminal … está obrigada a pedir anualmente a quem exerce a profissão ou as atividades»
+  - Note: The fines are the general ones of DL 433/82, art. 17, to which this law refers. The crime: up to one year in prison or a fine of up to 120 days.
+- Keep a record of working hours for every employee: start, end and breaks, day by day. It must be easy to consult at once and kept for five years. Not keeping it is a serious offence. `europe/pt/codigo-do-trabalho-lei-n-o-7-2009/202(1)-(2)-202(4)-and-202(5)`
+  - Who: Every employer
+  - Law: Código do Trabalho (Lei n.º 7/2009), 202(1)-(2), 202(4) and 202(5) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?ficha=201&artigo_id=&nid=1047&pagina=3&tabela=leis&nversao=&so_miolo=), read 2026-12-29
+  - «O registo deve conter a indicação das horas de início e de termo do tempo de trabalho, bem como das interrupções ou intervalos que nele não se compreendam»
+  - Note: Do not use fingerprints or faces for this without checking the rules on staff biometrics in this file.
 
 ## deceased
 
-- Data of deceased persons stays protected when it is special category data or concerns private life, image or communications. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/17(1)`
+- A dead person's data stays protected when it is health or other special data, or concerns private life, image or communications. Data the person had clearly made public, and the other cases of GDPR 9(2), are left out. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/17(1)`
   - Who: All controllers
   - Law: Lei n.º 58/2019 (execução do RGPD), 17(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «protegidos nos termos do RGPD e da presente lei quando se integrem nas categorias especiais de dados pessoais a que se refere o»
+  - «Os dados pessoais de pessoas falecidas são protegidos nos termos do RGPD e da presente lei quando se integrem nas categorias especiais de dados pessoais a que se refere o n.º 1 do artigo 9.º do RGPD, ou quando se reportem à intimidade da vida privada, à imagem ou aos dados relativos às comunicações»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- The rights over such data are exercised by the person the deceased designated or, failing that, by the heirs. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/17(2)`
+- Access, correction and erasure of that data can be asked by the person the deceased named, or, if nobody was named, by the heirs. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/17(2)`
   - Who: All controllers; heirs
   - Law: Lei n.º 58/2019 (execução do RGPD), 17(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «exercidos por quem a pessoa falecida haja designado para o efeito ou, na sua falta, pelos respetivos herdeiros. 3 - Os titulares dos dados podem igualmente, nos termos legais»
+  - «nomeadamente os direitos de acesso, retificação e apagamento, são exercidos por quem a pessoa falecida haja designado para o efeito ou, na sua falta, pelos respetivos herdeiros.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- A person may, during life, rule out the exercise of those rights after death. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/17(3)`
+- A person can decide while alive that nobody may use those rights after their death. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/17(3)`
   - Who: All controllers
   - Law: Lei n.º 58/2019 (execução do RGPD), 17(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «deixar determinada a impossibilidade de … dos direitos referidos no»
+  - «Os titulares dos dados podem igualmente, nos termos legais aplicáveis, deixar determinada a impossibilidade de exercício dos direitos referidos no número anterior após a sua morte.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Any heir can ask for a dead person's data to be erased, unless that person decided otherwise. Social network profiles cannot be removed by heirs if the person left the service an instruction to keep them. `europe/pt/lei-n-o-27-2021-carta-portuguesa/13(2)-and-18(1)-(2)`
+  - Who: Apps with accounts and profiles
+  - Law: Lei n.º 27/2021 (Carta Portuguesa de Direitos Humanos na Era Digital), 13(2) and 18(1)-(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3446&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «O direito ao esquecimento pode ser exercido a título póstumo por qualquer herdeiro do titular do direito, salvo quando este tenha feito determinação em sentido contrário.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
 - *Opinion, not law.* Does Lei 58/2019 bring real novelties, for instance on data of the deceased? Sara Henriques (SPS Advogados (partner), 2019-09-12): Says the law mostly brings no real novelty, except extending the law and GDPR to some data of deceased persons, such as health data; notes consent from age 13 and the fine tiers. [A nova lei da execução do RGPD em Portugal](https://www.jornaldenegocios.pt/opiniao/detalhe/a-nova-lei-da-execucao-do-rgpd-em-portugal)
 
 ## privacy-sanctions
 
-- Very serious infringements: EUR 5,000 to 20 million or 4% of worldwide turnover for large companies; EUR 2,000 to 2 million or 4% for SMEs; EUR 1,000 to 500,000 for individuals. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/37(2)`
+- Very serious breaches: EUR 5,000 to 20 million or 4% of worldwide turnover for large companies; EUR 2,000 to 2 million or 4% for small and medium ones; EUR 1,000 to 500,000 for individuals. Whichever is higher applies to companies. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/37(1)-(2)`
   - Who: All controllers and processors
-  - Law: Lei n.º 58/2019 (execução do RGPD), 37(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «punidas com coima: a) De 5000 (euro) a 20 000 000 (euro) ou 4 /prct. do volume de … mundial, conforme o que for mais elevado, tratando-se de PME; c) De 1000 (euro) a 500 000 (euro), no caso de pessoas singulares.»
-  - Note: CNPD Deliberação 494/2019 says it disapplies art. 37(2). Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Serious infringements: EUR 2,500 to 10 million or 2% for large companies; EUR 1,000 to 1 million or 2% for SMEs; EUR 500 to 250,000 for individuals. They include breaching GDPR art. 8 and the video rules. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/38(2)`
+  - Law: Lei n.º 58/2019 (execução do RGPD), 37(1)-(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «De 2000 (euro) a 2 000 000 (euro) ou 4 /prct. do volume de negócios anual, a nível mundial, conforme o que for mais elevado, tratando-se de PME; c) De 1000 (euro) a 500 000 (euro), no caso de pessoas singulares.»
+  - Note: The CNPD says it will not apply art. 37(2), so for it only the GDPR maximums count (EUR 20 million or 4%), with no minimum and no lower ceiling for small firms (Deliberação 494/2019). Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Serious breaches: EUR 2,500 to 10 million or 2% of worldwide turnover for large companies; EUR 1,000 to 1 million or 2% for small and medium ones; EUR 500 to 250,000 for individuals. They include children's consent, security, breach notices, DPIA, DPO and camera rules. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/38(1)-(2)`
   - Who: All controllers and processors
-  - Law: Lei n.º 58/2019 (execução do RGPD), 38(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «punidas com coima de: a) De 2500 (euro) a 10 000 000 (euro) ou 2 /prct. do volume de»
-  - Note: CNPD Deliberação 494/2019 says it disapplies art. 38(1)(b) and (2). Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Using personal data incompatibly with the purpose of collection is a crime, punished by up to one year in prison or 120 day-fines, doubled for special category data. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/46`
+  - Law: Lei n.º 58/2019 (execução do RGPD), 38(1)-(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «De 1000 (euro) a 1 000 000 (euro) ou 2 /prct. do volume de negócios anual, a nível mundial, conforme o que for mais elevado, tratando-se de PME; c) De 500 (euro) a 250 000 (euro), no caso de pessoas singulares.»
+  - Note: The CNPD says it will not apply art. 38(1)(b) and 38(2) (Deliberação 494/2019): the GDPR maximums count instead. Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Using personal data for a purpose that does not fit the one it was collected for is a crime: up to one year in prison or a fine of up to 120 days, doubled for health, other special and criminal data. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/46`
   - Who: Anyone
   - Law: Lei n.º 58/2019 (execução do RGPD), 46 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «com a finalidade da recolha 1 - Quem utilizar dados pessoais de forma»
+  - «Quem utilizar dados pessoais de forma incompatível com a finalidade determinante da recolha é punido com pena de prisão até um ano ou com pena de multa até 120 dias.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- The CNPD decided not to apply several provisions of Lei 58/2019 it considers contrary to EU law, including art. 2(1)-(2), 20(1), 23, 28(3)(a), several fine and limit provisions, 61(2) and 62(2). `europe/pt/cnpd-deliberacao-n-o-494-2019/Deliberação-494/2019`
+- The CNPD announced that it will not apply these parts of Lei 58/2019, as contrary to EU law: arts. 2(1)-(2), 20(1), 23, 28(3)(a), 37(1)(a), (h), (k), 37(2), 38(1)(b), 38(2), 39(1), 39(3), 61(2) and 62(2). It applies the GDPR directly instead. `europe/pt/cnpd-deliberacao-n-o-494-2019/conclusion-points-i-to-ix`
   - Who: All controllers facing CNPD action
-  - Law: CNPD Deliberação n.º 494/2019, Deliberação 494/2019 · [authority](https://www.cnpd.pt/umbraco/surface/cnpdDecision/download/121704), read 2026-12-29
-  - «a CNPD delibera desaplicar, nas situações de tratamento de dados pessoais que venha a apreciar, as seguintes normas»
+  - Law: CNPD Deliberação n.º 494/2019, conclusion, points i to ix · [authority](https://www.cnpd.pt/umbraco/surface/cnpdDecision/download/121704), read 2026-12-29
+  - «a CNPD delibera desaplicar, nas situações de tratamento de dados pessoais que venha a apreciar, as seguintes normas da Lei n.º 58/2019, de 8 de agosto:»
+  - Note: Decision of 3 September 2019. The law itself was not changed, so a court may see it differently.
+- Crimes with up to one year in prison or a fine of up to 120 days: opening personal data without permission, copying or passing it on without a legal basis or consent, breaking professional secrecy. The first two are doubled for health and other special data. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/47(1)-(2)-48(1)-(2)-and-51(1)`
+  - Who: Staff, managers, developers, anyone
+  - Law: Lei n.º 58/2019 (execução do RGPD), 47(1)-(2), 48(1)-(2) and 51(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Quem copiar, subtrair, ceder ou transferir, a título oneroso ou gratuito, dados pessoais sem previsão legal ou consentimento»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Ignoring an order of the CNPD after its deadline is a crime: up to one year in prison or a fine of up to 120 days, doubled if the person does not stop unlawful processing or delete the data. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/52(1)-(2)`
+  - Who: Everyone using personal data
+  - Law: Lei n.º 58/2019 (execução do RGPD), 52(1)-(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Quem não cumprir as obrigações previstas no RGPD e na presente lei, depois de ultrapassado o prazo que tiver sido fixado pela CNPD para o respetivo cumprimento»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- For crimes, or fines above EUR 100,000, the conviction can be published on the Citizen Portal for at least 90 days, with the name of who broke the law. `europe/pt/lei-n-o-58-2019-execucao-do-rgpd/56(2)`
+  - Who: Everyone using personal data
+  - Law: Lei n.º 58/2019 (execução do RGPD), 56(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Tratando-se de crimes, ou de coimas de montante superior a 100 000 (euro), pode acessoriamente ser determinada a publicidade da condenação»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
 
 ## cookies
 
-- Storing or reading information on a user's device needs prior consent based on clear and complete information, including the purposes. `europe/pt/lei-n-o-41-2004-privacidade-nas/5(1)`
+- You need prior consent to store or read anything on a user's device (cookies, SDK identifiers, local storage). First explain clearly and completely what it is for. `europe/pt/lei-n-o-41-2004-privacidade-nas/5(1)`
   - Who: Websites, apps
   - Law: Lei n.º 41/2004 (privacidade nas comunicações eletrónicas), 5(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=707&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «permitidos se estes tiverem dado o seu consentimento … com base em»
+  - «O armazenamento de informações e a possibilidade de acesso à informação armazenada no equipamento terminal de um assinante ou utilizador apenas são permitidos se estes tiverem dado o seu consentimento prévio»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- No consent is needed for storage used only to carry a communication, or strictly necessary to provide a service expressly requested by the user. `europe/pt/lei-n-o-41-2004-privacidade-nas/5(2)`
+- No consent is needed when the only purpose is to carry a message over the network, or when storage is strictly necessary for a service the user expressly asked for. `europe/pt/lei-n-o-41-2004-privacidade-nas/5(2)`
   - Who: Websites, apps
   - Law: Lei n.º 41/2004 (privacidade nas comunicações eletrónicas), 5(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=707&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «b) Estritamente necess … ao fornecedor para fornecer um … da sociedade de»
+  - «Que tenha como única finalidade transmitir uma comunicação através de uma rede de comunicações eletrónicas; b) Estritamente necessário ao fornecedor para fornecer um serviço da sociedade de informação solicitado expressamente pelo assinante ou utilizador.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Breaking the device storage rule is an offence: EUR 1,500 to 25,000 for individuals and EUR 5,000 to 5,000,000 for companies; negligence and attempt are punished with halved limits. `europe/pt/lei-n-o-41-2004-privacidade-nas/14(1)(e)-14(5)`
+- Cookies without valid consent: fine of EUR 1,500 to 25,000 for individuals and EUR 5,000 to 5,000,000 for companies. Negligence and attempts are fined too, with the limits halved. `europe/pt/lei-n-o-41-2004-privacidade-nas/14(1)(e)-14(5)`
   - Who: Websites, apps
   - Law: Lei n.º 41/2004 (privacidade nas comunicações eletrónicas), 14(1)(e), 14(5) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=707&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «de (euro) 1500 e m … de (euro) 25 000, quando praticada por pessoas singulares, e com coima … de (euro) 5 000 000, quando praticada por pessoas coletivas: a) A … das regras de»
+  - «coima mínima de (euro) 5000 e máxima de (euro) 5 000 000, quando praticada por pessoas coletivas … A inobservância das condições de armazenamento e acesso à informação previstas no artigo 5.º;»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- CNPD: the website owner is responsible for all cookies it lets onto the user's device, including third-party ones, and analytics cookies need consent. `europe/pt/cnpd-nota-informativa-sobre/CNPD-information-note-25-June-2021`
+- For the CNPD the site owner answers for every cookie it lets onto the user's device, third-party ones included. Analytics cookies need consent. `europe/pt/cnpd-nota-informativa-sobre/point-2`
   - Who: Websites, apps
-  - Law: CNPD nota informativa sobre cookies, CNPD information note, 25 June 2021 · [authority](https://www.cnpd.pt/media/x2zdus50/nota-informativa-cnpd_cookies_20210625.pdf), read 2026-12-29
-  - «As organizações que detêm os websites são responsáveis por todos os cookies que permitem que sejam colocados no equipamento terminal»
-  - Note: CNPD said it was preparing cookie guidelines; no adopted guideline was found.
+  - Law: CNPD nota informativa sobre cookies, point 2 · [authority](https://www.cnpd.pt/media/x2zdus50/nota-informativa-cnpd_cookies_20210625.pdf), read 2026-12-29
+  - «As organizações que detêm os websites são responsáveis por todos os cookies que permitem que sejam colocados no equipamento terminal do utilizador e têm, por isso, a obrigação de assegurar que são cumpridas todas as exigências legais»
+  - Note: The note promised guidelines on cookies. None appears in the CNPD list of guidelines as far as it could be read.
+- The CNPD enforces the rules on cookies and on electronic marketing: it opens the case and sets the fine. `europe/pt/lei-n-o-41-2004-privacidade-nas/15(1)`
+  - Who: Websites, apps, senders of marketing
+  - Law: Lei n.º 41/2004 (privacidade nas comunicações eletrónicas), 15(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=707&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Compete à CNPD a instauração, instrução e arquivamento de processos de contraordenação, bem como a aplicação de admoestações, coimas e sanções acessórias»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- No national rule found. No CNPD guideline on cookies more recent or more detailed than the note of 25 June 2021 was found. Looked in: [1](c), [2](n), [3](p), [4](d), [5](.), [6](p), [7](t), [8]( ), [9](g), [10](u), [11](i), [12](d), [13](a), [14](n), [15](c), [16](e), [17]( ), [18](p), [19](a), [20](g), [21](e), [22](s)
 
 ## marketing
 
-- Unsolicited direct marketing by automated calls, fax, email, SMS, MMS or similar to individuals needs their prior express consent. `europe/pt/lei-n-o-41-2004-privacidade-nas/13-A(1)`
+- Marketing sent to individuals by email, SMS, MMS, similar apps or automatic calls needs their prior and express consent. `europe/pt/lei-n-o-41-2004-privacidade-nas/13-A(1)`
   - Who: All senders; individual subscribers and users
   - Law: Lei n.º 41/2004 (privacidade nas comunicações eletrónicas), 13-A(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=707&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «sujeito a consentimento pr … e expresso do assinante que seja pessoa singular, ou do utilizador, o envio de»
-  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Legal persons may receive marketing until they refuse and register on the national opt-out list. `europe/pt/lei-n-o-41-2004-privacidade-nas/13-A(2)`
-  - Who: B2B senders
+  - «Está sujeito a consentimento prévio e expresso do assinante que seja pessoa singular, ou do utilizador, o envio de comunicações não solicitadas para fins de marketing direto»
+  - Note: Push notifications are not named; «outros tipos de aplicações similares» can cover them, so ask for consent. For the CNPD (Diretriz 1/2022, point 3) calls made by a person follow the same rules.
+- Companies and other legal persons may receive marketing until they refuse and join the national opt-out list kept by the DGC. `europe/pt/lei-n-o-41-2004-privacidade-nas/13-A(2)`
+  - Who: Everyone sending marketing to companies (a self-employed person is an individual, not a legal person)
   - Law: Lei n.º 41/2004 (privacidade nas comunicações eletrónicas), 13-A(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=707&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «que os assinantes recusem futuras comunica … e se inscrevam na lista prevista no»
+  - «O disposto no número anterior não se aplica aos assinantes que sejam pessoas coletivas, sendo permitidas as comunicações não solicitadas para fins de marketing direto até que os assinantes recusem futuras comunicações e se inscrevam na lista prevista no n.º 2 do artigo 13.º-B.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Soft opt-in: a supplier may market its own similar products to customers who gave contact details in a sale, offering clear, free and easy refusal at collection and in every message. `europe/pt/lei-n-o-41-2004-privacidade-nas/13-A(3)`
+- Without consent you may email or text your own customers about your own similar products, if you got their contact during a sale and let them refuse, clearly, free and easily, both when you collect it and in every message. `europe/pt/lei-n-o-41-2004-privacidade-nas/13-A(3)`
   - Who: All senders with existing customers
   - Law: Lei n.º 41/2004 (privacidade nas comunicações eletrónicas), 13-A(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=707&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «produtos ou servi … aos transacionados, desde que garanta aos clientes em causa, clara e explicitamente, a possibilidade de recusarem, de forma gratuita e»
+  - «possa utilizá-las para fins de marketing direto dos seus próprios produtos ou serviços análogos aos transacionados, desde que garanta aos clientes em causa, clara e explicitamente, a possibilidade de recusarem, de forma gratuita e fácil, a utilização de tais coordenadas»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Marketing email must not hide or disguise on whose behalf it is sent, and must give a valid contact to ask for it to stop. `europe/pt/lei-n-o-41-2004-privacidade-nas/13-A(4)`
+- A marketing email must not hide who it is sent for, and must give a working contact where the person can ask you to stop. `europe/pt/lei-n-o-41-2004-privacidade-nas/13-A(4)`
   - Who: All senders
   - Law: Lei n.º 41/2004 (privacidade nas comunicações eletrónicas), 13-A(4) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=707&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «para fins de marketing direto, ocultando ou dissimulando a identidade da pessoa em nome de quem»
+  - «É proibido o envio de correio eletrónico para fins de marketing direto, ocultando ou dissimulando a identidade da pessoa em nome de quem é efetuada a comunicação … sem a indicação de um meio de contacto válido para o qual o destinatário possa enviar um pedido para pôr termo a essas comunicações»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Senders must keep an updated list of people who consented and of customers who did not object; they must check monthly the DGC list of legal persons that objected. `europe/pt/lei-n-o-41-2004-privacidade-nas/13-B(1)-(5)`
+- Keep an updated list of the people who gave consent and of the customers who did not object. Before writing to companies, check the DGC opt-out list, which is updated every month. `europe/pt/lei-n-o-41-2004-privacidade-nas/13-B(1)-and-13-B(5)`
   - Who: All senders
-  - Law: Lei n.º 41/2004 (privacidade nas comunicações eletrónicas), 13-B(1), (5) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=707&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «similares, cabe manter, por si ou por organismos que as representem, uma lista atualizada de pessoas que manifestaram expressamente e de forma … obrigadas a consultar a lista, atualizada mensalmente pela DGC, que a disponibiliza a seu pedido. Aditado pelo seguinte diploma: Lei»
+  - Law: Lei n.º 41/2004 (privacidade nas comunicações eletrónicas), 13-B(1) and 13-B(5) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=707&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «uma lista atualizada de pessoas que manifestaram expressamente e de forma gratuita o consentimento para a receção deste tipo de comunicações … são obrigadas a consultar a lista, atualizada mensalmente pela DGC, que a disponibiliza a seu pedido.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- CNPD guidance: electronic direct marketing may rest only on consent or, for existing customers and similar products, legitimate interest; without a prior relationship, only on prior express consent. `europe/pt/cnpd-diretriz-n-o-1-2022/CNPD-Diretriz-1/2022`
+- CNPD guidance: marketing by email, SMS or phone to a customer about similar products can go without consent, if they can refuse. For different products, or for people who are not customers, only with prior and express consent. `europe/pt/cnpd-diretriz-n-o-1-2022/points-22-and-83`
   - Who: All senders
-  - Law: CNPD Diretriz n.º 1/2022, CNPD Diretriz 1/2022 · [authority](https://www.cnpd.pt/umbraco/surface/cnpdDecision/download/121958), read 2026-12-29
+  - Law: CNPD Diretriz n.º 1/2022, points 22 and 83 · [authority](https://www.cnpd.pt/umbraco/surface/cnpdDecision/download/121958), read 2026-12-29
   - «Se não existe uma relação jurídica prévia entre o responsável e o destinatário, apenas com o consentimento prévio e expresso do titular dos dados.»
-- Sending unsolicited communications by distance communication techniques to consumers requires their prior express consent. `europe/pt/decreto-lei-n-o-24-2014/8`
+- A trader who sells at a distance needs the consumer's prior express consent for unrequested messages by any distance means. `europe/pt/decreto-lei-n-o-24-2014/8`
   - Who: Traders selling at a distance
   - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 8 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «depende do consentimento … expresso do consumidor, nos termos da Lei»
+  - «O envio de comunicações não solicitadas através da utilização de técnicas de comunicação à distância depende do consentimento prévio expresso do consumidor»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Persistent unwanted solicitations by phone, fax, email or other distance means are an aggressive practice in all circumstances, except as justified to enforce a contract. `europe/pt/decreto-lei-n-o-57-2008-praticas/12(c)`
+- Contacting someone again and again, uninvited, by phone, email or other distance means is always an aggressive practice, except as far as needed to make them respect a contract. `europe/pt/decreto-lei-n-o-57-2008-praticas/12(c)`
   - Who: All traders
   - Law: Decreto-Lei n.º 57/2008 (práticas comerciais desleais), 12(c) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1067&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «es persistentes e n … solicitadas, por telefone, fax, e-mail ou qualquer outro meio de»
+  - «Fazer solicitações persistentes e não solicitadas, por telefone, fax, e-mail ou qualquer outro meio de comunicação à distância, excepto em circunstâncias e na medida em que tal se justifique para o cumprimento de obrigação contratual;»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Breaching the consent rules on marketing is fined EUR 1,500 to 25,000 for individuals and EUR 5,000 to 5,000,000 for companies. `europe/pt/lei-n-o-41-2004-privacidade-nas/14(1)(f)-(j)`
+- Marketing without valid consent: fine of EUR 1,500 to 25,000 for individuals and EUR 5,000 to 5,000,000 for companies. Negligence and attempts are fined too, with the limits halved. `europe/pt/lei-n-o-41-2004-privacidade-nas/14(1)(f)-(j)-and-14(5)`
   - Who: All senders
-  - Law: Lei n.º 41/2004 (privacidade nas comunicações eletrónicas), 14(1)(f)-(j) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=707&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «de (euro) 1500 e m … de (euro) 25 000, quando praticada por pessoas singulares, e com coima … de (euro) 5 000 000, quando praticada por pessoas coletivas: a) A … das regras de»
+  - Law: Lei n.º 41/2004 (privacidade nas comunicações eletrónicas), 14(1)(f)-(j) and 14(5) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=707&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «coima mínima de (euro) 5000 e máxima de (euro) 5 000 000, quando praticada por pessoas coletivas … O envio de comunicações para fins de marketing direto em violação dos n.os 1 e 2 do artigo 13.º-A;»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- CNPD: consent is not valid when collected on the back of a contest or giveaway, for unnamed «partners» or «sponsors», or as a condition to see a site or take part. The person must be able to choose company by company, and you must keep proof. `europe/pt/cnpd-diretriz-n-o-1-2022/points-67-70-and-80`
+  - Who: Everyone building or buying contact lists
+  - Law: CNPD Diretriz n.º 1/2022, points 67-70 and 80 · [authority](https://www.cnpd.pt/umbraco/surface/cnpdDecision/download/121958), read 2026-12-29
+  - «não devem ser vistos como válidos “consentimentos” ambíguos e pouco transparentes na sua redação, recolhidos a reboque da participação em passatempos ou concursos online»
+- An online ad must show, as soon as it appears, that it is advertising, who the advertiser is, and any discount, prize or contest with its conditions. `europe/pt/decreto-lei-n-o-7-2004-comercio/21(a)-(c)`
+  - Who: Everyone advertising online or by email
+  - Law: Decreto-Lei n.º 7/2004 (comércio eletrónico), 21(a)-(c) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1399&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «A natureza publicitária, logo que a mensagem seja apresentada no terminal e de forma ostensiva; b) O anunciante;»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
 
 ## consumer-definition
 
-- For distance and off-premises contracts, a consumer is a natural person acting for purposes outside their trade, business, craft or profession. `europe/pt/decreto-lei-n-o-24-2014/3(e)`
+- For online, phone and off-premises contracts, a consumer is a natural person acting outside their trade, business, craft or profession. `europe/pt/decreto-lei-n-o-24-2014/3(e)`
   - Who: All traders
   - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 3(e) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «o se integrem no … da sua atividade comercial, industrial, artesanal ou profissional; f)»
+  - ««Consumidor», a pessoa singular que atue com fins que não se integrem no âmbito da sua atividade comercial, industrial, artesanal ou profissional;»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- The Consumer Protection Law covers anyone who receives goods, services or rights for non-professional use from someone pursuing an economic activity for profit. `europe/pt/lei-n-o-24-96-lei-de-defesa-do/2(1)`
+- For the general consumer law, a consumer is anyone who gets goods, services or rights for non-professional use from someone who runs an economic activity professionally, for gain. `europe/pt/lei-n-o-24-96-lei-de-defesa-do/2(1)`
   - Who: All traders
   - Law: Lei n.º 24/96 (Lei de Defesa do Consumidor), 2(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=726&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «ou transmitidos quaisquer direitos, destinados a uso n … profissional, por pessoa que»
+  - «Considera-se consumidor todo aquele a quem sejam fornecidos bens, prestados serviços ou transmitidos quaisquer direitos, destinados a uso não profissional, por pessoa que exerça com carácter profissional uma atividade económica que vise a obtenção de benefícios.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
 
 ## precontract
 
-- Before and at contracting the supplier must inform clearly of characteristics, identity, total price, payment and delivery, complaints handling, duration and renewal terms, guarantee, and consequences of non-payment. `europe/pt/lei-n-o-24-96-lei-de-defesa-do/8(1)`
-  - Who: All traders (shops, gyms, course providers, subscriptions)
+- Before and when making a contract, tell the consumer clearly: main features, who you are, total price with taxes, payment and delivery, complaints and arbitration, duration, renewal and how to end it, guarantee, and what happens if they do not pay. `europe/pt/lei-n-o-24-96-lei-de-defesa-do/8(1)`
+  - Who: All traders: shops, gyms, courses, subscriptions, also at the counter
   - Law: Lei n.º 24/96 (Lei de Defesa do Consumidor), 8(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=726&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «ncia do contrato, quando for o caso, ou, se o contrato for de … indeterminada ou de … bem como as respetivas consequ … incluindo, se for o caso, o regime de contrapartidas previstas para a»
+  - «O fornecedor de bens ou prestador de serviços deve, tanto na fase de negociações como na fase de celebração de um contrato, informar o consumidor de forma clara, objetiva e adequada, a não ser que essa informação resulte de forma clara e evidente do contexto»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- If information is missing, insufficient, illegible or ambiguous so that use is compromised, the consumer may withdraw within seven working days. `europe/pt/lei-n-o-24-96-lei-de-defesa-do/8(4)`
+- If information is missing, insufficient, illegible or unclear so that the product or service cannot be used properly, the consumer may cancel within seven working days of receiving the goods or of signing the service contract. `europe/pt/lei-n-o-24-96-lei-de-defesa-do/8(4)`
   - Who: All traders
   - Law: Lei n.º 24/96 (Lei de Defesa do Consumidor), 8(4) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=726&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «o adequada do bem ou do servi … o consumidor goza do direito de … do contrato relativo»
+  - «o consumidor goza do direito de retratação do contrato relativo à sua aquisição ou prestação, no prazo de sete dias úteis a contar da data de receção do bem ou da data de celebração do contrato de prestação de serviços.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- A distance or off-premises trader must say when the price has been personalised by automated decision-making. `europe/pt/decreto-lei-n-o-24-2014/4(1)(l)`
+- Before an online or off-premises sale, say if the price was personalised by an automated decision. `europe/pt/decreto-lei-n-o-24-2014/4(1)(l)`
   - Who: Online shops, apps, marketplaces
   - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 4(1)(l) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «o automatizada, quando … m) Quando seja o caso, a … do direito de livre»
+  - «A informação de que o preço foi personalizado com base numa decisão automatizada, quando aplicável;»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- An online order button must be labelled "encomenda com obrigação de pagar" or an equally unambiguous wording showing the order creates a duty to pay. `europe/pt/decreto-lei-n-o-24-2014/5`
+- The order button must say only «encomenda com obrigação de pagar» or an equally clear wording, with features, price and duration shown just before it. If you do not do this, the consumer is not bound. `europe/pt/decreto-lei-n-o-24-2014/5(2)-(4)-and-5(9)`
   - Who: Online shops, apps, subscriptions
-  - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 5 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - ««encomenda com obriga … de pagar» ou uma … correspondente e … que indique que a»
+  - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 5(2)-(4) and 5(9) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «o botão ou a referida função é identificada de forma facilmente legível, apenas com a expressão «encomenda com obrigação de pagar» ou uma formulação correspondente e inequívoca … Se o fornecedor de bens ou prestador de serviços não observar o disposto nos n.os 2, 3 e 4, o consumidor não fica vinculado ao contrato.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- A contract proposed by the trader by telephone binds the consumer only after they sign the offer or give written consent, unless the consumer made the first call. `europe/pt/decreto-lei-n-o-24-2014/5(8)`
+- A contract made by phone binds the consumer only after they sign the offer or send written consent, unless the consumer made the first call. `europe/pt/decreto-lei-n-o-24-2014/5(8)`
   - Who: Telesales
   - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 5(8) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «fica vinculado depois de assinar a oferta ou enviar o seu consentimento escrito ao fornecedor de bens ou prestador de»
+  - «Quando o contrato for celebrado por telefone, o consumidor só fica vinculado depois de assinar a oferta ou enviar o seu consentimento escrito ao fornecedor de bens ou prestador de serviços, exceto nos casos em que o primeiro contacto telefónico seja efetuado pelo próprio consumidor.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- An off-premises contract must be given on paper or, with consent, another durable medium, in Portuguese, or it is void. `europe/pt/decreto-lei-n-o-24-2014/9`
-  - Who: Off-premises sellers
+- A contract made away from your premises must be in writing and in Portuguese, with all the required information, or it is void. Give a copy on paper or, if the consumer agrees, on another durable medium. `europe/pt/decreto-lei-n-o-24-2014/9`
+  - Who: Doorstep and event sales, stands, sign-ups made outside the gym or shop
   - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 9 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «O contrato celebrado fora do estabelecimento comercial … reduzido a escrito e deve, sob pena de nulidade, conter, de forma clara e compreens … ngua portuguesa»
+  - «O contrato celebrado fora do estabelecimento comercial é reduzido a escrito e deve, sob pena de nulidade, conter, de forma clara e compreensível e na língua portuguesa, as informações determinadas pelo artigo 4.º»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Any extra payment beyond the main price needs the consumer's express agreement; pre-ticked options entitle the consumer to a refund. `europe/pt/lei-n-o-24-96-lei-de-defesa-do/9-A(1)-(3)`
+- Any payment on top of the main price needs the consumer's express agreement. If it came from a pre-ticked option, the consumer gets it back. `europe/pt/lei-n-o-24-96-lei-de-defesa-do/9-A(1)-(3)`
   - Who: All traders, including subscriptions and digital content
   - Law: Lei n.º 24/96 (Lei de Defesa do Consumidor), 9-A(1), (3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=726&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «tem de obter o acordo expresso do consumidor para qualquer pagamento adicional que … es estabelecidas por defeito que tivessem de ser recusadas para evitar o pagamento adicional, o consumidor tem direito»
+  - «tem de obter o acordo expresso do consumidor para qualquer pagamento adicional que acresça à contraprestação acordada … resultar de opções estabelecidas por defeito que tivessem de ser recusadas para evitar o pagamento adicional, o consumidor tem direito à restituição do referido pagamento.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- The consumer owes nothing for goods or services they did not order, and tying one supply to another purchase is banned. `europe/pt/lei-n-o-24-96-lei-de-defesa-do/9(4)-9(6)`
+- The consumer owes nothing for goods or services they did not order. You may not make the sale of one thing depend on buying another. `europe/pt/lei-n-o-24-96-lei-de-defesa-do/9(4)-and-9(6)`
   - Who: All traders
-  - Law: Lei n.º 24/96 (Lei de Defesa do Consumidor), 9(4), 9(6) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=726&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «o tenha pr … e expressamente encomendado ou solicitado, ou que … fazer depender o fornecimento de um bem ou a presta … de um outro ou outros. 7»
+  - Law: Lei n.º 24/96 (Lei de Defesa do Consumidor), 9(4) and 9(6) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=726&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «O consumidor não fica obrigado ao pagamento de bens ou serviços que não tenha prévia e expressamente encomendado ou solicitado … É vedado ao fornecedor ou prestador de serviços fazer depender o fornecimento de um bem ou a prestação de um serviço da aquisição ou da prestação de um outro ou outros.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- When an order arrives only by electronic means, confirm receipt electronically at once, naming the contract. The order becomes final only when the customer then confirms it. The confirmation of receipt is not needed when the product or service is delivered online immediately. `europe/pt/decreto-lei-n-o-7-2004-comercio/29(1)-(3)-and-29(5)`
+  - Who: Online shops, apps
+  - Law: Decreto-Lei n.º 7/2004 (comércio eletrónico), 29(1)-(3) and 29(5) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1399&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Logo que receba uma ordem de encomenda por via exclusivamente electrónica, o prestador de serviços deve acusar a recepção igualmente por meios electrónicos … A encomenda torna-se definitiva com a confirmação do destinatário, dada na sequência do aviso de recepção, reiterando a ordem emitida.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- After an online or phone sale, confirm the contract on a durable medium (for example email or PDF) within five days, and before delivery or the start of the service, with all the required information. `europe/pt/decreto-lei-n-o-24-2014/6(1)-(2)`
+  - Who: Online and phone sellers, gyms, courses
+  - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 6(1)-(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «deve confirmar a celebração do contrato à distância, em suporte duradouro, no prazo de cinco dias contados dessa celebração e, o mais tardar, no momento da entrega do bem ou antes do início da prestação do serviço.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- For a subscription or open-ended contract sold online or by phone, state the total cost per billing period. The consumer does not owe extra costs you did not mention. `europe/pt/decreto-lei-n-o-24-2014/4(1)(h)-(i)-and-4(5)`
+  - Who: Online subscriptions, gyms, courses
+  - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 4(1)(h)-(i) and 4(5) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «O preço total, que deve incluir os custos totais, por período de faturação, no caso de um contrato de duração indeterminada ou que inclua uma assinatura de periodicidade;»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- An app or digital service paid with personal data is a consumer contract too, unless the data is used only to provide the service or to obey the law. `europe/pt/decreto-lei-n-o-24-2014/2(2)`
+  - Who: Free apps and services
+  - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 2(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «fornece ou se compromete a fornecer um serviço digital e o consumidor faculte ou se comprometa a facultar dados pessoais»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- The rules on distance contracts, 14-day withdrawal included, do not cover health care, financial services, gambling, package travel or passenger transport. These have their own rules. `europe/pt/decreto-lei-n-o-24-2014/2(3)(a)-(f)-(g)-(h)-(l)`
+  - Who: Clinics, insurers, travel and transport
+  - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 2(3)(a), (f), (g), (h), (l) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Contratos relativos a serviços de cuidados de saúde, prestados ou não no âmbito de uma estrutura de saúde»
+  - Note: For passenger transport the order-button rules of art. 5(2)-(4) still apply.
+- An online shop must say, at the latest when the order starts, if there are limits on where it delivers and which means of payment it accepts. `europe/pt/decreto-lei-n-o-24-2014/7`
+  - Who: Online shops
+  - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 7 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «é obrigatória a indicação, de forma clara e legível, o mais tardar no início do processo de encomenda, da eventual existência de restrições geográficas ou outras à entrega e aos meios de pagamento aceites.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- On a sales call, say at the very start who you are and that the call is commercial. `europe/pt/decreto-lei-n-o-24-2014/5(7)`
+  - Who: Telesales
+  - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 5(7) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Em caso de comunicação por via telefónica, a identidade do fornecedor do bem ou prestador de serviços ou do profissional que atue em seu nome ou por sua conta e o objetivo comercial da chamada devem ser explicitamente comunicados no início de qualquer contacto com o consumidor.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Deliver within 30 days unless you agreed otherwise. If you cannot, tell the consumer and refund within 30 days of knowing. If you are late with that refund, you must pay back double within 15 working days, plus damages. `europe/pt/decreto-lei-n-o-24-2014/19(1)-(3)`
+  - Who: Online and phone sellers of goods and services
+  - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 19(1)-(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «sem que o consumidor tenha sido reembolsado dos montantes pagos, o fornecedor fica obrigado a devolver em dobro, no prazo de 15 dias úteis, os montantes pagos pelo consumidor»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Never charge for goods, digital content or services the consumer did not order. Silence is not consent. Breaking this is a very serious offence. `europe/pt/decreto-lei-n-o-24-2014/28(1)-(2)-and-31(1)`
+  - Who: All traders, free trials that become paid
+  - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 28(1)-(2) and 31(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «a ausência de resposta do consumidor na sequência do fornecimento ou da prestação não solicitados não vale como consentimento.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Before an online order, explain the steps to conclude the contract, whether you store it, the available languages, the terms, and how to correct mistakes. Give tools to correct input errors, and terms the customer can save and print. `europe/pt/decreto-lei-n-o-7-2004-comercio/27-28(1)-and-31(1)`
+  - Who: Everyone contracting online
+  - Law: Decreto-Lei n.º 7/2004 (comércio eletrónico), 27, 28(1) and 31(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1399&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «meios técnicos eficazes que lhes permitam identificar e corrigir erros de introdução, antes de formular uma ordem de encomenda.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Standard terms cannot force a consumer to contract only by electronic means. `europe/pt/decreto-lei-n-o-7-2004-comercio/25(4)`
+  - Who: Gyms, utilities, services with online-only sign-up in their terms
+  - Law: Decreto-Lei n.º 7/2004 (comércio eletrónico), 25(4) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1399&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «São proibidas cláusulas contratuais gerais que imponham a celebração por via electrónica dos contratos com consumidores.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- A marketplace must tell the consumer, before the contract, how offers are ranked, whether the seller is a trader (if not, consumer rights do not apply), who is responsible for what, and for discounts the percentage and the lowest earlier price. `europe/pt/decreto-lei-n-o-24-2014/4-A(a)-(g)`
+  - Who: Marketplaces and booking platforms
+  - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 4-A(a)-(g) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Informação sobre se o terceiro que oferece os bens, serviços ou conteúdos digitais é ou não um profissional»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
 
 ## withdrawal
 
-- Distance and off-premises contracts: 14 days to withdraw without reason, 30 days for doorstep sales and organised excursions. `europe/pt/decreto-lei-n-o-24-2014/10(1)`
-  - Who: Consumers buying at a distance or off-premises
-  - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 10(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «e sem necessidade de indicar o motivo, no prazo de 14 dias ou, nos contratos celebrados fora do estabelecimento comercial a que se referem … no prazo de 30 dias, a contar: a) Do dia da … do contrato, no caso dos contratos de»
+- Consumers have 14 days to cancel an online, phone or off-premises contract without giving a reason; 30 days if it was made at their home or on a trip organised by the seller. Services and digital content count from the contract, goods from delivery. `europe/pt/decreto-lei-n-o-24-2014/10(1)-with-3(i)(ii)-and-(v)`
+  - Who: Everyone selling to consumers online, by phone or off-premises
+  - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 10(1) with 3(i)(ii) and (v) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «sem necessidade de indicar o motivo, no prazo de 14 dias ou, nos contratos celebrados fora do estabelecimento comercial a que se referem as subalíneas ii) e v) da alínea i) do artigo 3.º, no prazo de 30 dias, a contar»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- If the trader did not inform of the withdrawal right, the period is extended by 12 months. `europe/pt/decreto-lei-n-o-24-2014/10(2)`
+- If you did not tell the consumer about the right to cancel, they get 12 more months. If you tell them during that time, the 14 or 30 days start from that day. `europe/pt/decreto-lei-n-o-24-2014/10(2)-(3)`
   - Who: Distance and off-premises traders
-  - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 10(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «o prazo para o exerc … do direito de livre … de 12 meses a contar da data do termo do prazo inicial a que se refere o»
+  - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 10(2)-(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Se o fornecedor de bens ou prestador de serviços não cumprir o dever de informação pré-contratual determinado na alínea m) do n.º 1 do artigo 4.º, o prazo para o exercício do direito de livre resolução é de 12 meses a contar da data do termo do prazo inicial a que se refere o número anterior.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- The consumer may withdraw by the model form or any unequivocal statement; if the trader offers an online route it must acknowledge receipt within 24 hours on a durable medium. `europe/pt/decreto-lei-n-o-24-2014/11`
+- The consumer can cancel with the model form or with any clear statement: letter, call, email or sending the goods back. If your site offers online cancellation, confirm receipt within 24 hours on a durable medium, such as an email. `europe/pt/decreto-lei-n-o-24-2014/11(1)-(4)`
   - Who: Online traders
-  - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 11 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «acusa, no prazo de 24 horas, ao consumidor a … em suporte duradouro. 5 - Incumbe ao consumidor a prova de que exerceu o direito de livre»
+  - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 11(1)-(4) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «acusa, no prazo de 24 horas, ao consumidor a receção da declaração de resolução em suporte duradouro.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- All payments, including delivery costs, must be refunded within 14 days, by the same means of payment. `europe/pt/decreto-lei-n-o-24-2014/12(1)-(2)`
+- Refund everything, standard delivery included, within 14 days of being told, by the same means of payment. For goods you may wait until they are back or the consumer proves they were sent, unless you offered to collect them. `europe/pt/decreto-lei-n-o-24-2014/12(1)-(4)`
   - Who: Distance and off-premises traders
-  - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 12(1)-(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «deve reembolsar o consumidor de todos os pagamentos recebidos, incluindo os custos de entrega do bem nos termos do»
+  - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 12(1)-(4) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «No prazo de 14 dias a contar da data em que for informado da decisão de resolução do contrato, o fornecedor de bens ou prestador de serviços deve reembolsar o consumidor de todos os pagamentos recebidos, incluindo os custos de entrega»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- A trader who misses the 14-day refund deadline must pay back double the amounts within 15 working days, besides damages. `europe/pt/decreto-lei-n-o-24-2014/12(6)`
+- If you do not refund within those 14 days, you must pay back double what the consumer paid, within 15 working days, plus damages. `europe/pt/decreto-lei-n-o-24-2014/12(6)`
   - Who: Distance and off-premises traders
   - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 12(6) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «a devolver em dobro, no prazo de 15 dias … os montantes pagos pelo consumidor, sem»
+  - «O incumprimento da obrigação de reembolso dentro do prazo previsto no n.º 1, obriga o fornecedor de bens ou prestador de serviços a devolver em dobro, no prazo de 15 dias úteis, os montantes pagos pelo consumidor»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- To start a paid service during the withdrawal period, the trader needs an express request and acknowledgment; a consumer who then withdraws pays only a proportional amount. `europe/pt/decreto-lei-n-o-24-2014/15(1)-(2)`
-  - Who: Services: gyms, courses, subscriptions bought at a distance
-  - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 15(1)-(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «de um pedido expresso e o reconhecimento de que, se o contrato for plenamente executado, o consumidor perde o direito de livre»
+- To start a paid service inside the withdrawal period, get the customer's express request and their statement that full performance ends the right. If they then withdraw, they owe only the part already provided. They owe nothing if there was no express request or no information about withdrawal. `europe/pt/decreto-lei-n-o-24-2014/15(1)-(5)`
+  - Who: Services sold at a distance or off-premises: gyms, courses, coaching, subscriptions
+  - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 15(1)-(5) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «o prestador do serviço exige ao consumidor a apresentação de um pedido expresso e o reconhecimento de que, se o contrato for plenamente executado, o consumidor perde o direito de livre resolução.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- No withdrawal for leisure-related services, accommodation or catering where the contract fixes a specific date or period. `europe/pt/decreto-lei-n-o-24-2014/17(1)(k)`
-  - Who: Events, classes with fixed dates, leisure
+- No right of withdrawal for lodging, car hire, catering or leisure services when the contract fixes a specific date or period, for example a ticket for an event. An open-ended gym membership is not covered by this exception. `europe/pt/decreto-lei-n-o-24-2014/17(1)(k)`
+  - Who: Events, dated classes, bookings, leisure
   - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 17(1)(k) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «relacionados com atividades de lazer se o contrato previr uma data ou»
-  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Withdrawal is lost for digital content not on a tangible medium once performance starts, if the consumer consented, acknowledged the loss and received confirmation. `europe/pt/decreto-lei-n-o-24-2014/17(1)(l)`
-  - Who: Apps, online courses, streaming
+  - «restauração ou serviços relacionados com atividades de lazer se o contrato previr uma data ou período de execução específicos;»
+  - Note: The examples are a reading of the text, not words of the law.
+- For paid digital content not on a physical medium, the withdrawal right ends once supply starts, but only if the buyer first agreed to immediate start, accepted losing the right, and the trader sent a confirmation on a durable medium. `europe/pt/decreto-lei-n-o-24-2014/17(1)(l)`
+  - Who: Apps, online courses, streaming, downloads
   - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 17(1)(l) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «e reconhecer que o seu consentimento implica a perda do direito de livre»
-  - Note: No Portuguese transposition of Directive (EU) 2023/2673 (online withdrawal function) was found as of 29 December 2026; check before relying on a national rule. Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+  - «O consumidor consentir prévia e expressamente que a execução tenha início durante o prazo de livre resolução e reconhecer que o seu consentimento implica a perda do direito de livre resolução; e»
+  - Note: This covers digital content; an ongoing digital service follows art. 15 instead.
+- A service paid for and fully performed can no longer be cancelled, but only if the consumer agreed in advance and accepted losing the right once performance is complete. `europe/pt/decreto-lei-n-o-24-2014/17(1)(a)`
+  - Who: Single classes, one-off services sold online
+  - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 17(1)(a) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Os serviços tenham sido integralmente prestados após o prévio consentimento expresso do consumidor, nos termos do artigo 15.º; e»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Any clause that makes the consumer pay for withdrawing, or give up the right, is void. So is any clause that limits the rights given by this law. `europe/pt/decreto-lei-n-o-24-2014/11(7)-and-29(1)-(2)`
+  - Who: Online, phone and off-premises sellers
+  - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 11(7) and 29(1)-(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «São nulas as cláusulas contratuais que imponham ao consumidor uma penalização pelo exercício do direito de livre resolução ou estabeleçam a renúncia ao mesmo.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- When the consumer withdraws, linked extra contracts (insurance, add-ons) end automatically and free of charge. `europe/pt/decreto-lei-n-o-24-2014/16`
+  - Who: Sellers of packages and add-ons
+  - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 16 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «implica a resolução automática dos contratos acessórios ao contrato celebrado à distância ou do contrato celebrado fora do estabelecimento comercial sem direito a indemnização ou pagamento de quaisquer encargos»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- After withdrawal from a digital service you may close the account, but on request you must return the content the user created, free, in a reasonable time and in a common machine-readable format. `europe/pt/decreto-lei-n-o-24-2014/12(8)-(11)`
+  - Who: Apps and online services
+  - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 12(8)-(11) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «disponibiliza os conteúdos referidos no número anterior a título gratuito, em tempo razoável, sem entraves injustificados e num formato de dados de uso corrente e de leitura automática.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Consumer credit from EUR 200 to 75,000 can be cancelled within 14 calendar days without a reason. If the purchase it paid for is cancelled, the linked credit falls too. `europe/pt/decreto-lei-n-o-133-2009/2(1)(c)-17(1)-and-18(2)`
+  - Who: Lenders, sellers offering credit or pay-later
+  - Law: Decreto-Lei n.º 133/2009 (consumer credit), 2(1)(c), 17(1) and 18(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1107&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «O consumidor dispõe de um prazo de 14 dias de calendário para exercer o direito de revogação do contrato de crédito, sem necessidade de indicar qualquer motivo.»
+  - Note: Credit with no interest or charges is outside this law (art. 2(1)(f)). No Portuguese law applying the new EU credit Directive 2023/2225 was found.
+- No national rule found. No rule on an online withdrawal button (Directive (EU) 2023/2673), which EU countries had to apply from 19 June 2026. The Portuguese law does not yet order it. Build it anyway: Spain, for example, orders it from 25 January 2027. Looked in: [1](D), [2](L), [3]( ), [4](2), [5](4), [6](/), [7](2), [8](0), [9](1), [10](4), [11]( ), [12](a), [13](n), [14](d), [15]( ), [16](D), [17](L), [18]( ), [19](9), [20](5), [21](/), [22](2), [23](0), [24](0), [25](6), [26](,), [27]( ), [28](c), [29](o), [30](n), [31](s), [32](o), [33](l), [34](i), [35](d), [36](a), [37](t), [38](e), [39](d), [40]( ), [41](t), [42](e), [43](x), [44](t), [45](s), [46]( ), [47](o), [48](f), [49]( ), [50](2), [51](9), [52]( ), [53](D), [54](e), [55](c), [56](e), [57](m), [58](b), [59](e), [60](r), [61]( ), [62](2), [63](0), [64](2), [65](6)
 
 ## renewal
 
-- In standard-form contracts it is relatively prohibited to impose automatic renewal by silence when the deadline to oppose it is excessively far from the end of the term. `europe/pt/decreto-lei-n-o-446-85-clausulas/22(1)(h)`
-  - Who: All standard terms (gyms, subscriptions)
+- A standard term that renews the contract when the customer stays silent can be void if the last day to say no is set too far from the end of the contract. The law gives no number of days: a court decides case by case. `europe/pt/decreto-lei-n-o-446-85-clausulas/22(1)(h)`
+  - Who: Standard terms: gyms, subscriptions, courses
   - Law: Decreto-Lei n.º 446/85 (cláusulas contratuais gerais), 22(1)(h) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=837&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «o autom … de contratos … da contraparte, sempre que a data limite fixada para a»
+  - «Imponham a renovação automática de contratos através do silêncio da contraparte, sempre que a data limite fixada para a manifestação de vontade contrária a essa renovação se encontre excessivamente distante do termo do contrato;»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Electronic communications: after automatic extension of a contract with a minimum term, the end user may terminate at any time with at most one month's notice and no cost other than use during the notice. `europe/pt/lei-n-o-16-2022-lei-das/132(1)`
+- Telecoms: once a minimum-term contract has renewed itself, the customer can leave at any time with at most one month's notice, paying only for use during the notice. `europe/pt/lei-n-o-16-2022-lei-das/132(1)`
   - Who: Telecom, internet providers
   - Law: Lei n.º 16/2022 (Lei das Comunicações Eletrónicas), 132(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?ficha=101&artigo_id=&nid=3560&pagina=2&tabela=leis&nversao=&so_miolo=), read 2026-12-29
-  - «o direito de denunciar o contrato em qualquer momento, com um»
+  - «após essa prorrogação, os utilizadores finais têm o direito de denunciar o contrato em qualquer momento, com um pré-aviso máximo de um mês, sem incorrer em quaisquer custos, exceto os relativos à utilização do serviço durante o período de pré-aviso.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Before the automatic extension, telecom providers must tell users, clearly and on a durable medium, when the minimum term ends, how to terminate and their best prices. `europe/pt/lei-n-o-16-2022-lei-das/132(2)`
+- Telecoms: before automatic renewal the provider must tell the customer, clearly, in time and on a durable medium, when the minimum term ends, how to leave and its best prices. Best prices must also be sent at least once a year. `europe/pt/lei-n-o-16-2022-lei-das/132(2)-(3)`
   - Who: Telecom, internet providers
-  - Law: Lei n.º 16/2022 (Lei das Comunicações Eletrónicas), 132(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?ficha=101&artigo_id=&nid=3560&pagina=2&tabela=leis&nversao=&so_miolo=), read 2026-12-29
-  - «2 - Antes da prorroga … do contrato, as empresas informam os utilizadores finais, de forma clara, atempada e num suporte duradouro, sobre a data de fim do»
+  - Law: Lei n.º 16/2022 (Lei das Comunicações Eletrónicas), 132(2)-(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?ficha=101&artigo_id=&nid=3560&pagina=2&tabela=leis&nversao=&so_miolo=), read 2026-12-29
+  - «Antes da prorrogação automática do contrato, as empresas informam os utilizadores finais, de forma clara, atempada e num suporte duradouro, sobre a data de fim do período de fidelização, os meios disponíveis para denunciar o contrato e os melhores preços aplicáveis aos seus serviços.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Before contracting, the trader must state the duration and, for indefinite or auto-renewing contracts, the conditions to terminate or not renew, and the consequences, including early-termination payments. `europe/pt/lei-n-o-24-96-lei-de-defesa-do/8(1)(h)`
-  - Who: Subscriptions, memberships
+- Before the contract, in a shop or online, say how long it lasts. If it is open-ended or renews itself, say how to end it or stop renewal and what that costs, including any payment for leaving a minimum term early. `europe/pt/lei-n-o-24-96-lei-de-defesa-do/8(1)(h)`
+  - Who: Any trader selling to consumers: gyms, courses, subscriptions
   - Law: Lei n.º 24/96 (Lei de Defesa do Consumidor), 8(1)(h) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=726&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «indeterminada ou de … o autom … para a sua … bem como as respetivas»
+  - «se o contrato for de duração indeterminada ou de renovação automática, as condições para a sua denúncia ou não renovação, bem como as respetivas consequências»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
 
 ## cancellation
 
-- Standard terms may not set excessive contract durations or notice periods for termination. `europe/pt/decreto-lei-n-o-446-85-clausulas/22(1)(a)`
-  - Who: All standard terms (memberships, subscriptions)
+- A standard term can be void if it ties the customer in for too long or asks for too much notice to leave. The law gives no fixed limit: it depends on the kind of contract. `europe/pt/decreto-lei-n-o-446-85-clausulas/22(1)(a)`
+  - Who: Standard terms: memberships, subscriptions, courses
   - Law: Decreto-Lei n.º 446/85 (cláusulas contratuais gerais), 22(1)(a) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=837&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «contratuais gerais que: a) Prevejam prazos excessivos para a vig»
-  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Telecom consumer contracts may not have a minimum term longer than 24 months; providers must also offer services without a minimum term. `europe/pt/lei-n-o-16-2022-lei-das/131(1)-(3)`
+  - «Prevejam prazos excessivos para a vigência do contrato ou para a sua denúncia;»
+  - Note: Outside telecoms no legal maximum minimum-term was found.
+- Telecoms: a consumer's minimum term cannot exceed 24 months, and every provider must also offer service with no minimum term. The same protects micro and small firms and non-profits, unless they expressly give it up. `europe/pt/lei-n-o-16-2022-lei-das/131(1)-131(3)-and-131(7)`
   - Who: Telecom, internet providers
-  - Law: Lei n.º 16/2022 (Lei das Comunicações Eletrónicas), 131(1), (3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?ficha=101&artigo_id=&nid=3560&pagina=2&tabela=leis&nversao=&so_miolo=), read 2026-12-29
-  - «superior a 24 meses. 4 - Apenas podem ser estabelecidos … mediante a»
+  - Law: Lei n.º 16/2022 (Lei das Comunicações Eletrónicas), 131(1), 131(3) and 131(7) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?ficha=101&artigo_id=&nid=3560&pagina=2&tabela=leis&nversao=&so_miolo=), read 2026-12-29
+  - «não podem prever um período de fidelização superior a 24 meses.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Telecom early termination charges cannot exceed the lower of the pro-rated benefit granted or 50% (first year) or 30% (second year) of the remaining monthly fees. `europe/pt/lei-n-o-16-2022-lei-das/136(4)`
+- Telecoms: leaving must be no harder than signing up. The early-exit fee is the lower of the unused part of the benefit given and 50% (first year) or 30% (second year) of the remaining monthly fees; usually 30% in a later minimum term. `europe/pt/lei-n-o-16-2022-lei-das/136(2)-and-136(4)`
   - Who: Telecom, internet providers
-  - Law: Lei n.º 16/2022 (Lei das Comunicações Eletrónicas), 136(4) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?ficha=101&artigo_id=&nid=3560&pagina=2&tabela=leis&nversao=&so_miolo=), read 2026-12-29
-  - «o podem exceder o menor dos seguintes valores: a) A vantagem conferida ao consumidor, como tal identificada e quantificada no contrato celebrado, de … inicial, 50 /prct. do valor das mensalidades vincendas se a … ocorrer durante o primeiro ano de»
+  - Law: Lei n.º 16/2022 (Lei das Comunicações Eletrónicas), 136(2) and 136(4) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?ficha=101&artigo_id=&nid=3560&pagina=2&tabela=leis&nversao=&so_miolo=), read 2026-12-29
+  - «para a denúncia de contratos não podem ser mais exigentes do que os meios disponibilizados e requisitos exigidos para a contratação … não podem exceder o menor dos seguintes valores:»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Telecom consumers may terminate without minimum-term charges on moving where the service cannot follow, emigration, unemployment by dismissal or long incapacity with loss of income. `europe/pt/lei-n-o-16-2022-lei-das/133(1)`
+- Telecoms: no early-exit fee if the consumer moves where the service cannot follow, unexpectedly moves outside the EU, is dismissed through no fault of their own, or is unfit for work for over 60 days. The last two need an income drop of 20% or more. Give 30 days' written notice with proof. `europe/pt/lei-n-o-16-2022-lei-das/133(1)-(3)`
   - Who: Telecom, internet providers
-  - Law: Lei n.º 16/2022 (Lei das Comunicações Eletrónicas), 133(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?ficha=101&artigo_id=&nid=3560&pagina=2&tabela=leis&nversao=&so_miolo=), read 2026-12-29
-  - «o do local de resid … permanente do consumidor, caso a empresa … possa assegurar a»
-  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Before a distance contract, the trader must state its duration or, for continuing or auto-renewing contracts, how to terminate and any early-termination payments. `europe/pt/decreto-lei-n-o-24-2014/4(1)(r)`
-  - Who: Online subscriptions
+  - Law: Lei n.º 16/2022 (Lei das Comunicações Eletrónicas), 133(1)-(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?ficha=101&artigo_id=&nid=3560&pagina=2&tabela=leis&nversao=&so_miolo=), read 2026-12-29
+  - «não pode exigir ao consumidor titular do contrato o pagamento de quaisquer encargos relacionados com o incumprimento do período de fidelização nas seguintes situações:»
+  - Note: The law says «país terceiro» (third country); read here as a country outside the EU.
+- Before an online, phone or doorstep contract, state how long it lasts or, if open-ended or self-renewing, how to end it, and any payment due for ending a minimum term early. `europe/pt/decreto-lei-n-o-24-2014/4(1)(r)`
+  - Who: Online subscriptions, memberships, courses
   - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 4(1)(r) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «seja indefinida ou instant … ou, em caso de contrato de fornecimento de bens ou»
+  - «A duração do contrato, quando não seja indefinida ou instantânea, ou, em caso de contrato de fornecimento de bens ou prestação de serviços de execução continuada ou periódica ou de renovação automática, os requisitos da denúncia»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- A standard term can be void if it lets the trader end the contract freely, without enough notice or a good reason, or lets either side end an open-ended contract without reasonable notice. `europe/pt/decreto-lei-n-o-446-85-clausulas/22(1)(b)-and-22(1)(i)`
+  - Who: Gyms, clubs, apps, subscriptions
+  - Law: Decreto-Lei n.º 446/85 (cláusulas contratuais gerais), 22(1)(b) and 22(1)(i) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=837&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Permitam, a quem as predisponha, denunciar livremente o contrato, sem pré-aviso adequado, ou resolvê-lo sem motivo justificativo»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- A standard term can be void if it asks for formalities the law does not require, or useless steps, before the customer can use a contract right. Asking for a registered letter to leave a gym is a likely example. `europe/pt/decreto-lei-n-o-446-85-clausulas/22(1)(o)`
+  - Who: Gyms, clubs, apps, subscriptions
+  - Law: Decreto-Lei n.º 446/85 (cláusulas contratuais gerais), 22(1)(o) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=837&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Exijam, para a prática de actos na vigência do contrato, formalidades que a lei não prevê ou vinculem as partes a comportamentos supérfluos, para o exercício dos seus direitos contratuais.»
+  - Note: The registered-letter example is a reading of the text; no judgment was opened.
+- Putting heavy or disproportionate obstacles in the way of a consumer who wants to cancel or change provider can be an aggressive, and so forbidden, practice. `europe/pt/decreto-lei-n-o-57-2008-praticas/11(1)-and-11(2)(d)`
+  - Who: All traders: subscriptions, gyms, apps
+  - Law: Decreto-Lei n.º 57/2008 (práticas comerciais desleais), 11(1) and 11(2)(d) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1067&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Qualquer entrave não contratual oneroso ou desproporcionado imposto pelo profissional, quando o consumidor pretenda exercer os seus direitos contratuais, incluindo a resolução do contrato»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- A standard term that sets a penalty out of proportion to the damage can be void. This covers high fees for leaving early or paying late. `europe/pt/decreto-lei-n-o-446-85-clausulas/19(c)`
+  - Who: Gyms, courses, subscriptions
+  - Law: Decreto-Lei n.º 446/85 (cláusulas contratuais gerais), 19(c) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=837&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Consagrem cláusulas penais desproporcionadas aos danos a ressarcir;»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- No national rule found. No legal maximum for the minimum term of a gym membership or subscription outside telecoms. Terms that are too long, or penalties out of proportion, can be void case by case. Looked in: [1](D), [2](L), [3]( ), [4](4), [5](4), [6](6), [7](/), [8](8), [9](5), [10](,), [11]( ), [12](L), [13](e), [14](i), [15]( ), [16](2), [17](4), [18](/), [19](9), [20](6), [21](,), [22]( ), [23](D), [24](L), [25]( ), [26](2), [27](4), [28](/), [29](2), [30](0), [31](1), [32](4), [33](,), [34]( ), [35](D), [36](L), [37]( ), [38](1), [39](4), [40](1), [41](/), [42](2), [43](0), [44](0), [45](9), [46](,), [47]( ), [48](L), [49](e), [50](i), [51]( ), [52](3), [53](9), [54](/), [55](2), [56](0), [57](1), [58](2)
 
 ## price-change
 
-- Standard terms in continuing contracts may not allow price increases within manifestly short periods or exaggerated increases beyond that. `europe/pt/decreto-lei-n-o-446-85-clausulas/22(1)(e)`
-  - Who: All standard terms (subscriptions, memberships)
-  - Law: Decreto-Lei n.º 446/85 (cláusulas contratuais gerais), 22(1)(e) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=837&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «es de pre … em contratos de … sucessivas, dentro de prazos manifestamente curtos, ou, para»
+- In ongoing contracts a standard term can be void if it lets the trader raise prices after a clearly short time, or by an exaggerated amount, or if it stops the customer from leaving at once when the rise justifies it. `europe/pt/decreto-lei-n-o-446-85-clausulas/22(1)(e)-(f)`
+  - Who: Standard terms: subscriptions, memberships
+  - Law: Decreto-Lei n.º 446/85 (cláusulas contratuais gerais), 22(1)(e)-(f) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=837&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Permitam elevações de preços, em contratos de prestações sucessivas, dentro de prazos manifestamente curtos, ou, para além desse limite, elevações exageradas … Impeçam a denúncia imediata do contrato quando as elevações dos preços a justifiquem;»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Standard terms may not give the drafter a unilateral right to change contract terms unless there is a justified reason agreed by the parties. `europe/pt/decreto-lei-n-o-446-85-clausulas/22(1)(c)`
-  - Who: All standard terms
-  - Law: Decreto-Lei n.º 446/85 (cláusulas contratuais gerais), 22(1)(c) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=837&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «c) Atribuam a quem as predisponha o direito de alterar unilateralmente os termos do contrato, excepto se existir»
+- A standard term cannot let the trader change the contract alone, unless for a good reason agreed in the contract. In an open-ended contract it may, if it promises reasonable notice and lets the customer leave. `europe/pt/decreto-lei-n-o-446-85-clausulas/22(1)(c)-and-22(2)(b)`
+  - Who: Standard terms: subscriptions, apps, memberships
+  - Law: Decreto-Lei n.º 446/85 (cláusulas contratuais gerais), 22(1)(c) and 22(2)(b) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=837&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Atribuam a quem as predisponha o direito de alterar unilateralmente os termos do contrato, excepto se existir razão atendível que as partes tenham convencionado; … contanto que se preveja o dever de informar a contraparte com pré-aviso razoável e se lhe dê a faculdade de resolver o contrato.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Telecom providers must give at least one month's notice of contract changes on a durable medium, and users may terminate free of charge within 30 days unless the change only benefits them. `europe/pt/lei-n-o-16-2022-lei-das/135(1)-(3)-(5)`
+- Telecoms: contract changes need at least one month's notice on a durable medium. The customer can leave free of charge within 30 days of the notice, unless the change only benefits them, is purely administrative with no harm, or is required by law. `europe/pt/lei-n-o-16-2022-lei-das/135(1)-(3)-(5)`
   - Who: Telecom, internet providers
   - Law: Lei n.º 16/2022 (Lei das Comunicações Eletrónicas), 135(1), (3), (5) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?ficha=101&artigo_id=&nid=3560&pagina=2&tabela=leis&nversao=&so_miolo=), read 2026-12-29
-  - «do utilizador final ou de natureza puramente administrativa sem efeitos negativos para o utilizador final. 3 - As empresas notificam qualquer altera … 1 pode ser exercido no prazo de trinta dias … a que se refere o … anterior. 6 - No que se refere aos»
+  - «As empresas notificam qualquer alteração das condições contratuais aos utilizadores finais, de forma clara, compreensível e em suporte duradouro, com pelo menos um mês de antecedência»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- You may change an ongoing digital service beyond what conformity needs only if the contract gives a valid reason, there is no extra cost and the user is told clearly. If the change harms use, give notice on a durable medium; the user can leave free within 30 days, unless they can keep the old version at no cost. `europe/pt/decreto-lei-n-o-84-2021/39(1)-(3)-and-39(6)`
+  - Who: Apps and online subscriptions
+  - Law: Decreto-Lei n.º 84/2021 (conformidade de bens, conteúdos e serviços digitais), 39(1)-(3) and 39(6) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3471&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «o consumidor tem direito a resolver o contrato, a título gratuito, no prazo de 30 dias a contar da data de receção da notificação»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
 
 ## price-reduction
 
-- The "lowest previous price" is the lowest price at which the product was sold in the last 30 consecutive days before the reduction. `europe/pt/decreto-lei-n-o-70-2007-vendas/3(2)(a)`
-  - Who: Sellers of goods
-  - Law: Decreto-Lei n.º 70/2007 (vendas com redução de preço), 3(2)(a) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1069&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «30 dias consecutivos anteriores … b) «Percentagem de»
+- Any announced discount must be measured against the lowest price at which the product was sold in the 30 days in a row before the reduction. The same law covers services and online sales, not only goods in shops. `europe/pt/decreto-lei-n-o-70-2007-vendas/2(a)-(c)-3(2)(a)-and-5(1)`
+  - Who: Anyone selling goods or services to consumers at a reduced price, in a shop or online
+  - Law: Decreto-Lei n.º 70/2007 (vendas com redução de preço), 2(a)-(c), 3(2)(a) and 5(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1069&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «o preço mais baixo a que o produto foi vendido nos últimos 30 dias consecutivos anteriores à aplicação da redução do preço;»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- A reduced-price sale must show the type of sale, the products, the lowest previous price, the start date and the duration. `europe/pt/decreto-lei-n-o-70-2007-vendas/4(1)`
-  - Who: Sellers of goods
-  - Law: Decreto-Lei n.º 70/2007 (vendas com redução de preço), 4(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1069&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «o mais baixo anteriormente praticado, bem como a data de … proibido vender com»
+- A reduced price must show the type of sale, which products, the lowest earlier price, the start date and how long it lasts. If the discount grows step by step without a break, the earlier price is the one before the first cut. `europe/pt/decreto-lei-n-o-70-2007-vendas/4(1)-and-4(5)`
+  - Who: Anyone selling goods or services to consumers at a reduced price, in a shop or online
+  - Law: Decreto-Lei n.º 70/2007 (vendas com redução de preço), 4(1) and 4(5) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1069&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Na venda com redução de preço deve ser indicada de modo inequívoco, a modalidade de venda, o tipo de produtos, o preço mais baixo anteriormente praticado, bem como a data de início e o período de duração.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- The trader must be able to prove with documents the lowest previous price and that any better condition is real. `europe/pt/decreto-lei-n-o-70-2007-vendas/5(5)`
-  - Who: Sellers of goods
+- The trader must be able to show documents proving the lowest earlier price, and that any other announced advantage is real. `europe/pt/decreto-lei-n-o-70-2007-vendas/5(5)`
+  - Who: Anyone selling goods or services to consumers at a reduced price, in a shop or online
   - Law: Decreto-Lei n.º 70/2007 (vendas com redução de preço), 5(5) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1069&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «mico a prova documental do … mais baixo anteriormente praticado e, no caso de serem utilizadas»
+  - «Incumbe ao operador económico a prova documental do preço mais baixo anteriormente praticado»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- For perishable goods or goods within four weeks of expiry, the reference is the lowest price in the last 15 consecutive days. `europe/pt/decreto-lei-n-o-70-2007-vendas/5(6)`
-  - Who: Food and short-dated goods
+- For perishable farm and food products, or products within four weeks of their expiry date, the reference is the lowest price of the last 15 days on sale, or of the whole time on sale if shorter. `europe/pt/decreto-lei-n-o-70-2007-vendas/5(6)`
+  - Who: Perishable food and products close to expiry
   - Law: Decreto-Lei n.º 70/2007 (vendas com redução de preço), 5(6) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1069&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «ltimos 15 dias consecutivos em que o produto esteve … venda ou durante o»
+  - «No caso de produtos agrícolas e alimentares perecíveis ou de produtos que se encontrem a quatro semanas da expiração da sua data de validade, a redução de preço anunciada deve ser real por referência ao preço mais baixo anteriormente praticado durante os últimos 15 dias consecutivos em que o produto esteve à venda»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Clearance sales (saldos) may last no more than 124 days a year in total. `europe/pt/decreto-lei-n-o-70-2007-vendas/10(1)`
-  - Who: Shops
-  - Law: Decreto-Lei n.º 70/2007 (vendas com redução de preço), 10(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1069&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «o de 124 dias por ano. 2 … proibida a venda em saldos de produtos expressamente adquiridos para esse efeito presumindo-se, em tal»
+- Seasonal sales called «saldos» can be held at any time of year, but for no more than 124 days a year in total. Goods bought specially for the sale cannot be included. `europe/pt/decreto-lei-n-o-70-2007-vendas/10(1)-(2)`
+  - Who: Shops and online shops running «saldos»
+  - Law: Decreto-Lei n.º 70/2007 (vendas com redução de preço), 10(1)-(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1069&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «A venda em saldos pode realizar-se em qualquer período do ano, desde que não ultrapasse, no seu conjunto, a duração de 124 dias por ano.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Saldos need a declaration to ASAE at least five working days in advance through the ePortugal portal. `europe/pt/decreto-lei-n-o-70-2007-vendas/10(5)`
-  - Who: Shops, online shops
+- Declare «saldos» to the consumer-goods inspectorate (ASAE) at least five working days before they start, through the e.Portugal portal, with dates, tax number, shop address and, for online sales, the web address. `europe/pt/decreto-lei-n-o-70-2007-vendas/10(5)`
+  - Who: Shops and online shops running «saldos»
   - Law: Decreto-Lei n.º 70/2007 (vendas com redução de preço), 10(5) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1069&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «nima de cinco dias … do Portal «e.Portugal», da qual deve constar: a) A»
+  - «A venda em saldos fica sujeita a uma declaração emitida pelo operador económico dirigida à Autoridade de Segurança Alimentar e Económica (ASAE), com uma antecedência mínima de cinco dias úteis, através do Portal «e.Portugal»»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Only three kinds of reduced-price sale exist: «saldos», «promoções» and «liquidação». Do not advertise them with similar invented names. `europe/pt/decreto-lei-n-o-70-2007-vendas/3(1)-3(3)-and-3(4)`
+  - Who: Anyone selling goods or services to consumers at a reduced price, in a shop or online
+  - Law: Decreto-Lei n.º 70/2007 (vendas com redução de preço), 3(1), 3(3) and 3(4) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1069&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Só são permitidas as práticas comerciais com redução de preço nas modalidades referidas no n.º 1. … É proibida a utilização de expressões similares para anunciar vendas com redução de preços»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- For a product you never sold before, a launch discount must be real compared with the price you will charge after the offer ends. `europe/pt/decreto-lei-n-o-70-2007-vendas/5(1)`
+  - Who: Anyone selling goods or services to consumers at a reduced price, in a shop or online
+  - Law: Decreto-Lei n.º 70/2007 (vendas com redução de preço), 5(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1069&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «A redução de preço anunciada deve ser real, por referência ao preço mais baixo anteriormente praticado para o mesmo produto ou, quando se trate de um produto não comercializado anteriormente pelo agente económico, por referência ao preço a praticar após o período de redução.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- During a reduced-price sale accept all your usual means of payment, at the same price, and announce when a product is sold out. `europe/pt/decreto-lei-n-o-70-2007-vendas/7(1)-(2)`
+  - Who: Anyone selling goods or services to consumers at a reduced price, in a shop or online
+  - Law: Decreto-Lei n.º 70/2007 (vendas com redução de preço), 7(1)-(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1069&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «O comerciante é obrigado a aceitar todos os meios de pagamento habitualmente disponíveis, não podendo efectuar qualquer variação no preço aplicado ao produto em função do meio de pagamento utilizado.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- A clearance sale («liquidação»), for example when a shop closes, must be declared to ASAE at least 15 working days before, with the reasons, and cannot last more than 90 days. `europe/pt/decreto-lei-n-o-70-2007-vendas/3(1)(c)-and-13(1)-(2)`
+  - Who: Shops and online shops
+  - Law: Decreto-Lei n.º 70/2007 (vendas com redução de preço), 3(1)(c) and 13(1)-(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1069&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «A declaração referida no número anterior é remetida à ASAE até 15 dias úteis antes da data prevista para o início da liquidação»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
 
 ## unfair-terms
 
-- Standard terms must be communicated in full, adequately and in advance; the burden of proof is on the party using them. `europe/pt/decreto-lei-n-o-446-85-clausulas/5`
-  - Who: All standard-form contracts
-  - Law: Decreto-Lei n.º 446/85 (cláusulas contratuais gerais), 5 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=837&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «nus da prova da comunica … adequada e efectiva cabe ao contratante que submeta a outrem as»
+- Standard terms must be given to the customer in full, in a suitable way and early enough to be read and understood. The trader must prove it. `europe/pt/decreto-lei-n-o-446-85-clausulas/5(1)-(3)`
+  - Who: Anyone using standard terms
+  - Law: Decreto-Lei n.º 446/85 (cláusulas contratuais gerais), 5(1)-(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=837&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «As cláusulas contratuais gerais devem ser comunicadas na íntegra aos aderentes que se limitem a subscrevê-las ou a aceitá-las. … O ónus da prova da comunicação adequada e efectiva cabe ao contratante que submeta a outrem as cláusulas contratuais gerais.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Terms not communicated, not effectively made known, likely to pass unnoticed, or placed after a signature are excluded from the contract. `europe/pt/decreto-lei-n-o-446-85-clausulas/8`
-  - Who: All standard-form contracts
-  - Law: Decreto-Lei n.º 446/85 (cláusulas contratuais gerais), 8 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=837&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «passem despercebidas a um contratante normal, colocado na … do contratante real; d) As»
+- A standard term does not count if it was not given to the customer, was not explained when it had to be, is presented so that a normal reader would miss it, or comes after the signature on a form. `europe/pt/decreto-lei-n-o-446-85-clausulas/8(a)-(d)`
+  - Who: Anyone using standard terms
+  - Law: Decreto-Lei n.º 446/85 (cláusulas contratuais gerais), 8(a)-(d) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=837&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «As cláusulas que não tenham sido comunicadas nos termos do artigo 5.º; … As cláusulas inseridas em formulários, depois da assinatura de algum dos contratantes.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Black list (all contracts): terms excluding or limiting liability for harm to life, health or physical or moral integrity are prohibited. `europe/pt/decreto-lei-n-o-446-85-clausulas/18(a)`
-  - Who: Gyms, sports, any trader
-  - Law: Decreto-Lei n.º 446/85 (cláusulas contratuais gerais), 18(a) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=837&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «contratuais gerais que: a) Excluam ou limitem, de modo directo ou indirecto, a responsabilidade por danos causados»
+- Always void in standard terms: excluding or limiting liability for harm to a person's life, body, health or moral integrity, for damage outside the contract, or for a breach caused by intent or gross negligence. A gym cannot make members sign away injury claims. `europe/pt/decreto-lei-n-o-446-85-clausulas/18(a)-(c)`
+  - Who: Any trader using standard terms: gyms, sports, events
+  - Law: Decreto-Lei n.º 446/85 (cláusulas contratuais gerais), 18(a)-(c) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=837&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Excluam ou limitem, de modo directo ou indirecto, a responsabilidade por danos causados à vida, à integridade moral ou física ou à saúde das pessoas;»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Black list (consumers): standard terms written in a font smaller than 11 pt or 2.5 mm, or with line spacing under 1.15, are prohibited. `europe/pt/decreto-lei-n-o-446-85-clausulas/21(i)`
-  - Who: All consumer standard terms
+- Always void in consumer standard terms: text in letters smaller than 11, or 2.5 millimetres, with line spacing under 1.15. `europe/pt/decreto-lei-n-o-446-85-clausulas/21(i)`
+  - Who: All standard terms offered to consumers, on paper or on screen
   - Law: Decreto-Lei n.º 446/85 (cláusulas contratuais gerais), 21(i) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=837&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «i) Se encontrem redigidas com um tamanho de letra inferior a 11 ou a 2,5 mil … metros, e com um espa … entre linhas inferior a 1,15»
-  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Black list (consumers): terms that exclude or limit in advance access to court, or provide arbitration without legal procedural guarantees, are prohibited. `europe/pt/decreto-lei-n-o-446-85-clausulas/21(h)`
-  - Who: All consumer standard terms
+  - «Se encontrem redigidas com um tamanho de letra inferior a 11 ou a 2,5 milímetros, e com um espaçamento entre linhas inferior a 1,15»
+  - Note: The law writes «11 ou a 2,5 milímetros» without saying points and does not mention screens; read here as 11 points. It joins size and spacing with «e» (and): respect both.
+- Always void in consumer standard terms: excluding or limiting in advance the right to go to court, or imposing an arbitration that lacks the guarantees set by law. `europe/pt/decreto-lei-n-o-446-85-clausulas/21(h)`
+  - Who: All standard terms offered to consumers
   - Law: Decreto-Lei n.º 446/85 (cláusulas contratuais gerais), 21(h) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=837&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «a possibilidade de requerer tutela judicial para … litigiosas que surjam entre os contratantes ou prevejam modalidades de arbitragem que»
+  - «Excluam ou limitem de antemão a possibilidade de requerer tutela judicial para situações litigiosas que surjam entre os contratantes»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Consumers are entitled to clear, precise and easily readable standard terms and to no terms causing a significant imbalance in individual contracts. `europe/pt/lei-n-o-24-96-lei-de-defesa-do/9(2)`
+- Standard terms must be clear, precise and in letters that are easy to read. No contract may contain terms that create a significant imbalance against the consumer. `europe/pt/lei-n-o-24-96-lei-de-defesa-do/9(2)-(3)`
   - Who: All traders
-  - Law: Lei n.º 24/96 (Lei de Defesa do Consumidor), 9(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=726&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «clara e precisa, em caracteres facilmente leg … contratuais gerais, incluindo as inseridas em contratos singulares; b)»
+  - Law: Lei n.º 24/96 (Lei de Defesa do Consumidor), 9(2)-(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=726&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «À redação clara e precisa, em caracteres facilmente legíveis, das cláusulas contratuais gerais, incluindo as inseridas em contratos singulares; … À não inclusão de cláusulas em contratos singulares que originem significativo desequilíbrio em detrimento do consumidor.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- A clause that excludes or limits the rights given by the consumer law is void. Only the consumer can invoke this, and may choose to keep the rest of the contract. `europe/pt/lei-n-o-24-96-lei-de-defesa-do/16(1)-(3)`
+  - Who: All traders selling to consumers
+  - Law: Lei n.º 24/96 (Lei de Defesa do Consumidor), 16(1)-(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=726&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «qualquer convenção ou disposição contratual que exclua ou restrinja os direitos atribuídos pela presente lei é nula.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Always void in standard terms: letting the trader hand the contract to another company without the customer's consent, unless that company is named in the original contract. `europe/pt/decreto-lei-n-o-446-85-clausulas/18(l)`
+  - Who: Gyms and services that may be sold or transferred
+  - Law: Decreto-Lei n.º 446/85 (cláusulas contratuais gerais), 18(l) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=837&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «a possibilidade de cessão da posição contratual, de transmissão de dívidas ou de subcontratar, sem o acordo da contraparte, salvo se a identidade do terceiro constar do contrato inicial.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Always void in consumer standard terms: making the customer declare that they know or were told something about the contract. A pre-written «I have read and understood» proves nothing. `europe/pt/decreto-lei-n-o-446-85-clausulas/21(e)`
+  - Who: All standard terms offered to consumers
+  - Law: Decreto-Lei n.º 446/85 (cláusulas contratuais gerais), 21(e) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=837&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Atestem conhecimentos das partes relativos ao contrato, quer em aspectos jurídicos, quer em questões materiais;»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
 
 ## guarantee
 
-- The trader is liable for a lack of conformity appearing within three years of delivery of goods. `europe/pt/decreto-lei-n-o-84-2021/12(1)`
-  - Who: Sellers of goods
-  - Law: Decreto-Lei n.º 84/2021 (conformidade de bens, conteúdos e serviços digitais), 12(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3471&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «anos a contar da entrega do bem. 2 - Sem … do disposto nos n.os 1 a 3 do artigo»
+- The seller answers for any defect that appears within three years of delivery. The clock stops from the day the consumer reports the defect until the goods conform again. `europe/pt/decreto-lei-n-o-84-2021/12(1)-and-12(4)`
+  - Who: Sellers of goods to consumers
+  - Law: Decreto-Lei n.º 84/2021 (conformidade de bens, conteúdos e serviços digitais), 12(1) and 12(4) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3471&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «O profissional é responsável por qualquer falta de conformidade que se manifeste no prazo de três anos a contar da entrega do bem.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- For used goods the parties may agree to reduce the period to 18 months, unless the goods are sold as reconditioned (which must appear on the invoice). `europe/pt/decreto-lei-n-o-84-2021/12(3)`
-  - Who: Second-hand sellers
+- For used goods, seller and buyer can agree to cut the three years to 18 months. Not for goods advertised as reconditioned: those keep three years, and the invoice must say «reconditioned». `europe/pt/decreto-lei-n-o-84-2021/12(3)`
+  - Who: Sellers of used or reconditioned goods
   - Law: Decreto-Lei n.º 84/2021 (conformidade de bens, conteúdos e serviços digitais), 12(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3471&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «1 pode ser reduzido a 18 meses, salvo se o bem for anunciado como um bem recondicionado, sendo»
+  - «Nos contratos de compra e venda de bens móveis usados e por acordo entre as partes, o prazo de três anos previsto no n.º 1 pode ser reduzido a 18 meses, salvo se o bem for anunciado como um bem recondicionado»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- A lack of conformity appearing within two years of delivery is presumed to have existed at delivery (one year for used goods with a reduced period). `europe/pt/decreto-lei-n-o-84-2021/13(1)-(3)`
+- A defect that appears within two years of delivery is presumed to have been there from the start: the seller must prove otherwise. It is one year for used goods with a reduced guarantee. After that the consumer must prove it. `europe/pt/decreto-lei-n-o-84-2021/13(1)-13(3)-and-13(4)`
   - Who: Sellers of goods
-  - Law: Decreto-Lei n.º 84/2021 (conformidade de bens, conteúdos e serviços digitais), 13(1), (3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3471&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «da prova 1 - A falta de conformidade que se manifeste num prazo de dois anos a contar da data de entrega do bem presume-se existente»
+  - Law: Decreto-Lei n.º 84/2021 (conformidade de bens, conteúdos e serviços digitais), 13(1), 13(3) and 13(4) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3471&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «A falta de conformidade que se manifeste num prazo de dois anos a contar da data de entrega do bem presume-se existente à data da entrega do bem»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Repair or replacement should not take more than 30 days, unless the nature, complexity or seriousness justify longer. `europe/pt/decreto-lei-n-o-84-2021/18(3)`
+- Repair or replacement must be free, including transport, and should take no more than 30 days, unless the goods or the defect are complex enough to justify more. `europe/pt/decreto-lei-n-o-84-2021/18(1)-(3)`
   - Who: Sellers of goods
-  - Law: Decreto-Lei n.º 84/2021 (conformidade de bens, conteúdos e serviços digitais), 18(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3471&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «o deve exceder os 30 dias, salvo nas … em que a natureza e complexidade dos bens, a gravidade da falta de conformidade e o»
+  - Law: Decreto-Lei n.º 84/2021 (conformidade de bens, conteúdos e serviços digitais), 18(1)-(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3471&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «O prazo para a reparação ou substituição não deve exceder os 30 dias, salvo nas situações em que a natureza e complexidade dos bens, a gravidade da falta de conformidade e o esforço necessário para a conclusão da reparação ou substituição justifiquem um prazo superior.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Each repair adds six months of guarantee, up to four repairs, and the trader must tell the consumer so. `europe/pt/decreto-lei-n-o-84-2021/18(4)`
+- Each repair under the guarantee adds six months, for up to four repairs. The trader must tell the consumer this when handing back the goods. `europe/pt/decreto-lei-n-o-84-2021/18(4)`
   - Who: Sellers of goods
   - Law: Decreto-Lei n.º 84/2021 (conformidade de bens, conteúdos e serviços digitais), 18(4) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3471&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «o bem reparado beneficia de um prazo de garantia adicional de seis meses por cada»
+  - «Em caso de reparação, o bem reparado beneficia de um prazo de garantia adicional de seis meses por cada reparação até ao limite de quatro reparações, devendo o profissional, aquando da entrega do bem reparado, transmitir ao consumidor essa informação.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- The rights lapse two years after the consumer communicates the lack of conformity. `europe/pt/decreto-lei-n-o-84-2021/17(1)`
+- The consumer loses the right to repair, replacement, price cut or cancellation two years after reporting the defect. The clock stops while the goods are being repaired or replaced and during mediation or other out-of-court attempts. `europe/pt/decreto-lei-n-o-84-2021/17(1)-(2)`
   - Who: Sellers of goods
-  - Law: Decreto-Lei n.º 84/2021 (conformidade de bens, conteúdos e serviços digitais), 17(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3471&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «caducam decorridos dois anos a contar da data da comunica … da falta de conformidade. 2 - O prazo referido no»
+  - Law: Decreto-Lei n.º 84/2021 (conformidade de bens, conteúdos e serviços digitais), 17(1)-(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3471&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Os direitos atribuídos ao consumidor nos termos do artigo 15.º caducam decorridos dois anos a contar da data da comunicação da falta de conformidade.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Digital content and services: the trader must prove conformity; for one-off supply, for lack of conformity appearing within one year; for continuous supply, throughout the supply period. `europe/pt/decreto-lei-n-o-84-2021/33(2)-(3)`
-  - Who: Apps, digital content, online services
+- For digital content and services the trader must prove they were as promised: for one-off supply, for defects appearing within one year; for a subscription, during the whole time it runs. `europe/pt/decreto-lei-n-o-84-2021/33(2)-(3)`
+  - Who: Apps, software, digital content, online services
   - Law: Decreto-Lei n.º 84/2021 (conformidade de bens, conteúdos e serviços digitais), 33(2)-(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3471&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «digital fornecido estava em conformidade no momento do fornecimento recai sobre o profissional nas faltas de conformidade que se manifestem durante o prazo de um ano a partir do momento do fornecimento. 3 - Nos contratos em que seja estipulado um fornecimento»
+  - «Nos contratos em que seja estipulado um fornecimento contínuo, o ónus da prova de que o conteúdo ou serviço digital fornecido se encontra em conformidade recai sobre o profissional nas faltas de conformidade que ocorram ou se manifestem no período durante o qual devam ser fornecidos os conteúdos ou serviços digitais.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- If a defect appears within 30 days of delivery, the consumer can ask at once for a new item or the money back, without waiting for a repair. `europe/pt/decreto-lei-n-o-84-2021/16`
+  - Who: Sellers of goods to consumers
+  - Law: Decreto-Lei n.º 84/2021 (conformidade de bens, conteúdos e serviços digitais), 16 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3471&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Nos casos em que a falta de conformidade se manifeste no prazo de 30 dias após a entrega do bem, o consumidor pode solicitar a imediata substituição do bem ou a resolução do contrato.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Deliver goods on the agreed date or within 30 days. If you miss an extra reasonable deadline too, the consumer can cancel. Refund within 14 days, or you owe double. `europe/pt/decreto-lei-n-o-84-2021/11(4)-(10)`
+  - Who: Sellers of goods to consumers
+  - Law: Decreto-Lei n.º 84/2021 (conformidade de bens, conteúdos e serviços digitais), 11(4)-(10) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3471&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Em caso de incumprimento do disposto no número anterior, o consumidor tem o direito à devolução em dobro do montante pago»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- For digital content and services the trader answers for defects for two years after a one-off supply, and during the whole contract for a continuous service. This also covers services paid with personal data. `europe/pt/decreto-lei-n-o-84-2021/3(3)(b)-and-32(2)`
+  - Who: Apps, software, digital content, online services
+  - Law: Decreto-Lei n.º 84/2021 (conformidade de bens, conteúdos e serviços digitais), 3(3)(b) and 32(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3471&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Ocorra ou se manifeste no período durante o qual os conteúdos ou serviços digitais devam ser fornecidos, nos contratos em que seja estipulado um fornecimento contínuo.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Tell users about updates, security ones included, and supply them for as long as the contract runs. Unless agreed otherwise, supply the latest version available when the contract is made. `europe/pt/decreto-lei-n-o-84-2021/29(3)-29(4)-and-29(8)`
+  - Who: Apps, software, digital services
+  - Law: Decreto-Lei n.º 84/2021 (conformidade de bens, conteúdos e serviços digitais), 29(3), 29(4) and 29(8) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3471&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «No caso de o contrato prever o fornecimento contínuo de conteúdos ou serviços digitais, o dever de comunicação e fornecimento das atualizações mencionado no número anterior vigora pelo período durante o qual os conteúdos ou serviços digitais devam ser fornecidos»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- If goods or a digital service are not as promised, the consumer can stop paying what is still due until you fix it, but not instalments already overdue for goods. `europe/pt/decreto-lei-n-o-84-2021/15(7)-(8)-and-35(11)`
+  - Who: Sellers of goods and digital services
+  - Law: Decreto-Lei n.º 84/2021 (conformidade de bens, conteúdos e serviços digitais), 15(7)-(8) and 35(11) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3471&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «O consumidor tem o direito de recusar o pagamento de qualquer parte remanescente do preço ao profissional até que este cumpra os deveres previstos no presente decreto-lei.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- When a digital contract ends because of a defect, refund within 14 days, by the same means of payment and at no cost, and give back on request the content the user created, in a common format. `europe/pt/decreto-lei-n-o-84-2021/36(1)-(5)-and-38(1)-(3)`
+  - Who: Apps and digital services
+  - Law: Decreto-Lei n.º 84/2021 (conformidade de bens, conteúdos e serviços digitais), 36(1)-(5) and 38(1)-(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3471&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «no prazo de 14 dias a contar da data em que o profissional foi informado da decisão do consumidor de reduzir o preço ou de resolver o contrato.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- A marketplace answers together with the seller for defects when it has a decisive influence on the sale, for example if the contract or the payment goes only through it. Otherwise it must say clearly that the contract is with the seller, and who that is. `europe/pt/decreto-lei-n-o-84-2021/44(1)-(2)-and-45(1)`
+  - Who: Marketplaces and booking platforms
+  - Law: Decreto-Lei n.º 84/2021 (conformidade de bens, conteúdos e serviços digitais), 44(1)-(2) and 45(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3471&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «é solidariamente responsável, perante o consumidor, pela falta de conformidade daqueles nos termos do presente decreto-lei.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- The producer must supply spare parts for 10 years after the last unit was put on the market, and the seller must tell the buyer about this at the time of sale. Perishable goods, and goods with their own EU rules, are excluded. `europe/pt/decreto-lei-n-o-84-2021/21(1)-21(2)-and-21(4)`
+  - Who: Producers and sellers of durable goods
+  - Law: Decreto-Lei n.º 84/2021 (conformidade de bens, conteúdos e serviços digitais), 21(1), 21(2) and 21(4) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3471&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «o produtor é obrigado a disponibilizar as peças necessárias à reparação dos bens adquiridos pelo consumidor, durante o prazo de 10 anos»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Clear, factual statements in your advertising become part of the contract. Any clause that says otherwise does not count. `europe/pt/lei-n-o-24-96-lei-de-defesa-do/7(5)`
+  - Who: All traders advertising to consumers
+  - Law: Lei n.º 24/96 (Lei de Defesa do Consumidor), 7(5) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=726&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «As informações concretas e objetivas contidas nas mensagens publicitárias de determinado bem, serviço ou direito consideram-se integradas no conteúdo dos contratos que se venham a celebrar após a sua emissão»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
 
 ## unfair-practices
 
-- Presenting reviews as coming from real buyers or users without reasonable steps to verify it, or posting fake reviews or endorsements, is misleading in all circumstances. `europe/pt/decreto-lei-n-o-57-2008-praticas/8(cc)-(dd)`
-  - Who: Online shops, marketplaces, apps
+- Always banned: saying reviews come from real buyers without reasonable steps to check it, posting or ordering fake reviews or endorsements, or distorting reviews or social media recommendations to promote a product. `europe/pt/decreto-lei-n-o-57-2008-praticas/8(cc)-(dd)`
+  - Who: Online shops, marketplaces, apps, gyms
   - Law: Decreto-Lei n.º 57/2008 (práticas comerciais desleais), 8(cc)-(dd) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1067&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «es de um produto s … apresentadas por consumidores que o utilizaram ou adquiriram efetivamente, sem adotar medidas»
+  - «Declarar que as avaliações de um produto são apresentadas por consumidores que o utilizaram ou adquiriram efetivamente, sem adotar medidas razoáveis e proporcionadas para verificar que essas avaliações são publicadas por esses consumidores;»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Falsely stating that a product is available only for a very limited time to force an immediate decision is misleading in all circumstances. `europe/pt/decreto-lei-n-o-57-2008-praticas/8(i)`
+- Always banned: falsely saying an offer or special conditions last only a very short time, to push people to decide at once. A countdown that restarts is the typical case. `europe/pt/decreto-lei-n-o-57-2008-praticas/8(i)`
   - Who: All traders
   - Law: Decreto-Lei n.º 57/2008 (práticas comerciais desleais), 8(i) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1067&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «odo muito limitado ou que … especiais por um … muito limitado a fim de obter uma»
-  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Calling something free when the consumer has to pay more than the unavoidable cost of responding and collecting or delivery is misleading. `europe/pt/decreto-lei-n-o-57-2008-praticas/8(x)`
+  - «Declarar falsamente que o bem ou serviço está disponível apenas durante um período muito limitado ou que só está disponível em condições especiais por um período muito limitado a fim de obter uma decisão imediata e privar os consumidores da oportunidade ou do tempo suficientes para tomarem uma decisão esclarecida;»
+  - Note: The countdown is an example, not in the law.
+- Always banned: calling something «free» when the consumer has to pay anything beyond the unavoidable cost of answering the offer and collecting or receiving the item. `europe/pt/decreto-lei-n-o-57-2008-praticas/8(x)`
   - Who: All traders
   - Law: Decreto-Lei n.º 57/2008 (práticas comerciais desleais), 8(x) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1067&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - ««gratuito», «sem encargos» ou equivalente se o consumidor tiver de pagar mais do que o custo»
+  - «Descrever o bem ou serviço como «grátis», «gratuito», «sem encargos» ou equivalente se o consumidor tiver de pagar mais do que o custo indispensável para responder à prática comercial e para ir buscar o bem ou pagar pela sua entrega;»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- A consumer who bought because of an unfair practice may get an appropriate price reduction or terminate the contract. `europe/pt/decreto-lei-n-o-57-2008-praticas/14(1)`
-  - Who: Consumers
-  - Law: Decreto-Lei n.º 57/2008 (práticas comerciais desleais), 14(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1067&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «tica comercial desleal. 2 - O consumidor pode exercer qualquer dos direitos referidos no»
+- A consumer who bought because of an unfair practice can choose a suitable price cut or cancel the contract, and can also claim damages. `europe/pt/decreto-lei-n-o-57-2008-praticas/14(1)-(3)`
+  - Who: Consumers who bought because of an unfair practice
+  - Law: Decreto-Lei n.º 57/2008 (práticas comerciais desleais), 14(1)-(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1067&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «O consumidor tem direito à redução adequada do preço ou à resolução do contrato relativamente aos produtos adquiridos por efeito de uma prática comercial desleal.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Showing search results without clearly disclosing paid advertising or payment for higher ranking is misleading in all circumstances. `europe/pt/decreto-lei-n-o-57-2008-praticas/8(n)`
+- Always banned: showing search results to a consumer without saying clearly which ones are ads or were paid for to rank higher. `europe/pt/decreto-lei-n-o-57-2008-praticas/8(n)`
   - Who: Marketplaces, search, platforms
   - Law: Decreto-Lei n.º 57/2008 (práticas comerciais desleais), 8(n) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1067&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «o superior dos produtos nos resultados da pesquisa; o) Fazer … substancialmente inexactas relativas»
+  - «Fornecer resultados de pesquisa em resposta a uma consulta em linha do consumidor sem revelar claramente o pagamento de publicidade ou outro pagamento efetuado especificamente para obter uma classificação superior dos produtos nos resultados da pesquisa;»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- It is forbidden to use any technique that deliberately shortens the life of a consumer product to make people replace it or renew a service that includes it. `europe/pt/lei-n-o-24-96-lei-de-defesa-do/9(7)`
+  - Who: Sellers and service providers
+  - Law: Lei n.º 24/96 (Lei de Defesa do Consumidor), 9(7) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=726&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «É vedada ao fornecedor de bens ou ao prestador de serviços a adoção de quaisquer técnicas que visem reduzir deliberadamente a duração de vida útil de um bem de consumo a fim de estimular ou aumentar a substituição de bens»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Marketplaces with reviews must check the purchase when a review claims one, mark reviews given for a benefit, publish them without delay, keep good and bad ones online for the same time and at least six months, and offer a way to report fake ones. `europe/pt/decreto-lei-n-o-24-2014/4-B(1)-(3)`
+  - Who: Marketplaces and booking platforms with reviews
+  - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 4-B(1)-(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Assegurar que todas as avaliações, positivas ou negativas, permanecem disponíveis por idêntico período, não inferior a seis meses.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Always banned: falsely claiming that a product, class or app can cure an illness, disorder or malformation. `europe/pt/decreto-lei-n-o-57-2008-praticas/8(u)`
+  - Who: Gyms, wellness and health apps, supplements
+  - Law: Decreto-Lei n.º 57/2008 (práticas comerciais desleais), 8(u) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1067&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Alegar falsamente que o bem ou serviço é capaz de curar doenças, disfunções e malformações;»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Results you advertise must be true and not misleading, and you must be able to prove them at any time. If you cannot prove a claim when asked, it is presumed false. `europe/pt/codigo-da-publicidade-decreto/10(1)-(2)-and-11(2)-(3)`
+  - Who: All advertisers: «lose 10 kg in a month»
+  - Law: Código da Publicidade (Decreto-Lei n.º 330/90), 10(1)-(2) and 11(2)-(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=390&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «devem ser exactas e passíveis de prova, a todo o momento, perante as instâncias competentes. … presumem-se inexactos se as provas exigidas não forem apresentadas ou forem insuficientes.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Advertising must be recognisable as such in every medium. A paid post or article that does not say so clearly, or a trader posing as a consumer, is misleading. `europe/pt/codigo-da-publicidade-decreto/8(1);-also-DL-57/2008-arts-8(m)-8(z)-and-9(1)(c)`
+  - Who: Brands, influencers, media, affiliates
+  - Law: Código da Publicidade (Decreto-Lei n.º 330/90), 8(1); also DL 57/2008, arts 8(m), 8(z) and 9(1)(c) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=390&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «A publicidade tem de ser inequivocamente identificada como tal, qualquer que seja o meio de difusão utilizado.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Testimonials in adverts must be genuine, personal and provable, and based on the real experience of the person. Do not use a person's image or words in an advert without their permission. `europe/pt/codigo-da-publicidade-decreto/7(2)(e)-and-15`
+  - Who: Gyms, coaches, apps using reviews or before-and-after pictures
+  - Law: Código da Publicidade (Decreto-Lei n.º 330/90), 7(2)(e) and 15 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=390&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «A publicidade testemunhal deve integrar depoimentos personalizados, genuínos e comprováveis, ligados à experiência do depoente ou de quem ele represente»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Always banned: presenting rights the law already gives as a special advantage of your offer, such as «14 days to change your mind» or «three-year guarantee». `europe/pt/decreto-lei-n-o-57-2008-praticas/8(l)`
+  - Who: All traders
+  - Law: Decreto-Lei n.º 57/2008 (práticas comerciais desleais), 8(l) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1067&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Apresentar como característica distintiva da oferta do profissional direitos do consumidor previstos na lei;»
+  - Note: The two examples are ours, taken from the rights in DL 24/2014 and DL 84/2021.
+- No national rule found. No Portuguese rule on green claims and sustainability labels (Directive (EU) 2024/825) was found. General rules on misleading practices apply. Looked in: [1](D), [2](L), [3]( ), [4](5), [5](7), [6](/), [7](2), [8](0), [9](0), [10](8), [11](,), [12]( ), [13](c), [14](o), [15](n), [16](s), [17](o), [18](l), [19](i), [20](d), [21](a), [22](t), [23](e), [24](d), [25]( ), [26](t), [27](e), [28](x), [29](t), [30]( ), [31]((), [32](l), [33](a), [34](s), [35](t), [36]( ), [37](c), [38](h), [39](a), [40](n), [41](g), [42](e), [43](d), [44]( ), [45](b), [46](y), [47]( ), [48](D), [49](L), [50]( ), [51](1), [52](0), [53](9), [54](-), [55](G), [56](/), [57](2), [58](0), [59](2), [60](1), [61]())
 
 ## complaints
 
-- All suppliers, whether operating from an establishment or through digital means, must provide the electronic complaints book. `europe/pt/decreto-lei-n-o-156-2005-livro/2(2)`
-  - Who: Online-only businesses, apps
+- Every trader and service provider must offer the official complaints book online, whether it works from premises or only through digital means. `europe/pt/decreto-lei-n-o-156-2005-livro/2(2)`
+  - Who: All businesses serving consumers, including online-only shops and apps
   - Law: Decreto-Lei n.º 156/2005 (livro de reclamações), 2(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=737&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «designadamente os identificados no anexo ao presente decreto-lei, quer desenvolvam a atividade em estabelecimento que cumpra os requisitos previstos no»
+  - «São abrangidos pela obrigação de disponibilização do formato eletrónico do livro de reclamações todos os fornecedores de bens e prestadores de serviços … quer desenvolvam a atividade em estabelecimento que cumpra os requisitos previstos no número anterior ou através de meios digitais.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Non-profit associations running activities identical to the covered establishments must provide a complaints book. `europe/pt/decreto-lei-n-o-156-2005-livro/2(4)`
+- Non-profit associations that do the same activity as a business listed in the law, such as a club running a gym, must offer the complaints book too. `europe/pt/decreto-lei-n-o-156-2005-livro/2(4)`
   - Who: Clubs, associations
   - Law: Decreto-Lei n.º 156/2005 (livro de reclamações), 2(4) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=737&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «es sem fins lucrativos que … atividades … dos estabelecimentos identificados no anexo ao presente decreto-lei. 5 - O livro de»
+  - «São abrangidas pela obrigação de disponibilização do livro de reclamações as associações sem fins lucrativos que exerçam atividades idênticas às dos estabelecimentos identificados no anexo ao presente decreto-lei.»
+  - Note: The club example follows from annex 1(g), which lists fitness.
+- Premises open to the public must keep the paper complaints book, hand it over at once and free of charge when asked, and display a clearly visible notice that it exists, with the name and address of the authority that handles complaints. `europe/pt/decreto-lei-n-o-156-2005-livro/3(1)(a)-(c)`
+  - Who: Fixed premises open to the public
+  - Law: Decreto-Lei n.º 156/2005 (livro de reclamações), 3(1)(a)-(c) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=737&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Facultar imediata e gratuitamente ao consumidor ou utente o livro de reclamações sempre que por este tal lhe seja solicitado … «Este estabelecimento dispõe de livro de reclamações»»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- The complaints book must be given immediately and free on request, and a visible notice "Este estabelecimento dispõe de livro de reclamações" and the competent authority's address displayed. `europe/pt/decreto-lei-n-o-156-2005-livro/3(1)(b)-(c)`
-  - Who: Establishments open to the public
-  - Law: Decreto-Lei n.º 156/2005 (livro de reclamações), 3(1)(b)-(c) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=737&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «i) «Este estabelecimento disp … de livro de … ii) «Entidade competente para apreciar a»
-  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Suppliers must link prominently on their website to the electronic complaints platform and answer electronic complaints within 15 working days. `europe/pt/decreto-lei-n-o-156-2005-livro/5-B(2)-(4)`
-  - Who: Websites, apps
+- Put a clearly visible link to the electronic complaints book on your website, and answer every electronic complaint by email within 15 working days. `europe/pt/decreto-lei-n-o-156-2005-livro/5-B(2)-(4)`
+  - Who: All businesses with a website serving consumers
   - Law: Decreto-Lei n.º 156/2005 (livro de reclamações), 5-B(2), (4) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=737&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «os devem divulgar nos respetivos … na Internet, em local … e de forma destacada, o acesso … ximo de 15 dias … a contar da data da … salvo se for estabelecido prazo inferior em lei especial, para o»
+  - «Os fornecedores de bens e prestadores de serviços devem divulgar nos respetivos sítios na Internet, em local visível e de forma destacada, o acesso à Plataforma Digital. … deve responder ao consumidor ou utente no prazo máximo de 15 dias úteis a contar da data da reclamação»
+  - Note: The law speaks of websites; for an app without a website the duty is an email address for complaints (art. 5-B(3)).
+- Tell consumers which out-of-court dispute bodies you are bound to, by choice or by law, with their web address: on your website and in written or standard contracts. Without either, use another durable medium. `europe/pt/lei-n-o-144-2015-resolucao/18(1)-(2)`
+  - Who: Traders established in Portugal selling to consumers; health services are excluded from this law
+  - Law: Lei n.º 144/2015 (resolução alternativa de litígios de consumo), 18(1)-(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2425&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «devem informar os consumidores relativamente às entidades de RAL a que se encontram vinculados, por adesão ou por imposição legal decorrente de arbitragem necessária, e indicar o sítio eletrónico na Internet das mesmas.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Traders established in Portugal must tell consumers which alternative dispute resolution bodies they are bound to and give their website, online and in written or standard contracts. `europe/pt/lei-n-o-144-2015-resolucao/18`
+- Gyms and fitness studios, whatever they are called, are named in the list of businesses that must have the complaints book. So are beauty salons and tutoring centres. `europe/pt/decreto-lei-n-o-156-2005-livro/annex-1(e)-1(g)-and-1(i)`
+  - Who: Gyms, studios, beauty salons, tutoring centres
+  - Law: Decreto-Lei n.º 156/2005 (livro de reclamações), annex, 1(e), 1(g) and 1(i) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=737&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Manutenção física, independentemente da designação adotada;»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Do not send the customer to another channel or ask for identification before giving the complaints book. Having the electronic one does not excuse you from having the paper one at the premises. `europe/pt/decreto-lei-n-o-156-2005-livro/3(2)-3(3)-and-5-B(6)`
+  - Who: Premises open to the public
+  - Law: Decreto-Lei n.º 156/2005 (livro de reclamações), 3(2), 3(3) and 5-B(6) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=737&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «não pode impor qualquer meio alternativo de formalização da reclamação antes de ter disponibilizado o livro de reclamações»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Send the original of a paper complaint to the competent authority (ASAE if there is no other) within 15 working days, with your answer if already given. Hand the duplicate to the customer and keep closed books for three years. `europe/pt/decreto-lei-n-o-156-2005-livro/3(1)(d)-5(1)-5(2)-and-5(4)`
+  - Who: Premises open to the public
+  - Law: Decreto-Lei n.º 156/2005 (livro de reclamações), 3(1)(d), 5(1), 5(2) and 5(4) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=737&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «no prazo de 15 dias úteis, salvo se for estabelecido prazo distinto em lei especial, remeter o original da folha do livro de reclamações»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- No website? You still need an email address to receive complaints sent through the electronic complaints book. `europe/pt/decreto-lei-n-o-156-2005-livro/5-B(3)`
+  - Who: Businesses without a website, including app-only ones
+  - Law: Decreto-Lei n.º 156/2005 (livro de reclamações), 5-B(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=737&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Os fornecedores de bens e prestadores de serviços que não disponham de sítios na Internet devem ser titulares de endereço de correio eletrónico para efeitos de receção das reclamações submetidas através da Plataforma Digital.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- In disputes of low value, if the consumer chooses a recognised consumer arbitration centre, the trader has to accept it. Low value means up to EUR 5,000. `europe/pt/lei-n-o-24-96-lei-de-defesa-do/14(2)-(3)`
   - Who: All traders selling to consumers
-  - Law: Lei n.º 144/2015 (resolução alternativa de litígios de consumo), 18 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2425&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «s entidades de RAL a que se encontram vinculados, por … legal decorrente de arbitragem»
+  - Law: Lei n.º 24/96 (Lei de Defesa do Consumidor), 14(2)-(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=726&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Os conflitos de consumo de reduzido valor económico estão sujeitos a arbitragem necessária ou mediação quando, por opção expressa dos consumidores»
+  - Note: The law points to the limit of the first-instance courts: EUR 5,000 in Lei 62/2013, art. 44(1), read in its consolidated text.
+- Associations, foundations and local authorities can bring a collective action for consumers, including for compensation, without being affected themselves. `europe/pt/decreto-lei-n-o-114-a-2023/5(1)-and-6(1)`
+  - Who: All traders
+  - Law: Decreto-Lei n.º 114-A/2023 (collective actions), 5(1) and 6(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3730&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «As associações e as fundações, independentemente de terem ou não interesse direto na demanda»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
 
 ## language
 
-- Information to consumers must be given in Portuguese. `europe/pt/lei-n-o-24-96-lei-de-defesa-do/7(3)`
+- Information to consumers must be given in Portuguese: product and price information, terms, app and website text that people need before and during the contract. `europe/pt/lei-n-o-24-96-lei-de-defesa-do/7(3)`
   - Who: All traders selling to consumers in Portugal
   - Law: Lei n.º 24/96 (Lei de Defesa do Consumidor), 7(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=726&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «3 - A informa … o ao consumidor … prestada em l … ngua portuguesa»
-  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- A commercial guarantee statement must be written in Portuguese, in clear and intelligible language, and handed over on a durable medium. `europe/pt/decreto-lei-n-o-84-2021/43(6)`
+  - «A informação ao consumidor é prestada em língua portuguesa.»
+  - Note: The law is one sentence; the list is what it covers in practice (arts 7-8). DL 238/86, with the older detailed rules, could not be opened.
+- A commercial guarantee must be in Portuguese, in clear words, and given in writing or on another durable medium by delivery at the latest. It must say that the legal rights stay untouched, who gives it, what it covers, for how long and how to use it. `europe/pt/decreto-lei-n-o-84-2021/43(5)-(6)`
   - Who: Sellers offering a commercial guarantee
-  - Law: Decreto-Lei n.º 84/2021 (conformidade de bens, conteúdos e serviços digitais), 43(6) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3471&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «de garantia comercial deve ser redigida na l … portuguesa, em linguagem clara e»
+  - Law: Decreto-Lei n.º 84/2021 (conformidade de bens, conteúdos e serviços digitais), 43(5)-(6) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3471&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «A declaração de garantia comercial deve ser redigida na língua portuguesa, em linguagem clara e inteligível, e incluir as seguintes menções:»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- **Not read.** DL 238/86 on consumer information language was not opened (site refused access); Lei 24/96 art. 7(3) is relied on.
+- Adverts must be in Portuguese. Another language is allowed when the ad is aimed only or mainly at foreigners; single foreign words are fine if the ad needs them for its effect. `europe/pt/codigo-da-publicidade-decreto/7(3)-(4)`
+  - Who: Everyone advertising in Portugal
+  - Law: Código da Publicidade (Decreto-Lei n.º 330/90), 7(3)-(4) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=390&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Só é permitida a utilização de línguas de outros países na mensagem publicitária, mesmo que em conjunto com a língua portuguesa, quando aquela tenha os estrangeiros por destinatários exclusivos ou principais»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- **Not read.** DL 238/86, on the language of consumer information, could not be opened anywhere. Lei 24/96, art. 7(3), is relied on.
 
 ## imprint
 
-- Service providers must keep online, permanently and easily accessible, their name, geographic and email address, public register entries and tax number. `europe/pt/decreto-lei-n-o-7-2004-comercio/10(1)`
+- Every online service must always show, easy to find: its name, street address and email, public register entries with their numbers, and tax number (NIF). `europe/pt/decreto-lei-n-o-7-2004-comercio/10(1)(a)-(d)`
   - Who: Any website or app offering services
-  - Law: Decreto-Lei n.º 7/2004 (comércio eletrónico), 10(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1399&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «devem disponibilizar permanentemente em linha, em … que permitam um acesso … mero de identifica … fiscal. 2 - Se o prestador exercer uma actividade sujeita a um regime de»
+  - Law: Decreto-Lei n.º 7/2004 (comércio eletrónico), 10(1)(a)-(d) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1399&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Os prestadores de serviços devem disponibilizar permanentemente em linha, em condições que permitam um acesso fácil e directo, elementos completos de identificação que incluam, nomeadamente:»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Activities needing prior authorisation must name the authority; regulated professions must give title, professional body and rules. `europe/pt/decreto-lei-n-o-7-2004-comercio/10(2)-(3)`
+- If the activity needs a prior licence, name the authority that gave it. If it is a regulated profession, show the title, the country that granted it, the professional body and the professional rules. `europe/pt/decreto-lei-n-o-7-2004-comercio/10(2)-(3)`
   - Who: Regulated activities and professions
   - Law: Decreto-Lei n.º 7/2004 (comércio eletrónico), 10(2)-(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1399&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «o regulamentada deve … indicar o … profissional e o Estado membro em que foi concedido, a entidade profissional em que se encontra inscrito, bem como referenciar as regras profissionais»
+  - «Se o prestador exercer uma actividade sujeita a um regime de autorização prévia, deve disponibilizar a informação relativa à entidade que a concedeu.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Traders offering a consumer phone line must publish the number and call price clearly on their website and written contracts, listing free and geographic or mobile lines first. `europe/pt/decreto-lei-n-o-59-2021-linhas/3`
+- If you offer consumers a phone line, show the number and the price of the call clearly on the website and in written contracts, free lines and landline or mobile numbers first. `europe/pt/decreto-lei-n-o-59-2021-linhas/3(1)-(3)`
   - Who: All traders with a consumer phone line
-  - Law: Decreto-Lei n.º 59/2021 (linhas telefónicas do consumidor), 3 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3460&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «os telef … disponibilizados, aos quais deve ser associada … e atualizada relativa ao»
+  - Law: Decreto-Lei n.º 59/2021 (linhas telefónicas do consumidor), 3(1)-(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3460&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «devem divulgar, de forma clara e visível, no respetivo sítio na Internet e nos contratos escritos com estes celebrados, o número ou números telefónicos disponibilizados, aos quais deve ser associada informação clara, visível e atualizada relativa ao preço das chamadas.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Calls to a consumer contact line may cost no more than the basic tariff; the trader must offer a free line or a geographic or mobile number. `europe/pt/decreto-lei-n-o-59-2021-linhas/4(1)-(3)`
+- A consumer calling you about a contract cannot pay more than an ordinary call. If you offer a phone line, one of them must be free or a landline or mobile number. `europe/pt/decreto-lei-n-o-59-2021-linhas/4(1)-(3)`
   - Who: All traders with a consumer phone line
   - Law: Decreto-Lei n.º 59/2021 (linhas telefónicas do consumidor), 4(1), (3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3460&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «pode ser superior ao valor da sua tarifa de base. 2 - Para efeitos do disposto no»
+  - «não pode ser superior ao valor da sua tarifa de base.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- If you offer an extra, more expensive phone line for customers, its service cannot be faster or better than the free or ordinary one. Charging too much is a very serious offence, not publishing the numbers a light one. `europe/pt/decreto-lei-n-o-59-2021-linhas/6-and-8(1)-(2)`
+  - Who: Traders with a consumer phone line
+  - Law: Decreto-Lei n.º 59/2021 (linhas telefónicas do consumidor), 6 and 8(1)-(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3460&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «não podem prestar, nesta linha adicional, um serviço manifestamente mais eficiente ou mais célere ou com melhores condições»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Missing company details, missing order information, no receipt or terms that cannot be saved cost EUR 2,500 to 50,000, up to 100,000 if repeated, and one third more for companies. ANACOM supervises unless another authority is competent. `europe/pt/decreto-lei-n-o-7-2004-comercio/35-and-37(1)-(2)(f)-(6)`
+  - Who: Every website or app offering services
+  - Law: Decreto-Lei n.º 7/2004 (comércio eletrónico), 35 and 37(1), (2)(f), (6) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1399&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Constitui contra-ordenação sancionável com coima de (euro) 2500 a (euro) 50000 a prática dos seguintes actos pelos prestadores de serviços:»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
 
 ## accessibility
 
-- E-commerce services offered to consumers must meet the accessibility requirements. `europe/pt/decreto-lei-n-o-82-2022/2(3)(g)`
+- Since 28 June 2025, websites and apps through which consumers buy online must be accessible to people with disabilities, following the requirements of this law. Micro firms offering services are exempt. `europe/pt/decreto-lei-n-o-82-2022/2(3)(g)-2(5)(b)`
   - Who: Online shops, apps selling to consumers
-  - Law: Decreto-Lei n.º 82/2022 (requisitos de acessibilidade), 2(3)(g) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3669&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «vel aos seguintes servi … g) Servi … rcio eletr»
+  - Law: Decreto-Lei n.º 82/2022 (requisitos de acessibilidade), 2(3)(g), 2(5)(b) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3669&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Sem prejuízo do disposto nos artigos 38.º e 39.º, o presente decreto-lei é aplicável aos seguintes serviços: … Serviços de comércio eletrónico.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Microenterprises providing services are exempt from the accessibility requirements. `europe/pt/decreto-lei-n-o-82-2022/2(5)(b)`
+- Micro firms that offer services (fewer than 10 people, and yearly turnover or balance sheet not over EUR 2 million) are exempt from the accessibility law. `europe/pt/decreto-lei-n-o-82-2022/2(5)(b)`
   - Who: Microenterprises providing services
   - Law: Decreto-Lei n.º 82/2022 (requisitos de acessibilidade), 2(5)(b) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3669&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «s microempresas que prestam os … previstos no … 3. 6 - O presente decreto-lei»
+  - «O presente decreto-lei não se aplica: … Às microempresas que prestam os serviços previstos no n.º 3.»
+  - Note: The size test is in the EU directive 2019/882, to whose definitions art. 3 of this law refers.
+- A covered service can only be offered if it meets the accessibility requirements. The only ways out: it would change the very nature of the service, or the burden would be disproportionate, and both must be assessed and documented. `europe/pt/decreto-lei-n-o-82-2022/4(1)-and-14(1)`
+  - Who: Service providers covered by the accessibility law
+  - Law: Decreto-Lei n.º 82/2022 (requisitos de acessibilidade), 4(1) and 14(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3669&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Os operadores económicos apenas devem colocar no mercado produtos e garantir a prestação de serviços … que cumpram os respetivos requisitos de acessibilidade previstos no presente decreto-lei»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Economic operators may only offer services that meet the accessibility requirements, subject to the disproportionate-burden and transition rules. `europe/pt/decreto-lei-n-o-82-2022/4(1)`
-  - Who: Service providers in scope
-  - Law: Decreto-Lei n.º 82/2022 (requisitos de acessibilidade), 4(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3669&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «apenas devem colocar no mercado produtos e garantir a … incluindo o atendimento e o tratamento das»
+- Publish, in writing and orally and in an accessible form, how your service meets the accessibility requirements. If it does not, fix it and tell the authority. ANACOM supervises online shops. `europe/pt/decreto-lei-n-o-82-2022/13(2)(b)-13(2)(d)-and-28(1)(a)`
+  - Who: Services covered by the accessibility law
+  - Law: Decreto-Lei n.º 82/2022 (requisitos de acessibilidade), 13(2)(b), 13(2)(d) and 28(1)(a) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3669&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Explicar de que forma os serviços cumprem os requisitos de acessibilidade aplicáveis, devendo tais informações ser disponibilizadas ao público por escrito e oralmente»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- If you claim that accessibility is too heavy a burden, write the assessment down, tell the authority, keep it for five years after the service ends, and redo it when the service changes and at least every five years. `europe/pt/decreto-lei-n-o-82-2022/14(2)-(3)-(6)-and-(8)`
+  - Who: Services claiming the exception
+  - Law: Decreto-Lei n.º 82/2022 (requisitos de acessibilidade), 14(2), (3), (6) and (8) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3669&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «devem documentar a avaliação a que se refere o número anterior e conservar os respetivos resultados durante um período de cinco anos»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Until 28 June 2030 a provider can keep using products it already lawfully used to offer the same kind of service, and service contracts signed before the law came into force stay outside it. `europe/pt/decreto-lei-n-o-82-2022/38(1)-(3)`
+  - Who: Services covered by the accessibility law
+  - Law: Decreto-Lei n.º 82/2022 (requisitos de acessibilidade), 38(1)-(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3669&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «podem continuar a prestar os serviços nele abrangidos, utilizando produtos por eles licitamente utilizados para prestar serviços semelhantes, até 28 de junho de 2030.»
+  - Note: The law came into force on 7 December 2022, the day after its publication (art. 40).
 
 ## memberships
 
-- The sports facilities regime applies also to fitness establishments, namely gyms, academies and health clubs, whatever their name. `europe/pt/decreto-lei-n-o-141-2009/3(2)`
+- Gyms, academies and health clubs, whatever they are called, must follow the law on sports facilities, like any sports facility open to the public, even if run without profit. `europe/pt/decreto-lei-n-o-141-2009/3(1)-(2)`
   - Who: Gyms, fitness clubs, health clubs
-  - Law: Decreto-Lei n.º 141/2009 (instalações desportivas), 3(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1532&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «sica (fitness), designadamente aos gin … academias ou clubes de sa … de (healthclubs), independentemente»
+  - Law: Decreto-Lei n.º 141/2009 (instalações desportivas), 3(1)-(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1532&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «aos estabelecimentos que prestam serviços desportivos na área da manutenção da condição física (fitness), designadamente aos ginásios, academias ou clubes de saúde (healthclubs)»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Lei 39/2012 governs technical responsibility for the direction and supervision of sports activities in fitness facilities (gyms, academies, health clubs). `europe/pt/lei-n-o-39-2012/Lei-n.º-39/2012-as-described-by-IPDJ`
+- Every gym, academy or health club must have at least one technical director («diretor técnico»), responsible for all its activities, and qualified fitness instructors to lead them. `europe/pt/lei-n-o-39-2012-technical/1-and-4`
+  - Who: Gyms, academies, health clubs, whatever their name
+  - Law: Lei n.º 39/2012 (technical responsibility in gyms and health clubs), 1 and 4 · [official text](https://files.diariodarepublica.pt/1s/2012/08/16600/0474804753.pdf), read 2026-12-29
+  - «Pelo menos um diretor técnico (DT) que assuma a direção e responsabilidade pelas atividades desportivas que decorrem na instalação»
+  - Note: Read in the 2012 official text, with the changes made by DL 102/2017 and DL 9/2021. The PDF is encrypted, so the quote was checked by eye. A consolidated text could not be opened.
+- Display clearly in the gym: the name of the technical director and the hours they are present, proof that there is insurance, the house rules (at reception and at the entrance to the activity areas) and the operations manual. `europe/pt/lei-n-o-39-2012-technical/16-17(2)-19(2)-and-21(2)`
   - Who: Gyms, academies, health clubs
-  - Law: Lei n.º 39/2012, Lei n.º 39/2012, as described by IPDJ · [authority](https://ipdj.gov.pt/desporto/formacao-e-certificacao/tecnico-de-exercicio-fisico), read 2026-12-29
-  - «aprova o regime da responsabilidade técnica pela direção e orientação das atividades desportivas desenvolvidas nas instalações desportivas que prestam serviços desportivos na área da manutenção da condição física (fitness)»
-  - Note: The law text itself could not be opened in a form the checker reads (official PDF is AES-encrypted).
-- **Not read.** Lei 39/2012 consolidated text not readable (encrypted PDF, script-only site); only the IPDJ description and amending decrees were read.
+  - Law: Lei n.º 39/2012 (technical responsibility in gyms and health clubs), 16, 17(2), 19(2) and 21(2) · [official text](https://files.diariodarepublica.pt/1s/2012/08/16600/0474804753.pdf), read 2026-12-29
+  - «devem ser afixados, em local bem visível para os utentes, a identificação do ou dos DT e o horário de permanência daquele ou daqueles na mesma»
+  - Note: Read in the 2012 official text, with the changes made by DL 102/2017 and DL 9/2021. The PDF is encrypted, so the quote was checked by eye. A consolidated text could not be opened.
+- A gym must have the sports insurance required by law for its users. `europe/pt/lei-n-o-39-2012-technical/17(1)`
+  - Who: Gyms, academies, health clubs
+  - Law: Lei n.º 39/2012 (technical responsibility in gyms and health clubs), 17(1) · [official text](https://files.diariodarepublica.pt/1s/2012/08/16600/0474804753.pdf), read 2026-12-29
+  - «As instalações desportivas onde decorram atividades abrangidas pela presente lei devem dispor de um seguro nos termos do disposto no artigo 14.º do Decreto-Lei n.º 10/2009, de 12 de janeiro»
+  - Note: The cover is set in DL 10/2009, not opened here. Read in the 2012 official text, with the changes made by DL 102/2017 and DL 9/2021. The PDF is encrypted, so the quote was checked by eye. A consolidated text could not be opened.
+- A gym may refuse entry or ask someone to leave if they refuse to pay without a good reason, behave badly, cause disturbance, steal or are violent. `europe/pt/lei-n-o-39-2012-technical/20`
+  - Who: Gyms, academies, health clubs
+  - Law: Lei n.º 39/2012 (technical responsibility in gyms and health clubs), 20 · [official text](https://files.diariodarepublica.pt/1s/2012/08/16600/0474804753.pdf), read 2026-12-29
+  - «pode ser impedido o acesso ou permanência nas instalações desportivas a quem se recuse, sem causa legítima, pagar os serviços utilizados ou consumidos»
+  - Note: Read in the 2012 official text, with the changes made by DL 102/2017 and DL 9/2021. The PDF is encrypted, so the quote was checked by eye. A consolidated text could not be opened.
+- A gym must not recommend or sell doping substances or methods. `europe/pt/lei-n-o-39-2012-technical/18`
+  - Who: Gyms, academies, health clubs, their staff
+  - Law: Lei n.º 39/2012 (technical responsibility in gyms and health clubs), 18 · [official text](https://files.diariodarepublica.pt/1s/2012/08/16600/0474804753.pdf), read 2026-12-29
+  - «é vedado recomendar ou comercializar quaisquer substâncias ou métodos que constem da lista de substâncias e métodos proibidos»
+  - Note: Read in the 2012 official text, with the changes made by DL 102/2017 and DL 9/2021. The PDF is encrypted, so the quote was checked by eye. A consolidated text could not be opened.
+- Opening a gym without a qualified technical director, hiring instructors without a title, or having no insurance is a very serious economic offence. Selling doping substances is serious. Not displaying the required documents is light. `europe/pt/lei-n-o-39-2012-art-23-as/23(1)-(3)`
+  - Who: Gyms, academies, health clubs
+  - Law: Lei n.º 39/2012, art. 23, as rewritten by DL n.º 9/2021, art. 6, 23(1)-(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3420&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Os artigos 23.º e 29.º da Lei n.º 39/2012, de 28 de agosto, na sua redação atual, passam a ter a seguinte redação: … Constitui contraordenação económica muito grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):»
+  - Note: DL 9/2021 lists the offences by letter; the letters were read in the 2012 text of Lei 39/2012.
+- Before opening a gym, file a prior notice with the town council through the online one-stop desk, with a declaration that all requirements are met and the house rules, safety instructions and evacuation plan. The receipt is your licence. It lapses after six months closed. `europe/pt/decreto-lei-n-o-141-2009/18(1)-18(4)-and-19(1)(a)`
+  - Who: Gyms and sports facilities
+  - Law: Decreto-Lei n.º 141/2009 (instalações desportivas), 18(1), 18(4) and 19(1)(a) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1532&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «deve apresentar uma mera comunicação prévia à câmara municipal, através do balcão único eletrónico dos serviços»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- **Not read.** The site needs a browser with scripts. The 2012 official text, DL 102/2017 and DL 9/2021 were read one by one; another amendment would not have been noticed.
+- **Not read.** Not opened. Lei 39/2012, art. 17, orders the insurance; the minimum cover is in DL 10/2009.
 
 ## sector-duties
 
-- Fitness instructors need the Técnico de Exercício Físico professional title from IPDJ, valid for five years and renewable with continuing training credits. `europe/pt/lei-n-o-39-2012/Lei-n.º-39/2012-and-Portaria-36/2014-as-described-by-IPDJ`
+- Technical directors and fitness instructors need the professional title issued by IPDJ. It lasts five years and is renewed with at least 5 training credits earned in that time. A contract with an instructor or director who has no valid title is void. `europe/pt/lei-n-o-39-2012-and-portaria-n-o/Lei-39/2012-arts-9-11(1)-14(2);-Portaria-36/2014-art.-4`
   - Who: Gyms and fitness instructors
-  - Law: Lei n.º 39/2012, Lei n.º 39/2012 and Portaria 36/2014, as described by IPDJ · [authority](https://ipdj.gov.pt/desporto/formacao-e-certificacao/tecnico-de-exercicio-fisico), read 2026-12-29
-  - «tem a validade de 5 anos, renovável por períodos idênticos, através da obtenção de unidades de crédito de formação continua»
-- A fitness facility's internal regulation need not be signed by the technical director if issued through the official electronic platform. `europe/pt/decreto-lei-n-o-102-2017/Lei-39/2012-art.-19(3)-as-amended`
+  - Law: Lei n.º 39/2012 and Portaria n.º 36/2014, Lei 39/2012, arts 9, 11(1), 14(2); Portaria 36/2014, art. 4 · [authority](https://ipdj.gov.pt/desporto/formacao-e-certificacao/tecnico-de-exercicio-fisico), read 2026-12-29
+  - «é um documento oficial, individual e pessoal (em formato digital) que habilita e regula o exercício das funções»
+  - Note: Quote from the IPDJ page; the law and the Portaria were read in their official, encrypted PDFs. Not covered (art. 2): federations, schools, health and spa units under medical supervision, hotel gyms for guests only.
+- The gym's house rules must be signed by the technical director, unless they are produced through the official electronic platform. `europe/pt/decreto-lei-n-o-102-2017-art-2/2`
   - Who: Gyms, fitness facilities
-  - Law: Decreto-Lei n.º 102/2017, Lei 39/2012, art. 19(3), as amended · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2763&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «o ser assinado pelo DT, caso seja emitido … da plataforma … referida no artigo»
+  - Law: Decreto-Lei n.º 102/2017, art. 2 (new art. 19(3) of Lei n.º 39/2012), 2 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2763&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «o regulamento a que se refere o n.º 1 pode não ser assinado pelo DT, caso seja emitido através da plataforma eletrónica»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- A provider receiving an order placed solely by electronic means must acknowledge it electronically without undue delay, except for immediate online delivery. `europe/pt/decreto-lei-n-o-7-2004-comercio/29(1)-(3)`
-  - Who: Online shops, apps
-  - Law: Decreto-Lei n.º 7/2004 (comércio eletrónico), 29(1)-(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1399&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «deve acusar a recep … igualmente por meios … salvo acordo em … com a parte que»
-  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Intermediary service providers must comply within the set deadline with orders of courts or competent authorities under the Digital Services Act regime. `europe/pt/lei-n-o-12-a-2026-execucao-do/2`
+- Hosting services, platforms and marketplaces must obey, within the deadline given, orders from courts or competent authorities to act on illegal content or to give information about users. `europe/pt/lei-n-o-12-a-2026-execucao-do/2(a)-(c)`
   - Who: Marketplaces, platforms, hosting
-  - Law: Lei n.º 12-A/2026 (execução do Regulamento dos Serviços Digitais), 2 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=4004&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «no prazo nelas fixado, das autoridades judici … ou entidades administrativas competentes para, nos termos legalmente previstos: a) Atuarem sobre»
+  - Law: Lei n.º 12-A/2026 (execução do Regulamento dos Serviços Digitais), 2(a)-(c) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=4004&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Os prestadores de serviços intermediários têm a obrigação de cumprir as determinações, no prazo nelas fixado, das autoridades judiciárias ou entidades administrativas competentes»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Techniques that deliberately shorten a consumer good's useful life to drive replacement or renewal are banned. `europe/pt/lei-n-o-24-96-lei-de-defesa-do/9(7)`
-  - Who: Sellers and service providers
-  - Law: Lei n.º 24/96 (Lei de Defesa do Consumidor), 9(7) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=726&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «cnicas que visem reduzir deliberadamente a … de um bem de consumo a fim de estimular ou aumentar a»
+- It is discrimination to refuse goods, services or access to premises, or to limit the use of new technologies, because of a person's disability. Fine: 20 to 30 monthly minimum wages for companies, 5 to 10 for individuals. `europe/pt/lei-n-o-46-2006-disability/4(a)-(e)-(m)-and-9(1)-(2)`
+  - Who: Everyone offering goods or services
+  - Law: Lei n.º 46/2006 (disability discrimination), 4(a), (e), (m) and 9(1)-(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3477&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «A recusa de fornecimento ou o impedimento de fruição de bens ou serviços;»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Adverts for courses must say the kind of course under its official name, how long it lasts, and «sem reconhecimento oficial» if no official body recognises it. `europe/pt/codigo-da-publicidade-decreto/22(a)-(b)`
+  - Who: Schools, instructor courses, online academies
+  - Law: Código da Publicidade (Decreto-Lei n.º 330/90), 22(a)-(b) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=390&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «A expressão 'sem reconhecimento oficial', sempre que este não tenha sido atribuído pelas entidades oficiais competentes.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Do not advertise medical treatments or medicines that need a prescription, except in technical publications for health professionals. `europe/pt/codigo-da-publicidade-decreto/19`
+  - Who: Clinics, health and weight-loss apps, influencers
+  - Law: Código da Publicidade (Decreto-Lei n.º 330/90), 19 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=390&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «É proibida a publicidade a tratamentos médicos e a medicamentos que apenas possam ser obtidos mediante receita médica»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Alcohol adverts may not link drinking with sport or physical exercise. Adverts for events where minors take part, sports included, may not show or mention an alcohol brand, and the venue may not display one. `europe/pt/codigo-da-publicidade-decreto/17(1)(f)-17(5)-and-17(6)`
+  - Who: Clubs, event organisers, sponsors
+  - Law: Código da Publicidade (Decreto-Lei n.º 330/90), 17(1)(f), 17(5) and 17(6) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=390&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «de quaisquer eventos em que participem menores, designadamente actividades desportivas, culturais, recreativas ou outras, não devem exibir ou fazer qualquer menção, implícita ou explícita, a marca ou marcas de bebidas alcoólicas.»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- ANACOM is the Digital Services Coordinator: users can complain to it about platforms and hosting services. Breaches of the Digital Services Act cost up to 6% of worldwide yearly turnover, or 1% for the lesser ones, halved for negligence. `europe/pt/lei-n-o-12-a-2026-execucao-do/5(1)-11(1)-and-20(1)-(3)`
+  - Who: Marketplaces, platforms, hosting
+  - Law: Lei n.º 12-A/2026 (execução do Regulamento dos Serviços Digitais), 5(1), 11(1) and 20(1)-(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=4004&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «A Autoridade Nacional de Comunicações é designada como autoridade administrativa competente e como Coordenador dos Serviços Digitais»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- No national rule found. No Portuguese rule applying the new EU directives on consumer credit (2023/2225) and on repair (2024/1799) was found. Looked in: [1](D), [2](L), [3]( ), [4](1), [5](3), [6](3), [7](/), [8](2), [9](0), [10](0), [11](9), [12]( ), [13]((), [14](l), [15](a), [16](s), [17](t), [18]( ), [19](c), [20](h), [21](a), [22](n), [23](g), [24](e), [25](d), [26]( ), [27](b), [28](y), [29]( ), [30](D), [31](L), [32]( ), [33](1), [34](0), [35](3), [36](/), [37](2), [38](0), [39](2), [40](5), [41]()), [42]( ), [43](a), [44](n), [45](d), [46]( ), [47](D), [48](L), [49]( ), [50](8), [51](4), [52](/), [53](2), [54](0), [55](2), [56](1), [57](,), [58]( ), [59](c), [60](o), [61](n), [62](s), [63](o), [64](l), [65](i), [66](d), [67](a), [68](t), [69](e), [70](d), [71]( ), [72](t), [73](e), [74](x), [75](t), [76](s)
 
 ## ai
 
-- Use of AI must respect fundamental rights and balance explainability, safety, transparency and responsibility. `europe/pt/lei-n-o-27-2021-carta-portuguesa/9(1)`
+- AI must be used with respect for fundamental rights, balancing explainability, safety, transparency and responsibility, with steps to avoid bias and discrimination. It is a general principle: the law sets no fine for it. `europe/pt/lei-n-o-27-2021-carta-portuguesa/9(1)`
   - Who: Developers and users of AI
   - Law: Lei n.º 27/2021 (Carta Portuguesa de Direitos Humanos na Era Digital), 9(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3446&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «Uso da intelig … artificial e de … artificial deve ser orientada pelo respeito dos direitos fundamentais, garantindo um justo»
-  - Note: No national law designating AI Act authorities or penalties was found as of 29 December 2026; a government announcement naming ANACOM is reported but not formalised. Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Decisions with significant impact taken by algorithms must be communicated to those concerned and be appealable and auditable, as provided by law. `europe/pt/lei-n-o-27-2021-carta-portuguesa/9(2)`
-  - Who: Automated decision-making
+  - «A utilização da inteligência artificial deve ser orientada pelo respeito dos direitos fundamentais, garantindo um justo equilíbrio entre os princípios da explicabilidade, da segurança, da transparência e da responsabilidade»
+  - Note: No Portuguese law naming the AI Act authorities or fines was found by 29 December 2026.
+- Decisions made with algorithms that seriously affect a person must be communicated to them, be open to challenge and be auditable, as the law provides. `europe/pt/lei-n-o-27-2021-carta-portuguesa/9(2)`
+  - Who: Anyone taking automated decisions about people
   - Law: Lei n.º 27/2021 (Carta Portuguesa de Direitos Humanos na Era Digital), 9(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3446&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «es com impacto significativo na esfera dos … que sejam tomadas mediante o uso de algoritmos devem ser comunicadas aos interessados, sendo»
+  - «As decisões com impacto significativo na esfera dos destinatários que sejam tomadas mediante o uso de algoritmos devem ser comunicadas aos interessados, sendo suscetíveis de recurso e auditáveis, nos termos previstos na lei.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- No national rule found. No law naming the Portuguese AI Act authorities or setting fines was found. The press reported a government announcement naming ANACOM; no act makes it formal. Looked in: [1](L), [2](e), [3](i), [4]( ), [5](2), [6](7), [7](/), [8](2), [9](0), [10](2), [11](1), [12]( ), [13](a), [14](n), [15](d), [16]( ), [17](L), [18](e), [19](i), [20]( ), [21](1), [22](2), [23](-), [24](A), [25](/), [26](2), [27](0), [28](2), [29](6), [30](,), [31]( ), [32](c), [33](o), [34](n), [35](s), [36](o), [37](l), [38](i), [39](d), [40](a), [41](t), [42](e), [43](d), [44]( ), [45](t), [46](e), [47](x), [48](t), [49](s), [50](,), [51]( ), [52](a), [53](n), [54](d), [55]( ), [56](t), [57](h), [58](e), [59]( ), [60](p), [61](r), [62](e), [63](s), [64](s)
 
 ## consumer-sanctions
 
-- Unfair commercial practices are a serious economic offence; for EU-wide infringements without turnover data the fine can reach EUR 2,000,000. `europe/pt/decreto-lei-n-o-57-2008-praticas/21(1)-(3)`
+- An unfair commercial practice is a serious economic offence. For infringements spread over several EU countries and handled in a joint action, the maximum is 4% of yearly turnover in those countries, or EUR 2 million if turnover is unknown. `europe/pt/decreto-lei-n-o-57-2008-praticas/21(1)-(3)`
   - Who: All traders
   - Law: Decreto-Lei n.º 57/2008 (práticas comerciais desleais), 21(1)-(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1067&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «do disposto nos artigos … constitui contraordena … nos termos do Regime … de 2 000 000 (euro). 4 - Na … da coima a aplicar pela … previstas no presente decreto-lei, o decisor tem em conta, para»
+  - «A violação do disposto nos artigos 4.º a 12.º constitui contraordenação económica grave … corresponde a 4 /prct. do volume de negócios anual do infrator nos Estados-Membros em causa»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Breaching the complaints-book duties is a serious or light economic offence; refusing the book when police are called is very serious. `europe/pt/decreto-lei-n-o-156-2005-livro/9`
+- Complaints book: not having it, refusing it or not linking the electronic one is a serious offence. No visible notice or no answer in 15 working days is a light one. Refusing it so that the police are called is very serious. `europe/pt/decreto-lei-n-o-156-2005-livro/9(1)-(3)`
   - Who: All suppliers
-  - Law: Decreto-Lei n.º 156/2005 (livro de reclamações), 9 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=737&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «acrescida da ocorr … prevista no n … 4 do mesmo artigo, constitui contraordena … mica muito grave»
+  - Law: Decreto-Lei n.º 156/2005 (livro de reclamações), 9(1)-(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=737&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «A violação do disposto na alínea b) do n.º 1 do artigo 3.º, acrescida da ocorrência da situação prevista no n.º 4 do mesmo artigo, constitui contraordenação económica muito grave»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- Making available products or services that fail the accessibility requirements, or omitting the required assessment, is an administrative offence. `europe/pt/decreto-lei-n-o-82-2022/29(1)(a)-(b)`
+- Offering a service that does not meet the accessibility requirements, or skipping the assessment, is a very serious offence: fine of EUR 2,000 to 3,740.98 for individuals and EUR 24,000 to 44,891.81 for companies. Other breaches: EUR 650 to 1,500 and EUR 12,000 to 24,000. `europe/pt/decreto-lei-n-o-82-2022/29(1)-(4)`
   - Who: Operators in scope
-  - Law: Decreto-Lei n.º 82/2022 (requisitos de acessibilidade), 29(1)(a)-(b) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3669&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
-  - «o satisfa … os requisitos de acessibilidade constantes do presente decreto-lei, em»
+  - Law: Decreto-Lei n.º 82/2022 (requisitos de acessibilidade), 29(1)-(4) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3669&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «A disponibilização no mercado, por qualquer operador económico, de produtos e serviços que não satisfaçam os requisitos de acessibilidade constantes do presente decreto-lei, em violação do artigo 4.º;»
+  - Note: The top amounts are the general maximum of DL 433/82, art. 17(1)-(2), to which this law refers; read in its consolidated text.
+- Using an always-banned standard term is a very serious economic offence. For infringements across EU countries in a joint action the maximum is 4% of yearly turnover there, or EUR 2 million if turnover is unknown. `europe/pt/decreto-lei-n-o-446-85-clausulas/34-A(1)-(3)`
+  - Who: Everyone using standard terms
+  - Law: Decreto-Lei n.º 446/85 (cláusulas contratuais gerais), 34-A(1)-(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=837&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «a utilização de cláusulas absolutamente proibidas nos contratos, incluindo as previstas nos artigos 18.º e 21.º»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Fines for economic offences by company size (micro under 10 staff, small, medium, large from 250). Light: from EUR 250-1,500 to 1,500-12,000. Serious: from 1,700-3,000 to 12,000-24,000. Very serious: from 3,000-11,500 to 24,000-90,000. Individuals pay less. `europe/pt/decreto-lei-n-o-9-2021-rjce/annex-18-and-19(1)`
+  - Who: Every business selling to consumers
+  - Law: Decreto-Lei n.º 9/2021 (RJCE, economic offences), annex, 18 and 19(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3420&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Contraordenação muito grave: i) Tratando-se de pessoa singular, de (euro) 2 000,00 a (euro) 7 500,00; ii) Tratando-se de microempresa, de (euro) 3 000,00 a (euro) 11 500,00;»
+  - Note: Individuals: light 150-500, serious 650-1,500, very serious 2,000-7,500.
+- Fines for serious and very serious offences double if they harmed people's health or safety, or if the gain was above the maximum fine. They are halved for negligence, and can be halved if you repaired the damage and stopped in time. `europe/pt/decreto-lei-n-o-9-2021-rjce/annex-8(2)-22-and-23`
+  - Who: Every business selling to consumers
+  - Law: Decreto-Lei n.º 9/2021 (RJCE, economic offences), annex, 8(2), 22 and 23 · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3420&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «são elevados para o dobro quando: a) Pela sua ação ou omissão, o agente tenha causado dano na saúde ou segurança das pessoas ou bens;»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Distance sales: charging for unordered goods or not refunding an undelivered order is very serious. Missing information, a wrong order button or no refund after withdrawal is serious. Late delivery is light. Joint EU actions: up to 4% of yearly turnover. `europe/pt/decreto-lei-n-o-24-2014/31(1)-(5)`
+  - Who: Online, phone and off-premises sellers
+  - Law: Decreto-Lei n.º 24/2014 (contratos à distância e fora do estabelecimento), 31(1)-(5) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2062&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «Constitui contraordenação económica muito grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE), a violação ao disposto nos n.os 2 e 3 do artigo 19.º e no n.º 1 do artigo 28.º»
+  - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
+- Breaking the Advertising Code costs EUR 1,750 to 3,750 for individuals and EUR 3,500 to 45,000 for companies, for example for hidden, false or child-targeting adverts. `europe/pt/codigo-da-publicidade-decreto/34(1)(a)`
+  - Who: Advertisers, agencies, media
+  - Law: Código da Publicidade (Decreto-Lei n.º 330/90), 34(1)(a) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=390&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
+  - «De 1750 (euro) a 3750 (euro) ou de 3500 (euro) a 45 000 (euro), consoante o infrator seja pessoa singular ou coletiva»
+  - Note: For alcohol, medicines, testimonials and courses the amounts are still written in escudos (art. 34(1)(b)-(c)).

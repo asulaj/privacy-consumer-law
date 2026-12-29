@@ -7,8 +7,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | Place | Rule | Who | Article |
 |---|---|---|---|
 | [Austria](../europe/at.md) | The Datenschutzbehörde is the GDPR supervisory authority (https://dsb.gv.at). Consumer law is enforced through courts and qualified bodies such as VKI and the Arbeiterkammer; marketing and cookie rules by telecom authorities. | All | § 18(1) |
-| [Belgium](../europe/be.md) | The Data Protection Authority (APD/GBA) supervises GDPR and data-protection laws across Belgium. | All controllers and processors | 4 § 1 |
-| [Belgium](../europe/be.md) | Anyone may file a written, dated and signed complaint with the Data Protection Authority. | Data subjects and others | 58 |
+| [Belgium](../europe/be.md) | no national rule found | | |
 | [Bulgaria](../europe/bg.md) | The Commission for Personal Data Protection (КЗЛД) is the independent supervisory authority for the GDPR and the national act. | everyone processing personal data | чл. 6(1) |
 | [Bulgaria](../europe/bg.md) | The Commission for Consumer Protection (КЗП), a collegial body under the Minister of Economy, is the consumer enforcement authority. | traders selling to consumers | чл. 165(1) |
 | [Croatia](../europe/hr.md) | The data protection authority is AZOP (Agencija za zaštitu osobnih podataka), an independent state body based in Zagreb. | All controllers and processors. | 4 |
@@ -49,8 +48,8 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Norway](../europe/no.md) | Datatilsynet is the data protection supervisory authority; Personvernnemnda hears appeals against its decisions. | all controllers and processors | §§ 20, 22 |
 | [Norway](../europe/no.md) | Forbrukertilsynet (Consumer Authority) and Markedsrådet (Market Council) supervise commercial practices and standard terms; Markedsrådet decisions cannot be appealed administratively. | all traders selling to consumers | §§ 32, 35, 37 |
 | [Poland](../europe/pl.md) | The President of UOKiK may decide that a standard term is unfair and ban it; the authority also pursues practices harming collective consumer interests. | Traders using standard terms with consumers. | 23b(1) |
-| [Portugal](../europe/pt.md) | The CNPD is the national data protection supervisory authority under the GDPR and Lei 58/2019. | All controllers and processors | 3 |
-| [Portugal](../europe/pt.md) | ASAE (or the sector authority) inspects and prosecutes unfair commercial practices; for advertising offences the fine is imposed by the Director-General of the Consumer. | All traders | 21(8), 21(10) |
+| [Portugal](../europe/pt.md) | The CNPD is the data protection authority in Portugal, under the GDPR and Lei 58/2019. | All controllers and processors | 3 |
+| [Portugal](../europe/pt.md) | ASAE, or the authority of the sector, inspects and prosecutes unfair commercial practices. Fines are set by the head of ASAE or of the sector authority, and for advertising by the Director-General of the Consumer (DGC). | All traders | 21(8) and 21(10) |
 | [Romania](../europe/ro.md) | ANSPDCP (the data protection authority) investigates and fines cookie breaches under Legea 506/2004 and GDPR breaches. | Any website operator | 14.10.2025 |
 | [Romania](../europe/ro.md) | The National Authority for Consumer Protection (ANPC) and, for some telecom matters, ANCOM find and sanction consumer-rights breaches. | Traders selling to consumers | 28(1) |
 | [Slovakia](../europe/sk.md) | The Slovak Trade Inspection (SOI) is one of the consumer supervisory bodies, alongside sector regulators such as the National Bank of Slovakia. | traders | § 26 ods. 1 |

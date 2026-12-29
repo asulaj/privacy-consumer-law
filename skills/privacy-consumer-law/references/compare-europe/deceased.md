@@ -39,9 +39,10 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Netherlands](../europe/nl.md) | The UAVG has no rule on the deceased's data. Care providers must give file access after death only to listed persons, such as someone consented to or with a weighty, plausibly harmed interest. | Care providers | Art. 458a(1) |
 | [Norway](../europe/no.md) | no national rule found | | |
 | [Poland](../europe/pl.md) | no national rule found | | |
-| [Portugal](../europe/pt.md) | Data of deceased persons stays protected when it is special category data or concerns private life, image or communications. | All controllers | 17(1) |
-| [Portugal](../europe/pt.md) | The rights over such data are exercised by the person the deceased designated or, failing that, by the heirs. | All controllers; heirs | 17(2) |
-| [Portugal](../europe/pt.md) | A person may, during life, rule out the exercise of those rights after death. | All controllers | 17(3) |
+| [Portugal](../europe/pt.md) | A dead person's data stays protected when it is health or other special data, or concerns private life, image or communications. Data the person had clearly made public, and the other cases of GDPR 9(2), are left out. | All controllers | 17(1) |
+| [Portugal](../europe/pt.md) | Access, correction and erasure of that data can be asked by the person the deceased named, or, if nobody was named, by the heirs. | All controllers; heirs | 17(2) |
+| [Portugal](../europe/pt.md) | A person can decide while alive that nobody may use those rights after their death. | All controllers | 17(3) |
+| [Portugal](../europe/pt.md) | Any heir can ask for a dead person's data to be erased, unless that person decided otherwise. Social network profiles cannot be removed by heirs if the person left the service an instruction to keep them. | Apps with accounts and profiles | 13(2) and 18(1)-(2) |
 | [Romania](../europe/ro.md) | The memory of a dead person is protected like the image and reputation of a living one. | Anyone publishing about deceased persons | 79 |
 | [Romania](../europe/ro.md) | Publishing health data or treatment images of a deceased person without consent of the family or entitled persons can breach private life. | Anyone holding health information | 74(g) |
 | [Slovakia](../europe/sk.md) | From 1 January 2027, as before, the GDPR and the national act do not apply to data of dead people. **[adopted, applies 2027-01-01]** | all controllers | § 2 ods. 2 |

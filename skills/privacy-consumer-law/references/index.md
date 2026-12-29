@@ -13,8 +13,8 @@ Generated from the data files: do not edit.
 
 ## EU and EEA countries
 
-- [Austria](europe/at.md): 101 rules, 1 opinions, 0 not read. Checked 2026-12-29
-- [Belgium](europe/be.md): 116 rules, 2 opinions, 2 not read. Checked 2026-12-29
+- [Austria](europe/at.md): 103 rules, 1 opinions, 0 not read. Checked 2026-12-29
+- [Belgium](europe/be.md): 230 rules, 2 opinions, 2 not read. Checked 2026-12-29
 - [Bulgaria](europe/bg.md): 104 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Croatia](europe/hr.md): 83 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Cyprus](europe/cy.md): 53 rules, 2 opinions, 2 not read. Checked 2026-12-29
@@ -37,7 +37,7 @@ Generated from the data files: do not edit.
 - [Netherlands](europe/nl.md): 112 rules, 1 opinions, 1 not read. Checked 2026-12-29
 - [Norway](europe/no.md): 94 rules, 2 opinions, 0 not read. Checked 2026-12-29
 - [Poland](europe/pl.md): 107 rules, 1 opinions, 0 not read. Checked 2026-12-29
-- [Portugal](europe/pt.md): 133 rules, 3 opinions, 3 not read. Checked 2026-12-29
+- [Portugal](europe/pt.md): 223 rules, 3 opinions, 4 not read. Checked 2026-12-29
 - [Romania](europe/ro.md): 101 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Slovakia](europe/sk.md): 84 rules, 1 opinions, 1 not read. Checked 2026-12-29
 - [Slovenia](europe/si.md): 116 rules, 1 opinions, 0 not read. Checked 2026-12-29

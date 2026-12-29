@@ -703,6 +703,30 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "price-change",
+   "rule": "A clause that raises the price when the company's costs rise is not valid if the company itself decides those costs. Here: how much a streaming service bids for sports rights. The reason for the change must come from outside.",
+   "applies_to": "Subscriptions with consumers",
+   "law": "OGH 8 Ob 145/24t (28 March 2025), sports streaming terms",
+   "article": "para 76",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Justiz/JJT_20250328_OGH0002_0080OB00145_24T0000_000/JJT_20250328_OGH0002_0080OB00145_24T0000_000.html",
+   "quote": "Weil er vom Willen der Beklagten abhängig ist, somit gerade nicht (nur) „von außen“ kommt, verstößt die Klausel gegen § 6 Abs 1 Z 5 KSchG.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "price-change",
+   "rule": "A clause that follows an index must lower the price when the index falls, as clearly as it raises it. An unclear clause is read in the way that is worst for the customer, and the whole clause falls.",
+   "applies_to": "Subscriptions with consumers",
+   "law": "OGH 8 Ob 145/24t (28 March 2025), sports streaming terms",
+   "article": "paras 84-86",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Justiz/JJT_20250328_OGH0002_0080OB00145_24T0000_000/JJT_20250328_OGH0002_0080OB00145_24T0000_000.html",
+   "quote": "Die Klausel ist damit wegen Verletzung des Erfordernisses der Zweiseitigkeit von Preisgleitklauseln nach § 6 Abs 1 Z 5 KSchG unzulässig",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "price-reduction",
    "rule": "Price reductions on goods must show the lowest price of the previous 30 days in the same sales channel; for stepwise reductions, the lowest price before the first step.",
    "applies_to": "Traders of goods (not services); short-life goods exempt in part",

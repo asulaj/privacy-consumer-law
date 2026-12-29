@@ -56,8 +56,8 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Poland](../europe/pl.md) | A consumer is a natural person acting with a business in a matter not directly linked to their trade or profession. | General definition. | 22[1] |
 | [Poland](../europe/pl.md) | A sole trader whose contract, though linked to the business, is not professional for them (judged by registered activity) gets the withdrawal and conformity rules of chapters 4, 5a and 5b. | Natural persons running a business (CEIDG). | 7aa(1) |
 | [Poland](../europe/pl.md) | The same sole traders are also protected against unfair terms. | Natural persons running a business. | 385[5](1) |
-| [Portugal](../europe/pt.md) | For distance and off-premises contracts, a consumer is a natural person acting for purposes outside their trade, business, craft or profession. | All traders | 3(e) |
-| [Portugal](../europe/pt.md) | The Consumer Protection Law covers anyone who receives goods, services or rights for non-professional use from someone pursuing an economic activity for profit. | All traders | 2(1) |
+| [Portugal](../europe/pt.md) | For online, phone and off-premises contracts, a consumer is a natural person acting outside their trade, business, craft or profession. | All traders | 3(e) |
+| [Portugal](../europe/pt.md) | For the general consumer law, a consumer is anyone who gets goods, services or rights for non-professional use from someone who runs an economic activity professionally, for gain. | All traders | 2(1) |
 | [Romania](../europe/ro.md) | A consumer is a natural person, or a group of natural persons organised in an association, acting outside a trade or profession; companies and sole-trader business purchases are excluded. | Consumer protection law generally | 2(2) |
 | [Romania](../europe/ro.md) | For unfair terms the consumer likewise includes associations of natural persons. | Unfair-terms protection | 2(1) |
 | [Slovakia](../europe/sk.md) | A consumer is a natural person acting outside business or profession; companies and associations are not consumers. **[in force, changes 2027-07-01]** | all traders | § 52 ods. 4 |

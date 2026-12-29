@@ -15,7 +15,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Belgium](../europe/be.md) | Incapacity makes the contract relatively null unless the law says otherwise: only the protected party can rely on it. | Contracts with minors | 5.42 |
 | [Belgium](../europe/be.md) | A minor may have any contract annulled for lesion (a disadvantageous imbalance), except where it results from a purely chance, unforeseen event. | Contracts with minors | 5.43 |
 | [Belgium](../europe/be.md) | A minor merely declaring to be of age does not prevent annulment: self-declared age protects nobody. | Online sign-ups | 5.44 |
-| [Belgium](../europe/be.md) | Children remain under parental authority until majority or emancipation; parents act for them. | Services for minors | 372 |
+| [Belgium](../europe/be.md) | Parents who share parental authority represent the child together. A third party in good faith may assume that one parent acting alone has the other's agreement. | Services that contract with parents for a child | 376 |
 | [Bulgaria](../europe/bg.md) | Full legal capacity starts at 18. | everyone contracting with individuals | чл. 2 |
 | [Bulgaria](../europe/bg.md) | Children under 14 cannot make legal acts; their parents or guardians act for them. | shops, apps, gyms, courses with under-14 users | чл. 3 |
 | [Bulgaria](../europe/bg.md) | From 14 to 18 a minor acts with a parent's or curator's consent, but alone may make ordinary small transactions for current needs and dispose of what they earned by their own work. | anyone contracting with 14 to 17 year olds | чл. 4 |
@@ -111,13 +111,13 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Poland](../europe/pl.md) | From 13 to 17 capacity is limited. | Minors aged 13 to 17. | 15 |
 | [Poland](../europe/pl.md) | A contract made by a 13-17 year old without the parent's consent stays in suspense until the parent ratifies it, or the minor does after turning 18; the trader may set the parent a deadline. | Contracts and subscriptions with minors aged 13 to 17. | 18 |
 | [Poland](../europe/pl.md) | A 13-17 year old may alone make everyday small purchases, spend their own earnings, and deal freely with items a parent gave them to use. | Minors aged 13 to 17. | 20-22 |
-| [Portugal](../europe/pt.md) | A minor is anyone who has not completed 18 years. | Everyone; age 18 | 122 |
-| [Portugal](../europe/pt.md) | Unless the law says otherwise, minors lack capacity to exercise rights. | Minors under 18 | 123 |
-| [Portugal](../europe/pt.md) | A minor aged 16 or over may validly manage and dispose of goods acquired through their own work. | Ages 16 and 17 with earnings | 127(1)(a) |
-| [Portugal](../europe/pt.md) | A minor's everyday transactions within their natural capacity, involving only small expenses, are valid. | Traders selling low-value everyday items to minors (13, 14, 15, 16, 17) | 127(1)(b) |
-| [Portugal](../europe/pt.md) | A minor's contract can be annulled by the parent or guardian within one year of learning of it (never after majority), or by the minor within one year of turning 18. | Traders contracting with minors | 125(1) |
-| [Portugal](../europe/pt.md) | A minor who deceitfully passed as an adult to make the contract cannot ask for its annulment. | Traders misled about age | 126 |
-| [Portugal](../europe/pt.md) | Turning 18 gives full capacity to exercise rights and to dispose of one's person and property. | Everyone; age 18 | 130 |
+| [Portugal](../europe/pt.md) | A minor is anyone who has not yet turned 18. | Everyone; age 18 | 122 |
+| [Portugal](../europe/pt.md) | Unless the law says otherwise, minors cannot make binding contracts on their own. | Minors under 18 | 123 |
+| [Portugal](../europe/pt.md) | From 16, a minor can validly manage and spend what they earned with their own work. | Ages 16 and 17 with earnings | 127(1)(a) |
+| [Portugal](../europe/pt.md) | A minor can validly make small everyday purchases that they are mature enough to understand. The law sets no age and no amount: a yearly gym contract or a costly subscription is not «small». | Traders selling low-value everyday things to minors of any age | 127(1)(b) |
+| [Portugal](../europe/pt.md) | A minor's contract can be cancelled by a parent or guardian within one year of learning of it, until the minor turns 18, or by the minor within one year of turning 18. It becomes safe if a parent, or the minor once 18, confirms it. | Traders contracting with minors | 125(1)-(2) |
+| [Portugal](../europe/pt.md) | A minor who tricked the trader into believing they were an adult cannot ask to cancel the contract. A simple false tick may not be enough: the law asks for deceit. | Traders misled about age | 126 |
+| [Portugal](../europe/pt.md) | From 18 a person can make any contract alone. | Everyone; age 18 | 130 |
 | [Romania](../europe/ro.md) | Majority and full capacity to contract start at 18 (a married minor gains full capacity earlier, art. 39). | Everyone | 38 |
 | [Romania](../europe/ro.md) | Children under 14 have no capacity: their legal representatives contract for them; alone they may only make small, everyday acts performed on the spot (and conservation acts). | Minors under 14 | 43 |
 | [Romania](../europe/ro.md) | From 14 a minor contracts personally but needs a parent or guardian's approval, given at the latest when the contract is made. | Minors aged 14 to 17 | 41(2) |

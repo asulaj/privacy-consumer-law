@@ -2,26 +2,21 @@
 
 Checked on 2026-12-29. Generated from the data files: do not edit.
 
-Authorities: [Autorité de protection des données / Gegevensbeschermingsautoriteit](https://www.autoriteprotectiondonnees.be) (Data protection) · [SPF Economie, Inspection économique](https://economie.fgov.be) (Consumer protection) · [Service de médiation pour le consommateur](https://mediationconsommateur.be) (Consumer disputes)
+Authorities: [Autorité de protection des données / Gegevensbeschermingsautoriteit (APD/GBA)](https://www.autoriteprotectiondonnees.be) (data protection (loi du 3 décembre 2017, art. 4)) · [SPF Economie, Inspection économique / FOD Economie, Economische Inspectie](https://economie.fgov.be) (consumer protection, prices, online shops, fitness contracts, accessibility of e-commerce (CDE, art. XV.2)) · [Service de médiation pour le consommateur / Consumentenombudsdienst](https://mediationconsommateur.be) (consumer disputes out of court (CDE, art. XVI.5)) · [Institut belge des services postaux et des télécommunications (IBPT/BIPT)](https://www.ibpt.be) (telecoms; coordinator for online platforms under the Digital Services Act)
 
 **What surprises here**
 
-- Digital consent age 13 (law of 30 July 2018, art. 7); contracts need 18, and a self-declared majority does not protect the business.
-- Fitness and other fixed-term contracts: bold boxed renewal clause, two months' notice after renewal, and from 1 May 2027 a 15-day renewal warning.
-- Online withdrawal button mandatory since 14 August 2026.
-- E-mail marketing needs consent (soft opt-in by royal decree); live calls are opt-out through the 'Ne m'appelez plus!' list.
-- Camera use needs police notification, a register and a pictogram.
+- Digital consent age 13. Contracts need 18, and a ticked box « I am 18 » does not protect the business. A Flemish draft decree would set a minimum age of 13 on listed social networks; nothing is adopted.
+- Fixed-term services and gyms: bold boxed renewal clause on page one, free exit after renewal with two months' notice at most, and from 1 May 2027 a reminder at least 15 days before the deadline.
+- Online contracts need a withdrawal button since 14 August 2026, and green claims and software-update practices are policed since 27 September 2026.
+- Unpaid bills: the first reminder is free, then 14 days, then capped penalties (Book XIX).
+- Email marketing needs consent; sales calls must respect the « Ne m'appelez plus ! » list. Fines go up to 4 or 6 % of turnover.
+- French-speaking region: gyms and organisers need a signed health statement from everyone before sport, a doctor's certificate in listed cases.
+- Customers can be served in any language, but staff documents follow the language of the region.
 
 ## authorities
 
-- The Data Protection Authority (APD/GBA) supervises GDPR and data-protection laws across Belgium. `europe/be/loi-du-3-decembre-2017-portant/4-§-1`
-  - Who: All controllers and processors
-  - Law: Loi du 3 décembre 2017 portant création de l'Autorité de protection des données, 4 § 1 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2017/12/03/2017031916/justel), read 2026-12-29
-  - «L'Autorité de protection des données est responsable du contrôle de l'application du Règlement 2016/679»
-- Anyone may file a written, dated and signed complaint with the Data Protection Authority. `europe/be/loi-du-3-decembre-2017-apd/58`
-  - Who: Data subjects and others
-  - Law: Loi du 3 décembre 2017 (APD), 58 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2017/12/03/2017031916/justel), read 2026-12-29
-  - «Toute personne peut déposer une plainte ou une requête écrite, datée et signée auprès de l'Autorité de protection des données.»
+- No national rule found. Not a rule of conduct: the authorities, what each one is in charge of and their sites are in this file's `authorities` list. Looked in: [1](https://www.autoriteprotectiondonnees.be), [2](https://economie.fgov.be), [3](https://mediationconsommateur.be)
 
 ## consent-age
 
@@ -52,10 +47,10 @@ Authorities: [Autorité de protection des données / Gegevensbeschermingsautorit
   - Who: Online sign-ups
   - Law: Code civil, Livre 5, 5.44 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2022/04/28/2022A32058/justel), read 2026-12-29
   - «La simple déclaration de majorité faite par le mineur n'empêche pas la nullité.»
-- Children remain under parental authority until majority or emancipation; parents act for them. `europe/be/ancien-code-civil-livre-i/372`
-  - Who: Services for minors
-  - Law: Ancien Code civil, Livre I, 372 · [official text](https://www.ejustice.just.fgov.be/eli/loi/1804/03/21/1804032150/justel), read 2026-12-29
-  - «L'enfant reste sous l'autorité de ses père et mère jusqu'à sa majorité ou son émancipation.»
+- Parents who share parental authority represent the child together. A third party in good faith may assume that one parent acting alone has the other's agreement. `europe/be/ancien-code-civil-livre-i/376`
+  - Who: Services that contract with parents for a child
+  - Law: Ancien Code civil, Livre I, 376 · [official text](https://www.ejustice.just.fgov.be/eli/loi/1804/03/21/1804032150/justel), read 2026-12-29
+  - «ils administrent ensemble ses biens et le représentent ensemble»
 
 ## minors-online
 
@@ -63,11 +58,17 @@ Authorities: [Autorité de protection des données / Gegevensbeschermingsautorit
   - Who: Advertisers
   - Law: Code de droit économique, VI.103, 5° · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
   - «dans une publicité, inciter directement les enfants à acheter ou à persuader leurs parents ou d'autres adultes de leur acheter le produit»
-- No adopted Belgian age limit for social media was found; a January 2026 Chamber proposal for a resolution asks the government to study a ban up to age 15. **[proposal]** `europe/be/proposition-de-resolution-doc-56/DOC-56-1260/001`
+- Proposal only: a January 2026 resolution asks the federal government to study a ban on social media up to age 15. No federal age limit has been adopted. **[proposal]** `europe/be/proposition-de-resolution-doc-56/DOC-56-1260/001`
   - Who: Social networks
   - Law: Proposition de résolution DOC 56 1260/001, DOC 56 1260/001 · [official text](https://www.lachambre.be/FLWB/PDF/56/1260/56K1260001.pdf), read 2026-12-29
   - «de déterminer comment la Belgique pourrait orga-niser elle-même une interdiction nationale jusqu’à l’âge de quinze ans»
-  - Note: Resolution proposals do not create duties. Press reports (not read in full) say government preliminary drafts and a Flemish text were being prepared.
+  - Note: A resolution creates no duty. The Flemish draft decree is a separate entry.
+- Draft only: the Flemish government wants a minimum age of 13 for social networks it lists as harmful, with real age checks by the platforms. Approved in principle on 3 April 2026; not adopted. **[proposal]** `europe/be/flemish-draft-decree-on-harmful/Flemish-draft-decree-minimum-age-13`
+  - Who: Social networks with users in Flanders or Brussels
+  - Law: Flemish draft decree on harmful social media (press report), Flemish draft decree, minimum age 13 · [**secondary source, law not read**](https://www.bruzz.be/actua/samenleving/vlaanderen-voert-leeftijdsgrens-van-13-jaar-voor-schadelijke-sociale-media-2026-04-03), read 2026-12-29
+  - «wil de regering een lijst opmaken van "schadelijke sociale media". Van de betrokken platformen wordt dan verwacht dat ze een doeltreffende leeftijdscontrole voorzien»
+  - Note: Second approval in principle on 26 June 2026, then sent to the Council of State, according to a Belgian specialist's page (xavierdegraux.be). The Flemish Parliament site refuses automated access.
+- **Not read.** The text of the Flemish draft decree (minimum age 13) was not found: the Flemish Parliament site refuses automated access (403).
 
 ## dpo
 
@@ -102,6 +103,19 @@ Authorities: [Autorité de protection des données / Gegevensbeschermingsautorit
   - Who: All controllers and processors
   - Law: Loi du 30 juillet 2018 (protection des données), 10 § 2 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2018/07/30/2018040581/justel), read 2026-12-29
   - «établissent une liste des catégories de personnes, ayant accès aux données à caractère personnel avec une description de leur fonction»
+- Before collecting data for research or statistics, record why you use pseudonymised or raw data, why people's rights would block the project, and the DPIA if sensitive data are used. `europe/be/loi-du-30-juillet-2018/191`
+  - Who: Research and statistics projects that rely on the research exceptions
+  - Law: Loi du 30 juillet 2018 (protection des données), 191 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2018/07/30/2018040581/justel), read 2026-12-29
+  - «la justification de l'utilisation des données pseudonymisées ou non»
+  - Note: Title 4 of the law (arts 186 and following) applies when the controller limits people's rights for research.
+- Research and statistics use anonymous data. Only if that cannot work, pseudonymised data; only if that cannot work either, identifiable data. `europe/be/loi-du-30-juillet-2018/197`
+  - Who: Research and statistics projects that rely on the research exceptions
+  - Law: Loi du 30 juillet 2018 (protection des données), 197 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2018/07/30/2018040581/justel), read 2026-12-29
+  - «Le responsable du traitement à des fins de recherche ou statistiques utilise des données anonymes.»
+- Read an electronic identity card only with the holder's free consent, and if a service works with the card, offer another way too. The national register number and the photo may be used only when a law allows it. `europe/be/loi-du-19-juillet-1991-registres/6-§-4`
+  - Who: Check-in desks, sign-up flows, age checks
+  - Law: Loi du 19 juillet 1991 (registres de la population, cartes d'identité), 6 § 4 · [official text](https://www.ejustice.just.fgov.be/eli/loi/1991/07/19/1991000380/justel), read 2026-12-29
+  - «une alternative ne nécessitant pas le recours à la carte d'identité électronique, doit également être proposée à la personne concernée»
 
 ## dpia-list
 
@@ -129,6 +143,16 @@ Authorities: [Autorité de protection des données / Gegevensbeschermingsautorit
   - Who: Ad-tech, analytics
   - Law: Décision SG 01/2019 de l'APD (liste AIPD), point 6 · [authority](https://www.autoriteprotectiondonnees.be/publications/decision-n-01-2019-du-16-janvier-2019.pdf), read 2026-12-29
   - «le comportement4 de personnes physiques est observé, collecté, établi ou influencé, y compris à des fins publicitaires»
+- DPIA required when health data are collected automatically by an active implantable medical device. `europe/be/apd-list-of-processing-requiring/point-6-3)`
+  - Who: Health apps and devices
+  - Law: APD, list of processing requiring a DPIA (decision 01/2019), point 6, 3) · [authority](https://www.autoriteprotectiondonnees.be/publications/decision-n-01-2019-du-16-janvier-2019.pdf), read 2026-12-29
+  - «lorsque des données de santé d’une personne concernée sont collectées par voie automatisée à l’aide d’un dispositif médical implantable actif»
+  - Note: GDPR art. 35(4). The list is not exhaustive.
+- DPIA required for large-scale or systematic use of phone, internet or location data that lead to people (wifi tracking for example), when not strictly necessary for a service they asked for. `europe/be/apd-list-of-processing-requiring/point-6-7)`
+  - Who: Apps using location, venues with wifi counting
+  - Law: APD, list of processing requiring a DPIA (decision 01/2019), point 6, 7) · [authority](https://www.autoriteprotectiondonnees.be/publications/decision-n-01-2019-du-16-janvier-2019.pdf), read 2026-12-29
+  - «données de localisation de personnes physiques ou permettant de mener à des personnes physiques (par exemple le wifi -tracking»
+  - Note: GDPR art. 35(4). The list is not exhaustive.
 
 ## employees
 
@@ -141,15 +165,56 @@ Authorities: [Autorité de protection des données / Gegevensbeschermingsautorit
   - Who: Private-sector employers
   - Law: CCT n° 81, art. 7 and 8 · [official text](https://cnt-nar.be/sites/default/files/documents/CCT-COORD/cct-081.pdf), read 2026-12-29
   - «informe le conseil d'entr eprise sur tous les aspects du contrôle»
-- Camera surveillance at work is allowed only for listed purposes, with purpose defined explicitly; permanent filming of the worker's work is excluded. `europe/be/cct-n-68-16-june-1998/4`
+- Cameras at work serve only four aims: health and safety, protecting company goods, checking the production process, checking work. For the first two and for machines alone they may run permanently; filming to check workers may only be temporary. `europe/be/cct-n-68-16-june-1998/4-and-6`
   - Who: Employers using cameras
-  - Law: CCT n° 68 (16 June 1998), art. 4 · [official text](https://cnt-nar.be/sites/default/files/documents/CCT-COORD/cct-068.pdf), read 2026-12-29
+  - Law: CCT n° 68 (16 June 1998), 4 and 6 · [official text](https://cnt-nar.be/sites/default/files/documents/CCT-COORD/cct-068.pdf), read 2026-12-29
   - «La surveillance par caméras sur le lieu de travail n'est autorisée que lorsque l'une des finalités suivantes»
-- Employer documents must be in French for operating sites in the French-speaking region, Dutch in the Dutch-speaking region. `europe/be/decrees-of-30-june-1982-and-19/ministry-summary`
-  - Who: Employers
-  - Law: Decrees of 30 June 1982 and 19 July 1973; coordinated laws of 18 July 1966 (as summarised by the employment ministry), ministry summary · [authority](https://emploi.belgique.be/fr/themes/contrats-de-travail/conclusion-du-contrat-de-travail/comment-conclure-valablement-un-3), read 2026-12-29
-  - «il faudra en principe faire usage du néerlandais en application du décret du Conseil flamand du 19 juillet 1973»
-  - Note: Ministry guidance; the decrees themselves were not opened.
+- Businesses with an operating site in the French-speaking region use French with their staff and in documents the law requires. Another language may be added. A document without French is void until a French version exists. `europe/be/decret-de-la-communaute/1-3`
+  - Who: Employers with a site in the French-speaking region
+  - Law: Décret de la Communauté française du 30 juin 1982 (langue des relations sociales), 1-3 · [official text](https://www.ejustice.just.fgov.be/eli/decret/1982/06/30/1982001285/justel), read 2026-12-29
+  - «La langue à utiliser pour les relations sociales entre employeurs et travailleurs ainsi que pour les actes et documents des entreprises prescrits par la loi et les règlements est le français»
+  - Note: The Constitutional Court (then Cour d'arbitrage) struck out the wider wording of art. 1 in 1986.
+- Documents required by law and staff documents use the language of the region of the operating site. In Brussels: French for French-speaking staff, Dutch for Dutch-speaking staff. Translations may be added when the staff needs them. `europe/be/lois-coordonnees-du-18-juillet/52`
+  - Who: Employers in Brussels, the German-speaking region and communes with language facilities
+  - Law: Lois coordonnées du 18 juillet 1966 sur l'emploi des langues en matière administrative, 52 · [official text](https://www.ejustice.just.fgov.be/eli/loi/1966/07/18/1966071850/justel), read 2026-12-29
+  - «Dans Bruxelles-Capitale, ces documents destinés au personnel d'expression française sont rédigés en français et ceux destinés au personnel d'expression néerlandaise en néerlandais»
+  - Note: In the Dutch- and French-speaking regions the decrees of 1973 and 1982 apply instead.
+- Calls in a call centre may be listened to or recorded only to check quality, after telling the people working there beforehand; recordings are kept one month at most. `europe/be/loi-du-30-juillet-2018/10/1-§-2`
+  - Who: Call centres and customer support
+  - Law: Loi du 30 juillet 2018 (protection des données), 10/1 § 2 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2018/07/30/2018040581/justel), read 2026-12-29
+  - «qui visent uniquement à contrôler la qualité du service dans les call centers sont autorisés, à condition que les personnes qui travaillent dans le call center soient informées au préalable»
+- Before switching cameras on, tell the works council (or safety committee, union delegation, workers) and each worker: purpose, whether images are kept, number and place of cameras, when they run. `europe/be/cct-n-68-16-june-1998/9`
+  - Who: Private-sector employers using cameras
+  - Law: CCT n° 68 (16 June 1998), 9 · [official text](https://cnt-nar.be/sites/default/files/documents/CCT-COORD/cct-068.pdf), read 2026-12-29
+  - «le fait que des images sont ou non conservées»
+  - Note: Collective labour agreement of the National Labour Council, binding by royal decree.
+- The notice on internet and email monitoring states: who monitors and how, the purposes, whether data are kept, where and how long, whether it is permanent, the rules of use and the sanctions. `europe/be/cct-n-81-26-april-2002/9`
+  - Who: Private-sector employers
+  - Law: CCT n° 81 (26 April 2002), 9 · [official text](https://cnt-nar.be/sites/default/files/documents/CCT-COORD/cct-081.pdf), read 2026-12-29
+  - «le caractère permanent ou non du contrôle»
+  - Note: Collective labour agreement of the National Labour Council, binding by royal decree.
+- Data may be traced to a named worker directly for unlawful acts, company secrets or IT security. For breaches of house rules: first warn everybody, then hear the worker before any decision. `europe/be/cct-n-81-26-april-2002/15-17`
+  - Who: Private-sector employers
+  - Law: CCT n° 81 (26 April 2002), 15-17 · [official text](https://cnt-nar.be/sites/default/files/documents/CCT-COORD/cct-081.pdf), read 2026-12-29
+  - «Cet entretien est préalable à toute décision ou évaluation susceptible d'affecter individuellement»
+  - Note: Collective labour agreement of the National Labour Council, binding by royal decree.
+- Businesses with an operating site in the Dutch-speaking region use Dutch with their staff, job applicants included, and in legally required documents. Documents in another language are void, but that cannot harm the worker. `europe/be/decret-flamand-du-19-juillet/2-5-and-10`
+  - Who: Employers with a site in the Dutch-speaking region
+  - Law: Décret flamand du 19 juillet 1973 (langues dans les relations sociales), 2, 5 and 10 · [official text](https://www.ejustice.just.fgov.be/eli/decret/1973/07/19/1973071902/justel), read 2026-12-29
+  - «La langue à utiliser pour les relations sociales entre employeurs et travailleurs, ainsi que pour les actes et documents d'entreprise prescrits par la loi et les règlements et pour tous les documents destinés à leur personnel, est le néerlandais»
+  - Note: Fine of 50 to 500 € per worker concerned (art. 12).
+- An extra version of an employment contract with legal force may exist in another EU or EEA language both sides understand, if the worker lives abroad or used free movement. The Dutch version prevails. `europe/be/decret-flamand-du-19-juillet/5-§-2`
+  - Who: Employers with a site in the Dutch-speaking region
+  - Law: Décret flamand du 19 juillet 1973 (langues dans les relations sociales), 5 § 2 · [official text](https://www.ejustice.just.fgov.be/eli/decret/1973/07/19/1973071902/justel), read 2026-12-29
+  - «une version ayant force de loi peut être établie pour des contrats de travail individuels dans une des langues suivantes comprises par toutes les parties intéressées»
+- Private employers with 50 workers or more set up an internal reporting channel after consulting the unions or staff: confirm receipt within 7 days, answer within 3 months, keep the reporter's identity confidential. `europe/be/loi-du-28-novembre-2022-lanceurs/11-12`
+  - Who: Employers with 50 or more workers; financial services at any size
+  - Law: Loi du 28 novembre 2022 (lanceurs d’alerte, secteur privé), 11-12 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2022/11/28/2022042980/justel), read 2026-12-29
+  - «Les entités juridiques du secteur privé établissent des canaux et des procédures pour le signalement interne et pour le suivi, après consultation des partenaires sociaux.»
+- Blocking a report, retaliating against a whistleblower or revealing their identity is a crime: six months to three years in prison, or a fine of 600 to 6 000 €, or both. `europe/be/loi-du-28-novembre-2022-lanceurs/33-§-2`
+  - Who: Private employers and their staff
+  - Law: Loi du 28 novembre 2022 (lanceurs d’alerte, secteur privé), 33 § 2 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2022/11/28/2022042980/justel), read 2026-12-29
+  - «manque à l'obligation de préserver la confidentialité de l'identité des auteurs de signalement»
 
 ## deceased
 
@@ -157,10 +222,15 @@ Authorities: [Autorité de protection des données / Gegevensbeschermingsautorit
 
 ## privacy-sanctions
 
-- Criminal fine up to 120 000 € (before surcharges) for processing without legal basis, unlawful transfers, ignoring corrective measures and similar offences. `europe/be/loi-du-30-juillet-2018/222`
+- Anyone may complain to the data protection authority, free of charge: in writing, dated and signed, in a national language, after trying the company first where possible. `europe/be/loi-du-3-decembre-2017-apd/58-60`
+  - Who: Data subjects and others
+  - Law: Loi du 3 décembre 2017 (APD), 58-60 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2017/12/03/2017031916/justel), read 2026-12-29
+  - «Toute personne peut déposer une plainte ou une requête écrite, datée et signée auprès de l'Autorité de protection des données.»
+- Crime with a fine of up to 120 000 €: processing without a legal basis, ignoring a valid objection, unlawful transfers outside the EU or breaking GDPR art. 5 (both by gross negligence or malice), ignoring or obstructing the authority. `europe/be/loi-du-30-juillet-2018/222`
   - Who: All controllers and processors
   - Law: Loi du 30 juillet 2018 (protection des données), 222 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2018/07/30/2018040581/justel), read 2026-12-29
   - «l'amende maximale est 120.000 euros»
+  - Note: Wording in force since 1 September 2026 (new Criminal Code).
 - Administrative fines under GDPR art. 83 do not apply to public authorities, except public-law bodies offering goods or services on a market. `europe/be/loi-du-30-juillet-2018/221-§-2`
   - Who: Public bodies
   - Law: Loi du 30 juillet 2018 (protection des données), 221 § 2 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2018/07/30/2018040581/justel), read 2026-12-29
@@ -177,6 +247,26 @@ Authorities: [Autorité de protection des données / Gegevensbeschermingsautorit
   - Who: All controllers and processors
   - Law: Loi du 3 décembre 2017 (APD), 103 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2017/12/03/2017031916/justel), read 2026-12-29
   - «sans que le montant total puisse excéder le double du montant d'amende le plus élevé applicable aux infractions commises»
+- Anyone affected can ask the president of the court of first instance, in fast proceedings, to order the end of an unlawful processing or access, correction or deletion of data. `europe/be/loi-du-30-juillet-2018/209`
+  - Who: All controllers and processors
+  - Law: Loi du 30 juillet 2018 (protection des données), 209 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2018/07/30/2018040581/justel), read 2026-12-29
+  - «le président du tribunal de première instance, siégeant comme en référé, constate l'existence d'un traitement constituant une violation»
+- A person may mandate a non-profit body to complain or sue for them, if it has legal personality, a public-interest purpose and at least three years of data protection work. `europe/be/loi-du-30-juillet-2018/220`
+  - Who: All controllers and processors
+  - Law: Loi du 30 juillet 2018 (protection des données), 220 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2018/07/30/2018040581/justel), read 2026-12-29
+  - «être actif dans le domaine de la protection des droits et libertés des personnes concernées dans le cadre de la protection des données à caractère personnel depuis au moins trois ans»
+- A breach of the GDPR can lead to a class action for damages by a recognised group of consumers. `europe/be/code-de-droit-economique/XVII.37-10°/1`
+  - Who: Businesses holding consumers' data
+  - Law: Code de droit économique, XVII.37, 10°/1 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «le Règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques»
+- Pay a fine within 30 days of its notification. Decisions can be appealed to the Market Court in Brussels within 30 days, but apply at once unless the chamber says otherwise. `europe/be/loi-du-3-decembre-2017-apd/102-and-108`
+  - Who: All controllers and processors
+  - Law: Loi du 3 décembre 2017 (APD), 102 and 108 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2017/12/03/2017031916/justel), read 2026-12-29
+  - «la décision est exécutoire par provision, nonobstant recours»
+- The authority can act on facts for five years; each act of investigation or prosecution starts a new five-year period. `europe/be/loi-du-3-decembre-2017-apd/105`
+  - Who: All controllers and processors
+  - Law: Loi du 3 décembre 2017 (APD), 105 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2017/12/03/2017031916/justel), read 2026-12-29
+  - «Les faits sont prescrits cinq ans après leur commission.»
 
 ## cookies
 
@@ -204,6 +294,22 @@ Authorities: [Autorité de protection des données / Gegevensbeschermingsautorit
   - Who: Websites, apps
   - Law: APD cookie guidance, cookie guidance · [authority](https://www.dataprotectionauthority.be/professionnel/themes/internet/cookies), read 2026-12-29
   - «durée de vie de 6 mois est en principe raisonnable»
+- Scrolling on, accepting the terms, a pre-ticked box or browser settings are not consent to cookies. `europe/be/apd-guidance-on-cookies-loi-du/cookie-guidance`
+  - Who: Websites, apps
+  - Law: APD, guidance on cookies (loi du 30 juillet 2018, art. 10/2), cookie guidance · [authority](https://www.dataprotectionauthority.be/professionnel/themes/internet/cookies), read 2026-12-29
+  - «la poursuite de la navigation ou l'acceptation des conditions d'utilisation ne peut pas non plus être considérée comme un consentement valable»
+- Withdrawing consent must be as easy as giving it, at any time: for example a fixed button or a link at the foot of every page. `europe/be/apd-guidance-on-cookies-loi-du/cookie-guidance#2`
+  - Who: Websites, apps
+  - Law: APD, guidance on cookies (loi du 30 juillet 2018, art. 10/2), cookie guidance · [authority](https://www.dataprotectionauthority.be/professionnel/themes/internet/cookies), read 2026-12-29
+  - «pour que la personne puisse retirer, à tout moment, son consentement aussi facilement qu'elle a pu le donner»
+- Publish a cookie policy, easy to reach and in the language of your public. Date it, number it and keep earlier versions. `europe/be/apd-guidance-on-cookies-loi-du/cookie-guidance#3`
+  - Who: Websites, apps
+  - Law: APD, guidance on cookies (loi du 30 juillet 2018, art. 10/2), cookie guidance · [authority](https://www.dataprotectionauthority.be/professionnel/themes/internet/cookies), read 2026-12-29
+  - «vous devez adopter et publier sur votre site Internet ou votre application mobile une "politique/déclaration en matière de cookies"»
+- Ask consent purpose by purpose, not all or nothing. Your own advertising and that of third parties are different purposes. `europe/be/apd-guidance-on-cookies-loi-du/cookie-guidance#4`
+  - Who: Websites, apps
+  - Law: APD, guidance on cookies (loi du 30 juillet 2018, art. 10/2), cookie guidance · [authority](https://www.dataprotectionauthority.be/professionnel/themes/internet/cookies), read 2026-12-29
+  - «Le RGPD exige un choix plus détaillé qu'un simple "tout ou rien"»
 - *Opinion, not law.* Is a banner with 'accept all' but no first-layer 'reject all' lawful? Joris Deene (Everest Advocaten, undated): No: the Litigation Chamber treats it as not free consent; repeatedly closing cases after the banner is fixed does not make it lawful. [ICT Legal Guide: statute of limitations on cookie complaints (decision 285/2026)](https://www.ictrechtswijzer.be/en/statute-of-limitations-cookie-complaints-dpa-reject-button/)
 
 ## marketing
@@ -244,6 +350,18 @@ Authorities: [Autorité de protection des données / Gegevensbeschermingsautorit
   - Who: Businesses recording calls
   - Law: Loi du 30 juillet 2018 (protection des données), 10/1 § 1 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2018/07/30/2018040581/justel), read 2026-12-29
   - «à condition que les parties impliquées dans la communication soient informées de l'enregistrement, des objectifs précis»
+- Online advertising must be recognisable as such at once, or carry the word 'publicité', and show for whom it is made. Conditions of discounts and contests must be easy to find and clear. `europe/be/code-de-droit-economique/XII.12`
+  - Who: Sites, apps, influencers, email senders
+  - Law: Code de droit économique, XII.12 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «A défaut, elle comporte la mention "publicité "de manière lisible, apparente et non équivoque»
+- Advertising emails may not hide or fake where they come from, nor use someone else's address or identity. `europe/be/code-de-droit-economique/XII.13-§-3`
+  - Who: Email and message senders
+  - Law: Code de droit économique, XII.13 § 3 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «de falsifier ou de masquer toute information permettant d'identifier l'origine du message de courrier électronique»
+- Advertising by email without consent is a level 3 offence: up to 25 000 € or 6 % of yearly turnover. `europe/be/code-de-droit-economique/XV.120`
+  - Who: Email and message senders
+  - Law: Code de droit économique, XV.120 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «Sont punis d'une sanction du niveau 3, ceux qui envoient des publicités par courrier électronique en infraction aux dispositions de l'article XII.13.»
 
 ## consumer-definition
 
@@ -258,8 +376,8 @@ Authorities: [Autorité de protection des données / Gegevensbeschermingsautorit
 
 ## precontract
 
-- Online orders: the button must be labelled only 'order with obligation to pay' or an unambiguous equivalent, otherwise the consumer is not bound. `europe/be/code-de-droit-economique/VI.46-§-2`
-  - Who: Online and distance sellers
+- Online orders: show product, total price, duration and minimum term directly before the order. The button says only 'order with obligation to pay' or equally clear words; otherwise the consumer is not bound. `europe/be/code-de-droit-economique/VI.46-§-2`
+  - Who: Online sellers and paid subscriptions
   - Law: Code de droit économique, VI.46 § 2 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
   - «Si l'entreprise ne respecte pas le présent alinéa, le consommateur n'est pas lié par le contrat ou par la commande.»
 - E-commerce sites state delivery restrictions and accepted means of payment at the latest when ordering begins. `europe/be/code-de-droit-economique/VI.46-§-3`
@@ -290,65 +408,187 @@ Authorities: [Autorité de protection des données / Gegevensbeschermingsautorit
   - Who: All contracts
   - Law: Code civil, Livre 5, 5.23 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2022/04/28/2022A32058/justel), read 2026-12-29
   - «L'inclusion des conditions générales d'une partie dans le contrat requiert leur connaissance effective par l'autre partie»
+- In a shop or gym, before the contract, tell the consumer: main features, your identity and phone, full price, duration or how to end the contract, complaints, and the two-year legal guarantee on the EU model notice. `europe/be/code-de-droit-economique/VI.2-and-VI.2/2`
+  - Who: Every business selling to consumers on the premises
+  - Law: Code de droit économique, VI.2 and VI.2/2 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «un rappel de l'existence de la garantie légale de conformité pour les biens, les contenus numériques et les services numériques»
+  - Note: The harmonised notice (Regulation (EU) 2025/1960) is required since 27 September 2026.
+- Prices of goods and of standard services are shown in writing, easy to read, visible and unambiguous, at least in euro. `europe/be/code-de-droit-economique/VI.3-and-VI.5`
+  - Who: Every business selling to consumers
+  - Law: Code de droit économique, VI.3 and VI.5 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «Toute entreprise qui offre au consommateur des services homogènes en indique le prix par écrit d'une manière lisible, apparente et non équivoque.»
+- Before a distance contract give, among others: identity, address, phone and email, full price, delivery, withdrawal conditions with the model form, legal guarantee, duration and how to end it, minimum term, out-of-court body, software-update period. `europe/be/code-de-droit-economique/VI.45-§-1`
+  - Who: Online and distance sellers
+  - Law: Code de droit économique, VI.45 § 1 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «le cas échéant, l'application d'un prix personnalisé sur la base d'une prise de décision automatisée»
+  - Note: The quote is point 21°: say so when an algorithm sets a personal price.
+- For subscriptions the total price is the total per billing period. Costs you did not disclose, return costs included, are not owed. `europe/be/code-de-droit-economique/VI.45-§-1-5°-and-§-5`
+  - Who: Online and distance sellers
+  - Law: Code de droit économique, VI.45 § 1, 5° and § 5 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «Si l'entreprise n'a pas respecté les obligations d'information relatives aux frais supplémentaires et aux autres frais visés au paragraphe 1er, 5°»
+- You must be able to prove that you gave the information, respected the deadlines and got the consumer's consent. `europe/be/code-de-droit-economique/VI.45-§-6-and-VI.62`
+  - Who: Online and distance sellers
+  - Law: Code de droit économique, VI.45 § 6 and VI.62 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «Il incombe à l'entreprise de fournir la preuve qu'elle a satisfait aux obligations concernant l'information du consommateur»
+- Confirm the distance contract on a durable medium (email, PDF) with all the required information, at the latest on delivery or before the service starts. `europe/be/code-de-droit-economique/VI.46-§-7`
+  - Who: Online and distance sellers
+  - Law: Code de droit économique, VI.46 § 7 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «L'entreprise fournit au consommateur la confirmation du contrat conclu, sur un support durable et dans un délai raisonnable après la conclusion du contrat»
+- When you phone a consumer to sell, say at the start who you are, for whom you call and that it is a sales call. `europe/be/code-de-droit-economique/VI.46-§-5`
+  - Who: Phone sellers
+  - Law: Code de droit économique, VI.46 § 5 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «elle décline, au début de la conversation avec le consommateur, son identité»
+- After a sales call for regular deliveries of goods to a new customer, or for gas and electricity, the consumer is bound only after signing or accepting your offer on a durable medium. `europe/be/code-de-droit-economique/VI.46-§-6/1`
+  - Who: Phone sellers of goods subscriptions and energy
+  - Law: Code de droit économique, VI.46 § 6/1 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «Lorsqu'un contrat est conclu par téléphone, l'entreprise doit confirmer l'offre au consommateur, qui n'est lié qu'après avoir signé l'offre»
+- Before the contract a marketplace says: how offers are ranked, whether the seller is a business, that consumer rights do not apply if not, and who is responsible for what. `europe/be/code-de-droit-economique/VI.44/3`
+  - Who: Online marketplaces
+  - Law: Code de droit économique, VI.44/3 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «si le tiers proposant les biens, les services ou les contenus numériques est une entreprise ou non, sur la base de la déclaration de ce tiers»
+- Online sales of goods delivered in Belgium: offer at least two delivery options, or explain why only one is possible. Not for pick-up only, nor for businesses younger than three years. `europe/be/code-de-droit-economique/VI.45/2`
+  - Who: Online sellers of goods
+  - Law: Code de droit économique, VI.45/2 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «au moins deux options de livraison différentes pour les biens qu'elle offre à la vente»
+- Deliver goods within 30 days unless otherwise agreed. If late, the consumer gives a reasonable extra time and may then end the contract, at once if the date was essential. `europe/be/code-de-droit-economique/VI.43`
+  - Who: Sellers of goods
+  - Law: Code de droit économique, VI.43 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «sans retard injustifié, mais au plus tard 30 jours après la conclusion du contrat»
+- When the customer pays in person, accept cash and also offer at least one electronic means of payment. Cash may be refused for a time only for justified security reasons, shown at the door and the till. `europe/be/code-de-droit-economique/VI.7/4-and-VI.7/5`
+  - Who: Shops, gyms, studios
+  - Law: Code de droit économique, VI.7/4 and VI.7/5 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «l'entreprise met également à la disposition du consommateur un moyen de paiement électronique»
+- If the customer pays a deposit and gets the goods or service later, give an order form; what it says binds you, whatever your terms say. `europe/be/code-de-droit-economique/VI.88`
+  - Who: Every business selling to consumers
+  - Law: Code de droit économique, VI.88 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «toute entreprise est tenue de délivrer un bon de commande lorsque la livraison du bien ou la fourniture du service est différée, en tout ou partie, et qu'un acompte est payé»
+- Do not charge customers for the content of calls about an existing contract (no premium-rate help line). `europe/be/code-de-droit-economique/VI.40`
+  - Who: Every business selling to consumers
+  - Law: Code de droit économique, VI.40 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «Il est interdit à l'entreprise de facturer des appels téléphoniques pour lesquels le consommateur paie le contenu du message»
+- Before an online order explain the technical steps, the languages, whether the contract is stored, and give a way to correct mistakes. Terms must be easy to save and print. `europe/be/code-de-droit-economique/XII.7-XII.8`
+  - Who: Online sellers and apps
+  - Law: Code de droit économique, XII.7-XII.8 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «Les clauses contractuelles et les conditions générales communiquées au destinataire doivent l'être d'une manière qui lui permette de les conserver et de les reproduire.»
+  - Note: Between businesses the parties may agree otherwise (art. XII.10).
+- Confirm every online order without delay by electronic means, with a summary of the order. `europe/be/code-de-droit-economique/XII.9`
+  - Who: Online sellers and apps
+  - Law: Code de droit économique, XII.9 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «le prestataire accuse réception de la commande du destinataire sans délai injustifié et par voie électronique»
+- Away from your premises give the same information on paper, or by email if the consumer agrees, and a copy of the signed contract. `europe/be/code-de-droit-economique/VI.64-VI.65`
+  - Who: Doorstep sellers, stands, sales at events
+  - Law: Code de droit économique, VI.64-VI.65 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «L'entreprise fournit au consommateur une copie du contrat signé ou la confirmation du contrat sur papier»
 
 ## withdrawal
 
-- Distance contracts: 14 days to withdraw, without reasons; for services from conclusion, for goods from delivery. `europe/be/code-de-droit-economique/VI.47`
+- Distance contracts: 14 days to withdraw without a reason. Services: from the contract. Goods: from delivery, the last item for split orders, the first item for regular deliveries. The exceptions are listed in art. VI.53. `europe/be/code-de-droit-economique/VI.47`
   - Who: Online and distance sellers
   - Law: Code de droit économique, VI.47 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
   - «le consommateur dispose d'un délai de 14 jours pour se rétracter d'un contrat à distance»
-- Since 14 August 2026, online interfaces must offer a withdrawal function labelled 'renoncer au contrat ici' or equivalent, available throughout the period. `europe/be/code-de-droit-economique/VI.61/2-§-1`
+- Contracts concluded online: since 14 August 2026 the site or app needs a withdrawal function labelled 'renoncer au contrat ici' or equally clear, easy to see and reach, during the whole withdrawal period. `europe/be/code-de-droit-economique/VI.61/2-§-1`
   - Who: Websites and apps concluding contracts
   - Law: Code de droit économique, VI.61/2 § 1 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
   - «La fonction de rétractation porte une mention comportant les mots "renoncer au contrat ici" ou une formule analogue»
+  - Note: Also for distance financial services (art. VI.61/1).
 - The confirmation button says only 'confirmer la rétractation' or equally unambiguous wording, and an acknowledgement follows immediately on a durable medium. `europe/be/code-de-droit-economique/VI.61/2-§-3`
   - Who: Websites and apps
   - Law: Code de droit économique, VI.61/2 § 3 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
   - «comportant les seuls mots "confirmer la rétractation" ou une formule tout aussi dénuée d'ambiguïté»
-- If the consumer is not told of the right, the period ends twelve months after the initial period. `europe/be/code-de-droit-economique/VI.48`
+- If the consumer was not told of the right to withdraw, the period ends 12 months after the first one. If told during those 12 months, 14 days run from that day. `europe/be/code-de-droit-economique/VI.48`
   - Who: Online and distance sellers
   - Law: Code de droit économique, VI.48 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
   - «expire au terme d'une période de douze mois à compter de la fin du délai de rétractation initial»
-- Refund within 14 days of being informed of withdrawal. `europe/be/code-de-droit-economique/VI.50`
+- After withdrawal, refund everything within 14 days, standard delivery included, by the same means of payment. For goods you may wait until they are back or proof of dispatch arrives. `europe/be/code-de-droit-economique/VI.50`
   - Who: Online and distance sellers
   - Law: Code de droit économique, VI.50 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
   - «dans les 14 jours suivant celui où elle est informée de la décision du consommateur de se rétracter»
-- To start a service within the withdrawal period, the business needs the consumer's express request and acknowledgement that the right is lost once fully performed. `europe/be/code-de-droit-economique/VI.46-§-8`
+- A paid service may start within the 14 days only at the consumer's express request, with acknowledgement that the right ends once fully performed. If they withdraw meanwhile they pay pro rata; without that request, nothing. `europe/be/code-de-droit-economique/VI.46-§-8-and-VI.51-§§-3-4`
   - Who: Service providers, subscriptions
-  - Law: Code de droit économique, VI.46 § 8 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - Law: Code de droit économique, VI.46 § 8 and VI.51 §§ 3-4 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
   - «l'entreprise exige du consommateur qu'il en fasse la demande expresse»
-- Off-premises (doorstep) contracts also carry 14 days to withdraw. `europe/be/code-de-droit-economique/VI.67`
+- Contracts signed away from your premises also carry 14 days to withdraw. Not covered: regular food rounds, insurance, non-commercial charity sales up to 50 €, credit contracts. `europe/be/code-de-droit-economique/VI.67`
   - Who: Doorstep and off-premises sellers
   - Law: Code de droit économique, VI.67 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
   - «le consommateur dispose d'un délai de 14 jours pour se rétracter d'un contrat hors établissement»
+- No right to withdraw from leisure services booked for a specific date or period: a class, a court, an event ticket. An open membership is not in that list. `europe/be/code-de-droit-economique/VI.53-12°`
+  - Who: Gyms, studios, courses, events
+  - Law: Code de droit économique, VI.53, 12° · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «de restauration ou de services liés à des activités de loisirs si le contrat prévoit une date ou une période d'exécution spécifique»
+  - Note: The second sentence is our reading of the text; no Belgian decision on gym memberships was found.
+- Downloads and streaming: the right ends when supply starts only if the consumer agreed to start, acknowledged losing the right and received the confirmation. `europe/be/code-de-droit-economique/VI.53-13°`
+  - Who: Digital content, apps, online courses
+  - Law: Code de droit économique, VI.53, 13° · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «le consommateur a reconnu qu'il perdra ainsi son droit de rétractation»
+- No withdrawal once a service is fully performed at the consumer's request, nor for custom-made goods, goods that spoil quickly, or sealed hygiene goods once opened. `europe/be/code-de-droit-economique/VI.53-1°-and-3°-5°`
+  - Who: Online and distance sellers
+  - Law: Code de droit économique, VI.53, 1° and 3°-5° · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «la fourniture de biens scellés ne pouvant être renvoyés pour des raisons de protection de la santé ou d'hygiène»
+- The consumer returns goods within 14 days and pays only the return, unless you did not say so. They answer for wear only beyond normal testing, and not at all if you hid the right to withdraw. `europe/be/code-de-droit-economique/VI.51-§§-1-2`
+  - Who: Online sellers of goods
+  - Law: Code de droit économique, VI.51 §§ 1-2 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «Le consommateur supporte uniquement les coûts directs engendrés par le renvoi des biens»
+- After withdrawal, stop using what the user created in your service and give it back on request, free, in a common machine-readable format. You may close the account. `europe/be/code-de-droit-economique/VI.50-§§-5-8`
+  - Who: Digital services and apps
+  - Law: Code de droit économique, VI.50 §§ 5-8 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «dans un délai raisonnable et dans un format couramment utilisé et lisible par machine»
+- A contract obtained by the worst unfair practices (false cures, fake prizes, not letting people leave): the consumer gets the money back and keeps the product. For other unfair practices a judge may order the same. `europe/be/code-de-droit-economique/VI.38`
+  - Who: Every business selling to consumers
+  - Law: Code de droit économique, VI.38 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «exiger le remboursement des sommes payées, sans restitution du produit livré»
 
 ## renewal
 
-- A tacit-renewal clause in a fixed-term consumer contract must be in bold, boxed separately, on the front of page one. `europe/be/code-de-droit-economique/VI.91-§-1`
-  - Who: Service contracts, gyms, subscriptions
+- A tacit-renewal clause in a fixed-term service contract stands in bold, in a separate box, on the front of page one, and states what renewal means, the last date to object and how. `europe/be/code-de-droit-economique/VI.91-§-1`
+  - Who: Services, and sales combining goods and services: gyms, courses, subscriptions
   - Law: Code de droit économique, VI.91 § 1 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
   - «cette clause figure en caractères gras et dans un cadre distinct du texte, au recto de la première page»
-- From 1 May 2027, except contracts of one month or less, warn the consumer on a durable medium at least 15 days before the deadline for objecting to renewal. **[adopted, applies 2027-05-01]** `europe/be/code-de-droit-economique/VI.91-§-1er/1`
+- From 1 May 2027 remind the consumer, on a durable medium and at least 15 days before the last date to object, that the contract is about to renew and that they can refuse. Not for contracts of one month or less. **[adopted, applies 2027-05-01]** `europe/be/code-de-droit-economique/VI.91-§-1er/1`
   - Who: Fixed-term contracts with tacit renewal
   - Law: Code de droit économique, VI.91 § 1er/1 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
   - «au plus tard quinze jours avant la date limite»
-  - Note: Loi du 20 avril 2026, art. 5 and 47 (published 7 May 2026).
+  - Note: Law of 20 April 2026, arts 5 and 47: first day of the twelfth month after publication (7 May 2026). One lawyer's article says 1 June 2027; the official database gives 1 May 2027.
 - After tacit renewal the consumer may terminate at any time without indemnity, with contractual notice of at most two months. `europe/be/code-de-droit-economique/VI.91-§-2`
   - Who: Service contracts
   - Law: Code de droit économique, VI.91 § 2 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
   - «sans que ce délai puisse être supérieur à deux mois»
+- Void: clauses that extend a supply of goods for an unreasonable time, or set a date to refuse renewal that is far too long before the end of the contract. `europe/be/code-de-droit-economique/VI.83-19°-and-20°`
+  - Who: Subscriptions and fixed-term contracts
+  - Law: Code de droit économique, VI.83, 19° and 20° · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «alors qu'une date excessivement éloignée de la fin du contrat a été fixée comme date limite pour exprimer cette volonté de non-prorogation»
+- If both sides simply go on after the end date, the contract renews on the same terms but for an open period, unless law or contract says otherwise. `europe/be/code-civil-livre-5/5.78`
+  - Who: All contracts
+  - Law: Code civil, Livre 5, 5.78 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2022/04/28/2022A32058/justel), read 2026-12-29
+  - «Il y a renouvellement tacite du contrat lorsqu'à l'échéance du terme extinctif, une partie continue d'exécuter ses obligations sans opposition de l'autre.»
 - *Opinion, not law.* What follows if the business fails to send the new 15-day renewal reminder, which has no express sanction? Gilles Carnoy (Carnoy & Braeckeveldt, 2026-05-07): The statute's purpose implies the consumer should regain the right to object to the tacit renewal until the contract ends. [La reconduction tacite du contrat d’agent immobilier](https://gillescarnoy.be/2026/05/07/la-reconduction-tacite-du-contrat-dagent-immobilier/)
 
 ## cancellation
 
-- A clause exempting a debtor from liability for intentional fault, or for harm to life or physical integrity, or that empties the contract of substance, is deemed unwritten. `europe/be/code-civil-livre-5/5.89-§-1`
-  - Who: All contracts, sports liability waivers
-  - Law: Code civil, Livre 5, 5.89 § 1 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2022/04/28/2022A32058/justel), read 2026-12-29
-  - «lorsque cette faute cause une atteinte à la vie ou à l'intégrité physique d'une personne»
 - A reciprocal contract may be terminated for sufficiently serious non-performance, by court, termination clause or notice. `europe/be/code-civil-livre-5/5.90`
   - Who: All reciprocal contracts
   - Law: Code civil, Livre 5, 5.90 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2022/04/28/2022A32058/justel), read 2026-12-29
   - «Le contrat synallagmatique peut être résolu lorsque l'inexécution du débiteur est suffisamment grave»
+- An open-ended contract can be ended by either side at any time, with the notice in the law or the contract, or else reasonable notice. `europe/be/code-civil-livre-5/5.75`
+  - Who: Memberships and subscriptions without an end date
+  - Law: Code civil, Livre 5, 5.75 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2022/04/28/2022A32058/justel), read 2026-12-29
+  - «Chaque partie peut le résilier à tout moment, en respectant les conditions prévues par la loi ou par le contrat»
+- A fixed-term contract cannot be ended early unless law, contract or custom allows it. `europe/be/code-civil-livre-5/5.76`
+  - Who: Fixed-term memberships and subscriptions
+  - Law: Code civil, Livre 5, 5.76 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2022/04/28/2022A32058/justel), read 2026-12-29
+  - «Un contrat à durée déterminée ne peut être résilié, sauf les exceptions prévues par la loi, le contrat ou les usages.»
+  - Note: Belgium has no general right for consumers to leave a fixed-term gym contract early; see the fitness code of conduct and art. 1701/17 for digital services.
+- Void: an open-ended commitment without a stated, reasonable notice period. `europe/be/code-de-droit-economique/VI.83-18°`
+  - Who: Memberships and subscriptions
+  - Law: Code de droit économique, VI.83, 18° · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «engager le consommateur pour une durée indéterminée, sans spécification d'un délai raisonnable de résiliation»
+- Obstacles or costs you put in the way of someone who wants to end the contract count as pressure when a practice is judged aggressive. `europe/be/code-de-droit-economique/VI.102-4°`
+  - Who: Subscriptions, gyms, apps
+  - Law: Code de droit économique, VI.102, 4° · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «tout obstacle non contractuel, payant ou disproportionné, imposé par l'entreprise lorsque le consommateur souhaite faire valoir ses droits contractuels»
+- Void: clauses letting you end a fixed-term contract without compensation, or an open-ended one without reasonable notice, except for force majeure or the customer's breach. `europe/be/code-de-droit-economique/VI.83-10°-and-11°`
+  - Who: Every business selling to consumers
+  - Law: Code de droit économique, VI.83, 10° and 11° · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «autoriser l'entreprise à mettre fin unilatéralement au contrat à durée déterminée, sans dédommagement pour le consommateur, hormis le cas de force majeure»
 
 ## price-change
 
@@ -364,13 +604,23 @@ Authorities: [Autorité de protection des données / Gegevensbeschermingsautorit
   - Who: Long-term contracts
   - Law: Code de droit économique, VI.83, 2° a) · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
   - «les clauses d'indexation de prix pour autant qu'elles ne soient pas illicites et que le mode d'adaptation du prix soit explicitement décrit dans le contrat»
+- You may change a running digital service beyond upkeep only if the contract gives a valid reason, at no cost and with clear notice. If it harms the user, warn in advance; they may leave free within 30 days. `europe/be/ancien-code-civil-livre-iii/1701/17`
+  - Who: Sellers of digital content and services, apps, subscriptions
+  - Law: Ancien Code civil, Livre III, 1701/17 · [official text](https://www.ejustice.just.fgov.be/eli/loi/1804/03/21/1804032154/justel), read 2026-12-29
+  - «le contrat autorise une telle modification et en fournit une raison valable»
+  - Note: Not if the user can keep the service unchanged at no extra cost (§ 4).
+- Void: charging more because the customer refuses direct debit or refuses invoices by email. `europe/be/code-de-droit-economique/VI.83-32°-and-33°`
+  - Who: Every business selling to consumers
+  - Law: Code de droit économique, VI.83, 32° and 33° · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «augmenter le prix annoncé d'un produit en raison du refus du consommateur de payer par domiciliation bancaire»
 
 ## price-reduction
 
-- A price-reduction announcement must show the prior price: the lowest charged in the 30 days before the reduction. `europe/be/code-de-droit-economique/VI.18-§-1`
+- Goods: every announced price cut shows the earlier price, meaning the lowest price you charged in the 30 days before, in the same shop or sales channel. Not for goods that spoil quickly. `europe/be/code-de-droit-economique/VI.18-§-1`
   - Who: Sellers of goods
   - Law: Code de droit économique, VI.18 § 1 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
   - «Le prix antérieur désigne le prix le plus bas appliqué par l'entreprise au cours d'une période de trente jours»
+  - Note: Law of 20 April 2026, in force since 17 May 2026: the section now covers goods, not services.
 - Goods on sale for under 30 days: the lowest price over at least the seven days before the reduction. `europe/be/code-de-droit-economique/VI.18-§-2`
   - Who: Sellers of goods
   - Law: Code de droit économique, VI.18 § 2 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
@@ -379,9 +629,27 @@ Authorities: [Autorité de protection des données / Gegevensbeschermingsautorit
   - Who: Sellers of goods
   - Law: Code de droit économique, VI.19 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
   - «lorsque la réduction de prix est progressivement augmentée pendant une période ininterrompue de trente jours maximum»
+- The word 'soldes' (sales) for goods may be used only from 3 to 31 January and in July, for goods you already offered for at least 30 days. `europe/be/code-de-droit-economique/VI.25-VI.27`
+  - Who: Sellers of goods
+  - Law: Code de droit économique, VI.25-VI.27 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «ne sont autorisées que pour l'offre en vente et la vente de biens à prix réduits pendant les périodes suivantes»
+  - Note: The period starts a day earlier when the 3rd or the 1st is a Sunday.
+- Clothes, leather goods and shoes: no announcing of price cuts in the month before the sales, nor handing out vouchers for that month. `europe/be/code-de-droit-economique/VI.29`
+  - Who: Sellers of clothes, bags and shoes, sportswear included
+  - Law: Code de droit économique, VI.29 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «Pour les secteurs de l'habillement, des articles de maroquinerie et des chaussures, il est interdit d'annoncer des réductions de prix»
+- A misleading price or a fake discount is a level 3 offence, even without bad faith: up to 25 000 € or 6 % of turnover. In bad faith level 4: 50 000 €. `europe/be/code-de-droit-economique/VI.97-4°-and-XV.85-5°`
+  - Who: Every business selling to consumers
+  - Law: Code de droit économique, VI.97, 4° and XV.85, 5° · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «ceux qui enfreignent les dispositions de l'article VI.97, 4°, concernant la tromperie relative au prix, le calcul du prix ou l'avantage quant au prix»
 
 ## unfair-terms
 
+- Between any parties a clause may exclude liability even for gross fault, but never for intentional fault or for harming someone's life or body, nor may it empty the contract of meaning. `europe/be/code-civil-livre-5/5.89-§-1`
+  - Who: All contracts, sports waivers included
+  - Law: Code civil, Livre 5, 5.89 § 1 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2022/04/28/2022A32058/justel), read 2026-12-29
+  - «lorsque cette faute cause une atteinte à la vie ou à l'intégrité physique d'une personne»
+  - Note: With consumers the stricter list of art. VI.83 CDE applies (13° and 25°).
 - Unfair terms are prohibited and void; the contract survives if possible and consumers cannot waive protection. `europe/be/code-de-droit-economique/VI.84-§-1`
   - Who: Businesses selling to consumers
   - Law: Code de droit économique, VI.84 § 1 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
@@ -398,6 +666,35 @@ Authorities: [Autorité de protection des données / Gegevensbeschermingsautorit
   - Who: Contracts between businesses
   - Law: Code de droit économique, VI.91/5 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
   - «proroger ou renouveler tacitement un contrat à durée déterminée sans spécification d'un délai raisonnable de résiliation»
+- Void: excluding your liability for intent or gross fault, for not delivering a main service, or for a consumer's death or injury. Waivers for sport injuries fall here. `europe/be/code-de-droit-economique/VI.83-13°-and-25°`
+  - Who: Gyms, sport events, all businesses
+  - Law: Code de droit économique, VI.83, 13° and 25° · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «la responsabilité légale de l'entreprise en cas de mort du consommateur ou de dommages corporels causés à celui-ci et résultant d'un acte ou d'une omission de cette entreprise»
+- Void: a penalty on the consumer without a similar one on you, or one clearly higher than the harm you can suffer. `europe/be/code-de-droit-economique/VI.83-17°-and-24°`
+  - Who: Every business selling to consumers
+  - Law: Code de droit économique, VI.83, 17° and 24° · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «sans prévoir une indemnité du même ordre à charge de l'entreprise qui n'exécute pas les siennes»
+- Void: keeping a deposit when the customer gives up without equal compensation when you give up, or keeping payments when you end the contract. `europe/be/code-de-droit-economique/VI.83-27°-and-28°`
+  - Who: Every business selling to consumers
+  - Law: Code de droit économique, VI.83, 27° and 28° · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «permettre à l'entreprise de retenir les sommes versées par le consommateur lorsque c'est l'entreprise elle-même qui résilie le contrat»
+- Void: stating that the consumer accepted terms they had no real chance to read before the contract. `europe/be/code-de-droit-economique/VI.83-26°`
+  - Who: Every business selling to consumers
+  - Law: Code de droit économique, VI.83, 26° · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «constater de manière irréfragable l'adhésion du consommateur à des clauses dont il n'a pas eu, effectivement, l'occasion de prendre connaissance avant la conclusion du contrat»
+- Void: making the consumer give up legal action, or choosing a court other than those the Judicial Code gives them. `europe/be/code-de-droit-economique/VI.83-22°-and-23°`
+  - Who: Every business selling to consumers
+  - Law: Code de droit économique, VI.83, 22° and 23° · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «faire renoncer le consommateur, en cas de conflit, à tout moyen de recours contre l'entreprise»
+- Late payment by a consumer: the first reminder is free, on a durable medium, and gives 14 days before any penalty. For regular services the reminders for three missed due dates a year are free; further ones cost at most 7.50 € plus postage. `europe/be/code-de-droit-economique/XIX.2`
+  - Who: Every business with consumer debts: gyms, subscriptions
+  - Law: Code de droit économique, XIX.2 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «Aucun frais ne peut être facturé au consommateur pour le premier rappel lié à une échéance impayée.»
+  - Note: By letter the 14 days start on the third working day after sending, electronically on the next day. Book XIX is in force since 2023.
+- Caps on late-payment penalties: 20 € for a debt up to 150 €; 30 € plus 10 % of the part from 150 to 500 €; 65 € plus 5 % above, 2 000 € at most; interest within the legal rate for commercial debts. Anything more is void. `europe/be/code-de-droit-economique/XIX.4`
+  - Who: Every business with consumer debts
+  - Law: Code de droit économique, XIX.4 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «30 euros augmentés de 10 % du montant dû sur la tranche comprise entre 150,01 et 500 euros si le montant restant dû est compris entre 150,01 et 500 euros»
 
 ## guarantee
 
@@ -409,7 +706,7 @@ Authorities: [Autorité de protection des données / Gegevensbeschermingsautorit
   - Who: Second-hand sellers
   - Law: Ancien Code civil, Livre III, 1649quater § 1 · [official text](https://www.ejustice.just.fgov.be/eli/loi/1804/03/21/1804032154/justel), read 2026-12-29
   - «convenir d'un délai inférieur sans que ce délai soit inférieur à un an»
-- A defect appearing within two years of delivery is presumed to have existed at delivery, unless incompatible with the goods or defect. `europe/be/ancien-code-civil-livre-iii/1649quater-§-4`
+- A defect appearing within two years of delivery is presumed to have been there at delivery, unless that does not fit the goods or the defect. For animals: one year. `europe/be/ancien-code-civil-livre-iii/1649quater-§-4`
   - Who: Sellers of goods
   - Law: Ancien Code civil, Livre III, 1649quater § 4 · [official text](https://www.ejustice.just.fgov.be/eli/loi/1804/03/21/1804032154/justel), read 2026-12-29
   - «est présumé exister au moment de la délivrance, sauf lorsque cette présomption n'est pas compatible avec la nature»
@@ -421,6 +718,38 @@ Authorities: [Autorité de protection des données / Gegevensbeschermingsautorit
   - Who: Smart devices
   - Law: Ancien Code civil, Livre III, 1649quater § 1 · [official text](https://www.ejustice.just.fgov.be/eli/loi/1804/03/21/1804032154/justel), read 2026-12-29
   - «Lorsque le contrat prévoit une fourniture continue pendant plus de deux ans»
+- First repair or replacement, free, in reasonable time. If that fails, is refused or the defect is serious: price cut or refund. No refund for a minor defect; you must prove it is minor. `europe/be/ancien-code-civil-livre-iii/1649quinquies`
+  - Who: Sellers of goods
+  - Law: Ancien Code civil, Livre III, 1649quinquies · [official text](https://www.ejustice.just.fgov.be/eli/loi/1804/03/21/1804032154/justel), read 2026-12-29
+  - «le consommateur a le droit d'exiger du vendeur la réparation du bien de consommation ou son remplacement, dans les deux cas sans frais»
+- Clauses that reduce the legal guarantee before the consumer reports the defect are void. `europe/be/ancien-code-civil-livre-iii/1649octies`
+  - Who: Sellers of goods
+  - Law: Ancien Code civil, Livre III, 1649octies · [official text](https://www.ejustice.just.fgov.be/eli/loi/1804/03/21/1804032154/justel), read 2026-12-29
+  - «Sont nuls les clauses contractuelles ou les accords conclus avant que le défaut de conformité ne soit porté à l'attention du vendeur par le consommateur»
+- A commercial guarantee binds as advertised. Give it on a durable medium by delivery, in plain words, saying that the legal guarantee stays and is free. `europe/be/ancien-code-civil-livre-iii/1649septies`
+  - Who: Sellers and makers offering a guarantee
+  - Law: Ancien Code civil, Livre III, 1649septies · [official text](https://www.ejustice.just.fgov.be/eli/loi/1804/03/21/1804032154/justel), read 2026-12-29
+  - «Toute garantie commerciale lie le garant conformément aux conditions prévues dans la déclaration de garantie commerciale ou dans la publicité correspondante»
+- Goods with software: tell the consumer about the updates, security included, needed to keep them working as promised, and supply them for as long as the consumer can reasonably expect. `europe/be/ancien-code-civil-livre-iii/1649ter-§-5`
+  - Who: Sellers of connected goods
+  - Law: Ancien Code civil, Livre III, 1649ter § 5 · [official text](https://www.ejustice.just.fgov.be/eli/loi/1804/03/21/1804032154/justel), read 2026-12-29
+  - «le vendeur veille à ce que le consommateur soit informé des mises à jour, y compris des mises à jour de sécurité, qui sont nécessaires au maintien de la conformité de ce bien»
+- The rules on digital content and services also protect users who pay with personal data, unless you use the data only to supply the service or obey the law. `europe/be/ancien-code-civil-livre-iii/1701/2`
+  - Who: Sellers of digital content and services, apps, subscriptions
+  - Law: Ancien Code civil, Livre III, 1701/2 · [official text](https://www.ejustice.just.fgov.be/eli/loi/1804/03/21/1804032154/justel), read 2026-12-29
+  - «et le consommateur fournit ou s'engage à fournir des données à caractère personnel au professionnel»
+- A subscription app or digital service must work as promised for the whole contract; if a fault appears during it, you must prove that the service was fine. `europe/be/ancien-code-civil-livre-iii/1701/8-§-3`
+  - Who: Sellers of digital content and services, apps, subscriptions
+  - Law: Ancien Code civil, Livre III, 1701/8 § 3 · [official text](https://www.ejustice.just.fgov.be/eli/loi/1804/03/21/1804032154/justel), read 2026-12-29
+  - «qui survient ou apparaît au cours de la période durant laquelle le contenu numérique ou le service numérique est fourni en vertu du contrat»
+- One-off digital content: you answer for faults appearing within two years; for the first year you must prove that it was fine when supplied. The consumer has one year from discovery to sue. `europe/be/ancien-code-civil-livre-iii/1701/8-§-2`
+  - Who: Sellers of digital content and services, apps, subscriptions
+  - Law: Ancien Code civil, Livre III, 1701/8 § 2 · [official text](https://www.ejustice.just.fgov.be/eli/loi/1804/03/21/1804032154/justel), read 2026-12-29
+  - «qui existe au moment de la fourniture et qui apparaît dans un délai de deux ans à compter de celle-ci»
+- If a digital service stays faulty, the user may get a price cut or end the contract; refund within 14 days by the same means of payment, for the whole period in which it did not work properly. `europe/be/ancien-code-civil-livre-iii/1701/12-1701/15`
+  - Who: Sellers of digital content and services, apps, subscriptions
+  - Law: Ancien Code civil, Livre III, 1701/12-1701/15 · [official text](https://www.ejustice.just.fgov.be/eli/loi/1804/03/21/1804032154/justel), read 2026-12-29
+  - «le professionnel rembourse au consommateur toutes les sommes reçues au titre du contrat»
 
 ## unfair-practices
 
@@ -436,6 +765,52 @@ Authorities: [Autorité de protection des données / Gegevensbeschermingsautorit
   - Who: Advertisers
   - Law: Code de droit économique, VI.17 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
   - «elle compare objectivement une ou plusieurs caractéristiques essentielles, pertinentes, vérifiables et représentatives»
+- Banned: falsely saying that an offer lasts only a very short time to push a quick decision (fake countdowns). `europe/be/code-de-droit-economique/VI.100-7°`
+  - Who: Every business selling to consumers
+  - Law: Code de droit économique, VI.100, 7° · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «déclarer faussement que le produit ne sera disponible que pendant une période très limitée»
+- Banned: paid editorial content or posts that promote a product without saying clearly that they are paid for. `europe/be/code-de-droit-economique/VI.100-11°`
+  - Who: Advertisers, media, influencers
+  - Law: Code de droit économique, VI.100, 11° · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «utiliser un contenu rédactionnel dans les médias pour faire la promotion d'un produit, alors que l'entreprise a financé celle-ci elle-même, sans l'indiquer clairement»
+- Banned: calling something 'free' when the consumer must pay more than the unavoidable cost of answering, collection or delivery. `europe/be/code-de-droit-economique/VI.100-20°`
+  - Who: Every business selling to consumers
+  - Law: Code de droit économique, VI.100, 20° · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «décrire un produit comme étant "gratuit", "à titre gracieux", "sans frais" ou autres termes similaires»
+- Banned: search results with paid placement not clearly marked. Where people can search offers of several sellers, explain the main ranking criteria. `europe/be/code-de-droit-economique/VI.100-24°-and-VI.99-§-6`
+  - Who: Marketplaces, comparison and booking platforms
+  - Law: Code de droit économique, VI.100, 24° and VI.99 § 6 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «sans l'informer clairement de toute publicité payante ou tout paiement effectué spécifiquement pour obtenir un meilleur classement»
+- Banned: fake or distorted reviews, and saying that reviews come from real customers without checking. If you show reviews, say whether and how you check them. `europe/be/code-de-droit-economique/VI.100-25°-26°-and-VI.99-§-7`
+  - Who: Anyone showing reviews
+  - Law: Code de droit économique, VI.100, 25°-26° and VI.99 § 7 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «envoyer ou charger une autre personne morale ou physique d'envoyer de faux avis ou de fausses recommandations de consommateurs»
+- Banned in every case: falsely claiming that a product or service can cure illness, dysfunction or malformation. `europe/be/code-de-droit-economique/VI.100-17°`
+  - Who: Health, wellness and fitness offers
+  - Law: Code de droit économique, VI.100, 17° · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «affirmer faussement qu'un produit est de nature à guérir des maladies, des dysfonctionnements ou des malformations»
+- Banned: green labels without certification, vague green claims you cannot prove, 'climate neutral' based on offsets, and boasting of what the law already requires. `europe/be/code-de-droit-economique/VI.100-2°-and-28°-32°`
+  - Who: Every business selling to consumers
+  - Law: Code de droit économique, VI.100, 2° and 28°-32° · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «présenter une allégation environnementale générique au sujet de laquelle l'entreprise n'est pas en mesure de démontrer l'excellente performance environnementale»
+  - Note: Added by the law transposing Directive (EU) 2024/825; in force since 27 September 2026.
+- Banned: hiding that a software update will make a device or digital service work worse, or calling an update necessary when it only improves features. `europe/be/code-de-droit-economique/VI.100-33°-and-34°`
+  - Who: Apps, connected devices
+  - Law: Code de droit économique, VI.100, 33° and 34° · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «présenter une mise à jour logicielle comme étant nécessaire lorsqu'elle ne fait qu'améliorer des fonctionnalités»
+  - Note: In force since 27 September 2026.
+- If you say you follow a code of conduct, breaking its firm and checkable commitments is a misleading practice. `europe/be/code-de-droit-economique/VI.98-2°`
+  - Who: Signatories of codes of conduct, fitness included
+  - Law: Code de droit économique, VI.98, 2° · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «que l'entreprise, dans le cadre d'une pratique commerciale, indique qu'elle est liée par le code»
+- Nobody has to pay for, return or keep goods or services they did not order. Silence is not consent. `europe/be/code-de-droit-economique/VI.103-6°-and-VI.109/3`
+  - Who: Every business selling to consumers
+  - Law: Code de droit économique, VI.103, 6° and VI.109/3 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «l'absence de réponse du destinataire concernant la prestation de service ou la fourniture du bien ne valant pas consentement de celui-ci»
+- If customers dealt with you in a language that is not a national language and after-sales service comes only in another one, tell them clearly before they commit. `europe/be/code-de-droit-economique/VI.100-8°`
+  - Who: Sellers to foreign-language customers
+  - Law: Code de droit économique, VI.100, 8° · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «dans une langue qui n'est pas une des langues nationales et, ensuite, assurer ce service uniquement dans une autre langue»
 
 ## complaints
 
@@ -466,18 +841,22 @@ Authorities: [Autorité de protection des données / Gegevensbeschermingsautorit
   - Who: Businesses selling to consumers
   - Law: Code de droit économique, VI.8 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
   - «compte tenu de la région linguistique où les biens ou les services sont o»
-- Employer documents: French in the French-speaking region, Dutch in the Dutch region, German in the German region, staff's Dutch or French in Brussels. `europe/be/coordinated-laws-of-18-july-1966/ministry-summary`
-  - Who: Employers
-  - Law: Coordinated laws of 18 July 1966 (ministry summary), ministry summary · [authority](https://emploi.belgique.be/fr/themes/contrats-de-travail/conclusion-du-contrat-de-travail/comment-conclure-valablement-un-3), read 2026-12-29
-  - «doivent rédiger les documents en néerlandais pour leur personnel néerlandophone et en français pour leur personnel francophone»
-- **Not read.** Flemish decree 1973 and French Community decree 1982 read only through the ministry summary.
+- Invoices of businesses in the Dutch-speaking region are in Dutch. A version in another EU or EEA language has legal force only for customers established outside Belgium, in the EU or EEA. `europe/be/decret-flamand-du-19-juillet/5-§-1-and-§-2/1`
+  - Who: Businesses with a site in the Dutch-speaking region
+  - Law: Décret flamand du 19 juillet 1973 (langues dans les relations sociales), 5 § 1 and § 2/1 · [official text](https://www.ejustice.just.fgov.be/eli/decret/1973/07/19/1973071902/justel), read 2026-12-29
+  - «une version ayant force de loi peut être établie pour des factures dans une des langues suivantes comprises par toutes les parties intéressées»
+- Between business and customer the language is free: letters, advertising and the contract itself. Language law covers staff documents and documents the law requires. `europe/be/adjunct-of-the-governor-of/ministry-level-guidance`
+  - Who: All businesses
+  - Law: Adjunct of the Governor of Flemish Brabant, language duties of businesses, ministry-level guidance · [authority](https://www.adjunctvandegouverneur.be/fr/information/la-legislation-linguistique-et-les-entreprises/exigences-linguistiques-les-entreprises), read 2026-12-29
+  - «ce prescrit ne s'applique pas à la correspondance avec les clients ou fournisseurs, ni à la publicité ou à la langue utilisée dans une transaction commerciale»
+  - Note: Freedom of language: Constitution, art. 30. Consumer law still asks for information the consumer understands (CDE, arts VI.8, VI.37, VI.45).
 
 ## imprint
 
-- Every enterprise publishes name, legal form, address, contacts including e-mail, company number, registered office, activity, prices and general terms. `europe/be/code-de-droit-economique/III.74`
+- Make available, on paper, on your premises, online or in your brochures: name, legal form, address, contact details, company number, registered office, activity, terms and their languages, governing-law and court clauses, and the price of a service when fixed in advance. `europe/be/code-de-droit-economique/III.74-III.75`
   - Who: All enterprises
-  - Law: Code de droit économique, III.74 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
-  - «les conditions générales et les clauses générales dans le cas où l'entreprise en utilise, ainsi que les langues dans lesquelles»
+  - Law: Code de droit économique, III.74-III.75 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «Sans préjudice des exigences légales et réglementaires particulières, toute entreprise met à disposition, de l'une des manières visée à l'article III.75, les informations suivantes»
 - Online service providers give easy, direct, permanent access to name, address, e-mail, company and VAT numbers, supervisory authority and codes of conduct. `europe/be/code-de-droit-economique/XII.6-§-1`
   - Who: Websites and apps
   - Law: Code de droit économique, XII.6 § 1 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
@@ -485,8 +864,8 @@ Authorities: [Autorité de protection des données / Gegevensbeschermingsautorit
 
 ## accessibility
 
-- Since 28 June 2025 consumer banking and e-commerce services must meet accessibility requirements. `europe/be/code-de-droit-economique/VIII.58-VIII.59`
-  - Who: E-commerce and consumer banking providers
+- Since 28 June 2025 online shops and consumer banking services must meet the accessibility requirements of annex 1 of Book VIII. Not covered: videos and office files published before, archives, third-party content you do not control. `europe/be/code-de-droit-economique/VIII.58-VIII.59`
+  - Who: E-commerce (any site or app selling to consumers) and consumer banking
   - Law: Code de droit économique, VIII.58-VIII.59 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
   - «Les prestataires de services conçoivent et fournissent exclusivement des services»
 - Micro-enterprises (under 10 staff and at most 2 million € turnover or balance sheet) have until 28 June 2030 to make their services accessible. `europe/be/spf-economie-guidance-on-book/guidance`
@@ -498,6 +877,18 @@ Authorities: [Autorité de protection des données / Gegevensbeschermingsautorit
   - Who: Service providers
   - Law: Code de droit économique, XV.18/5 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
   - «avant le 28 juin 2030 si le service est fourni par une micro-entreprise»
+- Publish, in writing and orally and in an accessible form, how your service meets the accessibility requirements, and keep that statement as long as the service exists. `europe/be/code-de-droit-economique/VIII.60`
+  - Who: E-commerce and consumer banking providers
+  - Law: Code de droit économique, VIII.60 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «expliquent comment les services satisfont ou non aux exigences applicables en matière d'accessibilité»
+- You may leave out a requirement that would change the service fundamentally or be a disproportionate burden. Write the assessment down, tell the inspectors, repeat it at least every five years. `europe/be/code-de-droit-economique/VIII.62`
+  - Who: E-commerce and consumer banking providers
+  - Law: Code de droit économique, VIII.62 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «n'entraîne pas l'imposition d'une charge disproportionnée aux prestataires de services concernés»
+- Breaking the accessibility rules is a level 2 offence (10 000 € or 4 % of turnover), level 3 in bad faith (25 000 € or 6 %). `europe/be/code-de-droit-economique/XV.101/1`
+  - Who: E-commerce and consumer banking providers
+  - Law: Code de droit économique, XV.101/1 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «Sont punis d'une sanction de niveau 2, ceux qui commettent une infraction aux articles VIII.59 à VIII.62.»
 
 ## memberships
 
@@ -517,20 +908,101 @@ Authorities: [Autorité de protection des données / Gegevensbeschermingsautorit
   - Who: Fitness centres
   - Law: SPF Economie guidance on fitness contracts, guidance · [authority](https://news.economie.fgov.be/246211-un-corps-d-athlete-en-2025-attention-aux-contrats-de-fitness-trop-muscles/), read 2026-12-29
   - «Les centres de fitness qui ont signé ce code doivent s'y conformer, mais tous les centres de fitness n’y sont pas tenus.»
-- Fixed-term sports memberships renew tacitly only with a bold boxed clause on page one; after renewal the member may leave with at most two months' notice. `europe/be/spf-economie-guidance-cde-art-vi/guidance`
+- Fixed-term gym contracts renew by themselves only with a bold, boxed clause on page one that states the consequences and the time limit to object. After renewal the member may leave with two months' notice at most. `europe/be/spf-economie-guidance-cde-art-vi/guidance`
   - Who: Gyms and clubs
   - Law: SPF Economie guidance (CDE art. VI.91), guidance · [authority](https://news.economie.fgov.be/246211-un-corps-d-athlete-en-2025-attention-aux-contrats-de-fitness-trop-muscles/), read 2026-12-29
   - «Après une première reconduction tacite, vous pouvez résilier votre abonnement sans indemnité supplémentaire.»
-- Surveillance cameras in places open to the public: notify the police at the latest the day before use, keep a register and post a pictogram at the entrance. `europe/be/loi-du-21-mars-2007-cameras/6`
+- Cameras in places open to the public: notify the police at the latest the day before use and after every change, keep a register, and put the pictogram at the entrance. `europe/be/loi-du-21-mars-2007-cameras/6`
   - Who: Gyms, shops, venues
   - Law: Loi du 21 mars 2007 (caméras), 6 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2007/03/21/2007000528/justel), read 2026-12-29
   - «Le responsable du traitement appose à l'entrée du lieu fermé accessible au public, un pictogramme signalant l'existence d'une surveillance par caméra.»
-- **Not read.** Text of the sector code of conduct for fitness centres not found (page is script-rendered; ministry PDF not located).
+- Signatories say so on their website with the text or a link, mention it in their terms and keep a copy at reception. `europe/be/code-of-conduct-for-the-fitness/point-1`
+  - Who: Fitness businesses that signed the code
+  - Law: Code of conduct for the fitness sector (published by SPF Economie), point 1 · [authority](https://economie.fgov.be/sites/default/files/Files/Ventes/Code-de-conduite-fitness.pdf), read 2026-12-29
+  - «par une mention dans leurs conditions générales, faisant état des différentes manières dont le consommateur peut obtenir ou consulter le code de conduite»
+  - Note: Binds only the fitness businesses that signed it; for them a breach is an unfair commercial practice (CDE, art. VI.98, 2°).
+- Signatories publish a dated price list of all services, on the website too, in one document that can be read without giving personal data. For fixed terms it shows the total for the whole term, joining and admin fees included. `europe/be/code-of-conduct-for-the-fitness/point-2`
+  - Who: Fitness businesses that signed the code
+  - Law: Code of conduct for the fitness sector (published by SPF Economie), point 2 · [authority](https://economie.fgov.be/sites/default/files/Files/Ventes/Code-de-conduite-fitness.pdf), read 2026-12-29
+  - «le prix pour la durée totale du contrat est mentionné, y compris tous les suppléments que le consommateur est obligé de payer»
+  - Note: Binds only the fitness businesses that signed it; for them a breach is an unfair commercial practice (CDE, art. VI.98, 2°).
+- Signatories offer at least: an open-ended contract, 6 months, 12 months and a one-off contract of up to one month. No fixed term is longer than 18 months. `europe/be/code-of-conduct-for-the-fitness/point-3`
+  - Who: Fitness businesses that signed the code
+  - Law: Code of conduct for the fitness sector (published by SPF Economie), point 3 · [authority](https://economie.fgov.be/sites/default/files/Files/Ventes/Code-de-conduite-fitness.pdf), read 2026-12-29
+  - «En aucun cas, la durée des contrats à durée déterminée n’excèdera 18 mois.»
+  - Note: Binds only the fitness businesses that signed it; for them a breach is an unfair commercial practice (CDE, art. VI.98, 2°).
+- For every service of a signatory there is a way to pay other than direct debit. `europe/be/code-of-conduct-for-the-fitness/point-5`
+  - Who: Fitness businesses that signed the code
+  - Law: Code of conduct for the fitness sector (published by SPF Economie), point 5 · [authority](https://economie.fgov.be/sites/default/files/Files/Ventes/Code-de-conduite-fitness.pdf), read 2026-12-29
+  - «le consommateur dispose de la faculté de régler sa dette d’une manière autre que la domiciliation»
+  - Note: Binds only the fitness businesses that signed it; for them a breach is an unfair commercial practice (CDE, art. VI.98, 2°).
+- Members may leave at once and free when changed opening hours make training impossible, when essential terms change to their harm, or when a medical certificate says they can never train again. `europe/be/code-of-conduct-for-the-fitness/point-6`
+  - Who: Fitness businesses that signed the code
+  - Law: Code of conduct for the fitness sector (published by SPF Economie), point 6 · [authority](https://economie.fgov.be/sites/default/files/Files/Ventes/Code-de-conduite-fitness.pdf), read 2026-12-29
+  - «peut mettre fin à un contrat à durée déterminée ou indéterminée sans délai et sans indemnité»
+  - Note: Binds only the fitness businesses that signed it; for them a breach is an unfair commercial practice (CDE, art. VI.98, 2°).
+- With a medical certificate of at least one month the member may pause the contract and pays nothing, except perhaps a small admin fee. `europe/be/code-of-conduct-for-the-fitness/point-6#2`
+  - Who: Fitness businesses that signed the code
+  - Law: Code of conduct for the fitness sector (published by SPF Economie), point 6 · [authority](https://economie.fgov.be/sites/default/files/Files/Ventes/Code-de-conduite-fitness.pdf), read 2026-12-29
+  - «Durant la période de suspension, le consommateur n’est redevable d’aucun paiement, à l’exception éventuelle d’un coût administratif réduit.»
+  - Note: Binds only the fitness businesses that signed it; for them a breach is an unfair commercial practice (CDE, art. VI.98, 2°).
+- Members can cancel or pause at the desk, by letter or by email. No formality, no reasons, no proof other than the medical certificate. `europe/be/code-of-conduct-for-the-fitness/point-7`
+  - Who: Fitness businesses that signed the code
+  - Law: Code of conduct for the fitness sector (published by SPF Economie), point 7 · [authority](https://economie.fgov.be/sites/default/files/Files/Ventes/Code-de-conduite-fitness.pdf), read 2026-12-29
+  - «peut au moins le faire sur place, par lettre ou par courriel»
+  - Note: Binds only the fitness businesses that signed it; for them a breach is an unfair commercial practice (CDE, art. VI.98, 2°).
+- Signatories answer every question or complaint in writing within 7 calendar days, accept out-of-court settlement and say so in their terms. `europe/be/code-of-conduct-for-the-fitness/point-8`
+  - Who: Fitness businesses that signed the code
+  - Law: Code of conduct for the fitness sector (published by SPF Economie), point 8 · [authority](https://economie.fgov.be/sites/default/files/Files/Ventes/Code-de-conduite-fitness.pdf), read 2026-12-29
+  - «dans les 7 jours calendrier de leur réception»
+  - Note: Binds only the fitness businesses that signed it; for them a breach is an unfair commercial practice (CDE, art. VI.98, 2°).
+- A gym must accept cash from people who pay at the desk. For memberships taken out online it may accept direct debit only. `europe/be/spf-economie-guidance-on-fitness/guidance-question-5`
+  - Who: Gyms and clubs
+  - Law: SPF Economie guidance on fitness contracts (23 January 2025), guidance, question 5 · [authority](https://news.economie.fgov.be/246211-un-corps-d-athlete-en-2025-attention-aux-contrats-de-fitness-trop-muscles/), read 2026-12-29
+  - «Si le paiement est effectué en présence physique du client et de l’entreprise, c'est-à-dire dans le centre de fitness, les espèces doivent également être acceptées.»
+  - Note: General rules, valid for every fitness centre.
+- A gym's website must show prices only if people can sign up there. `europe/be/spf-economie-guidance-on-fitness/guidance-question-2`
+  - Who: Gyms and clubs
+  - Law: SPF Economie guidance on fitness contracts (23 January 2025), guidance, question 2 · [authority](https://news.economie.fgov.be/246211-un-corps-d-athlete-en-2025-attention-aux-contrats-de-fitness-trop-muscles/), read 2026-12-29
+  - «Une entreprise n'est tenue d'afficher ses prix sur son site internet que s’il est possible de conclure un contrat/un abonnement par l'intermédiaire du site web.»
+  - Note: Signatories of the code of conduct must always show them (point 2). General rules, valid for every fitness centre.
+- Let nobody take part in a sport activity before you have their statement that nothing in their health prevents it. The person signs it; a parent signs for a minor. `europe/be/decret-de-la-communaute/10-and-13`
+  - Who: Whoever organises sport, free or paid, in the French-speaking region (and French-speaking bodies in Brussels)
+  - Law: Décret de la Communauté française du 3 avril 2014 (risques pour la santé dans le sport), 10 and 13 · [official text](https://www.ejustice.just.fgov.be/eli/decret/2014/04/03/2014029396/justel), read 2026-12-29
+  - «ne peuvent pas autoriser à un sportif de participer à une activité sportive qui les concerne, si ce dernier ne leur a pas préalablement remis une attestation d'absence de contre-indication à la pratique d'un sport»
+  - Note: « Organiser » means any person or company organising a sport activity open to the public, paid or not (art. 1, 12°): gyms and studios are not named, but fit the words. The statement is health data under the GDPR.
+- A doctor's certificate, valid 12 months at most, is needed for risky and combat sports, competitions and mass events with rankings, people who never did sport or restart after a long break, and people with health doubts. `europe/be/decret-de-la-communaute/11`
+  - Who: Whoever organises sport, free or paid, in the French-speaking region (and French-speaking bodies in Brussels)
+  - Law: Décret de la Communauté française du 3 avril 2014 (risques pour la santé dans le sport), 11 · [official text](https://www.ejustice.just.fgov.be/eli/decret/2014/04/03/2014029396/justel), read 2026-12-29
+  - «Une attestation médicale d'absence de contre-indication est requise préalablement à la pratique du sport»
+  - Note: Other cases, such as age or frequency limits, are set by the government of the French Community.
+- Minors may not do extreme-risk sports. Extreme or combat sport events outside recognised federations need prior authorisation. `europe/be/decret-de-la-communaute/19-and-20`
+  - Who: Whoever organises sport, free or paid, in the French-speaking region (and French-speaking bodies in Brussels)
+  - Law: Décret de la Communauté française du 3 avril 2014 (risques pour la santé dans le sport), 19 and 20 · [official text](https://www.ejustice.just.fgov.be/eli/decret/2014/04/03/2014029396/justel), read 2026-12-29
+  - «aucune activité de sports à risque extrême ou de sports de combat ne peut débuter, pour un organisateur, sans l'autorisation de la Commission»
+- Breaking the sport-health decree costs up to 10 000 € (30 000 € for events without authorisation), double if repeated within five years, and activities can be banned for 8 days to 1 year. `europe/be/decret-de-la-communaute/23`
+  - Who: Whoever organises sport, free or paid, in the French-speaking region (and French-speaking bodies in Brussels)
+  - Law: Décret de la Communauté française du 3 avril 2014 (risques pour la santé dans le sport), 23 · [official text](https://www.ejustice.just.fgov.be/eli/decret/2014/04/03/2014029396/justel), read 2026-12-29
+  - «Ces amendes administratives ne peuvent être supérieures à dix mille euros. Lorsqu'un organisateur viole l'article 20, l'amende maximale est portée à trente mille euros.»
+- Tell members, in an accessible way, how to prevent the risks of the sport and what you do for safe practice. With under-18 groups, adapt it to children and give it to parents. `europe/be/decret-flamand-du-15-mars-2024/3-5`
+  - Who: Organisations whose main purpose is offering sport, in the Flemish Community
+  - Law: Décret flamand du 15 mars 2024 (environnement sportif sûr), 3-5 · [official text](https://www.ejustice.just.fgov.be/eli/decret/2024/03/15/2024003477/justel), read 2026-12-29
+  - «Si l'organisation sportive dispose d'une catégorie réservée aux sportifs mineurs, les informations visées à l'alinéa 1er sont adaptées aux sportifs mineurs et sont également mises à la disposition des parents»
+  - Note: Failing to inform about specific risks: fine of 100 to 10 000 € or a ban of up to 12 months (art. 36).
+- You may ask members for a medical fitness check, not a duty by itself. Only a doctor does it, only to judge fitness for that sport, and you must explain what it covers. `europe/be/decret-flamand-du-15-mars-2024/6-7`
+  - Who: Organisations whose main purpose is offering sport, in the Flemish Community
+  - Law: Décret flamand du 15 mars 2024 (environnement sportif sûr), 6-7 · [official text](https://www.ejustice.just.fgov.be/eli/decret/2024/03/15/2024003477/justel), read 2026-12-29
+  - «a pour seul but d'évaluer l'aptitude physique du sportif en vue de la pratique du sport»
+- Voluntary quality label for gyms: qualified coaches, insurance, house rules against doping, defibrillator, and under-12s only in supervised classes or with a responsible adult. `europe/be/decret-de-la-communaute/3-4-and-9`
+  - Who: Gyms in the French-speaking region that ask for the label
+  - Law: Décret de la Communauté française du 10 mai 2013 (label des salles de fitness), 3-4 and 9 · [official text](https://www.ejustice.just.fgov.be/eli/decret/2013/05/10/2013029364/justel), read 2026-12-29
+  - «Ne pas autoriser l'accès de la salle de fitness aux sportifs de moins de 12 ans»
+  - Note: Not a duty for other gyms. Whether labels are being granted today was not checked.
 
 ## sector-duties
 
-- Camera images that do not help prove an offence, damage or incivility or identify a person may not be kept more than one month. `europe/be/loi-du-21-mars-2007-cameras/6#2`
-  - Who: Camera operators
+- Camera images that do not help prove an offence, damage or incivility, or identify someone, are deleted within one month. Three months only for places with a special security risk listed by royal decree. `europe/be/loi-du-21-mars-2007-cameras/6#2`
+  - Who: Camera operators, gyms and shops
   - Law: Loi du 21 mars 2007 (caméras), 6 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2007/03/21/2007000528/justel), read 2026-12-29
   - «elles ne peuvent être conservées plus d'un mois»
 - Services supplied to consumers: give a free supporting document on request unless the price was displayed as required or a quote or invoice was given. `europe/be/code-de-droit-economique/VI.89`
@@ -541,17 +1013,30 @@ Authorities: [Autorité de protection des données / Gegevensbeschermingsautorit
   - Who: Businesses selling to consumers
   - Law: Code de droit économique, VI.39 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
   - «il est interdit à toute entreprise de faire signer par le consommateur une lettre de change»
+- Letting consumers pay later is credit law unless you give the delay yourself, free, with no third party, for at most 50 days. Large online sellers: at most 14 days. `europe/be/code-de-droit-economique/VII.3-§-2-3°`
+  - Who: Sellers and apps offering pay later or instalments
+  - Law: Code de droit économique, VII.3 § 2, 3° · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «le paiement est entièrement exécuté dans un délai de cinquante jours à compter de la fourniture des biens ou la prestation des services»
+  - Note: Wording in force since 20 November 2026 (law of 20 July 2026). Services paid in instalments while they are supplied stay outside credit law (§ 2, 1°).
+- Collecting consumer debts for others needs registration with SPF Economie, and starts with a formal notice listing the exact amounts. Lawyers and bailiffs need no registration. `europe/be/code-de-droit-economique/XIX.6-and-XIX.7`
+  - Who: Debt collectors and businesses that hire them
+  - Law: Code de droit économique, XIX.6 and XIX.7 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «Aucune activité de recouvrement amiable de dettes ne peut être exercée sans inscription préalable auprès du SPF Economie.»
+- Never chase a debt with anyone other than the debtor, such as family, employer or neighbours. `europe/be/code-de-droit-economique/XIX.5`
+  - Who: Every business with consumer debts
+  - Law: Code de droit économique, XIX.5 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «le recouvrement amiable de dettes par une entreprise auprès d'une personne qui n'est pas le débiteur est interdit»
 
 ## ai
 
-- No national rule found. No Belgian statute designating AI Act authorities found; only secondary trackers report a draft. Gazette and BIPT pages not checked. Looked in: [1](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel)
+- No national rule found. No Belgian law naming the AI Act authorities or adding national AI duties was found on 29 December 2026. On 1 December 2026 the press reported that the telecom regulator (IBPT/BIPT) will lead, but that Parliament still has to vote the bill, with no date. Looked in: [1](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), [2](https://economie.fgov.be/fr/themes/line/intelligence-artificielle), [3](https://www.lalibre.be/belgique/societe/2026/12/01/les-outils-dia-permettant-de-nudifier-des-personnes-bientot-interdits-JU4BJXO5UFHONBAQ4SIMAJ4IR4/)
 
 ## consumer-sanctions
 
-- Criminal sanction levels run 1 to 6; level 2 goes up to 10 000 € or 4 % of annual turnover if higher. `europe/be/code-de-droit-economique/XV.70`
+- Criminal fines have six levels, as amount or share of yearly turnover, whichever is higher: 5 000 €/4 %, 10 000 €/4 %, 25 000 €/6 %, 50 000 €/6 %, then 100 000 €/6 % with prison. No turnover data: up to 2 million €. `europe/be/code-de-droit-economique/XV.70-§§-1-2`
   - Who: Businesses selling to consumers
-  - Law: Code de droit économique, XV.70 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
-  - «26 euros à un montant maximum de 10 000 euros ou de 4 % du chiffre d'affaires annuel total»
+  - Law: Code de droit économique, XV.70 §§ 1-2 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «Si aucune information n'est disponible concernant le chiffre d'affaires total visé au paragraphe 1er, le montant maximum de l'amende s'élève à 2 millions d'euros.»
 - Level 2 applies to breaches such as price indication, price reductions, distance and doorstep rules, black-listed terms and most unfair practices. `europe/be/code-de-droit-economique/XV.83`
   - Who: Businesses selling to consumers
   - Law: Code de droit économique, XV.83 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
@@ -560,8 +1045,8 @@ Authorities: [Autorité de protection des données / Gegevensbeschermingsautorit
   - Who: Businesses selling to consumers
   - Law: Code de droit économique, XV.84 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
   - «Sont punis d'une sanction de niveau 3, ceux qui, de mauvaise foi, commettent une infraction aux dispositions du livre VI»
-- Aggressive practices such as keeping people in premises or ignoring a request to leave are level 6. `europe/be/code-de-droit-economique/XV.86`
-  - Who: Businesses selling to consumers
+- Level 6 (up to 100 000 € or 6 % of turnover, and prison): false claims to cure illness, scaring people about safety, pyramid schemes, fake prizes, not letting people leave or refusing to leave their home. `europe/be/code-de-droit-economique/XV.86`
+  - Who: Every business, health and fitness offers included
   - Law: Code de droit économique, XV.86 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
   - «Sont punis d'une sanction de niveau 6»
 - Criminal-fine surcharges also apply to administrative fines under the Code. `europe/be/code-de-droit-economique/XV.60/20`
@@ -576,3 +1061,17 @@ Authorities: [Autorité de protection des données / Gegevensbeschermingsautorit
   - Who: Businesses selling to consumers
   - Law: Code de droit économique, XV.60/21 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
   - «peuvent rendre la décision d'infliger une amende administrative publique»
+- Missing online business details, order steps, order confirmation or ad labels is a level 2 offence (10 000 € or 4 %); in bad faith level 4 (50 000 € or 6 %). `europe/be/code-de-droit-economique/XV.119-and-XV.121`
+  - Who: Sites and apps
+  - Law: Code de droit économique, XV.119 and XV.121 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «Sont punis d'une sanction du niveau 2, ceux qui commettent une infraction aux dispositions des articles XII.6 à XII.9 et XII.12.»
+- Breaking the duties on complaints and on information about out-of-court bodies is a level 2 offence, level 3 in bad faith. `europe/be/code-de-droit-economique/XV.125`
+  - Who: Every business selling to consumers
+  - Law: Code de droit économique, XV.125 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «Sont punis d'une sanction du niveau 2, ceux qui enfreignent les»
+  - Note: Covers arts XVI.2 to XVI.4.
+- The inspectors may offer a settlement: paying the sum ends the criminal case. `europe/be/code-de-droit-economique/XV.61`
+  - Who: Every business selling to consumers
+  - Law: Code de droit économique, XV.61 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
+  - «peuvent proposer une somme, dont le paiement volontaire par l'auteur de l'infraction éteint l'action publique»
+- **Not read.** The law of 5 March 1952 on criminal-fine surcharges does not open, so it is not proven by how much fines are multiplied since the new Criminal Code (1 September 2026).

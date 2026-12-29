@@ -56,6 +56,12 @@ Generated from the data files: do not edit.
   - Do: Write for each data type the purpose, legal basis, recipients and retention, and return the same detail in the access export.
   - AP · Art. 12-15 GDPR · [source](https://www.autoriteitpersoonsgegevens.nl/actueel/boete-netflix-voor-niet-goed-informeren-klanten), read 2026-12-29
   - «Netflix gaf klanten tussen 2018 en 2020 niet genoeg informatie over wat het bedrijf met hun persoonsgegevens doet.»
+- S.W.P. Distribution OÜ (retail, EE, 2024-05-06) [unknown] `cases/east/65`
+  - What: A shop with cameras ignored the authority's proposals. It was ordered to publish proper privacy terms and a legitimate interest analysis, cut recording retention to 72 hours and stop the cameras until done, with EUR 2 000 per unmet point.
+  - Why: Privacy terms and the balancing test did not meet the GDPR and recordings were kept longer than shown to be needed.
+  - Do: Give camera or log data a short, justified retention period in code and publish it with the balancing test.
+  - Andmekaitse Inspektsioon, 2.1.-4/23/658-2354-8 · GDPR Art. 5, 6(1)(f), 13 · [source](https://www.aki.ee/sites/default/files/documents/2025-05/Ettekirjutus-hoiatus%20isikuandmete%20kaitse%20asjas%20eraisik%20S.W.P.%20Distribution%20O%C3%9C.pdf), read 2026-12-29
+  - «muuta videosalvestite säilitustähtaega 72 tunnini»
 - Uber (ride-hailing platform, NL, 2024-01-31), **EUR 10 000 000** [unknown] `cases/west/37`
   - What: It did not say clearly how long driver data were kept or to which countries they were sent, and exercising rights was hard.
   - Why: Transparency and easy exercise of rights are required.

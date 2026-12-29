@@ -8,7 +8,8 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 |---|---|---|---|
 | [Austria](../europe/at.md) | no national rule found | | |
 | [Belgium](../europe/be.md) | Mandatory labelling, instructions and guarantee slips are at least in a language understandable to the average consumer, considering the linguistic region. | Businesses selling to consumers | VI.8 |
-| [Belgium](../europe/be.md) | Employer documents: French in the French-speaking region, Dutch in the Dutch region, German in the German region, staff's Dutch or French in Brussels. | Employers | ministry summary |
+| [Belgium](../europe/be.md) | Invoices of businesses in the Dutch-speaking region are in Dutch. A version in another EU or EEA language has legal force only for customers established outside Belgium, in the EU or EEA. | Businesses with a site in the Dutch-speaking region | 5 § 1 and § 2/1 |
+| [Belgium](../europe/be.md) | Between business and customer the language is free: letters, advertising and the contract itself. Language law covers staff documents and documents the law requires. | All businesses | ministry-level guidance |
 | [Bulgaria](../europe/bg.md) | Written information about goods or services must be in Bulgarian and use SI units. | written information to consumers | чл. 5(1) |
 | [Bulgaria](../europe/bg.md) | The information in distance and off-premises contracts is provided in Bulgarian. | distance and off-premises contracts | чл. 47(7) |
 | [Bulgaria](../europe/bg.md) | Goods must be labelled in Bulgarian, or also in Bulgarian, except where widely understood symbols or names suffice. | goods labels | чл. 9(1) |
@@ -52,8 +53,9 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Poland](../europe/pl.md) | With consumers living in Poland and contracts performed there, use Polish: names, offers, guarantees, invoices, required information, instructions and ads' product claims. | All traders selling to consumers in Poland. | 7(1), 7a(1) |
 | [Poland](../europe/pl.md) | Consumer contracts are drawn up in Polish; a foreign-language only contract is allowed on request of a non-Polish citizen informed of the right to Polish. | Consumer contracts. | 8(1), 8(1b) |
 | [Poland](../europe/pl.md) | Offering or contracting with consumers only in a foreign language is punished with a fine. | Traders. | 15 |
-| [Portugal](../europe/pt.md) | Information to consumers must be given in Portuguese. | All traders selling to consumers in Portugal | 7(3) |
-| [Portugal](../europe/pt.md) | A commercial guarantee statement must be written in Portuguese, in clear and intelligible language, and handed over on a durable medium. | Sellers offering a commercial guarantee | 43(6) |
+| [Portugal](../europe/pt.md) | Information to consumers must be given in Portuguese: product and price information, terms, app and website text that people need before and during the contract. | All traders selling to consumers in Portugal | 7(3) |
+| [Portugal](../europe/pt.md) | A commercial guarantee must be in Portuguese, in clear words, and given in writing or on another durable medium by delivery at the latest. It must say that the legal rights stay untouched, who gives it, what it covers, for how long and how to use it. | Sellers offering a commercial guarantee | 43(5)-(6) |
+| [Portugal](../europe/pt.md) | Adverts must be in Portuguese. Another language is allowed when the ad is aimed only or mainly at foreigners; single foreign words are fine if the ad needs them for its effect. | Everyone advertising in Portugal | 7(3)-(4) |
 | [Romania](../europe/ro.md) | Contractual information for distance and off-premises contracts must be in Romanian, easily understood; other languages may be added. | Traders selling to consumers in Romania | 6(7) |
 | [Romania](../europe/ro.md) | Any foreign-language text of public interest, including advertising messages, must come with a Romanian translation or adaptation. | Public displays and mass media | 1(2) |
 | [Slovakia](../europe/sk.md) | Information and documents go to consumers in Slovak, or with their consent in another language they understand. | all traders | § 4 ods. 1 písm. g) |

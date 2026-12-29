@@ -102,6 +102,18 @@ Generated from the data files: do not edit.
   - Do: Give every access request a due date and an alarm; for HIPAA data the limit is 30 days with one extension.
   - HHS Office for Civil Rights · 45 CFR 164.524(b) · [source](https://www.hhs.gov/hipaa/for-professionals/compliance-enforcement/agreements/ra-cap-with-azul-vision/index.html), read 2026-12-29
   - «Azul Vision did not fulfill the request for Complainant’s access to her PHI until January 6, 2025.»
+- SIA Fitsypro (not stated, LV, 2026-07-30) [unknown] `cases/east/69`
+  - What: A company never told a person what it had done about their access, rectification and erasure request. The authority applied a corrective measure.
+  - Why: The one-month deadline to answer had passed with no reply and no extension notice.
+  - Do: Give every rights request a due date and an owner, and always answer within a month, even to refuse.
+  - Datu valsts inspekcija · GDPR Art. 12(3), 15-17 · [source](https://www.dvi.gov.lv/lv/media/5038/download?attachment), read 2026-12-29
+  - «Tā kā SIA šo pienākumu nav izpildījusi, tās rīcībā ir konstatējams Datu regulas 12. panta 3. punkta pārkāpums»
+- SIA Fitsypro (not stated, LV, 2026-03-24), **EUR 1 500** [unknown] `cases/east/70`
+  - What: The same company was fined for not answering three requests for information from the authority about that complaint.
+  - Why: Not giving the authority the information it asks for is its own infringement, punished apart from the underlying complaint.
+  - Do: Make sure letters from a regulator reach someone who answers them.
+  - Datu valsts inspekcija · GDPR Art. 58(1), 83(5)(e) · [source](https://www.dvi.gov.lv/lv/media/4718/download?attachment), read 2026-12-29
+  - «par SIA rīcību, nesniedzot informāciju Inspekcijai uz Pieprasījumu Nr. 1, Pieprasījumu Nr. 2 un Pieprasījumu Nr. 3»
 - not named by the authority (insurance company, IT, 2026-03-12), **EUR 50 000** [unknown] `cases/south/53`
   - What: A former employee asked for his mailbox and PC files and got only strictly private messages; mail was kept 5 years and browsing 12 months.
   - Why: Access must cover the work account unless specific reasons exist; retention too long.
