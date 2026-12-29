@@ -102,7 +102,7 @@ Authorities: [Rhode Island Office of the Attorney General](https://riag.ri.gov/)
 
 ## minors-online
 
-- No national rule found. The 2026 social media age bills died in committee; no app store or age verification law found. Secondary sources; official site unreachable. Looked in: [1](A), [2](C), [3](L), [4](U), [5]( ), [6](o), [7](f), [8]( ), [9](R), [10](h), [11](o), [12](d), [13](e), [14]( ), [15](I), [16](s), [17](l), [18](a), [19](n), [20](d), [21]( ), [22](p), [23](a), [24](g), [25](e), [26]( ), [27](o), [28](n), [29]( ), [30](S), [31]( ), [32](2), [33](9), [34](6), [35](8), [36](,), [37]( ), [38](H), [39]( ), [40](7), [41](7), [42](4), [43](6), [44]( ), [45](a), [46](n), [47](d), [48]( ), [49](H), [50]( ), [51](7), [52](9), [53](5), [54](3), [55](;), [56]( ), [57](w), [58](e), [59](b), [60]( ), [61](s), [62](e), [63](a), [64](r), [65](c), [66](h), [67]( ), [68](f), [69](o), [70](r), [71]( ), [72](a), [73](p), [74](p), [75]( ), [76](s), [77](t), [78](o), [79](r), [80](e), [81]( ), [82](a), [83](n), [84](d), [85]( ), [86](a), [87](g), [88](e), [89]( ), [90](v), [91](e), [92](r), [93](i), [94](f), [95](i), [96](c), [97](a), [98](t), [99](i), [100](o), [101](n), [102]( ), [103](a), [104](c), [105](t), [106](s), [107]( ), [108](o), [109](f), [110]( ), [111](2), [112](0), [113](2), [114](6)
+- No national rule found. The 2026 social media age bills died in committee; no app store or age verification law found. Secondary sources; official site unreachable. Looked in: ACLU of Rhode Island page on S 2968, H 7746 and H 7953; web search for app store and age verification acts of 2026.
 
 ## contract-capacity
 
@@ -131,7 +131,7 @@ Authorities: [Rhode Island Office of the Attorney General](https://riag.ri.gov/)
 
 ## opt-out-signals
 
-- No national rule found. No duty to honour opt-out preference signals in that copy; 2026 amendments not checked. Looked in: [1](P), [2](r), [3](i), [4](v), [5](a), [6](t), [7](e), [8]( ), [9](c), [10](o), [11](p), [12](y), [13]( ), [14](o), [15](f), [16]( ), [17](c), [18](h), [19](a), [20](p), [21](t), [22](e), [23](r), [24]( ), [25](6), [26](-), [27](4), [28](8), [29](.), [30](1)
+- No national rule found. No duty to honour opt-out preference signals in that copy; 2026 amendments not checked. Looked in: Private copy of chapter 6-48.1.
 
 ## breach
 
@@ -171,7 +171,7 @@ Authorities: [Rhode Island Office of the Attorney General](https://riag.ri.gov/)
 
 ## data-brokers
 
-- No national rule found. S 2766 was held for further study and not enacted; no data broker registry found. Secondary sources; official site unreachable. Looked in: [1](W), [2](e), [3](b), [4]( ), [5](s), [6](e), [7](a), [8](r), [9](c), [10](h), [11]( ), [12](o), [13](f), [14]( ), [15](2), [16](0), [17](2), [18](6), [19]( ), [20](b), [21](i), [22](l), [23](l), [24](s), [25]( ), [26]((), [27](S), [28]( ), [29](2), [30](7), [31](6), [32](6), [33](,), [34]( ), [35](R), [36](h), [37](o), [38](d), [39](e), [40]( ), [41](I), [42](s), [43](l), [44](a), [45](n), [46](d), [47]( ), [48](D), [49](e), [50](l), [51](e), [52](t), [53](e), [54]( ), [55](A), [56](c), [57](t), [58]()), [59]( ), [60](o), [61](n), [62]( ), [63](b), [64](i), [65](l), [66](l), [67]( ), [68](t), [69](r), [70](a), [71](c), [72](k), [73](e), [74](r), [75](s)
+- No national rule found. S 2766 was held for further study and not enacted; no data broker registry found. Secondary sources; official site unreachable. Looked in: Web search of 2026 bills (S 2766, Rhode Island Delete Act) on bill trackers.
 
 ## auto-renewal
 
@@ -272,4 +272,4 @@ Authorities: [Rhode Island Office of the Attorney General](https://riag.ri.gov/)
   - Law: R.I. AI notification act (2026), H 7538 · [**secondary source, law not read**](https://www.nixonpeabody.com/insights/alerts/2026/07/20/rhode-island-joins-the-wave-of-states-regulating-ai-in-healthcare-and-ai-companion-tools), read 2026-12-29
   - «must notify patients of AI technology being used for the purpose of documenting in-person or telehealth visits»
   - Note: Law firm alert; the public law was not read. In effect 22 June 2026.
-- **Not read.** AI companion chatbot law (S 2195 / H 7350, signed June 2026, chapters 375 and 376). A law firm alert says it starts 1 January 2027 with crisis protocols and a not-human notice every three hours; the act itself was not read.
+- **Not read.** AI companion chatbot law (S 2195 / H 7350, signed June 2026, chapters 375 and 376). A law firm alert says it starts 1 January 2027 with crisis protocols and a not-human notice every three hours; the act itself was not read. Tried: webserver.rilegislature.gov public law 2026 ch.376, bill text and 6-64-2 (timed out, curl and fetch tool); FindLaw 6-64-2 (404).

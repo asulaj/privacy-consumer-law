@@ -364,7 +364,7 @@ Authorities: [Oregon Department of Justice (Attorney General)](https://www.doj.s
   - Law: Admission ticket software, ORS 646A.115(2) · [private copy of the text](https://oregon.public.law/statutes/ors_646a.115), read 2026-12-29
   - «A person may not willfully sell or use software»
   - Note: Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026).
-- **Not read.** Attorney General rules (OAR) were not read. Of 2026 session laws, 57 chapters with an Internet Archive copy were searched, not the rest, so a 2026 amendment may be missing.
+- **Not read.** Attorney General rules (OAR) were not read. Of 2026 session laws, 57 chapters with an Internet Archive copy were searched, not the rest, so a 2026 amendment may be missing. Tried: [1](https://www.oregonlegislature.gov/bills_laws/ors/ors646.html); Internet Archive copies of 2026 Oregon Laws chapters.
 
 ## ai
 

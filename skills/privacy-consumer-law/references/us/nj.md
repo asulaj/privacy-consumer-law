@@ -267,7 +267,7 @@ Authorities: [New Jersey Office of the Attorney General](https://www.njoag.gov/)
   - Law: Health Club Services Act as amended by P.L.2023, c.241, C.56:8-42(h) · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/e19ca71d-d372-47f3-aa79-2c32bec23e6c/content), read 2026-12-29
   - «club facility is closed for a period longer than 30 days through no»
   - Note: Read in the State Library's copy of the session law; later amendments not checked.
-- **Not read.** Sections 2-3 of P.L.1987, c.238 (health club registration and bond or security) not opened; the amended contract section refers to such a bond.
+- **Not read.** Sections 2-3 of P.L.1987, c.238 (health club registration and bond or security) not opened; the amended contract section refers to such a bond. Tried: [1](https://repo.njstatelib.org).
 
 ## cooling-off
 
@@ -314,7 +314,7 @@ Authorities: [New Jersey Office of the Attorney General](https://www.njoag.gov/)
   - Law: Fair Price Protection Act (A4085/A4523, third reprint), s.7 · [private copy of the text](http://web.archive.org/web/20261002190150/https://pub.njleg.state.nj.us/Bills/2026/A4500/4085_R3.HTM), read 2026-12-30
   - «bring a civil action on behalf of the residents of this State in any court of competent jurisdiction»
   - Note: Read from the Third Reprint of A4085/A4523 (Internet Archive capture of the legislature's page, 2 October 2026), not from the session law P.L.2026 c.65, which was not opened; later changes cannot be excluded. Signature date from the Governor's release.
-- **Not read.** The session law P.L.2026 c.65 was not opened; the Fair Price Protection Act entries rest on the third reprint of the bill.
+- **Not read.** The session law P.L.2026 c.65 was not opened; the Fair Price Protection Act entries rest on the third reprint of the bill. Tried: [1](https://pub.njleg.state.nj.us/Bills/2026/PL26/65_.PDF); [2](https://pub.njleg.gov/Bills/2026/PL26/65_.PDF); Internet Archive (no capture of either).
 
 ## gift-cards
 

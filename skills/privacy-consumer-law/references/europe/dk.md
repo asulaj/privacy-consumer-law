@@ -330,7 +330,7 @@ Authorities: [Datatilsynet](https://www.datatilsynet.dk/) (data protection) · [
 
 ## renewal
 
-- No national rule found. No duty to remind consumers before automatic renewal and no specific renewal rule was found in the consumer contracts act or the marketing practices act; the 5-month termination rule in § 28 applies to ongoing contracts. Looked in: [1](https://www.retsinformation.dk/eli/lta/2025/1184/xml), [2](https://www.retsinformation.dk/eli/lta/2024/1420/xml)
+- No national rule found. No duty to remind consumers before automatic renewal and no specific renewal rule was found in the consumer contracts act or the marketing practices act; the 5-month termination rule in § 28 applies to ongoing contracts. Looked in: [1](https://www.retsinformation.dk/eli/lta/2025/1184/xml); [2](https://www.retsinformation.dk/eli/lta/2024/1420/xml).
 
 ## cancellation
 

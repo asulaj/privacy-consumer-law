@@ -67,7 +67,7 @@ Authorities: [Garante per la protezione dei dati personali](https://www.garantep
   - Law: Codice civile, 1442 · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art1442!vig=2026-12-29), read 2026-12-29
   - «Quando l'annullabilità dipende da vizio del consenso o da incapacità legale, il termine decorre dal giorno in cui è cessata la violenza … ovvero il minore ha raggiunto la maggiore età.»
   - Note: Defence: art. 1442(4). Confirmation (convalida): art. 1444, also by knowingly performing the contract.
-- **Not read.** How courts treat small everyday purchases made by minors was not verified in a judgment.
+- **Not read.** How courts treat small everyday purchases made by minors was not verified in a judgment. Tried: [1](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art1425!vig=2026-12-29); [2](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art320!vig=2026-12-29).
 
 ## minors-online
 
@@ -153,7 +153,7 @@ Authorities: [Garante per la protezione dei dati personali](https://www.garantep
   - Who: Online platforms, marketplaces, hosting providers
   - Law: D.L. 123/2023 (conv. L. 159/2023), 15(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-09-15;123~art15!vig=2026-12-29), read 2026-12-29
   - «l'Autorità per le garanzie nelle comunicazioni è designata quale Coordinatore dei Servizi Digitali»
-- **Not read.** No EU notification (TRIS) of art. 7-bis D.L. 190/2026 was found on 29 December 2026; notification 26888 concerns an earlier, different bill of 2025. Check TRIS before relying on any start date.
+- **Not read.** No EU notification (TRIS) of art. 7-bis D.L. 190/2026 was found on 29 December 2026; notification 26888 concerns an earlier, different bill of 2025. Check TRIS before relying on any start date. Tried: [1](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026;190~art7bis!vig=2026-12-29); [2](https://technical-regulation-information-system.ec.europa.eu/en/notification/26888).
 
 ## dpo
 
@@ -207,7 +207,7 @@ Authorities: [Garante per la protezione dei dati personali](https://www.garantep
   - Who: All controllers
   - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 2-decies(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art2decies!vig=2026-12-29), read 2026-12-29
   - «I dati personali trattati in violazione della disciplina rilevante in materia di trattamento dei dati personali non possono essere utilizzati»
-- **Not read.** No general decision of the Garante with the art. 2-septies safeguards for health, genetic and biometric data was found, only decisions on single cases. Check the Garante site before using biometrics.
+- **Not read.** No general decision of the Garante with the art. 2-septies safeguards for health, genetic and biometric data was found, only decisions on single cases. Check the Garante site before using biometrics. Tried: [1](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art2septies!vig=2026-12-29); [2](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10233224).
 - *Opinion, not law.* May a gym or beauty centre use fingerprints or face recognition for members entering? Elio Errichiello (Studio dell’avv. Elio Errichiello (Napoli), 2026-11-03): The riskiest choice. Convenience is no lawful condition under art. 9 GDPR, and consent given in an unbalanced relation is hardly free (he says this mainly about staff). The business, not the device vendor, answers for compliance. [Privacy palestre Napoli: cosa rischiano i gestori](https://www.dataprotectionlaw.it/2026/11/03/privacy-palestre-napoli-certificati-biometria-marketing/)
 
 ## dpia-list
@@ -394,7 +394,7 @@ Authorities: [Garante per la protezione dei dati personali](https://www.garantep
   - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 167-bis; 167-ter · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art167ter!vig=2026-12-29), read 2026-12-29
   - «acquisisce con mezzi fraudolenti un archivio automatizzato o una parte sostanziale di esso contenente dati personali oggetto di trattamento su larga scala è punito con la reclusione da uno a quattro anni.»
   - Note: Unlawful sharing: art. 167-bis, 1 to 6 years.
-- **Not read.** Whether the Garante has already adopted the special breach procedure for businesses with fewer than five employees was not established.
+- **Not read.** Whether the Garante has already adopted the special breach procedure for businesses with fewer than five employees was not established. Tried: [1](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art2quaterdecies.1!vig=2026-12-29); [2](https://www.garanteprivacy.it/data-breach).
 
 ## cookies
 
@@ -761,7 +761,7 @@ Authorities: [Garante per la protezione dei dati personali](https://www.garantep
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 143 · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art143!vig=2026-12-29), read 2026-12-29
   - «I diritti attribuiti al consumatore dal codice sono irrinunciabili. È nulla ogni pattuizione in contrasto con le disposizioni del codice.»
-- **Not read.** The official text of Cass. ord. 20945 of 20 June 2026 could not be opened (search application only). The principle of law was read as reproduced by a law firm.
+- **Not read.** The official text of Cass. ord. 20945 of 20 June 2026 could not be opened (search application only). The principle of law was read as reproduced by a law firm. Tried: [1](https://www.italgiure.giustizia.it/sncass/).
 - *Opinion, not law.* Is a ticked box online enough to approve the onerous clauses of art. 1341(2) civil code? Giulio Coraggio (DLA Piper, 2026-06-30): No after Cass. 20945/2026: a tick accepts the contract as a whole, not the onerous clauses. Add a separate, specific approval signed with a simple electronic signature such as an OTP, B2B included, and keep the logs. Against: The majority case law described by Vincenzo Giangiacomo: https://cms.law/it/ita/publication/clausole-vessatorie-nei-contratti-conclusi-online. [Il “flag” non è una firma: clausole vessatorie ex art. 1341 c.c. e contratti telematici dopo Cass. ord. n. 20945/2026](https://dirittoaldigitale.com/2026/06/30/clausole-vessatorie-contratti-online/)
 - *Opinion, not law.* Is a ticked box online enough to approve the onerous clauses of art. 1341(2) civil code? Vincenzo Giangiacomo (CMS, 2026-11-18): The clearly prevailing case law still treats a tick as valid specific approval; the 2026 ordinance departs from it. As a precaution, B2B sellers should consider an OTP signature for those clauses and keep evidence. Co-author Milena Lorenzi. [Clausole vessatorie nei contratti conclusi online](https://cms.law/it/ita/publication/clausole-vessatorie-nei-contratti-conclusi-online)
 - *Opinion, not law.* Is a simple OTP signature enough to approve the onerous clauses of art. 1341(2) civil code online? Roberto Arcella (Studio Legale Arcella, 2026-07-14): A tick is not enough, but the ordinance overlooks the digital code: under its art. 20(1-bis) a simple OTP signature does not surely meet «in writing». He advises at least an advanced electronic signature on a separate act for those clauses. Against: Giulio Coraggio and Cass. ord. 20945/2026, for whom a simple electronic signature such as an OTP is enough: https://dirittoaldigitale.com/2026/06/30/clausole-vessatorie-contratti-online/. [La «doppia firma» delle clausole vessatorie online e la firma elettronica dimenticata](https://avvocatotelematico.studiolegalearcella.it/public_html/2026/07/14/la-doppia-firma-delle-clausole-vessatorie-online-e-la-firma-elettronica-dimenticata/)
@@ -972,7 +972,7 @@ Authorities: [Garante per la protezione dei dati personali](https://www.garantep
   - Law: Decree of the Ministry of Health, 24 April 2013, 3(1)-(2) · [official text](https://www.uslnordovest.toscana.it/attachments/article/2308/All.%203%20-%20D.M.%2024%20aprile%202013.pdf), read 2026-12-29
   - «I praticanti di attivita' sportive non agonistiche si sottopongono a controllo medico annuale»
   - Note: Text on the site of a public health body. Art. 2 (amateur activity) was superseded by art. 42-bis D.L. 69/2013. Who issues the certificate: art. 42-bis(2).
-- No national rule found. No national law on the length, price or cancellation of gym memberships was found in the places opened; the general consumer rules apply. National law does regulate instructors, first aid and medical certificates (see entries). Regional laws were not read. Looked in: [1](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art59!vig=2026-12-29), [2](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2021-02-28;36~art33!vig=2026-12-29), [3](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2021-02-28;36~art42!vig=2026-12-29), [4](https://www.agcm.it/media/comunicati-stampa/2025/6/PS12879)
+- No national rule found. No national law on the length, price or cancellation of gym memberships was found in the places opened; the general consumer rules apply. National law does regulate instructors, first aid and medical certificates (see entries). Regional laws were not read. Looked in: [1](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art59!vig=2026-12-29); [2](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2021-02-28;36~art33!vig=2026-12-29); [3](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2021-02-28;36~art42!vig=2026-12-29); [4](https://www.agcm.it/media/comunicati-stampa/2025/6/PS12879).
 
 ## sector-duties
 
@@ -993,7 +993,7 @@ Authorities: [Garante per la protezione dei dati personali](https://www.garantep
   - Law: Legge 193/2023 (oblio oncologico), 2(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2023-12-07;193~art2!vig=2026-12-29), read 2026-12-29
   - «concernenti patologie oncologiche da cui la stessa sia stata precedentemente affetta e il cui trattamento attivo si sia concluso, senza episodi di recidiva, da più di dieci anni»
   - Note: The rule applies when the answer can influence the terms of the contract. The duty to print this right on forms is for banks, insurers and intermediaries (art. 2(2)).
-- **Not read.** Regional laws on gyms, and national rules on health apps and telemedicine, were not read.
+- **Not read.** Regional laws on gyms, and national rules on health apps and telemedicine, were not read. Tried: [1](https://www.gazzettaufficiale.it); [2](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2013-06-21;69~art42bis!vig=2026-12-29).
 
 ## ai
 

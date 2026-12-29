@@ -92,7 +92,7 @@ Authorities: [Indiana Attorney General](https://www.in.gov/attorneygeneral/consu
 
 ## contract-capacity
 
-- **Not read.** Read the age of majority and a minor's right to cancel contracts. The code site returned an empty app page on 2026-12-29.
+- **Not read.** Read the age of majority and a minor's right to cancel contracts. The code site returned an empty app page on 2026-12-29. Tried: [1](https://iga.in.gov/ic/2026/Title_24/Article_4.9.pdf).
 
 ## biometrics
 
@@ -104,11 +104,11 @@ Authorities: [Indiana Attorney General](https://www.in.gov/attorneygeneral/consu
 
 ## assessments-officer
 
-- **Not read.** Read IC 24-15 for data protection impact assessment duties and whether an officer is required. The code site returned an empty app page on 2026-12-29.
+- **Not read.** Read IC 24-15 for data protection impact assessment duties and whether an officer is required. The code site returned an empty app page on 2026-12-29. Tried: [1](https://www.in.gov/attorneygeneral/resources/bills-rights/Bill%20of%20Rights%20-%20Consumer%20Data%20v2026.pdf); [2](https://iga.in.gov/ic/2026/Title_24/Article_4.9.pdf).
 
 ## opt-out-signals
 
-- No national rule found. The attorney general's guide to the act describes opt-out rights but no duty to honour a browser or universal opt-out signal; the code text was not read. Looked in: [1](https://www.in.gov/attorneygeneral/resources/bills-rights/Bill%20of%20Rights%20-%20Consumer%20Data%20v2026.pdf)
+- No national rule found. The attorney general's guide to the act describes opt-out rights but no duty to honour a browser or universal opt-out signal; the code text was not read. Looked in: [1](https://www.in.gov/attorneygeneral/resources/bills-rights/Bill%20of%20Rights%20-%20Consumer%20Data%20v2026.pdf).
 
 ## breach
 
@@ -135,31 +135,31 @@ Authorities: [Indiana Attorney General](https://www.in.gov/attorneygeneral/consu
 
 ## tracking-notice
 
-- **Not read.** Read the wiretap and interception statutes (IC 35-33.5 and 35-31.5) for one-party or all-party consent. The code site returned an empty app page on 2026-12-29.
+- **Not read.** Read the wiretap and interception statutes (IC 35-33.5 and 35-31.5) for one-party or all-party consent. The code site returned an empty app page on 2026-12-29. Tried: [1](https://iga.in.gov/ic/2026/Title_24/Article_4.9.pdf).
 
 ## data-brokers
 
-- **Not read.** Look in Title 24 for any data broker registration or duties. The code site returned an empty app page on 2026-12-29.
+- **Not read.** Look in Title 24 for any data broker registration or duties. The code site returned an empty app page on 2026-12-29. Tried: [1](https://iga.in.gov/ic/2026/Title_24/Article_4.9.pdf).
 
 ## auto-renewal
 
-- **Not read.** Look for an automatic renewal or free trial statute. The code site returned an empty app page on 2026-12-29.
+- **Not read.** Look for an automatic renewal or free trial statute. The code site returned an empty app page on 2026-12-29. Tried: [1](https://www.in.gov/attorneygeneral/consumer-protection-division/); [2](https://iga.in.gov/ic/2026/Title_24/Article_4.9.pdf).
 
 ## memberships
 
-- **Not read.** Read the health spa services act (IC 24-5-7) for cancellation and contract length. The code site returned an empty app page on 2026-12-29.
+- **Not read.** Read the health spa services act (IC 24-5-7) for cancellation and contract length. The code site returned an empty app page on 2026-12-29. Tried: [1](https://www.in.gov/attorneygeneral/consumer-protection-division/); [2](https://iga.in.gov/ic/2026/Title_24/Article_4.9.pdf).
 
 ## cooling-off
 
-- **Not read.** Read home solicitation sales rules (IC 24-5-10). The code site returned an empty app page on 2026-12-29.
+- **Not read.** Read home solicitation sales rules (IC 24-5-10). The code site returned an empty app page on 2026-12-29. Tried: [1](https://www.in.gov/attorneygeneral/consumer-protection-division/); [2](https://iga.in.gov/ic/2026/Title_24/Article_4.9.pdf).
 
 ## pricing
 
-- **Not read.** Read the deceptive consumer sales act (IC 24-5-0.5) for price and fee claims. The code site returned an empty app page on 2026-12-29.
+- **Not read.** Read the deceptive consumer sales act (IC 24-5-0.5) for price and fee claims. The code site returned an empty app page on 2026-12-29. Tried: [1](https://www.in.gov/attorneygeneral/consumer-protection-division/); [2](https://iga.in.gov/ic/2026/Title_24/Article_4.9.pdf).
 
 ## gift-cards
 
-- **Not read.** Look for expiry and fee rules for gift cards. The code site returned an empty app page on 2026-12-29.
+- **Not read.** Look for expiry and fee rules for gift cards. The code site returned an empty app page on 2026-12-29. Tried: [1](https://www.in.gov/attorneygeneral/consumer-protection-division/); [2](https://iga.in.gov/ic/2026/Title_24/Article_4.9.pdf).
 
 ## marketing
 
@@ -186,8 +186,8 @@ Authorities: [Indiana Attorney General](https://www.in.gov/attorneygeneral/consu
 
 ## consumer-act
 
-- **Not read.** Read the Deceptive Consumer Sales Act (IC 24-5-0.5): remedies, deadlines, private actions. The code site returned an empty app page on 2026-12-29.
+- **Not read.** Read the Deceptive Consumer Sales Act (IC 24-5-0.5): remedies, deadlines, private actions. The code site returned an empty app page on 2026-12-29. Tried: [1](https://www.in.gov/attorneygeneral/consumer-protection-division/); [2](https://iga.in.gov/ic/2026/Title_24/Article_4.9.pdf).
 
 ## ai
 
-- **Not read.** Check 2025 and 2026 acts on AI and chatbots. The code site returned an empty app page on 2026-12-29.
+- **Not read.** Check 2025 and 2026 acts on AI and chatbots. The code site returned an empty app page on 2026-12-29. Tried: [1](https://www.in.gov/attorneygeneral/consumer-protection-division/); [2](https://iga.in.gov/ic/2026/Title_24/Article_4.9.pdf).

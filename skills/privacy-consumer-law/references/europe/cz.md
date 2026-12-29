@@ -57,7 +57,7 @@ Authorities: [Úřad pro ochranu osobních údajů (ÚOOÚ)](https://uoou.gov.cz
   - Who: All advertising.
   - Law: Zákon č. 634/1992 Sb., o ochraně spotřebitele, Příloha č. 2 · [official text](https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F1992%2F634%2F2025-08-20/fragmenty?cisloStranky=0), read 2026-12-29
   - «prostřednictvím reklamy přímo nabádá děti, aby si nabízené výrobky nebo služby koupily nebo aby k jejich koupi přesvědčily dospělou osobu»
-- No national rule found. No statute or tabled bill setting a minimum age for social media was found; the government has voiced support for an under-15 ban only in the press. PSP prints 70-459 showed no such bill by title on 29 December 2026. Looked in: [1](https://zpravy.aktualne.cz/ekonomika/snemovna-schvalila-zakon-o-digitalni-ekonomice-kvuli-zpozdeni-celi-cesko-soudnimu-rizeni/r~aaa295253f36a262c88dda25ae317ceb/), [2](https://www.psp.cz/sqw/historie.sqw?o=10&t=387)
+- No national rule found. No statute or tabled bill setting a minimum age for social media was found; the government has voiced support for an under-15 ban only in the press. PSP prints 70-459 showed no such bill by title on 29 December 2026. Looked in: [1](https://zpravy.aktualne.cz/ekonomika/snemovna-schvalila-zakon-o-digitalni-ekonomice-kvuli-zpozdeni-celi-cesko-soudnimu-rizeni/r~aaa295253f36a262c88dda25ae317ceb/); [2](https://www.psp.cz/sqw/historie.sqw?o=10&t=387).
 
 ## dpo
 

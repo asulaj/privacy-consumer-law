@@ -236,7 +236,7 @@ Authorities: [Agencija za zaštitu osobnih podataka (AZOP)](https://azop.hr/) (d
   - Law: Zakon o elektroničkim komunikacijama, NN 76/22, 14/24, 45/26, 170(1) points 13-15 · [private copy of the text](https://www.zakon.hr/z/182/Zakon-o-elektroni%C4%8Dkim-komunikacijama), read 2026-12-29
   - «upotrebljava pozivne ili komunikacijske sustave bez ljudskog posredovanja, telefaksne uređaje ili elektroničku poštu u svrhu izravne promidžbe ili prodaje bez prethodno pribavljene privole»
   - Note: The quote is the offence; the band is at the head of article 170.
-- **Not read.** The HAKOM 'Ne zovi' rulebook (how often to check the register) and the electronic media act's influencer and commercial-communication articles were not read in full.
+- **Not read.** The HAKOM 'Ne zovi' rulebook (how often to check the register) and the electronic media act's influencer and commercial-communication articles were not read in full. Tried: [1](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da).
 
 ## consumer-definition
 
@@ -515,7 +515,7 @@ Authorities: [Agencija za zaštitu osobnih podataka (AZOP)](https://azop.hr/) (d
 
 ## memberships
 
-- No national rule found. No special statute or chapter for gyms, clubs or courses was found in the consumer act or obligations act; general rules on distance contracts, unfair terms and prepayment interest apply. Looked in: [1](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da), [2](https://www.zakon.hr/z/75/Zakon-o-obveznim-odnosima)
+- No national rule found. No special statute or chapter for gyms, clubs or courses was found in the consumer act or obligations act; general rules on distance contracts, unfair terms and prepayment interest apply. Looked in: [1](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da); [2](https://www.zakon.hr/z/75/Zakon-o-obveznim-odnosima).
 
 ## sector-duties
 
@@ -562,11 +562,11 @@ Authorities: [Agencija za zaštitu osobnih podataka (AZOP)](https://azop.hr/) (d
   - Law: Zakon o provedbi Uredbe (EU) 2022/2065 (in force 18 April 2025), - · [authority](https://www.hakom.hr/hr/usvojen-zakon-o-provedbi-akta-o-digitalnim-uslugama/12067), read 2026-12-29
   - «O pritužbi odlučuje HAKOM kao koordinator za digitalne usluge»
   - Note: The act's text was not read; this is HAKOM's own notice.
-- **Not read.** Not read: the OIB (personal identification number) act and limits on collecting it; health-records and health-care data laws (storage, cloud, access); gift-card or voucher rules; the consumer ADR act (whether a trader must take part); national AI implementing act (only a working group found). Read these before handling OIB or health data.
+- **Not read.** Not read: the OIB (personal identification number) act and limits on collecting it; health-records and health-care data laws (storage, cloud, access); gift-card or voucher rules; the consumer ADR act (whether a trader must take part); national AI implementing act (only a working group found). Read these before handling OIB or health data. Tried: [1](https://www.zakon.hr/z/424/zakon-o-osobnom-identifikacijskom-broju).
 
 ## ai
 
-- No national rule found. No national AI act was found adopted; reports say an implementing law is still being drafted. Only Article 77 fundamental-rights bodies (AZOP among them) have been named. The EU AI Act applies directly. Looked in: [1](https://azop.hr/uredba-umjetna-inteligencija/), [2](https://croai.org/wp-content/uploads/2026/12/Desk-analiza_2026.docx.pdf)
+- No national rule found. No national AI act was found adopted; reports say an implementing law is still being drafted. Only Article 77 fundamental-rights bodies (AZOP among them) have been named. The EU AI Act applies directly. Looked in: [1](https://azop.hr/uredba-umjetna-inteligencija/); [2](https://croai.org/wp-content/uploads/2026/12/Desk-analiza_2026.docx.pdf).
 
 ## consumer-sanctions
 

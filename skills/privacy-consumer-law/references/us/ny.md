@@ -26,7 +26,7 @@ Authorities: [New York State Office of the Attorney General](https://ag.ny.gov/)
 
 ## comprehensive-privacy
 
-- No national rule found. No comprehensive privacy law. New York Privacy Act S3044 stayed in committee; the Health Information Privacy Act was vetoed on 19 December 2025 (S929) and again on 19 December 2026 (S9269). Looked in: [1](https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S03044&term=2025&Summary=Y&Actions=Y&Text=Y), [2](https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S09269&term=2025&Summary=Y&Actions=Y&Text=Y), [3](https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S00929&term=2025&Summary=Y&Actions=Y&Text=Y), [4](https://ag.ny.gov/resources/organizations/business-guidance/website-privacy-controls)
+- No national rule found. No comprehensive privacy law. New York Privacy Act S3044 stayed in committee; the Health Information Privacy Act was vetoed on 19 December 2025 (S929) and again on 19 December 2026 (S9269). Looked in: [1](https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S03044&term=2025&Summary=Y&Actions=Y&Text=Y); [2](https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S09269&term=2025&Summary=Y&Actions=Y&Text=Y); [3](https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S00929&term=2025&Summary=Y&Actions=Y&Text=Y); [4](https://ag.ny.gov/resources/organizations/business-guidance/website-privacy-controls).
 
 ## sensitive-data
 
@@ -203,7 +203,7 @@ Authorities: [New York State Office of the Attorney General](https://ag.ny.gov/)
 
 ## data-brokers
 
-- No national rule found. No registry law found. S9088A passed the Senate on 3 June 2026 and stayed in an Assembly committee. Looked in: [1](https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S09088&term=2025&Summary=Y&Actions=Y&Text=Y)
+- No national rule found. No registry law found. S9088A passed the Senate on 3 June 2026 and stayed in an Assembly committee. Looked in: [1](https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S09088&term=2025&Summary=Y&Actions=Y&Text=Y).
 
 ## auto-renewal
 

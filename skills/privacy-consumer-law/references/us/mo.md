@@ -21,15 +21,15 @@ Authorities: [Missouri Attorney General](https://ago.mo.gov/) (attorney general 
 
 ## comprehensive-privacy
 
-- No national rule found. No comprehensive consumer privacy act in chapter 407, and no 2026 enactment found by search. Looked in: [1](https://revisor.mo.gov/main/OneChapter.aspx?chapter=407)
+- No national rule found. No comprehensive consumer privacy act in chapter 407, and no 2026 enactment found by search. Looked in: [1](https://revisor.mo.gov/main/OneChapter.aspx?chapter=407).
 
 ## sensitive-data
 
-- No national rule found. No sensitive or consumer health data statute found (medical information is covered only for breach). Looked in: [1](https://revisor.mo.gov/main/OneChapter.aspx?chapter=407)
+- No national rule found. No sensitive or consumer health data statute found (medical information is covered only for breach). Looked in: [1](https://revisor.mo.gov/main/OneChapter.aspx?chapter=407).
 
 ## minors-privacy
 
-- No national rule found. No children's privacy statute found beyond age verification (see minors-online). Looked in: [1](https://revisor.mo.gov/main/OneChapter.aspx?chapter=407)
+- No national rule found. No children's privacy statute found beyond age verification (see minors-online). Looked in: [1](https://revisor.mo.gov/main/OneChapter.aspx?chapter=407).
 
 ## minors-online
 
@@ -57,7 +57,7 @@ Authorities: [Missouri Attorney General](https://ago.mo.gov/) (attorney general 
 
 ## biometrics
 
-- No national rule found. No biometric privacy statute found. Looked in: [1](https://revisor.mo.gov/main/OneChapter.aspx?chapter=407)
+- No national rule found. No biometric privacy statute found. Looked in: [1](https://revisor.mo.gov/main/OneChapter.aspx?chapter=407).
 
 ## assessments-officer
 
@@ -68,7 +68,7 @@ Authorities: [Missouri Attorney General](https://ago.mo.gov/) (attorney general 
 
 ## opt-out-signals
 
-- No national rule found. No duty to honour browser signals found. Looked in: [1](https://revisor.mo.gov/main/OneChapter.aspx?chapter=407)
+- No national rule found. No duty to honour browser signals found. Looked in: [1](https://revisor.mo.gov/main/OneChapter.aspx?chapter=407).
 
 ## breach
 
@@ -102,11 +102,11 @@ Authorities: [Missouri Attorney General](https://ago.mo.gov/) (attorney general 
 
 ## data-brokers
 
-- No national rule found. No data broker registration found. Looked in: [1](https://revisor.mo.gov/main/OneChapter.aspx?chapter=407)
+- No national rule found. No data broker registration found. Looked in: [1](https://revisor.mo.gov/main/OneChapter.aspx?chapter=407).
 
 ## auto-renewal
 
-- No national rule found. No general automatic renewal statute in chapter 407; only the buying club ban on automatic renewal clauses. Looked in: [1](https://revisor.mo.gov/main/OneChapter.aspx?chapter=407)
+- No national rule found. No general automatic renewal statute in chapter 407; only the buying club ban on automatic renewal clauses. Looked in: [1](https://revisor.mo.gov/main/OneChapter.aspx?chapter=407).
 
 ## memberships
 
@@ -156,11 +156,11 @@ Authorities: [Missouri Attorney General](https://ago.mo.gov/) (attorney general 
 
 ## pricing
 
-- No national rule found. No all-in pricing or junk fee statute found in chapter 407; only the general merchandising practices ban. Looked in: [1](https://revisor.mo.gov/main/OneChapter.aspx?chapter=407)
+- No national rule found. No all-in pricing or junk fee statute found in chapter 407; only the general merchandising practices ban. Looked in: [1](https://revisor.mo.gov/main/OneChapter.aspx?chapter=407).
 
 ## gift-cards
 
-- No national rule found. No gift card expiry or fee statute found in chapter 407; unclaimed property rules (chapter 447) were not read. Looked in: [1](https://revisor.mo.gov/main/OneChapter.aspx?chapter=407)
+- No national rule found. No gift card expiry or fee statute found in chapter 407; unclaimed property rules (chapter 447) were not read. Looked in: [1](https://revisor.mo.gov/main/OneChapter.aspx?chapter=407).
 
 ## marketing
 
@@ -204,4 +204,4 @@ Authorities: [Missouri Attorney General](https://ago.mo.gov/) (attorney general 
 
 ## ai
 
-- No national rule found. No AI or chatbot statute in chapter 407. A 2026 ban on advertising AI as a therapist (proposed section 407.3007, in HB 2372 drafts) does not appear in the revisor's chapter list, and the SB 1019 truly agreed text has no AI provision. Looked in: [1](https://revisor.mo.gov/main/OneChapter.aspx?chapter=407), [2](https://www.senate.mo.gov/26info/pdf-bill/tat/SB1019.pdf)
+- No national rule found. No AI or chatbot statute in chapter 407. A 2026 ban on advertising AI as a therapist (proposed section 407.3007, in HB 2372 drafts) does not appear in the revisor's chapter list, and the SB 1019 truly agreed text has no AI provision. Looked in: [1](https://revisor.mo.gov/main/OneChapter.aspx?chapter=407); [2](https://www.senate.mo.gov/26info/pdf-bill/tat/SB1019.pdf).

@@ -652,7 +652,7 @@ Authorities: [Massachusetts Attorney General](https://www.mass.gov/orgs/office-o
 
 ## comprehensive-privacy
 
-- No national rule found. None enacted as of 29 December 2026 in what was read and searched. S.2619 and H.5479 were in conference with the session ending in early January 2027: check again. The legislature site timed out. Looked in: [1](https://bytewire.news/advocates-urge-massachusetts-lawmakers-to-ban-data-sales-add-enforcement-in-privacy-bill/), [2](https://commonwealthbeacon.org/opinion/to-maximize-privacy-protection-new-data-privacy-law-must-include-a-private-right-of-action/), [3](https://img1.wsimg.com/blobby/go/78101863-b249-4d0f-a271-57ba1ec8710c/Letter%20from%20Privacy%20Scholars%20Supporting%20MA%20Pri.pdf)
+- No national rule found. None enacted as of 29 December 2026 in what was read and searched. S.2619 and H.5479 were in conference with the session ending in early January 2027: check again. The legislature site timed out. Looked in: [1](https://bytewire.news/advocates-urge-massachusetts-lawmakers-to-ban-data-sales-add-enforcement-in-privacy-bill/); [2](https://commonwealthbeacon.org/opinion/to-maximize-privacy-protection-new-data-privacy-law-must-include-a-private-right-of-action/); [3](https://img1.wsimg.com/blobby/go/78101863-b249-4d0f-a271-57ba1ec8710c/Letter%20from%20Privacy%20Scholars%20Supporting%20MA%20Pri.pdf).
 - *Opinion, not law.* Should the Massachusetts privacy bill give people a private right to sue? Woodrow Hartzog (Boston University School of Law (lead signatory), 2026-06-29): Privacy scholars urge keeping the House private right of action, arguing that rights people cannot enforce are illusory and that the Attorney General alone cannot police large companies. [Letter Urging the Committee of Conference to Retain the Private Right of Action in the Massachusetts Consumer Data Privacy Act](https://img1.wsimg.com/blobby/go/78101863-b249-4d0f-a271-57ba1ec8710c/Letter%20from%20Privacy%20Scholars%20Supporting%20MA%20Pri.pdf)
 
 ## sensitive-data
@@ -749,7 +749,7 @@ Authorities: [Massachusetts Attorney General](https://www.mass.gov/orgs/office-o
 
 ## biometrics
 
-- No national rule found. No biometric privacy statute found; the breach law definition of personal information has no biometric element. Searches and the definitions read only. Looked in: [1](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-93h-section-1), [2](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-93h-section-3)
+- No national rule found. No biometric privacy statute found; the breach law definition of personal information has no biometric element. Searches and the definitions read only. Looked in: [1](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-93h-section-1); [2](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-93h-section-3).
 
 ## assessments-officer
 
@@ -771,7 +771,7 @@ Authorities: [Massachusetts Attorney General](https://www.mass.gov/orgs/office-o
 
 ## opt-out-signals
 
-- No national rule found. No law requiring browser opt-out signals; it would depend on the pending privacy bill. Looked in: [1](https://bytewire.news/advocates-urge-massachusetts-lawmakers-to-ban-data-sales-add-enforcement-in-privacy-bill/), [2](https://commonwealthbeacon.org/opinion/to-maximize-privacy-protection-new-data-privacy-law-must-include-a-private-right-of-action/)
+- No national rule found. No law requiring browser opt-out signals; it would depend on the pending privacy bill. Looked in: [1](https://bytewire.news/advocates-urge-massachusetts-lawmakers-to-ban-data-sales-add-enforcement-in-privacy-bill/); [2](https://commonwealthbeacon.org/opinion/to-maximize-privacy-protection-new-data-privacy-law-must-include-a-private-right-of-action/).
 
 ## breach
 
@@ -847,7 +847,7 @@ Authorities: [Massachusetts Attorney General](https://www.mass.gov/orgs/office-o
 
 ## data-brokers
 
-- No national rule found. No data broker registration or sale law found in web searches; advocates were still asking for a sales ban in the pending bill. Looked in: [1](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-93h-section-1), [2](https://bytewire.news/advocates-urge-massachusetts-lawmakers-to-ban-data-sales-add-enforcement-in-privacy-bill/)
+- No national rule found. No data broker registration or sale law found in web searches; advocates were still asking for a sales ban in the pending bill. Looked in: [1](https://servanda.ai/law/massachusetts/massachusetts-general-laws-chapter-93h-section-1); [2](https://bytewire.news/advocates-urge-massachusetts-lawmakers-to-ban-data-sales-add-enforcement-in-privacy-bill/).
 
 ## auto-renewal
 

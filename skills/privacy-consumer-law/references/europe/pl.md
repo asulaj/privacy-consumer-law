@@ -22,7 +22,7 @@ Authorities: [Prezes Urzędu Ochrony Danych Osobowych (UODO)](https://uodo.gov.p
 
 ## consent-age
 
-- No national rule found. The data protection act sets no lower age than GDPR art. 8, so 16 applies; no national provision found in the act read. Looked in: [1](https://api.sejm.gov.pl/eli/acts/DU/2019/1781/text.pdf), [2](https://api.sejm.gov.pl/eli/acts/DU/2024/1221/text.pdf)
+- No national rule found. The data protection act sets no lower age than GDPR art. 8, so 16 applies; no national provision found in the act read. Looked in: [1](https://api.sejm.gov.pl/eli/acts/DU/2019/1781/text.pdf); [2](https://api.sejm.gov.pl/eli/acts/DU/2024/1221/text.pdf).
 
 ## contract-capacity
 
@@ -107,15 +107,15 @@ Authorities: [Prezes Urzędu Ochrony Danych Osobowych (UODO)](https://uodo.gov.p
 
 - An employee's or applicant's consent covers special category data only if they provide it on their own initiative. `europe/pl/kodeks-pracy-t-j-dz-u-2026-poz/22[1b](1)`
   - Who: Employers.
-  - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[1b](1) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
+  - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[1b]\(1) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
   - «może stanowić podstawę przetwarzania przez pracodawcę danych osobowych, o których mowa w art. 9 ust. 1 rozporządzenia 2016/679, wyłącznie w przypadku, gdy przekazanie tych danych osobowych następuje z inicjatywy»
 - Employee biometrics may be processed if the employee offers them on their own initiative, or, without consent, only where needed to control access to especially important information or specially protected rooms. `europe/pl/kodeks-pracy-t-j-dz-u-2026-poz/22[1b](1)-(2)`
   - Who: Employers.
-  - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[1b](1)-(2) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
+  - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[1b]\(1)-(2) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
   - «Przetwarzanie danych biometrycznych pracownika jest dopuszczalne także wtedy, gdy podanie takich danych jest niezbędne ze względu na kontrolę dostępu do szczególnie ważnych informacji»
 - An employer cannot rely on consent to process criminal conviction data (GDPR art. 10). `europe/pl/kodeks-pracy-t-j-dz-u-2026-poz/22[1a](1)`
   - Who: Employers.
-  - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[1a](1) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
+  - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[1a]\(1) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
   - «z wyjątkiem danych osobowych, o których mowa w art. 10 rozporządzenia»
 
 ## dpia-list
@@ -141,31 +141,31 @@ Authorities: [Prezes Urzędu Ochrony Danych Osobowych (UODO)](https://uodo.gov.p
 
 - An employer may demand only listed data from applicants (name, birth date, contact, education, qualifications, work history without pay). `europe/pl/kodeks-pracy-t-j-dz-u-2026-poz/22[1](1)`
   - Who: Employers.
-  - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[1](1) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
+  - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[1]\(1) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
   - «Pracodawca żąda od osoby ubiegającej się o zatrudnienie podania danych osobowych obejmujących: 1) imię (imiona) i nazwisko; 2) datę urodzenia»
 - Refusing or withdrawing consent to extra data processing may not lead to any disadvantage for the applicant or employee. `europe/pl/kodeks-pracy-t-j-dz-u-2026-poz/22[1a](2)`
   - Who: Employers.
-  - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[1a](2) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
+  - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[1a]\(2) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
   - «Brak zgody, o której mowa w § 1, lub jej wycofanie, nie może być podstawą niekorzystnego traktowania osoby ubiegającej się o zatrudnienie lub pracownika»
 - CCTV only for safety, property, production control or secrecy; recordings kept at most 3 months unless evidence. `europe/pl/kodeks-pracy-t-j-dz-u-2026-poz/22[2](1)-(3)`
   - Who: Employers.
-  - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[2](1), (3) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
+  - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[2]\(1), (3) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
   - «przechowuje przez okres nieprzekraczający 3 miesięcy od dnia nagrania»
 - Tell employees of camera monitoring at least 2 weeks before it starts, and mark monitored areas visibly at least 1 day before. Goals and scope go in the collective agreement, work rules or notice. `europe/pl/kodeks-pracy-t-j-dz-u-2026-poz/22[2](6)-(9)`
   - Who: Employers.
-  - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[2](6)-(9) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
+  - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[2]\(6)-(9) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
   - «Pracodawca informuje pracowników o wprowadzeniu monitoringu, w sposób przyjęty u danego pracodawcy, niepóźniej niż 2 tygodnie przed jego uruchomieniem.»
 - Monitoring of work e-mail is allowed only to organise working time and proper use of work tools, without breaching secrecy of correspondence. `europe/pl/kodeks-pracy-t-j-dz-u-2026-poz/22[3](1)-(2)`
   - Who: Employers.
-  - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[3](1)-(2) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
+  - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[3]\(1)-(2) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
   - «pracodawca może wprowadzić kontrolę służbowej poczty elektronicznej pracownika (monitoring poczty elektronicznej)»
 - Cameras may not cover toilets, changing rooms, canteens or smoking rooms unless necessary and dignity is preserved, e.g. by making people unrecognisable. Toilet monitoring needs prior consent of the union or employee representatives. `europe/pl/kodeks-pracy-t-j-dz-u-2026-poz/22[2](2)`
   - Who: Employers.
-  - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[2](2) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
+  - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[2]\(2) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
   - «Monitoring nie obejmuje pomieszczeń sanitarnych, szatni, stołówek oraz palarni, chyba że stosowanie monitoringu w tych pomieszczeniach jest niezbędne»
 - The same limits apply to other kinds of employee monitoring (for example location tracking) where needed for the same purposes as email monitoring. `europe/pl/kodeks-pracy-t-j-dz-u-2026-poz/22[3](4)`
   - Who: Employers.
-  - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[3](4) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
+  - Law: Kodeks pracy (t.j. Dz.U. 2026 poz. 1245), 22[3]\(4) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf), read 2026-12-29
   - «Przepisy § 1 –3 stosuje się odpowiednio do innych form monitoringu niż określone w § 1»
 - Employers may test sobriety only if needed to protect life or health of people, or property, with a calibrated device and respect for dignity. `europe/pl/kodeks-pracy-t-j-dz-u-2026-poz/22[1c]-22[1h]`
   - Who: Employers, also for non-employee workers.
@@ -174,7 +174,7 @@ Authorities: [Prezes Urzędu Ochrony Danych Osobowych (UODO)](https://uodo.gov.p
 
 ## deceased
 
-- No national rule found. No Polish rule in the data protection act or in the Civil Code text read on data of deceased persons; any protection runs through general personality rights (memory of the deceased) developed by case law, not read here. Looked in: [1](https://api.sejm.gov.pl/eli/acts/DU/2019/1781/text.pdf), [2](https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf)
+- No national rule found. No Polish rule in the data protection act or in the Civil Code text read on data of deceased persons; any protection runs through general personality rights (memory of the deceased) developed by case law, not read here. Looked in: [1](https://api.sejm.gov.pl/eli/acts/DU/2019/1781/text.pdf); [2](https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf).
 
 ## privacy-sanctions
 
@@ -253,7 +253,7 @@ Authorities: [Prezes Urzędu Ochrony Danych Osobowych (UODO)](https://uodo.gov.p
   - «Przepisy dotyczące konsumenta zawarte w rozdziałach 4, 5a i 5b stosuje się do osoby fizycznej zawierającej umowę bezpośrednio związaną z jej działalnością gospodarczą»
 - The same sole traders are also protected against unfair terms. `europe/pl/kodeks-cywilny-t-j-dz-u-2026-poz/385[5](1)`
   - Who: Natural persons running a business.
-  - Law: Kodeks cywilny (t.j. Dz.U. 2026 poz. 795), 385[5](1) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf), read 2026-12-29
+  - Law: Kodeks cywilny (t.j. Dz.U. 2026 poz. 795), 385[5]\(1) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf), read 2026-12-29
   - «Przepisy dotyczące konsumenta, zawarte w art. 385[1]–385[3], stosuje się do osoby fizycznej zawierającej umowę bezpośrednio związaną z jej działalnością gospodarczą»
 
 ## precontract
@@ -335,7 +335,7 @@ Authorities: [Prezes Urzędu Ochrony Danych Osobowych (UODO)](https://uodo.gov.p
 
 - A term extending a fixed-term contract unless the consumer objects within a grossly short deadline is presumed unfair. `europe/pl/kodeks-cywilny-t-j-dz-u-2026-poz/385[3](18)`
   - Who: Auto-renewal of subscriptions and memberships.
-  - Law: Kodeks cywilny (t.j. Dz.U. 2026 poz. 795), 385[3](18) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf), read 2026-12-29
+  - Law: Kodeks cywilny (t.j. Dz.U. 2026 poz. 795), 385[3]\(18) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf), read 2026-12-29
   - «stanowią, że umowa zawarta na czas oznaczony ulega przedłużeniu, o ile konsument, dla którego zastrzeżono rażąco krótki termin, nie złoży przeciwnego oświadczenia»
 - Before ordering, a contract that renews automatically must state how and when to terminate; no other statutory renewal reminder exists. `europe/pl/ustawa-o-prawach-konsumenta-t-j/12(1)(16)`
   - Who: Distance contracts.
@@ -363,22 +363,22 @@ Authorities: [Prezes Urzędu Ochrony Danych Osobowych (UODO)](https://uodo.gov.p
   - «Nie można zrzec się z góry uprawnienia do wypowiedzenia zlecenia z ważnych powodów.»
 - A term depriving only the consumer of the right to terminate or withdraw is presumed unfair. `europe/pl/kodeks-cywilny-t-j-dz-u-2026-poz/385[3](14)`
   - Who: Consumer terms.
-  - Law: Kodeks cywilny (t.j. Dz.U. 2026 poz. 795), 385[3](14) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf), read 2026-12-29
+  - Law: Kodeks cywilny (t.j. Dz.U. 2026 poz. 795), 385[3]\(14) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf), read 2026-12-29
   - «pozbawiają wyłącznie konsumenta uprawnienia do rozwiązania umowy, odstąpienia od niej lub jej wypowiedzenia»
 - A term making only the consumer pay a fixed sum for giving up, or a grossly excessive penalty, is presumed unfair. `europe/pl/kodeks-cywilny-t-j-dz-u-2026-poz/385[3](16)-(17)`
   - Who: Early termination fees.
-  - Law: Kodeks cywilny (t.j. Dz.U. 2026 poz. 795), 385[3](16)-(17) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf), read 2026-12-29
+  - Law: Kodeks cywilny (t.j. Dz.U. 2026 poz. 795), 385[3]\(16)-(17) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf), read 2026-12-29
   - «nakładają na konsumenta, który nie wykonał zobowiązania lub odstąpił od umowy, obowiązek zapłaty rażąco wygórowanej kary umownej lub odstępnego»
 
 ## price-change
 
 - A term letting the trader set or raise the price after conclusion without giving the consumer a right to withdraw is presumed unfair. `europe/pl/kodeks-cywilny-t-j-dz-u-2026-poz/385[3](20)`
   - Who: Consumer contracts.
-  - Law: Kodeks cywilny (t.j. Dz.U. 2026 poz. 795), 385[3](20) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf), read 2026-12-29
+  - Law: Kodeks cywilny (t.j. Dz.U. 2026 poz. 795), 385[3]\(20) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf), read 2026-12-29
   - «przewidują uprawnienie kontrahenta konsumenta do określenia lub podwyższenia ceny lub wynagrodzenia po zawarciu umowy bez przyznania konsumentowi prawa odstąpienia od umowy»
 - Unilateral change of the contract without an important reason stated in it is presumed unfair. `europe/pl/kodeks-cywilny-t-j-dz-u-2026-poz/385[3](10)`
   - Who: Consumer contracts.
-  - Law: Kodeks cywilny (t.j. Dz.U. 2026 poz. 795), 385[3](10) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf), read 2026-12-29
+  - Law: Kodeks cywilny (t.j. Dz.U. 2026 poz. 795), 385[3]\(10) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf), read 2026-12-29
   - «uprawniają kontrahenta konsumenta do jednostronnej zmiany umowy bez ważnej przyczyny wskazanej w tej umowie»
 - Digital content or services may be changed beyond conformity only if the contract allows it for stated reasons, free of charge; a significant negative change gives 30 days to terminate. The trader must announce it in advance on a durable medium; no termination right if the consumer may keep the unchanged version free. `europe/pl/ustawa-o-prawach-konsumenta-t-j/43p-43q`
   - Who: Apps and digital services.
@@ -414,11 +414,11 @@ Authorities: [Prezes Urzędu Ochrony Danych Osobowych (UODO)](https://uodo.gov.p
 
 - Non-negotiated terms contrary to good practice that grossly breach the consumer's interests do not bind; unambiguous main price terms are excluded. `europe/pl/kodeks-cywilny-t-j-dz-u-2026-poz/385[1](1)`
   - Who: Consumer contracts.
-  - Law: Kodeks cywilny (t.j. Dz.U. 2026 poz. 795), 385[1](1) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf), read 2026-12-29
+  - Law: Kodeks cywilny (t.j. Dz.U. 2026 poz. 795), 385[1]\(1) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf), read 2026-12-29
   - «nie wiążą go, jeżeli kształtują jego prawa i obowiązki w sposób sprzeczny z dobrymi obyczajami, rażąco naruszając jego interesy (niedozwolone postanowienia umowne)»
 - Art. 385[3] is a grey list of 23 presumed unfair terms, including excluding liability for personal injury. `europe/pl/kodeks-cywilny-t-j-dz-u-2026-poz/385[3](1)`
   - Who: Consumer contracts.
-  - Law: Kodeks cywilny (t.j. Dz.U. 2026 poz. 795), 385[3](1) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf), read 2026-12-29
+  - Law: Kodeks cywilny (t.j. Dz.U. 2026 poz. 795), 385[3]\(1) · [official text](https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf), read 2026-12-29
   - «W razie wątpliwości uważa się, że niedozwolonymi postanowieniami umownymi są te, które w szczególności: 1) wyłączają lub ograniczają odpowiedzialność względem konsumenta za szkody na osobie»
 - Using unfair terms in consumer standard forms is prohibited. `europe/pl/ustawa-o-ochronie-konkurencji-i/23a`
   - Who: Traders.

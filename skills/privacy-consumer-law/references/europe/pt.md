@@ -116,7 +116,7 @@ Authorities: [Comissão Nacional de Proteção de Dados (CNPD)](https://www.cnpd
   - Law: Lei n.º 12-A/2026 (execução do Regulamento dos Serviços Digitais), 5(5)-(6) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=4004&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
   - «A Comissão Nacional de Proteção de Dados (CNPD) é designada como autoridade administrativa competente responsável pela supervisão e execução do disposto no n.º 3 do artigo 26.º e no n.º 2 do artigo 28.º do Regulamento.»
   - Note: The duties are in the EU Digital Services Act, arts 26 and 28.
-- **Not read.** The text of the bill could not be opened. Only the press was read: do not build on its details.
+- **Not read.** The text of the bill could not be opened. Only the press was read: do not build on its details. Tried: https://www.parlamento.pt (bill 398/XVII/1).
 
 ## dpo
 
@@ -183,7 +183,7 @@ Authorities: [Comissão Nacional de Proteção de Dados (CNPD)](https://www.cnpd
   - Law: Lei n.º 27/2021 (Carta Portuguesa de Direitos Humanos na Era Digital), 12(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3446&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
   - «é proibida qualquer forma de utilização de código bidimensional ou de dimensão superior para tratar e difundir informação sobre o estado de saúde»
   - Note: An access QR code with only a random identifier does not carry such data; that is a reading, not text of the law.
-- No national rule found. The ministerial order that should set minimum security measures for health and genetic data was not found. Looked in: [1](T), [2](h), [3](e), [4]( ), [5](c), [6](o), [7](n), [8](s), [9](o), [10](l), [11](i), [12](d), [13](a), [14](t), [15](e), [16](d), [17]( ), [18](t), [19](e), [20](x), [21](t), [22]( ), [23](o), [24](f), [25]( ), [26](L), [27](e), [28](i), [29]( ), [30](5), [31](8), [32](/), [33](2), [34](0), [35](1), [36](9), [37]( ), [38]((), [39](a), [40](r), [41](t), [42](.), [43]( ), [44](2), [45](9), [46]((), [47](7), [48]()), [49]()), [50]( ), [51](a), [52](n), [53](d), [54]( ), [55](t), [56](h), [57](e), [58]( ), [59](C), [60](N), [61](P), [62](D), [63]( ), [64](p), [65](a), [66](g), [67](e), [68](s), [69]( ), [70](o), [71](p), [72](e), [73](n), [74](e), [75](d), [76]( ), [77](f), [78](o), [79](r), [80]( ), [81](t), [82](h), [83](i), [84](s), [85]( ), [86](f), [87](i), [88](l), [89](e)
+- No national rule found. The ministerial order that should set minimum security measures for health and genetic data was not found. Looked in: The consolidated text of Lei 58/2019 (art. 29(7)) and the CNPD pages opened for this file.
 
 ## dpia-list
 
@@ -355,7 +355,7 @@ Authorities: [Comissão Nacional de Proteção de Dados (CNPD)](https://www.cnpd
   - Law: Lei n.º 41/2004 (privacidade nas comunicações eletrónicas), 15(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=707&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
   - «Compete à CNPD a instauração, instrução e arquivamento de processos de contraordenação, bem como a aplicação de admoestações, coimas e sanções acessórias»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- No national rule found. No CNPD guideline on cookies more recent or more detailed than the note of 25 June 2021 was found. Looked in: [1](c), [2](n), [3](p), [4](d), [5](.), [6](p), [7](t), [8]( ), [9](g), [10](u), [11](i), [12](d), [13](a), [14](n), [15](c), [16](e), [17]( ), [18](p), [19](a), [20](g), [21](e), [22](s)
+- No national rule found. No CNPD guideline on cookies more recent or more detailed than the note of 25 June 2021 was found. Looked in: cnpd.pt guidance pages.
 
 ## marketing
 
@@ -596,7 +596,7 @@ Authorities: [Comissão Nacional de Proteção de Dados (CNPD)](https://www.cnpd
   - Law: Decreto-Lei n.º 133/2009 (consumer credit), 2(1)(c), 17(1) and 18(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1107&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
   - «O consumidor dispõe de um prazo de 14 dias de calendário para exercer o direito de revogação do contrato de crédito, sem necessidade de indicar qualquer motivo.»
   - Note: Credit with no interest or charges is outside this law (art. 2(1)(f)). No Portuguese law applying the new EU credit Directive 2023/2225 was found.
-- No national rule found. No rule on an online withdrawal button (Directive (EU) 2023/2673), which EU countries had to apply from 19 June 2026. The Portuguese law does not yet order it. Build it anyway: Spain, for example, orders it from 25 January 2027. Looked in: [1](D), [2](L), [3]( ), [4](2), [5](4), [6](/), [7](2), [8](0), [9](1), [10](4), [11]( ), [12](a), [13](n), [14](d), [15]( ), [16](D), [17](L), [18]( ), [19](9), [20](5), [21](/), [22](2), [23](0), [24](0), [25](6), [26](,), [27]( ), [28](c), [29](o), [30](n), [31](s), [32](o), [33](l), [34](i), [35](d), [36](a), [37](t), [38](e), [39](d), [40]( ), [41](t), [42](e), [43](x), [44](t), [45](s), [46]( ), [47](o), [48](f), [49]( ), [50](2), [51](9), [52]( ), [53](D), [54](e), [55](c), [56](e), [57](m), [58](b), [59](e), [60](r), [61]( ), [62](2), [63](0), [64](2), [65](6)
+- No national rule found. No rule on an online withdrawal button (Directive (EU) 2023/2673), which EU countries had to apply from 19 June 2026. The Portuguese law does not yet order it. Build it anyway: Spain, for example, orders it from 25 January 2027. Looked in: DL 24/2014 and DL 95/2006, consolidated texts of 29 December 2026.
 
 ## renewal
 
@@ -668,7 +668,7 @@ Authorities: [Comissão Nacional de Proteção de Dados (CNPD)](https://www.cnpd
   - Law: Decreto-Lei n.º 446/85 (cláusulas contratuais gerais), 19(c) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=837&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
   - «Consagrem cláusulas penais desproporcionadas aos danos a ressarcir;»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- No national rule found. No legal maximum for the minimum term of a gym membership or subscription outside telecoms. Terms that are too long, or penalties out of proportion, can be void case by case. Looked in: [1](D), [2](L), [3]( ), [4](4), [5](4), [6](6), [7](/), [8](8), [9](5), [10](,), [11]( ), [12](L), [13](e), [14](i), [15]( ), [16](2), [17](4), [18](/), [19](9), [20](6), [21](,), [22]( ), [23](D), [24](L), [25]( ), [26](2), [27](4), [28](/), [29](2), [30](0), [31](1), [32](4), [33](,), [34]( ), [35](D), [36](L), [37]( ), [38](1), [39](4), [40](1), [41](/), [42](2), [43](0), [44](0), [45](9), [46](,), [47]( ), [48](L), [49](e), [50](i), [51]( ), [52](3), [53](9), [54](/), [55](2), [56](0), [57](1), [58](2)
+- No national rule found. No legal maximum for the minimum term of a gym membership or subscription outside telecoms. Terms that are too long, or penalties out of proportion, can be void case by case. Looked in: DL 446/85, Lei 24/96, DL 24/2014, DL 141/2009, Lei 39/2012.
 
 ## price-change
 
@@ -939,7 +939,7 @@ Authorities: [Comissão Nacional de Proteção de Dados (CNPD)](https://www.cnpd
   - Law: Decreto-Lei n.º 57/2008 (práticas comerciais desleais), 8(l) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1067&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
   - «Apresentar como característica distintiva da oferta do profissional direitos do consumidor previstos na lei;»
   - Note: The two examples are ours, taken from the rights in DL 24/2014 and DL 84/2021.
-- No national rule found. No Portuguese rule on green claims and sustainability labels (Directive (EU) 2024/825) was found. General rules on misleading practices apply. Looked in: [1](D), [2](L), [3]( ), [4](5), [5](7), [6](/), [7](2), [8](0), [9](0), [10](8), [11](,), [12]( ), [13](c), [14](o), [15](n), [16](s), [17](o), [18](l), [19](i), [20](d), [21](a), [22](t), [23](e), [24](d), [25]( ), [26](t), [27](e), [28](x), [29](t), [30]( ), [31]((), [32](l), [33](a), [34](s), [35](t), [36]( ), [37](c), [38](h), [39](a), [40](n), [41](g), [42](e), [43](d), [44]( ), [45](b), [46](y), [47]( ), [48](D), [49](L), [50]( ), [51](1), [52](0), [53](9), [54](-), [55](G), [56](/), [57](2), [58](0), [59](2), [60](1), [61]())
+- No national rule found. No Portuguese rule on green claims and sustainability labels (Directive (EU) 2024/825) was found. General rules on misleading practices apply. Looked in: DL 57/2008, consolidated text (last changed by DL 109-G/2021).
 
 ## complaints
 
@@ -1016,7 +1016,7 @@ Authorities: [Comissão Nacional de Proteção de Dados (CNPD)](https://www.cnpd
   - Law: Código da Publicidade (Decreto-Lei n.º 330/90), 7(3)-(4) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=390&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
   - «Só é permitida a utilização de línguas de outros países na mensagem publicitária, mesmo que em conjunto com a língua portuguesa, quando aquela tenha os estrangeiros por destinatários exclusivos ou principais»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- **Not read.** DL 238/86, on the language of consumer information, could not be opened anywhere. Lei 24/96, art. 7(3), is relied on.
+- **Not read.** DL 238/86, on the language of consumer information, could not be opened anywhere. Lei 24/96, art. 7(3), is relied on. Tried: [1](https://dre.tretas.org); https://data.dre.pt (official PDF of DL 238/86); [3](https://www.pgdlisboa.pt).
 
 ## imprint
 
@@ -1126,8 +1126,8 @@ Authorities: [Comissão Nacional de Proteção de Dados (CNPD)](https://www.cnpd
   - Law: Decreto-Lei n.º 141/2009 (instalações desportivas), 18(1), 18(4) and 19(1)(a) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1532&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
   - «deve apresentar uma mera comunicação prévia à câmara municipal, através do balcão único eletrónico dos serviços»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- **Not read.** The site needs a browser with scripts. The 2012 official text, DL 102/2017 and DL 9/2021 were read one by one; another amendment would not have been noticed.
-- **Not read.** Not opened. Lei 39/2012, art. 17, orders the insurance; the minimum cover is in DL 10/2009.
+- **Not read.** The site needs a browser with scripts. The 2012 official text, DL 102/2017 and DL 9/2021 were read one by one; another amendment would not have been noticed. Tried: https://diariodarepublica.pt (consolidated text of Lei 39/2012).
+- **Not read.** Not opened. Lei 39/2012, art. 17, orders the insurance; the minimum cover is in DL 10/2009. Tried: DL 10/2009 on sports insurance.
 
 ## sector-duties
 
@@ -1171,7 +1171,7 @@ Authorities: [Comissão Nacional de Proteção de Dados (CNPD)](https://www.cnpd
   - Law: Lei n.º 12-A/2026 (execução do Regulamento dos Serviços Digitais), 5(1), 11(1) and 20(1)-(3) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=4004&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
   - «A Autoridade Nacional de Comunicações é designada como autoridade administrativa competente e como Coordenador dos Serviços Digitais»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- No national rule found. No Portuguese rule applying the new EU directives on consumer credit (2023/2225) and on repair (2024/1799) was found. Looked in: [1](D), [2](L), [3]( ), [4](1), [5](3), [6](3), [7](/), [8](2), [9](0), [10](0), [11](9), [12]( ), [13]((), [14](l), [15](a), [16](s), [17](t), [18]( ), [19](c), [20](h), [21](a), [22](n), [23](g), [24](e), [25](d), [26]( ), [27](b), [28](y), [29]( ), [30](D), [31](L), [32]( ), [33](1), [34](0), [35](3), [36](/), [37](2), [38](0), [39](2), [40](5), [41]()), [42]( ), [43](a), [44](n), [45](d), [46]( ), [47](D), [48](L), [49]( ), [50](8), [51](4), [52](/), [53](2), [54](0), [55](2), [56](1), [57](,), [58]( ), [59](c), [60](o), [61](n), [62](s), [63](o), [64](l), [65](i), [66](d), [67](a), [68](t), [69](e), [70](d), [71]( ), [72](t), [73](e), [74](x), [75](t), [76](s)
+- No national rule found. No Portuguese rule applying the new EU directives on consumer credit (2023/2225) and on repair (2024/1799) was found. Looked in: DL 133/2009 (last changed by DL 103/2025) and DL 84/2021, consolidated texts.
 
 ## ai
 
@@ -1185,7 +1185,7 @@ Authorities: [Comissão Nacional de Proteção de Dados (CNPD)](https://www.cnpd
   - Law: Lei n.º 27/2021 (Carta Portuguesa de Direitos Humanos na Era Digital), 9(2) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3446&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
   - «As decisões com impacto significativo na esfera dos destinatários que sejam tomadas mediante o uso de algoritmos devem ser comunicadas aos interessados, sendo suscetíveis de recurso e auditáveis, nos termos previstos na lei.»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- No national rule found. No law naming the Portuguese AI Act authorities or setting fines was found. The press reported a government announcement naming ANACOM; no act makes it formal. Looked in: [1](L), [2](e), [3](i), [4]( ), [5](2), [6](7), [7](/), [8](2), [9](0), [10](2), [11](1), [12]( ), [13](a), [14](n), [15](d), [16]( ), [17](L), [18](e), [19](i), [20]( ), [21](1), [22](2), [23](-), [24](A), [25](/), [26](2), [27](0), [28](2), [29](6), [30](,), [31]( ), [32](c), [33](o), [34](n), [35](s), [36](o), [37](l), [38](i), [39](d), [40](a), [41](t), [42](e), [43](d), [44]( ), [45](t), [46](e), [47](x), [48](t), [49](s), [50](,), [51]( ), [52](a), [53](n), [54](d), [55]( ), [56](t), [57](h), [58](e), [59]( ), [60](p), [61](r), [62](e), [63](s), [64](s)
+- No national rule found. No law naming the Portuguese AI Act authorities or setting fines was found. The press reported a government announcement naming ANACOM; no act makes it formal. Looked in: Lei 27/2021 and Lei 12-A/2026, consolidated texts, and the press.
 
 ## consumer-sanctions
 

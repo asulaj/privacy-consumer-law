@@ -29,7 +29,7 @@ Authorities: [Illinois Attorney General](https://illinoisattorneygeneral.gov/) (
 
 ## comprehensive-privacy
 
-- **Not read.** ilga.gov did not answer, so there is no official list to prove the absence. No general consumer privacy act was found: HB 5221 stayed in committee and SB 340 reportedly passed only the Senate in 2026 (secondary sources). Check ilga.gov.
+- **Not read.** ilga.gov did not answer, so there is no official list to prove the absence. No general consumer privacy act was found: HB 5221 stayed in committee and SB 340 reportedly passed only the Senate in 2026 (secondary sources). Check ilga.gov. Tried: [1](https://www.ilga.gov/legislation/ilcs/ilcs.asp); [2](https://www.ilga.gov/); [3](https://www.ailawsbystate.com/state/IL).
 
 ## sensitive-data
 
@@ -154,11 +154,11 @@ Authorities: [Illinois Attorney General](https://illinoisattorneygeneral.gov/) (
 
 ## assessments-officer
 
-- **Not read.** ilga.gov timed out; no data protection assessment or officer duty appears in the acts read. Other chapters were not searched.
+- **Not read.** ilga.gov timed out; no data protection assessment or officer duty appears in the acts read. Other chapters were not searched. Tried: [1](https://www.ilga.gov/legislation/ilcs/ilcs.asp); [2](https://www.ilga.gov/).
 
 ## opt-out-signals
 
-- **Not read.** ilga.gov timed out; no statute on universal opt-out signals surfaced in searches. Check ilga.gov.
+- **Not read.** ilga.gov timed out; no statute on universal opt-out signals surfaced in searches. Check ilga.gov. Tried: [1](https://www.ilga.gov/legislation/ilcs/ilcs.asp); [2](https://www.ilga.gov/).
 
 ## breach
 
@@ -208,7 +208,7 @@ Authorities: [Illinois Attorney General](https://illinoisattorneygeneral.gov/) (
 
 ## data-brokers
 
-- **Not read.** ilga.gov timed out; searches showed no enacted data broker registry (secondary only). Look for a registry bill such as SB 3220.
+- **Not read.** ilga.gov timed out; searches showed no enacted data broker registry (secondary only). Look for a registry bill such as SB 3220. Tried: [1](https://www.ilga.gov/legislation/ilcs/ilcs.asp); [2](https://www.ilga.gov/).
 
 ## auto-renewal
 
@@ -388,5 +388,5 @@ Authorities: [Illinois Attorney General](https://illinoisattorneygeneral.gov/) (
   - Law: Wellness and Oversight for Psychological Resources Act, P.A. 104-0054 (225 ILCS 155), P.A. 104-0054 § 15(b) · [official text](https://web.archive.org/web/20260108095635id_/http://ilga.gov/Documents/Legislation/PublicActs/104/PDF/104-0054.pdf), read 2026-12-29
   - «therapeutic session is recorded or transcribed unless: (1) the patient or the patient's legally authorized representative is informed in writing»
   - Note: Official Illinois text as it stood on 8 January 2026, read in an Internet Archive copy because ilga.gov did not answer. The limits on what AI may do are in section 20(b).
-- **Not read.** Artificial Intelligence Safety Measures Act, P.A. 104-0538 (SB 315): the official page gives the effective date, 1 January 2027, but not the text. Secondary sources say it binds only developers of very large models. SB 316 on companion chatbots passed the Senate and had not passed the House when last reported, in November 2026: check ilga.gov.
+- **Not read.** Artificial Intelligence Safety Measures Act, P.A. 104-0538 (SB 315): the official page gives the effective date, 1 January 2027, but not the text. Secondary sources say it binds only developers of very large models. SB 316 on companion chatbots passed the Senate and had not passed the House when last reported, in November 2026: check ilga.gov. Tried: [1](https://web.archive.org/web/20261012204539id_/https://www.ilga.gov/legislation/PublicActs/View/104-0538); [2](https://www.ailawsbystate.com/state/IL).
 - *Opinion, not law.* How far does the Illinois duty to tell workers about AI reach? Gerald L. Maatman, Jr. (Duane Morris, 2026-12-28): Under the rules proposed on 18 December 2026, any AI output that influences a job decision needs notice, even with a tool that does not discriminate. But in the authors' view a missing notice alone does not let a worker bring a charge. [Illinois' Proposed AI Notice Rules Cast A Wide Net Over Employers' Use Of AI In Workplace Decisions](https://blogs.duanemorris.com/classactiondefense/2026/12/28/illinois-proposed-ai-notice-rules-cast-a-wide-net-over-employers-use-of-ai-in-workplace-decisions/)

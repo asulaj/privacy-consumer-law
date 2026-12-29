@@ -71,11 +71,11 @@ Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.
   - Law: Government consultation on social media reform, under-13 proposal · [**secondary source, law not read**](https://tvmnews.mt/en/news/should-malta-introduce-restrictions-for-children-on-social-media/), read 2026-12-29
   - «The consultation, which ended in February, included a proposal for children under 13 to be prevented from accessing social media»
   - Note: The official green paper site refused access (403); the text was not read.
-- **Not read.** 403 refused. Read the green paper for the proposed age rules and any later outcome.
+- **Not read.** 403 refused. Read the green paper for the proposed age rules and any later outcome. Tried: [1](https://reforms.gov.mt/wp-content/uploads/2025/12/GREEN-PAPER-REFORM-ENG.pdf).
 
 ## dpo
 
-- No national rule found. No national DPO obligation beyond GDPR Art. 37 found. Looked in: [1](C), [2](a), [3](p), [4](.), [5]( ), [6](5), [7](8), [8](6), [9]( ), [10]((), [11](s), [12](e), [13](a), [14](r), [15](c), [16](h), [17](e), [18](d), [19]( ), [20](f), [21](o), [22](r), [23]( ), [24](d), [25](a), [26](t), [27](a), [28]( ), [29](p), [30](r), [31](o), [32](t), [33](e), [34](c), [35](t), [36](i), [37](o), [38](n), [39]( ), [40](o), [41](f), [42](f), [43](i), [44](c), [45](e), [46](r), [47]())
+- No national rule found. No national DPO obligation beyond GDPR Art. 37 found. Looked in: Cap. 586 (searched for data protection officer).
 
 ## special-data
 
@@ -91,7 +91,7 @@ Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.
   - Who: Insurers, insurance intermediaries
   - Law: Processing of Data concerning Health for Insurance Purposes Regulations (S.L. 586.10), 4(1) · [official text](https://legislation.mt/eli/sl/586.10/eng/pdf), read 2026-12-29
   - «The processing of data concerning health shall be deemed to be in the substantial public interest when such processing is necessary for the purpose of the business of insu rance or insurance distribution activities.»
-- **Not read.** Health-sector secondary processing regulations (S.L. 528.10): the PDF gave no extractable text. Look for conditions on reusing health data.
+- **Not read.** Health-sector secondary processing regulations (S.L. 528.10): the PDF gave no extractable text. Look for conditions on reusing health data. Tried: [1](https://legislation.mt/eli/sl/528.10/eng/pdf).
 
 ## dpia-list
 
@@ -141,7 +141,7 @@ Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.
 
 ## deceased
 
-- No national rule found. No provision on deceased persons' data found. Looked in: [1](C), [2](a), [3](p), [4](.), [5]( ), [6](5), [7](8), [8](6)
+- No national rule found. No provision on deceased persons' data found. Looked in: Cap. 586.
 
 ## privacy-sanctions
 
@@ -406,7 +406,7 @@ Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.
   - Who: Apps, digital services, software
   - Law: Digital Content and Digital Services Contracts Regulations (S.L. 378.20), 10-11 · [official text](https://legislation.mt/eli/sl/378.20/eng/pdf), read 2026-12-29
   - «shall only be liable for any lack of conformity that becomes apparent within two years … for a lack of conformity which becomes apparent within a period of one year»
-- **Not read.** No Maltese text transposing Directive (EU) 2024/1799 (repair) found; formal notice of 25 September 2026. Look for a longer guarantee after repair.
+- **Not read.** No Maltese text transposing Directive (EU) 2024/1799 (repair) found; formal notice of 25 September 2026. Look for a longer guarantee after repair. Tried: [1](https://ec.europa.eu/commission/presscorner/api/files/document/print/es/inf_26_1834/INF_26_1834_EN.pdf); [2](https://legislation.mt/eli/cap/378/eng/pdf).
 
 ## unfair-practices
 
@@ -434,7 +434,7 @@ Authorities: [Information and Data Protection Commissioner (IDPC)](https://idpc.
   - Who: Marketplaces, apps, advertisers
   - Law: Consumer Affairs Act (Cap. 378), First Schedule, paras 11a and 23c · [official text](https://legislation.mt/eli/cap/378/eng/pdf), read 2026-12-29
   - «without clearly disclosing any paid advertisement or payment sp ecifically for achieving higher ranking of products w ithin the search results … 23c. Submitting or commissioning another legal or natural person to submit false consumer reviews or endorsements»
-- **Not read.** No Maltese text transposing Directive (EU) 2024/825 found; the Commission sent Malta a formal notice on 28 May 2026. Check for a later legal notice before 27 September 2026 duties are relied on.
+- **Not read.** No Maltese text transposing Directive (EU) 2024/825 found; the Commission sent Malta a formal notice on 28 May 2026. Check for a later legal notice before 27 September 2026 duties are relied on. Tried: [1](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/inf_26_1097/INF_26_1097_EN.pdf); [2](https://legislation.mt/eli/cap/378/eng/pdf).
 
 ## complaints
 

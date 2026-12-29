@@ -20,12 +20,12 @@ Authorities: [West Virginia Attorney General, Consumer Protection Division](http
 
 ## comprehensive-privacy
 
-- No national rule found. No comprehensive consumer privacy act enacted: the signed bills of the 2025 and 2026 regular sessions were searched by title. HB 5338 (2024) was vetoed on 27 March 2024. No chatbot law was found in the 2025-2026 signed bill titles. Looked in: [1](https://code.wvlegislature.gov/46A/), [2](https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2025&sessiontype=RS&btype=passedlegislature), [3](https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2026&sessiontype=RS&btype=passedlegislature)
-- **Not read.** Article by Jena Martin and Erin Kelley on vetoed HB 5338: the full text answered HTTP 403, so their view could not be checked.
+- No national rule found. No comprehensive consumer privacy act enacted: the signed bills of the 2025 and 2026 regular sessions were searched by title. HB 5338 (2024) was vetoed on 27 March 2024. No chatbot law was found in the 2025-2026 signed bill titles. Looked in: [1](https://code.wvlegislature.gov/46A/); [2](https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2025&sessiontype=RS&btype=passedlegislature); [3](https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2026&sessiontype=RS&btype=passedlegislature).
+- **Not read.** Article by Jena Martin and Erin Kelley on vetoed HB 5338: the full text answered HTTP 403, so their view could not be checked. Tried: [1](https://researchrepository.wvu.edu/cgi/viewcontent.cgi?article=1009&context=wvlr-online).
 
 ## sensitive-data
 
-- No national rule found. No consumer health data or sensitive data consent law found in the 2025-2026 signed bills. Older health-sector confidentiality rules were not surveyed. Looked in: [1](https://code.wvlegislature.gov/46A-2A-101/), [2](https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2026&sessiontype=RS&btype=passedlegislature)
+- No national rule found. No consumer health data or sensitive data consent law found in the 2025-2026 signed bills. Older health-sector confidentiality rules were not surveyed. Looked in: [1](https://code.wvlegislature.gov/46A-2A-101/); [2](https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2026&sessiontype=RS&btype=passedlegislature).
 
 ## minors-privacy
 
@@ -64,15 +64,15 @@ Authorities: [West Virginia Attorney General, Consumer Protection Division](http
 
 ## biometrics
 
-- No national rule found. No biometric privacy statute found; biometrics are not breach data. Employers may not require lie detector tests (21-5-5b). Looked in: [1](https://code.wvlegislature.gov/46A-2A-101/), [2](https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2025&sessiontype=RS&btype=passedlegislature), [3](https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2026&sessiontype=RS&btype=passedlegislature)
+- No national rule found. No biometric privacy statute found; biometrics are not breach data. Employers may not require lie detector tests (21-5-5b). Looked in: [1](https://code.wvlegislature.gov/46A-2A-101/); [2](https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2025&sessiontype=RS&btype=passedlegislature); [3](https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2026&sessiontype=RS&btype=passedlegislature).
 
 ## assessments-officer
 
-- No national rule found. No assessment, privacy officer or security programme duty for private businesses found. Looked in: [1](https://code.wvlegislature.gov/46A-2A-102/), [2](https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2026&sessiontype=RS&btype=passedlegislature)
+- No national rule found. No assessment, privacy officer or security programme duty for private businesses found. Looked in: [1](https://code.wvlegislature.gov/46A-2A-102/); [2](https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2026&sessiontype=RS&btype=passedlegislature).
 
 ## opt-out-signals
 
-- No national rule found. No browser opt-out signal duty. Looked in: [1](https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2025&sessiontype=RS&btype=passedlegislature), [2](https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2026&sessiontype=RS&btype=passedlegislature)
+- No national rule found. No browser opt-out signal duty. Looked in: [1](https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2025&sessiontype=RS&btype=passedlegislature); [2](https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2026&sessiontype=RS&btype=passedlegislature).
 
 ## breach
 
@@ -133,15 +133,15 @@ Authorities: [West Virginia Attorney General, Consumer Protection Division](http
 
 ## data-brokers
 
-- No national rule found. No data broker registration found. Looked in: [1](https://code.wvlegislature.gov/46A/), [2](https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2026&sessiontype=RS&btype=passedlegislature)
+- No national rule found. No data broker registration found. Looked in: [1](https://code.wvlegislature.gov/46A/); [2](https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2026&sessiontype=RS&btype=passedlegislature).
 
 ## auto-renewal
 
-- No national rule found. No automatic renewal statute found; only the general deception rules, and 46A-2-138 for courses and multiple magazine subscriptions. Looked in: [1](https://code.wvlegislature.gov/46A-6-102/), [2](https://code.wvlegislature.gov/46A-2-138/), [3](https://code.wvlegislature.gov/47/), [4](https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2025&sessiontype=RS&btype=passedlegislature), [5](https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2026&sessiontype=RS&btype=passedlegislature)
+- No national rule found. No automatic renewal statute found; only the general deception rules, and 46A-2-138 for courses and multiple magazine subscriptions. Looked in: [1](https://code.wvlegislature.gov/46A-6-102/); [2](https://code.wvlegislature.gov/46A-2-138/); [3](https://code.wvlegislature.gov/47/); [4](https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2025&sessiontype=RS&btype=passedlegislature); [5](https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2026&sessiontype=RS&btype=passedlegislature).
 
 ## memberships
 
-- No national rule found. No health spa, health club or dance studio statute found among the chapter 46A and 47 article lists. Other chapters were not read. Looked in: [1](https://code.wvlegislature.gov/46A/), [2](https://code.wvlegislature.gov/47/), [3](https://code.wvlegislature.gov/46A-2-138/)
+- No national rule found. No health spa, health club or dance studio statute found among the chapter 46A and 47 article lists. Other chapters were not read. Looked in: [1](https://code.wvlegislature.gov/46A/); [2](https://code.wvlegislature.gov/47/); [3](https://code.wvlegislature.gov/46A-2-138/).
 
 ## cooling-off
 

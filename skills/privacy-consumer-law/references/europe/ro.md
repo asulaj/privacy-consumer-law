@@ -26,7 +26,7 @@ Authorities: [Autoritatea Națională de Supraveghere a Prelucrării Datelor cu 
 
 ## consent-age
 
-- No national rule found. Legea 190/2018 (consolidated) sets no age for GDPR art. 8, so the GDPR default of 16 applies; below it a parent consents. The under-16 bills are proposals. ANSPDCP guidance on this was not searched exhaustively. Looked in: [1](https://legislatie.just.ro/Public/DetaliiDocument/203151), [2](https://legislatie.just.ro/Public/DetaliiDocument/206331), [3](https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?cam=2&idp=22621)
+- No national rule found. Legea 190/2018 (consolidated) sets no age for GDPR art. 8, so the GDPR default of 16 applies; below it a parent consents. The under-16 bills are proposals. ANSPDCP guidance on this was not searched exhaustively. Looked in: [1](https://legislatie.just.ro/Public/DetaliiDocument/203151); [2](https://legislatie.just.ro/Public/DetaliiDocument/206331); [3](https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?cam=2&idp=22621).
 
 ## contract-capacity
 
@@ -170,7 +170,7 @@ Authorities: [Autoritatea Națională de Supraveghere a Prelucrării Datelor cu 
   - Who: Employers using biometric access or clock-in
   - Law: ANSPDCP press release 25.09.2026, GDPR 5(1)(c), 9 · [authority](https://www.dataprotection.ro/?page=Comunicat_Presa_25_09_2026&lang=ro), read 2026-12-29
   - «operatorul a prelucrat date biometrice ale propriilor angajați, în scopul controlului accesului și al evidenței timpului de muncă, fără existența unui temei legal»
-- **Not read.** The Labour Code (Law 53/2003) rules on staff data and monitoring were not opened.
+- **Not read.** The Labour Code (Law 53/2003) rules on staff data and monitoring were not opened. Tried: [1](https://legislatie.just.ro/Public/DetaliiDocument/203151).
 
 ## deceased
 
@@ -543,7 +543,7 @@ Authorities: [Autoritatea Națională de Supraveghere a Prelucrării Datelor cu 
   - Who: Service providers, such as gyms and courses
   - Law: OG nr. 21/1992 on consumer protection, 15(1)-(2) · [official text](https://legislatie.just.ro/Public/DetaliiDocument/269119), read 2026-12-29
   - «Refacerea serviciului sau, în cazul în care acest lucru nu este posibil, restituirea contravalorii serviciului prestat se face imediat»
-- **Not read.** Right to repair (directive 2024/1799, due 31 July 2026): press says Romania has not transposed it (ANPC drafts of January 2026). No adopted act found; drafts not opened.
+- **Not read.** Right to repair (directive 2024/1799, due 31 July 2026): press says Romania has not transposed it (ANPC drafts of January 2026). No adopted act found; drafts not opened. Tried: [1](https://legislatie.just.ro/Public/DetaliiDocument/303291).
 
 ## unfair-practices
 
@@ -636,7 +636,7 @@ Authorities: [Autoritatea Națională de Supraveghere a Prelucrării Datelor cu 
 
 ## memberships
 
-- No national rule found. No gym, club or course-specific subscription statute found in the consumer texts read; general rules apply (renewal notice, art. 1.203 and 1.277 Civil Code). Sports legislation was not read. Looked in: [1](https://legislatie.just.ro/Public/DetaliiDocument/269119), [2](https://legislatie.just.ro/Public/DetaliiDocument/307805), [3](https://legislatie.just.ro/Public/DetaliiDocument/158981)
+- No national rule found. No gym, club or course-specific subscription statute found in the consumer texts read; general rules apply (renewal notice, art. 1.203 and 1.277 Civil Code). Sports legislation was not read. Looked in: [1](https://legislatie.just.ro/Public/DetaliiDocument/269119); [2](https://legislatie.just.ro/Public/DetaliiDocument/307805); [3](https://legislatie.just.ro/Public/DetaliiDocument/158981).
 
 ## sector-duties
 
@@ -657,7 +657,7 @@ Authorities: [Autoritatea Națională de Supraveghere a Prelucrării Datelor cu 
   - Law: Legea nr. 50/2024 implementing Regulation (EU) 2022/2065, 14(1), 34(1)(a) · [official text](https://legislatie.just.ro/Public/DetaliiDocument/280106), read 2026-12-29
   - «se sancționează cu amendă de la 5.000 lei la maximum 6% din cifra de afaceri anuală la nivel mondial»
   - Note: Point 54 offences: up to 1%; in the first year of activity: 5,000-100,000 lei.
-- **Not read.** Consumer credit (directive 2023/2225, due 20 November 2026): only an ANPC draft ordinance found by search, not opened; no adopted act found. Also not read: sports, childcare, education, gambling and dating laws.
+- **Not read.** Consumer credit (directive 2023/2225, due 20 November 2026): only an ANPC draft ordinance found by search, not opened; no adopted act found. Also not read: sports, childcare, education, gambling and dating laws. Tried: [1](https://www.anpc.ro/uploads/article-attachments/OUG%20CREDIT%20final%202026_%20(002).docx).
 
 ## ai
 
@@ -666,7 +666,7 @@ Authorities: [Autoritatea Națională de Supraveghere a Prelucrării Datelor cu 
   - Law: PL-x nr. 471/2023 on deepfake content, bill · [official text](https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?cam=2&idp=20853), read 2026-12-29
   - «trimis pentru raport suplimentar la comisiile permanente ale Camerei Deputatilor»
   - Note: The EU AI Act applies directly; its transparency duties need no national law.
-- **Not read.** Press reports a March 2026 government memorandum giving ANCOM the AI Act market-surveillance role; no law found, memorandum not opened.
+- **Not read.** Press reports a March 2026 government memorandum giving ANCOM the AI Act market-surveillance role; no law found, memorandum not opened. Tried: [1](https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?cam=2&idp=20853).
 
 ## consumer-sanctions
 

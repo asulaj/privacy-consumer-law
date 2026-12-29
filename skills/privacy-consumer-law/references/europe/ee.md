@@ -80,7 +80,7 @@ Authorities: [Andmekaitse Inspektsioon (Data Protection Inspectorate)](https://w
   - Who: Media service providers, video-sharing platforms.
   - Law: Meediateenuste seadus (MeeTS), § 19² · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/130062026097/xml), read 2026-12-29
   - «ei tohi töödelda käesoleva seaduse § 19 lõikes 5 ja § 191 lõikes 5 nimetatud tehniliste meetmete kasutamise käigus kogutud või muul viisil saadud alaealiste isikuandmeid ärilistel eesmärkidel»
-- No national rule found. No national social media age limit or age-verification law found. The Riigikogu EU Affairs Committee (12 October 2026) confirmed that Estonia does not support a blanket ban for children and prefers duties on platforms; the EU KIDS Act is only a Commission proposal. Looked in: [1](https://www.riigikogu.ee/en/pressiteated/banning-social-media-for-children-would-not-lead-to-desired-results/)
+- No national rule found. No national social media age limit or age-verification law found. The Riigikogu EU Affairs Committee (12 October 2026) confirmed that Estonia does not support a blanket ban for children and prefers duties on platforms; the EU KIDS Act is only a Commission proposal. Looked in: [1](https://www.riigikogu.ee/en/pressiteated/banning-social-media-for-children-would-not-lead-to-desired-results/).
 
 ## dpo
 
@@ -415,7 +415,7 @@ Authorities: [Andmekaitse Inspektsioon (Data Protection Inspectorate)](https://w
   - Who: B2C digital content and services.
   - Law: Võlaõigusseadus (VÕS), § 62¹⁴, § 62¹⁷ · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026017/xml), read 2026-12-29
   - «Ettevõtja teeb tarbijale hinna alandamisest või lepingu lõpetamisest tuleneva tagasimakse viivitamata, kuid hiljemalt 14 päeva möödumisel hinna alandamisest või lepingu lõpetamisest.»
-- **Not read.** Repair directive 2024/1799 (due 31 July 2026): no transposition is in the law of obligations in force or in its published future versions. A government draft is reported by a non-official page only; look for it in eelnoud.valitsus.ee.
+- **Not read.** Repair directive 2024/1799 (due 31 July 2026): no transposition is in the law of obligations in force or in its published future versions. A government draft is reported by a non-official page only; look for it in eelnoud.valitsus.ee. Tried: [1](https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX%3A32024L1799); [2](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026020/xml).
 
 ## unfair-practices
 
@@ -508,7 +508,7 @@ Authorities: [Andmekaitse Inspektsioon (Data Protection Inspectorate)](https://w
 
 ## memberships
 
-- No national rule found. No special statute for gyms, clubs or courses. General rules apply: standard-terms list (VÕS § 42(3)), termination §§ 195-196, distance withdrawal and its leisure-date exception (§ 53(4)). Looked in: [1](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026017/xml), [2](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026039/xml)
+- No national rule found. No special statute for gyms, clubs or courses. General rules apply: standard-terms list (VÕS § 42(3)), termination §§ 195-196, distance withdrawal and its leisure-date exception (§ 53(4)). Looked in: [1](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026017/xml); [2](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026039/xml).
 
 ## sector-duties
 

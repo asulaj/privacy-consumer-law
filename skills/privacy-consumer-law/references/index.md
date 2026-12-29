@@ -99,7 +99,7 @@ Compare all by question (EU and EEA countries):
 - [Kentucky](us/ky.md): 53 rules, 1 opinions, 2 not read. Checked 2026-12-29
 - [Louisiana](us/la.md): 66 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Maine](us/me.md): 46 rules, 1 opinions, 0 not read. Checked 2026-12-29
-- [Maryland](us/md.md): 58 rules, 2 opinions, 1 not read. Checked 2026-12-29
+- [Maryland](us/md.md): 61 rules, 2 opinions, 0 not read. Checked 2026-12-30
 - [Massachusetts](us/ma.md): 69 rules, 2 opinions, 0 not read. Checked 2026-12-29
 - [Michigan](us/mi.md): 57 rules, 2 opinions, 8 not read. Checked 2026-12-29
 - [Minnesota](us/mn.md): 74 rules, 3 opinions, 0 not read. Checked 2026-12-29

@@ -57,7 +57,7 @@ Authorities: [Data Protection Commission (DPC)](https://www.dataprotection.ie) (
   - Law: Infants Relief Act 1874, 1 · [official text](https://www.irishstatutebook.ie/eli/1874/act/62/enacted/en/print), read 2026-12-29
   - «for goods supplied or to be supplied (other than contracts for necessaries), and all accounts stated with infants, shall be absolutely void»
   - Note: Pre-1922 statute read as enacted; whether later law has amended it was not checked. Services contracts by minors follow common law, not read.
-- **Not read.** Common-law rules on when a minor is bound by a service or subscription contract (e.g. gym, course, app) were not read; the statutes above cover loans and goods.
+- **Not read.** Common-law rules on when a minor is bound by a service or subscription contract (e.g. gym, course, app) were not read; the statutes above cover loans and goods. Tried: [1](https://www.irishstatutebook.ie/eli/1874/act/62/enacted/en/print); [2](https://www.irishstatutebook.ie/eli/1893/act/71/section/2/enacted/en/html).
 
 ## minors-online
 
@@ -499,7 +499,7 @@ Authorities: [Data Protection Commission (DPC)](https://www.dataprotection.ie) (
 
 ## language
 
-- No national rule found. No rule requiring a particular language for consumer terms or labels; the Act requires plain and intelligible language (s.106(1)(a), s.134). Sector labelling rules were not searched. Looked in: [1](https://revisedacts.lawreform.ie/eli/2022/act/37/revised/en/html), [2](https://www.irishstatutebook.ie/eli/2003/si/68/made/en/print)
+- No national rule found. No rule requiring a particular language for consumer terms or labels; the Act requires plain and intelligible language (s.106(1)(a), s.134). Sector labelling rules were not searched. Looked in: [1](https://revisedacts.lawreform.ie/eli/2022/act/37/revised/en/html); [2](https://www.irishstatutebook.ie/eli/2003/si/68/made/en/print).
 
 ## imprint
 

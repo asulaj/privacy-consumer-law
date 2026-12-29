@@ -22,7 +22,7 @@ Authorities: [Wisconsin Department of Agriculture, Trade and Consumer Protection
 
 ## comprehensive-privacy
 
-- No national rule found. No general consumer privacy act in the 2025 Acts list or chapter 134 contents. A private guide reports that 2025 AB 172 and SB 166 failed on 2026-03-23. Looked in: [1](https://web.archive.org/web/20261020083009/https://docs.legis.wisconsin.gov/2025/related/acts), [2](https://web.archive.org/web/20261023131512/https://docs.legis.wisconsin.gov/statutes/statutes/134), [3](https://openagreements.org/practice-guides/privacy/us/wisconsin)
+- No national rule found. No general consumer privacy act in the 2025 Acts list or chapter 134 contents. A private guide reports that 2025 AB 172 and SB 166 failed on 2026-03-23. Looked in: [1](https://web.archive.org/web/20261020083009/https://docs.legis.wisconsin.gov/2025/related/acts); [2](https://web.archive.org/web/20261023131512/https://docs.legis.wisconsin.gov/statutes/statutes/134); [3](https://openagreements.org/practice-guides/privacy/us/wisconsin).
 
 ## sensitive-data
 
@@ -48,7 +48,7 @@ Authorities: [Wisconsin Department of Agriculture, Trade and Consumer Protection
 
 ## minors-online
 
-- No national rule found. No social media, app store or age verification act in the 2025 Acts list (Acts 1-247). Third-party reports: AB 962 (app stores) and AB 963 (minors' social accounts) passed the Assembly only; AB 105 (adult sites) was vetoed in April 2026. Looked in: [1](https://web.archive.org/web/20261020083009/https://docs.legis.wisconsin.gov/2025/related/acts)
+- No national rule found. No social media, app store or age verification act in the 2025 Acts list (Acts 1-247). Third-party reports: AB 962 (app stores) and AB 963 (minors' social accounts) passed the Assembly only; AB 105 (adult sites) was vetoed in April 2026. Looked in: [1](https://web.archive.org/web/20261020083009/https://docs.legis.wisconsin.gov/2025/related/acts).
 
 ## contract-capacity
 
@@ -60,15 +60,15 @@ Authorities: [Wisconsin Department of Agriculture, Trade and Consumer Protection
 
 ## biometrics
 
-- No national rule found. No biometric privacy statute found; biometric data appears only in the breach definition. Looked in: [1](https://web.archive.org/web/20261020083009/https://docs.legis.wisconsin.gov/2025/related/acts), [2](https://web.archive.org/web/20261023131512/https://docs.legis.wisconsin.gov/statutes/statutes/134), [3](https://web.archive.org/web/20261118145637/https://docs.legis.wisconsin.gov/statutes/statutes/134/98)
+- No national rule found. No biometric privacy statute found; biometric data appears only in the breach definition. Looked in: [1](https://web.archive.org/web/20261020083009/https://docs.legis.wisconsin.gov/2025/related/acts); [2](https://web.archive.org/web/20261023131512/https://docs.legis.wisconsin.gov/statutes/statutes/134); [3](https://web.archive.org/web/20261118145637/https://docs.legis.wisconsin.gov/statutes/statutes/134/98).
 
 ## assessments-officer
 
-- No national rule found. No duty to run data protection assessments or appoint a privacy officer found. Looked in: [1](https://web.archive.org/web/20261020083009/https://docs.legis.wisconsin.gov/2025/related/acts), [2](https://web.archive.org/web/20261023131512/https://docs.legis.wisconsin.gov/statutes/statutes/134)
+- No national rule found. No duty to run data protection assessments or appoint a privacy officer found. Looked in: [1](https://web.archive.org/web/20261020083009/https://docs.legis.wisconsin.gov/2025/related/acts); [2](https://web.archive.org/web/20261023131512/https://docs.legis.wisconsin.gov/statutes/statutes/134).
 
 ## opt-out-signals
 
-- No national rule found. No law on browser opt-out signals found. Looked in: [1](https://web.archive.org/web/20261020083009/https://docs.legis.wisconsin.gov/2025/related/acts), [2](https://web.archive.org/web/20261023131512/https://docs.legis.wisconsin.gov/statutes/statutes/134)
+- No national rule found. No law on browser opt-out signals found. Looked in: [1](https://web.archive.org/web/20261020083009/https://docs.legis.wisconsin.gov/2025/related/acts); [2](https://web.archive.org/web/20261023131512/https://docs.legis.wisconsin.gov/statutes/statutes/134).
 
 ## breach
 
@@ -103,7 +103,7 @@ Authorities: [Wisconsin Department of Agriculture, Trade and Consumer Protection
 
 ## data-brokers
 
-- **Not read.** There is a law to read: s. 757.07 lets judicial officers demand that data brokers, businesses and others stop selling or posting their personal information (search summary only: brokers have 10 business days). The official site did not answer; Justia and FindLaw refused (403).
+- **Not read.** There is a law to read: s. 757.07 lets judicial officers demand that data brokers, businesses and others stop selling or posting their personal information (search summary only: brokers have 10 business days). The official site did not answer; Justia and FindLaw refused (403). Tried: [1](https://docs.legis.wisconsin.gov/statutes/statutes/757/07); [2](https://law.justia.com/codes/wisconsin/chapter-757/section-757-07/); [3](https://codes.findlaw.com/wi/courts-ch-750-to-764/wi-st-757-07/).
 
 ## auto-renewal
 
@@ -204,7 +204,7 @@ Authorities: [Wisconsin Department of Agriculture, Trade and Consumer Protection
 
 ## gift-cards
 
-- No national rule found. DATCP says Wisconsin does not regulate the sale of gift cards; federal rules apply. Unclaimed property law (ch. 177) not read. Looked in: [1](https://web.archive.org/web/20261024045004/https://docs.legis.wisconsin.gov/statutes/statutes/100), [2](https://web.archive.org/web/20261023131512/https://docs.legis.wisconsin.gov/statutes/statutes/134), [3](https://datcp.wi.gov/Pages/Publications/GiftCards428.aspx)
+- No national rule found. DATCP says Wisconsin does not regulate the sale of gift cards; federal rules apply. Unclaimed property law (ch. 177) not read. Looked in: [1](https://web.archive.org/web/20261024045004/https://docs.legis.wisconsin.gov/statutes/statutes/100); [2](https://web.archive.org/web/20261023131512/https://docs.legis.wisconsin.gov/statutes/statutes/134); [3](https://datcp.wi.gov/Pages/Publications/GiftCards428.aspx).
 
 ## marketing
 
@@ -281,7 +281,7 @@ Authorities: [Wisconsin Department of Agriculture, Trade and Consumer Protection
   - Law: Wisconsin Statutes, Wis. Stat. 100.18(9) · [private copy of the text](https://web.archive.org/web/20260918002218/https://docs.legis.wisconsin.gov/statutes/statutes/100/18), read 2026-12-30
   - «which advertisement, announcement, statement or representation is part of a plan or scheme the purpose or effect of which is not to sell»
   - Note: Internet Archive copy (2026) of the official page; the official site did not answer from this machine.
-- **Not read.** Ticket refunds (s. 100.173), relevant to event and class tickets, and the Wisconsin Consumer Act on credit (chs. 421-427) were not read.
+- **Not read.** Ticket refunds (s. 100.173), relevant to event and class tickets, and the Wisconsin Consumer Act on credit (chs. 421-427) were not read. Tried: [1](https://docs.legis.wisconsin.gov/statutes/statutes/100/173); [2](https://datcp.wi.gov/Pages/Publications/TicketRefunds.aspx).
 - *Opinion, not law.* Is the private right of action for deceptive statements (s. 100.18) settled law? Robert B. Corris (Robert B. Corris S.C., 2026-05-08): Reporting attorney Anthony Baish's analysis, says basic questions remain open: how strictly fraud must be pleaded, whether reliance is required and what counts as a statement to the public. [Trending Topics in Business Litigation (Wisconsin Lawyer)](https://www.wisbar.org/NewsPublications/WisconsinLawyer/WisconsinLawyerPDFs/99/05/14_19.pdf)
 
 ## ai

@@ -161,7 +161,7 @@ Authorities: [Tennessee Attorney General](https://www.tn.gov/attorneygeneral/wor
 
 ## contract-capacity
 
-- **Not read.** Tenn. Code 1-3-113 (age of majority) and Dodson v. Shrader, 824 S.W.2d 545 (minors may undo contracts, with limits) could not be opened at a source that serves text (code site needs a script; Justia 403; CourtListener returned no page).
+- **Not read.** Tenn. Code 1-3-113 (age of majority) and Dodson v. Shrader, 824 S.W.2d 545 (minors may undo contracts, with limits) could not be opened at a source that serves text (code site needs a script; Justia 403; CourtListener returned no page). Tried: [1](https://www.lexisnexis.com/hottopics/tncode/); [2](https://law.justia.com/codes/tennessee/); [3](https://publications.tnsosfiles.com/acts/113/pub/pc0835.pdf); [4](https://www.tn.gov/attorneygeneral/working-for-tennessee/consumer/resources/laws.html).
 
 ## biometrics
 
@@ -191,7 +191,7 @@ Authorities: [Tennessee Attorney General](https://www.tn.gov/attorneygeneral/wor
 
 ## opt-out-signals
 
-- No national rule found. The privacy act as enacted has no duty to honour browser or device opt-out signals. Looked in: [1](https://www.capitol.tn.gov/Bills/113/Amend/HA0348.pdf)
+- No national rule found. The privacy act as enacted has no duty to honour browser or device opt-out signals. Looked in: [1](https://www.capitol.tn.gov/Bills/113/Amend/HA0348.pdf).
 
 ## breach
 
@@ -241,7 +241,7 @@ Authorities: [Tennessee Attorney General](https://www.tn.gov/attorneygeneral/wor
 
 ## data-brokers
 
-- **Not read.** No data broker registration act was found by search, which is not proof; the codified Code could not be searched.
+- **Not read.** No data broker registration act was found by search, which is not proof; the codified Code could not be searched. Tried: [1](https://www.lexisnexis.com/hottopics/tncode/); [2](https://law.justia.com/codes/tennessee/); [3](https://publications.tnsosfiles.com/acts/113/pub/pc0835.pdf); [4](https://www.tn.gov/attorneygeneral/working-for-tennessee/consumer/resources/laws.html).
 
 ## auto-renewal
 
@@ -385,7 +385,7 @@ Authorities: [Tennessee Attorney General](https://www.tn.gov/attorneygeneral/wor
   - Law: Automated telephone solicitations (Public Chapter 1029 of 2026), Tenn. Code 65-4-411, 65-4-411 · [official text](https://www.capitol.tn.gov/Bills/114/Amend/HA0854.pdf), read 2026-12-29
   - «shall not make more than ten thousand (10,000) telephone solicitations per month using»
   - Note: Effective 1 July 2026. A cap breach is also a consumer protection act violation. Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed.
-- **Not read.** Do-not-call penalties (65-4-405; utility commission pages refused with 403) and the commercial email section 47-18-2501 were not read.
+- **Not read.** Do-not-call penalties (65-4-405; utility commission pages refused with 403) and the commercial email section 47-18-2501 were not read. Tried: [1](https://www.tn.gov/tpuc/tennessee-do-not-call-program/csd-tn-do-not-call-telemarketer-faqs.html).
 
 ## consumer-act
 
@@ -404,7 +404,7 @@ Authorities: [Tennessee Attorney General](https://www.tn.gov/attorneygeneral/wor
   - Law: Tennessee Consumer Protection Act of 1977, Tenn. Code 47-18-101 et seq., 47-18-125 · [authority](https://www.tn.gov/attorneygeneral/working-for-tennessee/consumer/resources/laws.html), read 2026-12-29
   - «civil penalties up to $10,000 for each violation may be assessed, rather than the typical $1,000 per violation.»
   - Note: Attorney General summary; the statute text was not read.
-- **Not read.** The full list of 47-18-104(b) practices, the private remedies and limitation period of 47-18-109 and 47-18-110 were not read (codified Code needs a script; Secretary of State refused with 403).
+- **Not read.** The full list of 47-18-104(b) practices, the private remedies and limitation period of 47-18-109 and 47-18-110 were not read (codified Code needs a script; Secretary of State refused with 403). Tried: [1](https://www.lexisnexis.com/hottopics/tncode/); [2](https://publications.tnsosfiles.com/acts/113/pub/pc0835.pdf).
 
 ## ai
 

@@ -153,7 +153,7 @@ Authorities: [Kentucky Attorney General, Office of Consumer Protection](https://
 
 ## opt-out-signals
 
-- No national rule found. The privacy act's request and notice sections say nothing about browser opt-out signals or authorized agents acting by signal; neither was added by 2026 ch. 118. Looked in: [1](https://web.archive.org/web/2026/https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=55838), [2](https://web.archive.org/web/2026/https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=55839)
+- No national rule found. The privacy act's request and notice sections say nothing about browser opt-out signals or authorized agents acting by signal; neither was added by 2026 ch. 118. Looked in: [1](https://web.archive.org/web/2026/https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=55838); [2](https://web.archive.org/web/2026/https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=55839).
 
 ## breach
 
@@ -178,7 +178,7 @@ Authorities: [Kentucky Attorney General, Office of Consumer Protection](https://
 
 ## data-brokers
 
-- No national rule found. No data broker registration or law appears in the section list of KRS chapter 367. Looked in: [1](https://web.archive.org/web/2026/https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=39092)
+- No national rule found. No data broker registration or law appears in the section list of KRS chapter 367. Looked in: [1](https://web.archive.org/web/2026/https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=39092).
 
 ## auto-renewal
 
@@ -276,7 +276,7 @@ Authorities: [Kentucky Attorney General, Office of Consumer Protection](https://
   - Law: Kentucky price gouging law, 367.378 · [official text](https://web.archive.org/web/20260314191321/https://apps.legislature.ky.gov/law/Statutes/statute.aspx?id=47754), read 2026-12-29
   - «A willful violation of KRS 367.374 is punishable by a civil monetary penalty of an amount not to exceed five thousand dollars»
   - Note: Internet Archive capture of 14 March 2026 of the official page; the Legislature's site did not answer. Captured before 2026 acts took effect (15 July 2026); later amendments were not ruled out.
-- **Not read.** Official text not opened; a search summary says retailers may round private cash sales to the nickel when pennies are unavailable.
+- **Not read.** Official text not opened; a search summary says retailers may round private cash sales to the nickel when pennies are unavailable. Tried: KRS 367.305 (cash rounding, 2026 HB 757, from 15 July 2026): official page id 57920 did not answer; no Internet Archive copy.
 
 ## gift-cards
 
@@ -336,9 +336,9 @@ Authorities: [Kentucky Attorney General, Office of Consumer Protection](https://
   - Law: Kentucky Consumer Protection Act, KRS 367.220 · [official text](https://web.archive.org/web/20260311045655/https://apps.legislature.ky.gov/law/Statutes/statute.aspx?id=34922), read 2026-12-29
   - «Any person who purchases or leases goods or services primarily for personal, family or household purposes and thereby suffers any ascertainable loss»
   - Note: Internet Archive capture of 11 March 2026 of the official page; the Legislature's site did not answer. Captured before 2026 acts took effect (15 July 2026); later amendments were not ruled out.
-- **Not read.** Civil penalty amounts for consumer protection violations not read.
+- **Not read.** Civil penalty amounts for consumer protection violations not read. Tried: KRS 367.990 (civil penalties): official site did not answer; no Internet Archive copy.
 
 ## ai
 
-- No national rule found. No private-sector AI or chatbot act found. HB 227 (social media and AI companions) stopped in the Senate on 1 April 2026. The privacy act's profiling opt-out (entry under comprehensive-privacy) is the only general rule. Looked in: [1](https://web.archive.org/web/2026/https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=55838), [2](https://web.archive.org/web/2026/https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=39092), [3](https://web.archive.org/web/2026/https://apps.legislature.ky.gov/record/26rs/hb227.html)
+- No national rule found. No private-sector AI or chatbot act found. HB 227 (social media and AI companions) stopped in the Senate on 1 April 2026. The privacy act's profiling opt-out (entry under comprehensive-privacy) is the only general rule. Looked in: [1](https://web.archive.org/web/2026/https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=55838); [2](https://web.archive.org/web/2026/https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=39092); [3](https://web.archive.org/web/2026/https://apps.legislature.ky.gov/record/26rs/hb227.html).
 - *Opinion, not law.* What should an AI chatbot operator do in light of Kentucky's suit under its privacy and consumer acts? Katherine S. Kubik (Kilpatrick, 2026-01-15): The complaint pleads deception, child data and privacy act breaches. Operators, even of general chatbots, should disclose the bot is not human, verify age, block harmful talk with minors and offer parental tools. [Kentucky Enforcement Action Against Character.AI](https://ktslaw.com/Blog/globalprivacy%20and%20cybersecuritylaw/2026/1/kentucky%20enforcement%20action%20against%20character%20ai)

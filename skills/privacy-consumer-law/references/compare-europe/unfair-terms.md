@@ -138,8 +138,8 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Netherlands](../europe/nl.md) | General terms must be handed over before or at the contract; electronically, in a form the consumer can save. Otherwise the terms can be annulled. | All businesses with standard terms | 234(1)-(2) |
 | [Norway](../europe/no.md) | Traders may not use unfair standard terms towards consumers; balance and clarity count, and price is not reviewed under this rule. | all traders with consumer terms | § 22 |
 | [Norway](../europe/no.md) | A court may set aside or change an unreasonable term; in consumer standard terms, doubts are read for the consumer. | all consumer contracts | §§ 36-37 |
-| [Poland](../europe/pl.md) | Non-negotiated terms contrary to good practice that grossly breach the consumer's interests do not bind; unambiguous main price terms are excluded. | Consumer contracts. | 385[1](1) |
-| [Poland](../europe/pl.md) | Art. 385[3] is a grey list of 23 presumed unfair terms, including excluding liability for personal injury. | Consumer contracts. | 385[3](1) |
+| [Poland](../europe/pl.md) | Non-negotiated terms contrary to good practice that grossly breach the consumer's interests do not bind; unambiguous main price terms are excluded. | Consumer contracts. | 385[1]\(1) |
+| [Poland](../europe/pl.md) | Art. 385[3] is a grey list of 23 presumed unfair terms, including excluding liability for personal injury. | Consumer contracts. | 385[3]\(1) |
 | [Poland](../europe/pl.md) | Using unfair terms in consumer standard forms is prohibited. | Traders. | 23a |
 | [Poland](../europe/pl.md) | UOKiK may fine up to 10% of the previous year's turnover for using unfair terms or harming collective consumer interests. | Traders. | 106(1)(3a)-(4) |
 | [Portugal](../europe/pt.md) | Standard terms must be given to the customer in full, in a suitable way and early enough to be read and understood. The trader must prove it. | Anyone using standard terms | 5(1)-(3) |

@@ -22,7 +22,7 @@ Authorities: [New Mexico Department of Justice](https://www.hopb.co/new-mexico-u
 
 ## comprehensive-privacy
 
-- No national rule found. No comprehensive privacy act in chapter 57. Official legislature site refused access, so pending or failed bills were not checked. Looked in: [1](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-57)
+- No national rule found. No comprehensive privacy act in chapter 57. Official legislature site refused access, so pending or failed bills were not checked. Looked in: [1](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-57).
 
 ## sensitive-data
 
@@ -59,7 +59,7 @@ Authorities: [New Mexico Department of Justice](https://www.hopb.co/new-mexico-u
 
 ## minors-privacy
 
-- No national rule found. No state children's or teens' data privacy statute found in chapter 57; federal COPPA and the Unfair Practices Act apply. A 2025 and a 2026 health data or community information bill were reported as not passed (web search, not official). Looked in: [1](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-57)
+- No national rule found. No state children's or teens' data privacy statute found in chapter 57; federal COPPA and the Unfair Practices Act apply. A 2025 and a 2026 health data or community information bill were reported as not passed (web search, not official). Looked in: [1](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-57).
 
 ## minors-online
 
@@ -111,7 +111,7 @@ Authorities: [New Mexico Department of Justice](https://www.hopb.co/new-mexico-u
 
 ## opt-out-signals
 
-- No national rule found. No duty to honour browser opt-out signals found. Looked in: [1](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-57)
+- No national rule found. No duty to honour browser opt-out signals found. Looked in: [1](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-57).
 
 ## breach
 
@@ -161,15 +161,15 @@ Authorities: [New Mexico Department of Justice](https://www.hopb.co/new-mexico-u
 
 ## data-brokers
 
-- No national rule found. No data broker registration found. Looked in: [1](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-57)
+- No national rule found. No data broker registration found. Looked in: [1](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-57).
 
 ## auto-renewal
 
-- No national rule found. No automatic renewal statute found in chapter 57, including the Unfair Practices Act. Looked in: [1](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-57), [2](https://www.hopb.co/new-mexico-unfair-practices-act-chapter-57-article-12)
+- No national rule found. No automatic renewal statute found in chapter 57, including the Unfair Practices Act. Looked in: [1](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-57); [2](https://www.hopb.co/new-mexico-unfair-practices-act-chapter-57-article-12).
 
 ## memberships
 
-- No national rule found. No health club or studio contract act found in chapter 57; door-to-door rules cover courses sold away from business premises. Looked in: [1](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-57), [2](https://www.hopb.co/new-mexico-unfair-practices-act-chapter-57-article-12)
+- No national rule found. No health club or studio contract act found in chapter 57; door-to-door rules cover courses sold away from business premises. Looked in: [1](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-57); [2](https://www.hopb.co/new-mexico-unfair-practices-act-chapter-57-article-12).
 
 ## cooling-off
 
@@ -278,4 +278,4 @@ Authorities: [New Mexico Department of Justice](https://www.hopb.co/new-mexico-u
 
 ## ai
 
-- No national rule found. No enacted chatbot or automated-decision law found. nmlegis.gov and NMOneSource refuse automated access; web search only: 2026 bills HB 28, HB 141 and a chatbot safety bill appear not to have passed, and new bills are announced for 2027. Not a reading of the session laws. Looked in: [1](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-57)
+- No national rule found. No enacted chatbot or automated-decision law found. nmlegis.gov and NMOneSource refuse automated access; web search only: 2026 bills HB 28, HB 141 and a chatbot safety bill appear not to have passed, and new bills are announced for 2027. Not a reading of the session laws. Looked in: [1](https://www.legalfix.com/statutes/state-codes/new-mexico/chapter-57).

@@ -2979,37 +2979,51 @@
  "none_found": [
   {
    "topic": "withdrawal",
-   "looked_in": "DL 24/2014 and DL 95/2006, consolidated texts of 29 December 2026",
+   "looked_in": [
+    "DL 24/2014 and DL 95/2006, consolidated texts of 29 December 2026"
+   ],
    "note": "No rule on an online withdrawal button (Directive (EU) 2023/2673), which EU countries had to apply from 19 June 2026. The Portuguese law does not yet order it. Build it anyway: Spain, for example, orders it from 25 January 2027."
   },
   {
    "topic": "unfair-practices",
-   "looked_in": "DL 57/2008, consolidated text (last changed by DL 109-G/2021)",
+   "looked_in": [
+    "DL 57/2008, consolidated text (last changed by DL 109-G/2021)"
+   ],
    "note": "No Portuguese rule on green claims and sustainability labels (Directive (EU) 2024/825) was found. General rules on misleading practices apply."
   },
   {
    "topic": "sector-duties",
-   "looked_in": "DL 133/2009 (last changed by DL 103/2025) and DL 84/2021, consolidated texts",
+   "looked_in": [
+    "DL 133/2009 (last changed by DL 103/2025) and DL 84/2021, consolidated texts"
+   ],
    "note": "No Portuguese rule applying the new EU directives on consumer credit (2023/2225) and on repair (2024/1799) was found."
   },
   {
    "topic": "cancellation",
-   "looked_in": "DL 446/85, Lei 24/96, DL 24/2014, DL 141/2009, Lei 39/2012",
+   "looked_in": [
+    "DL 446/85, Lei 24/96, DL 24/2014, DL 141/2009, Lei 39/2012"
+   ],
    "note": "No legal maximum for the minimum term of a gym membership or subscription outside telecoms. Terms that are too long, or penalties out of proportion, can be void case by case."
   },
   {
    "topic": "cookies",
-   "looked_in": "cnpd.pt guidance pages",
+   "looked_in": [
+    "cnpd.pt guidance pages"
+   ],
    "note": "No CNPD guideline on cookies more recent or more detailed than the note of 25 June 2021 was found."
   },
   {
    "topic": "special-data",
-   "looked_in": "The consolidated text of Lei 58/2019 (art. 29(7)) and the CNPD pages opened for this file",
+   "looked_in": [
+    "The consolidated text of Lei 58/2019 (art. 29(7)) and the CNPD pages opened for this file"
+   ],
    "note": "The ministerial order that should set minimum security measures for health and genetic data was not found."
   },
   {
    "topic": "ai",
-   "looked_in": "Lei 27/2021 and Lei 12-A/2026, consolidated texts, and the press",
+   "looked_in": [
+    "Lei 27/2021 and Lei 12-A/2026, consolidated texts, and the press"
+   ],
    "note": "No law naming the Portuguese AI Act authorities or setting fines was found. The press reported a government announcement naming ANACOM; no act makes it formal."
   }
  ],

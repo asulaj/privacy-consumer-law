@@ -105,7 +105,7 @@ Authorities: [Agencia Española de Protección de Datos (AEPD)](https://www.aepd
   - Who: Sites and apps aimed at children
   - Law: AEPD, Guía sobre el uso de las cookies (updated May 2024), (AEPD cookie guide, 3.2.4) · [authority](https://www.aepd.es/guias/guia-cookies.pdf), read 2026-12-29
   - «Tratándose de menores de 14 años, el responsable del tratamiento hará esfuerzos razonables para verificar que el consentimiento para el tratamiento de datos personales fue dado por el titular de la patria potestad o tutela»
-- **Not read.** congreso.es answered 403. The lapse rests on art. 207 of the Congress rules and the dissolution decree, both read.
+- **Not read.** congreso.es answered 403. The lapse rests on art. 207 of the Congress rules and the dissolution decree, both read. Tried: https://www.congreso.es (bill 121/000052 on minors in digital environments); the Congress bulletin of 4 November 2026 listing the lapsed bills.
 
 ## dpo
 
@@ -176,7 +176,7 @@ Authorities: [Agencia Española de Protección de Datos (AEPD)](https://www.aepd
   - Who: Gyms, shops, clubs and offices with cameras
   - Law: LO 3/2018 de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD), 22(1)-(4) · [official text](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673), read 2026-12-29
   - «se entenderá cumplido mediante la colocación de un dispositivo informativo en lugar suficientemente visible identificando, al menos, la existencia del tratamiento, la identidad del responsable y la posibilidad de ejercitar los derechos»
-- **Not read.** The published copy is marked «EN REVISIÓN». No newer version was found, but web search was not available on the day of the review.
+- **Not read.** The published copy is marked «EN REVISIÓN». No newer version was found, but web search was not available on the day of the review. Tried: [1](https://www.aepd.es/guias/guia-control-presencia-biometrico.pdf).
 
 ## dpia-list
 
@@ -807,7 +807,7 @@ Authorities: [Agencia Española de Protección de Datos (AEPD)](https://www.aepd
   - Who: Clubs, gyms, studios, camps with regular children's activities
   - Law: LO 8/2021 on protection of children against violence, 48(1) · [official text](https://www.boe.es/buscar/act.php?id=BOE-A-2021-9347), read 2026-12-29
   - «Designar la figura del Delegado o Delegada de protección al que las personas menores de edad puedan acudir para expresar sus inquietudes»
-- **Not read.** Not opened: each region has its own rules (for example Castilla-La Mancha, Ley 3/2026, changed its consumer law in 2026).
+- **Not read.** Not opened: each region has its own rules (for example Castilla-La Mancha, Ley 3/2026, changed its consumer law in 2026). Tried: Laws on sport professions, complaint sheets and child protection of the regions other than Catalonia, Madrid and Andalusia.
 
 ## sector-duties
 
@@ -858,7 +858,7 @@ Authorities: [Agencia Española de Protección de Datos (AEPD)](https://www.aepd
   - Law: RDL 1/2013, general law on the rights of people with disabilities, DA 17(1)-(2) · [official text](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632), read 2026-12-29
   - «Las personas con discapacidad tienen derecho a la protección contra los efectos discriminatorios, incluida la denegación de ajustes razonables, generados por la falta de transparencia, los sesgos y la falta de supervisión humana de los sistemas de inteligencia artificial»
   - Note: Added by Ley 4/2026, in force since 23 October 2026.
-- **Not read.** congreso.es answered 403. Whether the new Parliament has already received a new bill could not be checked.
+- **Not read.** congreso.es answered 403. Whether the new Parliament has already received a new bill could not be checked. Tried: https://www.congreso.es (bill 121/000096 on AI governance).
 
 ## consumer-sanctions
 

@@ -1518,12 +1518,16 @@
  "none_found": [
   {
    "topic": "dpo",
-   "looked_in": "Cap. 586 (searched for data protection officer)",
+   "looked_in": [
+    "Cap. 586 (searched for data protection officer)"
+   ],
    "note": "No national DPO obligation beyond GDPR Art. 37 found."
   },
   {
    "topic": "deceased",
-   "looked_in": "Cap. 586",
+   "looked_in": [
+    "Cap. 586"
+   ],
    "note": "No provision on deceased persons' data found."
   }
  ],

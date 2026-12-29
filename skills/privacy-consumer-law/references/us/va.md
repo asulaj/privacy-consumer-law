@@ -127,7 +127,7 @@ Authorities: [Office of the Attorney General of Virginia, Consumer Protection Se
 
 ## opt-out-signals
 
-- No national rule found. The Consumer Data Protection Act has no duty to honour browser or universal opt-out signals. Only § 59.1-577.1(C) treats a device signal as showing the user is a minor, and that section is under injunction. Looked in: [1](https://law.lis.virginia.gov/vacodefull/title59.1/chapter53/)
+- No national rule found. The Consumer Data Protection Act has no duty to honour browser or universal opt-out signals. Only § 59.1-577.1(C) treats a device signal as showing the user is a minor, and that section is under injunction. Looked in: [1](https://law.lis.virginia.gov/vacodefull/title59.1/chapter53/).
 
 ## breach
 
@@ -178,7 +178,7 @@ Authorities: [Office of the Attorney General of Virginia, Consumer Protection Se
 
 ## data-brokers
 
-- No national rule found. No data broker registration chapter in the Title 59.1 table of contents. Looked in: [1](https://law.lis.virginia.gov/vacode/title59.1/), [2](https://law.lis.virginia.gov/vacodefull/title59.1/chapter53/), [3](https://law.lis.virginia.gov/vacodefull/title59.1/chapter35/)
+- No national rule found. No data broker registration chapter in the Title 59.1 table of contents. Looked in: [1](https://law.lis.virginia.gov/vacode/title59.1/); [2](https://law.lis.virginia.gov/vacodefull/title59.1/chapter53/); [3](https://law.lis.virginia.gov/vacodefull/title59.1/chapter35/).
 
 ## auto-renewal
 
@@ -333,4 +333,4 @@ Authorities: [Office of the Attorney General of Virginia, Consumer Protection Se
 
 ## ai
 
-- No national rule found. No AI or chatbot chapter in Title 59.1; the privacy act only covers profiling with significant effects. 2026 chatbot bills were not found enacted (bill history not opened on the official site). Looked in: [1](https://law.lis.virginia.gov/vacode/title59.1/), [2](https://law.lis.virginia.gov/vacodefull/title59.1/chapter53/)
+- No national rule found. No AI or chatbot chapter in Title 59.1; the privacy act only covers profiling with significant effects. 2026 chatbot bills were not found enacted (bill history not opened on the official site). Looked in: [1](https://law.lis.virginia.gov/vacode/title59.1/); [2](https://law.lis.virginia.gov/vacodefull/title59.1/chapter53/).

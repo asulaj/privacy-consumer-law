@@ -27,7 +27,7 @@ Authorities: [Ohio Attorney General](https://www.ohioattorneygeneral.gov/) (Atto
 
 ## comprehensive-privacy
 
-- **Not read.** Check 2025-2026 privacy bills (none confirmed enacted); no legislature page could be opened. Ohio state sites timed out.
+- **Not read.** Check 2025-2026 privacy bills (none confirmed enacted); no legislature page could be opened. Ohio state sites timed out. Tried: [1](https://codes.ohio.gov/ohio-revised-code/chapter-1345); [2](https://www.ohioattorneygeneral.gov/).
 
 ## sensitive-data
 
@@ -39,7 +39,7 @@ Authorities: [Ohio Attorney General](https://www.ohioattorneygeneral.gov/) (Atto
 
 ## minors-privacy
 
-- **Not read.** No Ohio children's data statute beyond the blocked parental consent rule (see minors-online) was found; the code and session laws could not be searched. Check student data rules (R.C. 3319.325-327) if the app serves schools.
+- **Not read.** No Ohio children's data statute beyond the blocked parental consent rule (see minors-online) was found; the code and session laws could not be searched. Check student data rules (R.C. 3319.325-327) if the app serves schools. Tried: [1](https://web.archive.org/web/20261224105212/https://codes.ohio.gov/ohio-revised-code/section-1349.09).
 
 ## minors-online
 
@@ -70,15 +70,15 @@ Authorities: [Ohio Attorney General](https://www.ohioattorneygeneral.gov/) (Atto
 
 ## biometrics
 
-- **Not read.** Check for any biometric data statute or bill. Ohio state sites timed out.
+- **Not read.** Check for any biometric data statute or bill. Ohio state sites timed out. Tried: [1](https://codes.ohio.gov/ohio-revised-code/chapter-1345); [2](https://www.ohioattorneygeneral.gov/).
 
 ## assessments-officer
 
-- **Not read.** Check whether any law requires assessments or a privacy officer. Ohio state sites timed out.
+- **Not read.** Check whether any law requires assessments or a privacy officer. Ohio state sites timed out. Tried: [1](https://codes.ohio.gov/ohio-revised-code/chapter-1345); [2](https://www.ohioattorneygeneral.gov/).
 
 ## opt-out-signals
 
-- **Not read.** No comprehensive privacy act was read, so no browser signal duty could be checked. Ohio state sites timed out.
+- **Not read.** No comprehensive privacy act was read, so no browser signal duty could be checked. Ohio state sites timed out. Tried: [1](https://codes.ohio.gov/ohio-revised-code/chapter-1345); [2](https://www.ohioattorneygeneral.gov/).
 
 ## breach
 
@@ -148,11 +148,11 @@ Authorities: [Ohio Attorney General](https://www.ohioattorneygeneral.gov/) (Atto
 
 ## data-brokers
 
-- **Not read.** Check for any data broker registration. Ohio state sites timed out.
+- **Not read.** Check for any data broker registration. Ohio state sites timed out. Tried: [1](https://codes.ohio.gov/ohio-revised-code/chapter-1345); [2](https://www.ohioattorneygeneral.gov/).
 
 ## auto-renewal
 
-- **Not read.** No general automatic renewal act was found in searches of secondary trackers; the code itself could not be searched (official site timed out). The federal ROSCA rules and the Ohio consumer act apply; prepaid gym and lessons contracts have their own rules.
+- **Not read.** No general automatic renewal act was found in searches of secondary trackers; the code itself could not be searched (official site timed out). The federal ROSCA rules and the Ohio consumer act apply; prepaid gym and lessons contracts have their own rules. Tried: [1](https://codes.ohio.gov/ohio-revised-code/chapter-1345); [2](https://www.ohioattorneygeneral.gov/).
 
 ## memberships
 
@@ -334,4 +334,4 @@ Authorities: [Ohio Attorney General](https://www.ohioattorneygeneral.gov/) (Atto
 
 ## ai
 
-- **Not read.** Web searches found no enacted Ohio chatbot or consumer AI disclosure act, but the legislature's site did not answer. Lame-duck bills pending at the end of 2026 and school AI policy duties were not checked.
+- **Not read.** Web searches found no enacted Ohio chatbot or consumer AI disclosure act, but the legislature's site did not answer. Lame-duck bills pending at the end of 2026 and school AI policy duties were not checked. Tried: [1](https://codes.ohio.gov/ohio-revised-code/chapter-1345); [2](https://www.ohioattorneygeneral.gov/).

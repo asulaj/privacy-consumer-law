@@ -24,7 +24,7 @@ Authorities: [Commissioner for Personal Data Protection](https://www.dataprotect
   - Law: Digital Services Act implementation Law 122(I)/2025, 4(1) · [authority](https://rtdsa.org.cy/assets/uploads/pdfs/Law%20122(%CE%99)-2025%20Dsa.pdf), read 2026-12-29
   - «The Authority is designated as Digital Services Coordinator pursuant to paragraph (2) of article 49 of Regulation (EU) 2022/2065»
   - Note: The regulator's own unofficial English translation; the Greek text is authentic.
-- **Not read.** Official sites refuse automated requests (403). Amending Law 26(I)/2022, the sale of goods, digital content, e-commerce and representative action statutes were not read in official text.
+- **Not read.** Official sites refuse automated requests (403). Amending Law 26(I)/2022, the sale of goods, digital content, e-commerce and representative action statutes were not read in official text. Tried: [1](https://www.cylaw.org); [2](https://www.dataprotection.gov.cy); [3](https://consumer.gov.cy); [4](https://www.gov.cy).
 
 ## consent-age
 
@@ -94,15 +94,15 @@ Authorities: [Commissioner for Personal Data Protection](https://www.dataprotect
   - Law: Law 125(I)/2018 (data protection), 11(1)-(2) · [official text](https://www.cut.ac.cy/digitalAssets/472/472580_100_____125_2018.pdf), read 2026-12-29
   - «Για την εφαρμογή των αναφερόμενων στο εδάφιο (1) μέτρων απαιτείται διενέργεια εκτίμησης αντικτύπου και προηγούμενη διαβούλευση με τον Επίτροπο»
   - Note: Official Gazette No. 4670 as enacted (31 July 2018), copy hosted by Cyprus University of Technology. Amending Law 26(I)/2022 could not be opened.
-- **Not read.** The Commissioner's adopted list of processing needing a DPIA was refused; read it on the Commissioner's site.
+- **Not read.** The Commissioner's adopted list of processing needing a DPIA was refused; read it on the Commissioner's site. Tried: [1](https://www.gov.cy); [2](https://www.dataprotection.gov.cy).
 
 ## employees
 
-- No national rule found. Law 125(I)/2018 as enacted has no section on employee data; GDPR applies directly. The Commissioner’s guidance on workplace monitoring and biometrics could not be opened. Looked in: [1](https://www.cut.ac.cy/digitalAssets/472/472580_100_____125_2018.pdf)
+- No national rule found. Law 125(I)/2018 as enacted has no section on employee data; GDPR applies directly. The Commissioner’s guidance on workplace monitoring and biometrics could not be opened. Looked in: [1](https://www.cut.ac.cy/digitalAssets/472/472580_100_____125_2018.pdf).
 
 ## deceased
 
-- No national rule found. Law 125(I)/2018 as enacted was read whole and has no rule on data of deceased persons; amending Law 26(I)/2022 was not read. Looked in: [1](https://www.cut.ac.cy/digitalAssets/472/472580_100_____125_2018.pdf)
+- No national rule found. Law 125(I)/2018 as enacted was read whole and has no rule on data of deceased persons; amending Law 26(I)/2022 was not read. Looked in: [1](https://www.cut.ac.cy/digitalAssets/472/472580_100_____125_2018.pdf).
 
 ## privacy-sanctions
 
@@ -380,7 +380,7 @@ Authorities: [Commissioner for Personal Data Protection](https://www.dataprotect
   - Law: Law transposing Directive (EU) 2019/770 (digital content), conformity and liability · [**secondary source, law not read**](https://www.mondaq.com/cyprus/consumer-law/1129732/new-rules-on-the-supply-of-digital-content-and-digital-services-in-cyprus), read 2026-12-29
   - «The trader can become liable to the consumer for failure to supply the digital content or digital service, lack of conformity of the content or service that exists at the time of supply and becomes apparent within a minimum of two years»
   - Note: Law-firm summary of November 2021; the statute was not read. Continuous supply follows different rules.
-- **Not read.** No Cypriot law or bill transposing the repair of goods Directive (EU) 2024/1799 (due 31 July 2026) was found; the national measures page did not open. Treat as not transposed, unconfirmed.
+- **Not read.** No Cypriot law or bill transposing the repair of goods Directive (EU) 2024/1799 (due 31 July 2026) was found; the national measures page did not open. Treat as not transposed, unconfirmed. Tried: [1](https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32024L1799).
 
 ## unfair-practices
 

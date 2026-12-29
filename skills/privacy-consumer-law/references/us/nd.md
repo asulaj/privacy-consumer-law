@@ -22,7 +22,7 @@ Authorities: [North Dakota Office of Attorney General, Consumer Protection and A
 
 ## comprehensive-privacy
 
-- No national rule found. No comprehensive consumer privacy law found in title 51 or the 2025 final bill status report. Looked in: [1](https://ndlegis.gov/cencode/t51.html), [2](https://ndlegis.gov/sites/default/files/resource/69-2025/final-bill-status/2025finalbillstatus.pdf)
+- No national rule found. No comprehensive consumer privacy law found in title 51 or the 2025 final bill status report. Looked in: [1](https://ndlegis.gov/cencode/t51.html); [2](https://ndlegis.gov/sites/default/files/resource/69-2025/final-bill-status/2025finalbillstatus.pdf).
 
 ## sensitive-data
 
@@ -42,7 +42,7 @@ Authorities: [North Dakota Office of Attorney General, Consumer Protection and A
 
 ## minors-privacy
 
-- No national rule found. No minors' data rule found in the title 51 and 14 chapter lists or a keyword search of the 2025 bill status report. Court orders: none found by web search for the age verification law. Looked in: [1](https://ndlegis.gov/cencode/t51.html), [2](https://ndlegis.gov/cencode/t14.html), [3](https://ndlegis.gov/sites/default/files/resource/69-2025/final-bill-status/2025finalbillstatus.pdf)
+- No national rule found. No minors' data rule found in the title 51 and 14 chapter lists or a keyword search of the 2025 bill status report. Court orders: none found by web search for the age verification law. Looked in: [1](https://ndlegis.gov/cencode/t51.html); [2](https://ndlegis.gov/cencode/t14.html); [3](https://ndlegis.gov/sites/default/files/resource/69-2025/final-bill-status/2025finalbillstatus.pdf).
 
 ## minors-online
 
@@ -66,7 +66,7 @@ Authorities: [North Dakota Office of Attorney General, Consumer Protection and A
 
 ## biometrics
 
-- No national rule found. No biometric privacy statute found. Looked in: [1](https://ndlegis.gov/cencode/t51.html), [2](https://ndlegis.gov/sites/default/files/resource/69-2025/final-bill-status/2025finalbillstatus.pdf)
+- No national rule found. No biometric privacy statute found. Looked in: [1](https://ndlegis.gov/cencode/t51.html); [2](https://ndlegis.gov/sites/default/files/resource/69-2025/final-bill-status/2025finalbillstatus.pdf).
 
 ## assessments-officer
 
@@ -79,7 +79,7 @@ Authorities: [North Dakota Office of Attorney General, Consumer Protection and A
 
 ## opt-out-signals
 
-- No national rule found. No browser opt-out signal duty found. Looked in: [1](https://ndlegis.gov/cencode/t51.html)
+- No national rule found. No browser opt-out signal duty found. Looked in: [1](https://ndlegis.gov/cencode/t51.html).
 
 ## breach
 
@@ -118,7 +118,7 @@ Authorities: [North Dakota Office of Attorney General, Consumer Protection and A
 
 ## data-brokers
 
-- No national rule found. No data broker registration found. Looked in: [1](https://ndlegis.gov/cencode/t51.html), [2](https://ndlegis.gov/sites/default/files/resource/69-2025/final-bill-status/2025finalbillstatus.pdf)
+- No national rule found. No data broker registration found. Looked in: [1](https://ndlegis.gov/cencode/t51.html); [2](https://ndlegis.gov/sites/default/files/resource/69-2025/final-bill-status/2025finalbillstatus.pdf).
 
 ## auto-renewal
 
@@ -171,7 +171,7 @@ Authorities: [North Dakota Office of Attorney General, Consumer Protection and A
 
 ## pricing
 
-- No national rule found. No junk fee or total price statute found in the title 51 list; price claims fall under chapter 51-15. Chapters 51-09, 51-10 and 51-12 were not read. Looked in: [1](https://ndlegis.gov/cencode/t51.html)
+- No national rule found. No junk fee or total price statute found in the title 51 list; price claims fall under chapter 51-15. Chapters 51-09, 51-10 and 51-12 were not read. Looked in: [1](https://ndlegis.gov/cencode/t51.html).
 
 ## gift-cards
 
@@ -227,4 +227,4 @@ Authorities: [North Dakota Office of Attorney General, Consumer Protection and A
 
 ## ai
 
-- No national rule found. A 2025 keyword search found an AI disclosure law for political statements (HB 1167, not read) and a failed deepfake bill; no private-sector chatbot law found. Looked in: [1](https://ndlegis.gov/sites/default/files/resource/69-2025/final-bill-status/2025finalbillstatus.pdf)
+- No national rule found. A 2025 keyword search found an AI disclosure law for political statements (HB 1167, not read) and a failed deepfake bill; no private-sector chatbot law found. Looked in: [1](https://ndlegis.gov/sites/default/files/resource/69-2025/final-bill-status/2025finalbillstatus.pdf).

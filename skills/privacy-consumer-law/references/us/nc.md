@@ -28,7 +28,7 @@ Authorities: [North Carolina Attorney General, Consumer Protection Division](htt
 
 ## comprehensive-privacy
 
-- No national rule found. No comprehensive consumer privacy act appears in Chapters 75 or 66; other chapters and 2026 session laws were not read, so check pending 2025-2026 bills. Looked in: [1](https://web.archive.org/web/20260706045520/http://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_75.html), [2](https://web.archive.org/web/20260908132024/https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_66.html)
+- No national rule found. No comprehensive consumer privacy act appears in Chapters 75 or 66; other chapters and 2026 session laws were not read, so check pending 2025-2026 bills. Looked in: [1](https://web.archive.org/web/20260706045520/http://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_75.html); [2](https://web.archive.org/web/20260908132024/https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_66.html).
 
 ## sensitive-data
 
@@ -73,7 +73,7 @@ Authorities: [North Carolina Attorney General, Consumer Protection Division](htt
   - Law: North Carolina General Statutes, Chapter 66, G.S. 66-507 · [private copy of the text](https://web.archive.org/web/20260908132024/https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_66.html), read 2026-12-30
   - «must be removed within 72 hours of the request being made, regardless of the age or consent of the performer.»
   - Note: Internet Archive copy of the official legislature page, snapshot 2026-09-08; the live site answered 403 on 2026-12-29. Later 2026 session laws could not be checked. Added by S.L. 2025-84, in force since 1 December 2025.
-- **Not read.** H 301 (2025) would bar social media accounts under 14 and require parental permission at 14-15. It passed both chambers in different versions; the House refused to concur on 23 June 2026. No final passage was found; confirm on the legislature bill page, not opened.
+- **Not read.** H 301 (2025) would bar social media accounts under 14 and require parental permission at 14-15. It passed both chambers in different versions; the House refused to concur on 23 June 2026. No final passage was found; confirm on the legislature bill page, not opened. Tried: [1](https://lrs.sog.unc.edu/billsum/h-301-2025-2026); [2](https://www.wral.com/news/nccapitol/north-carolina-social-media-granny-flats-june-23/).
 
 ## contract-capacity
 
@@ -93,11 +93,11 @@ Authorities: [North Carolina Attorney General, Consumer Protection Division](htt
 
 ## assessments-officer
 
-- **Not read.** Check whether any law requires data protection assessments or a privacy officer. ncleg.gov answered 403 and session laws were not opened.
+- **Not read.** Check whether any law requires data protection assessments or a privacy officer. ncleg.gov answered 403 and session laws were not opened. Tried: [1](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_75.html).
 
 ## opt-out-signals
 
-- No national rule found. No opt-out signal duty appears in the Chapter 75 or 66 pages opened. Looked in: [1](https://web.archive.org/web/20260706045520/http://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_75.html), [2](https://web.archive.org/web/20260908132024/https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_66.html)
+- No national rule found. No opt-out signal duty appears in the Chapter 75 or 66 pages opened. Looked in: [1](https://web.archive.org/web/20260706045520/http://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_75.html); [2](https://web.archive.org/web/20260908132024/https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_66.html).
 
 ## breach
 
@@ -157,7 +157,7 @@ Authorities: [North Carolina Attorney General, Consumer Protection Division](htt
 
 ## data-brokers
 
-- No national rule found. No data broker registration appears in the Chapter 75 or Chapter 66 pages opened; other chapters were not read. Looked in: [1](https://web.archive.org/web/20260706045520/http://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_75.html), [2](https://web.archive.org/web/20260908132024/https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_66.html)
+- No national rule found. No data broker registration appears in the Chapter 75 or Chapter 66 pages opened; other chapters were not read. Looked in: [1](https://web.archive.org/web/20260706045520/http://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_75.html); [2](https://web.archive.org/web/20260908132024/https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_66.html).
 
 ## auto-renewal
 
@@ -352,4 +352,4 @@ Authorities: [North Carolina Attorney General, Consumer Protection Division](htt
 
 ## ai
 
-- **Not read.** No enacted 2025-2026 chatbot or general AI statute was found by web search; bills (e.g. S 963) and 2026 session laws were not read. ncleg.gov answered 403.
+- **Not read.** No enacted 2025-2026 chatbot or general AI statute was found by web search; bills (e.g. S 963) and 2026 session laws were not read. ncleg.gov answered 403. Tried: [1](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_75.html).

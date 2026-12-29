@@ -30,7 +30,7 @@ Authorities: [Georgia Attorney General's Consumer Protection Division](https://c
 
 ## sensitive-data
 
-- No national rule found. No Georgia consumer-health or sensitive-data statute for private businesses found in the Attorney General's list of statutes or the 2025-2026 signed acts. Student data (20-2-660 et seq.) is under minors-privacy. Genetic and medical confidentiality codes (Titles 24, 31, 33) were not searched. Looked in: [1](https://consumer.georgia.gov/about-us/statutes-we-enforce), [2](https://gov.georgia.gov/executive-action/legislation/signed-legislation/2026), [3](https://gov.georgia.gov/executive-action/legislation/signed-legislation/2025)
+- No national rule found. No Georgia consumer-health or sensitive-data statute for private businesses found in the Attorney General's list of statutes or the 2025-2026 signed acts. Student data (20-2-660 et seq.) is under minors-privacy. Genetic and medical confidentiality codes (Titles 24, 31, 33) were not searched. Looked in: [1](https://consumer.georgia.gov/about-us/statutes-we-enforce); [2](https://gov.georgia.gov/executive-action/legislation/signed-legislation/2026); [3](https://gov.georgia.gov/executive-action/legislation/signed-legislation/2025).
 
 ## minors-privacy
 
@@ -105,7 +105,7 @@ Authorities: [Georgia Attorney General's Consumer Protection Division](https://c
 
 ## biometrics
 
-- No national rule found. No biometric privacy act found in the 2023-2026 signed-act lists; the breach law's personal information does not include biometrics. Looked in: [1](https://consumer.georgia.gov/about-us/statutes-we-enforce), [2](https://gov.georgia.gov/executive-action/legislation/signed-legislation/2026), [3](https://law.onecle.com/georgia/title-10/10-1-911.html)
+- No national rule found. No biometric privacy act found in the 2023-2026 signed-act lists; the breach law's personal information does not include biometrics. Looked in: [1](https://consumer.georgia.gov/about-us/statutes-we-enforce); [2](https://gov.georgia.gov/executive-action/legislation/signed-legislation/2026); [3](https://law.onecle.com/georgia/title-10/10-1-911.html).
 
 ## assessments-officer
 
@@ -117,7 +117,7 @@ Authorities: [Georgia Attorney General's Consumer Protection Division](https://c
 
 ## opt-out-signals
 
-- No national rule found. No comprehensive privacy law, so no duty to honour browser opt-out signals. Looked in: [1](https://gov.georgia.gov/document/2026-signed-legislation/sb-111/download)
+- No national rule found. No comprehensive privacy law, so no duty to honour browser opt-out signals. Looked in: [1](https://gov.georgia.gov/document/2026-signed-legislation/sb-111/download).
 
 ## breach
 
@@ -167,7 +167,7 @@ Authorities: [Georgia Attorney General's Consumer Protection Division](https://c
 
 ## data-brokers
 
-- No national rule found. No data broker registry found; 'information broker' only triggers the breach notice duty. Looked in: [1](https://law.onecle.com/georgia/title-10/10-1-911.html), [2](https://consumer.georgia.gov/about-us/statutes-we-enforce)
+- No national rule found. No data broker registry found; 'information broker' only triggers the breach notice duty. Looked in: [1](https://law.onecle.com/georgia/title-10/10-1-911.html); [2](https://consumer.georgia.gov/about-us/statutes-we-enforce).
 
 ## auto-renewal
 

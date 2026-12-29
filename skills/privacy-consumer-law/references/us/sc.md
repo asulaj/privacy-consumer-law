@@ -25,7 +25,7 @@ Authorities: [South Carolina Attorney General](https://www.scag.gov/) (consumer 
 
 ## comprehensive-privacy
 
-- No national rule found. No comprehensive consumer privacy act found in the Title 37 and Title 39 chapter lists of the code. Search results report that bill H.3401 stayed in committee in the 2025-2026 session; the bill page was not opened. Sector rules (minors, breach, insurance, telephone) apply. Looked in: [1](https://www.scstatehouse.gov/code/title37.php), [2](https://www.scstatehouse.gov/code/title39.php), [3](https://www.scstatehouse.gov/code/t39c080.php)
+- No national rule found. No comprehensive consumer privacy act found in the Title 37 and Title 39 chapter lists of the code. Search results report that bill H.3401 stayed in committee in the 2025-2026 session; the bill page was not opened. Sector rules (minors, breach, insurance, telephone) apply. Looked in: [1](https://www.scstatehouse.gov/code/title37.php); [2](https://www.scstatehouse.gov/code/title39.php); [3](https://www.scstatehouse.gov/code/t39c080.php).
 
 ## sensitive-data
 
@@ -136,7 +136,7 @@ Authorities: [South Carolina Attorney General](https://www.scag.gov/) (consumer 
 
 ## biometrics
 
-- No national rule found. No biometric privacy statute for private businesses found. Biometric data of minors is covered only as sensitive data in the design code (39-80-10(18)), and biometrics are not listed as personal identifying information in the breach law 39-1-90, although its catch-all covers government-issued identifying numbers. Looked in: [1](https://www.scstatehouse.gov/code/title37.php), [2](https://www.scstatehouse.gov/code/title39.php), [3](https://www.scstatehouse.gov/code/t39c001.php)
+- No national rule found. No biometric privacy statute for private businesses found. Biometric data of minors is covered only as sensitive data in the design code (39-80-10(18)), and biometrics are not listed as personal identifying information in the breach law 39-1-90, although its catch-all covers government-issued identifying numbers. Looked in: [1](https://www.scstatehouse.gov/code/title37.php); [2](https://www.scstatehouse.gov/code/title39.php); [3](https://www.scstatehouse.gov/code/t39c001.php).
 
 ## assessments-officer
 
@@ -152,7 +152,7 @@ Authorities: [South Carolina Attorney General](https://www.scag.gov/) (consumer 
 
 ## opt-out-signals
 
-- No national rule found. No duty to honour browser opt-out signals: no comprehensive privacy law, and the design code does not mention signals. Looked in: [1](https://www.scstatehouse.gov/code/title37.php), [2](https://www.scstatehouse.gov/code/title39.php), [3](https://www.scstatehouse.gov/code/t39c080.php)
+- No national rule found. No duty to honour browser opt-out signals: no comprehensive privacy law, and the design code does not mention signals. Looked in: [1](https://www.scstatehouse.gov/code/title37.php); [2](https://www.scstatehouse.gov/code/title39.php); [3](https://www.scstatehouse.gov/code/t39c080.php).
 
 ## breach
 
@@ -203,7 +203,7 @@ Authorities: [South Carolina Attorney General](https://www.scag.gov/) (consumer 
 
 ## data-brokers
 
-- No national rule found. No data broker registration law found in the Title 37 and Title 39 chapter lists. Looked in: [1](https://www.scstatehouse.gov/code/title37.php), [2](https://www.scstatehouse.gov/code/title39.php)
+- No national rule found. No data broker registration law found in the Title 37 and Title 39 chapter lists. Looked in: [1](https://www.scstatehouse.gov/code/title37.php); [2](https://www.scstatehouse.gov/code/title39.php).
 
 ## auto-renewal
 
@@ -328,4 +328,4 @@ Authorities: [South Carolina Attorney General](https://www.scag.gov/) (consumer 
 
 ## ai
 
-- No national rule found. No chatbot or automated decision statute found. The design code states that online services based on artificial intelligence are covered (39-80-10(9)). Looked in: [1](https://www.scstatehouse.gov/code/title39.php), [2](https://www.scstatehouse.gov/code/t39c080.php), [3](https://www.scstatehouse.gov/sess126_2025-2026/bills/4591.htm)
+- No national rule found. No chatbot or automated decision statute found. The design code states that online services based on artificial intelligence are covered (39-80-10(9)). Looked in: [1](https://www.scstatehouse.gov/code/title39.php); [2](https://www.scstatehouse.gov/code/t39c080.php); [3](https://www.scstatehouse.gov/sess126_2025-2026/bills/4591.htm).

@@ -25,7 +25,7 @@ Authorities: [Office of Consumer Protection, Department of Commerce and Consumer
 
 ## comprehensive-privacy
 
-- No national rule found. No comprehensive consumer privacy chapter in HRS chapters 480-490 listing; 2026 governor's messages GM1100-GM1420 screened by title for privacy and consumer Acts. Looked in: [1](https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/), [2](https://data.capitol.hawaii.gov/sessions/session2026/Bills/)
+- No national rule found. No comprehensive consumer privacy chapter in HRS chapters 480-490 listing; 2026 governor's messages GM1100-GM1420 screened by title for privacy and consumer Acts. Looked in: [1](https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/); [2](https://data.capitol.hawaii.gov/sessions/session2026/Bills/).
 
 ## sensitive-data
 
@@ -73,15 +73,15 @@ Authorities: [Office of Consumer Protection, Department of Commerce and Consumer
 
 ## biometrics
 
-- No national rule found. No biometric privacy statute located; breach definition omits biometric data. Looked in: [1](https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0487N/HRS_0487N-0001.htm), [2](https://data.capitol.hawaii.gov/sessions/session2026/Bills/)
+- No national rule found. No biometric privacy statute located; breach definition omits biometric data. Looked in: [1](https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0487N/HRS_0487N-0001.htm); [2](https://data.capitol.hawaii.gov/sessions/session2026/Bills/).
 
 ## assessments-officer
 
-- No national rule found. No duty for private businesses to appoint a privacy officer or perform assessments located. Looked in: [1](https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0487N/HRS_0487N-0001.htm), [2](https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0487J/HRS_0487J-0002.htm)
+- No national rule found. No duty for private businesses to appoint a privacy officer or perform assessments located. Looked in: [1](https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0487N/HRS_0487N-0001.htm); [2](https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0487J/HRS_0487J-0002.htm).
 
 ## opt-out-signals
 
-- No national rule found. No comprehensive privacy law, so no browser opt-out signal duty. Looked in: [1](https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/)
+- No national rule found. No comprehensive privacy law, so no browser opt-out signal duty. Looked in: [1](https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/).
 
 ## breach
 
@@ -127,7 +127,7 @@ Authorities: [Office of Consumer Protection, Department of Commerce and Consumer
 
 ## data-brokers
 
-- No national rule found. No data broker registry or statute located. Looked in: [1](https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/), [2](https://data.capitol.hawaii.gov/sessions/session2026/Bills/)
+- No national rule found. No data broker registry or statute located. Looked in: [1](https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/); [2](https://data.capitol.hawaii.gov/sessions/session2026/Bills/).
 
 ## auto-renewal
 

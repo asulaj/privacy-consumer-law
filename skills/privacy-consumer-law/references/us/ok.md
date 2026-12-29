@@ -165,7 +165,7 @@ Authorities: [Oklahoma Attorney General](https://oklahoma.gov/oag.html) (Consume
 
 ## opt-out-signals
 
-- No national rule found. Full enrolled text of SB 546 read: no browser or universal opt-out signal, and no authorised agent mechanism. Looked in: [1](https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB546%20ENR.PDF)
+- No national rule found. Full enrolled text of SB 546 read: no browser or universal opt-out signal, and no authorised agent mechanism. Looked in: [1](https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB546%20ENR.PDF).
 
 ## breach
 
@@ -212,7 +212,7 @@ Authorities: [Oklahoma Attorney General](https://oklahoma.gov/oag.html) (Consume
 
 ## data-brokers
 
-- No national rule found. No data broker registry or broker statute located in the privacy act, Title 15 or Title 24. Looked in: [1](https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB546%20ENR.PDF), [2](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os15.pdf), [3](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os24.pdf)
+- No national rule found. No data broker registry or broker statute located in the privacy act, Title 15 or Title 24. Looked in: [1](https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB546%20ENR.PDF); [2](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os15.pdf); [3](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os24.pdf).
 
 ## auto-renewal
 

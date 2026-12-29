@@ -84,7 +84,7 @@ Authorities: [Комисия за защита на личните данни (�
   - Law: Bills amending the Child Protection Act (Закон за закрила на детето), first reading in the Education Committee only · [**secondary source, law not read**](https://shumenonline.bg/2026/12/03/tri-zakonoproekta-za-ogranichavane-na-telefonite-i-sotsialnite-mrezhi-ot-detsa-minaha-na-parvo-chetene-v-komisiya/), read 2026-12-29
   - «забрана за регистрация на лични профили и използване на социални мрежи и платформи за споделяне на аудио- и видеосъдържание от деца под 16 години. Изключение се допуска след навършване на 13-годишна възраст»
   - Note: Local news report of 3 December 2026. The labour and social policy committee had rejected a full under-16 ban (bill of Kostadin Angelov) at first reading: https://nakratko.bg/%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8/%D0%BE%D0%B1%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE/367703/. No plenary vote found by 29 December 2026.
-- **Not read.** Bill texts were not read (news site refused with 403; parliament pages need a browser). Check any second reading.
+- **Not read.** Bill texts were not read (news site refused with 403; parliament pages need a browser). Check any second reading. Tried: [1](https://www.dnevnik.bg/obrazovanie/2026/12/02/4987719_bez_socialni_mreji_za_deca_pod_16_g_deputati_odobriha/); [2](https://www.parliament.bg/bg/bills).
 
 ## dpo
 
@@ -149,7 +149,7 @@ Authorities: [Комисия за защита на личните данни (�
   - Law: Закон за защита на личните данни (Personal Data Protection Act), чл. 25к(1) · [private copy of the text](https://lex.bg/laws/ldoc/2135426048), read 2026-12-29
   - «определя срок за съхранение на лични данни на участници в процедури по набиране и подбор на персонала, който не може да е по-дълъг от 6 месеца, освен ако кандидатът е дал своето съгласие»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
-- **Not read.** Labour Code rules on monitoring and staff data were not opened; only the data protection act was read.
+- **Not read.** Labour Code rules on monitoring and staff data were not opened; only the data protection act was read. Tried: [1](https://lex.bg/laws/ldoc/2135426048).
 
 ## deceased
 
@@ -678,7 +678,7 @@ Authorities: [Комисия за защита на личните данни (�
 
 ## memberships
 
-- No national rule found. No rule specific to gyms, clubs or membership contracts; the general renewal, terms and service rules apply. Sports legislation was not read. Looked in: [1](C), [2](o), [3](n), [4](s), [5](u), [6](m), [7](e), [8](r), [9]( ), [10](P), [11](r), [12](o), [13](t), [14](e), [15](c), [16](t), [17](i), [18](o), [19](n), [20]( ), [21](A), [22](c), [23](t), [24]( ), [25]((), [26](w), [27](h), [28](o), [29](l), [30](e), [31](-), [32](a), [33](c), [34](t), [35]( ), [36](s), [37](e), [38](a), [39](r), [40](c), [41](h), [42](e), [43](s), [44]( ), [45](a), [46](n), [47](d), [48]( ), [49](c), [50](o), [51](n), [52](t), [53](r), [54](a), [55](c), [56](t), [57]( ), [58](c), [59](h), [60](a), [61](p), [62](t), [63](e), [64](r), [65](s), [66]())
+- No national rule found. No rule specific to gyms, clubs or membership contracts; the general renewal, terms and service rules apply. Sports legislation was not read. Looked in: Consumer Protection Act (whole-act searches and contract chapters).
 
 ## sector-duties
 
@@ -717,7 +717,7 @@ Authorities: [Комисия за защита на личните данни (�
   - Law: Draft Consumer Credit Act, bill 52-602-01-41 · [**secondary source, law not read**](https://creditarena.bg/polezno/nov-zakon-za-potrebitelskiya-kredit), read 2026-12-29
   - «Министерският съвет го внесе на 11 септември 2026 г., а на 23 септември парламентът го прие на първо четене.»
   - Note: Commercial site, checked by it around 5 December 2026; the bill itself was not read.
-- **Not read.** Sports, childcare, education, gambling and dating laws were not opened. Also not read: financial services at a distance (ЗЗП чл. 59б-59з).
+- **Not read.** Sports, childcare, education, gambling and dating laws were not opened. Also not read: financial services at a distance (ЗЗП чл. 59б-59з). Tried: [1](https://lex.bg/laws/ldoc/2135513678).
 
 ## ai
 

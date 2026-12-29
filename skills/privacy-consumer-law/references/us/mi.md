@@ -27,7 +27,7 @@ Authorities: [Michigan Attorney General](https://web.archive.org/web/20260525055
 
 ## comprehensive-privacy
 
-- **Not read.** Check whether any comprehensive privacy bill passed in 2025-2026 (none was found in earlier searching, which is not proof). The legislature site refused the connection on 2026-12-29.
+- **Not read.** Check whether any comprehensive privacy bill passed in 2025-2026 (none was found in earlier searching, which is not proof). The legislature site refused the connection on 2026-12-29. Tried: [1](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-445-72).
 
 ## sensitive-data
 
@@ -57,7 +57,7 @@ Authorities: [Michigan Attorney General](https://web.archive.org/web/20260525055
 
 ## minors-online
 
-- **Not read.** A 2026 package on social media consent and under-18 chatbot access passed the Senate (SB 757-760) but, per press reports of the end of session, not the House. No enacted act was found; the legislature's site refused the connection.
+- **Not read.** A 2026 package on social media consent and under-18 chatbot access passed the Senate (SB 757-760) but, per press reports of the end of session, not the House. No enacted act was found; the legislature's site refused the connection. Tried: [1](https://legislature.mi.gov/documents/2025-2026/billanalysis/Senate/pdf/2025-SFA-0757-C.pdf); [2](https://www.bridgedetroit.com/michigans-historically-slow-legislature-ends-with-a-rush-what-passed-failed/).
 
 ## contract-capacity
 
@@ -66,19 +66,19 @@ Authorities: [Michigan Attorney General](https://web.archive.org/web/20260525055
   - Law: Age of Majority Act of 1971, MCL 722.52(1) · [private copy of the text](https://web.archive.org/web/20261222033958/https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-722-52), read 2026-12-29
   - «a person who is at least 18 years of age on or after January 1, 1972, is an adult of legal age for all purposes whatsoever»
   - Note: Internet Archive copy of the official legislature page, snapshot 2026-12-22; the live site refused the connection on 2026-12-29.
-- **Not read.** Read MCL 600.1403 (minor who misrepresents age) and common law on disaffirming contracts; no archive copy was found.
+- **Not read.** Read MCL 600.1403 (minor who misrepresents age) and common law on disaffirming contracts; no archive copy was found. Tried: [1](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-600-1403).
 
 ## biometrics
 
-- **Not read.** No Michigan biometric privacy statute was found, but the code could not be searched. 'Biometrics' appears only in the identity theft act's definition of identifying information (MCL 445.63).
+- **Not read.** No Michigan biometric privacy statute was found, but the code could not be searched. 'Biometrics' appears only in the identity theft act's definition of identifying information (MCL 445.63). Tried: [1](https://web.archive.org/web/20260207220221/https://www.legislature.mi.gov/Laws/MCL?objectName=MCL-750-539D).
 
 ## assessments-officer
 
-- **Not read.** Check whether any law requires assessments or a privacy officer. The legislature site refused the connection on 2026-12-29.
+- **Not read.** Check whether any law requires assessments or a privacy officer. The legislature site refused the connection on 2026-12-29. Tried: [1](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-445-72).
 
 ## opt-out-signals
 
-- **Not read.** No comprehensive act was read, so no browser signal duty could be confirmed either way. The legislature site refused the connection on 2026-12-29.
+- **Not read.** No comprehensive act was read, so no browser signal duty could be confirmed either way. The legislature site refused the connection on 2026-12-29. Tried: [1](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-445-72).
 
 ## breach
 
@@ -174,15 +174,15 @@ Authorities: [Michigan Attorney General](https://web.archive.org/web/20260525055
 
 ## data-brokers
 
-- **Not read.** Check for any data broker registration or duties. The legislature site refused the connection on 2026-12-29.
+- **Not read.** Check for any data broker registration or duties. The legislature site refused the connection on 2026-12-29. Tried: [1](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-445-72).
 
 ## auto-renewal
 
-- No national rule found. The list of unlawful practices in MCL 445.903 has no automatic renewal rule; the whole code was not searched. Federal ROSCA and the general deception rules apply. Looked in: [1](https://web.archive.org/web/20260127144759/https://legislature.mi.gov/Laws/MCL?objectName=MCL-445-903), [2](https://web.archive.org/web/20261222235830/https://www.legislature.mi.gov/Laws/MCL?objectName=MCL-445-902)
+- No national rule found. The list of unlawful practices in MCL 445.903 has no automatic renewal rule; the whole code was not searched. Federal ROSCA and the general deception rules apply. Looked in: [1](https://web.archive.org/web/20260127144759/https://legislature.mi.gov/Laws/MCL?objectName=MCL-445-903); [2](https://web.archive.org/web/20261222235830/https://www.legislature.mi.gov/Laws/MCL?objectName=MCL-445-902).
 
 ## memberships
 
-- No national rule found. No health club or studio contract rule appears in the consumer protection act; the whole code was not searched. Looked in: [1](https://web.archive.org/web/20260127144759/https://legislature.mi.gov/Laws/MCL?objectName=MCL-445-903)
+- No national rule found. No health club or studio contract rule appears in the consumer protection act; the whole code was not searched. Looked in: [1](https://web.archive.org/web/20260127144759/https://legislature.mi.gov/Laws/MCL?objectName=MCL-445-903).
 
 ## cooling-off
 
@@ -367,4 +367,4 @@ Authorities: [Michigan Attorney General](https://web.archive.org/web/20260525055
 
 ## ai
 
-- **Not read.** No enacted chatbot or consumer AI disclosure act was found (the under-18 chatbot bills did not pass the House, per press). Election and intimate deepfake laws were not read.
+- **Not read.** No enacted chatbot or consumer AI disclosure act was found (the under-18 chatbot bills did not pass the House, per press). Election and intimate deepfake laws were not read. Tried: [1](https://www.bridgedetroit.com/michigans-historically-slow-legislature-ends-with-a-rush-what-passed-failed/).

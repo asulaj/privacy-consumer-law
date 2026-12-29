@@ -21,7 +21,7 @@ Authorities: [Alaska Department of Law, Consumer Protection Unit](https://law.al
 
 ## comprehensive-privacy
 
-- No national rule found. No comprehensive consumer privacy act passed in the 34th Legislature (2025-2026); SB 258 on software licensing was vetoed. Looked in: [1](https://www.akleg.gov/basis/Bill/Passed/34)
+- No national rule found. No comprehensive consumer privacy act passed in the 34th Legislature (2025-2026); SB 258 on software licensing was vetoed. Looked in: [1](https://www.akleg.gov/basis/Bill/Passed/34).
 
 ## sensitive-data
 
@@ -53,11 +53,11 @@ Authorities: [Alaska Department of Law, Consumer Protection Unit](https://law.al
 
 ## minors-privacy
 
-- No national rule found. No state children or teen privacy rule found among passed bills. Looked in: [1](https://www.akleg.gov/basis/Bill/Passed/34)
+- No national rule found. No state children or teen privacy rule found among passed bills. Looked in: [1](https://www.akleg.gov/basis/Bill/Passed/34).
 
 ## minors-online
 
-- No national rule found. No social media, app store, age verification or design code law passed. HB 47 (age checks for minors on social media) passed the House and stayed in Senate Judiciary; HJR 28 only supports a federal bill. Looked in: [1](https://www.akleg.gov/basis/Bill/Passed/34)
+- No national rule found. No social media, app store, age verification or design code law passed. HB 47 (age checks for minors on social media) passed the House and stayed in Senate Judiciary; HJR 28 only supports a federal bill. Looked in: [1](https://www.akleg.gov/basis/Bill/Passed/34).
 
 ## contract-capacity
 
@@ -77,15 +77,15 @@ Authorities: [Alaska Department of Law, Consumer Protection Unit](https://law.al
 
 ## biometrics
 
-- No national rule found. No biometric privacy statute found. Looked in: [1](https://www.akleg.gov/basis/Bill/Passed/34), [2](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.48&secEnd=45.48)
+- No national rule found. No biometric privacy statute found. Looked in: [1](https://www.akleg.gov/basis/Bill/Passed/34); [2](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.48&secEnd=45.48).
 
 ## assessments-officer
 
-- No national rule found. No duty to appoint a privacy officer or run privacy assessments found. Looked in: [1](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.48&secEnd=45.48), [2](https://www.akleg.gov/basis/Bill/Passed/34)
+- No national rule found. No duty to appoint a privacy officer or run privacy assessments found. Looked in: [1](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.48&secEnd=45.48); [2](https://www.akleg.gov/basis/Bill/Passed/34).
 
 ## opt-out-signals
 
-- No national rule found. No browser opt-out signal duty. Looked in: [1](https://www.akleg.gov/basis/Bill/Passed/34)
+- No national rule found. No browser opt-out signal duty. Looked in: [1](https://www.akleg.gov/basis/Bill/Passed/34).
 
 ## breach
 
@@ -141,7 +141,7 @@ Authorities: [Alaska Department of Law, Consumer Protection Unit](https://law.al
 
 ## data-brokers
 
-- No national rule found. No data broker registration found. Looked in: [1](https://www.akleg.gov/basis/Bill/Passed/34)
+- No national rule found. No data broker registration found. Looked in: [1](https://www.akleg.gov/basis/Bill/Passed/34).
 
 ## auto-renewal
 
@@ -161,7 +161,7 @@ Authorities: [Alaska Department of Law, Consumer Protection Unit](https://law.al
 
 ## memberships
 
-- No national rule found. No health spa, health club or dance studio statute found in AS 45.45 and 45.50. Looked in: [1](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.45&secEnd=45.45), [2](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.50&secEnd=45.50)
+- No national rule found. No health spa, health club or dance studio statute found in AS 45.45 and 45.50. Looked in: [1](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.45&secEnd=45.45); [2](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.50&secEnd=45.50).
 
 ## cooling-off
 
@@ -257,4 +257,4 @@ Authorities: [Alaska Department of Law, Consumer Protection Unit](https://law.al
 
 ## ai
 
-- No national rule found. No chatbot or automated decision law in the passed list of the 34th Legislature. Looked in: [1](https://www.akleg.gov/basis/Bill/Passed/34)
+- No national rule found. No chatbot or automated decision law in the passed list of the 34th Legislature. Looked in: [1](https://www.akleg.gov/basis/Bill/Passed/34).

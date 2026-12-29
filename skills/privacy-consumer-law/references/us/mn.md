@@ -140,7 +140,7 @@ Authorities: [Minnesota Attorney General](https://www.ag.state.mn.us/) (attorney
 
 ## biometrics
 
-- No national rule found. No general fingerprint, face or voice law found. Biometric data used to identify is sensitive data under 325M (consent, assessment) for covered controllers; genetic testing companies have their own act (325F.995). Looked in chapters 325M and 325F and all 2025 and 2026 session laws. Looked in: [1](https://www.revisor.mn.gov/statutes/cite/325M/full), [2](https://www.revisor.mn.gov/statutes/cite/325F), [3](https://www.revisor.mn.gov/laws/2025/0/), [4](https://www.revisor.mn.gov/laws/2026/0/)
+- No national rule found. No general fingerprint, face or voice law found. Biometric data used to identify is sensitive data under 325M (consent, assessment) for covered controllers; genetic testing companies have their own act (325F.995). Looked in chapters 325M and 325F and all 2025 and 2026 session laws. Looked in: [1](https://www.revisor.mn.gov/statutes/cite/325M/full); [2](https://www.revisor.mn.gov/statutes/cite/325F); [3](https://www.revisor.mn.gov/laws/2025/0/); [4](https://www.revisor.mn.gov/laws/2026/0/).
 
 ## assessments-officer
 
@@ -206,7 +206,7 @@ Authorities: [Minnesota Attorney General](https://www.ag.state.mn.us/) (attorney
 
 ## data-brokers
 
-- No national rule found. No data broker registration found in chapters 325E, 325M or the 2025 and 2026 session laws (searched by keyword). Looked in: [1](https://www.revisor.mn.gov/statutes/cite/325M/full), [2](https://www.revisor.mn.gov/laws/2026/0/)
+- No national rule found. No data broker registration found in chapters 325E, 325M or the 2025 and 2026 session laws (searched by keyword). Looked in: [1](https://www.revisor.mn.gov/statutes/cite/325M/full); [2](https://www.revisor.mn.gov/laws/2026/0/).
 
 ## auto-renewal
 

@@ -2667,42 +2667,58 @@
  "not_read": [
   {
    "topic": "national-signature",
-   "tried": "Légifrance, including décret 2017-1416 on the reliability presumption of electronic signatures",
+   "tried": [
+    "Légifrance, including décret 2017-1416 on the reliability presumption of electronic signatures"
+   ],
    "why": "The site refused the request (403). The Civil Code was read in another consolidated copy."
   },
   {
    "topic": "national-signature",
-   "tried": "Diário da República PDF of Decreto-Lei 12/2021 (Portugal)",
+   "tried": [
+    "Diário da República PDF of Decreto-Lei 12/2021 (Portugal)"
+   ],
    "why": "The official PDF is encrypted and the public prosecutor’s consolidated collection did not show this act; a private copy was read. Later amendments not checked."
   },
   {
    "topic": "sepa-mandate",
-   "tried": "SEPA Direct Debit Core rulebook 2025, version 1.2 of 30 September 2026",
+   "tried": [
+    "SEPA Direct Debit Core rulebook 2025, version 1.2 of 30 September 2026"
+   ],
    "why": "The page refused the request (403); version 1.1 was read. Check the mandate and pre-notification rules in the newer one."
   },
   {
    "topic": "card-on-file",
-   "tried": "Payment Services Regulation and PSD3",
+   "tried": [
+    "Payment Services Regulation and PSD3"
+   ],
    "why": "Agreed in 2026 but not found in the Official Journal when read. They will change strong authentication and mandates: check again."
   },
   {
    "topic": "us-esign",
-   "tried": "nysenate.gov, its.ny.gov and nycourts.gov on New York State Technology Law 304",
+   "tried": [
+    "nysenate.gov, its.ny.gov and nycourts.gov on New York State Technology Law 304"
+   ],
    "why": "All refused the request (403)."
   },
   {
    "topic": "us-clickwrap",
-   "tried": "blog.ericgoldman.org on Chabolla and Meyer",
+   "tried": [
+    "blog.ericgoldman.org on Chabolla and Meyer"
+   ],
    "why": "The page came back empty; other named lawyers were used."
   },
   {
    "topic": "us-negative-option",
-   "tried": "leginfo.legislature.ca.gov, section 17602",
+   "tried": [
+    "leginfo.legislature.ca.gov, section 17602"
+   ],
    "why": "The official site refused the request (403); a private consolidated copy was read. Other states’ renewal laws were not read here."
   },
   {
    "topic": "national-signature",
-   "tried": "Amendments after publication: Cyprus Law 55(I)/2018, Greece Law 4727/2020, Iceland act 30/2002",
+   "tried": [
+    "Amendments after publication: Cyprus Law 55(I)/2018, Greece Law 4727/2020, Iceland act 30/2002"
+   ],
    "why": "The first two were read as published. The Icelandic parliament’s site refused the request (403)."
   }
  ]

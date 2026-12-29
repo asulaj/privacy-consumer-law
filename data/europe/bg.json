@@ -1788,7 +1788,9 @@
  "none_found": [
   {
    "topic": "memberships",
-   "looked_in": "Consumer Protection Act (whole-act searches and contract chapters)",
+   "looked_in": [
+    "Consumer Protection Act (whole-act searches and contract chapters)"
+   ],
    "note": "No rule specific to gyms, clubs or membership contracts; the general renewal, terms and service rules apply. Sports legislation was not read."
   }
  ],

@@ -236,7 +236,7 @@ Authorities: [Louisiana Department of Justice, Office of the Attorney General](h
 
 ## data-brokers
 
-- No national rule found. No data broker registration law found in the Title 51 section list. Looked in: [1](https://www.legis.la.gov/Legis/Laws_Toc.aspx?folder=125&level=Parent)
+- No national rule found. No data broker registration law found in the Title 51 section list. Looked in: [1](https://www.legis.la.gov/Legis/Laws_Toc.aspx?folder=125&level=Parent).
 
 ## auto-renewal
 
@@ -359,5 +359,5 @@ Authorities: [Louisiana Department of Justice, Office of the Attorney General](h
 
 ## ai
 
-- No national rule found. No enacted chatbot or automated decision statute found; the 2026 chatbot bills HB1188 and HB295 stayed in committee. The privacy act's profiling opt-out and assessments (2027) reach some AI uses. Looked in: [1](https://www.legis.la.gov/Legis/BillInfo.aspx?s=26RS&b=HB1188&sbi=y), [2](https://www.legis.la.gov/Legis/BillInfo.aspx?s=26RS&b=HB295&sbi=y), [3](https://www.legis.la.gov/Legis/Laws_Toc.aspx?folder=125&level=Parent)
+- No national rule found. No enacted chatbot or automated decision statute found; the 2026 chatbot bills HB1188 and HB295 stayed in committee. The privacy act's profiling opt-out and assessments (2027) reach some AI uses. Looked in: [1](https://www.legis.la.gov/Legis/BillInfo.aspx?s=26RS&b=HB1188&sbi=y); [2](https://www.legis.la.gov/Legis/BillInfo.aspx?s=26RS&b=HB295&sbi=y); [3](https://www.legis.la.gov/Legis/Laws_Toc.aspx?folder=125&level=Parent).
 - *Opinion, not law.* Does Louisiana's 2026 privacy act regulate AI? Andrew R. Lee, Jason M. Loring, Graham H. Ryan, Michelle Ramsden (Jones Walker LLP, 2026-06-08): The explicit artificial intelligence wording was dropped before enactment, so AI is reached indirectly through the profiling opt-out and data protection assessment duties, not as a named object. [Louisiana Becomes the Twenty-Second Privacy State (and Almost the Second to Embed AI in Its Processor Duty)](https://www.joneswalker.com/en/insights/blogs/ai-law-blog/louisiana-becomes-the-twenty-second-privacy-state-and-almost-the-second-to-embed.html?id=102n12k)

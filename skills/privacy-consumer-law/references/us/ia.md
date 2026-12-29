@@ -95,7 +95,7 @@ Authorities: [Iowa Attorney General](https://www.iowaattorneygeneral.gov/) (atto
 
 ## biometrics
 
-- No national rule found. No biometric privacy act found; biometrics are sensitive data (opt-out) under 715D and personal information for breach under 715C. Looked in: [1](https://www.legis.iowa.gov/docs/code/715D.pdf), [2](https://www.legis.iowa.gov/docs/code/715C.pdf)
+- No national rule found. No biometric privacy act found; biometrics are sensitive data (opt-out) under 715D and personal information for breach under 715C. Looked in: [1](https://www.legis.iowa.gov/docs/code/715D.pdf); [2](https://www.legis.iowa.gov/docs/code/715C.pdf).
 
 ## assessments-officer
 
@@ -106,7 +106,7 @@ Authorities: [Iowa Attorney General](https://www.iowaattorneygeneral.gov/) (atto
 
 ## opt-out-signals
 
-- No national rule found. Chapter 715D has no duty to honour browser opt-out signals. Looked in: [1](https://www.legis.iowa.gov/docs/code/715D.pdf)
+- No national rule found. Chapter 715D has no duty to honour browser opt-out signals. Looked in: [1](https://www.legis.iowa.gov/docs/code/715D.pdf).
 
 ## breach
 
@@ -144,7 +144,7 @@ Authorities: [Iowa Attorney General](https://www.iowaattorneygeneral.gov/) (atto
 
 ## data-brokers
 
-- No national rule found. No data broker registration found in chapters 715C, 715D or 714. Looked in: [1](https://www.legis.iowa.gov/docs/code/715D.pdf), [2](https://www.legis.iowa.gov/docs/code/714.pdf)
+- No national rule found. No data broker registration found in chapters 715C, 715D or 714. Looked in: [1](https://www.legis.iowa.gov/docs/code/715D.pdf); [2](https://www.legis.iowa.gov/docs/code/714.pdf).
 
 ## auto-renewal
 
@@ -201,7 +201,7 @@ Authorities: [Iowa Attorney General](https://www.iowaattorneygeneral.gov/) (atto
 
 ## pricing
 
-- No national rule found. No all-in pricing or junk fee statute found in chapter 714; only the general deception ban. Administrative disaster price-gouging rules were not read. Looked in: [1](https://www.legis.iowa.gov/docs/code/714.16.pdf), [2](https://www.legis.iowa.gov/docs/code/714.pdf)
+- No national rule found. No all-in pricing or junk fee statute found in chapter 714; only the general deception ban. Administrative disaster price-gouging rules were not read. Looked in: [1](https://www.legis.iowa.gov/docs/code/714.16.pdf); [2](https://www.legis.iowa.gov/docs/code/714.pdf).
 
 ## gift-cards
 

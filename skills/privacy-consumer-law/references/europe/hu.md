@@ -482,7 +482,7 @@ Authorities: [NAIH (Nemzeti Adatvédelmi és Információszabadság Hatóság)](
 
 ## memberships
 
-- No national rule found. No statute found with rules specific to gym, club or association memberships; general consumer and Civil Code rules apply. Looked in: [1](https://njt.jog.gov.hu/jogszabaly/2014-45-20-22), [2](https://net.jogtar.hu/jogszabaly?docid=a1300005.tv), [3](https://njt.jog.gov.hu/jogszabaly/1997-155-00-00)
+- No national rule found. No statute found with rules specific to gym, club or association memberships; general consumer and Civil Code rules apply. Looked in: [1](https://njt.jog.gov.hu/jogszabaly/2014-45-20-22); [2](https://net.jogtar.hu/jogszabaly?docid=a1300005.tv); [3](https://njt.jog.gov.hu/jogszabaly/1997-155-00-00).
 
 ## sector-duties
 

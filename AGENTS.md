@@ -8,6 +8,7 @@ For people and agents who change the skill. To **use** the skill, read [README.m
 | `tools/*.json`, `tools/guides/` | the source of the software duties, documents, DPO questions and guides |
 | `tools/check.py` | opens every official page and checks that the quote is there (needs `pip install pypdf cryptography` for PDF laws) |
 | `tools/build.py` | writes the pages; stops when a citation points to a rule that does not exist |
+| `tools/links.py` | checks the links between our own pages |
 | `tools/official.py` | takes the official forms and button words from the directive, in 24 languages |
 | `skills/privacy-consumer-law/` | what people install: `SKILL.md`, pages, scripts, DPO, documents |
 | `agents/` | the DPO as an agent for Claude Code |
@@ -28,6 +29,7 @@ Before a pull request:
 ```bash
 python3 tools/check.py data/europe/it.json
 python3 tools/build.py
+python3 tools/links.py
 python3 tests/test_dpo.py
 python3 tests/test_documents.py
 python3 tests/test_rules.py

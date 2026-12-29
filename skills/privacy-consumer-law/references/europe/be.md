@@ -71,7 +71,7 @@ Authorities: [Autorité de protection des données / Gegevensbeschermingsautorit
   - Law: Flemish draft decree on harmful social media (press report), Flemish draft decree, minimum age 13 · [**secondary source, law not read**](https://www.bruzz.be/actua/samenleving/vlaanderen-voert-leeftijdsgrens-van-13-jaar-voor-schadelijke-sociale-media-2026-04-03), read 2026-12-29
   - «wil de regering een lijst opmaken van "schadelijke sociale media". Van de betrokken platformen wordt dan verwacht dat ze een doeltreffende leeftijdscontrole voorzien»
   - Note: Second approval in principle on 26 June 2026, then sent to the Council of State, according to a Belgian specialist's page (xavierdegraux.be). The Flemish Parliament site refuses automated access.
-- **Not read.** The text of the Flemish draft decree (minimum age 13) was not found: the Flemish Parliament site refuses automated access (403).
+- **Not read.** The text of the Flemish draft decree (minimum age 13) was not found: the Flemish Parliament site refuses automated access (403). Tried: [1](https://www.vlaamsparlement.be/nl/actueel/nieuws-uit-het-vlaams-parlement/hoe-wil-vlaanderen-een-minimumleeftijd-van-13-jaar-voor).
 
 ## dpo
 
@@ -221,7 +221,7 @@ Authorities: [Autorité de protection des données / Gegevensbeschermingsautorit
 
 ## deceased
 
-- No national rule found. No provision on data of deceased persons found in the 30 July 2018 data protection law or the DPA law. Looked in: [1](https://www.ejustice.just.fgov.be/eli/loi/2018/07/30/2018040581/justel), [2](https://www.ejustice.just.fgov.be/eli/loi/2017/12/03/2017031916/justel)
+- No national rule found. No provision on data of deceased persons found in the 30 July 2018 data protection law or the DPA law. Looked in: [1](https://www.ejustice.just.fgov.be/eli/loi/2018/07/30/2018040581/justel); [2](https://www.ejustice.just.fgov.be/eli/loi/2017/12/03/2017031916/justel).
 
 ## privacy-sanctions
 
@@ -1032,7 +1032,7 @@ Authorities: [Autorité de protection des données / Gegevensbeschermingsautorit
 
 ## ai
 
-- No national rule found. No Belgian law naming the AI Act authorities or adding national AI duties was found on 29 December 2026. On 1 December 2026 the press reported that the telecom regulator (IBPT/BIPT) will lead, but that Parliament still has to vote the bill, with no date. Looked in: [1](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), [2](https://economie.fgov.be/fr/themes/line/intelligence-artificielle), [3](https://www.lalibre.be/belgique/societe/2026/12/01/les-outils-dia-permettant-de-nudifier-des-personnes-bientot-interdits-JU4BJXO5UFHONBAQ4SIMAJ4IR4/)
+- No national rule found. No Belgian law naming the AI Act authorities or adding national AI duties was found on 29 December 2026. On 1 December 2026 the press reported that the telecom regulator (IBPT/BIPT) will lead, but that Parliament still has to vote the bill, with no date. Looked in: [1](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel); [2](https://economie.fgov.be/fr/themes/line/intelligence-artificielle); [3](https://www.lalibre.be/belgique/societe/2026/12/01/les-outils-dia-permettant-de-nudifier-des-personnes-bientot-interdits-JU4BJXO5UFHONBAQ4SIMAJ4IR4/).
 
 ## consumer-sanctions
 
@@ -1077,4 +1077,4 @@ Authorities: [Autorité de protection des données / Gegevensbeschermingsautorit
   - Who: Every business selling to consumers
   - Law: Code de droit économique, XV.61 · [official text](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel), read 2026-12-29
   - «peuvent proposer une somme, dont le paiement volontaire par l'auteur de l'infraction éteint l'action publique»
-- **Not read.** The law of 5 March 1952 on criminal-fine surcharges does not open, so it is not proven by how much fines are multiplied since the new Criminal Code (1 September 2026).
+- **Not read.** The law of 5 March 1952 on criminal-fine surcharges does not open, so it is not proven by how much fines are multiplied since the new Criminal Code (1 September 2026). Tried: [1](https://www.ejustice.just.fgov.be/eli/loi/1952/03/05/1952030502/justel).

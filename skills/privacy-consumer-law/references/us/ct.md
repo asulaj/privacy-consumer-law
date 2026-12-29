@@ -314,7 +314,7 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
   - Law: Conn. Gen. Stat. 42-230 (price gouging), as amended by P.A. 25-44, s.5 · [official text](https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00044-R00SB-00003-PA.PDF), read 2026-12-29
   - «at an unconscionably excessive price at any location in an area which is the subject of any»
   - Note: The test compares with the price just before the emergency; a rise explained by the seller's added costs is not excessive.
-- **Not read.** Ticket resale and total ticket price changes in PA 26-100 ss.30-32 were seen only in the legislature's summary book.
+- **Not read.** Ticket resale and total ticket price changes in PA 26-100 ss.30-32 were seen only in the legislature's summary book. Tried: [1](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00100-R00HB-05222-PA.PDF).
 
 ## gift-cards
 
@@ -371,7 +371,7 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
   - Who: Wilful violators
   - Law: Connecticut Unfair Trade Practices Act, 42-110o(b) · [official text](https://www.cga.ct.gov/current/pub/chap_735a.htm), read 2026-12-29
   - «the Attorney General, upon petition to the court, may recover, on behalf of the state, a civil penalty of not more than five thousand dollars for each violation»
-- **Not read.** Connected device (42-531) and connected vehicle (42-531a) rules in force since 1 July 2026 not recorded.
+- **Not read.** Connected device (42-531) and connected vehicle (42-531a) rules in force since 1 July 2026 not recorded. Tried: [1](https://www.cga.ct.gov/2026/sup/chap_743jj.htm).
 
 ## ai
 

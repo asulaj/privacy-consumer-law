@@ -145,7 +145,7 @@ Authorities: [Delaware Department of Justice, Consumer Protection Unit](https://
 
 ## biometrics
 
-- No national rule found. No standalone biometric law in the Title 6 chapter list. Biometric data is sensitive data needing consent under 12D-106 and breach data under 12B-101. Looked in: [1](https://delcode.delaware.gov/title6/c012d/index.html), [2](https://delcode.delaware.gov/title6/index.html)
+- No national rule found. No standalone biometric law in the Title 6 chapter list. Biometric data is sensitive data needing consent under 12D-106 and breach data under 12B-101. Looked in: [1](https://delcode.delaware.gov/title6/c012d/index.html); [2](https://delcode.delaware.gov/title6/index.html).
 
 ## assessments-officer
 
@@ -218,7 +218,7 @@ Authorities: [Delaware Department of Justice, Consumer Protection Unit](https://
 
 ## data-brokers
 
-- No national rule found. No data broker registration chapter in Title 6; 12D regulates third-party buyers but has no registry. Looked in: [1](https://delcode.delaware.gov/title6/index.html), [2](https://delcode.delaware.gov/title6/c012d/index.html)
+- No national rule found. No data broker registration chapter in Title 6; 12D regulates third-party buyers but has no registry. Looked in: [1](https://delcode.delaware.gov/title6/index.html); [2](https://delcode.delaware.gov/title6/c012d/index.html).
 
 ## auto-renewal
 
@@ -303,7 +303,7 @@ Authorities: [Delaware Department of Justice, Consumer Protection Unit](https://
   - Who: All businesses
   - Law: Delaware Uniform Deceptive Trade Practices Act, 6 Del. C. ch. 25, subch. III, 2532(a)(11) · [official text](https://delcode.delaware.gov/title6/c025/sc03/index.html), read 2026-12-29
   - «Makes false or misleading statements of fact concerning the reasons for, existence of, or amounts of, price reductions»
-- No national rule found. No surveillance pricing law was enacted: the substitute stayed 'Out of Committee 6/18/26' and the General Assembly has ended, so it lapsed. It would have banned individualised pricing from surveillance data from 2027. Looked in: [1](l), [2](e), [3](g), [4](i), [5](s), [6](.), [7](d), [8](e), [9](l), [10](a), [11](w), [12](a), [13](r), [14](e), [15](.), [16](g), [17](o), [18](v), [19]( ), [20](b), [21](i), [22](l), [23](l), [24]( ), [25](p), [26](a), [27](g), [28](e), [29]( ), [30](a), [31](n), [32](d), [33]( ), [34](t), [35](e), [36](x), [37](t), [38]( ), [39](o), [40](f), [41]( ), [42](H), [43](o), [44](u), [45](s), [46](e), [47]( ), [48](S), [49](u), [50](b), [51](s), [52](t), [53](i), [54](t), [55](u), [56](t), [57](e), [58]( ), [59](1), [60]( ), [61](f), [62](o), [63](r), [64]( ), [65](H), [66](B), [67]( ), [68](4), [69](5), [70](3), [71]( ), [72]((), [73](1), [74](5), [75](3), [76](r), [77](d), [78]( ), [79](G), [80](e), [81](n), [82](e), [83](r), [84](a), [85](l), [86]( ), [87](A), [88](s), [89](s), [90](e), [91](m), [92](b), [93](l), [94](y), [95]()), [96](,), [97]( ), [98](r), [99](e), [100](a), [101](d), [102]( ), [103](2), [104](9), [105]( ), [106](D), [107](e), [108](c), [109](e), [110](m), [111](b), [112](e), [113](r), [114]( ), [115](2), [116](0), [117](2), [118](6)
+- No national rule found. No surveillance pricing law was enacted: the substitute stayed 'Out of Committee 6/18/26' and the General Assembly has ended, so it lapsed. It would have banned individualised pricing from surveillance data from 2027. Looked in: legis.delaware.gov bill page and text of House Substitute 1 for HB 453 (153rd General Assembly), read 29 December 2026.
 
 ## gift-cards
 
@@ -362,4 +362,4 @@ Authorities: [Delaware Department of Justice, Consumer Protection Unit](https://
 
 ## ai
 
-- No national rule found. No AI or chatbot chapter in Title 6. HB 306 (2026, chatbot disclosure) passed only one house according to secondary trackers; not verified on the legislature site. Automated-decision duties sit in ch. 12D (see comprehensive-privacy). Looked in: [1](https://delcode.delaware.gov/title6/index.html), [2](https://delcode.delaware.gov/title6/c012d/index.html)
+- No national rule found. No AI or chatbot chapter in Title 6. HB 306 (2026, chatbot disclosure) passed only one house according to secondary trackers; not verified on the legislature site. Automated-decision duties sit in ch. 12D (see comprehensive-privacy). Looked in: [1](https://delcode.delaware.gov/title6/index.html); [2](https://delcode.delaware.gov/title6/c012d/index.html).

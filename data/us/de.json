@@ -889,7 +889,9 @@
   },
   {
    "topic": "pricing",
-   "looked_in": "legis.delaware.gov bill page and text of House Substitute 1 for HB 453 (153rd General Assembly), read 29 December 2026",
+   "looked_in": [
+    "legis.delaware.gov bill page and text of House Substitute 1 for HB 453 (153rd General Assembly), read 29 December 2026"
+   ],
    "note": "No surveillance pricing law was enacted: the substitute stayed 'Out of Committee 6/18/26' and the General Assembly has ended, so it lapsed. It would have banned individualised pricing from surveillance data from 2027."
   }
  ],

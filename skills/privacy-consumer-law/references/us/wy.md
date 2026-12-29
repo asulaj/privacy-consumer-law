@@ -21,7 +21,7 @@ Authorities: [Wyoming Attorney General, Consumer Protection](https://ag.wyo.gov/
 
 ## comprehensive-privacy
 
-- No national rule found. No comprehensive consumer privacy law found in titles 40, 14 or 35. Looked in: [1](https://wyoleg.gov/statutes/compress/title40.pdf), [2](https://wyoleg.gov/statutes/compress/title14.pdf), [3](https://wyoleg.gov/statutes/compress/title35.pdf)
+- No national rule found. No comprehensive consumer privacy law found in titles 40, 14 or 35. Looked in: [1](https://wyoleg.gov/statutes/compress/title40.pdf); [2](https://wyoleg.gov/statutes/compress/title14.pdf); [3](https://wyoleg.gov/statutes/compress/title35.pdf).
 
 ## sensitive-data
 
@@ -40,7 +40,7 @@ Authorities: [Wyoming Attorney General, Consumer Protection](https://ag.wyo.gov/
 
 ## minors-privacy
 
-- No national rule found. No rule on processing or selling minors' data found in titles 14 and 40. Looked in: [1](https://wyoleg.gov/statutes/compress/title40.pdf), [2](https://wyoleg.gov/statutes/compress/title14.pdf), [3](https://wyoleg.gov/statutes/compress/title35.pdf)
+- No national rule found. No rule on processing or selling minors' data found in titles 14 and 40. Looked in: [1](https://wyoleg.gov/statutes/compress/title40.pdf); [2](https://wyoleg.gov/statutes/compress/title14.pdf); [3](https://wyoleg.gov/statutes/compress/title35.pdf).
 
 ## minors-online
 
@@ -75,11 +75,11 @@ Authorities: [Wyoming Attorney General, Consumer Protection](https://ag.wyo.gov/
 
 ## assessments-officer
 
-- No national rule found. No duty of privacy assessment, officer or written security programme found for ordinary businesses (genetic companies excepted). Looked in: [1](https://wyoleg.gov/statutes/compress/title40.pdf), [2](https://wyoleg.gov/statutes/compress/title14.pdf), [3](https://wyoleg.gov/statutes/compress/title35.pdf)
+- No national rule found. No duty of privacy assessment, officer or written security programme found for ordinary businesses (genetic companies excepted). Looked in: [1](https://wyoleg.gov/statutes/compress/title40.pdf); [2](https://wyoleg.gov/statutes/compress/title14.pdf); [3](https://wyoleg.gov/statutes/compress/title35.pdf).
 
 ## opt-out-signals
 
-- No national rule found. No browser opt-out signal duty found. Looked in: [1](https://wyoleg.gov/statutes/compress/title40.pdf)
+- No national rule found. No browser opt-out signal duty found. Looked in: [1](https://wyoleg.gov/statutes/compress/title40.pdf).
 
 ## breach
 
@@ -122,15 +122,15 @@ Authorities: [Wyoming Attorney General, Consumer Protection](https://ag.wyo.gov/
 
 ## data-brokers
 
-- No national rule found. No data broker registration found in title 40. Looked in: [1](https://wyoleg.gov/statutes/compress/title40.pdf)
+- No national rule found. No data broker registration found in title 40. Looked in: [1](https://wyoleg.gov/statutes/compress/title40.pdf).
 
 ## auto-renewal
 
-- No national rule found. No automatic renewal statute found. Searched by keyword in the official titles listed. Looked in: [1](https://wyoleg.gov/statutes/compress/title40.pdf), [2](https://wyoleg.gov/statutes/compress/title14.pdf), [3](https://wyoleg.gov/statutes/compress/title35.pdf), [4](https://wyoleg.gov/statutes/compress/title06.pdf), [5](https://wyoleg.gov/statutes/compress/title34.pdf), [6](https://wyoleg.gov/statutes/compress/title27.pdf), [7](https://wyoleg.gov/statutes/compress/title33.pdf)
+- No national rule found. No automatic renewal statute found. Searched by keyword in the official titles listed. Looked in: [1](https://wyoleg.gov/statutes/compress/title40.pdf); [2](https://wyoleg.gov/statutes/compress/title14.pdf); [3](https://wyoleg.gov/statutes/compress/title35.pdf); [4](https://wyoleg.gov/statutes/compress/title06.pdf); [5](https://wyoleg.gov/statutes/compress/title34.pdf); [6](https://wyoleg.gov/statutes/compress/title27.pdf); [7](https://wyoleg.gov/statutes/compress/title33.pdf).
 
 ## memberships
 
-- No national rule found. No health club, dance studio or gym contract law found; home solicitation rules may apply. Searched by keyword in the official titles listed. Looked in: [1](https://wyoleg.gov/statutes/compress/title40.pdf), [2](https://wyoleg.gov/statutes/compress/title14.pdf), [3](https://wyoleg.gov/statutes/compress/title35.pdf), [4](https://wyoleg.gov/statutes/compress/title06.pdf), [5](https://wyoleg.gov/statutes/compress/title34.pdf), [6](https://wyoleg.gov/statutes/compress/title27.pdf), [7](https://wyoleg.gov/statutes/compress/title33.pdf)
+- No national rule found. No health club, dance studio or gym contract law found; home solicitation rules may apply. Searched by keyword in the official titles listed. Looked in: [1](https://wyoleg.gov/statutes/compress/title40.pdf); [2](https://wyoleg.gov/statutes/compress/title14.pdf); [3](https://wyoleg.gov/statutes/compress/title35.pdf); [4](https://wyoleg.gov/statutes/compress/title06.pdf); [5](https://wyoleg.gov/statutes/compress/title34.pdf); [6](https://wyoleg.gov/statutes/compress/title27.pdf); [7](https://wyoleg.gov/statutes/compress/title33.pdf).
 
 ## cooling-off
 

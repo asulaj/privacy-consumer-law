@@ -48,7 +48,7 @@ Authorities: [South Dakota Attorney General](https://atg.sd.gov/) (attorney gene
 
 ## minors-privacy
 
-- No national rule found. No children’s or teen data privacy law; HB 1309 was tabled. Looked in: [1](https://sdlegislature.gov/api/Bills/Session/70), [2](https://sdlegislature.gov/api/Bills/Session/71), [3](https://sdlegislature.gov/api/Bills/ActionLog/26602)
+- No national rule found. No children’s or teen data privacy law; HB 1309 was tabled. Looked in: [1](https://sdlegislature.gov/api/Bills/Session/70); [2](https://sdlegislature.gov/api/Bills/Session/71); [3](https://sdlegislature.gov/api/Bills/ActionLog/26602).
 
 ## minors-online
 
@@ -87,15 +87,15 @@ Authorities: [South Dakota Attorney General](https://atg.sd.gov/) (attorney gene
 
 ## biometrics
 
-- No national rule found. No biometric consent or retention law. Biometric data appears only in the identity theft and breach definitions. Looked in: [1](https://sdlegislature.gov/api/Statutes/22-40.html), [2](https://sdlegislature.gov/api/Bills/Session/70), [3](https://sdlegislature.gov/api/Bills/Session/71)
+- No national rule found. No biometric consent or retention law. Biometric data appears only in the identity theft and breach definitions. Looked in: [1](https://sdlegislature.gov/api/Statutes/22-40.html); [2](https://sdlegislature.gov/api/Bills/Session/70); [3](https://sdlegislature.gov/api/Bills/Session/71).
 
 ## assessments-officer
 
-- No national rule found. No data protection assessment, privacy officer or general written security programme duty; only genetic testing companies must keep a security programme (37-24-60(4)). Looked in: [1](https://sdlegislature.gov/api/Statutes/22-40.html), [2](https://sdlegislature.gov/api/Statutes/37-24.html)
+- No national rule found. No data protection assessment, privacy officer or general written security programme duty; only genetic testing companies must keep a security programme (37-24-60(4)). Looked in: [1](https://sdlegislature.gov/api/Statutes/22-40.html); [2](https://sdlegislature.gov/api/Statutes/37-24.html).
 
 ## opt-out-signals
 
-- No national rule found. No duty to honour browser opt-out signals. Looked in: [1](https://sdlegislature.gov/api/Bills/Session/70), [2](https://sdlegislature.gov/api/Bills/Session/71)
+- No national rule found. No duty to honour browser opt-out signals. Looked in: [1](https://sdlegislature.gov/api/Bills/Session/70); [2](https://sdlegislature.gov/api/Bills/Session/71).
 
 ## breach
 
@@ -134,7 +134,7 @@ Authorities: [South Dakota Attorney General](https://atg.sd.gov/) (attorney gene
 
 ## data-brokers
 
-- No national rule found. No data broker registration. Looked in: [1](https://sdlegislature.gov/api/Statutes/37.html), [2](https://sdlegislature.gov/api/Bills/Session/70), [3](https://sdlegislature.gov/api/Bills/Session/71)
+- No national rule found. No data broker registration. Looked in: [1](https://sdlegislature.gov/api/Statutes/37.html); [2](https://sdlegislature.gov/api/Bills/Session/70); [3](https://sdlegislature.gov/api/Bills/Session/71).
 
 ## auto-renewal
 

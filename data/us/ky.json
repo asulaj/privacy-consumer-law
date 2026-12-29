@@ -749,12 +749,16 @@
  "not_read": [
   {
    "topic": "pricing",
-   "tried": "KRS 367.305 (cash rounding, 2026 HB 757, from 15 July 2026): official page id 57920 did not answer; no Internet Archive copy",
+   "tried": [
+    "KRS 367.305 (cash rounding, 2026 HB 757, from 15 July 2026): official page id 57920 did not answer; no Internet Archive copy"
+   ],
    "why": "Official text not opened; a search summary says retailers may round private cash sales to the nickel when pennies are unavailable."
   },
   {
    "topic": "consumer-act",
-   "tried": "KRS 367.990 (civil penalties): official site did not answer; no Internet Archive copy",
+   "tried": [
+    "KRS 367.990 (civil penalties): official site did not answer; no Internet Archive copy"
+   ],
    "why": "Civil penalty amounts for consumer protection violations not read."
   }
  ]

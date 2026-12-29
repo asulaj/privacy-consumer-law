@@ -159,7 +159,7 @@ Authorities: [Nebraska Attorney General](https://ago.nebraska.gov/) (Attorney Ge
 
 ## biometrics
 
-- No national rule found. No standalone biometric statute seen; biometrics are sensitive data under the Data Privacy Act and breach data under 87-802. Other chapters were not all read. Looked in: [1](Chapter 87 index (official page, archive copy)), [2](Data Privacy Act 87-1102, 87-1112), [3](breach act 87-802)
+- No national rule found. No standalone biometric statute seen; biometrics are sensitive data under the Data Privacy Act and breach data under 87-802. Other chapters were not all read. Looked in: Chapter 87 index (official page, archive copy); Data Privacy Act 87-1102, 87-1112; breach act 87-802.
 
 ## assessments-officer
 
@@ -246,15 +246,15 @@ Authorities: [Nebraska Attorney General](https://ago.nebraska.gov/) (Attorney Ge
 
 ## data-brokers
 
-- No national rule found. No data broker registration found in the chapters looked at. Looked in: [1](Chapter 87 index (official page, archive copy)), [2](chapter 59 and 69 indexes)
+- No national rule found. No data broker registration found in the chapters looked at. Looked in: Chapter 87 index (official page, archive copy); chapter 59 and 69 indexes.
 
 ## auto-renewal
 
-- No national rule found. No auto-renewal statute found there; general deception rules and federal law apply. Looked in: [1](Chapters 59, 69 and 87 indexes (official pages, archive copies)), [2](87-302)
+- No national rule found. No auto-renewal statute found there; general deception rules and federal law apply. Looked in: Chapters 59, 69 and 87 indexes (official pages, archive copies); 87-302.
 
 ## memberships
 
-- No national rule found. No health club or studio contract statute found there; other chapters not read. Looked in: [1](Chapters 59, 69 and 87 indexes (official pages, archive copies))
+- No national rule found. No health club or studio contract statute found there; other chapters not read. Looked in: Chapters 59, 69 and 87 indexes (official pages, archive copies).
 
 ## cooling-off
 

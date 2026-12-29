@@ -131,11 +131,11 @@ Authorities: [Nevada Attorney General](https://ag.nv.gov/) (Enforces privacy and
 
 ## minors-privacy
 
-- No national rule found. No Nevada statute specific to children personal data found in NRS 603A or the guide read; federal law applies. Looked in: [1](https://openagreements.org/practice-guides/privacy/us/nevada)
+- No national rule found. No Nevada statute specific to children personal data found in NRS 603A or the guide read; federal law applies. Looked in: [1](https://openagreements.org/practice-guides/privacy/us/nevada).
 
 ## minors-online
 
-- No national rule found. No enacted Nevada social media or app store age law found in the material read; 2025 session laws were not fully searched. Looked in: [1](https://openagreements.org/practice-guides/privacy/us/nevada)
+- No national rule found. No enacted Nevada social media or app store age law found in the material read; 2025 session laws were not fully searched. Looked in: [1](https://openagreements.org/practice-guides/privacy/us/nevada).
 
 ## contract-capacity
 
@@ -147,15 +147,15 @@ Authorities: [Nevada Attorney General](https://ag.nv.gov/) (Enforces privacy and
 
 ## biometrics
 
-- No national rule found. No Nevada biometric privacy statute found; biometric items are not in NRS 603A.040, and BCLP reports the biometric parts of SB 370 were deleted. Health use of biometrics may still be consumer health data. Looked in: [1](https://nevada.public.law/statutes/nrs_603a.040), [2](https://openagreements.org/practice-guides/privacy/us/nevada)
+- No national rule found. No Nevada biometric privacy statute found; biometric items are not in NRS 603A.040, and BCLP reports the biometric parts of SB 370 were deleted. Health use of biometrics may still be consumer health data. Looked in: [1](https://nevada.public.law/statutes/nrs_603a.040); [2](https://openagreements.org/practice-guides/privacy/us/nevada).
 
 ## assessments-officer
 
-- No national rule found. No data protection assessment or privacy officer requirement found. Looked in: [1](https://openagreements.org/practice-guides/privacy/us/nevada), [2](https://nevada.public.law/statutes/nrs_603a.210)
+- No national rule found. No data protection assessment or privacy officer requirement found. Looked in: [1](https://openagreements.org/practice-guides/privacy/us/nevada); [2](https://nevada.public.law/statutes/nrs_603a.210).
 
 ## opt-out-signals
 
-- No national rule found. The sale opt-out uses a designated request address; no universal opt-out signal requirement found. Looked in: [1](https://nevada.public.law/statutes/nrs_603a.345), [2](https://openagreements.org/practice-guides/privacy/us/nevada)
+- No national rule found. The sale opt-out uses a designated request address; no universal opt-out signal requirement found. Looked in: [1](https://nevada.public.law/statutes/nrs_603a.345); [2](https://openagreements.org/practice-guides/privacy/us/nevada).
 
 ## breach
 
@@ -233,7 +233,7 @@ Authorities: [Nevada Attorney General](https://ag.nv.gov/) (Enforces privacy and
   - Law: Nevada Revised Statutes, NRS 598.948 · [private copy of the text](https://web.archive.org/web/2026id_/https://www.leg.state.nv.us/NRS/NRS-598.html), read 2026-12-29
   - «Not contain a clause by which the contract is automatically renewed»
   - Note: Official NRS text read at the Internet Archive on 29 December 2026; the legislature site refuses automated reading.
-- No national rule found. No general automatic renewal statute found in NRS 598; only the gym and dance studio contract ban. Looked in: [1](https://web.archive.org/web/2026id_/https://www.leg.state.nv.us/NRS/NRS-598.html)
+- No national rule found. No general automatic renewal statute found in NRS 598; only the gym and dance studio contract ban. Looked in: [1](https://web.archive.org/web/2026id_/https://www.leg.state.nv.us/NRS/NRS-598.html).
 
 ## memberships
 
@@ -347,7 +347,7 @@ Authorities: [Nevada Attorney General](https://ag.nv.gov/) (Enforces privacy and
   - Law: Nevada Revised Statutes, NRS 41.600 · [private copy of the text](https://web.archive.org/web/2026id_/https://www.leg.state.nv.us/NRS/NRS-041.html), read 2026-12-29
   - «An action may be brought by any person who is a victim of consumer fraud»
   - Note: Official NRS text read at the Internet Archive on 29 December 2026; the legislature site refuses automated reading.
-- **Not read.** Regulations (NAC) and 2025 session laws outside the NRS chapters read were not checked. Lane v. Allstate was read only as quoted by a law firm; the public case page refused.
+- **Not read.** Regulations (NAC) and 2025 session laws outside the NRS chapters read were not checked. Lane v. Allstate was read only as quoted by a law firm; the public case page refused. Tried: [1](https://www.leg.state.nv.us/).
 
 ## ai
 

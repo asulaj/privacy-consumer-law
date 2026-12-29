@@ -172,7 +172,7 @@ Authorities: [Alabama Attorney General](https://www.alabamaag.gov/) (attorney ge
 
 ## assessments-officer
 
-- No national rule found. The privacy act as enrolled has no data protection assessment or privacy officer duty. Looked in: [1](https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf)
+- No national rule found. The privacy act as enrolled has no data protection assessment or privacy officer duty. Looked in: [1](https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf).
 
 ## opt-out-signals
 
@@ -229,11 +229,11 @@ Authorities: [Alabama Attorney General](https://www.alabamaag.gov/) (attorney ge
 
 ## data-brokers
 
-- No national rule found. No data broker registration or law was found; the privacy act has none. Looked in: [1](https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf)
+- No national rule found. No data broker registration or law was found; the privacy act has none. Looked in: [1](https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf).
 
 ## auto-renewal
 
-- No national rule found. No automatic renewal statute was found by search; the deceptive practices list and home sales section do not address it. Gym contracts have their own law (see memberships). The code could not be searched in full. Looked in: [1](https://web.archive.org/web/20230728214124/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-19-5.htm), [2](https://web.archive.org/web/20230529131052/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/5-19-12.htm)
+- No national rule found. No automatic renewal statute was found by search; the deceptive practices list and home sales section do not address it. Gym contracts have their own law (see memberships). The code could not be searched in full. Looked in: [1](https://web.archive.org/web/20230728214124/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-19-5.htm); [2](https://web.archive.org/web/20230529131052/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/5-19-12.htm).
 
 ## memberships
 

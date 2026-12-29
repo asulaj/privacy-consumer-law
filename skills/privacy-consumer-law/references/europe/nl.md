@@ -528,7 +528,7 @@ Authorities: [Autoriteit Persoonsgegevens](https://www.autoriteitpersoonsgegeven
   - Who: Online marketplaces
   - Law: Burgerlijk Wetboek Boek 6, 230m(3) · [official text](https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005289/2026-12-09_0/xml/BWBR0005289_2026-12-09_0.xml), read 2026-12-29
   - «of de derde die de zaken, diensten of digitale inhoud aanbiedt, al dan niet een handelaar is, op basis van de verklaring van deze derde»
-- **Not read.** Consumer credit and pay-later under Directive (EU) 2023/2225: the Dutch implementation act was not found adopted and BW 7:58 still shows the old exclusions; the bill itself was not read.
+- **Not read.** Consumer credit and pay-later under Directive (EU) 2023/2225: the Dutch implementation act was not found adopted and BW 7:58 still shows the old exclusions; the bill itself was not read. Tried: [1](https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005290/2026-12-09_0/xml/BWBR0005290_2026-12-09_0.xml).
 
 ## ai
 

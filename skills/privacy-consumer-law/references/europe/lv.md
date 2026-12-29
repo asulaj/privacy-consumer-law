@@ -460,7 +460,7 @@ Authorities: [Datu valsts inspekcija](https://www.dvi.gov.lv/lv) (data protectio
 
 ## memberships
 
-- No national rule found. No statute specific to gym or club memberships found; general consumer law and unfair-terms rules apply. Looked in: [1](https://likumi.lv/ta/id/23309), [2](https://likumi.lv/ta/id/266462), [3](https://www.ptac.gov.lv/lv/jaunums/ptac-aicina-pateretajus-ieverot-padomus-sledzot-ligumu-vai-iegadajoties-abonementu-sporta-kluba-pakalpojumu-sanemsanai)
+- No national rule found. No statute specific to gym or club memberships found; general consumer law and unfair-terms rules apply. Looked in: [1](https://likumi.lv/ta/id/23309); [2](https://likumi.lv/ta/id/266462); [3](https://www.ptac.gov.lv/lv/jaunums/ptac-aicina-pateretajus-ieverot-padomus-sledzot-ligumu-vai-iegadajoties-abonementu-sporta-kluba-pakalpojumu-sanemsanai).
 
 ## sector-duties
 
@@ -498,4 +498,4 @@ Authorities: [Datu valsts inspekcija](https://www.dvi.gov.lv/lv) (data protectio
   - Who: all traders
   - Law: Patērētāju tiesību aizsardzības likums, 37. panta 6. daļa · [official text](https://likumi.lv/ta/id/23309), read 2026-12-29
   - «(6) Par tirdzniecības vai pakalpojumu sniegšanas noteikumu pārkāpšanu piemēro naudas sodu fiziskajai personai līdz septiņdesmit naudas soda vienībām, bet juridiskajai personai — no trim līdz divsimt astoņdesmit naudas soda vienībām.»
-- **Not read.** No fine for sending unlawful marketing was found in the Information Society Services Act; where the penalty, if any, sits was not established.
+- **Not read.** No fine for sending unlawful marketing was found in the Information Society Services Act; where the penalty, if any, sits was not established. Tried: [1](https://likumi.lv/ta/id/96619).

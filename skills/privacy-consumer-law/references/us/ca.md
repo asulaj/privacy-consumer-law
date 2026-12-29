@@ -461,7 +461,7 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - «take reasonable steps to ensure that the purchaser is of legal age at the time of purchase or delivery»
   - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
-- **Not read.** The district court orders themselves (SB 976 of 31 December 2024 and August 2026, AB 56 of 21 December 2026) were not opened; their content comes from the Ninth Circuit opinion and a litigation tracker. The Attorney General's SB 976 rules were still proposed.
+- **Not read.** The district court orders themselves (SB 976 of 31 December 2024 and August 2026, AB 56 of 21 December 2026) were not opened; their content comes from the Ninth Circuit opinion and a litigation tracker. The Attorney General's SB 976 rules were still proposed. Tried: [1](https://cdn.ca9.uscourts.gov/datastore/opinions/2025/09/09/25-146.pdf); [2](https://www.isaaccalvo.com/child-privacy-laws/california).
 - *Opinion, not law.* Which parts of the Design Code can be enforced after the March 2026 ruling? Duane C. Pozza (Wiley, 2026-03-24): Age estimation, high-privacy defaults, child-suited notices, monitoring signals and rights tools took effect; data use limits and dark pattern ban stay enjoined. [Injunction on California AADC Partially Vacated](https://www.wiley.law/alert-Injunction-on-California-AADC-Partially-Vacated-Key-Provisions-May-Take-Effect-on-April-2)
 
 ## contract-capacity
@@ -546,7 +546,7 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - «On or before January 1, 2029, or before an operator first makes a companion chatbot publicly available, whichever is later, an operator shall ensure the performance of a child safety audit.»
   - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
-- No national rule found. No duty to appoint a data protection officer found in the CCPA or regulations; assessments and audits are listed as entries. Looked in: [1](https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf), [2](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf)
+- No national rule found. No duty to appoint a data protection officer found in the CCPA or regulations; assessments and audits are listed as entries. Looked in: [1](https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf); [2](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf).
 
 ## opt-out-signals
 

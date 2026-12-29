@@ -21,7 +21,7 @@ Authorities: [Kansas Attorney General, Public Protection Division (county and di
 
 ## comprehensive-privacy
 
-- No national rule found. No general consumer privacy act in the Chapter 50 contents list or the Legislative Research Department list of 2026 laws effective July 1. 2025 session list not opened. Looked in: [1](https://www.ksrevisor.gov/statutes/ksa_ch50.html), [2](https://klrd.gov/wp-content/uploads/2026/11/Laws-Effective-July-1-2026.pdf)
+- No national rule found. No general consumer privacy act in the Chapter 50 contents list or the Legislative Research Department list of 2026 laws effective July 1. 2025 session list not opened. Looked in: [1](https://www.ksrevisor.gov/statutes/ksa_ch50.html); [2](https://klrd.gov/wp-content/uploads/2026/11/Laws-Effective-July-1-2026.pdf).
 
 ## sensitive-data
 
@@ -36,7 +36,7 @@ Authorities: [Kansas Attorney General, Public Protection Division (county and di
 
 ## minors-privacy
 
-- No national rule found. No general minors' data law in Chapter 50 or the 2026 list. School student data statutes (chapter 72) not reviewed. Looked in: [1](https://www.ksrevisor.gov/statutes/ksa_ch50.html), [2](https://klrd.gov/wp-content/uploads/2026/11/Laws-Effective-July-1-2026.pdf)
+- No national rule found. No general minors' data law in Chapter 50 or the 2026 list. School student data statutes (chapter 72) not reviewed. Looked in: [1](https://www.ksrevisor.gov/statutes/ksa_ch50.html); [2](https://klrd.gov/wp-content/uploads/2026/11/Laws-Effective-July-1-2026.pdf).
 
 ## minors-online
 
@@ -66,15 +66,15 @@ Authorities: [Kansas Attorney General, Public Protection Division (county and di
 
 ## biometrics
 
-- No national rule found. No biometric privacy statute in Chapter 50; the breach definition of personal information lists no biometric data. Looked in: [1](https://www.ksrevisor.gov/statutes/ksa_ch50.html), [2](https://www.ksrevisor.gov/statutes/chapters/ch50/050_007a_0001.html)
+- No national rule found. No biometric privacy statute in Chapter 50; the breach definition of personal information lists no biometric data. Looked in: [1](https://www.ksrevisor.gov/statutes/ksa_ch50.html); [2](https://www.ksrevisor.gov/statutes/chapters/ch50/050_007a_0001.html).
 
 ## assessments-officer
 
-- No national rule found. No duty to do data protection assessments or appoint a privacy officer found; only the reasonable security duty in K.S.A. 50-6,139b. Looked in: [1](https://www.ksrevisor.gov/statutes/ksa_ch50.html), [2](https://klrd.gov/wp-content/uploads/2026/11/Laws-Effective-July-1-2026.pdf)
+- No national rule found. No duty to do data protection assessments or appoint a privacy officer found; only the reasonable security duty in K.S.A. 50-6,139b. Looked in: [1](https://www.ksrevisor.gov/statutes/ksa_ch50.html); [2](https://klrd.gov/wp-content/uploads/2026/11/Laws-Effective-July-1-2026.pdf).
 
 ## opt-out-signals
 
-- No national rule found. No law on browser opt-out signals found. Looked in: [1](https://www.ksrevisor.gov/statutes/ksa_ch50.html), [2](https://klrd.gov/wp-content/uploads/2026/11/Laws-Effective-July-1-2026.pdf)
+- No national rule found. No law on browser opt-out signals found. Looked in: [1](https://www.ksrevisor.gov/statutes/ksa_ch50.html); [2](https://klrd.gov/wp-content/uploads/2026/11/Laws-Effective-July-1-2026.pdf).
 
 ## breach
 
@@ -112,7 +112,7 @@ Authorities: [Kansas Attorney General, Public Protection Division (county and di
 
 ## data-brokers
 
-- No national rule found. No data broker registration or regulation law found. Looked in: [1](https://www.ksrevisor.gov/statutes/ksa_ch50.html), [2](https://klrd.gov/wp-content/uploads/2026/11/Laws-Effective-July-1-2026.pdf)
+- No national rule found. No data broker registration or regulation law found. Looked in: [1](https://www.ksrevisor.gov/statutes/ksa_ch50.html); [2](https://klrd.gov/wp-content/uploads/2026/11/Laws-Effective-July-1-2026.pdf).
 
 ## auto-renewal
 
@@ -123,7 +123,7 @@ Authorities: [Kansas Attorney General, Public Protection Division (county and di
 
 ## memberships
 
-- No national rule found. No health club, gym or membership contract article in Chapter 50. The general KCPA and door-to-door rules apply. Looked in: [1](https://www.ksrevisor.gov/statutes/ksa_ch50.html), [2](https://klrd.gov/wp-content/uploads/2026/11/Laws-Effective-July-1-2026.pdf)
+- No national rule found. No health club, gym or membership contract article in Chapter 50. The general KCPA and door-to-door rules apply. Looked in: [1](https://www.ksrevisor.gov/statutes/ksa_ch50.html); [2](https://klrd.gov/wp-content/uploads/2026/11/Laws-Effective-July-1-2026.pdf).
 
 ## cooling-off
 

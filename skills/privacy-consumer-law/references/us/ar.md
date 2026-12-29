@@ -31,7 +31,7 @@ Authorities: [Arkansas Attorney General, Public Protection](https://arkansasag.g
 
 ## comprehensive-privacy
 
-- No national rule found. No general consumer privacy law found: title 4 has only sectoral privacy chapters; Act 952 covers children and teens only. Later bills not all reviewed. Looked in: [1](https://unicourt.github.io/cic-code-ar/transforms/ar/ocar/r76/gov.ar.code.title.04.html), [2](https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT952.pdf), [3](https://www.bytebacklaw.com/2025/04/arkansas-legislature-passes-children-and-teens-online-privacy-protection-act/)
+- No national rule found. No general consumer privacy law found: title 4 has only sectoral privacy chapters; Act 952 covers children and teens only. Later bills not all reviewed. Looked in: [1](https://unicourt.github.io/cic-code-ar/transforms/ar/ocar/r76/gov.ar.code.title.04.html); [2](https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT952.pdf); [3](https://www.bytebacklaw.com/2025/04/arkansas-legislature-passes-children-and-teens-online-privacy-protection-act/).
 
 ## sensitive-data
 
@@ -125,11 +125,11 @@ Authorities: [Arkansas Attorney General, Public Protection](https://arkansasag.g
 
 ## assessments-officer
 
-- No national rule found. No data protection assessment or privacy officer duty found. Act 900 quarterly audits are enjoined (see minors-online). Looked in: [1](https://unicourt.github.io/cic-code-ar/transforms/ar/ocar/r76/gov.ar.code.title.04.html), [2](https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT952.pdf)
+- No national rule found. No data protection assessment or privacy officer duty found. Act 900 quarterly audits are enjoined (see minors-online). Looked in: [1](https://unicourt.github.io/cic-code-ar/transforms/ar/ocar/r76/gov.ar.code.title.04.html); [2](https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT952.pdf).
 
 ## opt-out-signals
 
-- No national rule found. No law requiring browser opt-out signals found. Looked in: [1](https://unicourt.github.io/cic-code-ar/transforms/ar/ocar/r76/gov.ar.code.title.04.html), [2](https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT952.pdf)
+- No national rule found. No law requiring browser opt-out signals found. Looked in: [1](https://unicourt.github.io/cic-code-ar/transforms/ar/ocar/r76/gov.ar.code.title.04.html); [2](https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT952.pdf).
 
 ## breach
 
@@ -169,7 +169,7 @@ Authorities: [Arkansas Attorney General, Public Protection](https://arkansasag.g
 
 ## data-brokers
 
-- No national rule found. No data broker registration law found in title 4 (2020 copy) or in searches. Looked in: [1](https://unicourt.github.io/cic-code-ar/transforms/ar/ocar/r76/gov.ar.code.title.04.html)
+- No national rule found. No data broker registration law found in title 4 (2020 copy) or in searches. Looked in: [1](https://unicourt.github.io/cic-code-ar/transforms/ar/ocar/r76/gov.ar.code.title.04.html).
 
 ## auto-renewal
 

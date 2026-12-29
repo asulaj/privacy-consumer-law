@@ -21,7 +21,7 @@ Authorities: [Arizona Attorney General](https://www.azag.gov/consumer) (attorney
 
 ## comprehensive-privacy
 
-- No national rule found. No comprehensive consumer privacy act in the indexes of titles 18 and 44. Looked in: [1](https://www.azleg.gov/arsDetail/?title=18), [2](https://www.azleg.gov/arsDetail/?title=44)
+- No national rule found. No comprehensive consumer privacy act in the indexes of titles 18 and 44. Looked in: [1](https://www.azleg.gov/arsDetail/?title=18); [2](https://www.azleg.gov/arsDetail/?title=44).
 
 ## sensitive-data
 
@@ -46,7 +46,7 @@ Authorities: [Arizona Attorney General](https://www.azag.gov/consumer) (attorney
 
 ## minors-privacy
 
-- No national rule found. No general children's or teens' data privacy law found in titles 18 and 44; only the age-check duty under minors-online. Education titles (student data) were not searched. Looked in: [1](https://www.azleg.gov/arsDetail/?title=18), [2](https://www.azleg.gov/arsDetail/?title=44)
+- No national rule found. No general children's or teens' data privacy law found in titles 18 and 44; only the age-check duty under minors-online. Education titles (student data) were not searched. Looked in: [1](https://www.azleg.gov/arsDetail/?title=18); [2](https://www.azleg.gov/arsDetail/?title=44).
 
 ## minors-online
 
@@ -85,11 +85,11 @@ Authorities: [Arizona Attorney General](https://www.azag.gov/consumer) (attorney
 
 ## assessments-officer
 
-- No national rule found. No duty to do impact assessments, appoint a privacy officer or keep a written security program found for private businesses; record disposal duties exist (44-7601). Looked in: [1](https://www.azleg.gov/arsDetail/?title=18), [2](https://www.azleg.gov/arsDetail/?title=44)
+- No national rule found. No duty to do impact assessments, appoint a privacy officer or keep a written security program found for private businesses; record disposal duties exist (44-7601). Looked in: [1](https://www.azleg.gov/arsDetail/?title=18); [2](https://www.azleg.gov/arsDetail/?title=44).
 
 ## opt-out-signals
 
-- No national rule found. No duty to honour browser opt-out signals. Looked in: [1](https://www.azleg.gov/arsDetail/?title=18), [2](https://www.azleg.gov/arsDetail/?title=44)
+- No national rule found. No duty to honour browser opt-out signals. Looked in: [1](https://www.azleg.gov/arsDetail/?title=18); [2](https://www.azleg.gov/arsDetail/?title=44).
 
 ## breach
 
@@ -141,11 +141,11 @@ Authorities: [Arizona Attorney General](https://www.azag.gov/consumer) (attorney
 
 ## data-brokers
 
-- No national rule found. No data broker registration found. Looked in: [1](https://www.azleg.gov/arsDetail/?title=44), [2](https://www.azleg.gov/arsDetail/?title=18)
+- No national rule found. No data broker registration found. Looked in: [1](https://www.azleg.gov/arsDetail/?title=44); [2](https://www.azleg.gov/arsDetail/?title=18).
 
 ## auto-renewal
 
-- No national rule found. No general automatic renewal statute found in the title 44 index; the Consumer Fraud Act and federal law apply. Looked in: [1](https://www.azleg.gov/arsDetail/?title=44)
+- No national rule found. No general automatic renewal statute found in the title 44 index; the Consumer Fraud Act and federal law apply. Looked in: [1](https://www.azleg.gov/arsDetail/?title=44).
 
 ## memberships
 
@@ -285,4 +285,4 @@ Authorities: [Arizona Attorney General](https://www.azag.gov/consumer) (attorney
 
 ## ai
 
-- No national rule found. No enacted consumer chatbot or automated-decision law found in titles 18 and 44. Looked in: [1](https://www.azleg.gov/arsDetail/?title=18), [2](https://www.azleg.gov/arsDetail/?title=44)
+- No national rule found. No enacted consumer chatbot or automated-decision law found in titles 18 and 44. Looked in: [1](https://www.azleg.gov/arsDetail/?title=18); [2](https://www.azleg.gov/arsDetail/?title=44).

@@ -192,15 +192,15 @@ Authorities: [Montana Department of Justice, Office of Consumer Protection](http
 
 ## data-brokers
 
-- No national rule found. No data broker registration found in title 30, chapter 14. Looked in: [1](https://leg.mt.gov/bills/mca/title_0300/chapter_0140/parts_index.html)
+- No national rule found. No data broker registration found in title 30, chapter 14. Looked in: [1](https://leg.mt.gov/bills/mca/title_0300/chapter_0140/parts_index.html).
 
 ## auto-renewal
 
-- No national rule found. No general automatic renewal statute found in title 30, chapter 14 or in 2025 session laws volume 1 (volume 2 could not be parsed). Looked in: [1](https://leg.mt.gov/bills/mca/title_0300/chapter_0140/parts_index.html), [2](https://archive.legmt.gov/content/Publications/sales/2025SessionLaws_VOL1.pdf)
+- No national rule found. No general automatic renewal statute found in title 30, chapter 14 or in 2025 session laws volume 1 (volume 2 could not be parsed). Looked in: [1](https://leg.mt.gov/bills/mca/title_0300/chapter_0140/parts_index.html); [2](https://archive.legmt.gov/content/Publications/sales/2025SessionLaws_VOL1.pdf).
 
 ## memberships
 
-- No national rule found. No health club or studio contract law found in title 30, chapter 14; the solicitation and telemarketing rules may apply. Looked in: [1](https://leg.mt.gov/bills/mca/title_0300/chapter_0140/parts_index.html), [2](https://archive.legmt.gov/content/Publications/sales/2025SessionLaws_VOL1.pdf)
+- No national rule found. No health club or studio contract law found in title 30, chapter 14; the solicitation and telemarketing rules may apply. Looked in: [1](https://leg.mt.gov/bills/mca/title_0300/chapter_0140/parts_index.html); [2](https://archive.legmt.gov/content/Publications/sales/2025SessionLaws_VOL1.pdf).
 
 ## cooling-off
 
@@ -219,7 +219,7 @@ Authorities: [Montana Department of Justice, Office of Consumer Protection](http
 
 ## pricing
 
-- No national rule found. No junk fee, total price or price gouging rule found in title 30, chapter 14; deceptive price claims fall under the general ban on deception. Other titles were not searched. Looked in: [1](https://leg.mt.gov/bills/mca/title_0300/chapter_0140/parts_index.html)
+- No national rule found. No junk fee, total price or price gouging rule found in title 30, chapter 14; deceptive price claims fall under the general ban on deception. Other titles were not searched. Looked in: [1](https://leg.mt.gov/bills/mca/title_0300/chapter_0140/parts_index.html).
 
 ## gift-cards
 

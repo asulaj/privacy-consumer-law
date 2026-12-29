@@ -83,7 +83,7 @@ Authorities: [Datatilsynet (Norwegian Data Protection Authority)](https://www.da
   - Law: Forskrift om forbud mot markedsføring av visse næringsmidler særlig rettet mot barn, FOR-2025-04-25-684, §§ 2, 4 · [official text](https://lovdata.no/dokument/SF/forskrift/2025-04-25-684), read 2026-12-29
   - «Markedsføring av produkter omfattet av vedlegg I særlig rettet mot barn, er forbudt.»
   - Note: In force since 25 October 2025. An amendment with a 1 January 2027 date was reported by a search result; not read.
-- **Not read.** regjeringen.no refused access (403). Read Prop. 40 L for who carries the duty, age checks, covered platforms, start date and any change to the data consent age.
+- **Not read.** regjeringen.no refused access (403). Read Prop. 40 L for who carries the duty, age checks, covered platforms, start date and any change to the data consent age. Tried: [1](https://www.regjeringen.no/no/dokumenter/prop.-40-l-20262027/id3197528/).
 - *Opinion, not law.* Can Norway impose its own social media age limit alongside the DSA and the e-commerce directive? Amanda Johnson (Advokatfirmaet Selmer, 2026-06): With a colleague's help: the DSA's full harmonisation and the e-commerce directive's country-of-origin principle make it uncertain; the ministry argues the DSA does not expressly forbid national limits, and any law would have to name the covered platforms. [Mindreårige på sosiale medier: aldersgrense og skjerpede krav til alderskontroll](https://lod.lovdata.no/article/2026/06/Mindre%C3%A5rige%20p%C3%A5%20sosiale%20medier%20aldersgrense%20og%20skjerpede%20krav%20til%20alderskontroll)
 
 ## dpo
@@ -203,7 +203,7 @@ Authorities: [Datatilsynet (Norwegian Data Protection Authority)](https://www.da
 
 ## deceased
 
-- No national rule found. Read the Personal Data Act and its regulation: no rule extends data protection to deceased persons. Looked in: [1](https://lovdata.no/dokument/NL/lov/2018-06-15-38), [2](https://lovdata.no/dokument/SF/forskrift/2018-06-15-876)
+- No national rule found. Read the Personal Data Act and its regulation: no rule extends data protection to deceased persons. Looked in: [1](https://lovdata.no/dokument/NL/lov/2018-06-15-38); [2](https://lovdata.no/dokument/SF/forskrift/2018-06-15-876).
 
 ## privacy-sanctions
 

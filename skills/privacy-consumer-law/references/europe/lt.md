@@ -62,7 +62,7 @@ Authorities: [Valstybinė duomenų apsaugos inspekcija](https://vdai.lrv.lt) (da
 
 ## dpo
 
-- No national rule found. The data protection act adds no DPO duty or qualification beyond GDPR art. 37-39; DPO is mentioned only as consulted in employer checks (art. 5(2)). Looked in: [1](https://e-seimas.lrs.lt/rs/actualedition/TAIS.29193/gDPIchjsXH/format/ISO_PDF/)
+- No national rule found. The data protection act adds no DPO duty or qualification beyond GDPR art. 37-39; DPO is mentioned only as consulted in employer checks (art. 5(2)). Looked in: [1](https://e-seimas.lrs.lt/rs/actualedition/TAIS.29193/gDPIchjsXH/format/ISO_PDF/).
 
 ## special-data
 
@@ -112,7 +112,7 @@ Authorities: [Valstybinė duomenų apsaugos inspekcija](https://vdai.lrv.lt) (da
   - Who: employers
   - Law: VDAI direktoriaus įsakymas Nr. 1T-35 (1.12.E), PDAV operacijų sąrašas, sąrašo 10 p. · [official text](https://e-seimas.lrs.lt/rs/legalact/TAD/bf815bd2469811e98bc2ba0c0453c004/), read 2026-12-29
   - «10 . Darbuotojų asmens duomenų tvarkymas stebėsenos ar kontrolės tikslais: asmens vaizdo ir (ar) garso duomenų tvarkymas darbo vietoje ir (ar) duomenų valdytojo patalpose ar teritorijose, kuriose dirba jo darbuotojai; asmens duomenų, susijusių su darbuotojų, komunikacijos, elgesio, vietos ar judėjimo stebėsena, tvarkymas.»
-- **Not read.** Labour Code text not obtained (framed page; e-TAR answered 403). Pay in job advertisements and the 2026 pay transparency amendments are unverified.
+- **Not read.** Labour Code text not obtained (framed page; e-TAR answered 403). Pay in job advertisements and the 2026 pay transparency amendments are unverified. Tried: [1](https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/10c6bfd07bd511e6a0f68fd135e6f40c/asr); [2](https://www.e-tar.lt/portal/lt/legalAct/f6d686707e7011e6b969d7ae07280e89/QZMcZkCqeK).
 
 ## deceased
 
@@ -177,7 +177,7 @@ Authorities: [Valstybinė duomenų apsaugos inspekcija](https://vdai.lrv.lt) (da
   - Who: anyone sending marketing
   - Law: Elektroninių ryšių įstatymas Nr. IX-2135, 81 str. 3 d. · [official text](https://e-seimas.lrs.lt/rs/actualedition/TAIS.232036/yKSdaMhNHE/format/ISO_PDF/), read 2026-12-29
   - «Draudžiama tiesioginės rinkodaros tikslu siųsti elektroninio pašto pranešimus slepiant siuntėjo, kurio vardu informacija siunčiama, tapatybę pažeidžiant Informacinės visuomenės paslaugų įstatyme nustatytus reikalavimus, nenurodant galiojančio adreso … arba pranešimus, kuriais gavėjai skatinami apsilankyti interneto svetainėse, neatitinkančiose Informacinės visuomenės paslaugų įstatyme nustatytų reikalavimų.»
-- **Not read.** The fine for a purely domestic unlawful marketing message (outside art. 90(8), perhaps in the Administrative Offences Code) was not located.
+- **Not read.** The fine for a purely domestic unlawful marketing message (outside art. 90(8), perhaps in the Administrative Offences Code) was not located. Tried: [1](https://e-seimas.lrs.lt/rs/actualedition/TAIS.232036/yKSdaMhNHE/format/ISO_PDF/).
 
 ## consumer-definition
 
@@ -484,7 +484,7 @@ Authorities: [Valstybinė duomenų apsaugos inspekcija](https://vdai.lrv.lt) (da
   - Who: AI providers and deployers
   - Law: Alkas.lt: nauja DI priežiūros tvarka, DI priežiūros įstatymas (2026-12-01) · [**secondary source, law not read**](https://alkas.lt/2026/12/27/nauja-di-prieziuros-tvarka-ka-turi-zinoti-gyventojai-ir-verslas/), read 2026-12-29
   - «Pagal naująjį įstatymą Ryšių reguliavimo tarnyba (RRT) taps pagrindiniu kontaktiniu punktu, koordinuos rinkos priežiūros institucijų veiklą ir stebės, kaip laikomasi DI akto skaidrumo reikalavimų.»
-- **Not read.** Both official pages answered 403; the text of the AI supervision law was not read.
+- **Not read.** Both official pages answered 403; the text of the AI supervision law was not read. Tried: [1](https://www.lrs.lt/sip/portal.show?p_r=35435&p_k=1&p_t=296362); [2](https://eimin.lrv.lt/lt/ziniasklaidai/naujienos/seimas-prieme-dirbtinio-intelekto-prieziuros-istatyma-tWA0/).
 
 ## consumer-sanctions
 

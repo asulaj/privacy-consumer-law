@@ -22,7 +22,7 @@ Authorities: [Idaho Office of the Attorney General, Consumer Protection Division
 
 ## comprehensive-privacy
 
-- No national rule found. No comprehensive consumer privacy law found in title 48 or 28 or on the attorney general's consumer pages. The official code and session laws could not be reached. Looked in: [1](https://www.legalfix.com/statutes/state-codes/idaho/title-48), [2](https://www.legalfix.com/statutes/state-codes/idaho/title-28/chapter-51), [3](https://www.ag.idaho.gov/consumer-protection/)
+- No national rule found. No comprehensive consumer privacy law found in title 48 or 28 or on the attorney general's consumer pages. The official code and session laws could not be reached. Looked in: [1](https://www.legalfix.com/statutes/state-codes/idaho/title-48); [2](https://www.legalfix.com/statutes/state-codes/idaho/title-28/chapter-51); [3](https://www.ag.idaho.gov/consumer-protection/).
 
 ## sensitive-data
 
@@ -34,7 +34,7 @@ Authorities: [Idaho Office of the Attorney General, Consumer Protection Division
 
 ## minors-privacy
 
-- No national rule found. No general rule on selling minors' data found; see the social media act for covered platforms. Looked in: [1](https://www.legalfix.com/statutes/state-codes/idaho/title-48)
+- No national rule found. No general rule on selling minors' data found; see the social media act for covered platforms. Looked in: [1](https://www.legalfix.com/statutes/state-codes/idaho/title-48).
 
 ## minors-online
 
@@ -90,15 +90,15 @@ Authorities: [Idaho Office of the Attorney General, Consumer Protection Division
 
 ## biometrics
 
-- No national rule found. No biometric privacy chapter in title 48. Looked in: [1](https://www.legalfix.com/statutes/state-codes/idaho/title-48)
+- No national rule found. No biometric privacy chapter in title 48. Looked in: [1](https://www.legalfix.com/statutes/state-codes/idaho/title-48).
 
 ## assessments-officer
 
-- No national rule found. No duty of privacy assessment, officer or written security programme found for ordinary businesses. Looked in: [1](https://www.legalfix.com/statutes/state-codes/idaho/title-48)
+- No national rule found. No duty of privacy assessment, officer or written security programme found for ordinary businesses. Looked in: [1](https://www.legalfix.com/statutes/state-codes/idaho/title-48).
 
 ## opt-out-signals
 
-- No national rule found. No browser opt-out signal duty found. Looked in: [1](https://www.legalfix.com/statutes/state-codes/idaho/title-48)
+- No national rule found. No browser opt-out signal duty found. Looked in: [1](https://www.legalfix.com/statutes/state-codes/idaho/title-48).
 
 ## breach
 
@@ -132,7 +132,7 @@ Authorities: [Idaho Office of the Attorney General, Consumer Protection Division
 
 ## data-brokers
 
-- No national rule found. No data broker registration chapter in title 48. Looked in: [1](https://www.legalfix.com/statutes/state-codes/idaho/title-48)
+- No national rule found. No data broker registration chapter in title 48. Looked in: [1](https://www.legalfix.com/statutes/state-codes/idaho/title-48).
 
 ## auto-renewal
 
@@ -159,7 +159,7 @@ Authorities: [Idaho Office of the Attorney General, Consumer Protection Division
 
 ## memberships
 
-- No national rule found. No health club or studio contract law found in title 48 or the attorney general's manual; door-to-door and auto-renewal rules may apply. Looked in: [1](https://www.legalfix.com/statutes/state-codes/idaho/title-48), [2](https://www.ag.idaho.gov/content/uploads/2018/04/ConsumerProtectionManual.pdf#page=41)
+- No national rule found. No health club or studio contract law found in title 48 or the attorney general's manual; door-to-door and auto-renewal rules may apply. Looked in: [1](https://www.legalfix.com/statutes/state-codes/idaho/title-48); [2](https://www.ag.idaho.gov/content/uploads/2018/04/ConsumerProtectionManual.pdf#page=41).
 
 ## cooling-off
 
@@ -194,7 +194,7 @@ Authorities: [Idaho Office of the Attorney General, Consumer Protection Division
 
 ## gift-cards
 
-- No national rule found. No gift card expiry or fee statute found in title 48 or the manual. Looked in: [1](https://www.legalfix.com/statutes/state-codes/idaho/title-48), [2](https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-6), [3](https://www.ag.idaho.gov/content/uploads/2018/04/ConsumerProtectionManual.pdf#page=41)
+- No national rule found. No gift card expiry or fee statute found in title 48 or the manual. Looked in: [1](https://www.legalfix.com/statutes/state-codes/idaho/title-48); [2](https://www.legalfix.com/statutes/state-codes/idaho/title-48/chapter-6); [3](https://www.ag.idaho.gov/content/uploads/2018/04/ConsumerProtectionManual.pdf#page=41).
 
 ## marketing
 

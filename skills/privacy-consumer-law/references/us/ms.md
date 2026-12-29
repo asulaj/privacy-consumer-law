@@ -21,7 +21,7 @@ Authorities: [Mississippi Attorney General, Consumer Protection Division](https:
 
 ## comprehensive-privacy
 
-- No national rule found. No general consumer privacy act found. SB 2015 and HB 1051 (2026) died in committee; earlier bills also died. Looked in: [1](https://billstatus.lbo.ms.gov/sessions/2026/measures/print?scope=current&allResults=true&sort=number&pageSize=50), [2](https://billstatus.lbo.ms.gov/sessions/2023/measures/print?scope=current&allResults=true&sort=number&pageSize=50)
+- No national rule found. No general consumer privacy act found. SB 2015 and HB 1051 (2026) died in committee; earlier bills also died. Looked in: [1](https://billstatus.lbo.ms.gov/sessions/2026/measures/print?scope=current&allResults=true&sort=number&pageSize=50); [2](https://billstatus.lbo.ms.gov/sessions/2023/measures/print?scope=current&allResults=true&sort=number&pageSize=50).
 
 ## sensitive-data
 
@@ -107,15 +107,15 @@ Authorities: [Mississippi Attorney General, Consumer Protection Division](https:
 
 ## biometrics
 
-- No national rule found. No biometric privacy statute found; the 2023 Biometric Identifiers Privacy Act bill died in committee. Looked in: [1](https://billstatus.lbo.ms.gov/sessions/2023/measures/print?scope=current&allResults=true&sort=number&pageSize=50), [2](https://billstatus.lbo.ms.gov/sessions/2026/measures/print?scope=current&allResults=true&sort=number&pageSize=50)
+- No national rule found. No biometric privacy statute found; the 2023 Biometric Identifiers Privacy Act bill died in committee. Looked in: [1](https://billstatus.lbo.ms.gov/sessions/2023/measures/print?scope=current&allResults=true&sort=number&pageSize=50); [2](https://billstatus.lbo.ms.gov/sessions/2026/measures/print?scope=current&allResults=true&sort=number&pageSize=50).
 
 ## assessments-officer
 
-- No national rule found. No general duty of data protection assessments or privacy officer found. The minors act asks for a harm-mitigation strategy (see minors-online). Looked in: [1](https://billstatus.lbo.ms.gov/sessions/2026/measures/print?scope=current&allResults=true&sort=number&pageSize=50), [2](https://billstatus.ls.state.ms.us/documents/2024/html/HB/1100-1199/HB1126SG.htm)
+- No national rule found. No general duty of data protection assessments or privacy officer found. The minors act asks for a harm-mitigation strategy (see minors-online). Looked in: [1](https://billstatus.lbo.ms.gov/sessions/2026/measures/print?scope=current&allResults=true&sort=number&pageSize=50); [2](https://billstatus.ls.state.ms.us/documents/2024/html/HB/1100-1199/HB1126SG.htm).
 
 ## opt-out-signals
 
-- No national rule found. No law requiring browser opt-out signals found. Looked in: [1](https://billstatus.lbo.ms.gov/sessions/2026/measures/print?scope=current&allResults=true&sort=number&pageSize=50)
+- No national rule found. No law requiring browser opt-out signals found. Looked in: [1](https://billstatus.lbo.ms.gov/sessions/2026/measures/print?scope=current&allResults=true&sort=number&pageSize=50).
 
 ## breach
 
@@ -150,11 +150,11 @@ Authorities: [Mississippi Attorney General, Consumer Protection Division](https:
 
 ## data-brokers
 
-- No national rule found. No data broker registration law found in the bill lists searched. Looked in: [1](https://billstatus.lbo.ms.gov/sessions/2025/measures/print?scope=current&allResults=true&sort=number&pageSize=50), [2](https://billstatus.lbo.ms.gov/sessions/2026/measures/print?scope=current&allResults=true&sort=number&pageSize=50)
+- No national rule found. No data broker registration law found in the bill lists searched. Looked in: [1](https://billstatus.lbo.ms.gov/sessions/2025/measures/print?scope=current&allResults=true&sort=number&pageSize=50); [2](https://billstatus.lbo.ms.gov/sessions/2026/measures/print?scope=current&allResults=true&sort=number&pageSize=50).
 
 ## auto-renewal
 
-- No national rule found. No automatic renewal law found. HB 378, HB 511, HB 987 and SB 2392 (2026) died in committee. Looked in: [1](https://billstatus.lbo.ms.gov/sessions/2026/measures/print?scope=current&allResults=true&sort=number&pageSize=50), [2](https://unicourt.github.io/cic-code-ms/transforms/ms/ocms/r72/gov.ms.code.title.75.html)
+- No national rule found. No automatic renewal law found. HB 378, HB 511, HB 987 and SB 2392 (2026) died in committee. Looked in: [1](https://billstatus.lbo.ms.gov/sessions/2026/measures/print?scope=current&allResults=true&sort=number&pageSize=50); [2](https://unicourt.github.io/cic-code-ms/transforms/ms/ocms/r72/gov.ms.code.title.75.html).
 
 ## memberships
 
@@ -216,7 +216,7 @@ Authorities: [Mississippi Attorney General, Consumer Protection Division](https:
 
 ## gift-cards
 
-- No national rule found. No state gift card statute found in the consumer chapter copy or these bill lists; federal rules apply. Unclaimed-property treatment not checked. Looked in: [1](https://unicourt.github.io/cic-code-ms/transforms/ms/ocms/r72/gov.ms.code.title.75.html), [2](https://billstatus.lbo.ms.gov/sessions/2024/measures/print?scope=current&allResults=true&sort=number&pageSize=50), [3](https://billstatus.lbo.ms.gov/sessions/2025/measures/print?scope=current&allResults=true&sort=number&pageSize=50), [4](https://billstatus.lbo.ms.gov/sessions/2026/measures/print?scope=current&allResults=true&sort=number&pageSize=50)
+- No national rule found. No state gift card statute found in the consumer chapter copy or these bill lists; federal rules apply. Unclaimed-property treatment not checked. Looked in: [1](https://unicourt.github.io/cic-code-ms/transforms/ms/ocms/r72/gov.ms.code.title.75.html); [2](https://billstatus.lbo.ms.gov/sessions/2024/measures/print?scope=current&allResults=true&sort=number&pageSize=50); [3](https://billstatus.lbo.ms.gov/sessions/2025/measures/print?scope=current&allResults=true&sort=number&pageSize=50); [4](https://billstatus.lbo.ms.gov/sessions/2026/measures/print?scope=current&allResults=true&sort=number&pageSize=50).
 
 ## marketing
 

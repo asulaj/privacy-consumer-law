@@ -139,7 +139,7 @@ Authorities: [Informacijski pooblaščenec (IP)](https://www.ip-rs.si/) (data pr
   - Law: Zakon o varstvu osebnih podatkov (ZVOP-2), UL RS 163/22, amended 40/25, 10/26, 23(3) · [official text](https://pisrs.si/api/datoteke/integracije/463380378), read 2026-12-29
   - «je prepovedana hramba, pri kateri fizična lokacija hrambe teh podatkov ni znana v vseh fazah hrambe in obdelave»
   - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
-- **Not read.** Health-record laws (patient rights, health databases, what a private provider must keep in Slovenia) and rules on the EMŠO personal number outside ZVOP-2 were not read.
+- **Not read.** Health-record laws (patient rights, health databases, what a private provider must keep in Slovenia) and rules on the EMŠO personal number outside ZVOP-2 were not read. Tried: [1](https://pisrs.si/api/datoteke/integracije/463380378).
 
 ## dpia-list
 
@@ -243,7 +243,7 @@ Authorities: [Informacijski pooblaščenec (IP)](https://www.ip-rs.si/) (data pr
   - Law: Zakon o varstvu osebnih podatkov (ZVOP-2), UL RS 163/22, amended 40/25, 10/26, 101(1) · [official text](https://pisrs.si/api/datoteke/integracije/463380378), read 2026-12-29
   - «če se posnetki videonadzora hranijo več kot eno leto od trenutka nastanka posnetka»
   - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
-- **Not read.** The current official Criminal Code text (art. 143) was not read; the entry relies on a private copy of an older consolidation.
+- **Not read.** The current official Criminal Code text (art. 143) was not read; the entry relies on a private copy of an older consolidation. Tried: [1](https://zakonodaja.com/zakon/kz-1/143-clen-zloraba-osebnih-podatkov).
 
 ## cookies
 
@@ -299,7 +299,7 @@ Authorities: [Informacijski pooblaščenec (IP)](https://www.ip-rs.si/) (data pr
   - Law: Zakon o elektronskem poslovanju na trgu (ZEPT-UPB2), UL RS 96/09, 6(1) · [official text](https://pisrs.si/api/uradni-list/objava/u2009096.pdf), read 2026-12-29
   - «prejemnik storitve vnaprej soglaša s pošiljanjem, – je komercialno sporočilo kot tako jasno razpoznavno»
   - Note: Read in the Uradni list original publication on PISRS.
-- **Not read.** ZEKom-2 was read in its 2022 publication; its later amendments by other acts and the pending 2026 draft amendment were not opened. The media act (influencer marketing) was not read.
+- **Not read.** ZEKom-2 was read in its 2022 publication; its later amendments by other acts and the pending 2026 draft amendment were not opened. The media act (influencer marketing) was not read. Tried: [1](https://pisrs.si/api/uradni-list/objava/u2022130.pdf).
 
 ## consumer-definition
 
@@ -633,7 +633,7 @@ Authorities: [Informacijski pooblaščenec (IP)](https://www.ip-rs.si/) (data pr
   - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 101 · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
   - «Če je obstoj nepravilnosti pri opravljeni storitvi sporen, podjetje o tem pisno obvesti potrošnika v osmih dneh od prejema zahtevka potrošnika.»
   - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
-- **Not read.** The out-of-court consumer dispute act (whether a trader must take part or say so) was not read.
+- **Not read.** The out-of-court consumer dispute act (whether a trader must take part or say so) was not read. Tried: [1](https://pisrs.si/api/datoteke/integracije/463380378).
 
 ## language
 
@@ -681,7 +681,7 @@ Authorities: [Informacijski pooblaščenec (IP)](https://www.ip-rs.si/) (data pr
 
 ## memberships
 
-- No national rule found. No specific consumer rule on gym or club membership contracts found in ZVPot-1; general service, unfair-term and prepayment rules apply. Looked in: [1](https://pisrs.si/api/datoteke/integracije/662423161), [2](https://pisrs.si/api/uradni-list/objava/u2001083.pdf)
+- No national rule found. No specific consumer rule on gym or club membership contracts found in ZVPot-1; general service, unfair-term and prepayment rules apply. Looked in: [1](https://pisrs.si/api/datoteke/integracije/662423161); [2](https://pisrs.si/api/uradni-list/objava/u2001083.pdf).
 
 ## sector-duties
 

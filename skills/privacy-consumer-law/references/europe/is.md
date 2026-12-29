@@ -44,7 +44,7 @@ Authorities: [Persónuvernd](https://island.is/s/personuvernd) (Data protection 
   - Law: Lögræðislög nr. 71/1997 (summarised by island.is), island.is page · [official text](https://island.is/loegraedi-sjalfraedi-og-fjarraedi), read 2026-12-29
   - «Einstaklingar verða lögráða við 18 ára aldur, bæði sjálfráða og fjárráða.»
   - Note: Government information page. The Act itself (what a minor may buy alone, and reversal of contracts) is listed under not_read.
-- **Not read.** Lögræðislög 71/1997 (what minors may buy with own earnings or gifts, reversal of contracts) is only on althingi.is, which refuses automated access; it predates the gazette database.
+- **Not read.** Lögræðislög 71/1997 (what minors may buy with own earnings or gifts, reversal of contracts) is only on althingi.is, which refuses automated access; it predates the gazette database. Tried: [1](https://www.althingi.is/lagas/nuna/1997071.html); [2](https://api.stjornartidindi.is/api/v1/adverts?search=lögræðislög); [3](https://island.is/loegraedi-sjalfraedi-og-fjarraedi).
 
 ## minors-online
 
@@ -358,7 +358,7 @@ Authorities: [Persónuvernd](https://island.is/s/personuvernd) (Data protection 
   - Law: Lög nr. 151/2001 um breytingu á lögum nr. 7/1936, 1. gr. · [official text](https://adverts.stjornartidindi.is/A_nr_151_2001.pdf), read 2026-12-29
   - «gildir ekki þegar aðilar eða stofnanir sem hafa það hlutverk að vernda neytendur geta gripið til aðgerða»
   - Note: Contra proferentem content of art. 36 b is not asserted: only the amending act was read.
-- **Not read.** Consolidated art. 36 and 36 a-d of Act 7/1936 not read: althingi.is refuses access and the 1995 amending act is not in the gazette database.
+- **Not read.** Consolidated art. 36 and 36 a-d of Act 7/1936 not read: althingi.is refuses access and the 1995 amending act is not in the gazette database. Tried: [1](https://www.althingi.is/lagas/nuna/1936007.html); [2](https://adverts.stjornartidindi.is/A_nr_14_1995.pdf).
 
 ## guarantee
 
@@ -500,7 +500,7 @@ Authorities: [Persónuvernd](https://island.is/s/personuvernd) (Data protection 
 
 ## memberships
 
-- No national rule found. No Icelandic act specific to gym or club memberships was found; only the general consumer, marketing and telecom rules apply. Looked in: [1](https://api.stjornartidindi.is/api/v1/adverts/357909b7-6341-4d6c-965c-e703d9be3683), [2](https://api.stjornartidindi.is/api/v1/adverts/725b9be9-902b-4056-ae9d-b2be004364cf), [3](https://api.stjornartidindi.is/api/v1/adverts/071f9e66-7028-4720-85c3-9e6293658c98)
+- No national rule found. No Icelandic act specific to gym or club memberships was found; only the general consumer, marketing and telecom rules apply. Looked in: [1](https://api.stjornartidindi.is/api/v1/adverts/357909b7-6341-4d6c-965c-e703d9be3683); [2](https://api.stjornartidindi.is/api/v1/adverts/725b9be9-902b-4056-ae9d-b2be004364cf); [3](https://api.stjornartidindi.is/api/v1/adverts/071f9e66-7028-4720-85c3-9e6293658c98).
 
 ## sector-duties
 

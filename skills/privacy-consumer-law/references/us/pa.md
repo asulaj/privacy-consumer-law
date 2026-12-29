@@ -25,7 +25,7 @@ Authorities: [Pennsylvania Office of Attorney General, Bureau of Consumer Protec
 
 ## comprehensive-privacy
 
-- No national rule found. No comprehensive privacy act. HB 78 passed the House on 1 October 2025, reached second consideration in the Senate on 25 June 2026 and shows no passage; it is not in the lists of 2025 and 2026 acts. Looked in: [1](https://www.palegis.us/legislation/bills/2025/hb78), [2](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0), [3](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0)
+- No national rule found. No comprehensive privacy act. HB 78 passed the House on 1 October 2025, reached second consideration in the Senate on 25 June 2026 and shows no passage; it is not in the lists of 2025 and 2026 acts. Looked in: [1](https://www.palegis.us/legislation/bills/2025/hb78); [2](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0); [3](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0).
 
 ## sensitive-data
 
@@ -37,11 +37,11 @@ Authorities: [Pennsylvania Office of Attorney General, Bureau of Consumer Protec
 
 ## minors-privacy
 
-- No national rule found. No children's or teens' privacy statute in the 2025 and 2026 act lists; federal COPPA applies. Looked in: [1](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0), [2](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0)
+- No national rule found. No children's or teens' privacy statute in the 2025 and 2026 act lists; federal COPPA applies. Looked in: [1](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0); [2](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0).
 
 ## minors-online
 
-- No national rule found. No social media, app store, age verification or design code law enacted. HB 1430 (parental consent under 16), HB 1513 stayed in committee; SB 603 (porn age checks) got only first consideration on 28 September 2026. A 2026 school phone policy act (not about online services) was listed. Looked in: [1](https://www.palegis.us/legislation/bills/2025/hb1430), [2](https://www.palegis.us/legislation/bills/2025/sb603), [3](https://www.palegis.us/legislation/bills/2025/hb1513), [4](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0), [5](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0)
+- No national rule found. No social media, app store, age verification or design code law enacted. HB 1430 (parental consent under 16), HB 1513 stayed in committee; SB 603 (porn age checks) got only first consideration on 28 September 2026. A 2026 school phone policy act (not about online services) was listed. Looked in: [1](https://www.palegis.us/legislation/bills/2025/hb1430); [2](https://www.palegis.us/legislation/bills/2025/sb603); [3](https://www.palegis.us/legislation/bills/2025/hb1513); [4](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0); [5](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0).
 
 ## contract-capacity
 
@@ -57,15 +57,15 @@ Authorities: [Pennsylvania Office of Attorney General, Bureau of Consumer Protec
 
 ## biometrics
 
-- No national rule found. No biometric statute. The breach act's definition of personal information does not list biometric data. Looked in: [1](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2005&ActNum=0094.&SessInd=0&iFrame=true), [2](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0), [3](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0)
+- No national rule found. No biometric statute. The breach act's definition of personal information does not list biometric data. Looked in: [1](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2005&ActNum=0094.&SessInd=0&iFrame=true); [2](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0); [3](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0).
 
 ## assessments-officer
 
-- No national rule found. No duty for private businesses to do data protection assessments, appoint an officer or keep a written security program was found (the breach act's encryption and storage policy duties apply to entities handling data for the Commonwealth; insurers have their own code). Looked in: [1](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2005&ActNum=0094.&SessInd=0&iFrame=true), [2](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0), [3](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0)
+- No national rule found. No duty for private businesses to do data protection assessments, appoint an officer or keep a written security program was found (the breach act's encryption and storage policy duties apply to entities handling data for the Commonwealth; insurers have their own code). Looked in: [1](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2005&ActNum=0094.&SessInd=0&iFrame=true); [2](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0); [3](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0).
 
 ## opt-out-signals
 
-- No national rule found. No duty to honour browser opt-out signals; HB 78 did not become law. Looked in: [1](https://www.palegis.us/legislation/bills/2025/hb78), [2](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0), [3](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0)
+- No national rule found. No duty to honour browser opt-out signals; HB 78 did not become law. Looked in: [1](https://www.palegis.us/legislation/bills/2025/hb78); [2](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0); [3](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0).
 
 ## breach
 
@@ -127,7 +127,7 @@ Authorities: [Pennsylvania Office of Attorney General, Bureau of Consumer Protec
 
 ## data-brokers
 
-- No national rule found. No data broker registration act in the 2025 and 2026 act lists. Looked in: [1](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0), [2](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0)
+- No national rule found. No data broker registration act in the 2025 and 2026 act lists. Looked in: [1](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0); [2](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0).
 
 ## auto-renewal
 

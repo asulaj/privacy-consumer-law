@@ -126,7 +126,7 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Who: Private controllers
   - Law: ν. 4624/2019 (ΦΕΚ Α 137), art. 25(1) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2019/20190100137.pdf), read 2026-12-29
   - «Η επεξεργασία δεδομένων προσωπικού χαρακτήρα από ιδιωτικούς φορείς για σκοπό διαφορετικό από αυτόν για τον οποίο έχουν συλλεχθεί, επιτρέπεται, εφόσον είναι απαραίτητη»
-- **Not read.** No Greek rule limiting use of the AMKA or AFM numbers was searched out and read; ν. 4624/2019 was read and the DPIA list covers national ID numbers.
+- **Not read.** No Greek rule limiting use of the AMKA or AFM numbers was searched out and read; ν. 4624/2019 was read and the DPIA list covers national ID numbers. Tried: [1](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2019/20190100137.pdf).
 
 ## dpia-list
 
@@ -184,7 +184,7 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
 
 ## deceased
 
-- No national rule found. ν. 4624/2019 contains no rule on data of deceased persons. Looked in: [1](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2019/20190100137.pdf)
+- No national rule found. ν. 4624/2019 contains no rule on data of deceased persons. Looked in: [1](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2019/20190100137.pdf).
 
 ## privacy-sanctions
 
@@ -212,7 +212,7 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Who: Anyone breaching ν. 3471/2006
   - Law: ν. 3471/2006, art. 14(2) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2006/20060100133.pdf), read 2026-12-29
   - «ορίζεται, κατ’ ελάχιστο, στο ποσό των δέκα χιλιάδων ευρώ (10.000 €), εκτός αν ζητηθεί από τον ενάγοντα μικρότερο ποσό»
-- **Not read.** ν. 3471/2006 art. 13(4) sends administrative fines to art. 21 of the repealed ν. 2472/1997; the amounts were not read.
+- **Not read.** ν. 3471/2006 art. 13(4) sends administrative fines to art. 21 of the repealed ν. 2472/1997; the amounts were not read. Tried: [1](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2006/20060100133.pdf); [2](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2019/20190100137.pdf).
 
 ## cookies
 
@@ -224,7 +224,7 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Who: Websites, apps
   - Law: ν. 3471/2006, art. 4(5), as replaced by ν. 4070/2012 art. 170 · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2012/20120100082.pdf), read 2026-12-29
   - «η οποία είναι αναγκαία για την παροχή υπηρεσίας της κοινωνίας της πληροφορίας, την οποία έχει ζητήσει ρητά ο χρήστης ή ο συνδρομητής»
-- **Not read.** The DPA's cookie guidance was not read: the site answered 403.
+- **Not read.** The DPA's cookie guidance was not read: the site answered 403. Tried: [1](https://www.dpa.gr).
 
 ## marketing
 
@@ -424,7 +424,7 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Law: ν. 2251/1994 (consumer protection), art. 9ια(1), added by ν. 5111/2024 · [official text](https://www.eett.gr/wp-content/uploads/2024/06/N5111-2024.pdf), read 2026-12-29
   - «Αρμόδιες αρχές για την εφαρμογή του άρθρου 9ι και την επιβολή των κυρώσεων των άρθρων 13α, 13δ και 13ε»
   - Note: The authorities named there were replaced by the Independent Authority of ν. 5255/2025.
-- **Not read.** The code on price-reduction announcements (decision 19138/6.3.2025, ΦΕΚ Β 1140) is only cited by ν. 5255/2025; its text was not read.
+- **Not read.** The code on price-reduction announcements (decision 19138/6.3.2025, ΦΕΚ Β 1140) is only cited by ν. 5255/2025; its text was not read. Tried: [1](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2025/20250100219.pdf).
 
 ## unfair-terms
 
@@ -602,7 +602,7 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
 
 ## memberships
 
-- No national rule found. No statute specific to gym or membership contracts found in ν. 2251/1994 and its amendments; general unfair-term, withdrawal and renewal rules apply. Sports-facility licensing law was not read. Looked in: [1](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2026/20260100108.pdf), [2](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100099.pdf), [3](https://www.synigoroskatanaloti.gr/sites/default/files//files/file/2022-12/YA-5338-N-2251_1.pdf)
+- No national rule found. No statute specific to gym or membership contracts found in ν. 2251/1994 and its amendments; general unfair-term, withdrawal and renewal rules apply. Sports-facility licensing law was not read. Looked in: [1](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2026/20260100108.pdf); [2](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2022/20220100099.pdf); [3](https://www.synigoroskatanaloti.gr/sites/default/files//files/file/2022-12/YA-5338-N-2251_1.pdf).
 
 ## sector-duties
 

@@ -24,7 +24,7 @@ TRUST = {
 
 
 def cell(text):
-    return re.sub(r"\s+", " ", str(text)).replace("|", "\\|").strip()
+    return re.sub(r"\s+", " ", str(text)).replace("|", "\\|").replace("](", "]\\(").strip()
 
 
 def state(item):
@@ -316,16 +316,19 @@ def place(data, group):
         for item in items:
             lines += entry(item)
         if topic in absent:
-            lines.append(f"- No national rule found. {cell(absent[topic]['note'])} Looked in: "
-                         + ", ".join(f"[{n}]({url})" for n, url in enumerate(absent[topic]["looked_in"], 1)))
+            lines.append(f"- No national rule found. {cell(absent[topic]['note'])} Looked in: " + searched(absent[topic]["looked_in"]))
         for item in unread.get(topic, []):
-            lines.append(f"- **Not read.** {cell(item['why'])}")
+            lines.append(f"- **Not read.** {cell(item['why'])} Tried: " + searched(item["tried"]))
         for item in views:
             against = f" Against: {cell(item['disagrees_with'])}." if item.get("disagrees_with") else ""
             lines.append(f"- *Opinion, not law.* {cell(item['question'])} {cell(item['author'])} ({cell(item['firm'])}, {item['date']}): "
                          f"{cell(item['view'])}{against} [{cell(item['title'])}]({item['url']})")
         lines.append("")
     return "\n".join(lines).rstrip() + "\n"
+
+
+def searched(places):
+    return "; ".join(f"[{number}]({place})" if re.fullmatch(r"https?://\S+", place) else cell(place) for number, place in enumerate(places, 1)) + "."
 
 
 def comparison(topic, question, places):

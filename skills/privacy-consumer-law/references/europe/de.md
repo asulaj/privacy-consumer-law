@@ -176,7 +176,7 @@ Authorities: [State (Länder) data protection authorities, coordinated in the Da
   - Law: Jugendschutzgesetz (JuSchG), 28(5) · [official text](https://www.gesetze-im-internet.de/juschg/__28.html), read 2026-12-29
   - «mit einer Geldbuße bis zu fünf Millionen Euro und in den übrigen Fällen mit einer Geldbuße bis zu fünfzigtausend Euro»
   - Note: The order is in § 24b(4). The high fine applies also to acts abroad (§ 28(6)).
-- **Not read.** No date of the KJM decision that starts the operating-system duty was found, and no draft bill for the social-network age limit.
+- **Not read.** No date of the KJM decision that starts the operating-system duty was found, and no draft bill for the social-network age limit. Tried: [1](https://www.gesetze-bayern.de/Content/Document/JMStV-25); [2](https://www.kjm-online.de).
 
 ## dpo
 
@@ -232,7 +232,7 @@ Authorities: [State (Länder) data protection authorities, coordinated in the Da
   - Law: Sozialgesetzbuch V (SGB V), 393(1)-(4) · [official text](https://www.gesetze-im-internet.de/sgb_5/__393.html), read 2026-12-29
   - «ein aktuelles C5-Testat der datenverarbeitenden Stelle im Hinblick auf die C5-Basiskriterien»
   - Note: C5 type 2 since 1 July 2025; a new system may use type 1 for its first 18 months. Certain equivalent certificates are accepted. The sentence on gyms is our reading of who is named.
-- **Not read.** State hospital laws and the genetic diagnostics act were not read.
+- **Not read.** State hospital laws and the genetic diagnostics act were not read. Tried: [1](https://www.gesetze-im-internet.de/bdsg_2018/__22.html); [2](https://www.gesetze-im-internet.de/sgb_5/__393.html).
 
 ## dpia-list
 
@@ -486,7 +486,7 @@ Authorities: [State (Länder) data protection authorities, coordinated in the Da
   - Who: Websites and apps with promotions
   - Law: Digitale-Dienste-Gesetz (DDG), 6(1) · [official text](https://www.gesetze-im-internet.de/ddg/__6.html), read 2026-12-29
   - «Preisausschreiben oder Gewinnspiele mit Werbecharakter klar als solche erkennbar sein müssen und die Teilnahmebedingungen leicht zugänglich sein sowie klar und unzweideutig angegeben werden müssen»
-- **Not read.** Several papers of the authorities were not opened: digital services, direct marketing (2022), general camera guidance (2020), health apps in the cloud (2023), customer data in asset deals (2024), AI (2024).
+- **Not read.** Several papers of the authorities were not opened: digital services, direct marketing (2022), general camera guidance (2020), health apps in the cloud (2023), customer data in asset deals (2024), AI (2024). Tried: [1](https://www.datenschutzkonferenz-online.de).
 
 ## consumer-definition
 
@@ -628,7 +628,7 @@ Authorities: [State (Länder) data protection authorities, coordinated in the Da
   - Law: BGH I ZR 260/24, 12 February 2026, § 312j(3) BGB · [court](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2024/I_ZR_260-24.pdf?__blob=publicationFile), read 2026-12-29
   - «erst nach der Weiterleitung zum Apple App -Store durch zweifaches Betätigen der Seitentaste rechts oben am Mobiltelefon»
   - Note: A notice of the court's preliminary view, not a judgment.
-- **Not read.** How the credit rules in force since 20 November 2026 treat a yearly membership paid monthly was not found in an official text or decision.
+- **Not read.** How the credit rules in force since 20 November 2026 treat a yearly membership paid monthly was not found in an official text or decision. Tried: [1](https://www.gesetze-im-internet.de/bgb/__506.html).
 
 ## withdrawal
 
@@ -696,7 +696,7 @@ Authorities: [State (Länder) data protection authorities, coordinated in the Da
   - Who: Traders contracting with consumers
   - Law: Bürgerliches Gesetzbuch (BGB), 361(3) · [official text](https://www.gesetze-im-internet.de/bgb/__361.html), read 2026-12-29
   - «Ist der Beginn der Widerrufsfrist streitig, so trifft die Beweislast den Unternehmer.»
-- **Not read.** No decision was read on whether a gym membership with a fixed period falls under the leisure exception of § 312g(2) no 9.
+- **Not read.** No decision was read on whether a gym membership with a fixed period falls under the leisure exception of § 312g(2) no 9. Tried: [1](https://www.gesetze-im-internet.de/bgb/__312g.html).
 
 ## renewal
 
@@ -1056,7 +1056,7 @@ Authorities: [State (Länder) data protection authorities, coordinated in the Da
   - Law: Gesetz gegen den unlauteren Wettbewerb (UWG), Annex no 8 · [official text](https://www.gesetze-im-internet.de/uwg_2004/anhang.html), read 2026-12-29
   - «Kundendienstleistungen in einer anderen Sprache als derjenigen, in der die Verhandlungen vor dem Abschluss des Geschäfts geführt worden sind»
   - Note: That there is no general duty rests on the texts listed under «none found».
-- No national rule found. No general statute in the texts read requires consumer contracts or websites to be in German; information must be clear and understandable. Looked in: [1](https://www.gesetze-im-internet.de/bgbeg/art_246a__4.html), [2](https://www.gesetze-im-internet.de/bgb/__312j.html), [3](https://www.gesetze-im-internet.de/bgb/__305.html)
+- No national rule found. No general statute in the texts read requires consumer contracts or websites to be in German; information must be clear and understandable. Looked in: [1](https://www.gesetze-im-internet.de/bgbeg/art_246a__4.html); [2](https://www.gesetze-im-internet.de/bgb/__312j.html); [3](https://www.gesetze-im-internet.de/bgb/__305.html).
 
 ## imprint
 
@@ -1238,7 +1238,7 @@ Authorities: [State (Länder) data protection authorities, coordinated in the Da
   - Law: Bundesdatenschutzgesetz (BDSG), 4 · [official text](https://www.gesetze-im-internet.de/bdsg_2018/__4.html), read 2026-12-29
   - «Der Umstand der Beobachtung und der Name und die Kontaktdaten des Verantwortlichen sind durch geeignete Maßnahmen zum frühestmöglichen Zeitpunkt erkennbar zu machen.»
   - Note: In large sports venues, protecting life, health and freedom counts as an especially important interest (§ 4(1)). The authorities test private cameras under GDPR art. 6(1)(f).
-- **Not read.** Rules of the Länder on gyms, sport and trainers, and the federal rules on prescribed health apps (DiGA), were not read. The text of the distance-teaching repeal bill as adopted by the cabinet on 2 December 2026 was not found, only the ministry draft.
+- **Not read.** Rules of the Länder on gyms, sport and trainers, and the federal rules on prescribed health apps (DiGA), were not read. The text of the distance-teaching repeal bill as adopted by the cabinet on 2 December 2026 was not found, only the ministry draft. Tried: [1](https://www.gesetze-im-internet.de/heilmwerbg/__1.html); [2](https://www.zfu.de/zfu/aktuelles).
 - *Opinion, not law.* Will repealing the FernUSG revive coaching contracts concluded without approval? Jean Paul P. Bohne (ITMR Rechtsanwälte, 2026-10-06): No in the author firm's view: nullity attaches when the contract is made, and the August 2026 draft contains no rule curing old contracts. New offers until July 2027 need approval, a mainly advisory focus or a live, unrecorded format. [FernUSG vor dem Aus: Was für Coaching-Verträge gilt](https://itmr-legal.de/blog/fernusg-abschaffung)
 
 ## ai
