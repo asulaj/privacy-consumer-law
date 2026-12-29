@@ -20,7 +20,7 @@ Generated from the data files: do not edit.
 - [Cyprus](europe/cy.md): 84 rules, 2 opinions, 3 not read. Checked 2026-12-29
 - [Czechia](europe/cz.md): 92 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Denmark](europe/dk.md): 106 rules, 1 opinions, 0 not read. Checked 2026-12-29
-- [Estonia](europe/ee.md): 80 rules, 1 opinions, 0 not read. Checked 2026-12-29
+- [Estonia](europe/ee.md): 109 rules, 1 opinions, 1 not read. Checked 2026-12-29
 - [Finland](europe/fi.md): 101 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [France](europe/fr.md): 252 rules, 5 opinions, 4 not read. Checked 2026-12-29
 - [Germany](europe/de.md): 262 rules, 2 opinions, 6 not read. Checked 2026-12-29
@@ -29,9 +29,9 @@ Generated from the data files: do not edit.
 - [Iceland](europe/is.md): 117 rules, 1 opinions, 2 not read. Checked 2026-12-29
 - [Ireland](europe/ie.md): 117 rules, 1 opinions, 1 not read. Checked 2026-12-29
 - [Italy](europe/it.md): 225 rules, 5 opinions, 6 not read. Checked 2026-12-29
-- [Latvia](europe/lv.md): 75 rules, 1 opinions, 0 not read. Checked 2026-12-29
+- [Latvia](europe/lv.md): 97 rules, 1 opinions, 1 not read. Checked 2026-12-29
 - [Liechtenstein](europe/li.md): 116 rules, 1 opinions, 0 not read. Checked 2026-12-29
-- [Lithuania](europe/lt.md): 67 rules, 1 opinions, 0 not read. Checked 2026-12-29
+- [Lithuania](europe/lt.md): 101 rules, 1 opinions, 3 not read. Checked 2026-12-29
 - [Luxembourg](europe/lu.md): 259 rules, 2 opinions, 0 not read. Checked 2026-12-29
 - [Malta](europe/mt.md): 121 rules, 1 opinions, 4 not read. Checked 2026-12-29
 - [Netherlands](europe/nl.md): 112 rules, 1 opinions, 1 not read. Checked 2026-12-29

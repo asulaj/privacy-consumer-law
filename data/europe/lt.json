@@ -21,10 +21,10 @@
  ],
  "summary": [
   "Online consent age is 14; full capacity at 18, limited capacity from 14.",
-  "No national DPO rule beyond GDPR.",
-  "Cookies need consent; marketing to companies is opt-out.",
-  "Online withdrawal function applies since 19 June 2026.",
-  "A digital age of 16 for social media is only a bill."
+  "Cookies and e-marketing to people need prior consent; companies get an opt-out.",
+  "Withdrawal function online since 19 June 2026; paid services starting early need an express durable request.",
+  "Pay-later is largely regulated credit from 20 November 2026; no credit contracts at night.",
+  "A social media age limit of 16 is only a bill."
  ],
  "entries": [
   {
@@ -64,8 +64,20 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "special-data",
+   "rule": "Patient information may be given to others only with the patient's written consent stating the ground and purpose, unless the law provides an exception.",
+   "applies_to": "clinics, health providers and their software",
+   "law": "Pacientų teisių ir žalos sveikatai atlyginimo įstatymas Nr. I-1562",
+   "article": "8 str. 4 d.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.31932/nrUevVlpGS/format/ISO_PDF/",
+   "quote": "Konfidenciali informacija gali būti suteikiama kitiems asmenims tik turint rašytinį paciento sutikimą, kuriame yra nurodyti tokios informacijos suteikimo pagrindas ir naudojimo tikslai",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "employees",
-   "rule": "Data on convictions of candidates and employees may be processed only for a legal duty to check, or for legitimate interests under the safeguards of art. 5(2).",
+   "rule": "Employers may process conviction data for a legal checking duty, or for legitimate interests only with a written assessment, a published list of the posts and offences concerned, data only for those posts, supplied by the person.",
    "applies_to": "employers",
    "law": "Asmens duomenų teisinės apsaugos įstatymas Nr. I-1374",
    "article": "5 str. 1 d.",
@@ -136,6 +148,30 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "dpia-list",
+   "rule": "DPIA required for recording telephone calls.",
+   "applies_to": "anyone recording calls",
+   "law": "VDAI direktoriaus įsakymas Nr. 1T-35 (1.12.E), PDAV operacijų sąrašas",
+   "article": "sąrašo 7 p.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/legalact/TAD/bf815bd2469811e98bc2ba0c0453c004/",
+   "quote": "Pokalbių telefonu įrašymas. 8. Asmens duomenų tvarkymas naudojant inovatyvias",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "dpia-list",
+   "rule": "DPIA required for video surveillance of premises the controller does not own or lawfully hold, in health, social care and other places serving vulnerable people, or combined with sound recording.",
+   "applies_to": "CCTV operators, clinics, care providers",
+   "law": "VDAI direktoriaus įsakymas Nr. 1T-35 (1.12.E), PDAV operacijų sąrašas",
+   "article": "sąrašo 6 p.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/legalact/TAD/bf815bd2469811e98bc2ba0c0453c004/",
+   "quote": "Asmens vaizdo duomenų tvarkymas, kai vaizdo stebėjimas vykdomas bent vienu iš žemiau nurodytų atvejų … 6.2. sveikatos priežiūros, socialinės globos, įkalinimo įstaigose ir kitose įstaigose, kuriose paslaugos yra teikiamos pažeidžiamiems asmenims; 6.3. kartu su garso įrašymu",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "privacy-sanctions",
    "rule": "A fine decision may be taken only within 3 years of the infringement (for continuing ones, of its discovery).",
    "applies_to": "all controllers",
@@ -172,6 +208,18 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "privacy-sanctions",
+   "rule": "Publishing a person's national identification code is forbidden. It may be processed only with a legal basis under GDPR art. 6(1).",
+   "applies_to": "everyone",
+   "law": "Asmens duomenų teisinės apsaugos įstatymas Nr. I-1374",
+   "article": "3 str. 1 ir 2 d.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.29193/gDPIchjsXH/format/ISO_PDF/",
+   "quote": "Asmens kodas gali būti tvarkomas, kai yra nors viena iš Reglamento (ES) 2016/679 6 straipsnio 1 dalyje nurodytų asmens duomenų tvarkymo teisėtumo sąlygų. 2. Draudžiama asmens kodą skelbti viešai.",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "cookies",
    "rule": "Storing or reading information on a user device needs consent after GDPR information; exceptions only for transmission and, where necessary, services the user requested.",
    "applies_to": "websites and apps",
@@ -181,6 +229,18 @@
    "source": "official",
    "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.232036/yKSdaMhNHE/format/ISO_PDF/",
    "quote": "galiniame įrenginyje leidžiama tik su sąlyga … davė tam sutikimą. Šios nuostatos nedraudžia techninio saugojimo … kurias užsako abonentas",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cookies",
+   "rule": "A business may record calls without consent only to prove a commercial transaction or other business dealing with legal effect, and must inform the users before recording starts.",
+   "applies_to": "call centres, sales by phone",
+   "law": "Elektroninių ryšių įstatymas Nr. IX-2135",
+   "article": "73 str. 2 d.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.232036/yKSdaMhNHE/format/ISO_PDF/",
+   "quote": "informacijos ir susijusių srauto duomenų įrašymui, atliekamam teisėtos verslo praktikos metu, kai siekiama pateikti komercinio sandorio sudarymo, vykdymo ar kitokios verslo transakcijos, kuri, vadovaujantis teisės aktais, gali sukelti teisi nių padarinių, įrodymus. Prieš",
    "read": "2026-12-29"
   },
   {
@@ -293,14 +353,14 @@
   },
   {
    "topic": "minors-online",
-   "rule": "A bill to set a digital age of 16 for social networks with real age checks passed first presentation in April 2026; not adopted.",
+   "rule": "A bill to bar under-16s from social networks without parental consent, with real age checks, is not adopted: the Seimas Culture Committee paused it on 2 December 2026.",
    "applies_to": "social media platforms",
-   "law": "Alkas.lt: Seime kelią skinasi skaitmeninės pilnametystės projektas",
+   "law": "LRT: Dėl draudimo vaikams iki 16 metų naudotis socialiniais tinklais – Seimo komitete pertrauka",
    "article": "Seimo projektas (po pateikimo, 2026-04)",
    "status": "proposal",
    "source": "secondary",
-   "url": "https://alkas.lt/2026/04/10/seime-kelia-skinasi-skaitmenines-pilnametystes-projektas/",
-   "quote": "Seimas po pateikimo pritarė Seimo narės Daivos Ulbinaitės inicijuotam įstatymų pataisų paketui, kuriuo siūloma Lietuvoje nustatyti 16 metų amžiaus ribą naudojimuisi socialiniais tinklais ir įpareigoti platformas taikyti realiai veikiančias vartotojų amžiaus patikros priemones.",
+   "url": "https://www.lrt.lt/naujienos/mokslas-ir-it/11/3132347/del-draudimo-vaikams-iki-16-metu-naudotis-socialiniais-tinklais-seimo-komitete-pertrauka",
+   "quote": "Seimo Kultūros komitetas, svarstęs parlamentarės Daivos Ulbinaitės inicijuotas įstatymų pataisas, siūlančias uždrausti vaikams iki 16 metų naudotis socialiniais tinklais, padarė pertrauką.",
    "read": "2026-12-29"
   },
   {
@@ -325,6 +385,66 @@
    "source": "official",
    "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.31932/nrUevVlpGS/format/ISO_PDF/",
    "quote": "1. Pacientui nuo 16 metų sveikatos priežiūros paslaugos teikiamos tik su jo sutikimu, išskyrus būtinosios medicinos pagalbos paslaugų teikimo atvejus, kai pacientas negali savo valios išreikšti pats. 2. Nepilnamečiam pacientui iki 16 metų sveikatos priežiūra teikiama t ik su jo atstovų sutikimu",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "No consumer credit with anyone under 18, and no credit contract may be concluded between 22:00 and 07:00.",
+   "applies_to": "lenders, pay-later and instalment providers",
+   "law": "Vartojimo kredito įstatymas Nr. XI-1253",
+   "article": "20 str. 1 ir 3 d.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.390016/VTZaaDblGa/format/ISO_PDF/",
+   "quote": "1. Vartojimo kredito sutartis negali būti sudaroma su jaunesniu kaip 18 metų asmeniu. … 3. Vartojimo kredito sutartys negali būti sudaromos nuo 22 valandos iki 7 valandos.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "A trader's own deferred payment escapes credit law only without third-party finance, interest or charges and if paid within 50 days; large online sellers get only 14 days. Otherwise the consumer credit law applies.",
+   "applies_to": "shops and services selling on deferred payment",
+   "law": "Vartojimo kredito įstatymas Nr. XI-1253",
+   "article": "3 str. 2 d. 11 ir 12 p.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.390016/VTZaaDblGa/format/ISO_PDF/",
+   "quote": "c) mokėjimas turi būti visiškai įvykdomas ne vėliau kaip per 50 dienų nuo prekės pristatymo ar paslaugos suteikimo dienos; … b) mokėjimas turi būti visiška i įvykdomas ne vėliau kaip per 14 dienų nuo prekės pristatymo ar paslaugos suteikimo dienos;",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "Consumer credit advertising is banned in schools for under-18s, at concerts, sport and other events for them, at their films and plays, in their media and in their competitions.",
+   "applies_to": "lenders, sports and event organisers",
+   "law": "Vartojimo kredito įstatymas Nr. XI-1253",
+   "article": "5 str. 9 d.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.390016/VTZaaDblGa/format/ISO_PDF/",
+   "quote": "Vartojimo kredito reklama draudžiama: 1) ugdymo įstaigose, kuriose ugdomi jaunesni kaip 18 metų asmenys; … 2) koncertų, sporto, labdaros ir (arba) paramos, kitų renginių, skirtų asmenims, jaunesniems kaip 18 metų, vietose … 5) akcijose, konkursuose, skirtuose asmenims, jaunesniems kaip 18 metų, ir jų reklamoje.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "A person's photo or other image may be taken or shown only with their consent, except for public activity, official position, law enforcement or a public place, and never so as to harm their dignity or reputation.",
+   "applies_to": "gyms, apps, events publishing photos",
+   "law": "Civilinis kodeksas",
+   "article": "2.22 str. 1 ir 2 d.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.107687/YbNLXzdBmY/format/ISO_PDF/",
+   "quote": "Fizinio asmens nuotrauka (jos dalis), portretas ar kitoks atvaizdas gali būti atgaminami, parduodami, demonstruojami, spausdinami, taip pat pats asmuo gali būti fotografuojamas tik jo sutikimu.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "Digital services (DSA): the Communications Regulatory Authority supervises; consumer authority, data inspectorate and journalist ethics inspector fine their own parts. Fines reach 6% of annual income.",
+   "applies_to": "hosting services, platforms, marketplaces",
+   "law": "Informacinės visuomenės paslaugų įstatymas Nr. X-614",
+   "article": "40 str. 1-4 d.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.277491/cCdMGPpKdC/format/ISO_PDF/",
+   "quote": "Ryšių reguliavimo tarnyba skiria iki 6 procentų tarpininkavimo paslaugų teikėjo bendrųjų metinių pajamų … 2. Valstybinė duomenų apsaugos inspekcija skiria iki 6 procentų … 3. Valstybinė vartotojų teisių apsaugos tarnyba skiria iki 6 procentų … 4. Žurnalistų etikos inspektoriaus tarnyba skiria iki 6 procentų",
    "read": "2026-12-29"
   },
   {
@@ -361,6 +481,18 @@
    "source": "official",
    "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.277491/cCdMGPpKdC/format/ISO_PDF/",
    "quote": "1. Informacinės visuomenės paslaugą ar jos dalį sudaranti komercinė informacija turi atitikti šiuos reikalavimus: 1) turi būti aiškiai atpažįstama kaip komercinė informacija.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Marketing e-mail may not hide or disguise the sender, lack a valid address for stopping it, or push recipients to websites that break the information society services law.",
+   "applies_to": "anyone sending marketing",
+   "law": "Elektroninių ryšių įstatymas Nr. IX-2135",
+   "article": "81 str. 3 d.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.232036/yKSdaMhNHE/format/ISO_PDF/",
+   "quote": "Draudžiama tiesioginės rinkodaros tikslu siųsti elektroninio pašto pranešimus slepiant siuntėjo, kurio vardu informacija siunčiama, tapatybę pažeidžiant Informacinės visuomenės paslaugų įstatyme nustatytus reikalavimus, nenurodant galiojančio adreso … arba pranešimus, kuriais gavėjai skatinami apsilankyti interneto svetainėse, neatitinkančiose Informacinės visuomenės paslaugų įstatyme nustatytų reikalavimų.",
    "read": "2026-12-29"
   },
   {
@@ -424,6 +556,66 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "precontract",
+   "rule": "Consumer information required by law must be given in Lithuanian.",
+   "applies_to": "all traders",
+   "law": "Vartotojų teisių apsaugos įstatymas Nr. I-657",
+   "article": "5 str. 1 d.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.6020/dGUHCwARDX/format/ISO_PDF/",
+   "quote": "Gamintojas, pardavėjas, paslaugos teikėjas vartotojams privalo valstybine kalba suteikti Civiliniame kodekse ir kituose teisės aktuose nustatytą informaciją ir teisės aktų nustatyta tvarka ženklinti prekes",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "Before ordering starts, a website must show clearly any delivery restrictions and the accepted means of payment.",
+   "applies_to": "online shops and booking sites",
+   "law": "Vartotojų teisių apsaugos įstatymas Nr. I-657",
+   "article": "5 str. 3 d.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.6020/dGUHCwARDX/format/ISO_PDF/",
+   "quote": "Interneto svetainėse, kuriose vartotojams siūlomos prekės ar paslaugos, prieš pradedant prekių ar paslaugų užsakymą, turi būti aiškiai ir įskaitomai pateikiama informacija apie bet kokius pristatymo apribojimus ir galimus mokėjimo būdus.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "Consumers owe nothing for goods, services or digital content they did not order; silence is not consent, and the trader must prove the order.",
+   "applies_to": "all traders",
+   "law": "Civilinis kodeksas",
+   "article": "6.22816 str.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.107687/YbNLXzdBmY/format/ISO_PDF/",
+   "quote": "Vartotojas, kuriam teikiamos jo neužsakytos prekės ar paslaugos, taip pat skaitmeninis turinys, neturi pareigos už tai mokėti. … nelaikomas sutikimu pirkti. … 3. Pareiga įrodyti, kad vartotojas išreiškė valią sudaryti vartojimo sutartį (užsakė prekes ar paslaugas) tenka verslininkui.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "Before an online order, the provider must explain the technical steps, whether the contract is stored and accessible, how to correct input errors and the languages offered.",
+   "applies_to": "online services and shops",
+   "law": "Informacinės visuomenės paslaugų įstatymas Nr. X-614",
+   "article": "11 str. 1 d.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.277491/cCdMGPpKdC/format/ISO_PDF/",
+   "quote": "1. Paslaugų teikėjas paslaugos gavėjui, prieš šiam pateikiant užsakymą, jei su paslaugos gavėju, veikiančiu savo verslo ar profesijos tikslais, nesusitarta kitaip, turi aiškiai, suprantamai ir nedviprasmiškai pateikti informaciją",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "Receipt of an online order must be confirmed electronically without delay, within one working day at the latest.",
+   "applies_to": "online services and shops",
+   "law": "Informacinės visuomenės paslaugų įstatymas Nr. X-614",
+   "article": "12 str. 1 d.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.277491/cCdMGPpKdC/format/ISO_PDF/",
+   "quote": "Jei paslaugų teikėjas ir paslaugos gavėjas, veikiantis verslo ar profesijos tikslais, nesusitaria kitaip, paslaugos gavėjui pateikus užsakymą, paslaugų teikėjas turi nedelsdamas, bet ne vėliau kaip per 1 darbo dieną elektroninėmis pr iemonėmis patvirtinti, kad užsakymą gavo.",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "consumer-definition",
    "rule": "A consumer is a natural person acting for purposes unrelated to business, trade or profession.",
    "applies_to": "all",
@@ -433,6 +625,30 @@
    "source": "official",
    "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.107687/YbNLXzdBmY/format/ISO_PDF/",
    "quote": "2. Vartotojas – fizinis asmuo, su savo verslu, prekyba, amatu ar profesija nesusijusiais tikslais (vartojimo tikslais) siekiantis sudaryti ar sudarantis sutartis.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-definition",
+   "rule": "The consumer-contract rules of the Code, except unfair terms, do not apply to health care or social service contracts, gambling and several others; passenger transport and financial services are only partly covered.",
+   "applies_to": "health apps, clinics, social services, gaming",
+   "law": "Civilinis kodeksas",
+   "article": "6.2283 str. 2 d.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.107687/YbNLXzdBmY/format/ISO_PDF/",
+   "quote": "2. Šio skyriaus, išskyrus 6.2284 straipsnį, nuostatos netaikomos šioms sutartims: 1) notarinės formos sutartims; 2) sutartims dėl socialinių paslaugų; 3) sutartims dėl sveikatos priežiūros paslaugų;",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-definition",
+   "rule": "The consumer rules also cover digital content and services paid for with personal data, unless the data is used only to deliver the service or to meet legal duties.",
+   "applies_to": "free apps and services",
+   "law": "Civilinis kodeksas",
+   "article": "6.2283 str. 1 d.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.107687/YbNLXzdBmY/format/ISO_PDF/",
+   "quote": "Šio skyriaus nuostatos taip pat taikomos tais atvejais, kai verslininkas teikia arba įsipareigoja teikti skaitmeninį turinį, kuris neįrašytas fizin ėje laikmenoje, ar skaitmeninę paslaugą vartotojui, o vartotojas verslininkui pateikia arba įsipareigoja pateikti asmens duomenis",
    "read": "2026-12-29"
   },
   {
@@ -497,6 +713,54 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "withdrawal",
+   "rule": "A service fully performed loses the withdrawal right only if, before it began, the consumer gave express consent and acknowledged losing the right on full performance.",
+   "applies_to": "services paid online: courses, bookings",
+   "law": "Civilinis kodeksas",
+   "article": "6.22810 str. 2 d. 1 p.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.107687/YbNLXzdBmY/format/ISO_PDF/",
+   "quote": "1) paslaugų sutartims, pagal kurias paslaugos vartotojui visiškai suteiktos ir kurios numato vartotojo pareigą sumokėti kainą , jeigu prieš pradedant teikti paslaugas buvo gautas vartotojo aiškus sutikimas ir pripažinimas, kad jis neteks teisės atsisakyti sutarties",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "Paid digital content loses the withdrawal right only if the consumer expressly agreed to an early start, acknowledged losing the right, and the trader gave the durable confirmation.",
+   "applies_to": "apps, digital content, online courses",
+   "law": "Civilinis kodeksas",
+   "article": "6.22810 str. 2 d. 13 p.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.107687/YbNLXzdBmY/format/ISO_PDF/",
+   "quote": "13) sutartims dėl skaitmeninio turinio teikimo, kurios yra pradėtos vykdyti ir kuriose numatyta vartotojo pareiga sumokėti kainą, jeigu yra visos šios sąlygos: a) vartotojas aiškiai iš anksto sutiko, kad sutartis būtų pradėta vykdyti, nors nėra suėjęs teisės atsisakyti sutarties įgyvendinimo terminas; b) vartotojas pripažino, kad jis netenka teisės atsisakyti sutarties;",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "To start a paid service within the withdrawal period, the trader needs the consumer's express request on a durable medium and acknowledgement that the right is lost on full performance.",
+   "applies_to": "subscriptions, gyms, courses bought online",
+   "law": "Civilinis kodeksas",
+   "article": "6.22810 str. 9 d.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.107687/YbNLXzdBmY/format/ISO_PDF/",
+   "quote": "Jeigu sudaręs nuotolinę sutartį vartotojas nori, kad paslaugos būtų pradėtos teikti arba energija pradėta tiekti nepasibaigus šiame straipsnyje nustatytam nuotolinės sutarties atsisakymo terminui, ir vartotojui pagal sutartį atsiranda pareiga sumokėti kainą, verslininkas gali teikti paslaugas ar tiekti energiją tik gavęs aiškų vartotojo prašymą patvariojoje laikmenoje",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "After withdrawal the trader refunds all sums, including delivery, within 14 days of the notice, by the same means of payment unless the consumer expressly agrees otherwise at no cost.",
+   "applies_to": "all distance sellers",
+   "law": "Civilinis kodeksas",
+   "article": "6.22811 str. 2 d.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.107687/YbNLXzdBmY/format/ISO_PDF/",
+   "quote": "2. Verslininkas nedelsdamas ir ne vėliau kaip per keturiolika dienų nuo tos dienos, kurią jis gavo vartotojo pranešimą apie sutarties atsisakymą, turi grąžinti vartotojui visas šio sumokėtas sumas, įskaitant vartotojo apmokėtas prekių pristatymo išlaidas.",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "renewal",
    "rule": "Presumed unfair: trader right to extend a fixed-term contract automatically, or an unreasonably short or early deadline for the consumer to object.",
    "applies_to": "subscriptions, gyms",
@@ -509,6 +773,18 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "renewal",
+   "rule": "A change to an ongoing digital service beyond what keeps it conforming needs a contract clause with a valid reason, no extra cost and clear notice; if it harms access or use more than slightly, the user may end the contract within 30 days.",
+   "applies_to": "digital subscriptions and apps",
+   "law": "Civilinis kodeksas",
+   "article": "6.22824 str. 1 ir 2 d.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.107687/YbNLXzdBmY/format/ISO_PDF/",
+   "quote": "1) sutartyje leidžiama tai daryti ir yra nurodyta pagrįsta pakeitimo priežastis; … 2) pakeitimas nelemia papildomų vartotojo išlaidų; … Vartotojas turi teisę nutraukti sutartį per trisdešimt dienų",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "cancellation",
    "rule": "A client may end a services contract at any time, paying the proportionate price and reasonable expenses already incurred.",
    "applies_to": "services: gyms, courses, memberships",
@@ -518,6 +794,18 @@
    "source": "official",
    "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.107687/YbNLXzdBmY/format/ISO_PDF/",
    "quote": "1. Klientas turi teisę vienašališkai nutraukti sutartį, nepaisydamas to, kad paslaugų teikėjas jau pradėjo ją vykdyti. Šiuo atveju klientas privalo sumokėti paslaugų teikėjui kainos dalį, proporcingą suteiktoms paslaugoms, ir atlyginti kitas protingas išlaidas, kurias paslaugų teikėjas, norėdamas įvykdyti sutartį, padarė iki pranešimo apie sutarties nutraukimą gavimo iš kliento momento.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cancellation",
+   "rule": "On termination for defective or missing digital content or service, the trader refunds sums paid, pro rata where part of a subscription period conformed, within 14 days and by the same means, with no refund fee.",
+   "applies_to": "digital subscriptions and apps",
+   "law": "Civilinis kodeksas",
+   "article": "6.22823 str. 3, 11-13 d.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.107687/YbNLXzdBmY/format/ISO_PDF/",
+   "quote": "verslininkas vartotojui turi grąžinti sumokėtos kainos dalį, proporcingą … 11. Verslininkas turi grąžinti vartotojui sumą dėl skaitmeninio turinio ar s kaitmeninės paslaugos kainos sumažinimo arba sutarties nutraukimo ne vėliau kaip per keturiolika dienų … audžiama verslininkui reikalauti iš vartotojo bet kokio užmokesčio už vartotojo sumokėtų sumų grąžinimą.",
    "read": "2026-12-29"
   },
   {
@@ -559,7 +847,7 @@
   },
   {
    "topic": "price-reduction",
-   "rule": "A price cut must show the previous price: the lowest charged in the 30 days before (perishables exempt).",
+   "rule": "A price cut must show the lowest price of the previous 30 days (or the shorter time on sale); in gradual reductions, the price before the first cut. Perishable and fast-depreciating goods are exempt.",
    "applies_to": "sellers of goods",
    "law": "Civilinis kodeksas",
    "article": "6.353 str. 8 d.",
@@ -643,7 +931,7 @@
   },
   {
    "topic": "guarantee",
-   "rule": "Digital content and services: two-year liability for single supplies.",
+   "rule": "Digital content and services: two-year liability for single supplies; for continuous supply, liability for defects arising during the supply period. The trader must prove conformity: for single supplies, where the defect shows within one year.",
    "applies_to": "apps and digital services",
    "law": "Civilinis kodeksas",
    "article": "6.22820 str. 2 d.",
@@ -651,6 +939,30 @@
    "source": "official",
    "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.107687/YbNLXzdBmY/format/ISO_PDF/",
    "quote": "2. Jeigu sutartyje numatyti vienkartinis skaitmeninio turinio ar skaitmeninės paslaugos teikimo veiksmas ar atskirų teiki mo veiksmų seka, verslininkas yra atsakingas už bet kokią skaitmeninio turinio ar skaitmeninės paslaugos neatitiktį šio kodekso 6.22819 straipsnyje nustatytiems reikalavimams, kuri buvo skaitmeninio turinio ar skaitmeninės paslaugos pateikimo metu ir paaiškėjo ne vėliau kaip per dvejus metus nuo pateikimo momento.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "guarantee",
+   "rule": "The consumer must tell the seller of a defect in goods within two months of discovering it; the seller must prove the deadline was missed.",
+   "applies_to": "sellers of goods",
+   "law": "Civilinis kodeksas",
+   "article": "6.3641 str. 9 d.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.107687/YbNLXzdBmY/format/ISO_PDF/",
+   "quote": "9. Vartotojas, siekdamas įgyvendinti šiame straipsnyje nustatytas teises, privalo pranešti pardavėjui apie prekės kokybės reikalavimų neatitiktį ne vėliau kaip per du mėnesius nuo neatitikties aptikimo dienos",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "guarantee",
+   "rule": "For products covered by EU repairability rules, the manufacturer must repair on request, free or at a reasonable price and within a reasonable time, even after the seller liability period; importers or distributors stand in for non-EU makers.",
+   "applies_to": "makers, importers, distributors of covered goods",
+   "law": "Vartotojų teisių apsaugos įstatymas Nr. I-657",
+   "article": "39(4) str.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.6020/dGUHCwARDX/format/ISO_PDF/",
+   "quote": "1. V artotojo prašymu gamintojas privalo taisyti prekes, kurioms taikomi taisomumo reikalavimai, tokiu mastu, koks nustatytas šio įstatymo 39 2 straipsnio 3 dalyje nurodytuose Europos S ąjungos teisės aktuose",
    "read": "2026-12-29"
   },
   {
@@ -663,6 +975,18 @@
    "source": "official",
    "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.6020/dGUHCwARDX/format/ISO_PDF/",
    "quote": "privalo ne vėliau kaip per 14 dienų nuo vartotojo kreipimosi gavimo dienos, jeigu kiti įstatymai ar Europos Sąjungos teisės akt ai nenustato kitaip, pateikti vartotojui išsamų motyvuotą rašytinį atsakymą, pagrįstą dokumentais.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "complaints",
+   "rule": "A debt may be passed to a collection agency only after the trader has first approached the consumer about the whole debt, giving written notice with set information.",
+   "applies_to": "anyone collecting consumer debts, gyms included",
+   "law": "Vartotojų teisių apsaugos įstatymas Nr. I-657",
+   "article": "6(1) str.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.6020/dGUHCwARDX/format/ISO_PDF/",
+   "quote": "Pardavėjas ir (ar) paslaugų teikėjas gali perleisti vartotojo skolos neteisminį išieškojimą ar skolos reikalavimo teisę asmeniui, teikiančiam kreditoriui neteisminio skolų išieškojimo paslaugas, (toliau – skolų išieškojimo paslaugų teikėjas) tik po to, kai pats yra kreipęsis į vartotoją dėl visos skolos",
    "read": "2026-12-29"
   },
   {
@@ -718,7 +1042,7 @@
    "rule": "Aggressive per se: direct exhortation to children in advertising to buy or to persuade adults to buy.",
    "applies_to": "apps and ads aimed at children",
    "law": "Nesąžiningos komercinės veiklos vartotojams draudimo įstatymas Nr. X-1409",
-   "article": "8 str. 5 p.",
+   "article": "8 str. 3 d. 5 p.",
    "status": "in force",
    "source": "official",
    "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.312619/kKUFkaaxIi/format/ISO_PDF/",
@@ -735,6 +1059,42 @@
    "source": "official",
    "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.106104/ktowWsuuqE/format/ISO_PDF/",
    "quote": "2. Reklamoje draudžiama daryti žalingą moralinį ir fizinį poveikį vaikams: 1) piktnaudžiauti vaikų pasitikėjimu tėvais",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Misleading in all circumstances: a generic environmental claim without recognised excellent environmental performance.",
+   "applies_to": "all traders",
+   "law": "Nesąžiningos komercinės veiklos vartotojams draudimo įstatymas Nr. X-1409",
+   "article": "7 str. 6 p.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.312619/kKUFkaaxIi/format/ISO_PDF/",
+   "quote": "6) bendrojo ekologiškumo teiginio pateikimas, jeigu komercinės veiklos subjektas negali pagrįsti su teiginiu susijusio pripažinto puikaus aplinkosauginio veiksmingumo;",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Misleading in all circumstances: showing a sustainability label not based on a certification scheme or approved by a public authority.",
+   "applies_to": "all traders",
+   "law": "Nesąžiningos komercinės veiklos vartotojams draudimo įstatymas Nr. X-1409",
+   "article": "7 str. 3 p.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.312619/kKUFkaaxIi/format/ISO_PDF/",
+   "quote": "3) tvarumo ženklo, kuris nėra pagrįstas tvarumo ženklo sertifikavimo sistema arba nėra patvirtintas kompetentingos institucijos ar įstaigos, nurodymas;",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Misleading in all circumstances: claiming a neutral, reduced or positive greenhouse gas impact for a product on the basis of offsetting.",
+   "applies_to": "all traders",
+   "law": "Nesąžiningos komercinės veiklos vartotojams draudimo įstatymas Nr. X-1409",
+   "article": "7 str. 8 p.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.312619/kKUFkaaxIi/format/ISO_PDF/",
+   "quote": "8) tvirtinimas, kad produktas turi neutralų, sumažintą arba teigiamą poveikį aplinkai, kiek tai susiję su šiltnamio efektą sukeliančių dujų išmetimu, kuris grindžiamas išmetamų šiltnamio efektą sukeliančių dujų kiekio kompensavimu",
    "read": "2026-12-29"
   },
   {
@@ -759,6 +1119,54 @@
    "source": "official",
    "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.6020/dGUHCwARDX/format/ISO_PDF/",
    "quote": "taip pat šio įstatymo 6 1 straipsnyje, 393 straipsnio 1–4 dalyse, 394, 395 ir 441 straipsniuose nurodytų reikalavimų (draudimų) nesilaikymą verslininkui gali skirti nuo penkių šimtų iki penkių tūkstančių eurų baudą.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-sanctions",
+   "rule": "For widespread cross-border infringements the consumer authority may fine up to 4% of annual income in the states concerned, or up to EUR 2 million where income is not disclosed.",
+   "applies_to": "traders selling across the EU",
+   "law": "Vartotojų teisių apsaugos įstatymas Nr. I-657",
+   "article": "40 str. 11 d.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.6020/dGUHCwARDX/format/ISO_PDF/",
+   "quote": "gali skirti iki 4 procentų jo metinių pajamų praėjusiais finansiniais metais atitinkamoje valstybėje narėje ar valstybėse narėse dydžio baudą. … Jeigu verslininkas nepateikia informacijos apie savo metines pajamas, jam gali būti skiriama iki dviejų milijonų eurų bauda",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-sanctions",
+   "rule": "Failing to give the consumer authority requested information, or giving false or incomplete information, is fined EUR 1,000 to 5,000.",
+   "applies_to": "all traders",
+   "law": "Vartotojų teisių apsaugos įstatymas Nr. I-657",
+   "article": "40 str. 8 d.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.6020/dGUHCwARDX/format/ISO_PDF/",
+   "quote": "Už informacijos, reikalingos Valstybinės vartotojų teisių apsaugos tarnybos tyrimui atlikti, nepateikimą, taip pat neteisingos ar ne visos informacijos pateikimą verslininkui gali būti skiriama bauda nuo vieno tūkstančio iki penkių tūkstančių eurų.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-sanctions",
+   "rule": "Consumer credit law breaches: legal persons up to 5% of annual income (up to EUR 100,000 where income is under EUR 1 million), managers and individuals up to EUR 25,000.",
+   "applies_to": "lenders and credit intermediaries",
+   "law": "Vartojimo kredito įstatymas Nr. XI-1253",
+   "article": "61 str. 1 ir 4 d.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.390016/VTZaaDblGa/format/ISO_PDF/",
+   "quote": "Priežiūros institucija skiria baudas: 1) juridiniams asmenims  iki 5 procentų bendrųjų metinių pajamų; 2) juridinio asmens vadovams ir kitiems fiziniams asmenims  iki 25 000 eurų.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-sanctions",
+   "rule": "Advertising law breaches: fine up to 3% of annual income, max EUR 100,000.",
+   "applies_to": "advertisers and agencies",
+   "law": "Reklamos įstatymas Nr. VIII-1871",
+   "article": "24 str. 1 d.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.106104/ktowWsuuqE/format/ISO_PDF/",
+   "quote": "Už šio įstatymo 4, 5, 6, 7, 8, 9, 11, 13, 14, 15, 16, 17 ir 18 straipsniuose nustatytų reikalavimų nesilaikymą reklaminės veiklos subjektams gali būti skiriama bauda iki 3 procentų jų metinių pajamų praėjusiais finansiniais metais , bet ne daugiau kaip vienas šimtas tūkstančių eurų.",
    "read": "2026-12-29"
   },
   {
@@ -856,5 +1264,29 @@
    "note": "The data protection act adds no DPO duty or qualification beyond GDPR art. 37-39; DPO is mentioned only as consulted in employer checks (art. 5(2))."
   }
  ],
- "not_read": []
+ "not_read": [
+  {
+   "topic": "employees",
+   "tried": [
+    "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/10c6bfd07bd511e6a0f68fd135e6f40c/asr",
+    "https://www.e-tar.lt/portal/lt/legalAct/f6d686707e7011e6b969d7ae07280e89/QZMcZkCqeK"
+   ],
+   "why": "Labour Code text not obtained (framed page; e-TAR answered 403). Pay in job advertisements and the 2026 pay transparency amendments are unverified."
+  },
+  {
+   "topic": "marketing",
+   "tried": [
+    "https://e-seimas.lrs.lt/rs/actualedition/TAIS.232036/yKSdaMhNHE/format/ISO_PDF/"
+   ],
+   "why": "The fine for a purely domestic unlawful marketing message (outside art. 90(8), perhaps in the Administrative Offences Code) was not located."
+  },
+  {
+   "topic": "ai",
+   "tried": [
+    "https://www.lrs.lt/sip/portal.show?p_r=35435&p_k=1&p_t=296362",
+    "https://eimin.lrv.lt/lt/ziniasklaidai/naujienos/seimas-prieme-dirbtinio-intelekto-prieziuros-istatyma-tWA0/"
+   ],
+   "why": "Both official pages answered 403; the text of the AI supervision law was not read."
+  }
+ ]
 }

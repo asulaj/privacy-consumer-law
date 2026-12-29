@@ -43,6 +43,8 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Estonia](../europe/ee.md) | Besides the general unfairness test, § 42(3) lists terms that are unfair in consumer contracts, and such a term is void. | Standard terms (pre-drafted, not individually negotiated) used with consumers. | § 42(1), (3) |
 | [Estonia](../europe/ee.md) | In B2B standard-term contracts the consumer list is presumed unfair too. | Businesses using standard terms with businesses. | § 44 |
 | [Estonia](../europe/ee.md) | Using an unfair standard term under § 42(3) is punishable: a legal person up to EUR 400,000, or for large-scale or EU-wide infringements up to 4 % of turnover (EUR 2 million if turnover unknown). | Traders. | § 74¹ |
+| [Estonia](../europe/ee.md) | Void standard terms also include: the trader alone may end the contract without reason; it keeps money for services not yet given when it ends the contract; an unreasonably high penalty; unreasonably high advance payment before performing. | Standard terms with consumers. | § 42(3) p 5, 21, 29-30 |
+| [Estonia](../europe/ee.md) | A standard term is void if silence or an act counts as the consumer’s declaration, unless the trader undertakes to tell them separately what it means and gives reasonable time to confirm. | Standard terms with consumers, e.g. accepting new prices by continuing to use. | § 42(3) p 37 |
 | [Finland](../europe/fi.md) | Terms that are unreasonable for consumers, considering price and other factors, are banned; associations recommending terms must avoid this too. | Businesses selling or marketing to consumers. | 3 luku 1 § |
 | [Finland](../europe/fi.md) | An unreasonable term, including the price, can be adjusted or ignored in an individual contract. | Businesses selling or marketing to consumers. | 4 luku 1 § |
 | [Finland](../europe/fi.md) | For other contracts, the Contracts Act lets an unreasonable term be adjusted or ignored. | Contracts in general. | 36 § |
@@ -102,6 +104,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Latvia](../europe/lv.md) | A consumer cannot validly waive statutory rights. | all consumer contracts | 6. panta 1.1 daļa |
 | [Latvia](../europe/lv.md) | Unfair terms are void from the conclusion of the contract. | all consumer contracts | 6. panta 8. daļa |
 | [Latvia](../europe/lv.md) | Unfair: a disproportionately large contractual penalty on the consumer. | all traders | 6. panta 3. daļas 4. punkts |
+| [Latvia](../europe/lv.md) | Also unfair: a term binding the consumer to conditions they had no real chance to read before contracting. Unclear written terms are read in the consumer’s favour. | Consumer contracts. | 6. panta 2.1 daļa un 3. daļas 16. punkts |
 | [Liechtenstein](../europe/li.md) | A standard term that is unclear or incomprehensible is ineffective. | Standard terms | Art. 8(3) |
 | [Liechtenstein](../europe/li.md) | A standard term not fixing a main performance is void if it causes a significant imbalance to one party's detriment. | All contracts with standard terms | § 879(3) |
 | [Liechtenstein](../europe/li.md) | Extra payments need express consent; a pre-ticked option the consumer must reject is not consent. | Online and offline sales | Art. 8c(1) |

@@ -52,7 +52,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Latvia](../europe/lv.md) | If goods were on sale under 30 days, the initial price is the lowest of the previous 7 days. | new products | 14.2 punkts |
 | [Latvia](../europe/lv.md) | For general announcements over many goods or a consumer group, the initial price is shown and the reduced price need not be. | sales campaigns | 14.4 punkts |
 | [Liechtenstein](../europe/li.md) | A reduction on goods shown as amount or percentage must show the earlier lowest retail price charged at least once in the same sales channel within the 30 days before it. | Retail of goods, online and offline | Art. 7a(1) |
-| [Lithuania](../europe/lt.md) | A price cut must show the previous price: the lowest charged in the 30 days before (perishables exempt). | sellers of goods | 6.353 str. 8 d. |
+| [Lithuania](../europe/lt.md) | A price cut must show the lowest price of the previous 30 days (or the shorter time on sale); in gradual reductions, the price before the first cut. Perishable and fast-depreciating goods are exempt. | sellers of goods | 6.353 str. 8 d. |
 | [Luxembourg](../europe/lu.md) | A price reduction on goods must show the prior price: the lowest applied in at least the previous 30 days. | sellers of goods | art. L.112-2-1(2) |
 | [Luxembourg](../europe/lu.md) | For progressively increasing reductions, the prior price is the price before the first reduction. | sellers of goods | art. L.112-2-1(3) |
 | [Luxembourg](../europe/lu.md) | Goods sold for under 30 days: the prior price is the lowest since launch. | sellers of goods | art. L.112-2-1(2) |
