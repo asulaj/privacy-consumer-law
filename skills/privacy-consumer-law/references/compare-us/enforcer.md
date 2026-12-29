@@ -69,6 +69,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [New Hampshire](../us/nh.md) | Only the Attorney General enforces the privacy act. | controllers over the 507-H:2 thresholds | 507-H:11 I |
 | [New Hampshire](../us/nh.md) | Since 1 January 2026 the Attorney General may, but need not, offer a cure period before suing; during 2025 a 60-day cure was mandatory. | controllers over the 507-H:2 thresholds | 507-H:11 II |
 | [New Jersey](../us/nj.md) | Only the Attorney General enforces; there is no private right of action. | Privacy act | s 16 |
+| [New Jersey](../us/nj.md) | Consumer Fraud Act civil penalties: up to $10,000 for a first offence and $20,000 for each later one. The privacy act and the Kids Code are enforced through it. | Anyone violating the Consumer Fraud Act | N.J.S.A. 56:8-13 |
 | [New Mexico](../us/nm.md) | The attorney general enforces the Unfair Practices Act and may delegate to district attorneys; they may seek injunctions and restitution. | All trade or commerce | 57-12-15; 57-12-8 |
 | [New York](../us/ny.md) | Only the Attorney General enforces the Child Data Protection Act: injunctions and civil penalties up to $5,000 per violation. | Operators handling minors' data | s 899-mm |
 | [New York](../us/ny.md) | A health club buyer harmed by a violation can sue personally; the court may award up to three times the loss and attorney fees. | Health clubs | s 628 |

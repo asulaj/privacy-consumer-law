@@ -10,7 +10,7 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
 - No targeted ads and no sale for known 13 to 17 year olds, even with consent.
 - Total advertised prices must include mandatory fees; annual auto-renewal reminders; health clubs have licence, guaranty fund and 24-month maximum.
 - Recording a phone call needs all-party consent or notice (civil law); telemarketing texts need prior express written consent.
-- 2026 acts add AI companion rules (2027), surveillance pricing limits, a data broker registry and limits on algorithmic feeds for under-18s (2028).
+- 2026 acts: sale of precise location banned; AI companion rules (2027); data broker registry; surveillance pricing ban (July 2027); strict defaults for under-18s on social feeds (2028).
 
 ## enforcer
 
@@ -29,15 +29,16 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
   - Who: Persons doing business in Connecticut or targeting residents
   - Law: Connecticut Data Privacy Act, Conn. Gen. Stat. 42-515 to 42-526, 42-516 (as amended by P.A. 25-113) · [official text](https://www.cga.ct.gov/2026/sup/chap_743jj.htm), read 2026-12-29
   - «controlled or processed the personal data of not fewer than thirty-five thousand consumers, excluding personal data controlled or processed solely for the purpose of completing a payment transaction; (2) control or process consumers' sensitive data»
-- Exempt: state bodies, nonprofits, higher education, HIPAA covered entities and business associates, insurers, air carriers, certain banks and securities firms, among others. The consumer health rules of 42-526 have a narrower exemption list. `us/ct/connecticut-data-privacy-act/42-517(a)`
+- Exempt: state bodies, nonprofits, political committees, higher education, HIPAA covered entities and business associates, insurers, air carriers, certain banks and securities firms, among others. The consumer health rules of 42-526 have a narrower exemption list. `us/ct/connecticut-data-privacy-act/42-517(a)`
   - Who: Exempt entities
   - Law: Connecticut Data Privacy Act, Conn. Gen. Stat. 42-515 to 42-526, 42-517(a) · [official text](https://www.cga.ct.gov/2026/sup/chap_743jj.htm), read 2026-12-29
   - «(3) nonprofit organization; (4) candidate committee, national committee, party committee or political committee, as such terms are defined in section 9-601; (5) institution of higher education»
-  - Note: Employees and B2B contacts are outside the definition of consumer (42-515).
+  - Note: Employees and B2B contacts are outside the definition of consumer (42-515). 42-517(b) also exempts data: HIPAA protected health information and research data, consumer-report data under FCRA, GLBA, driver records, FERPA records, and job applicant, staff, emergency contact and benefits data.
 - Answer a rights request within 45 days; one 45-day extension when reasonably necessary. Rights: access, correct, delete, portability, opt out of targeted ads, sale and profiling, list of third parties sold to. `us/ct/connecticut-data-privacy-act/42-518(c)(1)`
   - Who: Controllers
   - Law: Connecticut Data Privacy Act, Conn. Gen. Stat. 42-515 to 42-526, 42-518(c)(1) · [official text](https://www.cga.ct.gov/2026/sup/chap_743jj.htm), read 2026-12-29
   - «A controller shall respond to the consumer without undue delay, but not later than forty-five days after receipt of the request. The controller may extend the response period by forty-five additional days when reasonably necessary»
+  - Note: An appeal must be decided within 60 days. One free reply per 12 months. A reply never discloses Social Security, licence, account or biometric values themselves.
 - Withdrawing consent must be as easy as giving it; stop processing within 15 days of the request. `us/ct/connecticut-data-privacy-act/42-520(a)(1)(G)`
   - Who: Controllers
   - Law: Connecticut Data Privacy Act, Conn. Gen. Stat. 42-515 to 42-526, 42-520(a)(1)(G) · [official text](https://www.cga.ct.gov/2026/sup/chap_743jj.htm), read 2026-12-29
@@ -50,7 +51,7 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
   - Who: Controllers
   - Law: Connecticut Data Privacy Act, Conn. Gen. Stat. 42-515 to 42-526, 42-520(a)(1)(D), (H) · [official text](https://www.cga.ct.gov/2026/sup/chap_743jj.htm), read 2026-12-29
   - «not process sensitive data concerning a consumer unless such processing is reasonably necessary in relation to the purposes for which such sensitive data are processed and without obtaining the consumer's consent»
-- Sensitive data includes health condition or treatment, disability, sex life, transgender or nonbinary status, genetic or biometric data, child data, precise geolocation, neural data, financial account or card credentials and government ID numbers. `us/ct/connecticut-data-privacy-act/42-515(39)`
+- Sensitive data includes race or ethnicity, religion, health, sex life or sexual orientation, nonbinary or transgender status, citizenship or immigration, genetic or biometric data, child data, crime-victim status, precise geolocation, neural data, financial account credentials and government ID numbers. `us/ct/connecticut-data-privacy-act/42-515(39)`
   - Who: Controllers
   - Law: Connecticut Data Privacy Act, Conn. Gen. Stat. 42-515 to 42-526, 42-515(39) · [official text](https://www.cga.ct.gov/2026/sup/chap_743jj.htm), read 2026-12-29
   - «“Sensitive data” means personal data that includes (A) data revealing (i) racial or ethnic origin, (ii) religious beliefs, (iii) a mental or physical health condition, diagnosis, disability or treatment, (iv) sex life, sexual orientation or status as nonbinary or transgender»
@@ -59,6 +60,20 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
   - Law: Conn. Gen. Stat. 42-526 (consumer health data), 42-526(a)(1)(D), (a)(2) · [official text](https://www.cga.ct.gov/current/pub/chap_743jj.htm), read 2026-12-29
   - «(D) sell, or offer to sell, consumer health data without first obtaining the consumer's consent. (2) Notwithstanding section 42-516»
   - Note: Text of the 2025 revision; P.A. 26-64 made further changes to chapter 743jj from 1 October 2026.
+- No controller or third party may sell precise geolocation data, consent or not. `us/ct/public-act-26-64-s-b-4-amending/s.14-(42-520(a)(3))`
+  - Who: Controllers and third parties under the privacy act
+  - Law: Public Act 26-64 (S.B. 4), amending 42-520, s.14 (42-520(a)(3)) · [official text](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00064-R00SB-00004-PA.PDF), read 2026-12-29
+  - «No controller shall sell any consumer's precise geolocation data»
+  - Note: Effective 1 October 2026.
+- Direct-to-consumer genetic testing companies need express consent before collecting, using or disclosing genetic data, and separate consent for transfers, new uses or keeping samples. `us/ct/public-act-26-64-s-b-4-genetic/ss.17-19`
+  - Who: Direct-to-consumer genetic testing companies
+  - Law: Public Act 26-64 (S.B. 4), genetic testing, ss.17-19 · [official text](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00064-R00SB-00004-PA.PDF), read 2026-12-29
+  - «consumer's genetic data, obtain the consumer's express consent for such collection»
+  - Note: Effective 1 October 2026. Also: no disclosure of genetic data to the consumer's employer or to life, health or long-term care insurers; consumers can access and delete data, destroy samples and revoke research consent. Attorney General only.
+- Safeguard any personal information you hold and destroy, erase or make it unreadable before disposal. `us/ct/conn-gen-stat-42-471/42-471(a)`
+  - Who: Anyone holding personal information of another person
+  - Law: Conn. Gen. Stat. 42-471, 42-471(a) · [official text](https://www.cga.ct.gov/current/pub/chap_743dd.htm), read 2026-12-29
+  - «shall destroy, erase or make unreadable such data, computer files and documents prior to disposal»
 
 ## minors-privacy
 
@@ -66,6 +81,7 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
   - Who: Controllers with actual knowledge or wilful disregard of age 13 to 17
   - Law: Connecticut Data Privacy Act, Conn. Gen. Stat. 42-515 to 42-526, 42-520(a)(1)(I), as amended by P.A. 26-64 s.14 · [official text](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00064-R00SB-00004-PA.PDF), read 2026-12-29
   - «not process the personal data of a consumer for purposes of targeted advertising, or sell the consumer's personal data, under circumstances where a controller has actual knowledge, or wilfully disregards, that the con sumer is at least thirteen years of age but younger than eighteen years of age»
+  - Note: The ban on 13-17s came with PA 25-113 s.9 (in force 1 July 2026) and is repeated in PA 26-64 s.14. No consent exception. Under 13: COPPA. Targeted advertising does not include ads based on the controller's own sites or apps, on the current search or visit, or sent on request, nor ad measurement (42-515(40)). Sharing with processors, affiliates or at the consumer's direction is not a sale (42-515(38)).
 - No minor data for targeted ads, sale, or beyond what the service reasonably needs, its disclosed purpose or time needed. Precise geolocation only if strictly necessary, with a visible signal while collecting. `us/ct/connecticut-data-privacy-act/42-529a(b)(1)-(2)`
   - Who: Controllers offering online services to known minors (under 18)
   - Law: Connecticut Data Privacy Act, Conn. Gen. Stat. 42-515 to 42-526, 42-529a(b)(1)-(2) · [official text](https://www.cga.ct.gov/2026/sup/chap_743jj.htm), read 2026-12-29
@@ -77,15 +93,30 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
 
 ## minors-online
 
-- Unpublish a minor's account within 15 business days and delete it within 45 business days of a request; under 16, a parent may ask. `us/ct/conn-gen-stat-42-528-minors/42-528(b)`
+- Unpublish a minor's account within 15 business days and delete it within 45 business days of a request (one 45-day extension with notice); under 16, the parent asks. Describe how to request in the privacy notice; never require a parent to open an account. `us/ct/conn-gen-stat-42-528-minors/42-528(b)`
   - Who: Social media platforms
   - Law: Conn. Gen. Stat. 42-528 (minors' social media accounts), 42-528(b) · [official text](https://www.cga.ct.gov/2026/sup/chap_743jj.htm), read 2026-12-29
   - «Not later than fifteen business days after a social media platform receives a request from a minor or, if the minor is younger than sixteen years of age, from such minor's parent or legal guardian to unpublish»
+  - Note: Email-only services, news, games, commerce and school platforms are outside the definition of social media platform.
 - From 1 January 2028, no personalised feed for a user in the state unless the operator has determined by commercially reasonable methods the user is not under 18, or has verifiable parental consent; non-personalised ways of showing content stay allowed. **[adopted, applies 2028-01-01]** `us/ct/public-act-26-15-s-b-5/s.39(b)`
   - Who: Platforms that recommend user-generated media (not mainly shopping or contracted school tools)
   - Law: Public Act 26-15 (S.B. 5), s.39(b) · [official text](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF), read 2026-12-29
   - «(ii) If the covered user is a covered minor, the covered operator has obtained verifiable consent from the covered minor's parent or legal guardian to recommend, select or prioritize media items»
   - Note: No court order against it was found or opened.
+- Social media platforms must have an online safety center (help resources, reporting explanation) and a cyberbullying policy, by 1 October 2026. `us/ct/conn-gen-stat-42-530-p-a-25-113/42-530(b)-(c)`
+  - Who: Owners of social media platforms with users in the state
+  - Law: Conn. Gen. Stat. 42-530 (P.A. 25-113), 42-530(b)-(c) · [official text](https://www.cga.ct.gov/2026/sup/chap_743jj.htm), read 2026-12-29
+  - «shall incorporate an online safety center into the social media platform»
+- From 2028, by default for under-18s: one hour a day of personalised feed, no feed notifications 9 p.m. to 8 a.m., only connections can see or message them, sensitive content blocked. A parent can change this. **[adopted, applies 2028-01-01]** `us/ct/public-act-26-15-s-b-5/s.39(d)`
+  - Who: Covered platforms that recommend user content (not mainly sales)
+  - Law: Public Act 26-15 (S.B. 5), s.39(d) · [official text](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF), read 2026-12-29
+  - «limit the covered minor's access to any portion of such covered operator's covered p»
+  - Note: No court challenge found on 29 December 2026 (one search).
+- From 2028, show under-18s a full-screen health warning for 30 seconds at first use each day and again after three hours and each further hour. **[adopted, applies 2028-01-01]** `us/ct/public-act-26-15-s-b-5/s.39(c)`
+  - Who: Covered platforms that recommend user content
+  - Law: Public Act 26-15 (S.B. 5), s.39(c) · [official text](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF), read 2026-12-29
+  - «The Surgeon General has warned that while social media may have benefits for some young users»
+  - Note: Compelled warnings are challenged in other states; no case against this one was found.
 
 ## contract-capacity
 
@@ -102,11 +133,11 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
   - Law: Connecticut Data Privacy Act, Conn. Gen. Stat. 42-515 to 42-526, 42-515(39)(C) · [official text](https://www.cga.ct.gov/2026/sup/chap_743jj.htm), read 2026-12-29
   - «(B) consumer health data, (C) genetic or biometric data or information derived therefrom»
   - Note: Exclusions for photos, audio and video are in the definition of biometric data (42-515).
-- Facial recognition on premises may match only against a database the business keeps itself; post signs at entrances linking a facial recognition policy with Attorney General contact details. `us/ct/connecticut-data-privacy-act/P.A.-26-64-amending-42-524(f)`
+- Facial recognition on premises for security or fraud may match only against a database the business keeps itself, with entrance signs linking its policy and Attorney General contacts. Not required for a consumer who consented to it in a commercial transaction. `us/ct/connecticut-data-privacy-act/P.A.-26-100-s.45-amending-42-524-(replaces-P.A.-26-64-s.16)`
   - Who: Controllers using facial recognition on premises for security or fraud
-  - Law: Connecticut Data Privacy Act, Conn. Gen. Stat. 42-515 to 42-526, P.A. 26-64, amending 42-524(f) · [official text](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00064-R00SB-00004-PA.PDF), read 2026-12-29
+  - Law: Connecticut Data Privacy Act, Conn. Gen. Stat. 42-515 to 42-526, P.A. 26-100 s.45, amending 42-524 (replaces P.A. 26-64 s.16) · [official text](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00100-R00HB-05222-PA.PDF), read 2026-12-29
   - «(i) Exclusively use such facial recognition technology to match still images or video to a database maintained exclusively by such controller»
-  - Note: Effective 1 October 2026.
+  - Note: PA 26-64 s.16 was repealed and re-enacted with the consent exception.
 
 ## assessments-officer
 
@@ -114,6 +145,7 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
   - Who: Controllers covered by the act
   - Law: Connecticut Data Privacy Act, Conn. Gen. Stat. 42-515 to 42-526, 42-522(a)-(b) · [official text](https://www.cga.ct.gov/2026/sup/chap_743jj.htm), read 2026-12-29
   - «For the purposes of this section, processing that presents a heightened risk of harm to a consumer includes: (1) The processing of personal data for the purposes of targeted advertising; (2) the sale of personal data»
+  - Note: Impact assessments for profiling apply to processing created or generated on or after 1 August 2026.
 - A data protection assessment is required for each online service or feature offered to minors, addressing heightened risk of harm, with a mitigation plan where risk is found. `us/ct/connecticut-data-privacy-act/42-529b(a)`
   - Who: Controllers offering online services to known minors
   - Law: Connecticut Data Privacy Act, Conn. Gen. Stat. 42-515 to 42-526, 42-529b(a) · [official text](https://www.cga.ct.gov/2026/sup/chap_743jj.htm), read 2026-12-29
@@ -136,10 +168,15 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
   - Who: Data holders
   - Law: Conn. Gen. Stat. 36a-701b (breach of security), 36a-701b(a) · [official text](https://www.cga.ct.gov/current/pub/chap_669.htm), read 2026-12-29
   - «(ix) biometric information consisting of data generated by electronic measurements of an individual's unique physical characteristics used to authenticate or ascertain the individual's identity»
+  - Note: Also covered: passport and military ID numbers and IRS identity protection PINs. Encrypted or otherwise unreadable data is not personal information here.
 - Tell the Attorney General no later than residents. If SSN or taxpayer ID is involved, offer identity theft protection free for at least 24 months. `us/ct/conn-gen-stat-36a-701b-breach-of/36a-701b(b)(2)`
   - Who: Owners and licensees
   - Law: Conn. Gen. Stat. 36a-701b (breach of security), 36a-701b(b)(2) · [official text](https://www.cga.ct.gov/current/pub/chap_669.htm), read 2026-12-29
   - «Such service or services shall be provided at no cost to such resident for a period of not less than two years»
+- If you hold data you do not own, tell the owner or licensee of a breach immediately after discovering it. `us/ct/conn-gen-stat-36a-701b-breach-of/36a-701b(c)`
+  - Who: Vendors and processors holding others' data
+  - Law: Conn. Gen. Stat. 36a-701b (breach of security), 36a-701b(c) · [official text](https://www.cga.ct.gov/current/pub/chap_669.htm), read 2026-12-29
+  - «shall notify the owner or licensee of the information of any breach of the security of the data immediately following its discovery»
 
 ## tracking-notice
 
@@ -155,6 +192,7 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
   - Who: Anyone recording a private telephone communication
   - Law: Conn. Gen. Stat. 52-570d, 52-570d(a), (c) · [official text](https://www.cga.ct.gov/current/pub/chap_925.htm), read 2026-12-29
   - «No person shall use any instrument, device or equipment to record an oral private telephonic communication unless the use of such instrument, device or equipment (1) is preceded by consent of all parties»
+  - Note: Exceptions include recording calls that carry threats or extortion, or that come repeatedly or at very inconvenient hours.
 - Criminal eavesdropping (a class D felony) is wiretapping by someone other than sender or receiver without consent of either: one party's consent is enough for the criminal law. `us/ct/conn-penal-code/53a-187(a)(1)-53a-189`
   - Who: Third parties intercepting calls
   - Law: Conn. Penal Code, 53a-187(a)(1), 53a-189 · [official text](https://www.cga.ct.gov/current/pub/chap_952.htm), read 2026-12-29
@@ -167,10 +205,17 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
   - Who: Data brokers: businesses selling or licensing brokered personal data
   - Law: Public Act 26-64 (S.B. 4), data brokers, s.2(a)-(b) · [official text](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00064-R00SB-00004-PA.PDF), read 2026-12-29
   - «no data broker shall sell or license brokered personal data in this state on or after January 1, 2027, unless the data broker is actively registered with the Department of Consumer Protection»
+  - Note: PA 26-100 ss.39-43 changed definitions, exemptions and penalty ($200 per consumer for some violations); the registration duty stands.
 - The Commissioner must set up, by 1 July 2028, a single deletion mechanism reaching all registered data brokers. **[adopted, applies 2028-07-01]** `us/ct/public-act-26-64-s-b-4-data/s.5(a)`
   - Who: Registered data brokers
   - Law: Public Act 26-64 (S.B. 4), data brokers, s.5(a) · [official text](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00064-R00SB-00004-PA.PDF), read 2026-12-29
   - «Not later than July 1, 2028, the Commissioner of Consumer Protection shall establish an accessible deletion mechanism program»
+  - Note: Section 5 was restated by PA 26-100 s.40; the 1 July 2028 date is unchanged.
+- From 1 October 2028 each registered data broker checks the state deletion mechanism at least every 45 days and deletes matching data, with listed exceptions. From 2031 it needs an independent audit every three years. **[adopted, applies 2028-10-01]** `us/ct/public-act-26-64-s-b-4-data/s.5(c)-(d)-restated-by-P.A.-26-100-s.40`
+  - Who: Registered data brokers
+  - Law: Public Act 26-64 (S.B. 4), data brokers, s.5(c)-(d), restated by P.A. 26-100 s.40 · [official text](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00100-R00HB-05222-PA.PDF), read 2026-12-30
+  - «access the accessible deletion mechanism at least once every forty-five days»
+  - Note: Exceptions include legal duties, legal claims, services the consumer asked for, contracts, security and fraud, and internal operations.
 
 ## auto-renewal
 
@@ -178,6 +223,7 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
   - Who: Businesses selling to residents with auto-renewal or continuous service (agreements since 1 October 2023)
   - Law: Conn. Gen. Stat. 42-158ff (automatic renewal and continuous services, as amended by P.A. 25-44), 42-158ff(b)(1), (c) · [official text](https://www.cga.ct.gov/2026/sup/chap_742d.htm), read 2026-12-29
   - «shall charge the consumer's credit card, debit card or third-party payment account for any automatic renewal or continuous consumer services, regardless of whether such renewal or continuous consumer services are offered or provided at a promotional or discounted price, unless such business has obtained such consumer's affirmative consent»
+  - Note: Excluded too: services regulated by the PURA, FCC or FERC and local franchises. Applies to agreements entered into or amended on or after 1 October 2023.
 - Send an annual reminder naming the goods or services, how to cancel, and frequency and amount of charges (from 1 July 2026). `us/ct/conn-gen-stat-42-158ff-automatic/42-158ff(d)`
   - Who: Same businesses
   - Law: Conn. Gen. Stat. 42-158ff (automatic renewal and continuous services, as amended by P.A. 25-44), 42-158ff(d) · [official text](https://www.cga.ct.gov/2026/sup/chap_742d.htm), read 2026-12-29
@@ -190,6 +236,10 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
   - Who: Businesses with online agreements
   - Law: Conn. Gen. Stat. 42-158ff (automatic renewal and continuous services, as amended by P.A. 25-44), 42-158ff(e) · [official text](https://www.cga.ct.gov/2026/sup/chap_742d.htm), read 2026-12-29
   - «allow the consumer to take any action necessary to prevent such automatic renewal or prevent or terminate such continuous consumer services online and without requiring such consumer to take any offline action»
+- Before making a material change to an auto-renewal or continuous service, tell the consumer the change and how to cancel. `us/ct/conn-gen-stat-42-158ff-automatic/42-158ff(b)(1)(D)`
+  - Who: Businesses selling to residents with auto-renewal or continuous service
+  - Law: Conn. Gen. Stat. 42-158ff (automatic renewal and continuous services, as amended by P.A. 25-44), 42-158ff(b)(1)(D) · [official text](https://www.cga.ct.gov/2026/sup/chap_742d.htm), read 2026-12-29
+  - «If such business intends to make any material change in the terms of such automatic renewal provision or continuous services provision, such business discloses to the consumer»
 
 ## memberships
 
@@ -209,6 +259,7 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
   - Who: Health clubs
   - Law: Conn. Gen. Stat. chapter 420 (health clubs), 21a-219(a) · [official text](https://www.cga.ct.gov/current/pub/chap_420.htm), read 2026-12-29
   - «No health club contract shall have a term for a period longer than twenty-four months.»
+  - Note: Each contract has the prices of all contracts printed on it.
 - Automatic renewal only for periods up to one month, disclosed on page one in 14-point bold, effective on payment, cancellable on up to one month's notice. `us/ct/conn-gen-stat-chapter-420-health/21a-219(b)`
   - Who: Health clubs
   - Law: Conn. Gen. Stat. chapter 420 (health clubs), 21a-219(b) · [official text](https://www.cga.ct.gov/current/pub/chap_420.htm), read 2026-12-29
@@ -221,6 +272,10 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
   - Who: Health club buyers
   - Law: Conn. Gen. Stat. chapter 420 (health clubs), 21a-222 · [official text](https://www.cga.ct.gov/current/pub/chap_420.htm), read 2026-12-29
   - «has a right to cancel the contract and a right of action against the health club for recovery of triple the amount actually paid»
+- Post prices and the three-day cancellation, disability and 25-mile moving terms where contracts are signed. For electronic-only contracts, give the cancellation and disability terms as a separate document that the consumer acknowledges. `us/ct/conn-gen-stat-chapter-420-health/21a-219(c)`
+  - Who: Health clubs
+  - Law: Conn. Gen. Stat. chapter 420 (health clubs), 21a-219(c) · [official text](https://www.cga.ct.gov/current/pub/chap_420.htm), read 2026-12-29
+  - «Each health club shall post the prices and the three-day cancellation provisions, the disability provisions and the twenty-five mile moving provisions of all contracts in a conspicuous place»
 
 ## cooling-off
 
@@ -228,6 +283,7 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
   - Who: Sales of consumer goods or services, including courses, solicited away from the seller's place of business
   - Law: Conn. Home Solicitation Sales Act, 42-134a · [official text](https://www.cga.ct.gov/2026/sup/chap_740.htm), read 2026-12-29
   - «including courses of instruction or training regardless of the purpose for which they are taken»
+  - Note: Also excluded: sales of 25 dollars or less (except magazines), personal emergencies with a signed waiver, and some home party plans.
 - Give a written and oral notice of the three-day right with a cancellation form accepting email or fax; refund within 10 business days of cancellation. `us/ct/conn-home-solicitation-sales-act/42-135a`
   - Who: Home solicitation sellers
   - Law: Conn. Home Solicitation Sales Act, 42-135a · [official text](https://www.cga.ct.gov/2026/sup/chap_740.htm), read 2026-12-29
@@ -243,18 +299,22 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
   - Who: Businesses offering goods or services in the state or to residents
   - Law: Public Act 25-44 (S.B. 3), s.1(b) · [official text](https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00044-R00SB-00003-PA.PDF), read 2026-12-29
   - «Advertise, display or otherwise offer such good or service to any person at a price that excludes any fee, charge or cost that such person is required to pay in order to purchase, lease or otherwise receive such good or service»
-- Online prices raised by a price setting device using the consumer's personal data must carry the notice "THIS PRICE WAS INCREASED BY A PRICE SETTING DEVICE USING YOUR PERSONAL DATA". Effective 1 October 2026. `us/ct/public-act-26-64-s-b-4/s.11(b)`
-  - Who: Persons doing business in the state using personal-data price setting online (discounts excluded)
-  - Law: Public Act 26-64 (S.B. 4), surveillance pricing, s.11(b) · [official text](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00064-R00SB-00004-PA.PDF), read 2026-12-29
-  - «shall include in such online advertisement, promotion, label, statement, display, image, offer or announcement the following disclosure»
-- Retailers and food delivery services may not set individual prices from personal data gathered by technology. Public uniform discounts and loyalty programmes are allowed. Attorney General only. Effective 1 October 2026. `us/ct/public-act-26-64-s-b-4/s.11(c)-(e)`
+- From 1 July 2027, an online price raised by surveillance pricing must carry "THIS PRICE WAS INCREASED USING YOUR PERSONAL DATA" and tell consumers their rights. Not needed at the normal public market price. **[adopted, applies 2027-07-01]** `us/ct/public-act-26-130-h-b-5563/s.11(b)`
+  - Who: Persons doing business in the state (insurers and some credit decisions excluded)
+  - Law: Public Act 26-130 (H.B. 5563), surveillance pricing, s.11(b) · [official text](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00130-R00HB-05563-PA.PDF), read 2026-12-29
+  - «THIS PRICE WAS INCREASED USING YOUR PERSONAL DATA»
+  - Note: Public Act 26-64 s.11 (due 1 October 2026) was repealed before it took effect by PA 26-100, whose own version was in turn repealed by PA 26-130.
+- From 1 July 2027, retailers and food delivery services may not set individual or group prices from personal data gathered by technology. Cost differences, public discounts open to all, broad groups and opt-in loyalty programmes are allowed. Attorney General only. **[adopted, applies 2027-07-01]** `us/ct/public-act-26-130-h-b-5563/s.11(c)-(e)`
   - Who: Retail sellers of goods and third-party delivery services
-  - Law: Public Act 26-64 (S.B. 4), surveillance pricing, s.11(c), (e) · [official text](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00064-R00SB-00004-PA.PDF), read 2026-12-29
-  - «no retail seller or third -party delivery service doing business in the state shall engage in surveillance pricing»
+  - Law: Public Act 26-130 (H.B. 5563), surveillance pricing, s.11(c), (e) · [official text](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00130-R00HB-05563-PA.PDF), read 2026-12-29
+  - «delivery service doing business in the state shall engage in surveillance pricing»
+  - Note: Public Act 26-64 s.11 (due 1 October 2026) was repealed before it took effect by PA 26-100, whose own version was in turn repealed by PA 26-130.
 - No unconscionably excessive price for any item in an area under an emergency or disaster declaration. `us/ct/conn-gen-stat-42-230-price/s.5`
   - Who: Vendors at any point in the chain during a declared emergency
   - Law: Conn. Gen. Stat. 42-230 (price gouging), as amended by P.A. 25-44, s.5 · [official text](https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00044-R00SB-00003-PA.PDF), read 2026-12-29
   - «at an unconscionably excessive price at any location in an area which is the subject of any»
+  - Note: The test compares with the price just before the emergency; a rise explained by the seller's added costs is not excessive.
+- **Not read.** Ticket resale and total ticket price changes in PA 26-100 ss.30-32 were seen only in the legislature's summary book.
 
 ## gift-cards
 
@@ -266,6 +326,7 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
   - Who: Merchants accepting covered gift cards (retailers with an in-state store; paper-only certificates excluded)
   - Law: Conn. Gen. Stat. 42-461, 42-461(c) · [official text](https://www.cga.ct.gov/current/pub/chap_743cc.htm), read 2026-12-29
   - «the balance on the gift card is less than five dollars after such purchase, the person accepting the gift card as payment, if requested by the purchaser, shall provide the purchaser with a cash refund»
+  - Note: Excluded: general-use prepaid cards, paper-only certificates, loyalty cards given free, discounted or charity certificates, and sellers with no store in Connecticut.
 
 ## marketing
 
@@ -278,6 +339,22 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
   - Who: Telemarketers
   - Law: Conn. Gen. Stat. 42-284 to 42-289 (telemarketing), 42-288a(c)-(d), (o) · [official text](https://www.cga.ct.gov/current/pub/chap_743m.htm), read 2026-12-29
   - «shall be fined not more than twenty thousand dollars for each violation.»
+- At the start of a sales call, ask whether the person wants to continue, end or be removed; end within 10 seconds when asked. `us/ct/conn-gen-stat-42-284-to-42-289/42-288a(e)-(f)`
+  - Who: Telemarketers
+  - Law: Conn. Gen. Stat. 42-284 to 42-289 (telemarketing), 42-288a(e)-(f) · [official text](https://www.cga.ct.gov/current/pub/chap_743m.htm), read 2026-12-29
+  - «shall, at the beginning of such telephonic sales call, ask the consumer whether such consumer wishes to continue such telephonic sales call, end such telephonic sales call or be removed»
+- A removal request means no further sales calls to any of that consumer's numbers, and no sale or sharing of their name, number or personal details. `us/ct/conn-gen-stat-42-284-to-42-289/42-288a(g)`
+  - Who: Telemarketers
+  - Law: Conn. Gen. Stat. 42-284 to 42-289 (telemarketing), 42-288a(g) · [official text](https://www.cga.ct.gov/current/pub/chap_743m.htm), read 2026-12-29
+  - «refrain from making any additional telephonic sales calls to such consumer at any telephone number associated with such consumer»
+- Do not block or falsify caller ID. `us/ct/conn-gen-stat-42-284-to-42-289/42-288a(h)`
+  - Who: Telemarketers
+  - Law: Conn. Gen. Stat. 42-284 to 42-289 (telemarketing), 42-288a(h) · [official text](https://www.cga.ct.gov/current/pub/chap_743m.htm), read 2026-12-29
+  - «No telemarketer may intentionally transmit inaccurate or misleading caller identification information.»
+- Calling a number on the National Do Not Call Registry, or someone who asked not to be called, in breach of federal rules is also a Connecticut violation. `us/ct/conn-gen-stat-42-284-to-42-289/42-288a(b)`
+  - Who: Telemarketers
+  - Law: Conn. Gen. Stat. 42-284 to 42-289 (telemarketing), 42-288a(b) · [official text](https://www.cga.ct.gov/current/pub/chap_743m.htm), read 2026-12-29
+  - «shall constitute a violation of sections 42-284 to 42-288b»
 
 ## consumer-act
 
@@ -289,10 +366,12 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
   - Who: Persons with ascertainable loss of money or property
   - Law: Connecticut Unfair Trade Practices Act, 42-110g(a)-(d) · [official text](https://www.cga.ct.gov/current/pub/chap_735a.htm), read 2026-12-29
   - «may bring an action in the judicial district in which the plaintiff or defendant resides or has his principal place of business or is doing business, to recover actual damages.»
+  - Note: A private action must be brought within 3 years of the violation (42-110g(f)).
 - In the Attorney General's action, civil penalty up to $5,000 for each wilful violation ($25,000 for breaking an injunction). `us/ct/connecticut-unfair-trade/42-110o(b)`
   - Who: Wilful violators
   - Law: Connecticut Unfair Trade Practices Act, 42-110o(b) · [official text](https://www.cga.ct.gov/current/pub/chap_735a.htm), read 2026-12-29
   - «the Attorney General, upon petition to the court, may recover, on behalf of the state, a civil penalty of not more than five thousand dollars for each violation»
+- **Not read.** Connected device (42-531) and connected vehicle (42-531a) rules in force since 1 July 2026 not recorded.
 
 ## ai
 
@@ -308,3 +387,13 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
   - Who: Employers deploying automated employment-related decision technology
   - Law: Public Act 26-15 (S.B. 5), ss.9-10 · [official text](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF), read 2026-12-29
   - «a deployer who, on or after October 1, 2027, deploys an automated employment-related decision technology to generate any output»
+- Before a paid subscription starts or renews, disclose in writing any limits (tokens, images, transcription) and any right to cut or reduce features, and get written acceptance. `us/ct/public-act-26-100-h-b-5222/s.46`
+  - Who: Makers of public generative AI systems with over 1 million monthly users who sell subscriptions
+  - Law: Public Act 26-100 (H.B. 5222), s.46 · [official text](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00100-R00HB-05222-PA.PDF), read 2026-12-29
+  - «more than one million users per month, and (II) is publicly accessible to consumers for personal use»
+  - Note: Effective 1 October 2026. Replaces the wider PA 26-15 s.1, which was repealed. Attorney General only.
+- Put provenance data, hard to remove, in images, audio and video that your generative AI creates or materially changes. Business-to-business and game-only services are excluded. `us/ct/public-act-26-15-s-b-5/s.15`
+  - Who: Makers of public generative AI systems with over 1 million monthly users
+  - Law: Public Act 26-15 (S.B. 5), s.15 · [official text](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF), read 2026-12-29
+  - «include provenance data in any audio, image or video content»
+  - Note: Effective 1 October 2026. Attorney General only.

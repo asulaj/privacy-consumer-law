@@ -263,6 +263,7 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 ## 2027-02-01
 
 - EE · From 1 February 2027 consumer sellers must also show, where the maker gives the data, how long software updates come and the repairability score (or spare parts and repair information), and for goods the EU harmonised legal-guarantee notice. `europe/ee/volaoigusseadus-vos/§-14¹(1)-p-8¹-11-12-(1¹)`
+- US-NJ · One-year moratorium on new electronic shelf labels, starting on the first day of the seventh month after signature (February 2027); replacing labels already in operation is allowed. `us/nj/fair-price-protection-act-a4085/s.4-s.9`
 - US-WA · From 1 February 2027, providers of generative image, video or audio systems with over 1,000,000 monthly users must, as far as commercially and technically reasonable, embed provenance data in what the system creates or materially alters, and make it hard to remove. `us/wa/ai-content-provenance-rcw-19-435/19.435.020`
 
 ## 2027-02-05
@@ -286,10 +287,6 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - acts eu-platforms-ai-health · EHDS applies from 26 March 2027 in general. EHR-system and wellness-app rules: 26 March 2029 (summaries, prescriptions) and 26 March 2031 (images, tests, discharge reports, and all EHR systems offered as a service). Secondary use: 26 March 2029, some data categories 2031. `acts/eu-platforms-ai-health/EHDS/105`
 - acts eu-platforms-ai-health · Information sheets, instructions and ads for an EHR system must not mislead its professional users, for example by claiming functions it lacks, hiding limits on interoperability or security, or suggesting other uses. `acts/eu-platforms-ai-health/EHDS/28`
 - acts eu-platforms-ai-health · Wellness apps need no certification under the EHDS. The only label is the mandatory one for apps that claim to work with EHR systems. `acts/eu-platforms-ai-health/EHDS/Recital-49`
-
-## 2027-03-27
-
-- US-NJ · Annual registration with the Division, fees $5,000 to $1,500,000 by number of consumers; registration duties apply from 27 March 2027. `us/nj/data-broker-act-p-l-2026-c-25/registration`
 
 ## 2027-04-02
 
@@ -368,6 +365,8 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - US-CA · From 1 July 2027 report every year to the state Office of Suicide Prevention how many crisis referrals you made and your protocols, without personal data. `us/ca/california-companion-chatbots/B&P-22603`
 - US-CA · From 1 July 2027, if minors may use the chatbot: written child risk assessment before launch, crisis protocol, warnings and reminders, and defaults only a parent can change: no long-term memory, no push notifications, one hour per session, two hours a day. `us/ca/companion-chatbots-and-children/B&P-21812`
 - US-CO · From 1 July 2027 conversational AI operators report every year to the attorney general how many crisis referrals they made and which suicide and self-harm protocols they use, without any user data. `us/co/conversational-ai-services-c-r-s/6-1-1710(6)`
+- US-CT · From 1 July 2027, an online price raised by surveillance pricing must carry "THIS PRICE WAS INCREASED USING YOUR PERSONAL DATA" and tell consumers their rights. Not needed at the normal public market price. `us/ct/public-act-26-130-h-b-5563/s.11(b)`
+- US-CT · From 1 July 2027, retailers and food delivery services may not set individual or group prices from personal data gathered by technology. Cost differences, public discounts open to all, broad groups and opt-in loyalty programmes are allowed. Attorney General only. `us/ct/public-act-26-130-h-b-5563/s.11(c)-(e)`
 - US-GA · Before features that can generate sexually explicit content, use proportionate age assurance; minimise it, never sell the data or use it for anything else. `us/ga/sb-540-2026-ai-companion/39-5-6(j)`
 - US-GA · No companion chatbot without a protocol for suicide, self-harm and crises with referrals such as 988; publish a summary and the yearly number of crisis referrals. `us/ga/sb-540-2026-ai-companion/39-5-6(f)`
 - US-GA · Tell the user it is an AI, not a person, at the start of each session and at least every three hours; every hour for known or presumed minors and child-directed bots. `us/ga/sb-540-2026-ai-companion/39-5-6(b)`
@@ -404,8 +403,10 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 
 ## 2027-08-01
 
-- US-NJ · Bans personalised prices for groceries based on personal data; uniform discounts and opt-in loyalty programs allowed. Reported start 1 August 2027. `us/nj/fair-price-protection-act-p-l/surveillance-pricing`
+- US-NJ · Allowed: cost-based differences (at most one change in 24 hours), disclosed and uniform discounts, and opt-in loyalty programmes with uniform terms and disclosed benefits and data practices. That data may not be used otherwise without consent. `us/nj/fair-price-protection-act-a4085/s.3(b)-(c)`
 - US-NJ · Retailers may not use personal data to set individualised grocery prices; one-year moratorium on new electronic shelf labels. `us/nj/fair-price-protection-act/signed-23-July-2026`
+- US-NJ · The Attorney General may sue for an injunction, actual damages for each negligent or worse violation, and other penalties or restitution, in addition to other consumer fraud remedies. `us/nj/fair-price-protection-act-a4085/s.7`
+- US-NJ · Using personal data to set or vary the sale price of groceries, by surveillance pricing or any other strategy, is a consumer fraud violation. "Groceries" includes household, paper, health, beauty and pet items; restaurant food is excluded. `us/nj/fair-price-protection-act-a4085/s.2-s.3(a)-s.6`
 
 ## 2027-08-09
 
@@ -414,10 +415,12 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 
 ## 2027-09-01
 
-- US-NJ · Design code for under-18s (child under 13, minor 13-17): highest privacy by default, data minimisation, no dark patterns. Compliance reported from 1 September 2027. `us/nj/new-jersey-kids-code-act-p-l/covered-providers`
-- US-NJ · Injured under-18s can sue; statutory damages $5,000 per violation reported. Parents and the Attorney General may also sue. `us/nj/new-jersey-kids-code-act/remedies`
-- US-NJ · No push notifications to minors by default, none 10 p.m.-6 a.m., none 8 a.m.-4 p.m. on school-year weekdays. `us/nj/new-jersey-kids-code-act/notifications`
+- US-NJ · An injured child, or a parent or the Attorney General for them, can sue: for negligent or worse violations the court may award $5,000 per violation or triple damages (whichever is more), punitive damages and fees. `us/nj/new-jersey-kids-code-act-p-l/s-14`
+- US-NJ · No notifications to under-18s by default; none 10 p.m. to 6 a.m., and none 8 a.m. to 4 p.m. on weekdays between Labor Day and Memorial Day. No ads to them for drugs, tobacco, gambling or alcohol, and no dark patterns. `us/nj/new-jersey-kids-code-act-p-l/s-6`
+- US-NJ · Offer deletion in no more steps than sign-up (unpublish within 10 business days, delete within 45 days), a harm reporting tool and a live signal when location is used or activity monitored. Delete age-check data within 15 days. `us/nj/new-jersey-kids-code-act-p-l/ss-5-8-9-11`
+- US-NJ · Set all privacy settings of known under-18s to the highest level: adults who are not parents cannot see their content or message them unless the young person chooses; location, contact list, indexing and like/comment counts are off. `us/nj/new-jersey-kids-code-act-p-l/ss-3-4`
 - US-NJ · Signed 11 August 2026: covered services must set children's privacy to the highest level and restrict engagement features. `us/nj/new-jersey-kids-code-act/A4015/S3413`
+- US-NJ · Use a young person's data only for the purpose collected, keep only the minimum, and recommend content only from their choices, searches, age or settings. Act reasonably against compulsive use. `us/nj/new-jersey-kids-code-act-p-l/ss-7-12`
 
 ## 2027-09-12
 
@@ -553,16 +556,22 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 
 - US-CA · From 1 January 2028, and every three years, an independent auditor checks the broker. Keep the report six years and give it to the agency within five business days if asked. `us/ca/delete-act/Civ.-Code-1798.99.86(e)`
 - US-CT · From 1 January 2028, no personalised feed for a user in the state unless the operator has determined by commercially reasonable methods the user is not under 18, or has verifiable parental consent; non-personalised ways of showing content stay allowed. `us/ct/public-act-26-15-s-b-5/s.39(b)`
+- US-CT · From 2028, by default for under-18s: one hour a day of personalised feed, no feed notifications 9 p.m. to 8 a.m., only connections can see or message them, sensitive content blocked. A parent can change this. `us/ct/public-act-26-15-s-b-5/s.39(d)`
+- US-CT · From 2028, show under-18s a full-screen health warning for 30 seconds at first use each day and again after three hours and each further hour. `us/ct/public-act-26-15-s-b-5/s.39(c)`
 - US-IL · A covered minor is a user under 18 that the platform actually knows, or should have known, is under 18. `us/il/children-s-online-social-media/P.A.-104-0664-§-5-'Covered-minor'`
 - US-IL · By default, known adult users may not see a minor's account or posts, comment on them or send direct messages, unless the minor expressly allows a specific adult. No shared precise location, no search indexing, no money gifts from strangers. A parent, or a minor over 16, may change the defaults. `us/il/children-s-online-social-media/P.A.-104-0664-§-15(a)-(b)`
 - US-IL · Device makers, operating systems and app stores must ask for the primary user's age by 1 January 2028 (older devices by 1 July 2028) and, with separate consent, send apps an age-bracket signal. Platforms must request it by 1 July 2028 and treat «under 18» as authoritative. `us/il/children-s-online-social-media/P.A.-104-0664-§-10(a)-(b)`
 - US-IL · No 10 p.m. to 7 a.m. notifications (except direct messages) or addictive feeds without verifiable parental consent; no autoplay by default. `us/il/children-s-online-social-media/P.A.-104-0664-§-15(d)-(f)`
 - US-IL · Only the Attorney General may seek the civil penalty, $50,000 for each violation. `us/il/children-s-online-social-media/P.A.-104-0664-§-25(g)`
-- US-MA · Addictive feeds, autoplay, infinite scroll and precise location sharing are off by default for minors, and push notifications stop from midnight to 6 a.m. `us/ma/st-2026-s-3315-m-g-l-c-93m/c.-93M-s.-2(b)-(c)`
-- US-MA · Children under 14 may not create or hold accounts; a parent’s consent is no exception. `us/ma/st-2026-s-3315-m-g-l-c-93m/c.-93M-s.-2(a)`
-- US-MA · Only the Attorney General can enforce, with fines up to $5,000 per noncompliant account. `us/ma/st-2026-s-3315-m-g-l-c-93m/enforcement`
-- US-MA · Platforms must use reasonable methods to tell whether a user is under 18. Anyone who declines the check keeps the minor default settings and cannot change them. `us/ma/st-2026-s-3315-m-g-l-c-93m/c.-93M-s.-2(b)`
-- US-MA · The Attorney General writes age-check rules: at least one method without government ID or biometrics that keeps the user anonymous to the platform; age-check data deleted right after the decision. `us/ma/st-2026-s-3315-m-g-l-c-93m/c.-93M-s.-3`
+- US-MA · At least quarterly, send the Attorney General de-identified aggregate data on minors: numbers and time by age, changes to defaults, complaint handling and complaint counts, and how design features extend use. It is published. `us/ma/s-3315-2026-new-m-g-l-c-93m/c.-93M-s.-4`
+- US-MA · Attorney General regulations, due by 1 January 2028, list age-check methods, at least one without government ID or biometrics that keeps the user anonymous to the platform; only strictly needed data, deleted at once, never reused or combined; users can appeal. Device age signals may be allowed. `us/ma/s-3315-2026-new-m-g-l-c-93m/c.-93M-s.-3;-S.3315-s.-10`
+- US-MA · Bar under-14s from accounts, with no parental consent exception, if the platform has an addictive feed, uses push, autoplay or infinite scroll, and at least 10% of daily active minors average an hour a day. A self-declared age of 14+ may be relied on unless known false. `us/ma/s-3315-2026-new-m-g-l-c-93m/c.-93M-s.-2(a)(1)-(3)`
+- US-MA · Do not withhold, degrade or raise the price of any product or feature because a user has the protective default settings on. `us/ma/s-3315-2026-new-m-g-l-c-93m/c.-93M-s.-2(d)`
+- US-MA · For minors and unchecked users by default: no addictive feed, autoplay or infinite scroll; no sharing of precise location with other users; no push from midnight to 6 a.m. Massachusetts time; after an hour a day, and every 30 minutes more, a reminder the user must acknowledge. `us/ma/s-3315-2026-new-m-g-l-c-93m/c.-93M-s.-2(b)(2)`
+- US-MA · On actual knowledge that a user is under 14: close the account with a stated reason, allow 30 days to dispute, decide within 30 days after the dispute process, restore within 7 days if unfounded, and delete the terminated user's personal information unless law requires keeping it. `us/ma/s-3315-2026-new-m-g-l-c-93m/c.-93M-s.-2(a)(4)-(6)`
+- US-MA · Use commercially reasonable methods to tell whether a user is under 18, after giving a clear, prominent chance to opt out. Anyone not checked, including those who opt out, gets the minor default settings and cannot change them unless later verified as not a minor. `us/ma/s-3315-2026-new-m-g-l-c-93m/c.-93M-s.-2(b)(1)-(3)`
+- US-MA · Violations are unfair practices under chapter 93A, enforced only by the Attorney General: up to $5,000 per violation, each non-compliant account counting separately; up to $1,000,000 for failing to report, each day a separate violation. `us/ma/s-3315-2026-new-m-g-l-c-93m/c.-93M-s.-5`
+- US-MA · With actual knowledge that a user is a minor, by default also limit content visibility, content sharing and direct messaging to connected accounts. Name and what is needed to find and connect may stay visible. `us/ma/s-3315-2026-new-m-g-l-c-93m/c.-93M-s.-2(c)`
 - US-VT · Applies to businesses in Vermont or targeting residents that in the prior year processed data of 35,000 consumers, sensitive data of 3,000, or offered 3,000 consumers' data for sale (payment-only data excluded). `us/vt/vermont-data-privacy-and-online/9-V.S.A.-2415b(a)`
 - US-VT · Consumer health data: no sale without consent, no geofence within 1,850 feet of health facilities to identify, track or message people about it, no access without confidentiality duties. No size threshold. `us/vt/vermont-data-privacy-and-online/9-V.S.A.-2415k`
 - US-VT · Consumers may access, correct, delete, port, opt out of ads, sale and certain profiling, and get a list of third parties their data was sold to; answer within 45 days, extendable by 45, with an appeal. `us/vt/vermont-data-privacy-and-online/9-V.S.A.-2415d`
@@ -603,6 +612,10 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - acts eu-consumer · From 20 September 2028, if the trader does not reply in time, the body may presume a refusal and close the case, telling the consumer. National law sets the other consequences of silence. `acts/eu-consumer/ADR-2025/1-amending-Art.-5#2`
 - acts eu-consumer · From 20 September 2028, information on your out-of-court dispute body must be on your website, clear, prominent and easy to reach, and also in your general terms. `acts/eu-consumer/ADR-2025/1-amending-Art.-13`
 - acts eu-consumer · Member States must adopt these changes by 20 March 2028 and apply them from 20 September 2028. Until then the rules of Directive 2013/11/EU stay as they are. `acts/eu-consumer/ADR-2025/5(1)`
+
+## 2028-10-01
+
+- US-CT · From 1 October 2028 each registered data broker checks the state deletion mechanism at least every 45 days and deletes matching data, with listed exceptions. From 2031 it needs an independent audit every three years. `us/ct/public-act-26-64-s-b-4-data/s.5(c)-(d)-restated-by-P.A.-26-100-s.40`
 
 ## 2028-12-31
 
@@ -769,7 +782,7 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - SE · The inquiry proposes the age limit run to the year the child turns 15. `europe/se/sou-2026-35-betankande/Sammanfattning#2`
 - SI · No ban adopted: on 5 February 2026 the government only instructed a ministry to prepare a legal basis regulating social networks for under-15s. `europe/si/government-of-slovenia-190th/press-release`
 - SK · Proposed, not law: no social network accounts under 16, with age checks by platforms. It was taken out of the deradicalisation bill while the Commission examined it; the Commission asked Slovakia to wait 12 months. The minister has not yet said what comes next. `europe/sk/government-proposal-ministry-of/proposal`
-- US-NJ · Would set a flat lower fee regime, let collectors sell sensitive data with consent, drop the ban for other controllers and cut the penalty to $500 per record. Awaits the Governor. `us/nj/a5828-s5045-rewrite-of-p-l-2026/passed-17-December-2026`
+- US-NJ · Would, retroactively to 30 June 2026, replace the fee scale with a flat $5,000, remove the ban on controllers selling sensitive data, let data collectors sell it with opt-in consent from 1 July 2027 and cut the penalty to $500 per record. `us/nj/a5828-s5045-rewrite-of-p-l-2026/passed-17-December-2026`
 - acts eu-ai-act · DRAFT guidelines: the classification rules «and the corresponding obligations» are postponed to 2 December 2027 (Annex III) and 2 August 2028 (Annex I). They do not say whether articles 43, 47, 48, 49, 72, 73 and 86 are among those obligations. `acts/eu-ai-act/DRAFT-high-risk/section-V-paragraph-448`
 - acts eu-ai-act · The act asks image generators for reasonable safety measures against intimate images (article 5(1a)). DRAFT guidelines: a switch that lets users turn off the safety filter counts as a trivial change, so the provider stays responsible for intimate images made with the filter off. `acts/eu-ai-act/DRAFT-images/paragraph-17`
 - acts eu-ai-act · The act excepts a task that only prepares an assessment (article 6(3)(d)). DRAFT guidelines: a tool that gives a specific recommendation or evaluation of the case plays a decisive role, so it is not merely preparatory, even if a person signs the decision. `acts/eu-ai-act/DRAFT-high-risk/article-6(3)(d)-section`

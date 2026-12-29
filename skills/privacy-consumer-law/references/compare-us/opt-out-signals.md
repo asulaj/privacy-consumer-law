@@ -47,7 +47,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Nevada](../us/nv.md) | no national rule found | | |
 | [New Hampshire](../us/nh.md) | If you sell data or target ads: put a clear opt-out link on the website, and since 1 January 2025 honour browser or device opt-out preference signals. | controllers over the 507-H:2 thresholds | 507-H:6 V(a) |
 | [New Hampshire](../us/nh.md) | A signal overrides a conflicting loyalty or privacy setting; you may tell the consumer and ask them to confirm participation. | controllers over the 507-H:2 thresholds | 507-H:6 V(a)(2) |
-| [New Jersey](../us/nj.md) | Since six months after the start date, honour a user-chosen universal opt-out mechanism. | Controllers doing targeted ads or sales | s 8(b)(1) |
+| [New Jersey](../us/nj.md) | Since 15 July 2025, honour a user-chosen universal opt-out mechanism for targeted advertising and sale. | Controllers doing targeted ads or sales | s 8(b)(1) |
 | [New Mexico](../us/nm.md) | no national rule found | | |
 | [New York](../us/ny.md) | A clear device signal that the user is a minor, or that consent is refused, must be honoured. Unclear signals are not followed; ask for informed consent instead. | Services with minor users | s 899-ii |
 | [North Carolina](../us/nc.md) | no national rule found | | |
