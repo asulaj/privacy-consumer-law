@@ -28,7 +28,7 @@
   "Consent age for online services is 13; contracts with under-18s bind only within narrow limits or with guardian consent.",
   "Cookies need consent; e-mail and SMS marketing need prior consent, with a soft opt-in for existing customers.",
   "Consumer law gives no fixed defect-liability period for goods; a one-year presumption applies.",
-  "No statutory renewal reminder, but the Ombudsman opposes automatic renewal of fixed-term contracts.",
+  "No statutory renewal reminder; by consumer authority guidance a fixed term must not renew as a new fixed term.",
   "No social media age ban is in force; proposals are under discussion."
  ],
  "entries": [
@@ -154,7 +154,7 @@
   },
   {
    "topic": "minors-online",
-   "rule": "No social media age ban is in force. A ministry working group's June 2026 interim report discusses options, including a separate act, which it notes could likely target only children and guardians, not platforms.",
+   "rule": "No social media age ban is in force. The ministry group's June 2026 interim report noted that a separate national act could likely target only children and guardians, not platforms.",
    "applies_to": "Children and platforms.",
    "law": "STM working group interim report (reports and memoranda 2026:22)",
    "article": "5.1.1.1",
@@ -166,15 +166,16 @@
   },
   {
    "topic": "minors-online",
-   "rule": "A December 2026 working group proposal would raise the social media age limit above 13 (GDPR allows up to 16); the minister expects a later government to decide. Not law.",
-   "applies_to": "Children and social media services.",
-   "law": "STM working group report, as reported by MTV Uutiset",
-   "article": "21.12.2026",
+   "rule": "The group's final report (21.12.2026) recommends no national ban law in its conclusions and calls raising the data consent age from 13 to 15 of uncertain effect. The age stays 13.",
+   "applies_to": "Services for children.",
+   "law": "STM working group final report (reports and memoranda 2026:38)",
+   "article": "5 § tietosuojalaki, final report",
    "status": "proposal",
-   "source": "secondary",
-   "url": "https://www.mtvuutiset.fi/artikkeli/ministeri-partasen-ja-stm-n-uusi-yritys-some-sappiin-lapsille-ikarajaa-nostamalla/9438226",
-   "quote": "työryhmä esittää sosiaalisen median ikärajan nostoa nykyisestä 13 vuodesta.",
-   "read": "2026-12-29"
+   "source": "official",
+   "url": "https://julkaisut.valtioneuvosto.fi/server/api/core/bitstreams/8173e87a-3421-4ec0-ae9a-19952b0c4f13/content",
+   "quote": "Henkilötietojen käsittelyä koskevan ikärajan nostaminen on työryhmän tavoitteisiin nähden ristiriitainen.",
+   "read": "2026-12-29",
+   "note": "The report also follows the EU Kids Act proposal, still being negotiated."
   },
   {
    "topic": "dpo",
@@ -185,7 +186,7 @@
    "status": "in force",
    "source": "official",
    "url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2018/1050/fin@20261219",
-   "quote": "tietosuojavastaavan nimittäminen",
+   "quote": "toimenpiteet, joilla parannetaan henkilötietoja käsittelevän henkilöstön osaamista;…tietosuojavastaavan nimittäminen",
    "read": "2026-12-29"
   },
   {
@@ -237,6 +238,18 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "special-data",
+   "rule": "The identity code, alone or with the name, must never be used by itself to verify who someone is (login, account recovery, phone support). Do not print it needlessly.",
+   "applies_to": "Any business.",
+   "law": "Tietosuojalaki (1050/2018)",
+   "article": "29 §",
+   "status": "in force",
+   "source": "official",
+   "url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2018/1050/fin@20261219",
+   "quote": "ei saa käyttää yksinomaan henkilötunnusta tai henkilötunnuksen ja rekisteröidyn nimen yhdistelmää",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "dpia-list",
    "rule": "The Ombudsman's list requires a DPIA for biometric data when at least one other criterion is also met.",
    "applies_to": "Controllers using biometrics, e.g. access control.",
@@ -258,6 +271,18 @@
    "source": "regulator",
    "url": "https://tietosuoja.fi/luettelo-vaikutustenarviointia-edellyttavista-kasittelytoimista",
    "quote": "35 artiklan 3 kohdan soveltamista, vaikutusten arviointi tulee tehdä, kun geneettisiä tietoja käsitellään ja lisäksi vähintään yksi seuraavista kriteereistä täyttyy",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "dpia-list",
+   "rule": "A DPIA is required for location data when at least one listed extra criterion is met (for example scoring, systematic monitoring, sensitive or vulnerable people, matching data sets).",
+   "applies_to": "Apps using location, e.g. run or ride tracking.",
+   "law": "Tietosuojavaltuutetun DPIA-luettelo (GDPR 35(4))",
+   "article": "Sijaintitiedot",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://tietosuoja.fi/luettelo-vaikutustenarviointia-edellyttavista-kasittelytoimista",
+   "quote": "Kun sijaintietoja käsitellään ja vähintään yksi seuraavista kriteereistä täyttyy",
    "read": "2026-12-29"
   },
   {
@@ -286,7 +311,7 @@
   },
   {
    "topic": "employees",
-   "rule": "Camera surveillance is allowed for safety, property and process purposes, not to watch a particular employee, and never in toilets, changing rooms, staff rooms or private offices.",
+   "rule": "Camera surveillance is allowed for safety, property and process purposes, not to watch particular employees, never in toilets, changing rooms, staff rooms or personal offices. Exception: a work point may be targeted if necessary against violence or danger, property crime where valuables are handled, or at the employee's request.",
    "applies_to": "Employers with premises cameras.",
    "law": "Laki yksityisyyden suojasta työelämässä (759/2004)",
    "article": "16 §",
@@ -310,7 +335,7 @@
   },
   {
    "topic": "employees",
-   "rule": "Breaching the health data, monitoring, camera or e-mail rules intentionally or grossly negligently is punishable by fine.",
+   "rule": "Breaching the health data, drug test, testing, genetic, camera or e-mail rules intentionally or grossly negligently is punishable by fine.",
    "applies_to": "Employers and their representatives.",
    "law": "Laki yksityisyyden suojasta työelämässä (759/2004)",
    "article": "24 §",
@@ -318,6 +343,54 @@
    "source": "official",
    "url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2004/759/fin@20250945",
    "quote": "on tuomittava, jollei teosta muualla laissa säädetä ankarampaa rangaistusta, yksityisyyden suojasta työelämässä annetun lain rikkomisesta sakkoon.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "employees",
+   "rule": "Collect employee data primarily from the employee; collecting from elsewhere needs their consent unless a law provides otherwise. Tell them before using such data in a decision.",
+   "applies_to": "Employers and recruiters.",
+   "law": "Laki yksityisyyden suojasta työelämässä (759/2004)",
+   "article": "4 §",
+   "status": "in force",
+   "source": "official",
+   "url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2004/759/fin@20250945",
+   "quote": "Jos työnantaja kerää henkilötietoja muualta kuin työntekijältä itseltään, työntekijältä on hankittava suostumus tietojen keräämiseen.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "employees",
+   "rule": "Workplace cameras: announce them visibly where installed, inform staff, use recordings only for set purposes (some listed exceptions) and destroy them when no longer needed, at the latest after one year, with narrow extensions.",
+   "applies_to": "Employers with cameras.",
+   "law": "Laki yksityisyyden suojasta työelämässä (759/2004)",
+   "article": "17 §",
+   "status": "in force",
+   "source": "official",
+   "url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2004/759/fin@20250945",
+   "quote": "Tallenteet on hävitettävä heti, kun ne eivät enää ole tarpeen kameravalvonnan tarkoituksen toteuttamiseksi ja viimeistään vuoden kuluttua",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "employees",
+   "rule": "An employer may look up or open e-mail in an employee's named work account only after arranging auto-reply, forwarding or a deputy, and only under the strict conditions and procedure of sections 19 and 20, with a written record.",
+   "applies_to": "Employers, IT administrators.",
+   "law": "Laki yksityisyyden suojasta työelämässä (759/2004)",
+   "article": "18 §",
+   "status": "in force",
+   "source": "official",
+   "url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2004/759/fin@20250945",
+   "quote": "Työnantajalla on oikeus hakea esille tai avata työnantajan työntekijän käyttöön osoittamaan sähköpostiosoitteeseen lähetettyjä",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "employees",
+   "rule": "Drug test certificates may be required only for listed safety, security or trust-critical jobs; during employment also a justified suspicion of influence or addiction and necessity.",
+   "applies_to": "Employers.",
+   "law": "Laki yksityisyyden suojasta työelämässä (759/2004)",
+   "article": "8 §",
+   "status": "in force",
+   "source": "official",
+   "url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2004/759/fin@20250945",
+   "quote": "Työnantaja voi velvoittaa työntekijän esittämään työsuhteen aikana huumausainetestiä koskevan todistuksen, jos työnantajalla on perusteltua aihetta epäillä",
    "read": "2026-12-29"
   },
   {
@@ -417,6 +490,18 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "cookies",
+   "rule": "Traficom's guidance: refusing non-essential cookies must be easy, and so must withdrawing consent later (e.g. a link or icon that reopens the choice).",
+   "applies_to": "Websites and apps.",
+   "law": "Traficom cookie guidance",
+   "article": "Guidance",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.kyberturvallisuuskeskus.fi/fi/viestintaverkkojen-ja-palveluiden-saantely/evasteiden-kaytto-verkkosivustoilla-ja-sovelluksissa",
+   "quote": "Muista kuin välttämättömistä evästeistä pitää voida kieltäytyä helposti.",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "marketing",
    "rule": "Automated calls, fax, e-mail, SMS, voice and picture messages to natural persons need prior consent.",
    "applies_to": "Senders of electronic direct marketing.",
@@ -426,7 +511,8 @@
    "source": "official",
    "url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2014/917/fin@20260527",
    "quote": "saa kohdistaa vain sellaisiin luonnollisiin henkilöihin, jotka ovat antaneet siihen ennalta suostumuksensa.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Intentional breach of 200–203 § is punishable by fine (349 §) unless minor."
   },
   {
    "topic": "marketing",
@@ -522,7 +608,8 @@
    "source": "official",
    "url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108",
    "quote": "komission täytäntöönpanoasetuksessa säädetty yhdenmukaistettu ilmoitus tavaroita koskevasta lakisääteisestä virhevastuusta",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "The green-transition wording (act 573/2026) applies from 27 September 2026."
   },
   {
    "topic": "precontract",
@@ -573,6 +660,71 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "precontract",
+   "rule": "Before an order is placed an online service must explain the technical steps, whether the contract is stored and accessible, how to correct input errors, the contract languages and any codes of conduct.",
+   "applies_to": "Online services and shops.",
+   "law": "Laki sähköisen viestinnän palveluista (917/2014)",
+   "article": "177 §",
+   "status": "in force",
+   "source": "official",
+   "url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2014/917/fin@20260527",
+   "quote": "tallentaako palvelun tarjoaja tehdyn sopimuksen ja onko se toisen osapuolen saatavilla",
+   "read": "2026-12-29",
+   "note": "Not for contracts made only by e-mail or similar; B2B may agree otherwise."
+  },
+  {
+   "topic": "precontract",
+   "rule": "Acknowledge an order electronically without delay (unless the goods or content arrive at once), let the customer find and fix errors before ordering, and give the terms in a storable form.",
+   "applies_to": "Online services and shops.",
+   "law": "Laki sähköisen viestinnän palveluista (917/2014)",
+   "article": "179 §",
+   "status": "in force",
+   "source": "official",
+   "url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2014/917/fin@20260527",
+   "quote": "tietoyhteiskunnan palvelun tarjoajan on viivytyksettä sähköisesti ilmoitettava tilauksen vastaanottamisesta",
+   "read": "2026-12-29",
+   "note": "Storable terms: 178 §. Not for e-mail-only contracts; B2B may agree otherwise."
+  },
+  {
+   "topic": "precontract",
+   "rule": "Before a contract that is not distance or doorstep (e.g. signing up at the desk), give main features, identity and phone, total price, payment terms, legal guarantee information, and duration or how an open-ended or auto-renewing contract ends.",
+   "applies_to": "Gyms, shops and service providers selling on their premises.",
+   "law": "Kuluttajansuojalaki (38/1978)",
+   "article": "2 luku 8 a §",
+   "status": "in force",
+   "source": "official",
+   "url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108",
+   "quote": "tarvittaessa sopimuksen kesto tai, jos sopimus on voimassa toistaiseksi tai sitä jatketaan automaattisesti, sen päättämistä koskevat ehdot",
+   "read": "2026-12-29",
+   "note": "Not for everyday contracts performed at once, financial services, package travel, passenger transport and other listed cases."
+  },
+  {
+   "topic": "precontract",
+   "rule": "If consumers can search offers from several sellers, show the main ranking parameters and their relative weight, reachable from the results page.",
+   "applies_to": "Marketplaces, comparison and booking apps.",
+   "law": "Kuluttajansuojalaki (38/1978)",
+   "article": "2 luku 8 d §",
+   "status": "in force",
+   "source": "official",
+   "url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108",
+   "quote": "tieto keskeisistä muuttujista, jotka määrittävät kuluttajalle hakukyselyn tuloksena esitettävien hyödykkeiden järjestyksen",
+   "read": "2026-12-29",
+   "note": "Not for online search engines under Regulation (EU) 2019/1150."
+  },
+  {
+   "topic": "precontract",
+   "rule": "An online shop offering deferred payment that it grants itself must verify the buyer with strong identification when that method is accepted, and keep the verification data for five years after the debt falls due.",
+   "applies_to": "Online sellers offering invoice or pay-later.",
+   "law": "Kuluttajansuojalaki (38/1978)",
+   "article": "6 luku 12 c §",
+   "status": "in force",
+   "source": "official",
+   "url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108",
+   "quote": "kyseistä maksutapaa tarjoavan elinkeinonharjoittajan on todennettava kuluttajan henkilöllisyys maksutavan hyväksymisen yhteydessä",
+   "read": "2026-12-29",
+   "note": "Not where consumer credit (ch. 7, 7 a) or payment services law applies, payment on delivery, the seller's own deferral for a service performed other than at a distance, or telesales. Amended from 1 October 2026."
+  },
+  {
    "topic": "withdrawal",
    "rule": "Distance or doorstep contracts can be withdrawn within 14 days; if the right is not disclosed the period ends 12 months later (or 14 days after the information is given).",
    "applies_to": "Distance and doorstep sales.",
@@ -594,11 +746,12 @@
    "source": "official",
    "url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108",
    "quote": "Elinkeinonharjoittajan on pidettävä 1 momentissa tarkoitettu peruuttamistoiminto helposti kuluttajan saatavilla ja käytettävissä sekä näkyvästi esillä",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "In force since 19 June 2026 (act 31/2026); older contracts keep the old rules. The function collects name, contract and confirmation address, needs a confirm step and a dated receipt."
   },
   {
    "topic": "withdrawal",
-   "rule": "No withdrawal right for, among others, date-bound leisure services, accommodation, restaurant, car hire, or started digital content with express consent and acknowledgement.",
+   "rule": "Unless agreed otherwise, no withdrawal right for, among others: date- or period-bound leisure services, accommodation, restaurant or car hire; a fully performed service (with express request and acknowledgement if paid); started digital content (if paid: consent, acknowledgement and confirmation).",
    "applies_to": "Events, classes with a set date, apps.",
    "law": "Kuluttajansuojalaki (38/1978)",
    "article": "6 luku 16 §",
@@ -622,7 +775,7 @@
   },
   {
    "topic": "withdrawal",
-   "rule": "Services can start within the period only on express request with acknowledgement of loss of the right after full performance; on withdrawal the consumer pays reasonable compensation.",
+   "rule": "A service starts within the period only on express request and acknowledgement (15 §). On withdrawal the consumer pays reasonable compensation for work done, but nothing if the withdrawal or payment information was missing or there was no express request.",
    "applies_to": "Service providers, including gyms and courses sold online.",
    "law": "Kuluttajansuojalaki (38/1978)",
    "article": "6 luku 19 §",
@@ -642,7 +795,8 @@
    "source": "regulator",
    "url": "https://www.kkv.fi/kuluttaja-asiat/tietoa-ja-ohjeita-yrityksille/kuluttaja-asiamiehen-linjaukset/sopimusehtojen-laatiminen/",
    "quote": "Sopimus ei voi yleensä jatkua automaattisesti määräajan jälkeen vaan edellyttää aina kuluttajan nimenomaista tahtoa jatkaa sopimusta.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "KKV's general page accepts a fixed term that turns into an open-ended contract, endable on normal notice, if this is told clearly in advance."
   },
   {
    "topic": "renewal",
@@ -693,8 +847,32 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "cancellation",
+   "rule": "Ombudsman policy: an open-ended contract can generally be ended at any time, with a reasonable notice period and no charges for the time after it.",
+   "applies_to": "Gyms and subscriptions.",
+   "law": "Kuluttaja-asiamiehen linjaus: sopimusehtojen laatiminen",
+   "article": "Toistaiseksi voimassa oleva sopimus",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.kkv.fi/kuluttaja-asiat/tietoa-ja-ohjeita-yrityksille/kuluttaja-asiamiehen-linjaukset/sopimusehtojen-laatiminen/",
+   "quote": "Toistaiseksi voimassa oleva sopimus voidaan yleensä irtisanoa vapaasti milloin tahansa. Irtisanomisajan tulee olla kuluttajan kannalta kohtuullinen.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cancellation",
+   "rule": "Ombudsman policy: a fee set in advance for cancelling an order or stopping a service mid-term must be reasonable and match the trader's average real costs.",
+   "applies_to": "Gyms, courses, shops.",
+   "law": "Kuluttaja-asiamiehen linjaus: sopimusehtojen laatiminen",
+   "article": "Peruutusmaksu",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.kkv.fi/kuluttaja-asiat/tietoa-ja-ohjeita-yrityksille/kuluttaja-asiamiehen-linjaukset/sopimusehtojen-laatiminen/",
+   "quote": "Korvauksen pitää olla kuitenkin kohtuullinen ja vastata keskimäärin niitä kustannuksia, joita peruuttaminen todellisuudessa aiheuttaa myyjälle.",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "price-change",
-   "rule": "A trader may change continuing digital content or services only if the contract allows it for a stated justified reason, at no extra cost and with clear notice; negative changes give a 30-day free termination right.",
+   "rule": "Continuing digital content or services may be changed beyond conformity fixes only for a justified reason stated in the contract, free and with clear notice. If the change is more than minor and harmful, the consumer may end the contract free within 30 days unless offered the old version free.",
    "applies_to": "Digital subscriptions.",
    "law": "Kuluttajansuojalaki (38/1978)",
    "article": "5 a luku 27 §",
@@ -702,6 +880,18 @@
    "source": "official",
    "url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108",
    "quote": "kuluttajalla on oikeus purkaa sopimus maksutta 30 päivän kuluessa muutosta koskevan tiedon vastaanottamisesta",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "price-change",
+   "rule": "Ombudsman policy: a fixed-term contract's terms can generally not be changed mid-term; an open-ended one only on grounds listed in the terms and without a material change for the consumer. A material change needs a new contract.",
+   "applies_to": "Gyms and subscriptions.",
+   "law": "Kuluttaja-asiamiehen linjaus: sopimusehtojen laatiminen",
+   "article": "Sopimusehtojen muuttaminen",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.kkv.fi/kuluttaja-asiat/tietoa-ja-ohjeita-yrityksille/kuluttaja-asiamiehen-linjaukset/sopimusehtojen-laatiminen/",
+   "quote": "yritys voi yksipuolisesti muuttaa sopimusta vain, jos sopimusehdoissa on mainittu perusteet, jolla sopimusta voidaan muuttaa",
    "read": "2026-12-29"
   },
   {
@@ -730,7 +920,7 @@
   },
   {
    "topic": "unfair-terms",
-   "rule": "An unreasonable term, including the price, can be adjusted or ignored in an individual contract; unclear pre-drafted terms are read for the consumer.",
+   "rule": "An unreasonable term, including the price, can be adjusted or ignored in an individual contract.",
    "applies_to": "Businesses selling or marketing to consumers.",
    "law": "Kuluttajansuojalaki (38/1978)",
    "article": "4 luku 1 §",
@@ -750,6 +940,18 @@
    "source": "official",
    "url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1929/228/fin@20040128",
    "quote": "Jos oikeustoimen ehto on kohtuuton tai sen soveltaminen johtaisi kohtuuttomuuteen, ehtoa voidaan joko sovitella tai jättää se huomioon ottamatta.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-terms",
+   "rule": "A pre-drafted term whose meaning is unclear is interpreted in the consumer's favour.",
+   "applies_to": "Businesses selling to consumers.",
+   "law": "Kuluttajansuojalaki (38/1978)",
+   "article": "4 luku 3 §",
+   "status": "in force",
+   "source": "official",
+   "url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108",
+   "quote": "ja ehdon merkityksestä syntyy epätietoisuutta, ehtoa on tulkittava kuluttajan hyväksi",
    "read": "2026-12-29"
   },
   {
@@ -790,7 +992,7 @@
   },
   {
    "topic": "guarantee",
-   "rule": "For one-off digital content or services a defect appearing within one year of supply is presumed to have existed at supply.",
+   "rule": "Digital content or services: a defect in a one-off supply appearing within one year is presumed to have existed at supply; for continuous supply, any defect during the supply period is presumed the trader's. Not if the consumer's digital environment was incompatible as warned.",
    "applies_to": "Digital sellers and apps.",
    "law": "Kuluttajansuojalaki (38/1978)",
    "article": "5 a luku 16 §",
@@ -849,6 +1051,18 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "unfair-practices",
+   "rule": "If you publish consumer reviews, say whether you checked that they come from people who used or bought the product, and how.",
+   "applies_to": "Shops, apps and marketplaces with reviews.",
+   "law": "Kuluttajansuojalaki (38/1978)",
+   "article": "2 luku 8 e §",
+   "status": "in force",
+   "source": "official",
+   "url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108",
+   "quote": "kuluttajalle on annettava tieto siitä, onko elinkeinonharjoittaja varmistanut julkaistujen arvostelujen olevan peräisin kuluttajilta",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "complaints",
    "rule": "A business with a website must show at least one competent ADR body and its web address, also in its standard terms.",
    "applies_to": "Traders with a website.",
@@ -885,20 +1099,8 @@
    "read": "2026-12-29"
   },
   {
-   "topic": "imprint",
-   "rule": "An online service provider must keep its name, geographic address, e-mail, business ID, licensing authority if any and VAT number easily and continuously available.",
-   "applies_to": "Online service providers.",
-   "law": "Laki tietoyhteiskunnan palvelujen tarjoamisesta (458/2002)",
-   "article": "7 §",
-   "status": "in force",
-   "source": "official",
-   "url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2002/458/fin@20120677",
-   "quote": "palvelun tarjoajan nimi, maantieteellinen osoite sijoittautumisvaltiossa, sähköpostiosoite sekä sellaiset muut yhteystiedot",
-   "read": "2026-12-29"
-  },
-  {
    "topic": "accessibility",
-   "rule": "Since 28 June 2025 passenger transport, e-book, online shop, consumer credit, payment and related digital services must meet accessibility requirements; microenterprises are excluded. Older service contracts may run up to five years.",
+   "rule": "Since 28 June 2025 passenger transport, e-book, online shop, consumer credit, payment and some other consumer digital services must be accessible; microenterprises are excluded. Service contracts made before may run on to their end, at latest 28 June 2030.",
    "applies_to": "Online shops and listed services.",
    "law": "Laki digitaalisten palvelujen tarjoamisesta (306/2019)",
    "article": "10 a–10 b §",
@@ -922,7 +1124,7 @@
   },
   {
    "topic": "memberships",
-   "rule": "Ombudsman and KKV policy applies to gym memberships: fixed terms do not renew by themselves and early exit may be justified by serious life changes.",
+   "rule": "KKV names gym contracts as typical fixed-term contracts: they cannot usually be ended early and must not renew as a new fixed term; they may continue as open-ended if told in advance. Serious life changes can justify early termination.",
    "applies_to": "Gyms, clubs and course providers.",
    "law": "KKV, sopimuksen kesto",
    "article": "Sopimuksen kesto",
@@ -935,7 +1137,7 @@
   },
   {
    "topic": "sector-duties",
-   "rule": "The DSA is supervised nationally under its own act, which lets competent authorities demand information from intermediary service providers.",
+   "rule": "The DSA has its own national act: authorities may require information from intermediary service providers.",
    "applies_to": "Hosting, marketplaces and platforms.",
    "law": "Laki verkon välityspalvelujen valvonnasta (18/2024)",
    "article": "4 §",
@@ -943,6 +1145,42 @@
    "source": "official",
    "url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2024/18/fin@20260649",
    "quote": "Toimivaltaisilla viranomaisilla on digipalveluasetuksen ja tämän lain mukaisia tehtäviä suorittaessaan oikeus salassapitosäännösten estämättä saada tarpeelliset",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "Filming or watching someone with a device without right in a toilet, changing room or similar place, or in a home-protected place, is a crime (fine or up to one year).",
+   "applies_to": "Gyms, clubs, camera products.",
+   "law": "Rikoslaki (39/1889)",
+   "article": "24 luku 6 §",
+   "status": "in force",
+   "source": "official",
+   "url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1889/39-001/fin@20261275",
+   "quote": "käymälässä, pukeutumistilassa tai muussa vastaavassa paikassa oleskelevaa henkilöä",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "A wellbeing app that joins the national Kanta data store (My Kanta PHR) must be notified to the Licensing and Supervision Agency and be in its register before production use; class A needs certification.",
+   "applies_to": "Health and wellbeing apps connecting to Kanta.",
+   "law": "Laki sosiaali- ja terveydenhuollon asiakastietojen käsittelystä (703/2023)",
+   "article": "80 §",
+   "status": "in force",
+   "source": "official",
+   "url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2023/703/fin@20261118",
+   "quote": "hyvinvointisovelluksen valmistajan on ilmoitettava hyvinvointisovelluksesta Lupa- ja valvontavirastolle ennen",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "DSA supervisors: Traficom is coordinator; the Consumer Ombudsman handles platform dark patterns and business-to-consumer ads; the Data Protection Ombudsman handles profiling-based ads rules, recommender and minor-protection articles 27 and 28.",
+   "applies_to": "Platforms and hosting services.",
+   "law": "Laki verkon välityspalvelujen valvonnasta (18/2024)",
+   "article": "1–3 §",
+   "status": "in force",
+   "source": "official",
+   "url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2024/18/fin@20260649",
+   "quote": "Digipalveluasetuksen 49 artiklan mukainen valvonnasta vastaava toimivaltainen viranomainen on kuluttaja-asiamies",
    "read": "2026-12-29"
   },
   {
@@ -955,7 +1193,8 @@
    "source": "official",
    "url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2025/1377/fin@20261281",
    "quote": "Tietosuojavaltuutettu valvoo markkinavalvontaviranomaisena tekoälyasetuksen 5 artiklan mukaisten kiellettyjen tekoälyyn liittyvien käytäntöjen noudattamista.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "For Annex III high-risk systems the authority varies by use; the Data Protection Ombudsman covers several areas."
   },
   {
    "topic": "ai",
@@ -971,7 +1210,7 @@
   },
   {
    "topic": "consumer-sanctions",
-   "rule": "An administrative penalty for consumer law breaches can be up to 4% of the trader's turnover in the preceding year.",
+   "rule": "Penalty for listed consumer-law breaches: up to 4% of the previous year's turnover (EUR 2 million if unknown in coordinated EU cases; a natural person 4% of income, at most EUR 40,000). Not imposed for minor breaches.",
    "applies_to": "Traders breaching listed consumer rules.",
    "law": "Laki kuluttajansuojaviranomaisten eräistä toimivaltuuksista (566/2020)",
    "article": "18 §",
@@ -983,7 +1222,7 @@
   },
   {
    "topic": "consumer-sanctions",
-   "rule": "The Market Court can prohibit an unfair term under a conditional fine, which the Ombudsman may also order.",
+   "rule": "The Market Court, or the Consumer Ombudsman where the law allows, can ban an unfair term, backed by a conditional fine.",
    "applies_to": "Businesses selling or marketing to consumers.",
    "law": "Kuluttajansuojalaki (38/1978)",
    "article": "3 luku 2–3 §",
@@ -1004,6 +1243,19 @@
    "url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108",
    "quote": "elinkeinonharjoittajan on kuluttajan pyynnöstä ja valinnan mukaan annettava kuluttajalle suomen- tai ruotsinkielinen käännös sopimuksesta.",
    "read": "2026-12-29"
+  },
+  {
+   "topic": "imprint",
+   "rule": "An online service provider must keep easily and permanently available: name, geographic address, e-mail and other fast contact, trade register and business ID, the supervisory authority if licensed, and VAT number if VAT-liable.",
+   "applies_to": "Websites and apps offering services.",
+   "law": "Laki sähköisen viestinnän palveluista (917/2014)",
+   "article": "176 §",
+   "status": "in force",
+   "source": "official",
+   "url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2014/917/fin@20260527",
+   "quote": "palvelun tarjoajan nimi, maantieteellinen osoite sijoittautumisvaltiossa, sähköpostiosoite sekä sellaiset muut yhteystiedot",
+   "read": "2026-12-29",
+   "note": "Replaces the repealed act 458/2002. Regulated professions must add professional details; stated prices must say if tax and delivery are included."
   }
  ],
  "opinions": [

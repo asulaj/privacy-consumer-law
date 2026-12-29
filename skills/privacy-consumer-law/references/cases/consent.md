@@ -4,13 +4,6 @@ Generated from the data files: do not edit.
 
 ## Companies asked first: what the authority answered
 
-- not named by the authority (fitness studios, DE, 2026-09-23) [unknown] `cases/north/11`
-  - Asked: Can a gym base video surveillance on members' consent?
-  - What: Draft guidance on gym video surveillance: walking into a marked area, a contract clause or a mandatory checkbox is not valid consent to being filmed.
-  - Why: Consent must be freely given; it cannot be a condition of getting in.
-  - Do: Do not collect video consent in the membership sign-up flow; find another legal basis or do not film.
-  - Datenschutzkonferenz, Orientierungshilfe Videoüberwachung in Fitnessstudios (Entwurf) · GDPR Art. 4(11), 6, 7 · [source](https://www.datenschutzkonferenz-online.de/media/oh/OH_Orientierungshilfe_zur_Videoueberwachung_in_Fitnessstudios.pdf), read 2026-12-29
-  - «Auch verpflichtende anzuklickende oder auszufüllende Checkboxen o.ä. führen nicht zu einer wirksamen Einwilligung.»
 - not named by the authority (company, SI, 2026-09-01) [unknown] `cases/east/34`
   - Asked: May proof of consent be stored by a third party?
   - What: A company asked whether consent evidence may sit outside its own systems.
@@ -70,25 +63,32 @@ Generated from the data files: do not edit.
 - not named by the authority (loyalty programme, DK, 2019-06-21) [unknown] `cases/north/70`
   - Asked: May membership of a loyalty programme be made conditional on consenting to marketing?
   - What: A company asked whether it may require marketing consent to join its benefits club. The Ombudsman said yes, but the consent box must not be pre-ticked.
-  - Why: Joining was voluntary and marketing was what the club offered; consent still had to be an active act.
-  - Do: If marketing is the substance of a club, say so up front and leave the box unticked.
+  - Why: The club's bonuses were like a discount, not joining had no negative consequence, and consent could be withdrawn without losing membership; it still had to be an active act.
+  - Do: If a voluntary club requires marketing consent, keep buying possible without joining, let people withdraw without losing membership and leave the box unticked.
   - Forbrugerombudsmanden, 19/07653 · Markedsføringsloven § 10 · [source](https://forbrugerombudsmanden.dk/find-sager/sager/markedsfoeringsloven/sager-efter-markedsfoeringsloven/spam/tilladt-at-betinge-indmeldelse-i-fordelsprogram-af-samtykke-til-markedsfoering), read 2026-12-29
   - «Samtykke-feltet måtte derfor ikke være forhåndsafkrydset.»
 
 ## Done right
 
-- not named by the authority (fitness studios, DE, 2026-09-23) [unknown] `cases/north/12`
-  - What: The same draft gives one case where consent can work: a camera aimed only at one machine, switched on knowingly by the person using it.
-  - Why: The member decides actively and can train without being filmed.
-  - Do: Make training-analysis cameras off by default, limited to one station and started by the member.
-  - Datenschutzkonferenz, Orientierungshilfe Videoüberwachung in Fitnessstudios (Entwurf) · GDPR Art. 6(1)(a) · [source](https://www.datenschutzkonferenz-online.de/media/oh/OH_Orientierungshilfe_zur_Videoueberwachung_in_Fitnessstudios.pdf), read 2026-12-29
-  - «Eine wirksame und freiwillige Einwilligung ist ausnahmsweise dann denkbar, wenn eine Kamera ausschließlich auf ein bestimmtes Trainingsgerät ausgerichtet ist»
-- Google (email and accounts, FR, 2026-09-23) `cases/west/20`
+- Google (email and accounts, FR, 2026-09-23) [unknown] `cases/west/20`
   - What: After the fine Google added at account creation that the account requires ad cookies and made Gmail ads clearly distinct from emails; the injunction was closed.
   - Why: The changes met the injunction.
   - Do: State plainly at signup what consent is tied to the account, and style ads so they cannot be mistaken for messages.
   - CNIL · Art. 82 loi Informatique et Libertés and L.34-5 CPCE · [source](https://www.cnil.fr/fr/cloture-injonction-google), read 2026-12-29
   - «Elles ont également modifié le format des annonces présentées dans la messagerie Gmail de sorte qu’elles se distinguent désormais clairement des véritables courriels.»
+- not named by the authority (fitness studios, DE, 2026-09-01) [unknown] `cases/north/11`
+  - Asked: Can a gym base video surveillance on members' consent?
+  - What: Draft guidance on gym video surveillance, not yet final: walking into a marked area, a clause in the contract terms or a mandatory checkbox is not valid consent to being filmed.
+  - Why: Consent must be freely given; it cannot be a condition of getting in.
+  - Do: Do not collect video consent in the membership sign-up flow; find another legal basis or do not film.
+  - Datenschutzkonferenz, Orientierungshilfe Videoüberwachung in Fitnessstudios (Entwurf) · GDPR Art. 4(11), 6, 7 · [source](https://www.datenschutzkonferenz-online.de/media/oh/OH_Orientierungshilfe_zur_Videoueberwachung_in_Fitnessstudios.pdf), read 2026-12-29
+  - «Auch verpflichtende anzuklickende oder auszufüllende Checkboxen o.ä. führen nicht zu einer wirksamen Einwilligung.»
+- not named by the authority (fitness studios, DE, 2026-09-01) [unknown] `cases/north/12`
+  - What: The same draft, not yet final, says consent may exceptionally work for a camera aimed only at one machine, which the person training switches on and off.
+  - Why: The member decides actively and can train without being filmed.
+  - Do: Make training-analysis cameras off by default, limited to one station and started by the member.
+  - Datenschutzkonferenz, Orientierungshilfe Videoüberwachung in Fitnessstudios (Entwurf) · GDPR Art. 6(1)(a) · [source](https://www.datenschutzkonferenz-online.de/media/oh/OH_Orientierungshilfe_zur_Videoueberwachung_in_Fitnessstudios.pdf), read 2026-12-29
+  - «Eine wirksame und freiwillige Einwilligung ist ausnahmsweise dann denkbar, wenn eine Kamera ausschließlich auf ein bestimmtes Trainingsgerät ausgerichtet ist»
 - Meta (social networks, EU, 2025-12-08) `cases/eu/74`
   - What: Meta undertook to offer EU users full data sharing with fully personalised ads, or less data with more limited personalisation.
   - Why: The Commission acknowledged this as the first such choice on Meta's networks after the breach decision.
@@ -122,7 +122,7 @@ Generated from the data files: do not edit.
   - Do: Where you combine data across services, offer a no-combination version that works the same, not only a paid one.
   - European Commission (DMA), IP/25/1085 · Digital Markets Act Art. 5(2) · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_25_1085/IP_25_1085_EN.pdf), read 2026-12-29
   - «it did not give users the required specific choice to opt for a service that uses less of their personal data»
-- not named by the authority (telecom and IT reseller, loyalty card, SK, 2025) [unknown] `cases/east/72`
+- not named by the authority (telecom and IT reseller, loyalty card, SK, 2025) [unknown] `cases/east/71`
   - What: An inspection found that a loyalty card was issued only to people who also agreed to receive newsletters and offers, and that applicants were not told clearly how their data were used.
   - Why: Consent tied to getting the card is not freely given; marketing consent has to be collected separately.
   - Do: Never make sign-up to a loyalty or membership card depend on a marketing tick box.
@@ -134,18 +134,12 @@ Generated from the data files: do not edit.
   - Do: Keep training or research use of biometrics off until the user turns it on, and verify age.
   - AEPD, PS/00164/2025 · GDPR arts 9, 7, 5(1)(e) · [source](https://www.aepd.es/documento/ps-00164-2025.pdf), read 2026-12-29
   - «consienten por defecto a que sus datos biométricos se empleen en tratamientos de ‘investigación y desarrollo’»
-- Freedelity (loyalty data company, BE, 2024-11-28) [confirmed on appeal] `cases/west/64`
-  - What: It collected consumer identity data by reading eID cards at retailers' terminals, shared them between shops, with consent that was not free, specific or informed, and kept too much for too long.
+- Freedelity (loyalty data company, BE, 2024-11-28) [confirmed on appeal] `cases/west/63`
+  - What: It collected consumer identity data from eID cards through partner retailers, shared them between shops, with consent that was not free, specific or informed, and kept too much for too long.
   - Why: Consent failed the GDPR tests; ordered to comply under penalty payments; the Market Court upheld the substance but found the deadline too short, and it was doubled.
   - Do: Do not treat inserting an ID card as consent; collect only the fields you need, one consent per purpose, withdrawable as easily.
   - APD/GBA · Art. 4(11), 7 and 5 GDPR · [source](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2025/12/08/dossier-freedelity-l-apd-donne-plus-de-temps-a-freedelity-et-ses-enseignes-clientes), read 2026-12-29
   - «si la Cour suit le raisonnement de l’APD sur le fond du dossier, elle estime que le délai de 4 mois accordé à Freedelity pour se mettre en conformité est trop court»
-- Posti (postal service, FI, 2024-11-15), **EUR 2 400 000** [unknown] `cases/north/58`
-  - What: Fined for creating electronic mailboxes for customers without their asking, with settings such as a pre-ticked box.
-  - Why: Services must be built from the start to process only what is necessary and what the person chose.
-  - Do: Never create a second service for a customer automatically; defaults off, boxes unticked.
-  - Data Protection Ombudsman Sanctions Board, Posti OmaPosti · GDPR Art. 6, 25 · [source](https://www.tietosuoja.fi/en/news/news-archive/administrative-fine-imposed-on-posti-for-data-protection-shortcomings-in-the-omaposti-service/), read 2026-12-29
-  - «Posti had automatically created an electronic OmaPosti mailbox for customers without a separate request.»
 - Monument (alcohol addiction telehealth, US, 2024-04) [settled] `cases/us/29`
   - What: An addiction service promised data was «100% confidential» and HIPAA compliant while sharing it with Meta and Google ad systems.
   - Why: Disclosure without affirmative consent and false confidentiality and HIPAA claims.

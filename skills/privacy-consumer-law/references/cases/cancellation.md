@@ -56,7 +56,7 @@ Generated from the data files: do not edit.
 - OTTO (mail order, DE, 2025-05-22) `cases/north/37`
   - What: A consumer association sued over a paid delivery plan bought online for a single fee that ended by itself. The court held a cancellation button is still required.
   - Why: The duty applies to continuing contracts even with a one-off price and automatic end.
-  - Do: Add the cancel button to every online-bought continuing contract, including prepaid fixed-term ones.
+  - Do: Put the cancel button on your website for every online-bought continuing contract, prepaid fixed-term ones included, at least for ending it early for good cause.
   - Bundesgerichtshof, I ZR 161/24 · § 312k BGB · [source](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2024/I_ZR_161-24.pdf?__blob=publicationFile&v=1), read 2026-12-29
   - «so muss er auf der Internetseite eine Kündigungsschaltfläche auch dann bereitstellen, wenn der Verbraucher für die vertraglichen Leistungen des Unternehmers ein einmaliges Entgelt zu entrichten hat»
 - Vonage (internet telephone service, US, 2022-11), **USD 100 000 000** [settled] `cases/us/25`
@@ -65,7 +65,7 @@ Generated from the data files: do not edit.
   - Do: Let people cancel in the same channel they signed up in, without a mandatory conversation, and stop billing immediately.
   - FTC · FTC Act §5; ROSCA · [source](https://www.ftc.gov/news-events/news/press-releases/2022/11/ftc-action-against-vonage-results-100-million-customers-trapped-illegal-dark-patterns-junk-fees-when-trying-cancel-service), read 2026-12-29
   - «force customers to cancel only by speaking to a live “retention agent” on the phone»
-- Privilege B.V. (paid online membership, NL, 2022-10-10) [unknown] `cases/west/53`
+- Privilege B.V. (paid online membership, NL, 2022-10-10) [unknown] `cases/west/52`
   - What: Subscriptions renewed for a full year and early cancellation was not possible without threats of costs.
   - Why: After the first term consumers may cancel any time with one month notice; ACM ordered compliance under weekly penalty payments up to EUR 240 000.
   - Do: After the initial term switch to cancel any time with at most one month notice, and put a cancel button in the account.

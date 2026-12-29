@@ -10,7 +10,7 @@ Authorities: [NAIH (Nemzeti Adatvédelmi és Információszabadság Hatóság)](
 - NAIH's DPIA list names gym members' health data and children's marketing or profiling.
 - Capacity: none under 14, limited at 14-17 (parental consent).
 - Some consumer protections extend to micro, small and medium businesses.
-- Withdrawal button and 30-day price-reduction rule apply; 30 days to answer written complaints.
+- Withdrawal button and 30-day price-reduction rule apply; 30 days to answer written complaints; a repair extends the goods warranty by 12 months.
 
 ## authorities
 
@@ -83,15 +83,15 @@ Authorities: [NAIH (Nemzeti Adatvédelmi és Információszabadság Hatóság)](
   - Law: KDNP bill on social media age limit (May 2026), Bill to amend Act CLV of 1997 (KDNP, May 2026) · [**secondary source, law not read**](https://eduline.hu/kozoktatas/20260522_kozossegi-media-kdnp-torvenyjavaslat-13-ev-korhatar), read 2026-12-29
   - «A javaslat szerint 13 éves kor alatt nem lehetne regisztrálni a közösségi platformokra»
   - Note: Secondary press source; no later adoption found.
-- A government bill would ban making pornographic or age-inappropriate sexualised content available to children, among other changes to six laws. Status as a bill only was checked. **[proposal]** `europe/hu/government-child-protection-bill/Government-child-protection-bill-(September-2026)`
-  - Who: media and digital services
-  - Law: Government child protection bill (September 2026), Government child protection bill (September 2026) · [**secondary source, law not read**](https://hvg.hu/itthon/20260914_tisza-gyermekvedelmi-jogszabalycsomag), read 2026-12-29
-  - «Tilos lesz a gyermekek számára pornográf, életkoruknak és fejlettségi szintjüknek nem megfelelő, a szexualitást öncélúan ábrázoló tartalmat hozzáférhetővé tenni vagy népszerűsíteni.»
-  - Note: Press report of a bill submitted 14 September 2026; adoption not verified.
-- Since 1 January 2025 (some duties later, in 2026) a law restricts minors' access to online pornography, with parental control tools and rules on commerce and advertising. `europe/hu/bird-bird-hungary-children-in/Act-XLIX-of-2024`
-  - Who: internet providers, adult content, e-commerce and advertising
-  - Law: Bird & Bird, Hungary - Children in the Digital World, Act XLIX of 2024 · [**secondary source, law not read**](https://childreninthedigitalworld.twobirds.com/home/hungary), read 2026-12-29
-  - «A new act has been recently adopted concerning a safe internet for minors - Act XLIX of 2024 on restricting access to pornographic content on the internet and amending certain laws relating to electronic commerce services and advertising activities for the protection of children. The new rules entered into force on 1 January 2025»
+- Since 2026 advertising in public places that can harm under-18s, for example by causing fear or distress, is banned, as is making self-serving sexual advertising available to them. `europe/hu/act-xlviii-of-2008-on-commercial/8.-§-(1a)-(1b)`
+  - Who: advertisers, apps and sites showing ads
+  - Law: Act XLVIII of 2008 on commercial advertising (Grt.), as amended by Act LXII of 2026, 8. § (1a)-(1b) · [official text](https://njt.jog.gov.hu/jogszabaly/2008-48-00-00), read 2026-12-29
+  - «Tilos közterületen vagy más, bárki számára korlátozás nélkül hozzáférhető nyilvános helyen olyan reklámot közzétenni»
+- Act XLIX of 2024, in force since 1 January 2025, amended the e-commerce, electronic communications and advertising laws to restrict minors' access to online pornography. `europe/hu/2024-evi-xlix-torveny-child/Act-XLIX-of-2024`
+  - Who: online service providers and advertisers, adult content
+  - Law: 2024. évi XLIX. törvény (child protection, internet pornography), Act XLIX of 2024 · [official text](https://njt.jog.gov.hu/jogszabaly/2024-49-00-00), read 2026-12-29
+  - «a gyermekek védelme érdekében az internetes pornográf tartalmak elérhetőségének korlátozásáról, valamint egyes elektronikus kereskedelmi szolgáltatással és reklámtevékenységgel összefüggő törvények módosításáról»
+  - Note: The concrete duties sit in the amended Acts and were not read; check them before building for adult content.
 
 ## dpo
 
@@ -182,6 +182,7 @@ Authorities: [NAIH (Nemzeti Adatvédelmi és Információszabadság Hatóság)](
   - Who: all websites and apps
   - Law: Act C of 2003 on electronic communications (Eht.), 155. § (4) · [private copy of the text](https://net.jogtar.hu/jogszabaly?docid=a0300100.tv), read 2026-12-29
   - «(4) * Egy előfizetőnek vagy felhasználónak elektronikus hírközlő végberendezésén csak az érintett felhasználó vagy előfizető világos és teljes körű – az adatkezelés céljára is kiterjedő – tájékoztatását követő hozzájárulása alapján lehet adatot tárolni, vagy az ott tárolt adathoz hozzáférni.»
+  - Note: The Act states no 'strictly necessary' exception in words; ePrivacy Directive art. 5(3) provides one.
 
 ## marketing
 
@@ -209,6 +210,14 @@ Authorities: [NAIH (Nemzeti Adatvédelmi és Információszabadság Hatóság)](
   - Who: all businesses
   - Law: Act CVIII of 2001 on electronic commerce and information society services (Ekertv.), 14/A. § (1) · [official text](https://njt.jog.gov.hu/jogszabaly/2001-108-00-00), read 2026-12-29
   - «(1) Az elektronikus hirdetéshez kapcsolódóan egyértelmű tájékoztatást kell adni: a) az elektronikus hirdetés e jellegéről, amint az hozzáférhetővé válik az igénybe vevő számára; b) az elektronikus hirdető, illetve elektronikus hirdetés elektronikus levelezés vagy azzal egyenértékű egyéni kommunikációs eszköz útján történő küldése esetén a valós feladó személyéről»
+- Do not contact a subscriber for direct marketing or research if they have declared they do not want such contact. `europe/hu/act-c-of-2003-on-electronic/162.-§-(2)`
+  - Who: telemarketers and all marketers
+  - Law: Act C of 2003 on electronic communications (Eht.), 162. § (2) · [private copy of the text](https://net.jogtar.hu/jogszabaly?docid=a0300100.tv), read 2026-12-29
+  - «olyan előfizetővel kapcsolatot kezdeményezni, aki úgy nyilatkozott, hogy nem kíván ilyen kapcsolatfelvételt fogadni»
+- Every direct advertisement must clearly say where the recipient can withdraw consent or stop further messages. `europe/hu/act-xlviii-of-2008-on-commercial/6.-§-(7)`
+  - Who: all marketers
+  - Law: Act XLVIII of 2008 on commercial advertising (Grt.), 6. § (7) · [official text](https://njt.jog.gov.hu/jogszabaly/2008-48-00-00), read 2026-12-29
+  - «egyértelműen és szembetűnően tájékoztatni kell a címzettet arról a címről és egyéb elérhetőségről, ahol az ilyen reklámok részére történő közléséhez való hozzájáruló nyilatkozatának visszavonása»
 
 ## consumer-definition
 
@@ -248,6 +257,15 @@ Authorities: [NAIH (Nemzeti Adatvédelmi és Információszabadság Hatóság)](
   - Who: online services
   - Law: Act CVIII of 2001 on electronic commerce and information society services (Ekertv.), 6. § (2) · [official text](https://njt.jog.gov.hu/jogszabaly/2001-108-00-00), read 2026-12-29
   - «(2) 41 A szolgáltató köteles az igénybe vevő megrendelésének megérkezését az igénybe vevő felé elektronikus úton haladéktalanul visszaigazolni.»
+- A pre-ticked option that the consumer must reject does not count as express consent to an extra payment, and the money must be refunded. `europe/hu/government-decree-45-2014-ii-26/8/A.-§`
+  - Who: shops, apps, subscriptions
+  - Law: Government Decree 45/2014 (II. 26.) on consumer contracts, 8/A. § · [official text](https://njt.jog.gov.hu/jogszabaly/2014-45-20-22), read 2026-12-29
+  - «ha a vállalkozás olyan alapértelmezett opciót (előre kitöltött mezőt) alkalmaz, amelyet a fogyasztónak a többletösszeg fizetésének elkerülése érdekében el kellene utasítania»
+- Since 27 September 2026 the legal guarantee of conformity is shown with the harmonised EU notice, and a producer's durability guarantee with the harmonised label. `europe/hu/government-decree-45-2014-ii-26/11.-§-(1a)`
+  - Who: sellers of goods
+  - Law: Government Decree 45/2014 (II. 26.) on consumer contracts, 11. § (1a) · [official text](https://njt.jog.gov.hu/jogszabaly/2014-45-20-22), read 2026-12-29
+  - «az (1) bekezdés m) pont ja szerinti, az áru vonatkozásában fennálló tájékoztatási kötelezettségét harmonizált értesítés útján»
+  - Note: Applies to the decree as amended by 116/2026 (VII. 30.).
 
 ## withdrawal
 
@@ -267,9 +285,9 @@ Authorities: [NAIH (Nemzeti Adatvédelmi és Információszabadság Hatóság)](
   - Who: online sellers
   - Law: Government Decree 45/2014 (II. 26.) on consumer contracts, 22. § (1c) · [official text](https://njt.jog.gov.hu/jogszabaly/2014-45-20-22), read 2026-12-29
   - «(1c) 75 A vállalkozás a fogyasztó részére az elállásról való tudomásszerzésről indokolatlan késedelem nélkül, tartós adathordozón átvételi elismervényt küld, amely tartalmazza az elállás tartalmát, valamint a megküldés napját és időpontját.»
-- On withdrawal the trader refunds all payments, including costs, within 14 days of learning of it. `europe/hu/government-decree-45-2014-ii-26/23.-§-(1)`
+- On withdrawal the trader refunds all payments, including costs, within 14 days, by the same means of payment. For goods it may wait until they are returned or proof of sending is given. `europe/hu/government-decree-45-2014-ii-26/23.-§-(1)-(2)-(4)`
   - Who: online sellers
-  - Law: Government Decree 45/2014 (II. 26.) on consumer contracts, 23. § (1) · [official text](https://njt.jog.gov.hu/jogszabaly/2014-45-20-22), read 2026-12-29
+  - Law: Government Decree 45/2014 (II. 26.) on consumer contracts, 23. § (1), (2), (4) · [official text](https://njt.jog.gov.hu/jogszabaly/2014-45-20-22), read 2026-12-29
   - «23. § (1) Ha a fogyasztó a 22. §-nak megfelelően eláll az üzlethelyiségen kívül kötött vagy a távollevők között kötött szerződéstől, a vállalkozás haladéktalanul, de legkésőbb az elállásról való tudomásszerzésétől számított tizennégy napon belül visszatéríti a fogyasztó által ellenszolgáltatásként megfizetett teljes összeget, ideértve a teljesítéssel összefüggésben felmerült költségeket is.»
 - No withdrawal right for a service after full performance, if for a paid contract it began with express consent and acknowledgement of losing the right. `europe/hu/government-decree-45-2014-ii-26/29.-§-(1)-a)`
   - Who: service providers, courses
@@ -287,6 +305,18 @@ Authorities: [NAIH (Nemzeti Adatvédelmi és Információszabadság Hatóság)](
   - Who: service providers, gyms, courses
   - Law: Government Decree 45/2014 (II. 26.) on consumer contracts, 13. § (1)-(2) · [official text](https://njt.jog.gov.hu/jogszabaly/2014-45-20-22), read 2026-12-29
   - «13. § 60 (1) A fogyasztó az arra vonatkozó kérését, hogy a vállalkozás a szolgáltatás nyújtására irányuló szerződés teljesítését már a 20. § (2) bekezdése szerinti határidő lejárta előtt kezdje meg, köteles a vállalkozóval kifejezetten, tartós adathordozón közölni.»
+- The withdrawal period is 14 days: from receipt for goods, from conclusion of the contract for services. `europe/hu/government-decree-45-2014-ii-26/20.-§-(2)`
+  - Who: online and off-premises sellers
+  - Law: Government Decree 45/2014 (II. 26.) on consumer contracts, 20. § (2) · [official text](https://njt.jog.gov.hu/jogszabaly/2014-45-20-22), read 2026-12-29
+  - «b) szolgáltatás nyújtására irányuló szerződés esetében a szerződés megkötésének napjától számított tizennégy napon belül gyakorolhatja»
+- Without the information on withdrawal, the period is 12 months longer; if the trader gives it within those 12 months, the period ends 14 days later. `europe/hu/government-decree-45-2014-ii-26/21.-§-(1)-(2)`
+  - Who: online and off-premises sellers
+  - Law: Government Decree 45/2014 (II. 26.) on consumer contracts, 21. § (1)-(2) · [official text](https://njt.jog.gov.hu/jogszabaly/2014-45-20-22), read 2026-12-29
+  - «a 20. § (2) bekezdésében meghatározott elállási határidő tizenkét hónappal meghosszabbodik»
+- A consumer who had a service started and then cancels pays a proportional fee for what was supplied, based on the agreed total (market value if that total is shown to be excessive). `europe/hu/government-decree-45-2014-ii-26/26.-§-(1)`
+  - Who: services, gyms, subscriptions
+  - Law: Government Decree 45/2014 (II. 26.) on consumer contracts, 26. § (1) · [official text](https://njt.jog.gov.hu/jogszabaly/2014-45-20-22), read 2026-12-29
+  - «a teljesítés megkezdését követően felmondja az üzlethelyiségen kívül vagy távollévők között kötött szerződést, köteles a felmondás vállalkozással való közlése időpontjáig teljesített szolgáltatással arányos díjat»
 
 ## renewal
 
@@ -311,7 +341,7 @@ Authorities: [NAIH (Nemzeti Adatvédelmi és Információszabadság Hatóság)](
 
 ## price-reduction
 
-- A price reduction shows the prior price: the lowest price applied at the point of sale in a period of at least 30 days before the reduction. `europe/hu/joint-decree-4-2009-i-30-nfgm/2/A.-§-(1)-(2)`
+- A price reduction must show the lowest price applied at that sales point in at least the 30 days before it (15 days if the product has been on sale for less than 30). Perishable products are excluded (2/A. § (4)-(5)). `europe/hu/joint-decree-4-2009-i-30-nfgm/2/A.-§-(1)-(2)`
   - Who: sellers of goods
   - Law: Joint Decree 4/2009 (I. 30.) NFGM-SZMM on indication of prices, 2/A. § (1)-(2) · [private copy of the text](https://net.jogtar.hu/jogszabaly?docid=a0900004.nfg), read 2026-12-29
   - «(2) * A korábbi ár a vállalkozás által az értékesítési helyen egy olyan időszakban alkalmazott legalacsonyabb árat jelenti, amely nem lehet rövidebb, mint az árcsökkentés alkalmazását megelőző harminc nap.»
@@ -357,6 +387,11 @@ Authorities: [NAIH (Nemzeti Adatvédelmi és Információszabadság Hatóság)](
   - Who: sellers of smart goods
   - Law: Government Decree 373/2021 (VI. 30.) on consumer sales, digital content and digital services, 10. § · [official text](https://njt.jog.gov.hu/jogszabaly/2021-373-20-22), read 2026-12-29
   - «a) két évet meg nem haladó időtartamú folyamatos szolgáltatás esetén az áru teljesítésétől számított két éven belül; vagy b) két évet meghaladó időtartamú folyamatos szolgáltatás esetén a folyamatos szolgáltatás teljes időtartama alatt következik be vagy válik felismerhetővé.»
+- If goods are brought into conformity by repair, the warranty limitation period is extended once by 12 months; tell the consumer this and the right to choose repair or replacement before acting. `europe/hu/government-decree-373-2021-vi-30/13.-§-(1a)-(4)`
+  - Who: sellers of goods
+  - Law: Government Decree 373/2021 (VI. 30.) on consumer sales, digital content and digital services, 13. § (1a), (4) · [official text](https://njt.jog.gov.hu/jogszabaly/2021-373-20-22), read 2026-12-29
+  - «Ha az áru szerződésszerűvé tétele kijavítással valósul meg, a kellékszavatossági igény elévülési ideje egyszer tizenkét hónappal meghosszabbodik.»
+  - Note: For contracts concluded after 31 July 2026 (amending decree 114/2026).
 
 ## unfair-practices
 
@@ -368,6 +403,18 @@ Authorities: [NAIH (Nemzeti Adatvédelmi és Információszabadság Hatóság)](
   - Who: all businesses
   - Law: Act XLVII of 2008 on unfair commercial practices against consumers (Fttv.), 10. § (1)-(3) · [official text](https://njt.jog.gov.hu/jogszabaly/2008-47-00-00), read 2026-12-29
   - «(3) A tisztességtelen kereskedelmi gyakorlat tilalmának megsértése miatt a Gazdasági Versenyhivatal jár el, ha a kereskedelmi gyakorlat a gazdasági verseny érdemi befolyásolására alkalmas.»
+- Always unfair: generic environmental claims without proven recognised excellent performance, sustainability labels without a certification scheme or public origin, and offset-based 'climate neutral' claims. `europe/hu/act-xlvii-of-2008-on-unfair/Annex-points-36-39`
+  - Who: all traders
+  - Law: Act XLVII of 2008 on unfair commercial practices against consumers (Fttv.), Annex, points 36-39 · [official text](https://njt.jog.gov.hu/jogszabaly/2008-47-00-00), read 2026-12-29
+  - «A környezetbarát jellegre vonatkozó általános állítás megfogalmazása, ha a vállalkozás nem képes igazolni az állításra vonatkozó elismerten kiváló környezetvédelmi teljesítményt»
+- Always unfair: hiding that a software update will harm how the device, digital content or service works, or calling a feature-only update necessary. `europe/hu/act-xlvii-of-2008-on-unfair/Annex-points-41-42`
+  - Who: apps, connected devices
+  - Law: Act XLVII of 2008 on unfair commercial practices against consumers (Fttv.), Annex, points 41-42 · [official text](https://njt.jog.gov.hu/jogszabaly/2008-47-00-00), read 2026-12-29
+  - «Arra vonatkozó információ visszatartása a fogyasztótól, hogy valamely szoftverfrissítés negatív hatással lesz»
+- Always unfair: saying reviews come from real users or buyers without reasonable checks, and submitting, commissioning or distorting fake reviews or endorsements. `europe/hu/act-xlvii-of-2008-on-unfair/Annex-points-34-35`
+  - Who: shops, apps with reviews
+  - Law: Act XLVII of 2008 on unfair commercial practices against consumers (Fttv.), Annex, points 34-35 · [official text](https://njt.jog.gov.hu/jogszabaly/2008-47-00-00), read 2026-12-29
+  - «Annak állítása, hogy a termék értékelését olyan fogyasztók nyújtották be, akik ténylegesen használták vagy megvásárolták a terméket, anélkül, hogy észszerű és arányos lépésekre kerülne sor»
 
 ## complaints
 
@@ -391,6 +438,10 @@ Authorities: [NAIH (Nemzeti Adatvédelmi és Információszabadság Hatóság)](
   - Who: all businesses
   - Law: Act CLV of 1997 on consumer protection (Fgytv.), 17/A. § (1a) · [official text](https://njt.jog.gov.hu/jogszabaly/1997-155-00-00), read 2026-12-29
   - «(1a) 52 A tájékoztatásnak fogyasztói jogvita esetén ki kell terjednie a fogyasztó lakóhelye, tartózkodási helye vagy székhelye szerint illetékes békéltető testületekhez való fordulás lehetőségére, valamint tartalmaznia kell a békéltető testület»
+- If you offer an online form for written complaints, confirm receipt at once to the e-mail address given. `europe/hu/act-clv-of-1997-on-consumer/17/A.-§-(6a)`
+  - Who: all businesses
+  - Law: Act CLV of 1997 on consumer protection (Fgytv.), 17/A. § (6a) · [official text](https://njt.jog.gov.hu/jogszabaly/1997-155-00-00), read 2026-12-29
+  - «köteles a fogyasztó által megadott elektronikus levelezési címen az írásbeli panasz beérkezését haladéktalanul visszaigazolni»
 
 ## language
 

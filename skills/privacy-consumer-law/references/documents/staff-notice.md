@@ -12,7 +12,7 @@
 
 `<!-- what -->`
 
-- As in the privacy notice: purpose, basis, period, recipients. Consent is almost never the basis.
+- As in the privacy notice: who decides, purpose, basis, period, recipients, transfers, rights, complaint. Consent is almost never the basis.
 
 Law: [GDPR 13(1)](../acts/eu-privacy.md#gdpr-13-1), [GDPR 13(2)](../acts/eu-privacy.md#gdpr-13-2), [EDPB-05-2020 para 21](../acts/forms-signatures.md#edpb-05-2020-para-21)
 

@@ -36,7 +36,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Greece](../europe/gr.md) | Every announcement of a price cut must show the prior price: the lowest price applied during at least the 30 days before the reduction. | Retailers, online shops | ν. 4177/2013 art. 15(2α) |
 | [Greece](../europe/gr.md) | For goods on the market under 30 days the reference is the lowest price of the 10 days before; for progressive cuts it is the price before the first cut. | Retailers | art. 15(2α) |
 | [Greece](../europe/gr.md) | False or misleading discounts or price-reduction claims are fined up to 2% of annual turnover, not less than EUR 20,000; 4% on repeat within five years. | Retailers | art. 21(2) |
-| [Hungary](../europe/hu.md) | A price reduction shows the prior price: the lowest price applied at the point of sale in a period of at least 30 days before the reduction. | sellers of goods | 2/A. § (1)-(2) |
+| [Hungary](../europe/hu.md) | A price reduction must show the lowest price applied at that sales point in at least the 30 days before it (15 days if the product has been on sale for less than 30). Perishable products are excluded (2/A. § (4)-(5)). | sellers of goods | 2/A. § (1)-(2) |
 | [Hungary](../europe/hu.md) | For progressively increasing reductions the prior price is the price before the first reduction. | sellers of goods | 2/A. § (3) |
 | [Iceland](../europe/is.md) | A reduced price must be compared with the price actually charged before the reduction, which the seller must be able to prove; percentage discounts are computed from it. | all businesses | 3.-4. gr. |
 | [Iceland](../europe/is.md) | After six weeks at a reduced price, the reduced price becomes the normal price. | all businesses | 2. gr. |
@@ -76,7 +76,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Romania](../europe/ro.md) | Breaching the prior-price rule: 5,000-30,000 lei. | Sellers of products | 12(2) |
 | [Romania](../europe/ro.md) | Numeric price reductions for products or services are referred to the lowest price in the same sales space in the previous 30 days. | Reduced-price sales by traders | 33(1)(a) |
 | [Romania](../europe/ro.md) | A price reduction may not be presented as a free part of the product or service. | Reduced-price sales | 33(1)(e) |
-| [Slovakia](../europe/sk.md) | Any price reduction must show the previous price: the lowest price in the 30 days before the reduction (or since sales started). For progressive reductions, the price before the first one may be kept. | shops | § 7 ods. 1-3 |
+| [Slovakia](../europe/sk.md) | Announcing a price reduction on goods (not services) requires showing the previous price: the lowest in the 30 days before (or since sales began). For successive reductions, the price before the first may be kept. | shops | § 7 ods. 1-3 |
 | [Slovakia](../europe/sk.md) | The price-reduction rule does not apply to goods that deteriorate or perish quickly. | food shops | § 7 ods. 4 |
 | [Slovenia](../europe/si.md) | A price reduction must show the previous and the reduced price; previous means the lowest price applied in the last 30 days. | Sellers of goods. | 15(1)-(2) |
 | [Slovenia](../europe/si.md) | For goods on the market under 30 days the previous price is the lowest price since launch; in progressive uninterrupted reductions, the lowest price 30 days before the first reduction. | Sellers of goods. | 15(3)-(4) |
@@ -84,3 +84,4 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Spain](../europe/es.md) | When you advertise a reduced price for goods, show the previous price next to it. The previous price is the lowest one you applied to the same product in the last 30 days. | Retailers of goods (not services) | 20(1) |
 | [Sweden](../europe/se.md) | A price reduction must show the lowest price applied in the previous 30 days; for gradual reductions, the price before the first one. Perishables are exempt. | Traders supplying products to consumers, services included. | 7 a § |
 | [Sweden](../europe/se.md) | Words such as 'realisation' (sale) may be used only for ordinary-range products, for a limited time and at clearly lower prices. | All marketing. | 17 § |
+| [Sweden](../europe/se.md) | Proposal: from 1 March 2027 the 30-day previous-price rule would apply only to goods, no longer to services and other non-goods. Until it is passed and in force, services are covered. **[proposal]** | Sellers of services, subscriptions and digital services. | Huvudsakliga innehåll |

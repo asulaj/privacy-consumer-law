@@ -26,7 +26,7 @@
  ],
  "summary": [
   "Consent age for online services is 15; under-18s cannot bind themselves to subscriptions without a parent.",
-  "Any ongoing consumer contract can be ended with 1 month's notice after 5 months, through the same medium used to sign up.",
+  "Open-ended consumer subscriptions can be ended with 1 month's notice once 5 months have passed (higher bar for costly set-ups), through the same medium used to sign up.",
   "E-mail marketing needs prior consent from anyone, with a soft opt-in for customers; cold calls to consumers are largely banned.",
   "GDPR fines are criminal fines imposed through the courts, with imprisonment up to 6 months also possible.",
   "A 15-year limit for large social media services is proposed only."
@@ -138,7 +138,8 @@
    "source": "official",
    "url": "https://www.retsinformation.dk/eli/lta/2021/1122/xml",
    "quote": "Har en umyndig indgået en aftale på egen hånd uden at være berettiget dertil, kan den anden part træde tilbage fra aftalen, medmindre den forinden er godkendt eller bindende opfyldt.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Stk. 2: a party who knew the other was a minor, with no reason to think they had authority, must first wait for the time needed to obtain approval."
   },
   {
    "topic": "contract-capacity",
@@ -235,11 +236,11 @@
    "url": "https://fudm.dk/aktuelt/pressemeddelelser/2026/september/nu-kommer-aldersgraense-regering-og-aftalepartier-saetter-haardt-ind-mod-sociale-medier/",
    "quote": "Det er forventningen, at lovforslaget bliver fremsat i begyndelsen af 2027 med henblik på ikrafttrædelse den 1. juli 2027.",
    "read": "2026-12-29",
-   "note": "DR reported on 30 October 2026 that the Commission is putting national drafts that overlap with coming EU rules on hold for 12 months; whether Denmark is caught was not confirmed there."
+   "note": "Consultation closed 5 October 2026; no bill introduced in the Folketing was found as of 29 December 2026. The EU-level process may delay it (reported by the press only, not confirmed)."
   },
   {
    "topic": "minors-online",
-   "rule": "Alcohol of 1.2% or more may not be sold in shops to under-16s, and alcohol of 16.5% or more not to under-18s; tobacco and nicotine substitutes not to under-18s.",
+   "rule": "Alcohol of 1.2% or more may not be sold in shops to under-16s, and of 16.5% or more not to under-18s; tobacco and nicotine substitutes not to under-18s. Sellers must ask for photo ID when in doubt.",
    "applies_to": "Retailers and online sellers of alcohol and tobacco.",
    "law": "Lov om forbud mod salg af tobak og alkohol til personer under 18 år (LBK 1088/2024)",
    "article": "§§ 1-2",
@@ -251,7 +252,7 @@
   },
   {
    "topic": "minors-online",
-   "rule": "Sellers marketing alcohol at a distance must run an age-control system that checks at the time of sale that the customer is at least 16.",
+   "rule": "Distance sellers of alcohol must run an age-control system that checks at the time of sale that the customer is at least 16, or at least 18 for drinks of 16.5% or more.",
    "applies_to": "Online sellers of alcohol.",
    "law": "Lov om forbud mod salg af tobak og alkohol til personer under 18 år (LBK 1088/2024)",
    "article": "§ 2 a, stk. 3",
@@ -322,6 +323,19 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "special-data",
+   "rule": "Datatilsynet held that a gym chain may run face-recognition entry on members' explicit consent only if consent is informed and there is a real alternative. Staffed-hours reception alone was not equivalent for 24/7 access; code or remote opening without unreasonable waiting made the set adequate.",
+   "applies_to": "Gyms and other premises using biometric entry.",
+   "law": "Datatilsynet, decision on a fitness chain (2023-31-0028), July 2024",
+   "article": "Samtykke til ansigtsgenkendelse",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.datatilsynet.dk/afgoerelser/afgoerelser/2024/jul/samtykke-til-ansigtsgenkendelse-i-fitnesscenter-var-gyldigt",
+   "quote": "ikke i sig selv kan anses for et tilsvarende alternativ, idet man herved begrænses i sin adgang til centeret i forhold til, hvis man samtykker til ansigtsgenkendelse",
+   "read": "2026-12-29",
+   "note": "One decision on one set-up. The consent asked from the complainant, told there was no alternative, was invalid."
+  },
+  {
    "topic": "dpia-list",
    "rule": "Biometric data used to identify a person needs an impact assessment when at least one further WP248 criterion is also met.",
    "applies_to": "Biometric entry, check-in or login.",
@@ -370,6 +384,18 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "dpia-list",
+   "rule": "Processing with new technologies plus one more WP248 criterion, and large-scale profiling, also need an impact assessment.",
+   "applies_to": "Apps using new technology or profiling at scale.",
+   "law": "Datatilsynets liste efter GDPR artikel 35, stk. 4",
+   "article": "Punkt 4 and 6",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.datatilsynet.dk/Media/4/1/Datatilsynets%20liste%20over%20behandlinger%20der%20altid%20er%20underlagt%20kravet%20om%20en%20konsekvensanalyse%20(2).pdf",
+   "quote": "Behandling der omfatter profilering af fysiske personer i stor skala",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "employees",
    "rule": "Employment data may be processed where necessary to meet obligations or rights under labour law or collective agreements.",
    "applies_to": "Employers.",
@@ -395,7 +421,7 @@
   },
   {
    "topic": "employees",
-   "rule": "An employer may ask for health information only to learn of an illness or symptoms with significant effect on the ability to do that job, and must name the illnesses or symptoms asked about.",
+   "rule": "An employer may ask for health information only to learn of an illness or symptoms with significant effect on the ability to do that job, must name the illnesses or symptoms asked about, and may not seek information on the risk of developing illnesses (narrow exception in § 3).",
    "applies_to": "Employers, at hiring and during employment.",
    "law": "Helbredsoplysningsloven (LOV 286/1996)",
    "article": "§ 2, stk. 1 and 3",
@@ -418,6 +444,18 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "employees",
+   "rule": "CCTV recordings made to prevent crime must be deleted at the latest 30 days after recording, unless needed for a police report, a specific dispute or a permitted warning system; in a dispute the person must be told and given a copy on request.",
+   "applies_to": "Any private operator of video surveillance, including workplaces and gyms.",
+   "law": "Lov om tv-overvågning (LBK 182/2023)",
+   "article": "§ 4 c, stk. 4-5",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.retsinformation.dk/eli/lta/2023/182/xml",
+   "quote": "Optagelser som nævnt i stk. 1 skal slettes, senest 30 dage efter at optagelserne er foretaget, jf. dog stk. 5.",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "deceased",
    "rule": "The act and the GDPR apply to data about a deceased person for 10 years after death.",
    "applies_to": "Controllers processing personal data.",
@@ -431,7 +469,7 @@
   },
   {
    "topic": "privacy-sanctions",
-   "rule": "GDPR breaches are criminal offences punished with a fine or up to 6 months' imprisonment; this includes breaches of the principles, consent conditions and data subject rights. Fines are imposed through the criminal process.",
+   "rule": "GDPR breaches are criminal offences punished with a fine or up to 6 months' imprisonment; this includes breaches of the principles, consent conditions and data subject rights. Fines are imposed through the criminal process. The limitation period is 5 years.",
    "applies_to": "Controllers processing personal data.",
    "law": "Databeskyttelsesloven (LBK 289/2024)",
    "article": "§ 41, stk. 1",
@@ -586,6 +624,18 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "marketing",
+   "rule": "Phone, post and other direct marketing not covered by § 10(1) may not be aimed at a person who has refused it to the trader or is on the quarterly CPR opt-out list, unless they asked for the contact. The first contact must state the right to refuse.",
+   "applies_to": "Businesses contacting named individuals; the consumer cold-call ban applies on top.",
+   "law": "Markedsføringsloven (LBK 1420/2024)",
+   "article": "§ 10, stk. 4-6",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.retsinformation.dk/eli/lta/2024/1420/xml",
+   "quote": "det fremgår af en fortegnelse, som udarbejdes af Det Centrale Personregister (CPR) hvert kvartal, at den pågældende har frabedt sig direkte markedsføring",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "consumer-definition",
    "rule": "A consumer contract is one where the other party mainly acts outside their trade; the trader must prove it is not a consumer contract.",
    "applies_to": "Businesses selling or marketing to consumers.",
@@ -611,7 +661,7 @@
   },
   {
    "topic": "precontract",
-   "rule": "Before a distance or off-premises contract the trader must give the listed information, including identity, address, telephone, e-mail, price and duration or termination terms.",
+   "rule": "Before a distance or off-premises contract the trader must give the listed information, including identity, address, telephone, e-mail, total price, cost per billing period for subscriptions, minimum duration and how to terminate.",
    "applies_to": "Businesses selling or marketing to consumers.",
    "law": "Forbrugeraftaleloven (LBK 1184/2025)",
    "article": "§ 8, stk. 1",
@@ -634,7 +684,7 @@
    "read": "2026-12-29"
   },
   {
-   "topic": "precontract",
+   "topic": "sector-duties",
    "rule": "A marketplace must tell the consumer, before the contract, who the third party is, whether it is a trader, and the main ranking parameters.",
    "applies_to": "Online marketplaces.",
    "law": "Forbrugeraftaleloven (LBK 1184/2025)",
@@ -669,6 +719,19 @@
    "quote": "for varer med digitale elementer, for digitalt indhold og for digitale tjenester, hvor producenten eller udbyderen stiller oplysningerne til rådighed for den erhvervsdrivende, den minimumsperiode",
    "read": "2026-12-29",
    "note": "LBK 1184/2025 does not yet include these amendments."
+  },
+  {
+   "topic": "precontract",
+   "rule": "Immediately before an electronic order with a duty to pay, the trader must clearly and prominently show the main characteristics, total price, cost per billing period, contract duration or termination terms and any minimum commitment.",
+   "applies_to": "Online and in-app sales.",
+   "law": "Forbrugeraftaleloven (LBK 1184/2025)",
+   "article": "§ 12, stk. 1",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.retsinformation.dk/eli/lta/2025/1184/xml",
+   "quote": "tydeligt og i fremhævet form, og umiddelbart før forbrugeren afgiver sin bestilling, gøre forbrugeren opmærksom på de oplysninger",
+   "read": "2026-12-29",
+   "note": "Since 27 September 2026 Lov 558/2025 renumbers the listed items of § 8."
   },
   {
    "topic": "withdrawal",
@@ -708,7 +771,7 @@
   },
   {
    "topic": "withdrawal",
-   "rule": "Since 19 June 2026 distance contracts concluded through an online interface must also be withdrawable through a withdrawal function, labelled 'Fortryd aftale' or similar, available for the whole withdrawal period and prominently placed.",
+   "rule": "Since 19 June 2026 distance contracts concluded through an online interface must, where there is a right of withdrawal, also be withdrawable through a withdrawal function labelled 'Fortryd aftale' or similar, available for the whole withdrawal period and prominently placed.",
    "applies_to": "Websites and apps that conclude contracts with consumers.",
    "law": "Lov 723/2025 (forbrugeraftaleloven § 20 a)",
    "article": "§ 20 a, stk. 1",
@@ -731,8 +794,57 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "withdrawal",
+   "rule": "No withdrawal right for accommodation (not for residence), goods transport, car rental, catering or leisure services where the contract fixes the date or period of performance, such as a course or event on set dates.",
+   "applies_to": "Course, event and activity providers selling at a distance.",
+   "law": "Forbrugeraftaleloven (LBK 1184/2025)",
+   "article": "§ 18, stk. 2, nr. 12",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.retsinformation.dk/eli/lta/2025/1184/xml",
+   "quote": "forplejning eller tjenesteydelser i forbindelse med fritidstilbud, når det følger af aftalen, på hvilken dato eller inden for hvilken bestemt periode den pågældende tjenesteydelse skal udføres",
+   "read": "2026-12-29",
+   "note": "The text requires an agreed date or specific period. Whether an ordinary open-ended gym membership falls under it was not found decided; do not assume it does."
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "Digital content not on a physical medium loses the withdrawal right only if it is free, or performance began with the consumer's prior express consent and acknowledgement of losing the right, and (when paid) the trader sent a confirmation of both.",
+   "applies_to": "Sellers of downloads, streaming and other digital content.",
+   "law": "Forbrugeraftaleloven (LBK 1184/2025)",
+   "article": "§ 18, stk. 2, nr. 13",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.retsinformation.dk/eli/lta/2025/1184/xml",
+   "quote": "udførelsen er påbegyndt med forbrugerens forudgående udtrykkelige samtykke og anerkendelse af, at vedkommende dermed mister sin fortrydelsesret, og den erhvervsdrivende har givet en bekræftelse",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "A consumer who withdraws pays for service already delivered only if they expressly asked for it to start within the 14 days and were told about the right and the amount; the sum must be proportionate.",
+   "applies_to": "Service providers, gyms, courses and SaaS starting at once.",
+   "law": "Forbrugeraftaleloven (LBK 1184/2025)",
+   "article": "§ 25, stk. 1",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.retsinformation.dk/eli/lta/2025/1184/xml",
+   "quote": "kan forbrugeren pålægges at betale for den del af ydelsen, som allerede er leveret, hvis … aftalens opfyldelse på forbrugerens udtrykkelige anmodning er påbegyndt inden fortrydelsesfristens udløb",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "If the information on the withdrawal right was not given on a durable medium, the period does not start; it expires at the latest 12 months after the normal 14 days (14 days after the information arrives, if earlier).",
+   "applies_to": "Distance and off-premises sellers of goods and non-financial services.",
+   "law": "Forbrugeraftaleloven (LBK 1184/2025)",
+   "article": "§ 19, stk. 4",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.retsinformation.dk/eli/lta/2025/1184/xml",
+   "quote": "senest 12 måneder efter den i stk. 2 nævnte 14-dag‍es­periode, dog senest 14 dage efter den dag, hvor oplysningerne er kommet frem til forbrugeren",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "cancellation",
-   "rule": "A consumer may end a contract for continuous supply of goods or services with 1 month's notice to the end of a month once 5 months have passed since conclusion.",
+   "rule": "A consumer may end an open-ended contract for continuous supply with 1 month's notice to the end of a month once 5 months have passed, so the tie is about 6 months at most. Not where other legislation sets the notice or tie, and not small one-year prepaid deals (§ 28, stk. 2).",
    "applies_to": "Subscriptions, memberships and other ongoing contracts.",
    "law": "Forbrugeraftaleloven (LBK 1184/2025)",
    "article": "§ 28, stk. 1",
@@ -756,7 +868,7 @@
   },
   {
    "topic": "cancellation",
-   "rule": "Where the yearly price exceeds DKK 20,000 and high one-off costs or loss of value arise, notice can only be given so as to bind for up to 11 months.",
+   "rule": "Exception: if the price exceeds DKK 20,000 a year and starting delivery costs the trader more than 6 months' average price (one-off costs or loss of value), the consumer can give 1 month's notice only once 11 months have passed.",
    "applies_to": "High-value ongoing contracts.",
    "law": "Forbrugeraftaleloven (LBK 1184/2025)",
    "article": "§ 28, stk. 4",
@@ -900,7 +1012,7 @@
   },
   {
    "topic": "guarantee",
-   "rule": "The buyer loses the right to invoke a defect if it is not notified within 2 years of handover, unless a longer guarantee was given or the seller acted against ordinary honesty.",
+   "rule": "The buyer loses the right to invoke a defect not notified within 2 years of handover, unless a longer guarantee was given or the seller acted against ordinary honesty. For continuously supplied digital content or services, the period ends no earlier than the supply period (other than digital elements of goods: 2 months after it).",
    "applies_to": "Sellers of goods.",
    "law": "Købeloven (LBK 1853/2021)",
    "article": "§ 83, stk. 1",
@@ -936,7 +1048,7 @@
   },
   {
    "topic": "guarantee",
-   "rule": "When a defect is remedied by repair, the 2-year period is extended once by 12 months, for contracts concluded after the repair act came into force.",
+   "rule": "When a defect is remedied by repair, the 2-year period is extended once by 12 months. This covers sales agreed from 2 September 2026, the day after the repair act was published.",
    "applies_to": "Sellers of goods.",
    "law": "Lov om reparation af varer (LOV 723/2026), amending købeloven § 83",
    "article": "§ 20 (new købelov § 83, stk. 4)",
@@ -993,6 +1105,19 @@
    "url": "https://www.retsinformation.dk/eli/lta/2025/558/xml",
    "quote": "Den erhvervsdrivende hævder på basis af kompensation for drivhusgasemissioner, at et produkt har en neutral, reduceret eller positiv indvirkning på miljøet",
    "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Since 20 November 2026 marketing of consumer credit must be fair and not misleading, must not stress how easy or fast credit is or suggest it improves finances, and advertising outside § 19 needs the warning 'Advarsel! Det koster penge at låne penge' or similar.",
+   "applies_to": "Lenders and shops advertising credit or pay-later.",
+   "law": "Lov 1322/2025, § 2 (markedsføringsloven §§ 11 c, 11 d, 18)",
+   "article": "§§ 11 c, 11 d and 18, stk. 1",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.retsinformation.dk/eli/lta/2025/1322/xml",
+   "quote": "»Advarsel! Det koster penge at låne penge« eller tilsvarende ordlyd skal anvendes.",
+   "read": "2026-12-29",
+   "note": "Which credit deals are covered follows the credit agreements act, not read here."
   },
   {
    "topic": "complaints",
@@ -1065,7 +1190,8 @@
    "source": "official",
    "url": "https://www.retsinformation.dk/eli/lta/2022/801/xml",
    "quote": "Loven finder anvendelse på produkter og tjenester, som bringes i omsætning eller leveres fra den 28. juni 2025",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Transition (§ 59): service contracts agreed before 28 June 2025 may run unchanged until they expire, at the latest 28 June 2030; products already used to provide services may be used until then."
   },
   {
    "topic": "accessibility",
@@ -1104,8 +1230,8 @@
    "read": "2026-12-29"
   },
   {
-   "topic": "sector-duties",
-   "rule": "The 1-month-after-5-months termination rule does not cover agreements for goods or services delivered within a year, priced at no more than DKK 2,000 and paid within 14 days.",
+   "topic": "cancellation",
+   "rule": "The 5-month termination rule does not cover agreements where everything is delivered within a year, the total is at most DKK 2,000 and it is paid in full within 14 days.",
    "applies_to": "Short prepaid courses and similar.",
    "law": "Forbrugeraftaleloven (LBK 1184/2025)",
    "article": "§ 28, stk. 2",

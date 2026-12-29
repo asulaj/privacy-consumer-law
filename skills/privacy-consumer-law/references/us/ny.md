@@ -347,7 +347,7 @@ Authorities: [New York State Office of the Attorney General](https://ag.ny.gov/)
 
 ## ai
 
-- An AI companion needs a protocol to detect suicidal ideation or self-harm and refer the user to crisis services. `us/ny/general-business-law-art-47/s-1701`
+- <a id="general-business-law-art-47-s-1701"></a>An AI companion needs a protocol to detect suicidal ideation or self-harm and refer the user to crisis services. `us/ny/general-business-law-art-47/s-1701`
   - Who: Operators of AI companions, all users
   - Law: General Business Law art. 47, s 1701 · [official text](https://www.nysenate.gov/legislation/laws/GBS/1701), read 2026-12-29
   - «a protocol to take reasonable efforts for detecting and addressing suicidal ideation or expressions of self-harm»

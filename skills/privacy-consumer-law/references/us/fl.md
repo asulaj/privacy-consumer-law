@@ -161,7 +161,7 @@ Authorities: [Florida Attorney General](https://www.myfloridalegal.com/) (Attorn
   - Who: Controllers
   - Law: Florida Digital Bill of Rights, Fla. Stat. §§ 501.701-501.722, 501.711(1), (4) · [official text](https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All), read 2026-12-29
   - «If a controller sells personal data to third parties or processes personal data for targeted advertising, the controller must clearly and conspicuously disclose that process»
-- Florida is all-party consent: a private person may intercept a wire, oral or electronic communication only when all parties have consented beforehand. This matters for call recording and session replay. `us/fl/security-of-communications-fla/934.03(2)(d)`
+- <a id="security-of-communications-fla-934-03-2-d"></a>Florida is all-party consent: a private person may intercept a wire, oral or electronic communication only when all parties have consented beforehand. This matters for call recording and session replay. `us/fl/security-of-communications-fla/934.03(2)(d)`
   - Who: Anyone
   - Law: Security of Communications, Fla. Stat. ch. 934, 934.03(2)(d) · [official text](https://www.flsenate.gov/Laws/Statutes/2026/0934.03), read 2026-12-29
   - «It is lawful under this section and ss. 934.04 - 934.09 for a person to intercept a wire, oral, or electronic communication when all of the parties to the communication have given prior consent»
@@ -272,7 +272,7 @@ Authorities: [Florida Attorney General](https://www.myfloridalegal.com/) (Attorn
 
 ## marketing
 
-- Unsolicited sales calls or texts using automated selection and dialing or recorded messages need the called party's prior express written consent. `us/fl/telephone-solicitation-fla-stat/501.059(8)(a)`
+- <a id="telephone-solicitation-fla-stat-501-059-8-a"></a>Unsolicited sales calls or texts using automated selection and dialing or recorded messages need the called party's prior express written consent. `us/fl/telephone-solicitation-fla-stat/501.059(8)(a)`
   - Who: Telephone solicitors and merchants
   - Law: Telephone solicitation, Fla. Stat. § 501.059, 501.059(8)(a) · [official text](https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All), read 2026-12-29
   - «if such call involves an automated system for the selection and dialing of telephone numbers or the playing of a recorded message when a connection is completed to a number called without the prior express written consent»

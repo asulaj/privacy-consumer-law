@@ -19,3 +19,9 @@ Generated from the data files: do not edit.
   - Do: Verify contact details by code before publishing them in an ad.
   - Garante per la protezione dei dati personali, Newsletter n. 545 · GDPR arts 5, 6, 25 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10233427), read 2026-12-29
   - «Il Garante privacy ha sanzionato Bakeca srl, società che gestisce un portale di inserzioni gratuite»
+- Facebook (social network, DE, 2021-07-29) `cases/north/71`
+  - What: Facebook removed two users' comments as hate speech and partly blocked their accounts for a time. The Federal Court held its 2018 terms on removal and blocking invalid and ordered the comments restored.
+  - Why: The terms did not also commit the provider to tell the user about a removal at least afterwards and about a planned block in advance, give the reason, and allow a reply followed by a new decision.
+  - Do: Terms that allow removing content or blocking accounts need the procedure written in: notice, reasons, a chance to reply and a fresh decision. Today also check the Digital Services Act, which this ruling predates.
+  - Bundesgerichtshof, III ZR 179/20 and III ZR 192/20 · § 307(1) BGB · [source](https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2021/2021149.html), read 2026-12-29
+  - «den Nutzer über die Entfernung seines Beitrags zumindest nachträglich und über eine beabsichtigte Sperrung seines Nutzerkontos vorab zu informieren, ihm den Grund dafür mitzuteilen und eine Möglichkeit zur Gegenäußerung»

@@ -258,10 +258,14 @@ def about(paper, facts, scan):
             if missing:
                 out.append(("STOP" if section["official"] == "here" else "READ", f"«{section['title']}»: the official withdrawal form is not here as the law prints it" + ("" if section["official"] == "here" else ", so say where people find it") + f". Copy documents/official/withdrawal-{language}.md. First difference: «{missing[0][:90]}»."))
 
+    american = spec["region"] == "us"  # these phrases are judged by EU law: in a document for the United States some do not count, the others are only a doubt
     for one in SPEC["wording"]:
+        if american and one.get("region") == "eu":
+            continue
+        law = "EU law; check the law of the state" if american else ", ".join(one["law"][:2])
         for words in one["words"]:
             for match in re.finditer(words, paper.public, re.I):
-                out.append(("STOP" if one["level"] == "stop" else "READ", f"line {line_of(paper.text, paper.text.find(match.group(0)))}: «{' '.join(match.group(0).split())}». {one['why']} ({', '.join(one['law'][:2])})"))
+                out.append(("STOP" if one["level"] == "stop" and not american else "READ", f"line {line_of(paper.text, paper.text.find(match.group(0)))}: «{' '.join(match.group(0).split())}». {one['why']} ({law})"))
 
     known = texts({key: value for key, value in facts.items() if key not in ("about", "tags_you_can_use")}).lower()
     from_law = " ".join(" ".join(section["say"]) + " " + section.get("model", "") + " " + " ".join(rules.by_name(name) for name in section["law"]) for section in spec["sections"])
@@ -333,7 +337,7 @@ def together(papers, facts):
     wanted = {"privacy-notice": "eu" in regions, "rights-replies": "eu" in regions, "retention-schedule": "eu" in regions, "breach-plan": "eu" in regions, "dpo-decision": "eu" in regions, "register": "eu" in regions, "processor-agreement": "eu" in regions and bool(facts.get("vendors")),
               "us-privacy-policy": "us" in regions, "terms": "eu" in regions and "sells" in tags, "withdrawal-pack": "eu" in regions and "sells" in tags, "cookie-notice": "eu" in regions and bool({"device", "tracking"} & tags),
               "consent-texts": "eu" in regions and bool({"consent", "marketing", "health"} & tags), "impact-assessment": "eu" in regions and bool({"health", "biometrics", "profiling"} & tags), "ai-notice": "eu" in regions and "ai" in tags, "children-pack": "eu" in regions and "minors" in tags,
-              "content-rules": "eu" in regions and "hosts-content" in tags, "subscription-messages": "eu" in regions and "subscription" in tags, "us-subscription-terms": "us" in regions and "subscription" in tags, "us-health-policy": "us" in regions and "health" in tags}
+              "content-rules": "eu" in regions and "hosts-content" in tags, "subscription-messages": "eu" in regions and "subscription" in tags, "us-subscription-terms": "us" in regions and "subscription" in tags, "us-health-policy": "us" in regions and "health" in tags, "business-terms": "eu" in regions and "marketplace" in tags}
     for name, needed in wanted.items():
         if needed and name not in have and name not in left:
             out.append(("READ", f"Not here: {DOCUMENTS[name]['title']} (`{name}`). {DOCUMENTS[name]['when']}"))

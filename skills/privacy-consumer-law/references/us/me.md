@@ -242,7 +242,7 @@ Authorities: [Office of the Maine Attorney General](https://www.maine.gov/ag/) (
 
 ## ai
 
-- If a chatbot or other technology could make a reasonable consumer think they deal with a human, give a clear and conspicuous notice that they do not. A violation is an unfair trade practice. `us/me/maine-ai-chatbot-disclosure-law/10-M.R.S.-1500-DD(2)`
+- <a id="maine-ai-chatbot-disclosure-law-10-m-r-s-1500-dd-2"></a>If a chatbot or other technology could make a reasonable consumer think they deal with a human, give a clear and conspicuous notice that they do not. A violation is an unfair trade practice. `us/me/maine-ai-chatbot-disclosure-law/10-M.R.S.-1500-DD(2)`
   - Who: Anyone using chatbots in trade or commerce
   - Law: Maine AI chatbot disclosure law (P.L. 2025, c. 294), 10 M.R.S. 1500-DD(2) · [official text](https://legislature.maine.gov/statutes/10/title10sec1500-DD-1.html), read 2026-12-29
   - «unless the consumer is notified in a clear and conspicuous manner that the consumer is not engaging with a human being.»

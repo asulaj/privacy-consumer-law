@@ -7,7 +7,7 @@ Generated from the data files: do not edit.
 - not named by the authority (swimming pool, SI, 2026-06-23) [unknown] `cases/east/27`
   - Asked: Can a pool use smart video analytics on the water, and on what conditions?
   - What: An operator asked about AI-style video analysis at a swimming pool.
-  - Why: The authority cannot approve it in advance: the controller must run an impact assessment covering legal basis, purposes, risks and measures, and a balancing test if it relies on legitimate interest.
+  - Why: The authority cannot approve it in advance: it recommends an impact assessment covering legal basis, purposes, risks and measures, and the controller must run a balancing test if it relies on legitimate interest.
   - Do: Before adding camera analytics to a pool or gym, write the impact assessment and the legitimate-interest balancing test first, not after.
   - Informacijski pooblaščenec, 07121-1/2026/608 · Art. 6(1)(f) and 35 GDPR · [source](https://www.ip-rs.si/mnenja-zvop-2/pametna-videoanalitika-na-bazenu-1782276596), read 2026-12-29
   - «IP priporoča, da se v okviru ocene učinka še posebej skrbno obdelajo pravna podlaga in namen(i) obdelave»

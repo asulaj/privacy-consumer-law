@@ -31,12 +31,18 @@ Generated from the data files: do not edit.
   - Do: Gate every recommendation and analytics SDK or API call behind the stored consent choice; test the app with consent refused.
   - CNIL, SAN-2026-015 · Art. 82 loi Informatique et Libertés · [source](https://www.cnil.fr/fr/sanction-cookies-app-fnac), read 2026-12-29
   - «La CNIL a constaté que les sociétés avaient recours à un traceur, dont les utilisateurs n’avaient pas consenti au dépôt, collectant notamment leur historique de navigation»
-- Google (technology, IE, 2026-09-21), **EUR 403 000 000** [unknown] `cases/north/13`
+- Google (technology, IE, 2026-09-21), **EUR 403 000 000** [appeal pending] `cases/north/13`
   - What: Fined after an inquiry into how it processed location data.
   - Why: The findings concerned lawfulness, transparency and retention of location processing.
   - Do: Ask separately and clearly before keeping location history, say how long it lives and delete it on time.
-  - Data Protection Commission, Inquiry into location data · GDPR Art. 5, 6, 13 · [source](https://www.dataprotection.ie/en/news-media/latest-news/data-protection-commission-fines-google-eu403-million-following-inquiry-googles-processing-location), read 2026-12-29
+  - Data Protection Commission, Inquiry into location data · GDPR: lawfulness, fairness, accountability, transparency and retention (articles not named in the press release) · [source](https://www.dataprotection.ie/en/news-media/latest-news/data-protection-commission-fines-google-eu403-million-following-inquiry-googles-processing-location), read 2026-12-29
   - «its transparency obligations in respect of all three features referred to above; and its retention of location data in Web & App Activity and Location History.»
+- Yliopiston Apteekki (online pharmacy, FI, 2026-06-01) [reduced on appeal] `cases/north/34`
+  - What: The online pharmacy broke the GDPR by using Google and Meta tracking services that received data on pharmacy shopping; the reprimand could stand. The court cancelled the EUR 1.1 million fine because it was unclear whether a university-owned body can be fined at all.
+  - Why: The data protection breach was confirmed; the fine fell for a reason specific to public-law bodies in Finland.
+  - Do: No third-party analytics on pages that reveal health; use tools you control or that receive no personal data.
+  - Helsinki Administrative Court, 3839/2026 · GDPR Art. 25, 32 · [source](https://www.tuomioistuimet.fi/ajankohtaista/tiedotteet/helsingin-hallinto-oikeus-kumosi-yliopiston-apteekille-yleisen-tietosuoja-asetuksen-rikkomisesta-maaratyn-11-miljoonan-euron-hallinnollisen-seuraamusmaksun/), read 2026-12-29
+  - «Yliopiston Apteekki oli toiminut vastoin yleistä tietosuoja-asetusta käyttäessään verkkoapteekissa Googlen ja Metan seurantapalveluita»
 - not named by the authority (agricultural seed company, IT, 2026-01-29), **EUR 120 000** [unknown] `cases/south/46`
   - What: A car device scored the driving style of five employees and kept data 13 months; deletion ordered.
   - Why: Unlawful remote monitoring of workers.
@@ -61,12 +67,6 @@ Generated from the data files: do not edit.
   - Do: Never send page titles, URLs or event names that reveal a health condition to ad or analytics partners.
   - California Attorney General · CCPA; Unfair Competition Law · [source](https://oag.ca.gov/news/press-releases/attorney-general-bonta-announces-largest-ccpa-settlement-date-secures-155), read 2026-12-29
   - «Healthline shared data that could uniquely identify the consumer, in addition to the title of the article they were reading.»
-- Yliopiston Apteekki (online pharmacy, FI, 2025-06-04), **EUR 1 100 000** [unknown] `cases/north/34`
-  - What: Cookies and trackers on the online pharmacy sent data on medicine shopping, with identifiers, straight to Google and Meta. The decision could still be appealed.
-  - Why: The pharmacy did not keep the data secure or control what the trackers did.
-  - Do: No third-party analytics on pages that reveal health; use tools you control or that receive no personal data.
-  - Data Protection Ombudsman Sanctions Board, Yliopiston Apteekki · GDPR Art. 25, 32 · [source](https://www.tietosuoja.fi/en/news/news-archive/yliopiston-apteekki-fined-for-online-shop-data-protection-shortcomings/), read 2026-12-29
-  - «transmitted data on users’ interactions with the shop related to prescription medicines and over-the-counter medicines directly to Google and Meta»
 - not named by the authority (haulage company, IT, 2025-01-16), **EUR 50 000** [unknown] `cases/south/67`
   - What: A geolocation system in a driver’s vehicle without prior notice or the labour-law procedure.
   - Why: Unlawful monitoring of an employee.

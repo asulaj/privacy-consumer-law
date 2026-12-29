@@ -18,9 +18,17 @@ Law: [GDPR 12(3)](../acts/eu-privacy.md#gdpr-12-3), [GDPR 12(6)](../acts/eu-priv
 
 `<!-- yes -->`
 
-- For access: the data and the information of article 15. For deletion: what was deleted, what stays, under which law, until when.
+- For access: the data and the information of article 15, with the names of who received it. For correction, deletion and limitation: what was done, what stays, under which law, until when, and that whoever received the data was told. For portability: a file a machine can read.
 
-Law: [GDPR 15(1), (3)](../acts/eu-privacy.md#gdpr-15-1-3), [GDPR 17(1)](../acts/eu-privacy.md#gdpr-17-1), [GDPR 17(3)](../acts/eu-privacy.md#gdpr-17-3)
+Law: [GDPR 15(1), (3)](../acts/eu-privacy.md#gdpr-15-1-3), [GDPR 17(1)](../acts/eu-privacy.md#gdpr-17-1), [GDPR 17(3)](../acts/eu-privacy.md#gdpr-17-3), [C-154-21 operative part](../acts/eu-privacy.md#c-154-21-operative-part), [GDPR 19](../acts/eu-privacy.md#gdpr-19), [GDPR 20(1)](../acts/eu-privacy.md#gdpr-20-1)
+
+## We have stopped
+
+`<!-- objection -->`
+
+- For an objection to marketing: stopped, no reasons asked. For other objections: stopped, or the compelling reason to go on, and meanwhile the data is only stored.
+
+Law: [GDPR 21(1)](../acts/eu-privacy.md#gdpr-21-1), [GDPR 21(2)-(3)](../acts/eu-privacy.md#gdpr-21-2-3), [GDPR 18(1)-(2)](../acts/eu-privacy.md#gdpr-18-1-2)
 
 ## We cannot
 

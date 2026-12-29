@@ -20,7 +20,7 @@ Generated from the data files: do not edit.
   - Do: Give reviewers the inputs, time and an override button, log overrides and watch for rubber-stamping.
   - European Data Protection Supervisor, TechDispatch 2/2025 · Regulation (EU) 2018/1725; AI Act context · [source](https://www.edps.europa.eu/data-protection/our-work/publications/techdispatch/2025-09-23-techdispatch-22025-human-oversight-automated-making_en), read 2026-12-29
   - «simply adding a human within the decision-making process does not inherently ensure better outcomes, nor should it serve as a means to deflect accountability»
-- controller not named by the authority (ride-hailing platform) (transport app, EE, 2025-05-30) [unknown] `cases/east/67`
+- controller not named by the authority (ride-hailing platform) (transport app, EE, 2025-05-30) [unknown] `cases/east/66`
   - What: After years of dispute over drivers rating passengers, the company produced a complete legitimate interest assessment, fixed its notices and deleted old ratings; the case ended with a reprimand and no fine.
   - Why: Rating users can rest on legitimate interest only with a real, documented balancing test, access to one's ratings and an easy way to object.
   - Do: If your app scores users, write the balancing test first, set retention, show people their rating and let them object in the app.
@@ -29,11 +29,11 @@ Generated from the data files: do not edit.
 
 ## Punished
 
-- Uber (ride-hailing platform, FR, 2026-08-21), **EUR 824 990 000** [appeal pending] `cases/west/5`
+- Uber (ride-hailing platform, NL, 2026-08-21), **EUR 824 990 000** [appeal pending] `cases/west/5`
   - What: Drivers were deactivated by fully automated processing without human assessment.
   - Why: Decisions with a significant effect on a person cannot rest on automation alone without the legal safeguards.
   - Do: Never suspend or ban a paying user or worker automatically: queue it for a human who can overturn it, and explain it.
-  - AP (lead) with CNIL · Art. 22 GDPR · [source](https://www.autoriteitpersoonsgegevens.nl/en/current/uber-fined-nearly-825-million-euros-for-automated-driver-blocking), read 2026-12-29
+  - AP (Netherlands, lead), with CNIL · Art. 22 GDPR · [source](https://www.autoriteitpersoonsgegevens.nl/en/current/uber-fined-nearly-825-million-euros-for-automated-driver-blocking), read 2026-12-29
   - «There was no human assessment here.»
 - not named by the authority (finance, DE, 2025-09-30), **EUR 492 000** `cases/north/30`
   - What: Credit card applications were rejected automatically despite good credit, and applicants who asked were not properly told why. The company accepted the fine.

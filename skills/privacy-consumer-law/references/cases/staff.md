@@ -21,10 +21,10 @@ Generated from the data files: do not edit.
 
 ## Done right
 
-- not named by the authority (electronics installer, LU, 2026-07-09) [unknown] `cases/west/70`
+- not named by the authority (electronics installer, LU, 2026-07-09) [unknown] `cases/west/69`
   - What: The CNPD examined CCTV, access control, a technicians' tablet app and call recording and retained no grievance, closing the inquiry.
   - Why: No breach was found on the points checked; the decision gives little detail.
-  - Do: Keep written evidence of purposes and staff information for each monitoring tool so an inquiry can close.
+  - Do: The decision does not say why the tools passed, so do not read it as approval of any particular setup.
   - CNPD, 6FR/2026 · GDPR · [source](https://cnpd.public.lu/content/dam/cnpd/fr/decisions-fr/2026/dlibration-n6fr-2026.pdf), read 2026-12-29
   - «l’avaient amené à ne pas retenir des griefs en lien avec l’objet de l’enquête à l’encontre du contrôlé.»
 
@@ -37,10 +37,10 @@ Generated from the data files: do not edit.
   - Garante per la protezione dei dati personali, provv. 913 · GDPR arts 5, 6, 13 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10328484), read 2026-12-29
   - «aveva mantenuto attivo per quasi tre anni l’indirizzo di posta elettronica aziendale di un ex dipendente»
 - Amazon France Logistique (warehouse logistics, FR, 2025-12-23), **EUR 15 000 000** [reduced on appeal] `cases/west/17`
-  - What: Scanner based indicators monitored warehouse staff very closely; the CNIL had fined EUR 32 million.
-  - Why: The Conseil d'État upheld part of the breaches and rejected others, cutting the fine.
-  - Do: Do not expose second by second performance or idle time indicators; aggregate and keep them only as long as needed.
-  - Conseil d'État, CE 492830 · GDPR · [source](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2025-12-23/492830), read 2026-12-29
+  - What: The CNIL fined EUR 32 million over scanner based monitoring of warehouse staff; the Conseil d’État cancelled part of the findings and cut the fine.
+  - Why: The three productivity and idle time indicators were held lawful on legitimate interest. Keeping every indicator and its raw data per worker for 31 days breached data minimisation, and breaches on information and camera software security also stood.
+  - Do: Monitoring indicators can be lawful, but justify each one and its retention, do not keep every detailed indicator per worker for a month, inform all staff including agency workers and secure camera software.
+  - Conseil d'État, CE 492830 · Art. 5(1)(c), 12, 13 and 32 GDPR · [source](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2025-12-23/492830), read 2026-12-29
   - «la société Amazon France Logistique par la délibération de la formation restreinte de la CNIL du 27 décembre 2023 est ramené à 15 000 000 euros.»
 - MAJOREL SP SOLUTIONS, S.A. (contact centre, ES, 2025-11-19), **EUR 48 000** [settled] `cases/south/29`
   - What: The employer passed workers’ personal mobile numbers to a client for authentication codes; it paid the reduced amount.
@@ -69,7 +69,7 @@ Generated from the data files: do not edit.
 - Aktiebolaget Storstockholms Lokaltrafik (public transport, SE, 2025-07-03), **SEK 75 000** [unknown] `cases/north/32`
   - What: Two companies in the group were each fined for storing ship captains' sobriety test results longer and more widely than needed.
   - Why: Testing could be justified, but storing everything for that long was not necessary.
-  - Do: Store only failed or exceptional safety test results, and for a short time.
+  - Do: Do not collect or keep more test results than the safety check needs, and delete them on a short schedule.
   - IMY, SL group decisions · GDPR Art. 5(1)(c), 5(1)(e), 6 · [source](https://www.imy.se/en/news/administrative-fines-against-two-companies-in-the-sl-group2/), read 2026-12-29
   - «it is not necessary to collect and store employee’s sobriety tests to the extent SL and WÅAB have done»
 - ROUMASPORT SRL (sports goods retailer, RO, 2025-05-09), **EUR 5000** [unknown] `cases/east/38`
@@ -84,7 +84,7 @@ Generated from the data files: do not edit.
   - Do: Set short default retention for mail metadata and browsing logs and get the required agreement before collecting more.
   - Garante per la protezione dei dati personali, provv. 243 · GDPR arts 5, 6, 88; Statuto lavoratori art. 4 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10134221), read 2026-12-29
   - «di pagare la somma di euro 50.000,00 (cinquantamila/00) a titolo di sanzione amministrativa pecuniaria»
-- not named by the authority (employer with home office staff, SK, 2025) [unknown] `cases/east/73`
+- not named by the authority (employer with home office staff, SK, 2025) [unknown] `cases/east/72`
   - What: An employer recorded where staff were when they logged their start and end of work from outside the office. The authority imposed a fine (amount not published) and corrective measures.
   - Why: Labour law asks for a record of working time, not of location, so there was no legal basis, and staff were not fully informed.
   - Do: A time clock in an app should not capture GPS unless you have a separate, documented reason.

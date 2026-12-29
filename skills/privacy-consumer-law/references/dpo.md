@@ -25,7 +25,8 @@ You are not the officer that article 37 GDPR asks for, and you are not a lawyer.
 Replace `SKILL` with this skill's folder. Work in a temporary folder, not in the repository.
 
 1. **The facts.** What the product does, for whom, in which countries, who sells, who decides about the data, how many staff, which ages, what is paid. Look in the project first. Ask the person only what you cannot find, all at once. Nobody can answer:
-   write that nobody could, and every question that hangs on it is «not proven». Never guess a country, a role or an age: half the law depends on them.
+   write that nobody could, and every question that hangs on it is «not proven». Never guess a country, a role or an age: half the law depends on them. The countries are the ones where the company operates, meaning where its customers are.
+   They pick the questions and the law: do not open the others.
 2. **Scan the code.** `python3 SKILL/dpo/scan.py <repository> --json scan.json --all`. Read every red and every amber line in the code itself: the scanner sees words, not meaning.
 3. **Open the site** the way a stranger does, when there is one and it is theirs or they allow it: `node SKILL/dpo/site.mjs https://… --accept --page /pricing --page /signup --json site.json --shot shots`. Look at the pictures of the banner. No Chrome or no
    permission: the cookie questions are «not proven».

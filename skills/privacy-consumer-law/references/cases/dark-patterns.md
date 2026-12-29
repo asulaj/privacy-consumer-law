@@ -32,10 +32,10 @@ Generated from the data files: do not edit.
   - Do: Assess the addiction risk before launching reward loops; do not pay users for watching.
   - European Commission (DSA), IP/24/4161 · Digital Services Act Art. 71 · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_24_4161/IP_24_4161_EN.pdf), read 2026-12-29
   - «A commitment to withdraw the TikTok Lite Rewards programme from the EU, permanently»
-- not named by the authority (online sellers, NL, 2022-10-31) [unknown] `cases/west/60`
+- not named by the authority (online sellers, NL, 2022-10-31) [unknown] `cases/west/59`
   - What: ACM's updated guidance on online consumer protection explains what design is allowed.
   - Why: Cancelling must be as easy as subscribing and timers must be real.
-  - Do: Make cancellation reachable in two clicks and only show countdowns tied to a real deadline.
+  - Do: Make cancelling as easy as subscribing (ACM gives two clicks as an example) and only show countdowns tied to a real deadline.
   - ACM · Unfair commercial practices law · [source](https://www.acm.nl/nl/publicaties/acm-geeft-update-spelregels-tegen-online-misleiding), read 2026-12-29
   - «Opzeggen moet even makkelijk zijn als een abonnement aangaan.»
 
@@ -47,13 +47,13 @@ Generated from the data files: do not edit.
   - Do: If you run a very large platform, let endless feeds be switched off or remove them, make screen-time breaks effective and keep minors off at night.
   - European Commission (DSA), IP/26/2854 · Digital Services Act Art. 34 and 35 · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2854/IP_26_2854_EN.pdf), read 2026-12-29
   - «disabling key addictive features such as infinite scroll, implementing effective ‘screen time breaks', and preventing minors from using the service at night»
-- Capital Service (consumer lender, PL, 2026-12-10), **PLN 31 478 000** [appeal pending] `cases/east/4`
+- Capital Service (consumer lender, PL, 2026-12-10), **PLN 31 478 000** [unknown] `cases/east/4`
   - What: Its customer portal showed by default the dearer loan option with a paid extra account, and it billed medical e-consultations nobody had ordered.
   - Why: Consent to an extra charge cannot be assumed: a pre-selected paid option is a manipulative design.
   - Do: Never pre-select a paid add-on. Every extra starts unchecked and is charged only after its own action.
   - UOKiK · Act on competition and consumer protection (unfair market practices) · [source](https://uokik.gov.pl/en/kredytok-not-quite-capital-service-fined-by-the-president-of-uokik), read 2026-12-29
   - «the company displayed the more expensive loan option by default, which included a PortfelOK payment account subject to an additional fee»
-- The Juice Plus+ Company Europe (food supplements online shop, PL, 2026-12-09), **PLN 1 800 000** [appeal pending] `cases/east/5`
+- The Juice Plus+ Company Europe (food supplements online shop, PL, 2026-12-09), **PLN 1 800 000** [unknown] `cases/east/5`
   - What: The shop offered a repeating subscription by default with the renewal only in small print, and pre-selected payment in four instalments, showing one instalment as the price.
   - Why: The buyer must know before paying whether it is one order or a subscription, and see the full price; the dearer payment way must be chosen, not preset.
   - Do: Default to a one-off purchase and full payment; state the renewal next to the order button and in the confirmation email.
@@ -65,16 +65,16 @@ Generated from the data files: do not edit.
   - Do: Build cancellation as a short path, at least as easy as signup. Never list «I accidentally signed up» as a cancel reason without fixing the screen that causes it.
   - FTC · FTC Act §5; Restore Online Shoppers' Confidence Act (ROSCA) · [source](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions), read 2026-12-29
   - «Rocket Money’s cancellation flow for Premium required consumers to navigate as many as fifteen screens.»
-- Temu (online marketplace, BE, 2026-11-26) [settled] `cases/west/67`
-  - What: Fake scarcity messages, forced gamification, unclear discounts, fake reviews and incomplete rights information led to commitments after EU coordinated action.
-  - Why: Practices contrary to EU consumer law.
+- Temu (online marketplace, BE, 2026-11-26) [settled] `cases/west/66`
+  - What: After authorities objected to discounts, pressure selling, forced gamification, fake reviews and missing rights information, Temu committed to change these practices (commitments, not a court finding).
+  - Why: The authorities considered the practices contrary to EU consumer law.
   - Do: Remove 'almost sold out' claims you cannot prove, label the payment button clearly and keep returns and refunds simple.
   - SPF Economie · EU consumer law · [source](https://news.economie.fgov.be/276212-protection-des-consommateurs-temu-s-engage-a-revoir-ses-pratiques-commerciales/), read 2026-12-29
   - «la plateforme s’est engagée à adapter plusieurs pratiques commerciales, notamment en matière de réductions de prix, de techniques de vente sous pression»
 - Coop (grocery apps, DK, 2026-11-02) [unknown] `cases/north/6`
-  - What: Seriously criticised for using phone location in shopping apps without valid consent and for a red accept-all button beside a white accept-selected one; the Meny app bundled several marketing purposes in one consent.
-  - Why: Location was not needed for scan-and-pay (a QR code would do) and the design pushed users to accept all.
-  - Do: Give equal button styling, one choice per purpose, and identify the store by QR code instead of tracking location.
+  - What: Seriously criticised for using phone location in the Coop shopping app without a lawful basis, for scan-and-pay and for marketing, and for a consent screen with a red 'accept all' button next to a white 'accept selected' one.
+  - Why: Location was not necessary for scan-and-pay (a QR code at the entrance would do), the customers' interest outweighed marketing, and the design pushed users to accept all.
+  - Do: Ask consent before using location for shop features or marketing, offer a way without it, and give both consent buttons the same styling.
   - Datatilsynet (Denmark), 2025-41-0136 · GDPR Art. 6, 7 · [source](https://www.datatilsynet.dk/afgoerelser/afgoerelser/2026/nov/coop-danmark-as-alvorlig-kritik-af-brug-af-lokationsdata-i-indkoebsapps), read 2026-12-29
   - «knappen “Accepter alle” været fremhævet med rød farve, mens knappen “Accepter valgte” har været hvid.»
 - Lyft (ride-hailing app, US-CA, 2026-10), **USD 1 800 000** [settled] `cases/us/63`
@@ -107,7 +107,7 @@ Generated from the data files: do not edit.
   - Do: Never show a 'verified' badge that only proves payment; say exactly what was checked.
   - European Commission (DSA), IP/25/2934 · Digital Services Act Art. 25(1), 39 and 40(12) · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_25_2934/IP_25_2934_EN.pdf), read 2026-12-29
   - «the Commission has issued a fine of €120 million to X for breaching its transparency obligations under the Digital Services Act»
-- About You (online fashion shop, HU, 2025-11-19), **HUF 505 000 000** `cases/east/18`
+- About You (online fashion shop, HU, 2025-11-19), **HUF 505 000 000** [unknown] `cases/east/18`
   - What: On its site and app it showed discounts without accurate information, a campaign timer that counted down continuously and repeated scarcity messages at checkout.
   - Why: Timers and 'almost gone' messages press people to buy and distort their choice. The company admitted it, promised redesign and refunds, and the fine was cut almost in half.
   - Do: Use countdowns and stock warnings only when they are literally true and end; keep the rule that drives them in code you can show.
@@ -125,22 +125,22 @@ Generated from the data files: do not edit.
   - Do: Make declining a subscription as visible as accepting it at checkout, and never design the cancel path to keep people from finishing.
   - FTC · FTC Act §5; ROSCA · [source](https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-secures-historic-25-billion-settlement-against-amazon), read 2026-12-29
   - «Amazon created confusing and deceptive user interfaces to lead consumers to enroll in Prime without their knowledge.»
-- Azagroup (online fashion shops, PL, 2025-05-27), **PLN 15 000 000** [unknown] `cases/east/1`
+- Azagroup (online fashion shops, PL, 2025-05-27), **PLN 14 910 599** [unknown] `cases/east/1`
   - What: Its two online shops ran discount codes, countdown clocks and 'sale weeks' without a break, only the code name changed.
-  - Why: A discount that never ends is not a discount: suggesting it is rare pushes people to buy under false pressure. The page says the fine was nearly PLN 15 million.
+  - Why: A discount that never ends is not a discount: suggesting it is rare pushes people to buy under false pressure.
   - Do: Show a countdown or a 'limited' promotion only when the price really goes back up afterwards; store the price history and drive the banner from it.
   - UOKiK · Act on competition and consumer protection (unfair market practices) · [source](https://uokik.gov.pl/public/en/endless-promotions-decision-by-the-president-of-uokik), read 2026-12-29
   - «The President of UOKiK established that the company uses discount codes continuously, meaning the discounts offered are not exceptional promotions»
 - CALOGA (data broker, FR, 2025-05-15), **EUR 80 000** [unknown] `cases/west/14`
-  - What: It marketed to prospects from contest forms with a large accept button and tiny refusal links, and passed data to partners.
+  - What: It marketed to prospects from data brokers’ contest forms with a large accept button and tiny refusal links, and passed data to partners.
   - Why: Consent from misleading forms is not free or unambiguous, and supplier contract promises do not replace checking.
   - Do: Give accept and decline the same size and colour, and audit any third party form before using its leads.
   - CNIL · CPCE and art. 6 GDPR · [source](https://www.cnil.fr/fr/sanction-de-80-000-euros-societe-caloga), read 2026-12-29
   - «pour avoir démarché des prospects sans leur consentement et transmis leurs données à des partenaires sans base légale valable.»
 - Aktiebolaget Trav och Galopp (betting, SE, 2025-04-30) [unknown] `cases/north/39`
-  - What: Reprimanded: withdrawing cookie consent was not as easy as giving it, refusing was not possible on the first layer and the banner design misled.
-  - Why: Design that favours yes undermines free and informed consent.
-  - Do: Put refuse on the first layer and a permanent way to withdraw that takes as few taps as accepting.
+  - What: Reprimanded: withdrawing consent took many more steps than giving it and was hard to find, and the banner set a green 'accept all' button against a grey link that did not look like a choice.
+  - Why: The design pushed the visitor to accept, so consent was not freely given, and withdrawal was not as easy as consent.
+  - Do: Make the other choice as visible a button as accept (not necessarily identical) and let people withdraw in about as few taps as they accepted.
   - IMY, ATG decision · GDPR Art. 6, 7(3) · [source](https://www.imy.se/globalassets/dokument/beslut/2025/tillsynsbeslut-aktiebolaget-trav-och-galopp.pdf), read 2026-12-29
   - «genom att inte ha gjort det lika lätt att återkalla samtycke som att lämna det och försvårat för klaganden att lämna ett informerat och frivilligt samtycke genom att använda vilseledande design av sin kakbanner»
 - American Honda Motor Co. (car maker, US-CA, 2025-03-12), **USD 632 500** `cases/us/54`
@@ -150,7 +150,7 @@ Generated from the data files: do not edit.
   - CalPrivacy (California Privacy Protection Agency) · CCPA · [source](https://cppa.ca.gov/announcements/2025/20250312.html), read 2026-12-29
   - «failed to offer Californians their privacy choices in a symmetrical or equal way»
 - ORF (public broadcaster, AT, 2024-10-28) [unknown] `cases/north/59`
-  - What: Ordered to change its cookie banner: the accept-all button stood out far more than the necessary-only one, and non-necessary cookies were set before any choice.
+  - What: Ordered to change its cookie banner: the accept-all button stood out far more than the necessary-only one, and non-necessary cookies were set before any choice. The order was not yet final when published.
   - Why: With attention steered so strongly to accept, consent is not valid.
   - Do: Check the contrast of both consent buttons with a tool and set no optional cookie before the choice.
   - Datenschutzbehörde, DSB-D124.0507/24 · GDPR Art. 4(11), 7; § 165 TKG · [source](https://dsb.gv.at/sites/site0344/media/downloads/dsb-newsletter_mai_2025_-_bf.pdf), read 2026-12-29
@@ -161,10 +161,10 @@ Generated from the data files: do not edit.
   - Do: When an authority or a lawyer bans a message, remove every variant of it from all languages and keep proof of the date.
   - GVH · Hungarian Unfair Commercial Practices Act · [source](https://www.gvh.hu/en/press_room/press_releases/press-releases-2024/record-fine-the-gvh-fined-booking-almost-huf-400-million), read 2026-12-29
   - «it used messages that did not comply with the ban and were suitable for psychological pressure»
-- Amazon EU SARL (marketplace, PL, 2024-03-27), **PLN 31 000 000** [unknown] `cases/east/7`
-  - What: It showed countdown timers and stock counts promising delivery that was not guaranteed, and only at the bottom in grey said the contract was made at shipping, not when you paid.
+- Amazon EU SARL (marketplace, PL, 2024-03-27), **PLN 31 850 141** [unknown] `cases/east/7`
+  - What: It showed countdown timers and delivery information suggesting a date that was not guaranteed, gave false information on availability, and only at the bottom in grey said the contract was made at shipping, not when you paid.
   - Why: Buttons like 'Buy now' suggest a contract; pressure from timers without a real guarantee misleads.
-  - Do: Do not show delivery timers or stock numbers you cannot guarantee, and say plainly, where the person orders, when the contract is formed.
+  - Do: Do not show delivery timers or availability you cannot guarantee, and say plainly, where the person orders, when the contract is formed.
   - UOKiK · Act on competition and consumer protection (unfair market practices) · [source](https://uokik.gov.pl/en/pln-31-million-fine-for-amazon), read 2026-12-29
   - «practices classified as dark patterns, i.e. putting pressure on consumers by displaying a countdown timer showing the time within which an order should be placed»
 - TikTok Technology Limited (video social network, IE, 2023-09-01), **EUR 345 000 000** [appeal pending] `cases/eu/41`

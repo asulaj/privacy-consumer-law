@@ -136,7 +136,7 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU co
   - Who: Representatives
   - Law: EDPB Guidelines 3/2018 on territorial scope, v2.1, section 4(d) · [authority](https://www.edpb.europa.eu/sites/default/files/files/file1/edpb_guidelines_3_2018_territorial_scope_after_public_consultation_en_1.pdf), read 2026-12-29
   - «The possibility to hold a representative directly liable is however limited to its direct obligations referred to in articles 30 and article 58(1) a of the GDPR»
-- A representative does not give a non-EU company the one-stop-shop: a breach must be notified to every authority in Member States where affected people live. `acts/eu-privacy/EDPB-9-2022/section-II.C.2`
+- <a id="edpb-9-2022-section-ii-c-2"></a>A representative does not give a non-EU company the one-stop-shop: a breach must be notified to every authority in Member States where affected people live. `acts/eu-privacy/EDPB-9-2022/section-II.C.2`
   - Who: Non-EU controllers without EU establishment
   - Law: EDPB Guidelines 9/2022 on breach notification, v2.0, section II.C.2 · [authority](https://www.edpb.europa.eu/system/files/2023-04/edpb_guidelines_202209_personal_data_breach_notification_v2.0_en.pdf), read 2026-12-29
   - «the mere presence of a representative in a Member State does not trigger the one- stop- shop system.»
@@ -495,7 +495,7 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU co
   - Who: Ad-funded platforms
   - Law: Court of Justice of the EU, C-446/21 Schrems v Meta, 4 October 2024, operative part 2 · [court](http://publications.europa.eu/resource/cellar/78fbecbf-8238-11ef-a67d-01aa75ed71a1.0010.05/DOC_1), read 2026-12-29
   - «does not authorise the operator of an online social network platform to process other data relating to that person’s sexual orientation»
-- EDPB: if people enter or log in with face or fingerprint on the basis of consent, always offer another way, such as a badge or key, with no limits and no extra cost. `acts/eu-privacy/EDPB-3-2019/para-86`
+- <a id="edpb-3-2019-para-86"></a>EDPB: if people enter or log in with face or fingerprint on the basis of consent, always offer another way, such as a badge or key, with no limits and no extra cost. `acts/eu-privacy/EDPB-3-2019/para-86`
   - Who: Gyms, offices, clubs, apps with biometric access
   - Law: EDPB Guidelines 3/2019 on video devices, v2.0, para 86 · [authority](https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_201903_video_devices_en_0.pdf), read 2026-12-29
   - «the data controller must offer an alternative solution that does not involve biometric processing – without restraints or additional cost for the data subject»
@@ -556,7 +556,7 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU co
   - Who: Controllers
   - Law: WP29 Guidelines on transparency, WP260 rev.01 (endorsed by the EDPB), para 13 · [authority](https://ec.europa.eu/newsroom/article29/document.cfm?doc_id=51025), read 2026-12-29
   - «Language qualifiers such as “may”, “might”, “some”, “often” and “possible” should also be avoided.»
-- WP29: tell people directly, for example by email or pop-up, when the notice changes in substance: a new purpose, a new controller, or a new way to use their rights. Fixing typos does not count. `acts/eu-privacy/WP260/para-29`
+- <a id="wp260-para-29"></a>WP29: tell people directly, for example by email or pop-up, when the notice changes in substance: a new purpose, a new controller, or a new way to use their rights. Fixing typos does not count. `acts/eu-privacy/WP260/para-29`
   - Who: Controllers
   - Law: WP29 Guidelines on transparency, WP260 rev.01 (endorsed by the EDPB), para 29 · [authority](https://ec.europa.eu/newsroom/article29/document.cfm?doc_id=51025), read 2026-12-29
   - «a notification of changes should always be communicated by way of an appropriate modality»
@@ -672,7 +672,7 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU co
   - Who: Directories, data sharers, partners
   - Law: Court of Justice of the EU, C-129/21 Proximus, 27 October 2022, operative part 3 · [court](http://publications.europa.eu/resource/cellar/eeeabbdd-55d1-11ed-92ed-01aa75ed71a1.0023.05/DOC_1), read 2026-12-29
   - «take appropriate technical and organisational measures to inform third-party controllers»
-- Being allowed to keep data for legal claims (article 17(3)(e)) is not a legal basis in itself: you still need one from article 6. `acts/eu-privacy/C-484-24/operative-part-2`
+- <a id="c-484-24-operative-part-2"></a>Being allowed to keep data for legal claims (article 17(3)(e)) is not a legal basis in itself: you still need one from article 6. `acts/eu-privacy/C-484-24/operative-part-2`
   - Who: Controllers
   - Law: Court of Justice of the EU, C-484/24, 18 June 2026, operative part 2 · [court](http://publications.europa.eu/resource/cellar/f75056e9-6b02-11f1-ae88-01aa75ed71a1.0005.05/DOC_1), read 2026-12-29
   - «does not formulate an alternative lawfulness condition which processing could satisfy in order to comply with Article 5(1)(a) of that regulation»
@@ -1064,7 +1064,7 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU co
   - Who: Controllers and processors
   - Law: WP29 Guidelines on Data Protection Officers, WP243 rev.01 (endorsed by the EDPB), 2.1 · [authority](https://ec.europa.eu/newsroom/article29/document.cfm?doc_id=44100), read 2026-12-29
   - «document the internal analysis carried out to determine whether or not a DPO is to be appointed»
-- A voluntary DPO is subject to all DPO rules; do not call someone DPO otherwise. `acts/eu-privacy/WP243/2.1#2`
+- <a id="wp243-2-1-2"></a>A voluntary DPO is subject to all DPO rules; do not call someone DPO otherwise. `acts/eu-privacy/WP243/2.1#2`
   - Who: Controllers and processors
   - Law: WP29 Guidelines on Data Protection Officers, WP243 rev.01 (endorsed by the EDPB), 2.1 · [authority](https://ec.europa.eu/newsroom/article29/document.cfm?doc_id=44100), read 2026-12-29
   - «the requirements under Articles 37 to 39 will apply to his or her designation, position and tasks as if the designation had been mandatory»
@@ -1196,7 +1196,7 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU co
   - Who: Controllers and processors
   - Law: EDPB Guidelines 05/2021 on what counts as a transfer, v2.0, examples 1, 3 and 8 · [authority](https://www.edpb.europa.eu/system/files/documents/2023-02/edpb_guidelines_05-2021_interplay_between_the_application_of_art3-chapter_v_of_the_gdpr_v2_en_0.pdf), read 2026-12-29
   - «does not qualify as a transfer of personal data, since George is not another controller, but an employee»
-- EDPB: before exporting data, map every transfer, choose the legal tool, check the foreign country's law and practice, add protections if needed, write it all down, and review it regularly. `acts/eu-privacy/EDPB-01-2020/executive-summary`
+- <a id="edpb-01-2020-executive-summary"></a>EDPB: before exporting data, map every transfer, choose the legal tool, check the foreign country's law and practice, add protections if needed, write it all down, and review it regularly. `acts/eu-privacy/EDPB-01-2020/executive-summary`
   - Who: Data exporters without an adequacy decision
   - Law: EDPB Recommendations 01/2020 on supplementary measures, v2.0, executive summary · [authority](https://www.edpb.europa.eu/system/files/documents/2021-06/edpb_recommendations_202001vo.2.0_supplementarymeasurestransferstools_en.pdf), read 2026-12-29
   - «You should conduct this assessment with due diligence and document it thoroughly.»

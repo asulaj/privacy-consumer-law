@@ -183,7 +183,7 @@ Authorities: [European Commission](https://commission.europa.eu) (Commission, co
 
 ## which-law-and-court
 
-- If you pursue your business in the consumer’s country, or direct it there by any means, and the contract falls within that activity, the law of the consumer’s habitual residence governs the contract by default. `acts/eu-consumer/RomeI/6(1)`
+- <a id="romei-6-1"></a>If you pursue your business in the consumer’s country, or direct it there by any means, and the contract falls within that activity, the law of the consumer’s habitual residence governs the contract by default. `acts/eu-consumer/RomeI/6(1)`
   - Who: Every trader selling to consumers in the EU; all Member States
   - Law: Regulation (EC) No 593/2008 (Rome I), Art. 6(1) · [official text](http://publications.europa.eu/resource/cellar/9041fafb-9049-4aa3-aec4-57b38719bac4.0006.03/DOC_1), read 2026-12-29
   - «(b) by any means, directs such activities to that country or to several countries including that country, and the contract falls within the scope of such activities.»
@@ -232,7 +232,7 @@ Authorities: [European Commission](https://commission.europa.eu) (Commission, co
   - Who: Distance contracts (web, app, phone) with consumers; all Member States
   - Law: CJEU C-585/08 and C-144/09, Pammer and Hotel Alpenhof, Operative part 2 · [court](http://publications.europa.eu/resource/cellar/75f551f8-1b6e-4409-9e5a-f355c309290a.0002.01/DOC_1), read 2026-12-29
   - «it should be ascertained whether, before the conclusion of any contract with the consumer, it is apparent from those websites and the trader’s overall activity that the trader was envisaging doing business with consumers domiciled in one or more Member States, including the Member State of that consumer’s domicile, in the sense that it was minded to conclude a contract with them.»
-- A standard term choosing the law of the trader’s seat is unfair if it misleads the consumer into thinking only that law applies, without saying mandatory home-country protections remain. `acts/eu-consumer/C-191-15/Operative-part-2`
+- <a id="c-191-15-operative-part-2"></a>A standard term choosing the law of the trader’s seat is unfair if it misleads the consumer into thinking only that law applies, without saying mandatory home-country protections remain. `acts/eu-consumer/C-191-15/Operative-part-2`
   - Who: Distance contracts (web, app, phone) with consumers; all Member States
   - Law: CJEU C-191/15, VKI v Amazon EU, Operative part 2 · [court](http://publications.europa.eu/resource/cellar/18c7b253-54ab-11e6-89bd-01aa75ed71a1.0006.03/DOC_2), read 2026-12-29
   - «a term in the general terms and conditions of a seller or supplier which has not been individually negotiated, under which the contract concluded with a consumer in the course of electronic commerce is to be governed by the law of the Member State in which the seller or supplier is established, is unfair in so far as it leads the consumer into error»
@@ -263,7 +263,7 @@ Authorities: [European Commission](https://commission.europa.eu) (Commission, co
   - Who: Distance contracts (web, app, phone) with consumers; all Member States
   - Law: Directive 2011/83/EU on consumer rights (consolidated 27 September 2026), Art. 6(1)(ea) · [official text](http://publications.europa.eu/resource/cellar/82067e60-3e52-11f1-814f-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «(ea) where applicable, that the price was personalised on the basis of automated decision-making;»
-- Remind consumers prominently, before they buy goods, of the legal guarantee of conformity and its minimum of two years, using the EU harmonised notice. This applies since 27 September 2026. `acts/eu-consumer/CRD/6(1)(l)`
+- <a id="crd-6-1-l"></a>Remind consumers prominently, before they buy goods, of the legal guarantee of conformity and its minimum of two years, using the EU harmonised notice. This applies since 27 September 2026. `acts/eu-consumer/CRD/6(1)(l)`
   - Who: Sellers of goods
   - Law: Directive 2011/83/EU on consumer rights (consolidated 27 September 2026), Art. 6(1)(l) · [official text](http://publications.europa.eu/resource/cellar/82067e60-3e52-11f1-814f-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «(l) a reminder of the existence of the legal guarantee of conformity for goods and its main elements, including its minimum duration of two years as provided in Directive (EU) 2019/771, in a prominent manner, using the harmonised notice referred to in Article 22a of this Directive;»
@@ -315,7 +315,7 @@ Authorities: [European Commission](https://commission.europa.eu) (Commission, co
   - Who: Distance and off-premises contracts with consumers; all Member States
   - Law: Directive 2011/83/EU on consumer rights (consolidated 27 September 2026), Art. 6(1)(g) · [official text](http://publications.europa.eu/resource/cellar/82067e60-3e52-11f1-814f-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «the arrangements for payment, delivery, including environmentally friendly delivery options where available, performance, the time by which the trader undertakes to deliver the goods or to perform the services and, where applicable, the trader’s complaint handling policy»
-- If the consumer pays to return goods after withdrawal, say so before the sale, and give the cost for goods too bulky to post. If you do not say it, you pay (Art. 6(6)). `acts/eu-consumer/CRD/6(1)(i)`
+- <a id="crd-6-1-i"></a>If the consumer pays to return goods after withdrawal, say so before the sale, and give the cost for goods too bulky to post. If you do not say it, you pay (Art. 6(6)). `acts/eu-consumer/CRD/6(1)(i)`
   - Who: Sellers of goods at a distance; all Member States
   - Law: Directive 2011/83/EU on consumer rights (consolidated 27 September 2026), Art. 6(1)(i) · [official text](http://publications.europa.eu/resource/cellar/82067e60-3e52-11f1-814f-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «where applicable, that the consumer will have to bear the cost of returning the goods in case of withdrawal and, for distance contracts, if the goods, by their nature, cannot normally be returned by post, the cost of returning the goods;»
@@ -327,7 +327,7 @@ Authorities: [European Commission](https://commission.europa.eu) (Commission, co
   - Who: Sellers of goods
   - Law: Directive 2011/83/EU on consumer rights (consolidated 27 September 2026), Art. 6(1)(la) · [official text](http://publications.europa.eu/resource/cellar/82067e60-3e52-11f1-814f-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «where the producer offers the consumer a commercial guarantee of durability at no additional cost, covering the entire good and with a duration of more than two years and makes that information available to the trader, the information that that good benefits from such a guarantee»
-- Before the contract, remind consumers that digital content and digital services carry a legal guarantee of conformity. No special format is prescribed. Apps and online services need this line too. Applies since 27 September 2026. `acts/eu-consumer/CRD/6(1)(lb)`
+- <a id="crd-6-1-lb"></a>Before the contract, remind consumers that digital content and digital services carry a legal guarantee of conformity. No special format is prescribed. Apps and online services need this line too. Applies since 27 September 2026. `acts/eu-consumer/CRD/6(1)(lb)`
   - Who: Traders of digital content and digital services; all Member States
   - Law: Directive 2011/83/EU on consumer rights (consolidated 27 September 2026), Art. 6(1)(lb) · [official text](http://publications.europa.eu/resource/cellar/82067e60-3e52-11f1-814f-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «a reminder of the existence of the legal guarantee of conformity for digital content and digital services»
@@ -436,7 +436,7 @@ Authorities: [European Commission](https://commission.europa.eu) (Commission, co
   - Who: Service providers (excluded sectors aside)
   - Law: Directive 2006/123/EC on services in the internal market, Art. 27(2) · [official text](http://publications.europa.eu/resource/cellar/9a83fd27-402f-43bd-8b3f-1ebba1aed357.0005.03/DOC_1), read 2026-12-29
   - «providers are obliged to demonstrate compliance with the obligations laid down in this Directive as to the provision of information»
-- Trading websites must state delivery restrictions and accepted payment means at the latest when ordering begins. `acts/eu-consumer/CRD/8(3)`
+- <a id="crd-8-3"></a>Trading websites must state delivery restrictions and accepted payment means at the latest when ordering begins. `acts/eu-consumer/CRD/8(3)`
   - Who: Distance contracts (web, app, phone) with consumers; all Member States
   - Law: Directive 2011/83/EU on consumer rights (consolidated 27 September 2026), Art. 8(3) · [official text](http://publications.europa.eu/resource/cellar/82067e60-3e52-11f1-814f-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Trading websites shall indicate clearly and legibly at the latest at the beginning of the ordering process whether any delivery restrictions apply and which means of payment are accepted.»
@@ -477,7 +477,7 @@ Authorities: [European Commission](https://commission.europa.eu) (Commission, co
   - Who: Distance contracts (web, app, phone) with consumers; all Member States
   - Law: Directive 2011/83/EU on consumer rights (consolidated 27 September 2026), Art. 8(2) · [official text](http://publications.europa.eu/resource/cellar/82067e60-3e52-11f1-814f-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «If a distance contract to be concluded by electronic means places the consumer under an obligation to pay, the trader shall make the consumer aware in a clear and prominent manner, and directly before the consumer places his order, of the information provided for in Article 6(1), points (a), (e), (la), (o) and (p).»
-- Label the order button only “order with obligation to pay” or an unambiguous equivalent. If you do not, the consumer is not bound. `acts/eu-consumer/CRD/8(2)#2`
+- <a id="crd-8-2-2"></a>Label the order button only “order with obligation to pay” or an unambiguous equivalent. If you do not, the consumer is not bound. `acts/eu-consumer/CRD/8(2)#2`
   - Who: Distance contracts (web, app, phone) with consumers; all Member States
   - Law: Directive 2011/83/EU on consumer rights (consolidated 27 September 2026), Art. 8(2) · [official text](http://publications.europa.eu/resource/cellar/82067e60-3e52-11f1-814f-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «If placing an order entails activating a button or a similar function, the button or similar function shall be labelled in an easily legible manner only with the words ‘order with obligation to pay’ or a corresponding unambiguous formulation indicating that placing the order entails an obligation to pay the trader. If the trader has not complied with this subparagraph, the consumer shall not be bound by the contract or order.»
@@ -578,11 +578,11 @@ Authorities: [European Commission](https://commission.europa.eu) (Commission, co
   - Who: Off-premises sales; Member State option: check the national file
   - Law: Directive 2011/83/EU on consumer rights (consolidated 27 September 2026), Art. 9(1a) · [official text](http://publications.europa.eu/resource/cellar/82067e60-3e52-11f1-814f-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Member States may adopt rules in accordance with which the withdrawal period of 14 days referred to in paragraph 1 is extended to 30 days»
-- For services, including app and streaming subscriptions that are digital services, and for digital content without a physical medium, the 14 days start on the day the contract is concluded. `acts/eu-consumer/CRD/9(2)(a)(c)`
+- <a id="crd-9-2-a-c"></a>For services, including app and streaming subscriptions that are digital services, and for digital content without a physical medium, the 14 days start on the day the contract is concluded. `acts/eu-consumer/CRD/9(2)(a)(c)`
   - Who: Distance contracts (web, app, phone) with consumers; all Member States
   - Law: Directive 2011/83/EU on consumer rights (consolidated 27 September 2026), Art. 9(2)(a),(c) · [official text](http://publications.europa.eu/resource/cellar/82067e60-3e52-11f1-814f-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «(c) in the case of contracts for the supply of water, gas or electricity, where they are not put up for sale in a limited volume or set quantity, of district heating or of digital content which is not supplied on a tangible medium, the day of the conclusion of the contract.»
-- For goods, the 14 days start when the consumer, or a person they chose other than the carrier, receives them. If one good comes in several lots or pieces, count from the last; for regular deliveries over a set period, from the first good. `acts/eu-consumer/CRD/9(2)(b)`
+- <a id="crd-9-2-b"></a>For goods, the 14 days start when the consumer, or a person they chose other than the carrier, receives them. If one good comes in several lots or pieces, count from the last; for regular deliveries over a set period, from the first good. `acts/eu-consumer/CRD/9(2)(b)`
   - Who: Distance contracts (web, app, phone) with consumers; all Member States
   - Law: Directive 2011/83/EU on consumer rights (consolidated 27 September 2026), Art. 9(2)(b) · [official text](http://publications.europa.eu/resource/cellar/82067e60-3e52-11f1-814f-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «in the case of sales contracts, the day on which the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the goods»
@@ -610,7 +610,7 @@ Authorities: [European Commission](https://commission.europa.eu) (Commission, co
   - Who: Distance contracts (web, app, phone) with consumers; all Member States
   - Law: CJEU C-565/22, Sofatutor, Operative part · [court](http://publications.europa.eu/resource/cellar/95a3247c-6359-11ee-9220-01aa75ed71a1.0011.05/DOC_1), read 2026-12-29
   - «the consumer’s right to withdraw from a distance contract is guaranteed only once … informed in a clear, comprehensible and explicit manner by that trader that, after that initial free period, payment will be required»
-- The consumer returns goods within 14 days of telling you they withdraw, and pays the direct return cost only if you said so before the sale. For off-premises sales delivered at home that cannot be posted, you collect them at your cost. `acts/eu-consumer/CRD/14(1)`
+- <a id="crd-14-1"></a>The consumer returns goods within 14 days of telling you they withdraw, and pays the direct return cost only if you said so before the sale. For off-premises sales delivered at home that cannot be posted, you collect them at your cost. `acts/eu-consumer/CRD/14(1)`
   - Who: Sellers of goods
   - Law: Directive 2011/83/EU on consumer rights (consolidated 27 September 2026), Art. 14(1) · [official text](http://publications.europa.eu/resource/cellar/82067e60-3e52-11f1-814f-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «The consumer shall only bear the direct cost of returning the goods unless the trader has agreed to bear them or the trader failed to inform the consumer that the consumer has to bear them.»
@@ -642,7 +642,7 @@ Authorities: [European Commission](https://commission.europa.eu) (Commission, co
   - Who: Distance contracts (web, app, phone) with consumers; all Member States
   - Law: CJEU C-564/24, Eisenberger Gerüstbau, Operative part 3 · [court](http://publications.europa.eu/resource/cellar/b57cdddc-1877-11f1-8870-01aa75ed71a1.0005.01/DOC_1), read 2026-12-29
   - «the trader may legitimately claim that that consumer has exercised, on account of that consumer’s own conduct, the right of withdrawal in an abusive manner»
-- For digital content without a physical medium (a download, an e-book), the consumer pays nothing after withdrawal if their prior express consent, their acknowledgement or your confirmation is missing. For apps and streaming that are digital services, Articles 14(3) and 14(4)(a) apply instead. `acts/eu-consumer/CRD/14(4)(b)`
+- <a id="crd-14-4-b"></a>For digital content without a physical medium (a download, an e-book), the consumer pays nothing after withdrawal if their prior express consent, their acknowledgement or your confirmation is missing. For apps and streaming that are digital services, Articles 14(3) and 14(4)(a) apply instead. `acts/eu-consumer/CRD/14(4)(b)`
   - Who: Distance contracts (web, app, phone) with consumers; all Member States
   - Law: Directive 2011/83/EU on consumer rights (consolidated 27 September 2026), Art. 14(4)(b) · [official text](http://publications.europa.eu/resource/cellar/82067e60-3e52-11f1-814f-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «(i) the consumer has not given prior express consent to the beginning of the performance before the end of the 14-day or 30-day period referred to in Article 9;»
@@ -771,7 +771,7 @@ Authorities: [European Commission](https://commission.europa.eu) (Commission, co
   - Who: Everyone offering satisfaction or money-back guarantees; all Member States
   - Law: CJEU C-133/22, LACD, Operative part · [court](http://publications.europa.eu/resource/cellar/02b692f1-5dd9-11ee-9220-01aa75ed71a1.0006.05/DOC_1), read 2026-12-29
   - «an undertaking made by a guarantor to the consumer concerned in respect of circumstances specific to the consumer, such as his or her personal satisfaction with the goods purchased, and, if so, in what way those circumstances must be proved in order to give effect to that commercial guarantee»
-- Terms that cut legal guarantee rights before the consumer reports a defect do not bind. `acts/eu-consumer/SGD/21(1)`
+- <a id="sgd-21-1"></a>Terms that cut legal guarantee rights before the consumer reports a defect do not bind. `acts/eu-consumer/SGD/21(1)`
   - Who: Sellers of goods
   - Law: Directive (EU) 2019/771 on the sale of goods (consolidated 31 July 2026), Art. 21(1) · [official text](http://publications.europa.eu/resource/cellar/9fb0f204-640a-11f1-9b18-01aa75ed71a1.0007.02/DOC_1), read 2026-12-29
   - «any contractual agreement which, to the detriment of the consumer, excludes the application of national measures transposing this Directive, derogates from them, or varies their effect, before the lack of conformity of the goods is brought to the seller's attention by the consumer, shall not be binding on the consumer.»
@@ -794,7 +794,7 @@ Authorities: [European Commission](https://commission.europa.eu) (Commission, co
   - Who: Distance contracts (web, app, phone) with consumers; all Member States
   - Law: Directive 2011/83/EU on consumer rights (consolidated 27 September 2026), Art. 16(a) · [official text](http://publications.europa.eu/resource/cellar/82067e60-3e52-11f1-814f-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «(a) service contracts after the service has been fully performed but, if the contract places the consumer under an obligation to pay, only if the performance has begun with the consumer’s prior express consent and acknowledgement that he will lose his right of withdrawal once the contract has been fully performed by the trader;»
-- No withdrawal for goods made to the consumer’s own specifications or clearly personalised. The exception is for goods, not services, and does not depend on whether you have started to produce them. `acts/eu-consumer/CRD/16(c)`
+- <a id="crd-16-c"></a>No withdrawal for goods made to the consumer’s own specifications or clearly personalised. The exception is for goods, not services, and does not depend on whether you have started to produce them. `acts/eu-consumer/CRD/16(c)`
   - Who: Distance contracts (web, app, phone) with consumers; all Member States
   - Law: Directive 2011/83/EU on consumer rights (consolidated 27 September 2026), Art. 16(c) · [official text](http://publications.europa.eu/resource/cellar/82067e60-3e52-11f1-814f-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «(c) the supply of goods made to the consumer’s specifications or clearly personalised;»
@@ -807,7 +807,7 @@ Authorities: [European Commission](https://commission.europa.eu) (Commission, co
   - Law: CJEU C-208/19, NK v MS and AS, Operative part 2 · [court](http://publications.europa.eu/resource/cellar/38053ff2-95c7-11ea-aac4-01aa75ed71a1.0023.05/DOC_1), read 2026-12-29
   - «does not constitute a contract for the supply of goods made to the consumer’s specifications or clearly personalised»
   - Note: The training-plan example is ours, not the Court’s.
-- No withdrawal for goods that spoil or expire quickly, nor for sealed goods that cannot be returned for health or hygiene reasons once the consumer has opened the seal after delivery. `acts/eu-consumer/CRD/16(d)-(e)`
+- <a id="crd-16-d-e"></a>No withdrawal for goods that spoil or expire quickly, nor for sealed goods that cannot be returned for health or hygiene reasons once the consumer has opened the seal after delivery. `acts/eu-consumer/CRD/16(d)-(e)`
   - Who: Distance contracts (web, app, phone) with consumers; all Member States
   - Law: Directive 2011/83/EU on consumer rights (consolidated 27 September 2026), Art. 16(d)-(e) · [official text](http://publications.europa.eu/resource/cellar/82067e60-3e52-11f1-814f-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «(d) the supply of goods which are liable to deteriorate or expire rapidly; (e) the supply of sealed goods which are not suitable for return due to health protection or hygiene reasons and were unsealed after delivery;»
@@ -952,7 +952,7 @@ Authorities: [European Commission](https://commission.europa.eu) (Commission, co
   - Who: Distance contracts (web, app, phone) with consumers; all Member States
   - Law: Directive 2011/83/EU on consumer rights (consolidated 27 September 2026), Art. 13(1) · [official text](http://publications.europa.eu/resource/cellar/82067e60-3e52-11f1-814f-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «The trader shall reimburse all payments received from the consumer, including, if applicable, the costs of delivery without undue delay and in any event not later than 14 days from the day on which he is informed of the consumer’s decision to withdraw from the contract in accordance with Article 11.»
-- Refund by the same payment method unless the consumer expressly agrees otherwise, and without any fee to them. `acts/eu-consumer/CRD/13(1)#2`
+- <a id="crd-13-1-2"></a>Refund by the same payment method unless the consumer expressly agrees otherwise, and without any fee to them. `acts/eu-consumer/CRD/13(1)#2`
   - Who: Distance contracts (web, app, phone) with consumers; all Member States
   - Law: Directive 2011/83/EU on consumer rights (consolidated 27 September 2026), Art. 13(1) · [official text](http://publications.europa.eu/resource/cellar/82067e60-3e52-11f1-814f-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «The trader shall carry out the reimbursement referred to in the first subparagraph using the same means of payment as the consumer used for the initial transaction, unless the consumer has expressly agreed otherwise and provided that the consumer does not incur any fees as a result of such reimbursement.»
@@ -960,7 +960,7 @@ Authorities: [European Commission](https://commission.europa.eu) (Commission, co
   - Who: Sellers of goods
   - Law: Directive 2011/83/EU on consumer rights (consolidated 27 September 2026), Art. 13(2) · [official text](http://publications.europa.eu/resource/cellar/82067e60-3e52-11f1-814f-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «the trader shall not be required to reimburse the supplementary costs, if the consumer has expressly opted for a type of delivery other than the least expensive type of standard delivery offered by the trader.»
-- For goods you may hold the refund until they arrive or the consumer shows proof of posting, whichever is first, unless you offered to collect. `acts/eu-consumer/CRD/13(3)`
+- <a id="crd-13-3"></a>For goods you may hold the refund until they arrive or the consumer shows proof of posting, whichever is first, unless you offered to collect. `acts/eu-consumer/CRD/13(3)`
   - Who: Sellers of goods
   - Law: Directive 2011/83/EU on consumer rights (consolidated 27 September 2026), Art. 13(3) · [official text](http://publications.europa.eu/resource/cellar/82067e60-3e52-11f1-814f-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «the trader may withhold the reimbursement until he has received the goods back, or until the consumer has supplied evidence of having sent back the goods, whichever is the earliest.»
@@ -1033,7 +1033,7 @@ Authorities: [European Commission](https://commission.europa.eu) (Commission, co
   - Who: Digital traders; Member State option: check the national file
   - Law: Directive (EU) 2019/770 on digital content and digital services, Art. 11(2) · [official text](http://publications.europa.eu/resource/cellar/c426ed23-7c64-11e9-9f05-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «If, under national law, the trader is only liable for a lack of conformity that becomes apparent within a period of time after supply, that period shall not be less than two years from the time of supply»
-- For continuous supply you are liable for any lack of conformity appearing during the whole supply period. `acts/eu-consumer/DCD/11(3)`
+- <a id="dcd-11-3"></a>For continuous supply you are liable for any lack of conformity appearing during the whole supply period. `acts/eu-consumer/DCD/11(3)`
   - Who: Digital traders
   - Law: Directive (EU) 2019/770 on digital content and digital services, Art. 11(3) · [official text](http://publications.europa.eu/resource/cellar/c426ed23-7c64-11e9-9f05-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Where the contract provides for continuous supply over a period of time, the trader shall be liable»
@@ -1053,7 +1053,7 @@ Authorities: [European Commission](https://commission.europa.eu) (Commission, co
   - Who: Digital traders
   - Law: Directive (EU) 2019/770 on digital content and digital services, Art. 14(4) · [official text](http://publications.europa.eu/resource/cellar/c426ed23-7c64-11e9-9f05-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «(a) the remedy to bring the digital content or digital service into conformity is impossible or disproportionate in accordance with paragraph 2;»
-- Refunds after a price reduction or termination are due without undue delay, within 14 days. `acts/eu-consumer/DCD/18(1)-(2)`
+- <a id="dcd-18-1-2"></a>Refunds after a price reduction or termination are due without undue delay, within 14 days. `acts/eu-consumer/DCD/18(1)-(2)`
   - Who: Digital traders
   - Law: Directive (EU) 2019/770 on digital content and digital services, Art. 18(1)-(2) · [official text](http://publications.europa.eu/resource/cellar/c426ed23-7c64-11e9-9f05-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall be carried out without undue delay and, in any event, within 14 days»
@@ -1069,7 +1069,7 @@ Authorities: [European Commission](https://commission.europa.eu) (Commission, co
   - Who: Traders of digital content and services; all Member States
   - Law: Directive (EU) 2019/770 on digital content and digital services, Art. 17(3) · [official text](http://publications.europa.eu/resource/cellar/c426ed23-7c64-11e9-9f05-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «The consumer shall not be liable to pay for any use made of the digital content or digital service in the period, prior to the termination of the contract, during which»
-- Terms that cut these rights before the consumer reports the problem, or before you announce a change to the service, do not bind the consumer. “As is” clauses do not work. `acts/eu-consumer/DCD/22(1)`
+- <a id="dcd-22-1"></a>Terms that cut these rights before the consumer reports the problem, or before you announce a change to the service, do not bind the consumer. “As is” clauses do not work. `acts/eu-consumer/DCD/22(1)`
   - Who: Traders of digital content and services; all Member States
   - Law: Directive (EU) 2019/770 on digital content and digital services, Art. 22(1) · [official text](http://publications.europa.eu/resource/cellar/c426ed23-7c64-11e9-9f05-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «any contractual term which, to the detriment of the consumer, excludes the application of the national measures transposing this Directive, derogates from them or varies their effects before the failure to supply or the lack of conformity is brought to the trader's attention by the consumer, or before the modification of the digital content or digital service in accordance with Article 19 is brought to the consumer's attention by the trader, shall not be binding on the consumer»
@@ -1282,7 +1282,7 @@ Authorities: [European Commission](https://commission.europa.eu) (Commission, co
   - Who: Every trader selling to consumers in the EU; all Member States
   - Law: Council Directive 93/13/EEC on unfair terms in consumer contracts, Annex point 1(q) · [official text](http://publications.europa.eu/resource/cellar/ca4536e5-e274-11ec-a534-01aa75ed71a1.0007.02/DOC_1), read 2026-12-29
   - «(q) excluding or hindering the consumer’s right to take legal action or exercise any other legal remedy, particularly by requiring the consumer to take disputes exclusively to arbitration not covered by legal provisions,»
-- On the indicative unfair list: wrongly excluding or limiting the consumer’s rights when you do not perform, or perform badly, for example “no refund whatever happens” or “service provided as is”. `acts/eu-consumer/UTD/Annex-point-1(b)`
+- <a id="utd-annex-point-1-b"></a>On the indicative unfair list: wrongly excluding or limiting the consumer’s rights when you do not perform, or perform badly, for example “no refund whatever happens” or “service provided as is”. `acts/eu-consumer/UTD/Annex-point-1(b)`
   - Who: Every trader selling to consumers in the EU; all Member States; list is indicative, Member States may be stricter
   - Law: Council Directive 93/13/EEC on unfair terms in consumer contracts, Annex point 1(b) · [official text](http://publications.europa.eu/resource/cellar/ca4536e5-e274-11ec-a534-01aa75ed71a1.0007.02/DOC_1), read 2026-12-29
   - «inappropriately excluding or limiting the legal rights of the consumer vis-à-vis the seller or supplier or another party in the event of total or partial non-performance or inadequate performance by the seller or supplier of any of the contractual obligations»
@@ -1314,14 +1314,14 @@ Authorities: [European Commission](https://commission.europa.eu) (Commission, co
   - Who: Every trader selling to consumers in the EU; all Member States; list is indicative, Member States may be stricter
   - Law: Council Directive 93/13/EEC on unfair terms in consumer contracts, Annex point 1(p) · [official text](http://publications.europa.eu/resource/cellar/ca4536e5-e274-11ec-a534-01aa75ed71a1.0007.02/DOC_1), read 2026-12-29
   - «giving the seller or supplier the possibility of transferring his rights and obligations under the contract»
-- Open-ended contracts: a clause letting you change the conditions is acceptable if you must give reasonable notice and the consumer is free to end the contract. This is not a licence for fixed-term contracts. `acts/eu-consumer/UTD/Annex-point-2(b)`
+- <a id="utd-annex-point-2-b"></a>Open-ended contracts: a clause letting you change the conditions is acceptable if you must give reasonable notice and the consumer is free to end the contract. This is not a licence for fixed-term contracts. `acts/eu-consumer/UTD/Annex-point-2(b)`
   - Who: Every trader selling to consumers in the EU; all Member States; list is indicative, Member States may be stricter
   - Law: Council Directive 93/13/EEC on unfair terms in consumer contracts, Annex point 2(b) · [official text](http://publications.europa.eu/resource/cellar/ca4536e5-e274-11ec-a534-01aa75ed71a1.0007.02/DOC_1), read 2026-12-29
   - «reserves the right to alter unilaterally the conditions of a contract of indeterminate duration, provided that he is required to inform the consumer with reasonable notice and that the consumer is free to dissolve the contract»
 
 ## misleading
 
-- A practice is misleading if it is false or likely to deceive, even with correct facts, about the product, its availability, benefits or environmental traits, price or discount, consumer rights or the trader, and is likely to change a consumer’s decision. `acts/eu-consumer/UCPD/6(1)`
+- <a id="ucpd-6-1"></a>A practice is misleading if it is false or likely to deceive, even with correct facts, about the product, its availability, benefits or environmental traits, price or discount, consumer rights or the trader, and is likely to change a consumer’s decision. `acts/eu-consumer/UCPD/6(1)`
   - Who: Every trader selling to consumers in the EU; all Member States
   - Law: Directive 2005/29/EC on unfair commercial practices (consolidated 27 September 2026), Art. 6(1) · [official text](http://publications.europa.eu/resource/cellar/16caab8e-3e51-11f1-814f-01aa75ed71a1.0005.03/DOC_2), read 2026-12-29
   - «A commercial practice shall be regarded as misleading if it contains false information and is therefore untruthful or in any way, including overall presentation, deceives or is likely to deceive the average consumer, even if the information is factually correct,»
@@ -1608,7 +1608,7 @@ Authorities: [European Commission](https://commission.europa.eu) (Commission, co
   - Who: Search across traders or consumers; search engines excepted
   - Law: Directive 2005/29/EC on unfair commercial practices (consolidated 27 September 2026), Art. 7(4a) · [official text](http://publications.europa.eu/resource/cellar/16caab8e-3e51-11f1-814f-01aa75ed71a1.0005.03/DOC_2), read 2026-12-29
   - «general information, made available in a specific section of the online interface that is directly and easily accessible from the page where the query results are presented, on the main parameters determining the ranking of products presented to the consumer as a result of the search query and the relative importance of those parameters, as opposed to other parameters, shall be regarded as material.»
-- Marketplaces must disclose ranking parameters before the consumer is bound. `acts/eu-consumer/CRD/6a(1)(a)`
+- <a id="crd-6a-1-a"></a>Marketplaces must disclose ranking parameters before the consumer is bound. `acts/eu-consumer/CRD/6a(1)(a)`
   - Who: Online marketplaces
   - Law: Directive 2011/83/EU on consumer rights (consolidated 27 September 2026), Art. 6a(1)(a) · [official text](http://publications.europa.eu/resource/cellar/82067e60-3e52-11f1-814f-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «(a) general information, made available in a specific section of the online interface that is directly and easily accessible from the page where the offers are presented, on the main parameters determining ranking»
@@ -1758,7 +1758,7 @@ Authorities: [European Commission](https://commission.europa.eu) (Commission, co
   - Who: Information society service providers
   - Law: Directive 2000/31/EC on electronic commerce, Art. 5(2) · [official text](http://publications.europa.eu/resource/cellar/88aa5abc-f6a0-11ee-a251-01aa75ed71a1.0002.02/DOC_1), read 2026-12-29
   - «refer to prices, these are to be indicated clearly and unambiguously and, in particular, must indicate whether they are inclusive of tax and delivery costs.»
-- Advertising in or through an online service must be recognisable as advertising, and it must be clear on whose behalf it is made. `acts/eu-consumer/ECD/6(a)-(b)`
+- <a id="ecd-6-a-b"></a>Advertising in or through an online service must be recognisable as advertising, and it must be clear on whose behalf it is made. `acts/eu-consumer/ECD/6(a)-(b)`
   - Who: Information society services
   - Law: Directive 2000/31/EC on electronic commerce, Art. 6(a)-(b) · [official text](http://publications.europa.eu/resource/cellar/88aa5abc-f6a0-11ee-a251-01aa75ed71a1.0002.02/DOC_1), read 2026-12-29
   - «(a) the commercial communication shall be clearly identifiable as such; (b) the natural or legal person on whose behalf the commercial communication is made shall be clearly identifiable;»
@@ -1894,7 +1894,7 @@ Authorities: [European Commission](https://commission.europa.eu) (Commission, co
   - Who: E-commerce and listed services offered to consumers; applies since 28 June 2025; national transposition may add detail
   - Law: Directive (EU) 2019/882, European Accessibility Act, Art. 14(1) · [official text](http://publications.europa.eu/resource/cellar/6eb3ceb5-8905-11e9-9369-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «does not result in the imposition of a disproportionate burden on the economic operators concerned»
-- If you rely on this exception, tell the authority of each Member State where you offer the service. Microenterprises need not. `acts/eu-consumer/EAA/14(8)`
+- <a id="eaa-14-8"></a>If you rely on this exception, tell the authority of each Member State where you offer the service. Microenterprises need not. `acts/eu-consumer/EAA/14(8)`
   - Who: E-commerce and listed services offered to consumers; applies since 28 June 2025; national transposition may add detail
   - Law: Directive (EU) 2019/882, European Accessibility Act, Art. 14(8) · [official text](http://publications.europa.eu/resource/cellar/6eb3ceb5-8905-11e9-9369-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Where economic operators rely on paragraph 1 for a specific product or service they shall send information to that effect»
@@ -1949,7 +1949,7 @@ Authorities: [European Commission](https://commission.europa.eu) (Commission, co
   - Who: Sellers of consumer products; GPSR applies from 13 December 2024
   - Law: Regulation (EU) 2023/988 on general product safety, Art. 19(a)-(b) · [official text](http://publications.europa.eu/resource/cellar/ae1c043f-3e30-11f1-814f-01aa75ed71a1.0007.02/DOC_1), read 2026-12-29
   - «the offer of those products shall clearly and visibly indicate at least the following information: (a) name, registered trade name or registered trade mark of the manufacturer, as well as the postal and electronic address at which they can be contacted;»
-- Online offers must identify the product with a picture and type, and give warnings and safety information in a language consumers easily understand. `acts/eu-consumer/GPSR/19(c)-(d)`
+- <a id="gpsr-19-c-d"></a>Online offers must identify the product with a picture and type, and give warnings and safety information in a language consumers easily understand. `acts/eu-consumer/GPSR/19(c)-(d)`
   - Who: Sellers of consumer products; GPSR applies from 13 December 2024
   - Law: Regulation (EU) 2023/988 on general product safety, Art. 19(c)-(d) · [official text](http://publications.europa.eu/resource/cellar/ae1c043f-3e30-11f1-814f-01aa75ed71a1.0007.02/DOC_1), read 2026-12-29
   - «(c) information allowing the identification of the product, including a picture of it, its type and any other product identifier;»
@@ -2040,7 +2040,7 @@ Authorities: [European Commission](https://commission.europa.eu) (Commission, co
   - Who: Every trader selling to consumers in the EU; all Member States
   - Law: Regulation (EU) 2024/3228 repealing Regulation (EU) No 524/2013, Art. 1 · [official text](http://publications.europa.eu/resource/cellar/cae74f0d-c64e-11ef-91ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Regulation (EU) No 524/2013 is repealed with effect from 20 July 2025.»
-- Service providers must give contact details for complaints, in particular a postal address, a fax or email and a telephone number, reply as quickly as possible and do their best to find a solution. `acts/eu-consumer/Services/27(1)`
+- <a id="services-27-1"></a>Service providers must give contact details for complaints, in particular a postal address, a fax or email and a telephone number, reply as quickly as possible and do their best to find a solution. `acts/eu-consumer/Services/27(1)`
   - Who: Service providers covered by the Services Directive
   - Law: Directive 2006/123/EC on services in the internal market, Art. 27(1) · [official text](http://publications.europa.eu/resource/cellar/9a83fd27-402f-43bd-8b3f-1ebba1aed357.0005.03/DOC_1), read 2026-12-29
   - «providers respond to the complaints referred to in the first subparagraph in the shortest possible time and make their best efforts to find a satisfactory solution.»

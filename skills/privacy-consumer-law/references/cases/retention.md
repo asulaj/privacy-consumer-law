@@ -41,10 +41,10 @@ Generated from the data files: do not edit.
   - What: Seriously criticised after a hack: data on 25 000 to 30 000 people that should have been deleted still sat on an old server drive.
   - Why: Rules and automatic deletion existed, but nobody checked they worked.
   - Do: Monitor your deletion jobs and sweep old drives and backups that fall outside them.
-  - Datatilsynet (Denmark), 2025-441-4624 · GDPR Art. 5(1)(e), 30, 32 · [source](https://www.datatilsynet.dk/afgoerelser/afgoerelser/2026/nov/autoforhandler-faar-alvorlig-kritik-for-manglende-sletning), read 2026-12-29
+  - Datatilsynet (Denmark), 2025-441-4624 · GDPR Art. 5(1)(e), 32(1) · [source](https://www.datatilsynet.dk/afgoerelser/afgoerelser/2026/nov/autoforhandler-faar-alvorlig-kritik-for-manglende-sletning), read 2026-12-29
   - «virksomheden ikke havde sikret rettidig sletning af personoplysninger om mellem 25.000 og 30.000 personer.»
 - Télémaque (telephone advice service, FR, 2026-10-16), **EUR 150 000** [confirmed on appeal] `cases/west/19`
-  - What: Call recordings, including health matters, were kept six years, and sensitive data were processed without explicit consent.
+  - What: Call recordings and client data were kept six years, sensitive data were processed without explicit consent, and consent for a prospect database shared with a partner offering paid psychic consultations was not validly collected.
   - Why: Six years is far above the recommended three and was not justified, especially for sensitive data.
   - Do: Set a documented retention period per data type, shorter for sensitive data, and delete automatically.
   - Conseil d'État, CE 499597 · Art. 5(1)(e) and 9 GDPR · [source](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-10-16/499597), read 2026-12-29
@@ -55,13 +55,13 @@ Generated from the data files: do not edit.
   - Do: Give every account an inactivity deadline and allow buying without one.
   - Supreme Administrative Court of Finland, KHO Verkkokauppa.com · GDPR Art. 5(1)(e), 25 · [source](https://www.tietosuoja.fi/en/news/news-archive/supreme-administrative-court-upholds-the-administrative-fine-imposed-on-verkkokauppa-com-for-data-protection-violations/), read 2026-12-29
   - «The company violated data protection provisions by failing to specify the storage periods for customer account data.»
-- not named by the authority (large technology company, BE, 2026-05-12), **EUR 176 000** [unknown] `cases/west/63`
+- not named by the authority (large technology company, BE, 2026-05-12), **EUR 176 000** [appeal pending] `cases/west/62`
   - What: A former employee's mailbox was still active about half a year after she left and her access request was not respected.
   - Why: Keeping it about a month to hand over contacts is legitimate, a year is not; she and her contacts were not informed.
   - Do: Deactivate and delete mailboxes on departure with an autoreply pointing to a successor, and automate the deadline.
   - APD/GBA, 101/2026 · Art. 5, 6, 12-15 GDPR · [source](https://www.gegevensbeschermingsautoriteit.be/burger/de-geschillenkamer-legt-3-boetes-op), read 2026-12-29
   - «Het bedrijf heeft weliswaar een gerechtvaardigd belang om een mailbox nog een maand na het vertrek van een werknemer te behouden, maar niet langer dan een jaar»
-- not named by the authority (real estate agency, HR, 2026-03-01), **EUR 100 000** [unknown] `cases/east/47`
+- not named by the authority (real estate agency, HR, 2026-02-19), **EUR 100 000** [unknown] `cases/east/47`
   - What: It kept files of 11,887 clients long after the purpose ended, including copies of ID cards, passports and bank cards with no legal ground.
   - Why: Data must be kept only as long as needed, and copying documents needs a ground of its own.
   - Do: Set a retention period per record type and delete on a schedule; never store ID or bank card scans you do not need.

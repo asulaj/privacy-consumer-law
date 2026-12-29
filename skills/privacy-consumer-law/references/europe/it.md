@@ -198,7 +198,7 @@ Authorities: [Garante per la protezione dei dati personali](https://www.garantep
   - Who: Employers
   - Law: Garante decision of 26 February 2026 (doc-web 10233224), decision · [authority](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10233224), read 2026-12-29
   - «l’ordinamento vigente non consente il trattamento di dati biometrici dei dipendenti per finalità di rilevazione della presenza in servizio.»
-- The Garante banned a gym's fingerprint entry system: access showed no high risk justifying biometrics, and badges were a sufficient alternative (2012, decided under the pre-GDPR code). `europe/it/garante-decision-of-29-march/3.2`
+- <a id="garante-decision-of-29-march-3-2"></a>The Garante banned a gym's fingerprint entry system: access showed no high risk justifying biometrics, and badges were a sufficient alternative (2012, decided under the pre-GDPR code). `europe/it/garante-decision-of-29-march/3.2`
   - Who: Gyms and sports centres
   - Law: Garante decision of 29 March 2012 (doc-web 1891999), 3.2 · [authority](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/1891999), read 2026-12-29
   - «le operazioni di accesso alla palestra non risultano connotate da un elevato grado di rischiosità per i beni o per le persone, tale da giustificare l´obiettiva necessità di effettuare un accertamento particolarmente rigoroso dei soggetti legittimati all´ingresso.»
@@ -693,7 +693,7 @@ Authorities: [Garante per la protezione dei dati personali](https://www.garantep
 
 ## price-reduction
 
-- When you announce a price cut on goods you must show the earlier price: the lowest one applied to everyone in the 30 days before. It does not cover services, so not memberships or subscriptions; there the ban on misleading prices applies. `europe/it/codice-del-consumo/17-bis(2)`
+- <a id="codice-del-consumo-17-bis-2"></a>When you announce a price cut on goods you must show the earlier price: the lowest one applied to everyone in the 30 days before. It does not cover services, so not memberships or subscriptions; there the ban on misleading prices applies. `europe/it/codice-del-consumo/17-bis(2)`
   - Who: Sellers of goods
   - Law: Codice del consumo, D.Lgs. 206/2005, 17-bis(2) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art17bis!vig=2026-12-29), read 2026-12-29
   - «prezzo più basso applicato dal professionista alla generalità dei consumatori nei trenta giorni»

@@ -20,7 +20,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [California](../us/ca.md) | Minors cannot delegate power, contract about land, or about personal property not in their possession or control. | Anyone contracting with minors | Fam. Code 6701 |
 | [California](../us/ca.md) | A contract a minor makes under a law that expressly allows it cannot be cancelled for being a minor. | Anyone contracting with minors | Fam. Code 6711 |
 | [Colorado](../us/co.md) | Full contractual capacity starts at 18. | Contracts with individuals | 13-22-101(1)(a) |
-| [Colorado](../us/co.md) | A parent may waive a child's future negligence claim, but never for gross negligence, reckless or wilful and wanton conduct. | Sports, recreation, education and similar providers | 13-22-107(3)-(4) |
+| [Colorado](../us/co.md) | A parent may sign away in advance a child's (under 18) claims for negligence, but never for gross negligence or for wilful, wanton or reckless conduct. | Sports, recreation, education and similar providers | 13-22-107(3)-(4) |
 | [Connecticut](../us/ct.md) | Age of majority is 18: under 18 is a minor, 18 and over has full legal capacity (unless a statute says otherwise). | All persons | 1-1d |
 | [Delaware](../us/de.md) | Full legal age and capacity is 18. | Everyone | 701 |
 | [District of Columbia](../us/dc.md) | Age of majority is 18. | Everyone | 46-101 |

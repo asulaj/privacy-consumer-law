@@ -4,13 +4,6 @@ Generated from the data files: do not edit.
 
 ## Companies asked first: what the authority answered
 
-- not named by the authority (shopkeepers, NL, 2026-12-29) [unknown] `cases/west/44`
-  - Asked: May a shopkeeper hang up or share photos of shoplifters?
-  - What: Public question answer on photos and lists of shoplifters.
-  - Why: Photos may be shown to staff in a non public place only; public shaming is not allowed and sharing criminal data with other shops needs an AP permit.
-  - Do: A ban list feature must be visible to staff only and must not be shared between businesses without a permit.
-  - AP · Art. 10 GDPR and UAVG · [source](https://www.autoriteitpersoonsgegevens.nl/nl/zelf-doen/zwarte-lijst), read 2026-12-29
-  - «U mag de foto’s ophangen op een plek waar ze niet zichtbaar zijn voor het winkelend publiek.»
 - not named by the authority (organisations handling suspected offences (request of the Swedish authority), EU, 2026-12-16) `cases/eu/31`
   - Asked: Does Article 10 GDPR apply to data about possible criminal behaviour not yet in any proceedings?
   - What: Asked whether the special rules for criminal data cover information about possible offences with no proceedings yet.
@@ -54,35 +47,26 @@ Generated from the data files: do not edit.
   - AEPD, Informe 0036/2020 · GDPR arts 5(1)(c), 9 · [source](https://www.aepd.es/documento/2020-0036.pdf), read 2026-12-29
   - «implicarían un tratamiento excesivo para la finalidad pretendida por la universidad, como puede ser el análisis biométrico de las pulsaciones sobre el teclado»
 
-## Done right
-
-- not named by the authority (anti-doping controller, MT, 2025) [unknown] `cases/east/53`
-  - What: A person complained that their work address was used to carry out a doping test.
-  - Why: The Commissioner found no infringement.
-  - Do: A use of data that is part of a lawful testing duty can stand: write down that duty and use only the data it needs.
-  - IDPC · GDPR (as described) · [source](https://idpc.org.mt/decisions/), read 2026-12-29
-  - «alleged that the controller unlawfully processed her work address for the purpose of conducting an anti-doping test. No infringement.»
-
 ## Punished
 
+- Social Garden AS (dating websites, NO, 2026-11-18), **NOK 140 000** [unknown] `cases/north/20`
+  - What: Fined for showing members' photos, names, ages and places on the public home pages of dating sites for years.
+  - Why: There was no valid legal basis for publishing the profiles.
+  - Do: Keep member profiles behind login by default; never use real members as front-page decoration without explicit consent.
+  - Datatilsynet (Norway), Social Garden decision · GDPR Art. 6, 9 · [source](https://www.datatilsynet.no/en/news/news-2026/administrative-fine-imposed-on-social-garden), read 2026-12-29
+  - «published the complainant’s and other members’ photos and profile information (including names, ages and places of residence) on the homepages of its dating websites»
 - IQVIA OPERATIONS FRANCE (health data studies, FR, 2026-05-26), **EUR 5 000 000** [unknown] `cases/west/6`
   - What: Its health data warehouses did not follow the safeguards set in the authorisations, including information of patients, rights and security; the data were only pseudonymous.
   - Why: Pseudonymised health data are still personal data and the authorisation conditions bind.
   - Do: Treat pseudonymised health data as personal data and implement every condition of the authorisation as a tested requirement.
   - CNIL · GDPR and loi Informatique et Libertés · [source](https://www.cnil.fr/fr/donnees-sante-sanction-5-millions-iqvia), read 2026-12-29
   - «la société IQVIA OPERATIONS FRANCE a été sanctionnée d’une amende de 5 millions d’euros, notamment pour non-respect des garanties visant à limiter les risques pour les personnes»
-- Fullgevity OÜ (dental clinic, EE, 2026-04-16) [unknown] `cases/east/66`
+- Fullgevity OÜ (dental clinic, EE, 2026-04-16) [unknown] `cases/east/65`
   - What: A clinic offering an aligner treatment was ordered to redo its contract with the US maker, rewrite its consent form and give a privacy notice explaining the transfer.
   - Why: The roles with the maker were not defined and the consent form did not meet the standard for consent to health data.
   - Do: Before sending patient data to a treatment vendor, settle who is controller or processor and make the consent screen specific and understandable.
   - Andmekaitse Inspektsioon, 2.1-1/24/397-890-38 · GDPR Art. 4(11), 5(1)(a), 7, 9(2)(a), 26 · [source](https://www.aki.ee/sites/default/files/documents/2026-07/Ettekirjutus-hoiatus%20isikuandmete%20kaitse%20asjas%20(17).pdf), read 2026-12-29
   - «nõusolekuvorm viia vastavusse IKÜM art 4 p-s 11»
-- Social Garden AS (dating websites, NO, 2026), **NOK 140 000** [unknown] `cases/north/20`
-  - What: Fined for showing members' photos, names, ages and places on the public home pages of dating sites for years.
-  - Why: There was no valid legal basis for publishing the profiles.
-  - Do: Keep member profiles behind login by default; never use real members as front-page decoration without explicit consent.
-  - Datatilsynet (Norway), Social Garden decision · GDPR Art. 6, 9 · [source](https://www.datatilsynet.no/en/news/news-2026/administrative-fine-imposed-on-social-garden), read 2026-12-29
-  - «published the complainant’s and other members’ photos and profile information (including names, ages and places of residence) on the homepages of its dating websites»
 - Grindr (dating app, NO, 2025-10-21), **NOK 65 000 000** [unknown] `cases/north/28`
   - What: The appeal court kept the fine for disclosing user data to advertising partners without valid consent.
   - Why: The mere fact of using the app was data about sexual orientation or sex life.
@@ -101,7 +85,7 @@ Generated from the data files: do not edit.
   - Do: Treat orders that reveal a health condition as special-category data and get explicit consent before collecting them.
   - Bundesgerichtshof, I ZR 222/19, I ZR 223/19 · GDPR Art. 9 · [source](https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2025/2025059.html), read 2026-12-29
   - «dass ein Apotheker, der auf einer Internet-Verkaufsplattform Arzneimittel vertreibt, wobei ohne ausdrückliche Einwilligung von Kunden deren Bestelldaten … erhoben werden»
-- EOS Matrix d.o.o. (debt collection agency, HR, 2023-10-06), **EUR 5 470 000** [unknown] `cases/east/49`
+- EOS Matrix d.o.o. (debt collection agency, HR, 2023-10-05), **EUR 5 470 000** [unknown] `cases/east/49`
   - What: Its database held health notes and data on people who owed nothing, was poorly secured, and calls were recorded without clear information.
   - Why: Health data typed into a free-text field still needs a legal ground and must be told to people.
   - Do: Restrict free-text notes in CRM screens, warn staff not to record health facts, and review stored records.

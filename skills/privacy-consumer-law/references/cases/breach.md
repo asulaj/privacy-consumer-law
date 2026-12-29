@@ -38,14 +38,14 @@ Generated from the data files: do not edit.
   - UODO · Article 33 GDPR · [source](https://uodo.gov.pl/en/553/2244), read 2026-12-29
   - «failing to report the personal data breach without undue delay, no later than 72 hours after the breach was detected»
 - FREE MOBILE and FREE (telecom, FR, 2026-01-13), **EUR 42 000 000** [unknown] `cases/west/8`
-  - What: An attacker reached data of 24 million subscriber contracts; VPN authentication was weak and detection ineffective, and the notice to people and data retention had shortcomings.
+  - What: An attacker reached data of 24 million subscriber contracts; VPN authentication was weak and detection ineffective, the notice to people had shortcomings, and FREE MOBILE also kept former subscribers’ data too long.
   - Why: Security measures were not adapted to the risk.
   - Do: Protect remote access with strong authentication, monitor for abnormal access and purge old customer records.
   - CNIL · Art. 32, 34 and 5(1)(e) GDPR · [source](https://www.cnil.fr/fr/sanction-free-2026), read 2026-12-29
   - «compte tenu du caractère inadapté des mesures prises pour assurer la sécurité des données de leurs abonnés.»
-- Gyncentrum (medical centre, PL, 2025-10), **PLN 40 000** [appeal pending] `cases/east/12`
+- Gyncentrum (medical centre, PL, 2025-10), **PLN 40 000** [confirmed on appeal] `cases/east/12`
   - What: A refund confirmation for one patient, showing the name of a prenatal test, was emailed to another person; the centre decided not to report it or tell the patient.
-  - Why: The message revealed health information, so the risk was high and had to be notified to the authority and to the person. The court upheld the fine.
+  - Why: The message revealed health information, so there was a risk that had to be notified to the authority. The Warsaw Administrative Court dismissed the appeal in November 2026; the page does not say the judgment is final.
   - Do: Treat a misdirected email that reveals a health service as a notifiable breach by default; check the recipient by account, not by first name.
   - UODO · Articles 33 and 34 GDPR · [source](https://uodo.gov.pl/en/553/2346), read 2026-12-29
   - «The message contained: first name, last name, bank account number, and address. It also included the amount and the name of the test»

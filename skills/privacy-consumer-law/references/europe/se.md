@@ -45,6 +45,7 @@ Authorities: [Integritetsskyddsmyndigheten (IMY)](https://www.imy.se/) (data pro
   - Who: Minors aged 16 and 17.
   - Law: Föräldrabalken (1949:381), 9 kap. 3 § · [official text](https://data.riksdagen.se/dokument/sfs-1949-381.text), read 2026-12-29
   - «Underårig äge själv råda över vad han genom eget arbete förvärvat efter det han fyllt sexton år.»
+  - Note: The guardian may take over the property with the chief guardian's consent if the child's upbringing or welfare requires it. Payment from own earnings does not by itself allow taking on debt.
 - When a minor contracts without the needed consent, the other party may withdraw until the contract is approved or duly performed; if the other party knew the age, only after the approval time, unless they had reason to believe the minor had authority. `europe/se/foraldrabalken-1949-381/9-kap.-6-§`
   - Who: Contracts with minors, including subscriptions.
   - Law: Föräldrabalken (1949:381), 9 kap. 6 § · [official text](https://data.riksdagen.se/dokument/sfs-1949-381.text), read 2026-12-29
@@ -60,7 +61,7 @@ Authorities: [Integritetsskyddsmyndigheten (IMY)](https://www.imy.se/) (data pro
   - Who: Social media providers and children.
   - Law: SOU 2026:35 (betänkande), Sammanfattning · [official text](https://www.regeringen.se/contentassets/d1b21d5210774bfba9797e08883c9633/sou-2026_35_pdf-a_webb.pdf), read 2026-12-29
   - «Lagen föreslås träda i kraft den 1 januari 2028.»
-  - Note: No government bill found on 2026-12-29.
+  - Note: No government bill found on 2026-12-29. The inquiry's final report was due 31 December 2026.
 - The inquiry proposes the age limit run to the year the child turns 15. **[proposal]** `europe/se/sou-2026-35-betankande/Sammanfattning#2`
   - Who: Social media providers.
   - Law: SOU 2026:35 (betänkande), Sammanfattning · [official text](https://www.regeringen.se/contentassets/d1b21d5210774bfba9797e08883c9633/sou-2026_35_pdf-a_webb.pdf), read 2026-12-29
@@ -100,6 +101,11 @@ Authorities: [Integritetsskyddsmyndigheten (IMY)](https://www.imy.se/) (data pro
   - Who: Private controllers.
   - Law: Förordning (2018:219) med kompletterande bestämmelser till EU:s dataskyddsförordning, 5 § · [official text](https://data.riksdagen.se/dokument/sfs-2018-219.text), read 2026-12-29
   - «får behandlas av andra än myndigheter om behandlingen är nödvändig för att 1. rättsliga anspråk ska kunna fastställas, göras gällande eller försvaras, eller 2. en rättslig förpliktelse enligt lag eller förordning ska kunna fullgöras.»
+- IMY's guidance: biometrics to identify staff are prohibited as a starting point; employee consent usually cannot be relied on, strong reasons are needed, and attendance control is as a rule not allowed. `europe/se/imy-vagledning-biometriska/Biometri-i-arbetslivet`
+  - Who: Employers, including gyms with staff fingerprint or face entry.
+  - Law: IMY, vägledning Biometriska uppgifter i arbetslivet, Biometri i arbetslivet · [authority](https://www.imy.se/vagledningar/arbetsliv/biometri/), read 2026-12-29
+  - «Arbetsgivare kan i regel inte stödja behandlingen på samtycken från de anställda.»
+  - Note: Staff only. No IMY statement on biometric entry for customers was found; do not infer that consent is enough.
 
 ## dpia-list
 
@@ -132,6 +138,11 @@ Authorities: [Integritetsskyddsmyndigheten (IMY)](https://www.imy.se/) (data pro
   - Who: Employers bound by collective agreements.
   - Law: Lag (2018:218) med kompletterande bestämmelser till EU:s dataskyddsförordning, 2 kap. 1 § · [official text](https://data.riksdagen.se/dokument/sfs-2018-218.text), read 2026-12-29
   - «nödvändig för att den personuppgiftsansvarige ska kunna fullgöra en rättslig förpliktelse som följer av lag eller annan författning, av kollektivavtal»
+- Camera surveillance must be announced by clear signs or another effective way, with a separate notice if sound can be heard or recorded. `europe/se/kamerabevakningslag-2018-1200/15-§`
+  - Who: Anyone using cameras, including at workplaces and gyms.
+  - Law: Kamerabevakningslag (2018:1200), 15 § · [official text](https://data.riksdagen.se/dokument/sfs-2018-1200.text), read 2026-12-29
+  - «Upplysning om kamerabevakning som omfattas av denna lag ska lämnas genom tydlig skyltning eller på något annat verksamt sätt.»
+  - Note: Some security sites are exempt (16 §).
 
 ## deceased
 
@@ -216,6 +227,10 @@ Authorities: [Integritetsskyddsmyndigheten (IMY)](https://www.imy.se/) (data pro
   - Who: Distance and off-premises sales.
   - Law: Lagen (2005:59) om distansavtal och avtal utanför affärslokaler, 2 kap. 7 § · [official text](https://data.riksdagen.se/dokument/sfs-2005-59.text), read 2026-12-29
   - «är konsumenten inte skyldig att betala dessa kostnader.»
+- When the contract is made on a website, the consumer's attention must be specifically drawn to the main features, total price, cost per period, delivery costs, term, minimum commitment and termination terms. `europe/se/lagen-2005-59-om-distansavtal/2-kap.-3-§#2`
+  - Who: Online sales.
+  - Law: Lagen (2005:59) om distansavtal och avtal utanför affärslokaler, 2 kap. 3 § · [official text](https://data.riksdagen.se/dokument/sfs-2005-59.text), read 2026-12-29
+  - «ska konsumenten särskilt uppmärksammas på innehållet i den information som ges enligt 2 § första stycket 2-5 och 16-18»
 
 ## withdrawal
 
@@ -236,6 +251,7 @@ Authorities: [Integritetsskyddsmyndigheten (IMY)](https://www.imy.se/) (data pro
   - Who: Event, class and booking sales.
   - Law: Lagen (2005:59) om distansavtal och avtal utanför affärslokaler, 2 kap. 11 § 12 · [official text](https://data.riksdagen.se/dokument/sfs-2005-59.text), read 2026-12-29
   - «avser kulturevenemang, idrottsevenemang eller någon annan liknande fritidsaktivitet, servering, catering eller någon annan liknande tjänst, inkvartering, varutransport eller biluthyrning, om näringsidkaren ska tillhandahålla tjänsten på en bestämd dag»
+  - Note: An open-ended membership with no fixed day or period is not clearly covered.
 - Digital content not on a physical medium loses withdrawal only if supply has begun with express consent and acknowledgement and, for paid contracts, a confirmation was given. `europe/se/lagen-2005-59-om-distansavtal/2-kap.-11-§-11`
   - Who: Apps, downloads, streaming.
   - Law: Lagen (2005:59) om distansavtal och avtal utanför affärslokaler, 2 kap. 11 § 11 · [official text](https://data.riksdagen.se/dokument/sfs-2005-59.text), read 2026-12-29
@@ -248,6 +264,14 @@ Authorities: [Integritetsskyddsmyndigheten (IMY)](https://www.imy.se/) (data pro
   - Who: Consumer sales of goods and non-financial services.
   - Law: Lagen (2005:59) om distansavtal och avtal utanför affärslokaler, 2 kap. 14 § · [official text](https://data.riksdagen.se/dokument/sfs-2005-59.text), read 2026-12-29
   - «Återbetalning ska göras utan onödigt dröjsmål och senast inom 14 dagar från den dag då näringsidkaren tog emot konsumentens meddelande om att avtalet frånträtts.»
+- A service fully performed loses the withdrawal right if it was paid and the consumer expressly consented to the start and accepted losing the right, or if it was given only in exchange for personal data. `europe/se/lagen-2005-59-om-distansavtal/2-kap.-11-§-1`
+  - Who: Gyms, courses, SaaS and free-with-data services.
+  - Law: Lagen (2005:59) om distansavtal och avtal utanför affärslokaler, 2 kap. 11 § 1 · [official text](https://data.riksdagen.se/dokument/sfs-2005-59.text), read 2026-12-29
+  - «avser en tjänst som har fullgjorts - mot betalning om konsumenten uttryckligen har samtyckt till att tjänsten börjar utföras»
+- A consumer who withdraws from a partly performed service pays a proportional share only if they expressly asked for it to start within the withdrawal period (on paper or durable medium off-premises) and were informed. `europe/se/lagen-2005-59-om-distansavtal/2-kap.-15-§-3`
+  - Who: Service providers starting at once.
+  - Law: Lagen (2005:59) om distansavtal och avtal utanför affärslokaler, 2 kap. 15 § 3 · [official text](https://data.riksdagen.se/dokument/sfs-2005-59.text), read 2026-12-29
+  - «en proportionell andel av det avtalade priset, i den mån priset är skäligt, för en tjänst som delvis utförts innan konsumenten utövade ångerrätten»
 - *Opinion, not law.* Who must add the online withdrawal function: only financial services, or all online sellers? Agnes Hammarstrand (Delphi, 2026-05-13): All e-commerce sellers whose customers have a withdrawal right, goods or services, must provide it; only sellers of goods wholly exempt from withdrawal escape. The function creates no new right. [Ångerrättsknappen är snart här – är ni redo?](https://www.ehandel.se/insight/angerrattsknappen-ar-snart-har-ar-ni-redo)
 
 ## renewal
@@ -294,10 +318,15 @@ Authorities: [Integritetsskyddsmyndigheten (IMY)](https://www.imy.se/) (data pro
   - Who: Traders supplying products to consumers, services included.
   - Law: Prisinformationslagen (2004:347), 7 a § · [official text](https://data.riksdagen.se/dokument/sfs-2004-347.text), read 2026-12-29
   - «Det tidigare pris som ska anges ska vara det lägsta pris som näringsidkaren har tillämpat för produkten under de senaste 30 dagarna före prissänkningen.»
+  - Note: Government bill 2026/27:14 (5 November 2026) would limit this rule to goods from 1 March 2027; not adopted when read, so services are still covered.
 - Words such as 'realisation' (sale) may be used only for ordinary-range products, for a limited time and at clearly lower prices. `europe/se/marknadsforingslagen-2008-486/17-§`
   - Who: All marketing.
   - Law: Marknadsföringslagen (2008:486), 17 § · [official text](https://data.riksdagen.se/dokument/sfs-2008-486.text), read 2026-12-29
   - «försäljningen sker under en begränsad tid, och 3. priserna är väsentligt lägre än näringsidkarens normala priser för motsvarande produkter.»
+- Proposal: from 1 March 2027 the 30-day previous-price rule would apply only to goods, no longer to services and other non-goods. Until it is passed and in force, services are covered. **[proposal]** `europe/se/proposition-2026-27-14-andring-i/Huvudsakliga-innehåll`
+  - Who: Sellers of services, subscriptions and digital services.
+  - Law: Proposition 2026/27:14 Ändring i reglerna om information vid prissänkningar, Huvudsakliga innehåll · [official text](https://www.regeringen.se/contentassets/3e174b01175b4d6c93b1c97b30ef56ad/andring-i-reglerna-om-information-vid-prissankningar-prop.-20262714.pdf), read 2026-12-29
+  - «bestämmelserna om information vid prissänkningar endast ska gälla för varor och inte för tjänster»
 
 ## unfair-terms
 
@@ -393,6 +422,7 @@ Authorities: [Integritetsskyddsmyndigheten (IMY)](https://www.imy.se/) (data pro
   - Who: Providers to consumers.
   - Law: Lagen (2023:254) om vissa produkters och tjänsters tillgänglighet, 4 § and transition · [official text](https://data.riksdagen.se/dokument/sfs-2023-254.text), read 2026-12-29
   - «Denna lag träder i kraft den 28 juni 2025.»
+  - Note: Transition: a service may keep using products it lawfully used before 28 June 2025, and service contracts made before that date may run unchanged, at latest until 27 June 2030; self-service terminals lawfully in use may stay up to 20 years from first use.
 - Microenterprises providing services (under 10 staff and turnover or balance sheet at most EUR 2 million) need not meet the requirements. `europe/se/lagen-2023-254-om-vissa/10-§`
   - Who: Service microenterprises.
   - Law: Lagen (2023:254) om vissa produkters och tjänsters tillgänglighet, 10 § · [official text](https://data.riksdagen.se/dokument/sfs-2023-254.text), read 2026-12-29
@@ -408,11 +438,16 @@ Authorities: [Integritetsskyddsmyndigheten (IMY)](https://www.imy.se/) (data pro
   - Who: Gym and training contracts.
   - Law: Allmänna reklamationsnämnden, beslut 2018-10746, 36 § avtalslagen · [authority](https://www.arn.se/globalassets/extern/pdfer/referat-2019/arendereferat---2018-10746.pdf), read 2026-12-29
   - «Ett avtalsvillkor om treårig bindningstid för ett gym avtal ansågs oskäligt enligt 36 § avtals lagen»
-  - Note: No statute regulates gym contracts. The decision records a Patent and Market Court judgment (PMT 5750-17) banning lock-ins over 12 months; that judgment was not read.
+  - Note: No statute regulates gym contracts. The decision records a Patent and Market Court judgment (PMT 5750-17) banning lock-ins over 12 months; that judgment was not read. The board also cites NJA 2012 s. 776 (Supreme Court) on unfair renewal of a gym contract.
 - The services act covers work on goods, property and storage only, so it does not govern gym or course services. `europe/se/konsumenttjanstlagen-1985-716/1-§`
   - Who: Gyms, studios, courses.
   - Law: Konsumenttjänstlagen (1985:716), 1 § · [official text](https://data.riksdagen.se/dokument/sfs-1985-716.text), read 2026-12-29
   - «Denna lag gäller avtal om tjänster som näringsidkare utför åt konsumenter i fall då tjänsten avser 1. arbete på lösa saker»
+- The Patent and Market Court (PMT 5750-17) banned a gym from offering memberships with a lock-in over 12 months, holding that as a starting point a longer lock-in creates an unfair imbalance, judged on price and all circumstances. `europe/se/patent-och-marknadsdomstolen-pmt/36-§-avtalslagen;-AVLK-3-§`
+  - Who: Gym and training memberships.
+  - Law: Patent- och marknadsdomstolen PMT 5750-17, as reported in ARN 2018-10746, 36 § avtalslagen; AVLK 3 § · [authority](https://www.arn.se/globalassets/extern/pdfer/referat-2019/arendereferat---2018-10746.pdf), read 2026-12-29
+  - «en bindningstid om mer än 12 månader skapar en snedbelastning»
+  - Note: The judgment itself was not read, nor whether it was appealed. It binds the company it was given against; others should expect the same test.
 
 ## sector-duties
 
@@ -439,9 +474,9 @@ Authorities: [Integritetsskyddsmyndigheten (IMY)](https://www.imy.se/) (data pro
 
 ## consumer-sanctions
 
-- Market disruption fee for breaching the marketing act or the UCPD blacklist: SEK 10,000 up to 4% of turnover (up to EUR 2 million equivalent when turnover is unknown). `europe/se/marknadsforingslagen-2008-486/31-§`
+- A trader that intentionally or negligently breaks the marketing act or the UCPD blacklist may pay a market disruption fee of SEK 10,000 up to 4% of turnover (up to EUR 2 million equivalent if turnover is unknown). For the general good-practice rule (5 §), only after a final ban or order. `europe/se/marknadsforingslagen-2008-486/29-and-31-§§`
   - Who: Traders.
-  - Law: Marknadsföringslagen (2008:486), 31 § · [official text](https://data.riksdagen.se/dokument/sfs-2008-486.text), read 2026-12-29
+  - Law: Marknadsföringslagen (2008:486), 29 and 31 §§ · [official text](https://data.riksdagen.se/dokument/sfs-2008-486.text), read 2026-12-29
   - «Marknadsstörningsavgiften ska fastställas till lägst tio tusen kronor och högst fyra procent av näringsidkarens omsättning»
 - Class actions may be brought as individual, organisation or public group actions in general courts. `europe/se/lagen-2002-599-om-grupprattegang/1-§`
   - Who: Civil claims, including consumer claims.

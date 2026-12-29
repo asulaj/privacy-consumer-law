@@ -28,9 +28,10 @@ Law: [GDPR 33(1)](../acts/eu-privacy.md#gdpr-33-1), [GDPR 34(1)](../acts/eu-priv
 
 `<!-- authority -->`
 
-- Nature, people and records, contact, consequences, measures. Within 72 hours, in stages if needed. The link to the national form.
+- Nature, people and records, contact, consequences, measures. Within 72 hours, in stages if needed; if later, why. The link to the national form.
+- A company outside the EU with no office inside writes to the authority of every country where affected people live.
 
-Law: [GDPR 33(1)](../acts/eu-privacy.md#gdpr-33-1), [GDPR 33(3)-(4)](../acts/eu-privacy.md#gdpr-33-3-4)
+Law: [GDPR 33(1)](../acts/eu-privacy.md#gdpr-33-1), [GDPR 33(3)-(4)](../acts/eu-privacy.md#gdpr-33-3-4), [EDPB-9-2022 section II.C.2](../acts/eu-privacy.md#edpb-9-2022-section-ii-c-2)
 
 ## Notice to people
 
@@ -40,7 +41,7 @@ Law: [GDPR 33(1)](../acts/eu-privacy.md#gdpr-33-1), [GDPR 33(3)-(4)](../acts/eu-
 
 > On [[date]] [[what happened]]. Your [[data]] was involved. This may mean [[consequence]]. We have [[measure]]. We suggest you [[step]]. Write to [[contact]].
 
-Law: [GDPR 34(1)](../acts/eu-privacy.md#gdpr-34-1)
+Law: [GDPR 34(1)](../acts/eu-privacy.md#gdpr-34-1), [GDPR 34(2)](../acts/eu-privacy.md#gdpr-34-2)
 
 ## If we work for others
 
@@ -49,6 +50,15 @@ Law: [GDPR 34(1)](../acts/eu-privacy.md#gdpr-34-1)
 - Tell the customer at once, with what they need for their own 72 hours.
 
 Law: [GDPR 33(2)](../acts/eu-privacy.md#gdpr-33-2), [EDPB-9-2022 para 44](../acts/eu-privacy.md#edpb-9-2022-para-44)
+
+## If the flaw is in an app or a device we sell (only with: device)
+
+`<!-- product -->`
+
+- A flaw that somebody is already using, or a serious attack on the product: a first warning in 24 hours, the notification in 72, through the European reporting platform. Then the users are told.
+- It is a duty of its own: it is due also when no personal data was touched.
+
+Law: [CRA 14(1)-(2)](../acts/eu-platforms-ai-health.md#cra-14-1-2), [CRA 14(3)-(4)](../acts/eu-platforms-ai-health.md#cra-14-3-4), [CRA 14(8)](../acts/eu-platforms-ai-health.md#cra-14-8)
 
 ## Breach log
 

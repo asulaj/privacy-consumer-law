@@ -2,7 +2,7 @@
 
 **For:** Staff, contractors, partners.
 
-**When:** Anybody at work uses AI, also a free account.
+**When:** Anybody at work uses AI, also a free account. No law asks for a paper with this name: it is the simplest way to show that staff were taught and that data is under instructions.
 
 **Read the national rules on:** ai, employees. `python3 SKILL/scripts/rules.py ai employees --in it,de`
 
@@ -28,7 +28,7 @@ Law: [GDPR 32(4)](../acts/eu-privacy.md#gdpr-32-4), [GDPR 29](../acts/eu-privacy
 
 `<!-- forbidden -->`
 
-- The banned uses, with examples from this job: reading the mood of staff, scoring people, altering intimate images.
+- The banned uses, with examples from this job: reading the mood of staff from their face or voice, scoring people for one thing and punishing them for another, undressing a real person in a picture.
 
 Law: [AIAct 5(1)(a)](../acts/eu-ai-act.md#aiact-5-1-a), [AIAct 5(1)(ba)](../acts/eu-ai-act.md#aiact-5-1-ba), [AIAct 5(1)(c)](../acts/eu-ai-act.md#aiact-5-1-c), [AIAct 5(1)(f)](../acts/eu-ai-act.md#aiact-5-1-f)
 

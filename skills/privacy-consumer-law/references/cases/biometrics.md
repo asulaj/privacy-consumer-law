@@ -18,13 +18,6 @@ Generated from the data files: do not edit.
   - Do: Do not wait for, or claim, a biometric certificate that nobody can issue; still meet every other biometric rule and record why.
   - Informacijski pooblaščenec, 07121-1/2026/887 · Art. 121 ZVOP-2 · [source](https://www.ip-rs.si/mnenja-zvop-2/potrjevanje-dejanj-biometrične-obdelave-osebnih-podatkov-1790231878), read 2026-12-29
   - «Do danes v Sloveniji ne obstaja akreditirano certifikacijsko telo»
-- Sporting Health Club (fitness studios, DK, 2024-07-03) [unknown] `cases/north/62`
-  - Asked: Is consent to face recognition at a gym valid when there are other ways to get in?
-  - What: A member complained about face recognition entry. The system with reception and round-the-clock support as alternatives could be lawful, but the consent sought from this member was criticised because they were told there was no alternative.
-  - Why: Consent is not free when the person believes there is no other way in.
-  - Do: For biometric entry, name the other ways in on the consent screen and make them work at all hours.
-  - Datatilsynet (Denmark), 2023-31-0028 · GDPR Art. 7, 9 · [source](https://www.datatilsynet.dk/afgoerelser/afgoerelser/2024/jul/samtykke-til-ansigtsgenkendelse-i-fitnesscenter-var-gyldigt), read 2026-12-29
-  - «da klager var blevet oplyst om, at der ikke var alternativer til ansigtsgenkendelse.»
 - not named by the authority (airports and airlines (request of the French authority), EU, 2024-05-23) `cases/eu/29`
   - Asked: Can face recognition for airport passenger flow comply with the GDPR, depending on where the face template is stored?
   - What: Asked whether face recognition may be used to speed passengers through airport checkpoints under four storage designs.
@@ -53,13 +46,6 @@ Generated from the data files: do not edit.
   - Do: Do not add face recognition to a camera product on the strength of a contract with the site owner.
   - AEPD, Informe 010308/2019 · GDPR art. 9(2); Ley de Seguridad Privada art. 42 · [source](https://www.aepd.es/documento/2019-0031.pdf), read 2026-12-29
   - «sería considerada, por esta Agencia, como desproporcionada, dada la intrusión y los riesgos que supone para los derechos fundamentales»
-- not named by the authority (clubs and businesses giving access to customers, FR, 2018-04-10) [unknown] `cases/west/25`
-  - Asked: On what conditions may customers be offered biometric access?
-  - What: Guidance for organisations that want biometric access for customers, for example to sports equipment.
-  - Why: A real need must be shown, users must have a free alternative and the template should stay under their control.
-  - Do: Always offer badge or code entry at the same price, keep the template on the user's device or encrypted with their secret.
-  - CNIL · Art. 9 GDPR · [source](https://www.cnil.fr/fr/biometrie-disposition-de-particuliers-quels-sont-les-principes-respecter), read 2026-12-29
-  - «aucun tarif préférentiel ne peut être alloué aux usagers ayant accepté d’utiliser le dispositif biométrique»
 
 ## Done right
 
@@ -76,8 +62,8 @@ Generated from the data files: do not edit.
   - Illinois Appellate Court, Third District, 2026 IL App (3d) 250239 · BIPA, 740 ILCS 14/15(b) · [source](https://ilcourtsaudio.blob.core.windows.net/antilles-resources/resources/878c62e7-1be2-44bd-b67b-e3edaeabf1a9/Salinas%20v.%20Arthur%20Schuman%20Midwest%202026%20IL%20App%20(3d)%20250239.pdf), read 2026-12-29
   - «section 15(b) regulates acquisition of biometric data; not proximity to it»
 - not named by the authority (butcher shop, DE, 2026) [unknown] `cases/north/19`
-  - What: After a complaint about compulsory fingerprint time clocking at a butcher shop, the company now offers another way to record hours.
-  - Why: Staff must be given at least an equivalent alternative; a legal duty to record time does not require fingerprints.
+  - What: After a complaint about compulsory fingerprint time clocking at a butcher's shop, the company agreed to offer employees another way to record hours.
+  - Why: The duty to record working time does not by itself justify fingerprints; they come into play normally only with voluntary consent and an equivalent alternative.
   - Do: Never make biometric clock-in the only option: ship a card, PIN or app alternative.
   - LfDI Baden-Württemberg, 41. Tätigkeitsbericht, 5.5.4 · GDPR Art. 9 · [source](https://www.baden-wuerttemberg.datenschutz.de/wp-content/uploads/2026/03/LfDI-TB25-DATENSCHUTZ.pdf), read 2026-12-29
   - «Den Beschäftigten muss hierbei zumindest eine gleichwertige Alternative angeboten werden.»
@@ -87,6 +73,12 @@ Generated from the data files: do not edit.
   - Do: Use a rotating QR code or card for gym entry; if you already use fingerprints, plan the replacement and document it.
   - AEPD, AI/00267/2024 · GDPR art. 9 · [source](https://www.aepd.es/documento/ai-00267-2024.pdf), read 2026-12-29
   - «por un método de acceso mediante código QR dinámico generado en la aplicación móvil del cliente»
+- not named by the authority (clubs and businesses giving access to customers, FR, 2018-04-10) [unknown] `cases/west/25`
+  - What: Guidance for organisations that want biometric access for customers, for example to sports equipment.
+  - Why: A real need must be shown, users must have a free alternative and the template should stay under their control.
+  - Do: Always offer badge or code entry at the same price, keep the template on the user's device or encrypted with their secret.
+  - CNIL · Art. 9 GDPR · [source](https://www.cnil.fr/fr/biometrie-disposition-de-particuliers-quels-sont-les-principes-respecter), read 2026-12-29
+  - «aucun tarif préférentiel ne peut être alloué aux usagers ayant accepté d’utiliser le dispositif biométrique»
 
 ## Punished
 
@@ -100,7 +92,7 @@ Generated from the data files: do not edit.
   - What: It planned facial recognition for staff, suppliers and visitors although card access already worked; nothing had been switched on yet.
   - Why: Face recognition was not necessary or proportionate. The authority only warned it, because it had not yet processed data, and recommended less intrusive means.
   - Do: Test necessity before building biometrics: if a card already works and misuse can be handled otherwise, do not add face matching.
-  - ANSPDCP · Art. 58(2)(a) GDPR · [source](https://www.dataprotection.ro/?page=Comunicat_Presa_12.03.2026&lang=ro), read 2026-12-29
+  - ANSPDCP · Art. 5(1)(a) and (c), 6 and 58(2)(a) GDPR · [source](https://www.dataprotection.ro/?page=Comunicat_Presa_12.03.2026&lang=ro), read 2026-12-29
   - «operatorului i s-a recomandat să utilizeze mijloace mai puțin intruzive pentru atingerea scopului prelucrării care să nu implice prelucrarea datelor biometrice»
 - eCampus (online university, IT, 2026-02-20), **EUR 50 000** [unknown] `cases/south/52`
   - What: Face recognition checked who attended online courses.
@@ -114,13 +106,13 @@ Generated from the data files: do not edit.
   - Do: Offer a non-biometric entry by default, run a DPIA before any biometric, and say so clearly.
   - AEPD, PS/00289/2024 · GDPR arts 9, 35, 13 · [source](https://www.aepd.es/documento/ps-00289-2024.pdf), read 2026-12-29
   - «SIDECU ha procedido al pago de la sanción en la cuantía de 96.000,00 euros haciendo uso de las dos reducciones»
-- not named by the authority (logistics company, CZ, 2025) [unknown] `cases/east/56`
+- not named by the authority (logistics company, CZ, 2025) [unknown] `cases/east/55`
   - What: It clocked staff with fingerprint templates, although cards and a manual register were already offered, and relied on their explicit consent.
   - Why: Consent did not save it: fingerprints were not necessary for recording attendance, so data minimisation was breached.
   - Do: Do not add fingerprint clock-in as an 'option'; if a card or a list does the job, biometrics are not necessary.
   - ÚOOÚ, UOOU-04329/23 · Art. 5(1)(c) and 9 GDPR · [source](https://uoou.gov.cz/cinnost/ochrana-osobnich-udaju/ukoncene-kontroly/kontroly-za-rok-2025/kontrolni-cinnost-v-oblasti-ochrany-osobnich-udaju-2025/logisticka-spolecnost-uoou-0432923), read 2026-12-29
   - «konstatováno porušení čl. 5 odst. 1 písm. c) GDPR, neboť zpracovávané údaje nebyly nezbytné ve vztahu k účelu evidence docházky zaměstnanců»
-- not named by the authority (cosmetics manufacturer, CZ, 2025) [unknown] `cases/east/57`
+- not named by the authority (cosmetics manufacturer, CZ, 2025) [unknown] `cases/east/56`
   - What: It used fingerprint and face-scan hashes for attendance, with a chip as alternative, and justified it with hygiene rules and a balancing test.
   - Why: Hashed templates are still biometric data, and attendance can be recorded without them, so no lawful ground was shown.
   - Do: Hashing a fingerprint does not take it out of Article 9: choose chips or codes for time tracking.
@@ -138,6 +130,12 @@ Generated from the data files: do not edit.
   - Do: Ship face features off by default, ask before any face scan with a clear notice, and set a deletion date.
   - Texas Attorney General · Texas Capture or Use of Biometric Identifier Act; DTPA · [source](https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-secures-14-billion-settlement-meta-over-its-unauthorized-capture), read 2026-12-29
   - «practice of capturing and using the personal biometric data of millions of Texans without the authorization required by law»
+- Sporting Health Club (fitness studios, DK, 2024-07-03) [unknown] `cases/north/62`
+  - What: A member complained about face recognition entry. The system with reception and round-the-clock support as alternatives could be lawful, but the consent sought from this member was criticised because they were told there was no alternative.
+  - Why: Consent is not free when the person believes there is no other way in.
+  - Do: For biometric entry, name the other ways in on the consent screen and make them work at all hours.
+  - Datatilsynet (Denmark), 2023-31-0028 · GDPR Art. 7, 9 · [source](https://www.datatilsynet.dk/afgoerelser/afgoerelser/2024/jul/samtykke-til-ansigtsgenkendelse-i-fitnesscenter-var-gyldigt), read 2026-12-29
+  - «da klager var blevet oplyst om, at der ikke var alternativer til ansigtsgenkendelse.»
 - Rite Aid (pharmacy retail chain, US, 2023-12) [settled] `cases/us/31`
   - What: Stores ran facial recognition to spot shoplifters without telling shoppers; false matches led staff to follow, search and expel people.
   - Why: No reasonable testing, accuracy monitoring, training or notice; banned from face recognition surveillance for five years.

@@ -21,7 +21,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Croatia](../europe/hr.md) | Before concluding a contract the trader must tell the consumer about out-of-court dispute resolution and redress mechanisms and how to use them. | All traders. | 46(1) point 15; 60(1) point 26 |
 | [Cyprus](../europe/cy.md) | A consumer harmed by a breach may sue for damages, withdrawal, price reduction or other relief. | Traders dealing with consumers | 63(1) |
 | [Cyprus](../europe/cy.md) | Representative actions are opt-out by default (tacit consent); consumers not habitually resident in Cyprus must opt in. | Traders facing collective redress | representation |
-| [Czechia](../europe/cz.md) | A defect claim must be resolved and the consumer informed within 30 days unless a longer period is agreed; else the consumer may withdraw or claim a discount. | Sellers. | 19(3)-(4) |
+| [Czechia](../europe/cz.md) | A defect claim must be resolved and the consumer informed within 30 days unless a longer period is agreed; else the consumer may withdraw or claim a discount. Digital content and services: within a reasonable time. | Sellers. | 19(3)-(4) |
 | [Czechia](../europe/cz.md) | Name the competent ADR body and its web address on the website and in terms. | Sellers. | 14(1) |
 | [Denmark](../europe/dk.md) | A trader must tell consumers which alternative dispute body can take their complaint, with address and website, on its own website and in its general terms where relevant. | Businesses selling or marketing to consumers. | § 4, stk. 1 |
 | [Estonia](../europe/ee.md) | The trader must answer a written consumer complaint in the same form within 15 days, or explain the delay and set a new reasonable date; no timely solution counts as refusal. | All traders. | § 24(5)-(8) |
@@ -47,6 +47,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Hungary](../europe/hu.md) | A written complaint is answered in writing on the merits within 30 days; refusals are reasoned. | all businesses | 17/A. § (6) |
 | [Hungary](../europe/hu.md) | Complaint records and replies are kept for three years and shown to the authority on request. | all businesses | 17/A. § (7) |
 | [Hungary](../europe/hu.md) | The trader informs of the conciliation board competent for the consumer's home, with seat, phone, website and address. | all businesses | 17/A. § (1a) |
+| [Hungary](../europe/hu.md) | If you offer an online form for written complaints, confirm receipt at once to the e-mail address given. | all businesses | 17/A. § (6a) |
 | [Iceland](../europe/is.md) | Traders must tell consumers which out-of-court dispute body they can use, with address and website, on their website and general terms; on rejecting a claim they must repeat it in writing. | all businesses | 6. gr. |
 | [Iceland](../europe/is.md) | A government bill would let consumer organisations bring complaints to Neytendastofa and have legal standing in collective-interest cases. Not law when checked. **[proposal]** | consumer associations | — |
 | [Iceland](../europe/is.md) | Directive (EU) 2020/1828 on representative actions is not yet incorporated into the EEA Agreement. | EEA status | EEA-Lex |
@@ -95,7 +96,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Romania](../europe/ro.md) | Sites used to sell, take orders or advertise must show on the home page the 250x50 SAL pictogram linking to reclamatiisal.anpc.ro. | Traders with such websites (not sectors with their own ADR body) | 2(1)-(2) |
 | [Romania](../europe/ro.md) | Physical premises must display the SAL information sign where the consumer can see it, near the till or opening hours. | Traders with premises (shops, gyms, service points) | 1(1)-(2) |
 | [Slovakia](../europe/sk.md) | A consumer may ask the trader for redress; if refused, the trader must give the competent ADR bodies on a durable medium. | all traders | § 11 ods. 2 |
-| [Slovakia](../europe/sk.md) | The consumer can start ADR if the trader refused or did not answer within 30 days; SOI handles disputes not reserved to other bodies. | all traders | § 11 ods. 3, § 3 ods. 2 |
+| [Slovakia](../europe/sk.md) | The consumer can start ADR if the trader refused or did not answer within 30 days; SOI handles disputes not reserved to other bodies, except financial services. | all traders | § 11 ods. 3, § 3 ods. 2 |
 | [Slovakia](../europe/sk.md) | For service defects the trader confirms the notice in writing with a repair deadline of at most 30 days. | service providers, gyms | § 4 ods. 1 písm. j) |
 | [Slovenia](../europe/si.md) | Collective actions may be brought by a representative private non-profit organisation whose aims match the rights infringed, or by the Senior State Attorney. | Mass consumer harm. | 4(1), 5(1) |
 | [Slovenia](../europe/si.md) | Before contracting, tell the consumer about the trader's complaint procedure. | All traders. | 18(1)(6) |

@@ -31,16 +31,16 @@ Authorities: [Washington State Office of the Attorney General](https://www.atg.w
   - Law: Washington My Health My Data Act, RCW 19.373, 19.373.010(8) · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true), read 2026-12-29
   - «Any information that a regulated entity or a small business, or their respective processor, processes to associate or identify a consumer with the data described in (b)(i) through (xii)»
   - Note: Personal information includes cookie IDs, IP addresses and device identifiers. Consumers are Washington residents and people whose data is collected in Washington. The attorney general's FAQ: buying toilet paper is not health data, an app tracking digestion or perspiration is, and a health guess drawn from purchases is: https://www.atg.wa.gov/protecting-washingtonians-personal-health-data-and-privacy
-- Collect consumer health data only with opt-in consent for a stated purpose, or as far as needed to provide a product or service the consumer asked for. `us/wa/MHMDA/19.373.030(1)(a)`
+- <a id="mhmda-19-373-030-1-a"></a>Collect consumer health data only with opt-in consent for a stated purpose, or as far as needed to provide a product or service the consumer asked for. `us/wa/MHMDA/19.373.030(1)(a)`
   - Who: Regulated entities and small businesses; no size exemption
   - Law: Washington My Health My Data Act, RCW 19.373, 19.373.030(1)(a) · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true), read 2026-12-29
   - «may not collect any consumer health data except: (i) With consent from the consumer for such collection for a specified purpose; or (ii) To the extent necessary to provide a product or service that the consumer»
   - Note: Since 31 March 2024; since 30 June 2024 for small businesses (health data of fewer than 100,000 consumers a year, or under half of revenue from it and fewer than 25,000 consumers). They had only more time, not fewer duties.
-- A consent request must clearly state which health data is collected or shared, why and how it will be used, with which kinds of entities it is shared, and how to withdraw consent. `us/wa/MHMDA/19.373.030(1)(c)`
+- <a id="mhmda-19-373-030-1-c"></a>A consent request must clearly state which health data is collected or shared, why and how it will be used, with which kinds of entities it is shared, and how to withdraw consent. `us/wa/MHMDA/19.373.030(1)(c)`
   - Who: Regulated entities and small businesses (no size exemption)
   - Law: Washington My Health My Data Act, RCW 19.373, 19.373.030(1)(c) · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true), read 2026-12-29
   - «the request for consent must clearly and conspicuously disclose: (i) The categories of consumer health data collected or shared; (ii) the purpose of the collection or sharing of the consumer health data, including the specific ways in which it will be used»
-- Sharing health data needs its own consent, separate from the collection consent, unless needed to provide what the consumer asked for. `us/wa/MHMDA/19.373.030(1)(b)`
+- <a id="mhmda-19-373-030-1-b"></a>Sharing health data needs its own consent, separate from the collection consent, unless needed to provide what the consumer asked for. `us/wa/MHMDA/19.373.030(1)(b)`
   - Who: Regulated entities and small businesses
   - Law: Washington My Health My Data Act, RCW 19.373, 19.373.030(1)(b) · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true), read 2026-12-29
   - «With consent from the consumer for such sharing that is separate and distinct from the consent obtained to collect consumer health data»
@@ -49,20 +49,20 @@ Authorities: [Washington State Office of the Attorney General](https://www.atg.w
   - Who: Regulated entities and small businesses
   - Law: Washington My Health My Data Act, RCW 19.373, 19.373.010(6)(b) · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true), read 2026-12-29
   - «A consumer's acceptance of a general or broad terms of use agreement or a similar document that contains descriptions of personal data processing along with other unrelated information»
-- Selling consumer health data (any exchange for money or other value) needs a separate signed document naming the data, seller, buyer and purpose. It expires after one year, can be revoked, and cannot be a condition for goods or services. Seller and buyer keep it six years. `us/wa/MHMDA/19.373.070;-19.373.010(26)`
+- <a id="mhmda-19-373-070-19-373-010-26"></a>Selling consumer health data (any exchange for money or other value) needs a separate signed document naming the data, seller, buyer and purpose. It expires after one year, can be revoked, and cannot be a condition for goods or services. Seller and buyer keep it six years. `us/wa/MHMDA/19.373.070;-19.373.010(26)`
   - Who: Any person
   - Law: Washington My Health My Data Act, RCW 19.373, 19.373.070; 19.373.010(26) · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true), read 2026-12-29
   - «it is unlawful for any person to sell or offer to sell consumer health data concerning a consumer without first obtaining valid authorization from the consumer»
-- Publish a consumer health data privacy policy stating the data collected and why, its sources, what is shared, with which kinds of third parties and which affiliates, and how to use the rights. Link it prominently on the homepage and wherever personal information is collected; for apps, on the download page and inside the app. `us/wa/MHMDA/19.373.020(1)`
+- <a id="mhmda-19-373-020-1"></a>Publish a consumer health data privacy policy stating the data collected and why, its sources, what is shared, with which kinds of third parties and which affiliates, and how to use the rights. Link it prominently on the homepage and wherever personal information is collected; for apps, on the download page and inside the app. `us/wa/MHMDA/19.373.020(1)`
   - Who: Regulated entities and small businesses
   - Law: Washington My Health My Data Act, RCW 19.373, 19.373.020(1) · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true), read 2026-12-29
   - «A regulated entity and a small business shall prominently publish a link to its consumer health data privacy policy on its homepage.»
   - Note: The attorney general's FAQ asks for a separate and distinct link to a policy that holds no other information.
-- Before collecting, using or sharing health data of a kind, or for a purpose, not named in the policy, disclose it first and obtain the consumer's affirmative consent. `us/wa/MHMDA/19.373.020(1)(c)-(d)`
+- <a id="mhmda-19-373-020-1-c-d"></a>Before collecting, using or sharing health data of a kind, or for a purpose, not named in the policy, disclose it first and obtain the consumer's affirmative consent. `us/wa/MHMDA/19.373.020(1)(c)-(d)`
   - Who: Regulated entities and small businesses (no size exemption)
   - Law: Washington My Health My Data Act, RCW 19.373, 19.373.020(1)(c)-(d) · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true), read 2026-12-29
   - «may not collect, use, or share consumer health data for additional purposes not disclosed in the consumer health data privacy policy without first disclosing the additional purposes and obtaining the consumer's affirmative consent»
-- Consumers may access their health data (with a list of every third party and affiliate that received it), withdraw consent and have it deleted. Answer free of charge twice a year, within 45 days (one 45-day extension if you explain why), without requiring a new account. Answer appeals within 45 days. `us/wa/MHMDA/19.373.040(1)`
+- <a id="mhmda-19-373-040-1"></a>Consumers may access their health data (with a list of every third party and affiliate that received it), withdraw consent and have it deleted. Answer free of charge twice a year, within 45 days (one 45-day extension if you explain why), without requiring a new account. Answer appeals within 45 days. `us/wa/MHMDA/19.373.040(1)`
   - Who: Regulated entities and small businesses
   - Law: Washington My Health My Data Act, RCW 19.373, 19.373.040(1) · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true), read 2026-12-29
   - «shall comply with the consumer's requests under subsection (1)(a) through (c) of this section … without undue delay, but in all cases within 45 days of receipt of the request»
@@ -146,7 +146,7 @@ Authorities: [Washington State Office of the Attorney General](https://www.atg.w
 
 ## biometrics
 
-- Do not enroll a biometric identifier in a database for a commercial purpose without first giving notice, obtaining consent, or offering a way to stop later commercial use. `us/wa/biometric-identifiers-rcw-19-375/19.375.020(1)`
+- <a id="biometric-identifiers-rcw-19-375-19-375-020-1"></a>Do not enroll a biometric identifier in a database for a commercial purpose without first giving notice, obtaining consent, or offering a way to stop later commercial use. `us/wa/biometric-identifiers-rcw-19-375/19.375.020(1)`
   - Who: Persons and companies (not government)
   - Law: Biometric identifiers, RCW 19.375, 19.375.020(1) · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.375&full=true), read 2026-12-29
   - «A person may not enroll a biometric identifier in a database for a commercial purpose, without first providing notice, obtaining consent, or providing a mechanism to prevent the subsequent use»
@@ -220,7 +220,7 @@ Authorities: [Washington State Office of the Attorney General](https://www.atg.w
 
 ## tracking-notice
 
-- Recording a private electronic communication or conversation needs the consent of all participants. `us/wa/washington-privacy-act-rcw-9-73/9.73.030(1)`
+- <a id="washington-privacy-act-rcw-9-73-9-73-030-1"></a>Recording a private electronic communication or conversation needs the consent of all participants. `us/wa/washington-privacy-act-rcw-9-73/9.73.030(1)`
   - Who: Any individual or company
   - Law: Washington privacy act, RCW 9.73, 9.73.030(1) · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=9.73.030), read 2026-12-29
   - «it shall be unlawful for any individual, partnership, corporation, association … to intercept, or record any: (a) Private communication transmitted by telephone, telegraph, radio, or other device»
@@ -272,7 +272,7 @@ Authorities: [Washington State Office of the Attorney General](https://www.atg.w
   - Who: Health studios: exercise, weight loss, martial arts and similar; excludes schools, licensed professionals and some nonprofits
   - Law: Health studio services act, RCW 19.142, 19.142.030 · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.142&full=true), read 2026-12-29
   - «A contract for the sale of health studio services shall be in writing. A copy of the contract, as well as the rules of the health studio if not stated in the contract, shall be given to the buyer»
-- The contract must carry, in bold capitals, a notice that the buyer can cancel without penalty by written notice delivered or mailed before midnight of the third business day after signing, with all money returned within 30 days. `us/wa/health-studio-services-act-rcw/19.142.040(9)`
+- <a id="health-studio-services-act-rcw-19-142-040-9"></a>The contract must carry, in bold capitals, a notice that the buyer can cancel without penalty by written notice delivered or mailed before midnight of the third business day after signing, with all money returned within 30 days. `us/wa/health-studio-services-act-rcw/19.142.040(9)`
   - Who: Health studios: exercise, weight loss, martial arts and similar; excludes schools, licensed professionals and some nonprofits
   - Law: Health studio services act, RCW 19.142, 19.142.040(9) · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.142&full=true), read 2026-12-29
   - «you may cancel it by delivering or mailing a written notice to the health studio. The notice must say that you do not wish to be bound by the contract and must be delivered or mailed before midnight of the third business day»
@@ -285,7 +285,7 @@ Authorities: [Washington State Office of the Attorney General](https://www.atg.w
   - Who: Health studios: exercise, weight loss, martial arts and similar; excludes schools, licensed professionals and some nonprofits
   - Law: Health studio services act, RCW 19.142, 19.142.040(5) · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.142&full=true), read 2026-12-29
   - «Use fees or dues may not be raised more than once in any calendar year»
-- A contract over one year can be cancelled for any reason on 30 days' written notice. Any contract can be cancelled on death, total disability, permanent closure without a comparable facility within 10 miles, or a move more than 25 miles away. `us/wa/health-studio-services-act-rcw/19.142.040(7)(a)-(d)`
+- <a id="health-studio-services-act-rcw-19-142-040-7-a-d"></a>A contract over one year can be cancelled for any reason on 30 days' written notice. Any contract can be cancelled on death, total disability, permanent closure without a comparable facility within 10 miles, or a move more than 25 miles away. `us/wa/health-studio-services-act-rcw/19.142.040(7)(a)-(d)`
   - Who: Health studios: exercise, weight loss, martial arts and similar; excludes schools, licensed professionals and some nonprofits
   - Law: Health studio services act, RCW 19.142, 19.142.040(7)(a)-(d) · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.142&full=true), read 2026-12-29
   - «If a contract extends for more than one year, the buyer may cancel the contract for any reason upon thirty days' written notice to the health studio»
@@ -361,7 +361,7 @@ Authorities: [Washington State Office of the Attorney General](https://www.atg.w
 
 ## marketing
 
-- Do not send or assist unsolicited commercial text messages to a Washington resident's number; prior clear affirmative consent is an exception. `us/wa/commercial-electronic-mail-rcw/19.190.060`
+- <a id="commercial-electronic-mail-rcw-19-190-060"></a>Do not send or assist unsolicited commercial text messages to a Washington resident's number; prior clear affirmative consent is an exception. `us/wa/commercial-electronic-mail-rcw/19.190.060`
   - Who: Persons doing business in the state
   - Law: Commercial electronic mail, RCW 19.190, 19.190.060 · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.190&full=true), read 2026-12-29
   - «No person conducting business in the state may initiate or assist in the transmission of an electronic commercial text message to a telephone number assigned to a Washington resident»
@@ -411,6 +411,7 @@ Authorities: [Washington State Office of the Attorney General](https://www.atg.w
   - Law: Personality rights, RCW 63.60 (2026 c 69), 63.60.050; 63.60.060 · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=63.60&full=true), read 2026-12-29
   - «Any person who uses or authorizes the use of a living or deceased individual's or personality's name, voice, signature, photograph, forged digital likeness, or likeness»
   - Note: Digital fakes were added in 2026; consent may be written, oral or implied, but written proof is safer.
+- *Opinion, not law.* Is a sales email with an exaggerated subject line still risky after the 2026 change? Lori A. Medley, Courtney McFate (Epstein Becker Green, 2026-06-03): Yes. The change helps senders, who must now have known, or have had reason to know, that the subject line misleads, and lowers the sum per message. But a big mailing list still multiplies into a very large claim, so check every subject line for truth. [Washington Amends CEMA: Plaintiffs Rush to File Actions Before June 11, 2026 Effective Date](https://www.ebglaw.com/commercial-litigation-update/washington-amends-cema-plaintiffs-rush-to-file-actions-before-june-11-2026-effective-date)
 
 ## consumer-act
 
@@ -442,7 +443,7 @@ Authorities: [Washington State Office of the Attorney General](https://www.atg.w
   - Who: Operators of companion chatbots; excludes customer-service bots, narrow educational tools, game characters limited to the game, and voice assistants that sustain no relationship
   - Law: AI companion chatbots, RCW 19.440 (2026 c 168), 19.440.030 · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.440&full=true), read 2026-12-29
   - «At least every three hours during continued interaction.»
-- From 2027, companion chatbots need a published protocol that detects suicidal thoughts and self-harm (eating disorders included), refers users to a crisis line, and prevents content that encourages or describes self-harm. Without it the chatbot may not be offered. **[adopted, applies 2027-01-01]** `us/wa/ai-companion-chatbots-rcw-19-440/19.440.050`
+- <a id="ai-companion-chatbots-rcw-19-440-19-440-050"></a>From 2027, companion chatbots need a published protocol that detects suicidal thoughts and self-harm (eating disorders included), refers users to a crisis line, and prevents content that encourages or describes self-harm. Without it the chatbot may not be offered. **[adopted, applies 2027-01-01]** `us/wa/ai-companion-chatbots-rcw-19-440/19.440.050`
   - Who: Operators
   - Law: AI companion chatbots, RCW 19.440 (2026 c 168), 19.440.050 · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.440&full=true), read 2026-12-29
   - «An operator may not make available or deploy an AI companion chatbot unless it maintains and implements a protocol for detecting and addressing suicidal ideation or expressions of self-harm by users.»

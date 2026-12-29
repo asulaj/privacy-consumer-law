@@ -49,7 +49,7 @@ Generated from the data files: do not edit.
 
 ## Done right
 
-- FRANCE TRAVAIL (public employment service, FR, 2026-09-23) `cases/west/22`
+- FRANCE TRAVAIL (public employment service, FR, 2026-09-23) [unknown] `cases/west/22`
   - What: Within the deadline it strengthened the password policy, added multi factor authentication, supervised logs and limited advisers' access to what they need.
   - Why: Compliance closed the injunction without penalty payments.
   - Do: Use this as a minimum list: lockout, MFA for staff, watched logs and least privilege.
@@ -95,9 +95,9 @@ Generated from the data files: do not edit.
   - CNIL · Art. 5(1)(e) and 32 GDPR · [source](https://www.cnil.fr/fr/conservation-des-mots-de-passe-sanction-5-millions-deuros), read 2026-12-29
   - «En novembre 2026, la CNIL a infligé une sanction de 5 millions d’euros à une société en raison de l’insuffisance des mesures prises pour assurer la sécurité des données de ses clients et d’une durée excessive de conservation»
 - MYCONNECTOR PLATFORM SRL (software platform, RO, 2026-10-16), **EUR 6000** [unknown] `cases/east/40`
-  - What: Attackers got users' names, emails and phones through the company's test server.
+  - What: Attackers got users' names, emails, phones, national ID numbers and ID document numbers through the company's test server, which held real data.
   - Why: Test environments holding real data need the same protection; it had not secured how the application was tested.
-  - Do: Never put real user data on test servers; if unavoidable, protect them like production.
+  - Do: Use only made-up data in development and test: the authority ordered exactly that.
   - ANSPDCP · Art. 32(1)(b) and (2) GDPR · [source](https://www.dataprotection.ro/?page=Comunicat_Presa_16.10.2026&lang=ro), read 2026-12-29
   - «încălcarea securității prelucrării datelor s-a produs ca urmare a unui atac informatic asupra serverului de testare al operatorului»
 - Centro Radiologico Madonna della Bruna and MedStore Srl (medical reports online, IT, 2026-10-07), **EUR 16 000** [unknown] `cases/south/61`
@@ -107,9 +107,9 @@ Generated from the data files: do not edit.
   - Garante per la protezione dei dati personali, provv. 764 and 754 · GDPR arts 5(1)(f), 9, 25, 28, 32 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10319176), read 2026-12-29
   - «rispettivamente per 16mila (provvedimento n. 764 del 7 ottobre 2026) e 12mila euro»
 - Orange România SA (telecom operator app, RO, 2026-07-17), **EUR 100 000** [unknown] `cases/east/44`
-  - What: A sync error between two connected systems let a customer see and download other customers' equipment invoices in the mobile app.
+  - What: A sync error let a customer see and download other customers' equipment invoices in the mobile app; a ticketing application open to the internet without two-factor login, VPN or IP limits was also attacked and a large volume of data taken.
   - Why: Privacy by design was missing when the processing was designed and while it ran, and security was weak.
-  - Do: Add tests that log in as one user and try to read another's invoices, especially after any sync between systems.
+  - Do: Test that one user cannot read another's invoices, and put staff tools such as ticketing behind two-factor login and network limits.
   - ANSPDCP · Art. 25(1) and 32 GDPR · [source](https://www.dataprotection.ro/?page=Comunicat_Presa_17.07.2026&lang=ro), read 2026-12-29
   - «un client a putut accesa și descărca facturile de echipamente aparținând altor clienți»
 - not named by the authority (tax advisory firm, PL, 2026-07-06), **PLN 11 594** [unknown] `cases/east/16`
@@ -130,16 +130,16 @@ Generated from the data files: do not edit.
   - Do: Run authorisation tests on every endpoint and schedule periodic security testing.
   - ANSPDCP · Art. 25(1) and 32 GDPR · [source](https://www.dataprotection.ro/?page=Comunicat_Presa_19_02_2026&lang=ro), read 2026-12-29
   - «nu a realizat testarea, evaluarea și aprecierea periodică ale eficacității măsurilor tehnice și organizatorice»
-- not named by the authority (hotel, MT, 2026) [unknown] `cases/east/55`
-  - What: A staff member used a guest's number for a message unrelated to the stay; the hotel let employees contact guests from their own channels.
+- not named by the authority (hotel, MT, 2026) [unknown] `cases/east/54`
+  - What: A hotel employee sent a guest a message unrelated to her stay; the hotel's way of contacting guests made such misuse easy.
   - Why: The practice made misuse easy; it was ordered to use only official channels, write a policy and train staff.
   - Do: Give staff a logged in-app channel to reach customers instead of showing them phone numbers.
   - IDPC · GDPR purpose limitation and security (as described) · [source](https://idpc.org.mt/decisions/), read 2026-12-29
   - «establish a new procedure for communicating with its guests which complies with the Regulation, and which utilises exclusively official communication channels»
-- HAN University of Applied Sciences (university, NL, 2025-12-17), **EUR 175 000** `cases/west/32`
-  - What: A hacker used a web form to reach web and database servers and data of students and staff.
+- HAN University of Applied Sciences (university, NL, 2025-12-17), **EUR 175 000** [settled] `cases/west/32`
+  - What: Its servers were not secured to match the risks: in 2021 a hacker got in through a web form and reached data of students and staff.
   - Why: Security was insufficient, including unrestricted account rights.
-  - Do: Parameterise queries, give the web application a database account with minimal rights and test public forms.
+  - Do: Give the web application a database account with minimal rights and test public forms.
   - AP · Art. 32 GDPR · [source](https://www.autoriteitpersoonsgegevens.nl/actueel/han-krijgt-boete-van-175000-euro-voor-onvoldoende-beveiliging-van-persoonsgegevens), read 2026-12-29
   - «De HAN zal geen bezwaar aantekenen tegen de boete.»
 - Illuminate Education (education software, US, 2025-12) `cases/us/9`

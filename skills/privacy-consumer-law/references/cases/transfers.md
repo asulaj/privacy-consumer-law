@@ -7,13 +7,13 @@ Generated from the data files: do not edit.
 - not named by the authority (health provider, SI, 2026-08-07) [unknown] `cases/east/32`
   - Asked: Does national law forbid putting health data in a cloud in another EU state run by a company with a US parent?
   - What: A controller asked whether it could move health data to such a cloud.
-  - Why: The national rule on health data does not ban every transfer across the border; the controller still has to judge the legal basis, purposes and risks itself.
-  - Do: Choosing an EU region is not the whole answer: assess the US-parent risk and security of the provider and keep the assessment.
+  - Why: The national rule does not ban every transfer of health data across the border, but in the authority's view it does not allow the whole health database to be kept outside Slovenia. Access from the US would be a transfer under the GDPR.
+  - Do: Do not read this as free use of any EU cloud: keep the whole Slovenian health database in Slovenia unless advised otherwise, and treat any access from the US as a third-country transfer.
   - Informacijski pooblaščenec, 07121-1/2026/775 · Art. 23(4) ZVOP-2; GDPR · [source](https://www.ip-rs.si/mnenja-zvop-2/prenos-zdravstvenih-podatkov-v-oblak-1786105959), read 2026-12-29
   - «da ne pomeni prepovedi vsakega prenosa podatkov o zdravju čez meje Republike Slovenije»
 - Det fælleskommunale Databehandlersekretariat (cloud services for municipalities, DK, 2026-01-23) [unknown] `cases/north/18`
   - Asked: How should a data processing agreement treat a supplier's reserved right to transfer data outside the EU?
-  - What: Asked about processor terms reserving transfers to third countries, the authority said the controller must know every sub-processor and that the exception read into the EDPB opinion is very narrow, with the proof on the controller.
+  - What: Asked about processor terms that reserve transfers to third countries, the authority said a reserved transfer counts as intended, so the transfer rules apply, and that the controller must know every sub-processor.
   - Why: The controller is responsible along the whole supplier chain.
   - Do: Keep a current list of sub-processors with locations and reject open-ended 'we may transfer' wording unless covered by a transfer basis.
   - Datatilsynet (Denmark), 2025-211-3556 · GDPR Art. 28(3), 44-48 · [source](https://www.datatilsynet.dk/afgoerelser/afgoerelser/2026/jan/vilkaar-i-databehandleraftalen-om-overfoersler-af-personoplysninger-til-tredjelande), read 2026-12-29
@@ -62,8 +62,8 @@ Generated from the data files: do not edit.
   - Do: Keep a list of every vendor with its country and transfer basis, and review it before connecting a new one.
   - AZOP · GDPR transfer, lawfulness and processor rules · [source](https://azop.hr/administrative-fine-of-eur-4-5-million-imposed-on-a-telecommunications-operator-14-november-2025/), read 2026-12-29
   - «The infringements concerned the transfer of personal data to third countries without a valid transfer instrument»
-- TikTok (social network, IE, 2025-05-02), **EUR 530 000 000** [unknown] `cases/north/38`
-  - What: Fined and ordered to correct its transfers of European users' data to China.
+- TikTok (social network, IE, 2025-05-02), **EUR 530 000 000** [appeal pending] `cases/north/38`
+  - What: Fined and ordered to correct its transfers of European users' data to China. In June 2026 the Irish High Court agreed there was a breach but told the authority to reconsider the orders; the challenge to the fine was not finished.
   - Why: The transfers were not shown to get protection essentially equivalent to the EU's, and users were not adequately told.
   - Do: Map every country your staff or vendors access data from, assess it before access starts and name it in the notice.
   - Data Protection Commission, Inquiry into TikTok transfers · GDPR Art. 46(1), 13(1)(f) · [source](https://www.dataprotection.ie/en/news-media/latest-news/irish-data-protection-commission-fines-tiktok-eu530-million-and-orders-corrective-measures-following), read 2026-12-29

@@ -18,6 +18,13 @@ Generated from the data files: do not edit.
   - Do: Before a voice bot takes bookings in a clinic, settle the Article 9 basis, the privacy notice, retention and vendor terms; do not let it collect symptoms it does not need.
   - Informacijski pooblaščenec, 07121-1/2026/946 · Art. 6, 9, 13 and 35 GDPR; AI Act · [source](https://www.ip-rs.si/mnenja-zvop-2/informativna-poizvedba-o-glasovnih-ai-agentih-v-zobozdravstveni-ordinaciji-1791207116), read 2026-12-29
   - «Večina komercialno dostopnih orodij UI je trenutno problematičnih najmanj iz vidika zagotavljanja varstva pravic posameznikov»
+- gemeente Haarlemmermeer (municipality, NL, 2026-07) [unknown] `cases/west/43`
+  - Asked: May the municipality deploy Microsoft 365 Copilot as described?
+  - What: Prior consultation on using Microsoft 365 Copilot.
+  - Why: As described it would infringe the GDPR unless measures are taken on register, access rights, training, vendor clarity and no automated decisions.
+  - Do: Before connecting an AI assistant to company files, clean up access rights, record the processing and get retention answers from the vendor.
+  - AP · Art. 36 GDPR · [source](https://www.autoriteitpersoonsgegevens.nl/en/system/files?file=2026-07%2FVoorafgaande+raadpleging+advies+Copilot+gemeente+Haarlemmermeer.pdf), read 2026-12-29
+  - «De AP concludeert dat de voorgenomen verwerking, betreffende de beschreven inzet van Microsoft 365 Copilot, inbreuk zou maken op de AVG.»
 - European Commission (Q&A for providers and deployers of AI, EU, 2026) `cases/eu/51`
   - Asked: Is there an obligation to measure how much employees know about AI?
   - What: Answers to organisations on how to meet the AI literacy duty.
@@ -32,27 +39,6 @@ Generated from the data files: do not edit.
   - Do: Before training on customer case data, assess compatibility, tell people and give a real opt-out.
   - IMY regulatory sandbox, IMY-2025-23536 · GDPR Art. 5(1)(b), 6(4), 13(3), 14(4) · [source](https://www.imy.se/globalassets/dokument/rapporter/vidarebehandling-av-personuppgifter-i-vardnadsarenden-for-att-trana-en-ai-modell_2.pdf), read 2026-12-29
   - «en tillåten vidarebehandling skulle kunna ske om ytterligare skyddsåtgärder i form av en opt-out lösning ges»
-- not named by the authority (retail chains, FR, 2025-05-06) [unknown] `cases/west/24`
-  - Asked: May AI cameras detect missed scans and theft at self-checkouts?
-  - What: Retailers wanted AI cameras to detect errors or theft at self-checkouts.
-  - Why: It can be lawful on legitimate interest with minimisation, information, short retention and a real right to object; less intrusive means come first.
-  - Do: Film only the checkout area, delete quickly, inform on screen, offer a way to object and test in real conditions before rollout.
-  - CNIL · GDPR art. 6(1)(f) · [source](https://www.cnil.fr/fr/conformite-camera-augmentee-caisses-automatiques), read 2026-12-29
-  - «Il peut être légalement mis en œuvre, mais il doit respecter les principes du RGPD»
-- not named by the authority (finance, IE, 2025) [unknown] `cases/north/51`
-  - Asked: Is it a personal data breach when an employee puts applicants' CVs into a free AI tool?
-  - What: A financial firm's data-loss tool flagged an employee uploading 32 CVs to a free AI service, and the firm notified it as a breach.
-  - Why: No processing agreement existed and the data left the firm's control; staff training and monitoring were lacking.
-  - Do: Block or monitor uploads to unapproved AI services and give staff an approved one with a processor contract.
-  - Data Protection Commission, Case Studies 2025, Case Study 28 · GDPR Art. 28, 32, 33 · [source](https://www.dataprotection.ie/sites/default/files/uploads/2026-06/DPC-Case-Studies-Booklet-2025-Final.pdf), read 2026-12-29
-  - «the personal data contained in the Curricula Vitae had been uploaded to a third-party site where there was no data processing agreement in place»
-- gemeente Haarlemmermeer (municipality, NL, 2025) [unknown] `cases/west/43`
-  - Asked: May the municipality deploy Microsoft 365 Copilot as described?
-  - What: Prior consultation on using Microsoft 365 Copilot.
-  - Why: As described it would infringe the GDPR unless measures are taken on register, access rights, training, vendor clarity and no automated decisions.
-  - Do: Before connecting an AI assistant to company files, clean up access rights, record the processing and get retention answers from the vendor.
-  - AP · Art. 36 GDPR · [source](https://www.autoriteitpersoonsgegevens.nl/en/system/files?file=2026-07%2FVoorafgaande+raadpleging+advies+Copilot+gemeente+Haarlemmermeer.pdf), read 2026-12-29
-  - «De AP concludeert dat de voorgenomen verwerking, betreffende de beschreven inzet van Microsoft 365 Copilot, inbreuk zou maken op de AVG.»
 - not named by the authority (AI model developers (request of the Irish supervisory authority), EU, 2024-12-17) `cases/eu/27`
   - Asked: When is an AI model anonymous, and can legitimate interest justify developing and deploying it?
   - What: Asked how GDPR applies to training and using AI models, including when they are anonymous and when legitimate interest works.
@@ -69,7 +55,7 @@ Generated from the data files: do not edit.
   - «the AI was trained and assessed to detect 4 STIs, but Calmara claims to detect 10 or more conditions»
 - not named by the authority (health care, SE, 2023-03-15) [unknown] `cases/north/64`
   - Asked: Is there a legal basis to train a federated model locally on patient data?
-  - What: Healthcare providers and AI Sweden asked about federated learning. IMY saw an apparent legal basis for training locally on own patients' data, and examined the sharing of model learnings separately.
+  - What: Healthcare providers and AI Sweden asked about federated learning. IMY saw an apparent legal basis for training locally on own patients' data, but held that combining the lessons into a common model disclosed personal data between the providers, which secrecy rules would normally prevent.
   - Why: The healthcare purposes can be read dynamically and technology-neutrally.
   - Do: Federated learning is not automatically outside the GDPR: assess each flow, including the model updates.
   - IMY regulatory sandbox, Federated machine learning pilot · GDPR Art. 6, 9; Patient Data Act · [source](https://www.imy.se/globalassets/dokument/ovrigt/first-regulatory-sandbox-pilot---english-summary.pdf), read 2026-12-29
@@ -84,7 +70,7 @@ Generated from the data files: do not edit.
 
 ## Done right
 
-- not named by the authority (organisations using chatbots, NL, 2026-11-30) [unknown] `cases/west/45`
+- not named by the authority (organisations using chatbots, NL, 2026-11-30) [unknown] `cases/west/44`
   - What: ACM and AP published draft guidelines for customer service chatbots.
   - Why: A chatbot must help and not block the customer; it is a draft open to comment.
   - Do: Say from the first message that it is a bot and always offer a route to a human.
@@ -114,6 +100,12 @@ Generated from the data files: do not edit.
   - Do: If you place a general-purpose model on the EU market, sign the code or be ready to prove compliance another way; users can ask their model vendor which.
   - European Commission and AI Board, GPAI code · AI Act (general-purpose AI obligations) · [source](https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai), read 2026-12-29
   - «The Commission and the AI Board have confirmed that the code is an adequate voluntary tool for providers of GPAI models to demonstrate compliance with the AI Act»
+- not named by the authority (retail chains, FR, 2025-05-06) [unknown] `cases/west/24`
+  - What: CNIL guidance on AI cameras that retailers want at self-checkouts to detect missed scans and theft.
+  - Why: It can be lawful on legitimate interest with minimisation, information, short retention and a real right to object; less intrusive means come first.
+  - Do: Film only the checkout area, delete quickly, inform on screen, offer a way to object and test in real conditions before rollout.
+  - CNIL · GDPR art. 6(1)(f) · [source](https://www.cnil.fr/fr/conformite-camera-augmentee-caisses-automatiques), read 2026-12-29
+  - «Il peut être légalement mis en œuvre, mais il doit respecter les principes du RGPD»
 
 ## Punished
 
@@ -135,6 +127,12 @@ Generated from the data files: do not edit.
   - Do: Do not say your AI does a professional's job unless you tested exactly that. Describe what it does.
   - FTC · FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2025/02/ftc-finalizes-order-donotpay-prohibits-deceptive-ai-lawyer-claims-imposes-monetary-relief-requires), read 2026-12-29
   - «the company did not test whether its “AI lawyer” operated to the level of a human lawyer when generating legal documents and giving advice»
+- not named by the authority (finance, IE, 2025) [unknown] `cases/north/51`
+  - What: A financial firm's data-loss tool flagged an employee uploading 32 CVs to a free AI service; the firm notified it to the authority as a breach and agreed to review its policies and training.
+  - Why: No processing agreement existed and the data left the firm's control; there was no policy on free tools, and training and monitoring were lacking.
+  - Do: Block or monitor uploads to unapproved AI services and give staff an approved one with a processor contract.
+  - Data Protection Commission, Case Studies 2025, Case Study 28 · GDPR Art. 5(1)(f) · [source](https://www.dataprotection.ie/sites/default/files/uploads/2026-06/DPC-Case-Studies-Booklet-2025-Final.pdf), read 2026-12-29
+  - «the personal data contained in the Curricula Vitae had been uploaded to a third-party site where there was no data processing agreement in place»
 - Pieces Technologies (hospital generative AI, US-TX, 2024-09-18) [settled] `cases/us/82`
   - What: A vendor advertised a hallucination rate below 1 in 100,000 for summaries used by hospitals. No money; it must disclose accuracy honestly and tell staff how far to rely on the product.
   - Why: The metrics were likely inaccurate and may have deceived hospitals.

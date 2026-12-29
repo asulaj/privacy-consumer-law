@@ -15,7 +15,7 @@
 - For each product: yes, or the exact exception and why it fits. The exceptions are read narrowly.
 - A subscription to an app or to streaming that changes or adapts is a service, not digital content: the exception for downloads does not fit.
 
-Law: [CRD 9(1)](../acts/eu-consumer.md#crd-9-1), [CRD 16(a)](../acts/eu-consumer.md#crd-16-a), [CRD 16(l)](../acts/eu-consumer.md#crd-16-l), [CRD 16(m)](../acts/eu-consumer.md#crd-16-m), [C-234-25 operative part](../acts/forms-signatures.md#c-234-25-operative-part)
+Law: [CRD 9(1)](../acts/eu-consumer.md#crd-9-1), [CRD 16(a)](../acts/eu-consumer.md#crd-16-a), [CRD 16(l)](../acts/eu-consumer.md#crd-16-l), [CRD 16(m)](../acts/eu-consumer.md#crd-16-m), [C-234-25 operative part](../acts/forms-signatures.md#c-234-25-operative-part), [CRD 16(c)](../acts/eu-consumer.md#crd-16-c), [CRD 16(d)-(e)](../acts/eu-consumer.md#crd-16-d-e)
 
 ## Instructions
 
@@ -49,8 +49,8 @@ Law: [CRD 11a(1)](../acts/eu-consumer.md#crd-11a-1), [CRD 11a(2)](../acts/eu-con
 
 `<!-- receipt -->`
 
-- What was withdrawn, the date and the time received, what is refunded and by when.
+- What the person wrote, the date and the time received: the law wants these on something they can keep. Then what is refunded and by when.
 
-> We received your withdrawal from [[contract]] on [[date]] at [[time]]. We will refund [[amount]] to [[means of payment]] by [[date]].
+> We received your withdrawal from [[contract]] on [[date]] at [[time]]. You wrote: [[the statement]]. We will refund [[amount]] to [[means of payment]] by [[date]].
 
 Law: [CRD 11a(4)](../acts/eu-consumer.md#crd-11a-4), [CRD 13(1)](../acts/eu-consumer.md#crd-13-1)

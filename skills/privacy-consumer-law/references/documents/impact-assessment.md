@@ -12,7 +12,7 @@
 
 `<!-- needed -->`
 
-- The nine criteria one by one, the three compulsory cases, the national list. The answer in writing also when it is no.
+- The nine criteria one by one, the three compulsory cases, the national list. Write the answer also when it is no: it is the authorities' advice and your proof.
 
 Law: [GDPR 35(1)](../acts/eu-privacy.md#gdpr-35-1), [GDPR 35(3)](../acts/eu-privacy.md#gdpr-35-3), [GDPR 35(4)](../acts/eu-privacy.md#gdpr-35-4), [WP248 III.B.a](../acts/eu-privacy.md#wp248-iii-b-a)
 

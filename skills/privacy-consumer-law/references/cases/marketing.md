@@ -39,13 +39,6 @@ Generated from the data files: do not edit.
   - Do: Enforce objections in the system, with a suppression list checked by every campaign tool, instead of relying on staff to remember.
   - Court of Justice of the EU, C-741/21 · GDPR Art. 21, 29 and 82 · [source](https://publications.europa.eu/resource/cellar/bf026a15-f7e2-11ee-a251-01aa75ed71a1.0010.05/DOC_1), read 2026-12-29
   - «it is not sufficient for the controller, in order to be exempted from liability under paragraph 3 of that article, to claim that the damage in question was caused by the failure of a person acting under his or her authority»
-- not named by the authority (social media competitions, DK, 2024) [unknown] `cases/north/63`
-  - Asked: May a social media competition require participants to tag friends?
-  - What: Competitions that required entrants to tag friends, or to tell them in comments, fell under the spam ban.
-  - Why: A tag sends a notification, which is electronic mail to someone who did not ask for it.
-  - Do: Do not build contests or referral features that require users to tag or message others.
-  - Forbrugerombudsmanden, Årsberetning 2024 · Markedsføringsloven § 10 · [source](https://forbrugerombudsmanden.dk/media/bltmetpg/forbrugerombudsmandens-aarsberetning-2024-wa.pdf), read 2026-12-29
-  - «Konkurrencer på sociale medier med krav om tagging er derfor omfattet af spamforbuddet.»
 - P2P Alliance (messaging platforms, US, 2020-06-25) [unknown] `cases/us/84`
   - Asked: Are texts sent one by one from a peer-to-peer platform covered by the autodialer rules?
   - What: The FCC bureau clarified that a texting platform which needs a person to send each message one by one is not an autodialer.
@@ -63,7 +56,7 @@ Generated from the data files: do not edit.
 
 ## Done right
 
-- SOLOCAL MARKETING SERVICES (direct marketing, FR, 2026-09-17) `cases/west/21`
+- SOLOCAL MARKETING SERVICES (direct marketing, FR, 2026-09-17) [unknown] `cases/west/21`
   - What: The company set up checks of its partners' consent forms and the CNIL closed the injunction; the EUR 900 000 fine stayed.
   - Why: Buying leads requires being able to verify and prove the consent.
   - Do: Build a review of every lead source form, automated plus human, before importing contacts.
@@ -75,8 +68,8 @@ Generated from the data files: do not edit.
   - Do: You may e-mail your own account holders about similar services if you gave a free, easy way to object at collection and in every message.
   - Court of Justice of the EU, C-654/23 · Directive 2002/58 Art. 13(1) and (2); GDPR Art. 95 · [source](https://publications.europa.eu/resource/cellar/efe59dec-c073-11f0-a612-01aa75ed71a1.0006.05/DOC_1), read 2026-12-29
   - «constitutes a use of electronic mail ‘for the purposes of direct marketing’ for ‘similar products or services’ within the meaning of that provision»
-- not named by the authority (online comparison service, CZ, 2025) [unknown] `cases/east/63`
-  - What: It mailed its own registered customers about every two weeks with relevant content; checked campaigns met all the legal conditions.
+- not named by the authority (online comparison service, CZ, 2025) [unknown] `cases/east/62`
+  - What: It mailed its own registered customers about every two weeks under the customer exception. The checked campaigns met the rules on message content; at registration people could not refuse, and the authority recommended adding that choice.
   - Why: The customer exception applied. The one gap: people could not refuse at registration, and the authority recommended adding that choice.
   - Do: You may email customers about your own similar services, but put the opt-out box on the sign-up form and in every message.
   - ÚOOÚ, UOOU-01091/25 · Act 480/2004, § 7(3)-(4) · [source](https://uoou.gov.cz/cinnost/ochrana-osobnich-udaju/ukoncene-kontroly/kontroly-za-rok-2025/kontroly-za-rok-2025/obchodni-spolecnost-uoou-0109125), read 2026-12-29
@@ -108,25 +101,25 @@ Generated from the data files: do not edit.
   - Do: Keep one suppression list checked by every channel and every call-centre vendor before sending.
   - ANSPDCP · Art. 21 GDPR · [source](https://www.dataprotection.ro/?page=Comunicat_Presa_08_09_2026&lang=ro), read 2026-12-29
   - «persoana vizată a continuat să primească apeluri telefonice și SMS-uri nesolicitate»
-- not named by the authority (telecom company, LU, 2026-06-15), **EUR 19 000** [unknown] `cases/west/68`
-  - What: Marketing kept arriving after repeated objections because of a technical fault, and replying STOP to SMS did not stop emails.
+- not named by the authority (telecom company, LU, 2026-06-15), **EUR 19 000** [unknown] `cases/west/67`
+  - What: Marketing kept arriving by SMS and email for years despite repeated objections; the company blamed technical bugs, including STOP requests not honoured after a year.
   - Why: An objection to direct marketing must stop it, on every channel.
   - Do: Store one suppression flag per person checked by every sending channel, and test it.
   - CNPD, 5FR/2026 · Art. 21(2) and (3) GDPR · [source](https://cnpd.public.lu/content/dam/cnpd/fr/decisions-fr/2026/dlibration-n5fr-2026.pdf), read 2026-12-29
   - «19.000 EUR (dix-neuf mille euros)»
-- SIA OC VISION (optician, LV, 2026-02-05) [unknown] `cases/east/68`
+- SIA OC VISION (optician, LV, 2026-02-05) [unknown] `cases/east/67`
   - What: An optician phoned customers to remind them of eye checks, without provable consent. It was ordered to fix its legal bases, consent records and privacy policy.
   - Why: A check-up reminder is commercial communication, not protection of vital interests, and consent evidence was deleted before the calls stopped.
   - Do: Treat service reminders that sell a visit as marketing: require recorded consent and keep the proof as long as you use it.
   - Datu valsts inspekcija, 2-2.2/5 · GDPR Art. 5(1)(a), 5(2), 6(1)(a), 9(2)(a); Latvian Information Society Services Law · [source](https://www.dvi.gov.lv/lv/media/4724/download?attachment), read 2026-12-29
   - «Atgādinājums par redzes pārbaudi ir komerciāls paziņojums, kura mērķis ir veicināt pakalpojuma izmantošanu»
-- not named by the authority (insurance company, MT, 2026) [unknown] `cases/east/52`
-  - What: After an earlier decision a vendor phoned the same man again; his number had stayed on the call lists.
-  - Why: The company had not acted on the objection or made compliant arrangements with its processors. It was reprimanded and ordered to fix this.
+- not named by the authority (insurance company, MT, 2026), **EUR 1 000** [unknown] `cases/east/52`
+  - What: After an earlier decision a vendor phoned the same man again; his number had stayed on the call lists. The insurance company was reprimanded, ordered to fix this and given two fines totalling EUR 1,000.
+  - Why: The company kept processing for direct marketing despite his objection, without adequate safeguards and without compliant arrangements with its processors.
   - Do: An objection or erasure must be pushed to every vendor list, and the number suppressed at source.
   - IDPC · Art. 21 GDPR · [source](https://idpc.org.mt/decisions/), read 2026-12-29
   - «by allowing a third-party company to contact him again for marketing purposes»
-- not named by the authority (fitness club, BE, 2026) [unknown] `cases/west/61`
+- not named by the authority (fitness club, BE, 2026) [unknown] `cases/west/60`
   - What: A member ticked 'keep me informed of news by email' for the sports club and then got promotions for the owner's nightclub events.
   - Why: Consent for the club's news did not cover unrelated events, the purposes were not separated and the privacy notice did not cover members; order to comply within one month.
   - Do: Keep one unticked box per marketing purpose, so refusing one does not stop the others.
@@ -156,13 +149,13 @@ Generated from the data files: do not edit.
   - Do: Screen against the opt-out register and check your agencies’ consent evidence yourself.
   - Garante per la protezione dei dati personali, doc. web 10114967 · GDPR arts 6, 7, 28; Codice art. 130 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10114967), read 2026-12-29
   - «debba applicarsi a Energia Pulita la sanzione amministrativa del pagamento di una somma di euro 300.000,00»
-- not named by the authority (accommodation business, CZ, 2025) [unknown] `cases/east/61`
+- not named by the authority (accommodation business, CZ, 2025) [unknown] `cases/east/60`
   - What: It mailed gift-voucher offers to addresses from a bought contact database, some without sender identity or a working unsubscribe.
   - Why: Buying a list does not give consent, and every message must name the sender and allow a working opt-out; 30 complaints started the check.
   - Do: Never upload a bought list into your sending tool; test the unsubscribe link on every campaign.
   - ÚOOÚ, UOOU-05614/24 · Act 480/2004, § 7 · [source](https://uoou.gov.cz/cinnost/ochrana-osobnich-udaju/ukoncene-kontroly/kontroly-za-rok-2025/kontroly-za-rok-2025/obchodni-spolecnost-uoou-0561424), read 2026-12-29
   - «Kontrolovaná osoba se mylně domnívala, že souhlas byl vyřešen v rámci zakoupené databáze.»
-- not named by the authority (photovoltaics company, CZ, 2025) [unknown] `cases/east/62`
+- not named by the authority (photovoltaics company, CZ, 2025) [unknown] `cases/east/61`
   - What: A contractor mailed offers for it to company addresses collected from websites and search engines, without consent.
   - Why: Publicly listed addresses are not consent, and the company answers for what its mailer sends; a sanction was imposed.
   - Do: Do not scrape emails for campaigns, including B2B ones, and check the source of every list your mail vendor uses.
@@ -174,6 +167,12 @@ Generated from the data files: do not edit.
   - Do: Every commercial e-mail, also B2B prospecting, carries a working unsubscribe and a postal address, and the opt-out is kept in one suppression list.
   - FTC · CAN-SPAM Act; FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2024/08/ftc-takes-action-against-security-camera-firm-verkada-over-charges-it-failed-secure-videos-other), read 2026-12-29
   - «flooding prospective customers with a barrage of commercial emails and failing to include the option to unsubscribe or opt-out»
+- not named by the authority (social media competitions, DK, 2024) [unknown] `cases/north/63`
+  - What: A seller of football shirts ran social media competitions that required entrants to tag others, or to tell friends in comments. The Ombudsman found this broke the spam ban and reported the company to the police.
+  - Why: A tag sends a notification, which is electronic mail to someone who did not ask for it.
+  - Do: Do not build contests or referral features that require users to tag or message others.
+  - Forbrugerombudsmanden, Årsberetning 2024 · Markedsføringsloven § 10 · [source](https://forbrugerombudsmanden.dk/media/bltmetpg/forbrugerombudsmandens-aarsberetning-2024-wa.pdf), read 2026-12-29
+  - «Konkurrencer på sociale medier med krav om tagging er derfor omfattet af spamforbuddet.»
 - Accor (hotels, FR, 2022-08-03), **EUR 600 000** [unknown] `cases/eu/37`
   - What: Booking and account forms sent the group newsletter with the consent box pre-ticked, and it failed to honour objections and access requests in time.
   - Why: E-mail marketing needed prior consent, people's rights were not respected and data was not secured. The EDPB had required a more dissuasive fine.

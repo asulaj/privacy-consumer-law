@@ -29,6 +29,7 @@ Generated from tools/software.json: do not edit.
 - `order` The screen before the payment
 - `receipt` Something the buyer can keep
 - `withdrawal` Change one's mind in 14 days
+- `guarantee` When the product does not work
 - `refund` Give the money back
 - `renewal` Trials, renewals and new prices
 - `cancel` Leave
@@ -54,3 +55,6 @@ Generated from tools/software.json: do not edit.
 - `us-subscriptions` Subscriptions and memberships
 - `us-messages` Texts, calls and emails
 - `us-health` Fitness, sleep, cycle, food, body
+- `us-prices` Prices and reviews
+- `us-content` Intimate images published without consent
+- `us-ai` Chatbots and AI

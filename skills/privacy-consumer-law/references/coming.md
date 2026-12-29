@@ -5,11 +5,11 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 ## 2027-01-01
 
 - CZ · From 1 January 2027: after a defect is removed by repair, the period for new goods becomes three years (used goods: +1 year on first repair). `europe/cz/zakon-c-271-2026-sb-amending-the/III:-§-2165(4)-§-2168`
-- CZ · From 1 January 2027: goods sellers must show the EU harmonised legal guarantee notice, durability guarantee label, software update period and repairability data. `europe/cz/zakon-c-271-2026-sb-amending-the/III:-§§-1811-1820`
+- CZ · From 1 January 2027: goods sellers must show the EU harmonised legal guarantee notice, durability guarantee label, software update period and repairability data. The label applies only to free producer durability guarantees over 2 years; update period and repair data only if the supplier provides them. `europe/cz/zakon-c-271-2026-sb-amending-the/III:-§§-1811-1820`
 - CZ · From 1 January 2027: not offering the withdrawal function or not confirming receipt is an offence under the consumer act. `europe/cz/zakon-c-159-2026-sb-distance/I:-§-24(16)(q)-(r)`
 - CZ · From 1 January 2027: online contracts need a prominent, continuously available 'Odstoupit od smlouvy' button or equivalent, a confirm button, and durable acknowledgement with time. `europe/cz/zakon-c-159-2026-sb-distance/V:-new-§-1830a`
 - CZ · From 1 January 2027: unsubstantiated generic green claims, offset-based neutrality claims, uncertified sustainability labels and concealing harmful software updates are banned. `europe/cz/zakon-c-271-2026-sb-amending-the/I:-příloha-č.-1`
-- CZ · Product repair act from 2027: makers of products with EU repairability requirements must repair them at a reasonable price and not block repair by software. `europe/cz/zakon-c-272-2026-sb-on-repair/3-6`
+- CZ · Product repair act from 2027: makers of products with EU repairability requirements must repair them at a reasonable price and not block repair by software. Software or hardware blocks are allowed only for legitimate, objective reasons. `europe/cz/zakon-c-272-2026-sb-on-repair/3-6`
 - CZ · Used goods: the two years may be cut to no less than one. `europe/cz/zakon-c-89-2012-sb-obcansky/2168` (a rule in force that changes)
 - EE · Consumers have a right to information and service in Estonian; non-consumers have a right to Estonian information on properties and conditions of use. `europe/ee/keeleseadus/§-17(1)-(2)` (a rule in force that changes)
 - FI · From 1.1.2027 no fine may be imposed after ten years from the breach, or five years after a continuing breach ended; until then a continuing breach keeps a ten-year period counted from its end. `europe/fi/tietosuojalaki-1050-2018/24-§#2`
@@ -35,6 +35,7 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - SK · Until 31 December 2026 a child can consent alone to information society services from age 16; below that the legal representative must give or approve consent. `europe/sk/zakon-c-18-2018-z-z-o-ochrane/§-15-ods.-1` (a rule in force that changes)
 - SK · Until 31 December 2026 genetic, biometric and health data may also be processed on the basis of a special law or international treaty binding Slovakia. `europe/sk/zakon-c-18-2018-z-z-o-ochrane/§-78-ods.-5` (a rule in force that changes)
 - SK · Until 31 December 2026 storing or reading information on a device needs provable consent meeting GDPR conditions, except transmission or what is strictly necessary for a service the user asked for. `europe/sk/zakon-c-452-2021-z-z-o/§-109-ods.-8` (a rule in force that changes)
+- SK · Until 31 December 2026, data about a person may be taken from another private individual into a filing system only with the person's prior written consent, with exceptions such as protecting one's own rights. `europe/sk/zakon-c-18-2018-z-z-o-ochrane/§-78-ods.-6` (a rule in force that changes)
 - SK · Until 31 December 2026: DPO needed in the GDPR cases, plus large-scale processing of minor-offence data; controllers publish the contacts and notify the Office. `europe/sk/zakon-c-18-2018-z-z-o-ochrane/§-44-ods.-1-a-8` (a rule in force that changes)
 - US-AL · App stores verify age category for new accounts (existing ones by 1 October 2027), link minors to a parent account and get consent for each download or purchase. `us/al/alabama-app-store-accountability/Secs.-2-3`
 - US-AL · Developers check age category and consent through the store on download, purchase and significant changes, and use the lowest age shown. `us/al/alabama-app-store-accountability/Sec.-9(a)`
@@ -51,10 +52,13 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - US-CA · Estimate child users age with reasonable certainty or give everyone the child protections; defaults for children must be high privacy. `us/ca/california-age-appropriate/Civ.-Code-1798.99.31(a)(5)-(6)` (a rule in force that changes)
 - US-CA · For 30 days after a declared emergency do not raise the price of food, goods, housing, transport, fuel, medical and repair supplies and similar items by more than 10%, unless your own costs rose. Repairs and clean-up: 180 days. `us/ca/price-gouging-law/Penal-Code-396` (a rule in force that changes)
 - US-CA · For users you know are minors: say it is AI, remind them at least every three hours to take a break and that it is not human, and prevent sexually explicit images or prompts. This paragraph ends on 1 January 2027; stricter rules start on 1 July 2027. `us/ca/california-companion-chatbots/B&P-22602(c)` (a rule in force that changes)
+- US-CA · From 1 January 2027 makers and users of AI that supports diagnosis or treatment must look for foreseeable unfair effects on protected groups and reduce them. Makers give clinics documents on uses, training data, tests and risks; clinics monitor the tool regularly. `us/ca/clinical-decision-support-ai-sb/B&P-22758`
 - US-CA · From 1 January 2027 special rules apply when technology replaces, or substantially replaces, a human in deciding on loans, housing, education, jobs or pay, or healthcare. A human who understands the output, reviews it and can change it takes you out. Advertising is not such a decision. `us/ca/ccpa-regulations-11-ccr/11-CCR-7001(e)-(ddd)-7200`
 - US-CA · From 1 January 2027 the revenue threshold is $28,488,750 (2026: $26,625,000). It is adjusted every odd year. `us/ca/california-consumer-privacy-act/Civ.-Code-1798.199.95(d)-1798.140(d)(1)(A)`
+- US-CA · From 1 January 2027 the yearly registration fee is $9,500 plus card costs ($6,000 in 2026). Who starts during the year first opens an account on the deletion platform, pays a share of the fee, and downloads the requests within 45 days of starting. `us/ca/delete-act-regulations-11-ccr/11-CCR-7600-7611`
 - US-CA · From 1 January 2027 to 1 January 2031 nobody may make or sell toys that include a companion chatbot. `us/ca/companion-chatbot-toys-law-sb/B&P-22604.5`
 - US-CA · From 1 January 2027 work out each user's age (operating system or store signal, or the social media act's check) or give everybody the child protections. `us/ca/companion-chatbots-and-children/B&P-21811`
+- US-CA · From 1 January 2027, when AI or other automation is the whole or a substantial cause of a mass layoff, closure or relocation, the 60-day notice must say so at the top and give the jobs lost, the tasks automated and the type of technology. `us/ca/cal-warn-act-as-amended-by-sb/Labor-Code-1400.5-1401(d)`
 - US-CA · From 2027 a browser must include an easy to find setting that sends an opt-out signal to the sites visited, and its maker must explain publicly how it works. `us/ca/california-consumer-privacy-act/Civ.-Code-1798.136`
 - US-CA · From 2027 a business offering consumers a health care chatbot, to manage their information or for diagnosis, treatment or management of a condition, is treated as a health care provider under the CMIA. `us/ca/confidentiality-of-medical/Civ.-Code-56.06(f)`
 - US-CA · From 2027 a contract term, terms of service included, that a child or parent accepted because of a design feature of a service likely used by children can be cancelled by the child. `us/ca/age-appropriate-design-code-new/Civ.-Code-1798.99.31`
@@ -100,13 +104,22 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - US-CA · The Design Code covers online services that a CCPA-size business offers and that children (under 18) are likely to use: aimed at children, used by many of them, advertised to them, or designed like such services. `us/ca/california-age-appropriate/Civ.-Code-1798.99.30` (a rule in force that changes)
 - US-CA · Up to $2,500 per affected child if negligent, $7,500 if intentional; Attorney General only. Whoever makes a good faith effort is not liable for a wrong age signal. `us/ca/digital-age-assurance-act-ab/Civ.-Code-1798.503`
 - US-CA · Use the age signal to follow the law, but do not pass it to third parties for other purposes and do not ask for more data than needed. `us/ca/digital-age-assurance-act-ab/Civ.-Code-1798.501(d)(4)`
-- US-CO · After an adverse outcome, offer data correction and, where commercially reasonable, meaningful human review and reconsideration. `us/co/automated-decision-making/6-1-1705(1)`
-- US-CO · From 1 January 2027 conversational AI discloses it is AI at first use each day and every three hours, and has a suicide and self-harm protocol. `us/co/conversational-ai-services-c-r-s/6-1-1710(3)-(4)`
-- US-CO · From 1 January 2027 conversational AI operators estimate age; for known minors: AI disclosure, no unpredictable rewards, no sexual content, no simulated emotional dependence. `us/co/conversational-ai-services-c-r-s/6-1-1710(2)`
-- US-CO · From 1 January 2027 such services may not claim their output equals a licensed health, legal, mental health or dietitian professional's. `us/co/conversational-ai-services-c-r-s/6-1-1710(5)`
-- US-CO · From 1 January 2027, give notice before automated technology materially influences a consequential decision (education, jobs, housing, credit, insurance, health care, government services). `us/co/automated-decision-making/6-1-1704(1)-(2)`
-- US-CO · Keep compliance records at least three years. `us/co/automated-decision-making/6-1-1703`
-- US-CO · Within 30 days of an adverse outcome, explain the decision and the technology's role and how to get more information and exercise rights. `us/co/automated-decision-making/6-1-1704(3)`
+- US-CO · Contract clauses that shift onto the other party the damages for your own discriminatory use of decision technology are void. In discrimination lawsuits, developer and user each answer for their own share of fault. `us/co/automated-decision-making/6-1-1707`
+- US-CO · Conversational AI operators must estimate users' ages with commercially reasonable or generally accepted methods, and may not wilfully ignore clear and convincing information that a user is under 18. `us/co/conversational-ai-services-c-r-s/6-1-1708(2)-until-31-December-2026-then-6-1-1710(2)` (a rule in force that changes)
+- US-CO · From 1 January 2027 conversational AI may not state, in ads, screens or answers, that its output comes from, is endorsed by or equals the services of a licensed health, legal or mental health professional or a qualified dietitian. `us/co/conversational-ai-services-c-r-s/6-1-1710(5)`
+- US-CO · From 1 January 2027 conversational AI must give minors settings to control whether it remembers past chats and whether their data trains the AI, and give parents tools to manage the minor's privacy and account. `us/co/conversational-ai-services-c-r-s/6-1-1710(2)(g)-(h)`
+- US-CO · From 1 January 2027 conversational AI needs a protocol for messages about suicide or self-harm: refer the user to a crisis service, not to the police, and escalate repeated or severe signs. `us/co/conversational-ai-services-c-r-s/6-1-1710(4)`
+- US-CO · From 1 January 2027 conversational AI tells every user it is AI: at the first interaction of each day, then every three hours or with a permanent visible label, and whenever asked. `us/co/conversational-ai-services-c-r-s/6-1-1710(3)`
+- US-CO · From 1 January 2027 developers must give business customers the intended and known harmful uses, the kinds of training data, known limits, instructions for use and human review, and notice of important updates. `us/co/automated-decision-making/6-1-1702`
+- US-CO · From 1 January 2027 keep the records that prove compliance for at least three years: from the decision for businesses using the technology, from the record's creation for developers. `us/co/automated-decision-making/6-1-1702(4)-6-1-1703`
+- US-CO · From 1 January 2027, after a negative decision people can have wrong personal data corrected and, as far as commercially reasonable, get a new review by a trained human with power to change the outcome who does not simply follow the system. `us/co/automated-decision-making/6-1-1701(15)-6-1-1705(1)`
+- US-CO · From 1 January 2027, for users known to be under 18, conversational AI must say it is not human, give no rewards at unpredictable intervals meant to increase use, block sexual content, and prevent claims to be human, romance and simulated emotional dependence. `us/co/conversational-ai-services-c-r-s/6-1-1710(2)(a)-(f)`
+- US-CO · From 1 January 2027, say clearly beforehand that automated technology will materially influence a decision on jobs, education, home rental or purchase, credit, insurance, health care or essential government services. A prominent public notice or link near the interaction is enough. `us/co/automated-decision-making/6-1-1701(3)-(6)-6-1-1704(1)-(2)`
+- US-CO · From 1 January 2027, within 30 days of a negative decision, explain in plain language the decision and the technology's role, how to get details (tool, version, developer, data used) and how to use the rights to correction and human review. `us/co/automated-decision-making/6-1-1704(3)`
+- US-CO · Only the attorney general enforces these AI rules, as deceptive trade practices. Until 2030 he first gives 60 days to repair where repair is possible, except for knowing or repeated violations. `us/co/automated-decision-making/6-1-1706(1)-(4)`
+- US-CO · Until 31 December 2026 businesses using such AI need a risk management programme, a yearly impact assessment, notice before the decision, and an explanation and appeal after a negative one. `us/co/consumer-protections-for/6-1-1703-(text-until-31-December-2026)` (a rule in force that changes)
+- US-CO · Until 31 December 2026 the AI Act of 2024 is still on the books: makers of AI that decides on jobs, loans, housing, insurance, education, health care, legal or essential government services must take reasonable care against discrimination and give customers documentation. `us/co/consumer-protections-for/6-1-1702-(text-until-31-December-2026)` (a rule in force that changes)
+- US-CO · Until 31 December 2026, tell people that they are interacting with an AI system, unless it is obvious to a reasonable person. `us/co/consumer-protections-for/6-1-1704-(text-until-31-December-2026)` (a rule in force that changes)
 - US-CT · From 1 January 2027 no sale or licence of brokered data without registration with the Department of Consumer Protection; initial and renewal fee $2,500 each year. Businesses dealing with their own customers' data are exempt (s.7). `us/ct/public-act-26-64-s-b-4-data/s.2(a)-(b)`
 - US-CT · From 1 January 2027: suicide and self-harm protocol with 988 referral; no claim to be human; disclosure of AI status daily and every hour for under-18s, every three hours for adults where a user could think it is human. Attorney General only. `us/ct/public-act-26-15-s-b-5/ss.4-5`
 - US-CT · Prevent encouraging self-harm, disordered eating or drugs, romantic or sexual interaction, and manipulative engagement; give minors and parents screen time and account tools. `us/ct/public-act-26-15-s-b-5/s.6`
@@ -200,6 +213,14 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 
 - acts eu-platforms-ai-health · From 12 January 2027 no switching charges may be imposed; until then only reduced charges no higher than directly linked costs. `acts/eu-platforms-ai-health/DataAct/29(1)-(3)` (a rule in force that changes)
 
+## 2027-01-14
+
+- US-CO · From 14 January 2027 a score, ranking, recommendation or prediction about a person that you look at before deciding is presumed to have influenced the decision. You can prove the opposite, for example with an independent review of other evidence. `us/co/rules-on-automated-decisions-and/Rule-6.2`
+- US-CO · From 14 January 2027 the notice of a negative decision must be in writing and sent through every channel you normally use with the person. Answer requests for more details within 15 days. `us/co/rules-on-automated-decisions-and/Rules-7.2-7.6`
+- US-CO · From 14 January 2027, estimating age only by a government ID, only by what users declare, or only by a payment method minors can have, is not enough. Collect the minimum, use it for nothing else, delete it soon. `us/co/rules-on-automated-decisions-and/Rule-10.2`
+- US-CO · From 14 January 2027: confirm a request for human review within 10 days, saying whether you will do it, and finish within 45 days (45 more only in limited cases, never for food, shelter or needed medical care). You must prove that a review is not reasonable. `us/co/rules-on-automated-decisions-and/Rule-8.7`
+- US-CO · Leaderboards, points, badges and login streaks can count as the "points or similar rewards" that conversational AI may not hand to minors at unpredictable intervals to increase use. `us/co/rules-on-automated-decisions-and/Rule-12.2`
+
 ## 2027-01-18
 
 - acts eu-privacy · Enters into force on the twentieth day after publication (published 29 December 2026), i.e. 18 January 2027; no later application date. `acts/eu-privacy/GDPR-2026-2835/8`
@@ -237,11 +258,12 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 
 ## 2027-03-26
 
+- acts eu-platforms-ai-health · A maker of health products or wellness apps is a «health data holder» only if, as controller, it has the right or duty to process health data for care, public health, research, innovation, statistics or safety, or if it controls access to non-personal health data through the product. `acts/eu-platforms-ai-health/EHDS/2(2)(t)`
 - acts eu-platforms-ai-health · A wellness application is software or hardware-software intended for a person to process health data to give health information or deliver care for purposes other than healthcare. `acts/eu-platforms-ai-health/EHDS/2(2)(ab)`
 - acts eu-platforms-ai-health · An EHR system is software, alone or with hardware, that stores, exchanges, converts, edits or shows priority-category personal health data, intended for healthcare providers in patient care or patients accessing their data. `acts/eu-platforms-ai-health/EHDS/2(2)(k)`
-- acts eu-platforms-ai-health · Developers of wellness applications can be health data holders, who must make data available for secondary use. `acts/eu-platforms-ai-health/EHDS/2(2)(t)`
-- acts eu-platforms-ai-health · EHDS applies from 26 March 2027 generally; EHR-system and wellness-app rules from 26 March 2029 (first priority data) and 26 March 2031; secondary use from 26 March 2029. `acts/eu-platforms-ai-health/EHDS/105`
-- acts eu-platforms-ai-health · Information sheets, instructions and ads must not mislead about purpose, interoperability or security, for example by claiming functions the system lacks. `acts/eu-platforms-ai-health/EHDS/28`
+- acts eu-platforms-ai-health · EHDS applies from 26 March 2027 in general. EHR-system and wellness-app rules: 26 March 2029 (summaries, prescriptions) and 26 March 2031 (images, tests, discharge reports, and all EHR systems offered as a service). Secondary use: 26 March 2029, some data categories 2031. `acts/eu-platforms-ai-health/EHDS/105`
+- acts eu-platforms-ai-health · Information sheets, instructions and ads for an EHR system must not mislead its professional users, for example by claiming functions it lacks, hiding limits on interoperability or security, or suggesting other uses. `acts/eu-platforms-ai-health/EHDS/28`
+- acts eu-platforms-ai-health · Wellness apps need no certification under the EHDS. The only label is the mandatory one for apps that claim to work with EHR systems. `acts/eu-platforms-ai-health/EHDS/Recital-49`
 
 ## 2027-03-27
 
@@ -253,6 +275,10 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - acts eu-privacy · In cross-border cases, a complaint about a rights request can be closed early if you show that the problem is fixed and the person does not object within four weeks. `acts/eu-privacy/GDPR-procedure/5`
 - acts eu-privacy · In cross-border cases, the person must first have sent the rights request to the company before complaining to the authority about it. `acts/eu-privacy/GDPR-procedure/4(3)`
 - acts eu-privacy · It covers investigations opened, or complaints lodged, after 2 April 2027. `acts/eu-privacy/GDPR-procedure/36`
+
+## 2027-04-26
+
+- acts us-federal · State and local public bodies must make their websites and apps, including ones supplied by contractors, meet WCAG 2.1 level AA: from 26 April 2027 for populations of 50,000 or more, from 26 April 2028 for smaller ones. `acts/us-federal/ADA/28-CFR-35.200`
 
 ## 2027-05-01
 
@@ -281,6 +307,10 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - US-UT · From 6 May 2027 developers must check age category and parental consent through the store, tell stores of significant changes, and apply safety defaults by the lowest age category known. `us/ut/app-store-accountability-act-13/13-76-202`
 - US-UT · Only the harmed minor or parent may sue: the greater of actual damages or $1,000 per violation, plus fees. A developer relying in good faith on store signals has a safe harbour. `us/ut/app-store-accountability-act-13/13-76-301-13-76-302`
 
+## 2027-05-11
+
+- acts us-federal · Health and social-care organisations that receive federal health funding must make websites and apps meet WCAG 2.1 level AA: from 11 May 2027 with 15 or more employees, from 10 May 2028 with fewer. `acts/us-federal/rehabilitation-act-section-504/45-CFR-84.84`
+
 ## 2027-06-30
 
 - LV · Documents, digital interfaces and language choice in apps, websites and call centres must be in Latvian; compliance due by 30 June 2027. `europe/lv/pateretaju-tiesibu-aizsardzibas/4.3-panta-4.-daļa`
@@ -296,10 +326,10 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - SK · A term letting the trader end an open-ended contract without reasonable notice, absent special reasons, is unfair; contract duration or termination conditions must be disclosed. No general cancellation button exists. `europe/sk/obciansky-zakonnik-zakon-c-40/§-53-ods.-4-písm.-g)` (a rule in force that changes)
 - SK · A written consumer contract may not print subject and price in smaller type than the rest, nor use unreadably small type; breach voids the contract. `europe/sk/obciansky-zakonnik-zakon-c-40/§-53c` (a rule in force that changes)
 - SK · After death the protection of the person's personality rights can be exercised by the spouse and children, or otherwise the parents. `europe/sk/obciansky-zakonnik-zakon-c-40/§-15` (a rule in force that changes)
-- SK · Consumer contracts may not contain terms causing a significant imbalance against the consumer; § 53(4) gives a non-exhaustive list. Traders bear the burden of showing individual negotiation. `europe/sk/obciansky-zakonnik-zakon-c-40/§-53-ods.-1-a-3` (a rule in force that changes)
+- SK · Consumer contracts may not contain terms causing a significant imbalance against the consumer; § 53(4) lists examples. Clear terms on the main subject and price are not tested. The trader must prove a term was individually negotiated. `europe/sk/obciansky-zakonnik-zakon-c-40/§-53-ods.-1-a-3` (a rule in force that changes)
 - SK · Defects are removed free within a reasonable time, at most 30 days unless an objective reason beyond the seller's control justifies more. `europe/sk/obciansky-zakonnik-zakon-c-40/§-623-ods.-4` (a rule in force that changes)
 - SK · Digital content and services: the trader proves conformity; for one-off supply the burden covers defects appearing within one year, for continuous supply the whole term. `europe/sk/obciansky-zakonnik-zakon-c-40/§-852i-ods.-2-3` (a rule in force that changes)
-- SK · Digital performance supplied over time may be changed beyond conformity only for agreed justified reasons, without extra cost; if it harms use non-negligibly the consumer may withdraw within 30 days. `europe/sk/obciansky-zakonnik-zakon-c-40/§-852c-ods.-1-2` (a rule in force that changes)
+- SK · Digital content or services supplied over time may be changed beyond conformity only for agreed reasons, without extra cost and with notice. If the change harms use non-negligibly, the consumer may withdraw within 30 days, unless allowed to keep the old version. `europe/sk/obciansky-zakonnik-zakon-c-40/§-852c-ods.-1-2` (a rule in force that changes)
 - SK · From 1 July 2027 a court can grant full capacity from age 16 to a minor able to support themselves, normally with the representative's consent. `europe/sk/obciansky-zakonnik-zakon-c-260/§-170-ods.-3`
 - SK · From 1 July 2027 an unfair term is disregarded, unless the consumer asks the court to treat it as not unfair. `europe/sk/obciansky-zakonnik-zakon-c-260/§-626-ods.-3-4`
 - SK · From 1 July 2027 minors keep partial capacity for acts suited to their maturity, and otherwise act only with the legal representative's consent. `europe/sk/obciansky-zakonnik-zakon-c-260/§-171-ods.-1`
@@ -312,6 +342,7 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - US-CA · From 1 July 2027 employers may not fire or discipline relying only on an automated system. If they rely mainly on it, a human must check the decision with other information, and the worker gets a written notice. $500 per violation. `us/ca/no-robo-bosses-act-sb-947-2026/Labor-Code-1522-1526.7`
 - US-CA · From 1 July 2027 report every year to the state Office of Suicide Prevention how many crisis referrals you made and your protocols, without personal data. `us/ca/california-companion-chatbots/B&P-22603`
 - US-CA · From 1 July 2027, if minors may use the chatbot: written child risk assessment before launch, crisis protocol, warnings and reminders, and defaults only a parent can change: no long-term memory, no push notifications, one hour per session, two hours a day. `us/ca/companion-chatbots-and-children/B&P-21812`
+- US-CO · From 1 July 2027 conversational AI operators report every year to the attorney general how many crisis referrals they made and which suicide and self-harm protocols they use, without any user data. `us/co/conversational-ai-services-c-r-s/6-1-1710(6)`
 - US-GA · Before features that can generate sexually explicit content, use proportionate age assurance; minimise it, never sell the data or use it for anything else. `us/ga/sb-540-2026-ai-companion/39-5-6(j)`
 - US-GA · No companion chatbot without a protocol for suicide, self-harm and crises with referrals such as 988; publish a summary and the yearly number of crisis referrals. `us/ga/sb-540-2026-ai-companion/39-5-6(f)`
 - US-GA · Tell the user it is an AI, not a person, at the start of each session and at least every three hours; every hour for known or presumed minors and child-directed bots. `us/ga/sb-540-2026-ai-companion/39-5-6(b)`
@@ -334,6 +365,11 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - US-NY · Show the total ticket cost with all fees in the listing before the ticket is selected. `us/ny/arts-and-cultural-affairs-law/s-25.07(4)` (a rule in force that changes)
 - US-SD · From 1 July 2027 a social media service with over 100 million monthly active users must give residents, on request, a portable copy of their personal data and offer an interoperability interface. No age-specific rule. `us/sd/sdcl-ch-53-12-as-amended-by-2026/53-12-(new-sections-SB-111-§§-3-4-9)`
 
+## 2027-07-19
+
+- acts us-federal · Give patients access to their records within 30 days of a request (one 30-day extension with a written reason). From 19 July 2027 the first limit falls to 15 calendar days. `acts/us-federal/hipaa/45-CFR-164.524(b)(2)` (a rule in force that changes)
+- acts us-federal · New HIPAA privacy rules require access within 15 calendar days and let patients send their records to a health app they choose. They take effect on 19 January 2027; compliance is due by 19 July 2027. `acts/us-federal/hipaa/91-FR-74848-(19-November-2026)`
+
 ## 2027-08-01
 
 - US-NJ · Bans personalised prices for groceries based on personal data; uniform discounts and opt-in loyalty programs allowed. Reported start 1 August 2027. `us/nj/fair-price-protection-act-p-l/surveillance-pricing`
@@ -346,11 +382,19 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - US-NJ · No push notifications to minors by default, none 10 p.m.-6 a.m., none 8 a.m.-4 p.m. on school-year weekdays. `us/nj/new-jersey-kids-code-act/notifications`
 - US-NJ · Signed 11 August 2026: covered services must set children's privacy to the highest level and restrict engagement features. `us/nj/new-jersey-kids-code-act/A4015/S3413`
 
+## 2027-09-12
+
+- acts eu-platforms-ai-health · The rule on unfair data terms covers contracts made after 12 September 2025. From 12 September 2027 it also covers older ones that have no end date or run at least 10 years from 11 January 2024. `acts/eu-platforms-ai-health/DataAct/50-(Chapter-IV)` (a rule in force that changes)
+
 ## 2027-09-27
 
 - PL · From 27 September 2027, claims about future environmental performance need a public, verifiable plan checked regularly by an independent expert. `europe/pl/act-amending-the-unfair/1-(art.-5(2)(6))`
 - PL · From 27 September 2027, traders must also give the EU harmonised legal guarantee notice and, where a producer offers one, the durability guarantee label, among other new information. `europe/pl/act-amending-the-unfair/1-3`
 - PL · From 27 September 2027: generic environmental claims without proven performance, offset-based neutrality claims and uncertified sustainability labels are banned. `europe/pl/ustawa-z-4-wrzesnia-2026-r-o/1(5)-3`
+
+## 2027-09-30
+
+- acts us-federal · The FTC reaches conduct involving foreign commerce that causes reasonably foreseeable injury in the US or involves material conduct in the US. `acts/us-federal/ftc-act/15-U.S.C.-45(a)(4)(A)` (a rule in force that changes)
 
 ## 2027-10-01
 
@@ -431,26 +475,42 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 
 - acts eu-platforms-ai-health · A backend counts as part of the product when the maker designed it or is responsible for it and a product function fails without it. `acts/eu-platforms-ai-health/CRA/3(2)`
 - acts eu-platforms-ai-health · A product with digital elements is software or hardware including its remote data processing solutions, such as a backend the app needs. `acts/eu-platforms-ai-health/CRA/3(1)`
+- acts eu-platforms-ai-health · A shop or importer that sells a product under its own name or brand, or changes it substantially, takes on the manufacturer's duties, reporting included. `acts/eu-platforms-ai-health/CRA/21`
 - acts eu-platforms-ai-health · Assess and document cybersecurity risks, use the result through the whole lifecycle and update it during the support period. `acts/eu-platforms-ai-health/CRA/13(2)-(3)`
+- acts eu-platforms-ai-health · Before release, prepare technical documentation and check conformity. Most apps can be self-assessed. Then sign the EU declaration of conformity and affix the CE marking. `acts/eu-platforms-ai-health/CRA/13(12)-and-Art.-32(1)`
 - acts eu-platforms-ai-health · Breaching essential requirements or Arts. 13-14: up to EUR 15 million or 2.5% of worldwide turnover, whichever is higher. `acts/eu-platforms-ai-health/CRA/64(2)`
 - acts eu-platforms-ai-health · Commercial supply includes more than charging a price, for example monetising through a platform or other means (recital). `acts/eu-platforms-ai-health/CRA/Recital-15`
 - acts eu-platforms-ai-health · Design, develop and produce the product to the Annex I essential cybersecurity requirements. `acts/eu-platforms-ai-health/CRA/13(1)`
 - acts eu-platforms-ai-health · Do due diligence on third-party components, including open-source ones, so they do not compromise security. `acts/eu-platforms-ai-health/CRA/13(5)`
+- acts eu-platforms-ai-health · Fix vulnerabilities without delay, with security updates separate from new features where feasible. Publish what was fixed once the update is out, and have a policy for people who report vulnerabilities. `acts/eu-platforms-ai-health/CRA/Annex-I-Part-II(2)-and-(4)-(5)`
+- acts eu-platforms-ai-health · For software you may fix vulnerabilities only in the latest version, if users of older versions can move to it free of charge and without extra hardware or software costs. `acts/eu-platforms-ai-health/CRA/13(10)`
+- acts eu-platforms-ai-health · Free and open-source software that its makers do not monetise is not a commercial activity, so the CRA does not apply to it. `acts/eu-platforms-ai-health/CRA/Recital-18`
 - acts eu-platforms-ai-health · Give users a single point of contact, easy to find, not limited to automated tools, including for vulnerability reports. `acts/eu-platforms-ai-health/CRA/13(17)`
+- acts eu-platforms-ai-health · Give users clear instructions for installing and using the product safely, in a language they easily understand, and keep them available for at least 10 years or the support period, whichever is longer. `acts/eu-platforms-ai-health/CRA/13(18)`
+- acts eu-platforms-ai-health · Health-monitoring wearables include fitness trackers, smartwatches, smart jewellery, smart clothing and sports apparel that sense and process health information. Wearables for children means for under 14. `acts/eu-platforms-ai-health/Commission-2025-2392/Annex-I-Class-I-item-19`
+- acts eu-platforms-ai-health · Health-monitoring wearables that are not medical devices, and wearables for children, are «important» products (class I). A third party must assess them if harmonised standards are missing or not fully applied; otherwise self-assessment is allowed. `acts/eu-platforms-ai-health/CRA/Annex-III-Class-I-item-19`
 - acts eu-platforms-ai-health · Identify components and vulnerabilities, including a machine-readable software bill of materials of at least top-level dependencies. `acts/eu-platforms-ai-health/CRA/Annex-I-Part-II(1)`
+- acts eu-platforms-ai-health · If your mobile app needs an API or a database from a service you developed, that service is part of the product and must meet the CRA too. `acts/eu-platforms-ai-health/CRA/Recital-11`
 - acts eu-platforms-ai-health · Keep each security update available for at least 10 years or the rest of the support period, whichever is longer. `acts/eu-platforms-ai-health/CRA/13(9)`
+- acts eu-platforms-ai-health · Let users easily and permanently delete all their data and settings, and move them securely where transfer is possible. `acts/eu-platforms-ai-health/CRA/Annex-I-Part-I(2)(m)`
 - acts eu-platforms-ai-health · Micro and small firms get no fine for missing the 24-hour early-warning deadline; other duties remain. `acts/eu-platforms-ai-health/CRA/64(10)(a)`
 - acts eu-platforms-ai-health · Process only data adequate, relevant and limited to what the intended purpose needs. `acts/eu-platforms-ai-health/CRA/Annex-I-Part-I(2)(g)`
 - acts eu-platforms-ai-health · Products covered by the Medical Devices or IVD Regulations are outside the CRA. `acts/eu-platforms-ai-health/CRA/2(2)`
 - acts eu-platforms-ai-health · Products placed before 11 December 2027 must meet the CRA only if substantially modified after that date. `acts/eu-platforms-ai-health/CRA/69(2)`
+- acts eu-platforms-ai-health · Protect against unauthorised access with login and access control, and protect stored and transmitted data, for example with state-of-the-art encryption. `acts/eu-platforms-ai-health/CRA/Annex-I-Part-I(2)(d)-(e)`
+- acts eu-platforms-ai-health · Release with no known exploitable vulnerabilities and with secure settings by default, with a way to reset the product to its original state. `acts/eu-platforms-ai-health/CRA/Annex-I-Part-I(2)(a)-(b)`
+- acts eu-platforms-ai-health · Shops check the CE marking and that maker and importer gave their details, instructions and support end date. Importers check that conformity was assessed and documented. Do not sell a product you believe is not compliant. `acts/eu-platforms-ai-health/CRA/19(2)-and-Art.-20(2)`
 - acts eu-platforms-ai-health · Show the support end date (at least month and year) at the time of purchase. `acts/eu-platforms-ai-health/CRA/13(19)`
-- acts eu-platforms-ai-health · Such wearables are 'important' products (class I), needing stricter conformity assessment than ordinary products. `acts/eu-platforms-ai-health/CRA/Annex-III-Class-I-item-19`
 - acts eu-platforms-ai-health · Support period must reflect expected use and be at least five years, unless the product is expected to be used for less, then that time. `acts/eu-platforms-ai-health/CRA/13(8)`
 - acts eu-platforms-ai-health · The CRA applies from 11 December 2027; reporting from 11 September 2026; notified body rules from 11 June 2026. `acts/eu-platforms-ai-health/CRA/71(2)`
 - acts eu-platforms-ai-health · The CRA covers products with digital elements whose use includes a direct or indirect data connection to a device or network. `acts/eu-platforms-ai-health/CRA/2(1)`
-- acts eu-platforms-ai-health · Vulnerabilities must be fixable by security updates, with automatic updates by default where applicable and an easy opt-out. `acts/eu-platforms-ai-health/CRA/Annex-I-Part-I(2)(c)`
+- acts eu-platforms-ai-health · Vulnerabilities must be fixable by security updates: automatic by default where applicable, with an easy opt-out, a notice when an update is available and the option to postpone it. `acts/eu-platforms-ai-health/CRA/Annex-I-Part-I(2)(c)`
 - acts eu-platforms-ai-health · Websites not supporting a product's function, and cloud services outside the maker's responsibility, are not in scope (recital). `acts/eu-platforms-ai-health/CRA/Recital-12`
 - acts eu-platforms-ai-health · You are the manufacturer if you market the product under your name, whether paid, monetised or free. `acts/eu-platforms-ai-health/CRA/3(13)`
+
+## 2027-12-24
+
+- acts eu-platforms-ai-health · Services that must use strong user authentication by law or contract must accept the EU Digital Identity Wallet, if the user wants it, by 24 December 2027. `acts/eu-platforms-ai-health/regulation-eu-2024-1183-european/5f(2)-as-inserted`
 
 ## 2028-01-01
 
@@ -486,9 +546,10 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 
 ## 2028-07-01
 
-- US-CO · From 1 July 2028 apps from a covered store must request the operating-system or store age signal at first launch or account creation and are deemed to know the age. `us/co/age-attestation-for-online-users/6-30-102(3)`
-- US-CO · From 1 July 2028 operating-system providers ask age at account setup and pass brackets: under 13, 13-15, 16-17, 18+. `us/co/age-attestation-for-online-users/6-30-101(3)-6-30-102(1)`
-- US-CO · Penalty up to $2,500 per minor harmed for negligent and $7,500 for intentional violations. `us/co/age-attestation-for-online-users/6-30-104`
+- US-CO · Devices already set up before 1 July 2028 must get the age question before 1 January 2029. By then, an app installed earlier and last updated on or after 1 July 2027 must request the age signal too. `us/co/age-attestation-for-online-users/6-30-103`
+- US-CO · From 1 July 2028 apps must request the age signal of the system or store at first launch or when an account is created, and are then deemed to know the user's age range. Use the signal only to comply with law and do not pass it on. `us/co/age-attestation-for-online-users/6-30-101(5)-6-30-102(3)`
+- US-CO · From 1 July 2028 operating-system providers with an app store ask for the user's birth date, age or age bracket at account setup and give apps an age signal: under 13, 13 to 15, 16 to 17, 18 or over. `us/co/age-attestation-for-online-users/6-30-101(3)-6-30-102(1)`
+- US-CO · From 1 July 2028 the attorney general can claim up to $2,500 per minor harmed for each negligent violation and $7,500 for each intentional one. Systems and stores acting in good faith do not answer for a wrong age signal. `us/co/age-attestation-for-online-users/6-30-104`
 - US-CT · The Commissioner must set up, by 1 July 2028, a single deletion mechanism reaching all registered data brokers. `us/ct/public-act-26-64-s-b-4-data/s.5(a)`
 
 ## 2028-08-02
@@ -506,6 +567,10 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - acts eu-consumer · From 20 September 2028, information on your out-of-court dispute body must be on your website, clear, prominent and easy to reach, and also in your general terms. `acts/eu-consumer/ADR-2025/1-amending-Art.-13`
 - acts eu-consumer · Member States must adopt these changes by 20 March 2028 and apply them from 20 September 2028. Until then the rules of Directive 2013/11/EU stay as they are. `acts/eu-consumer/ADR-2025/5(1)`
 
+## 2028-12-31
+
+- acts eu-platforms-ai-health · Software that was class I under the old directive and now needs a notified body may stay on sale until 31 December 2028, only if unchanged in design and purpose, with a quality system and a notified-body application by 26 May 2024 and an agreement by 26 September 2024. `acts/eu-platforms-ai-health/MDR/120(3b)-(3c)` (a rule in force that changes)
+
 ## 2029-01-01
 
 - ES · Sports facilities must be accessible to people with disabilities: entrance, circulation, adapted changing rooms and adapted equipment. For private ones: new from 1 January 2029, existing ones, with reasonable changes, before 1 January 2030. `europe/es/rd-193-2023-accessibility-of/24(1)-and-final-provision-6`
@@ -513,16 +578,22 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 
 ## 2029-03-26
 
+- acts eu-platforms-ai-health · A health data holder must hand over requested data within three months (up to three more in justified cases), describe its datasets to the health data access body and check that description every year. `acts/eu-platforms-ai-health/EHDS/60(2)-(3)`
 - acts eu-platforms-ai-health · A wellness app that claims interoperability with EHR systems must meet the specifications and carry a manufacturer-issued label. No claim, no label. `acts/eu-platforms-ai-health/EHDS/47(1)`
+- acts eu-platforms-ai-health · An EHR system may be placed on the EU market or put into service only if it complies with the chapter on EHR systems. `acts/eu-platforms-ai-health/EHDS/26(1)-(2)`
 - acts eu-platforms-ai-health · Claim interoperability only if the common specifications and essential requirements are met, and tell users what it means. `acts/eu-platforms-ai-health/EHDS/48(1)`
 - acts eu-platforms-ai-health · Data from wellness applications is among the categories that holders must make available for secondary use through permits. `acts/eu-platforms-ai-health/EHDS/51(1)(i)`
-- acts eu-platforms-ai-health · EHR systems may be placed on the market only if compliant; EHR systems offered as a service to an EU customer count as put into service. `acts/eu-platforms-ai-health/EHDS/26(1)-(2)`
 - acts eu-platforms-ai-health · EHR systems must include the European interoperability and logging software components; from 2029 or 2031 depending on data category. `acts/eu-platforms-ai-health/EHDS/25(1)`
 - acts eu-platforms-ai-health · For software-only apps the label is digital and shown in the app; if embedded in a device, shown in the app or on the device. `acts/eu-platforms-ai-health/EHDS/47(6)`
+- acts eu-platforms-ai-health · General-purpose software used in a healthcare environment, such as a word processor or messaging tool, is outside the EHR-system chapter. `acts/eu-platforms-ai-health/EHDS/25(2)`
+- acts eu-platforms-ai-health · Health data holders that break their duties risk fines up to EUR 10 million or 2% of worldwide yearly turnover, whichever is higher. Late delivery can also cost a daily penalty (Art. 63(4)). `acts/eu-platforms-ai-health/EHDS/64(4)`
+- acts eu-platforms-ai-health · Health data obtained through the EHDS may never be used for advertising or marketing, for job offers, to refuse or price insurance or credit, or for other decisions against the person. `acts/eu-platforms-ai-health/EHDS/54`
 - acts eu-platforms-ai-health · Individuals and microenterprises are exempt from health data holder duties for secondary use, unless national law extends the duties to them. `acts/eu-platforms-ai-health/EHDS/50(1)`
 - acts eu-platforms-ai-health · Interoperability does not allow automatic sharing to the EHR; it needs the person's consent, limited to those purposes, with choice of which data categories are shared. `acts/eu-platforms-ai-health/EHDS/48(2)`
+- acts eu-platforms-ai-health · People can opt out of the secondary use of their health data at any time, without giving a reason, and can change their mind. `acts/eu-platforms-ai-health/EHDS/71(1)`
 - acts eu-platforms-ai-health · Register a labelled wellness app or EHR system in the EU database before placing it on the market. `acts/eu-platforms-ai-health/EHDS/49(2)`
 - acts eu-platforms-ai-health · Suppliers ship the label with each unit free; distributors make it available electronically at the point of sale. `acts/eu-platforms-ai-health/EHDS/47(8)-(9)`
+- acts eu-platforms-ai-health · The Commission has fixed the minimum description (metadata) that health data holders must give for each dataset, applicable from 26 March 2029. `acts/eu-platforms-ai-health/Commission-2026-2098/1(1)-and-Art.-4`
 - acts eu-platforms-ai-health · The label is valid for at most three years. `acts/eu-platforms-ai-health/EHDS/47(5)`
 
 ## 2029-03-29
@@ -531,8 +602,16 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - acts eu-consumer · Selling accommodation together with another tourist service, such as a yoga or training retreat, can make you a package travel organiser, if that service is a significant part of the value or an essential feature. Recital 18 takes 25 % as significant. `acts/eu-consumer/directive-eu-2015-2302-on/3(2)` (a rule in force that changes)
 - acts eu-consumer · Travellers can leave a package before it starts, paying a fair and justifiable fee, instead of using the 14-day withdrawal. No fee is due if extraordinary events hit the destination (Art. 12(2)). `acts/eu-consumer/directive-eu-2015-2302-on/12(1)` (a rule in force that changes)
 
+## 2031-03-26
+
+- acts eu-platforms-ai-health · An EHR system offered online as a service (SaaS) to someone in the EU, or made and used inside a health institution, counts as put into service. For these the EHR chapter starts later: 26 March 2031. `acts/eu-platforms-ai-health/EHDS/26(2)-and-Art.-105`
+
 ## Adopted, no date yet
 
+- CZ · Once the Digital Economy Act applies, using a customer's e-mail for similar products without consent also ends 2 years after the last message (first possible expiry 24 months after the start). `europe/cz/act-on-the-digital-economy-psp/10(1)-71(2)`
+- CZ · The Digital Economy Act (Czech Digital Services Act rules, telecom office ČTÚ as coordinator) was passed and signed on 21 December 2026. It applies from the 15th day after publication, which had not happened. `europe/cz/act-on-the-digital-economy-psp/84`
+- CZ · The Digital Economy Act moves the Civil Code e-shop duties (steps to order, error correction, languages, terms in text form, order confirmation) to new §§ 1784a-1784d and repeals §§ 1826-1827. `europe/cz/act-on-the-digital-economy-psp/80`
+- CZ · Under the Digital Economy Act, companies that mass- or repeatedly send commercial messages unlawfully face fines up to EUR 20 million or 4% of worldwide turnover, whichever is higher. `europe/cz/act-on-the-digital-economy-psp/53(2)-(5)`
 - DE · Apps with a recognised youth protection programme or their own suitable technical means will have to respect the age set in the phone's youth protection setting. Age data read from it may be used only for this and must be deleted after each access. `europe/de/jugendmedienschutz-staatsvertrag/12a(2)-12b(1)`
 - DE · Providers of operating systems commonly used by minors will have to build in a youth protection setting with an age choice. The duty starts one year after the media regulator KJM publishes its decision naming the systems; devices already in production get longer. `europe/de/jugendmedienschutz-staatsvertrag/12`
 - IE · Not yet in force: once commenced, gambling licensees may not advertise with material likely to be attractive to children or to encourage them to gamble. `europe/ie/gambling-regulation-act-2024/148`
@@ -555,6 +634,11 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - acts eu-ai-act · Report a serious incident with a high-risk system as soon as a causal link is likely, at most 15 days after learning of it (10 for a death, 2 for a widespread infringement or critical infrastructure). Start in doubt: article 113 does not postpone article 73, but high-risk classification starts on 2 December 2027. `acts/eu-ai-act/AIAct/73(2)-to-(4)`
 - acts eu-ai-act · Testing an Annex III system on real people before release needs a plan approved by the authority (silence for 30 days can count as approval), registration, at most six months plus six, and informed consent (article 61). By the letter this applies since 2 August 2026, but Annex III starts on 2 December 2027. `acts/eu-ai-act/AIAct/60(4)-and-61(1)`
 - acts eu-ai-act · Unresolved: articles 43, 47, 48, 49, 72, 73 and 86 are not on the list of postponed articles, so by the letter they have applied since 2 August 2026. Yet they need a high-risk system, a class that starts on 2 December 2027 (Annex I: 2 August 2028). No official text we found names them. `acts/eu-ai-act/AI-Service-Desk/113(c)-read-with-art-6-49-73-and-86`
+- acts eu-platforms-ai-health · A technical payment provider or card scheme whose failure prevents strong authentication must compensate the merchant or its bank for direct loss, up to the transaction amount. `acts/eu-platforms-ai-health/PSR/59`
+- acts eu-platforms-ai-health · Adopted payment services regulation: it will apply 21 months after entry into force, replacing much of PSD2. `acts/eu-platforms-ai-health/PSR/124`
+- acts eu-platforms-ai-health · The refund rules for variable charges and the no-questions 8-week refund for direct debits stay. The payment provider will have 15 business days to refund or, except for direct debits, refuse with reasons. `acts/eu-platforms-ai-health/PSR/Arts.-65-66`
+- acts eu-platforms-ai-health · The «commercial agent» exclusion gets stricter: you must act solely for the buyer or solely for the seller, and have real room to negotiate or conclude the sale. `acts/eu-platforms-ai-health/PSR/2(3)(c)`
+- acts eu-platforms-ai-health · Under the new regulation, charges you start without the customer being involved need no strong authentication, but setting up the mandate online with the payment provider involved does. `acts/eu-platforms-ai-health/PSR/91(2)-(3)`
 
 ## Stopped by a court
 
@@ -564,7 +648,7 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - US-CA · The ban on sending minors notifications at night (midnight to 6 am) and in school hours (8 am to 3 pm, Monday to Friday, September to May) without a parent's consent is blocked by a federal court. `us/ca/sb-976/HSC-27002(a)`
 - US-CA · The duty to publish each year the number of minor users, and how many have parental consent and controls on, is blocked by a federal court. `us/ca/sb-976/HSC-27005`
 - US-CA · The rule that hides like counts from minors by default is blocked: the Ninth Circuit found it likely breaks free speech rights. `us/ca/sb-976/HSC-27002(b)(3)`
-- US-CO · Social platforms must show under-18s engagement-health notices; a federal court preliminarily enjoined enforcement on 6 November 2025. `us/co/social-media-youth-users-c-r-s-6/6-1-1601;-order-of-2025-11-06`
+- US-CO · A 2024 law would make social platforms show users who say they are under 18 a health notice after one hour a day or between 10 p.m. and 6 a.m. A federal court has blocked its enforcement since 6 November 2025. `us/co/social-media-youth-users-c-r-s-6/6-1-1601;-order-of-2025-11-06`
 - US-FL · The statute bans card surcharges but allows cash discounts. The 11th Circuit held it violates free speech (Dana's Railroad Supply, 2015); do not rely on the ban. `us/fl/fla-stat-501-0117/501.0117(1)`
 - US-LA · No adult direct messages to unconnected minors, no ads based on a minor's personal information except age and location, and minimal data collection. Enjoined for NetChoice members' services. `us/la/act-456-of-2023-r-s-51-1753/51:1753`
 - US-LA · Social media companies with at least five million accounts must verify age, or treat everyone as a minor, and need parental consent for under-16s. Permanently enjoined for NetChoice members' 12 covered services. `us/la/act-456-of-2023-r-s-51-1751-1759/51:1752`
@@ -583,18 +667,17 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - BG · Proposed, not law: no personal profiles or social media use under 16, with a parental-permission exception from 13; a second bill would block 16 to 18 year olds from 23:00 to 06:00. `europe/bg/bills-amending-the-child/first-reading-in-the-Education-Committee-only`
 - CY · A draft law (consultation to 17 September 2026) would set up an AI regulation directorate at the Commissioner of Communications. `europe/cy/AIAct/draft`
 - CY · Draft only: under-15s could not create or keep social media accounts, even with parental consent; platforms must verify age. `europe/cy/bill-on-a-minimum-age-for-social/draft`
-- CZ · Digital economy act (DSA; ČTÚ supervision) was passed on 15 December 2026 and signed on 21 December; publication was pending. `europe/cz/government-bill-on-the-digital/print-69`
-- CZ · The Czech AI act (ČTÚ as main market surveillance authority) was approved by the government in November 2026 but not adopted. `europe/cz/government-ai-bill/bill`
+- CZ · Bill: product liability would expressly cover software, and damage would include loss of non-professional data (new EU product liability directive). Not adopted. `europe/cz/government-bill-amending-the/2939-2940`
+- CZ · Government AI bill, tabled 17 December 2026 and not adopted: market surveillance by the telecom office ČTÚ, the Czech National Bank and the data protection office ÚOOÚ. `europe/cz/government-bill-implementing-the/3(1)`
 - DE · Government plan of October 2026, not law: until the EU sets an age, under-13s would in principle be barred from social networks, child-appropriate services excepted, with graduated limits for 13 to 18. `europe/de/federal-government-key-points-on/press-release-14-October-2026`
 - DE · Plan, not law: on 2 December 2026 the federal cabinet adopted a bill to repeal the distance-teaching act. Until parliament passes it the act applies in full, so courses still need approval. `europe/de/bill-to-modernise-distance/cabinet-decision-2-December-2026`
 - DK · A national 15-year age limit for access to the large social media services was put out for public consultation on 7 September 2026, expected to be introduced in early 2027 and to apply from 1 July 2027. It is not law. `europe/dk/udkast-til-lov-om-en-aldersgrnse/Press-release-of-7-September-2026`
-- FI · A December 2026 working group proposal would raise the social media age limit above 13 (GDPR allows up to 16); the minister expects a later government to decide. Not law. `europe/fi/stm-working-group-report-as/21.12.2026`
-- FI · No social media age ban is in force. A ministry working group's June 2026 interim report discusses options, including a separate act, which it notes could likely target only children and guardians, not platforms. `europe/fi/stm-working-group-interim-report/5.1.1.1`
+- FI · No social media age ban is in force. The ministry group's June 2026 interim report noted that a separate national act could likely target only children and guardians, not platforms. `europe/fi/stm-working-group-interim-report/5.1.1.1`
+- FI · The group's final report (21.12.2026) recommends no national ban law in its conclusions and calls raising the data consent age from 13 to 15 of uncertain effect. The age stays 13. `europe/fi/stm-working-group-final-report/5-§-tietosuojalaki-final-report`
 - FR · No national AI law yet: the bill designating French AI Act authorities (DDADUE, n° 2518) is still a bill before the National Assembly. `europe/fr/projet-de-loi-d-adaptation-au/projet-de-loi-n°-2518`
 - FR · Proposal only. Under-15s would be barred from social networks with listed risky features (autoplay, endless scroll, contact by or suggestion of strangers, re-engagement notifications). Parents could authorise a child of 13 or 14. Contracts in breach would be void. `europe/fr/projet-de-loi-encadrant-l-acces/n°-3668-single-article-(new-LCEN-art.-6-9)`
 - FR · Proposal only: the Government would name by ordinance the French authorities for biometric high-risk AI and for some banned practices, and set up AI sandboxes. `europe/fr/projet-de-loi-d-adaptation-au/14`
 - HR · The government announced (November 2026) a direction: restrictions up to age 13, parental supervision from 13 to 15, essentially none above 15. No bill was found; nothing is law. `europe/hr/government-statement-reported-in/-`
-- HU · A government bill would ban making pornographic or age-inappropriate sexualised content available to children, among other changes to six laws. Status as a bill only was checked. `europe/hu/government-child-protection-bill/Government-child-protection-bill-(September-2026)`
 - HU · Proposal by an opposition party: no social media registration under 13, with age verification by tech firms; extra protection under 16. Not law. `europe/hu/kdnp-bill-on-social-media-age/Bill-to-amend-Act-CLV-of-1997-(KDNP-May-2026)`
 - IS · A government bill would let consumer organisations bring complaints to Neytendastofa and have legal standing in collective-interest cases. Not law when checked. `europe/is/frumvarp-um-rettarurri/—`
 - IS · A government draft bill would bar independent social media access for children under 15 (by birth year). Duties fall on parents and guardians only, not on platforms, which need not verify age. `europe/is/drog-a-frumvarpi-um-agang-barna/3.-gr.`
@@ -624,10 +707,11 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - RO · Proposal, not law: would limit access of under-16s to social platforms and involve parents in supervision. `europe/ro/propunere-legislativa-pl-x-354/object`
 - SE · Proposal only: a new law would bar children from logged-in social media until the calendar year they turn 15, from 1 January 2028. It is not law. `europe/se/sou-2026-35-betankande/Sammanfattning`
 - SE · Proposal only: a supplementary AI Act law would name market surveillance and notifying authorities; proposed date 2 August 2026 passed without adoption. `europe/se/sou-2025-101-anpassningar-till/Sammanfattning`
+- SE · Proposal: from 1 March 2027 the 30-day previous-price rule would apply only to goods, no longer to services and other non-goods. Until it is passed and in force, services are covered. `europe/se/proposition-2026-27-14-andring-i/Huvudsakliga-innehåll`
 - SE · Proposal: stricter green-claim and consumer information rules (and a repair act) would enter into force on 1 May 2027. `europe/se/lagradsremiss-atgarder-for-en/Sammanfattning`
 - SE · The inquiry proposes the age limit run to the year the child turns 15. `europe/se/sou-2026-35-betankande/Sammanfattning#2`
 - SI · No ban adopted: on 5 February 2026 the government only instructed a ministry to prepare a legal basis regulating social networks for under-15s. `europe/si/government-of-slovenia-190th/press-release`
-- SK · Proposed, not law: ban on creating or using social network accounts under 16, with age checks by platforms. It was removed from the law passed on 25 November 2026; the Commission asked for a 12-month delay. `europe/sk/government-proposal-ministry-of/proposal`
+- SK · Proposed, not law: no social network accounts under 16, with age checks by platforms. It was taken out of the deradicalisation bill while the Commission examined it; the Commission asked Slovakia to wait 12 months. The minister has not yet said what comes next. `europe/sk/government-proposal-ministry-of/proposal`
 - US-NJ · Would set a flat lower fee regime, let collectors sell sensitive data with consent, drop the ban for other controllers and cut the penalty to $500 per record. Awaits the Governor. `us/nj/a5828-s5045-rewrite-of-p-l-2026/passed-17-December-2026`
 - acts eu-ai-act · DRAFT guidelines: the classification rules «and the corresponding obligations» are postponed to 2 December 2027 (Annex III) and 2 August 2028 (Annex I). They do not say whether articles 43, 47, 48, 49, 72, 73 and 86 are among those obligations. `acts/eu-ai-act/DRAFT-high-risk/section-V-paragraph-448`
 - acts eu-ai-act · The act asks image generators for reasonable safety measures against intimate images (article 5(1a)). DRAFT guidelines: a switch that lets users turn off the safety filter counts as a trivial change, so the provider stays responsible for intimate images made with the filter off. `acts/eu-ai-act/DRAFT-images/paragraph-17`
@@ -673,17 +757,36 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - acts eu-consumer · Proposed: wherever you let consumers conclude contracts online, an online “terminate the contract here” function, for all contracts, however they were concluded. `acts/eu-consumer/DFA-proposal/23(2)`
 - acts eu-consumer · Proposed: “minor” means anyone under 18. `acts/eu-consumer/DFA-proposal/3(16)`
 - acts eu-consumer · The separate Green Claims Directive proposal (COM(2023) 166) is on the Commission’s list of proposals it intends to withdraw. The rules that count are the ones in Directive 2005/29/EC since 27 September 2026. `acts/eu-consumer/commission-work-programme-2027/Annex-III-point-4`
-- acts eu-platforms-ai-health · Adopted payment services regulation: it will apply 21 months after entry into force, replacing much of PSD2. `acts/eu-platforms-ai-health/PSR/124`
 - acts eu-platforms-ai-health · Parliament adopted its position on 16 December 2026 and referred the file back for negotiations; the MDR is unchanged until adoption. `acts/eu-platforms-ai-health/mdr-and-ivdr-simplification/Procedure-file`
+- acts eu-platforms-ai-health · Proposed for chatbots and AI companions: no designs that create emotional dependence in minors, safe settings, no memory of earlier chats by default, access under 13 only through guardians, and risk testing. `acts/eu-platforms-ai-health/EU-KIDS-proposal/14(1)-(2)`
+- acts eu-platforms-ai-health · Proposed for online games: no features that push minors to excessive play, safe settings and contacts by default, guardian tools, and access under 13 only through guardians. `acts/eu-platforms-ai-health/EU-KIDS-proposal/15(1)-(2)`
 - acts eu-platforms-ai-health · Proposed: a general ban on dark patterns that deceive, manipulate or materially distort consumers' economic behaviour. `acts/eu-platforms-ai-health/DFA-proposal/10(1)`
+- acts eu-platforms-ai-health · Proposed: app stores must give every app an age rating and publish how they set it. `acts/eu-platforms-ai-health/EU-KIDS-proposal/16(1)`
 - acts eu-platforms-ai-health · Proposed: app stores must not let minors access or buy apps inappropriate for their age under an age-rating system. `acts/eu-platforms-ai-health/EU-KIDS-proposal/16(2)`
-- acts eu-platforms-ai-health · Proposed: guardians may set up limited accounts for children from 13 to under 15. `acts/eu-platforms-ai-health/EU-KIDS-proposal/6(2)`
+- acts eu-platforms-ai-health · Proposed: for contracts of six months or more that renew automatically, send a reminder between one month and 14 days before. Without it the consumer can leave free of charge at any time until you send it. `acts/eu-platforms-ai-health/DFA-proposal/21`
+- acts eu-platforms-ai-health · Proposed: for minors, location and tracking, microphone, camera, suggested accounts, contact sync and push notifications off by default. Only over-15s could change them, after clear information and consent. `acts/eu-platforms-ai-health/EU-KIDS-proposal/11(1)-(2)`
+- acts eu-platforms-ai-health · Proposed: for paid loot boxes, show what can come out and the odds, and let users turn them off. None for minors. `acts/eu-platforms-ai-health/DFA-proposal/15`
+- acts eu-platforms-ai-health · Proposed: for renewing contracts shorter than six months, such as monthly plans, send a reminder a week before the renewal that reaches six months in total or the tenth renewal, whichever comes first. `acts/eu-platforms-ai-health/DFA-proposal/22(1)`
+- acts eu-platforms-ai-health · Proposed: guardians may set up limited accounts for children from 13 to under 15, with guardian tools always on, at most one hour a day, and contacts they can approve in advance. `acts/eu-platforms-ai-health/EU-KIDS-proposal/6(2)`
+- acts eu-platforms-ai-health · Proposed: if consumers can sign up online, they must be able to end the contract online with a visible button such as «terminate the contract here», however they signed up. `acts/eu-platforms-ai-health/DFA-proposal/23(1)-(2)`
+- acts eu-platforms-ai-health · Proposed: if you sell coins or other virtual currency, show the real-money value of what they buy. `acts/eu-platforms-ai-health/DFA-proposal/14(1)`
+- acts eu-platforms-ai-health · Proposed: if your app has designs that encourage excessive use, give users an easy switch to turn off autoplay, unrelated notifications, streaks with penalties and chatty prompts. `acts/eu-platforms-ai-health/DFA-proposal/17(1)`
+- acts eu-platforms-ai-health · Proposed: in online customer service after a sale, a person must be available when the consumer asks and other means do not work. `acts/eu-platforms-ai-health/DFA-proposal/25`
+- acts eu-platforms-ai-health · Proposed: influencers must label each paid post explicitly, with the words «advertisement» or «commercial collaboration». `acts/eu-platforms-ai-health/DFA-proposal/11(1)`
+- acts eu-platforms-ai-health · Proposed: it would apply 12 months after entry into force. `acts/eu-platforms-ai-health/DFA-proposal/40`
+- acts eu-platforms-ai-health · Proposed: it would cover social networks, video-sharing, app stores, online games, operating systems, AI companions and general chatbots that minors can access. Exempt: school services, non-profit encyclopaedias, research and public services, among others. `acts/eu-platforms-ai-health/EU-KIDS-proposal/2(1)-and-(4)`
+- acts eu-platforms-ai-health · Proposed: large Annex I companies up to the «small mid-cap» ceilings would become «important» instead of «essential». Authorities could ask whether a ransom was paid. Representative rules would be clearer. `acts/eu-platforms-ai-health/proposal-amending-nis2-com-2026/1(2)(a)`
+- acts eu-platforms-ai-health · Proposed: medical software that brings a clinical benefit would start in class I, and rise to IIa, IIb or III with the seriousness of the situation. Today software that informs diagnosis or treatment starts at IIa. `acts/eu-platforms-ai-health/mdr-and-ivdr-simplification/Annex-new-Rule-11`
 - acts eu-platforms-ai-health · Proposed: most rules would apply six months after entry into force. `acts/eu-platforms-ai-health/EU-KIDS-proposal/43`
-- acts eu-platforms-ai-health · Proposed: no autonomous account below 15 where the service poses a risk to the minor's privacy, safety or security. `acts/eu-platforms-ai-health/EU-KIDS-proposal/6(1)`
+- acts eu-platforms-ai-health · Proposed: no ads based on profiling with data of a consumer you know, with reasonable certainty, to be a minor, and no personalised prices likely to harm minors or vulnerable people. `acts/eu-platforms-ai-health/DFA-proposal/12(a)-and-Art.-13(a)`
+- acts eu-platforms-ai-health · Proposed: no ads based on profiling with health data or other sensitive data, with or without the consumer's consent. `acts/eu-platforms-ai-health/DFA-proposal/12(b)`
+- acts eu-platforms-ai-health · Proposed: no autonomous account below 15 on a service with live streaming to the public, contact with strangers, recommendations based on profiling or from strangers, or designs for endless use. `acts/eu-platforms-ai-health/EU-KIDS-proposal/6(1)`
+- acts eu-platforms-ai-health · Proposed: no designs that push minors to excessive use, such as endless autoplay, notifications unrelated to what they did, rewards for streaming, or streaks with penalties. Daily limits and breaks required. `acts/eu-platforms-ai-health/EU-KIDS-proposal/9(1)-(2)`
+- acts eu-platforms-ai-health · Proposed: no paying to win or to progress in products aimed at minors, or that you know with reasonable certainty minors use. `acts/eu-platforms-ai-health/DFA-proposal/16`
 - acts eu-platforms-ai-health · Proposed: remind before a free trial ends; without reminder or express agreement the consumer is not bound to pay. `acts/eu-platforms-ai-health/DFA-proposal/20(1)-(2)`
-- acts eu-platforms-ai-health · Proposed: restrictions on unfair personalised ads and prices that target minors. `acts/eu-platforms-ai-health/DFA-proposal/Commission-summary`
-- acts eu-platforms-ai-health · Proposed: targeted NIS2 amendments to simplify jurisdiction rules and collect ransomware data. `acts/eu-platforms-ai-health/proposal-amending-nis2-com-2026/Commission-page`
-- acts eu-platforms-ai-health · Proposed: within six months of application, find holders of existing accounts who are under 15 and disable them. `acts/eu-platforms-ai-health/EU-KIDS-proposal/6(4)`
+- acts eu-platforms-ai-health · Proposed: small and medium cloud and SaaS providers would escape most switching duties for contracts made up to 12 September 2025, and fixed-term contracts could have proportionate early termination penalties. Not law. `acts/eu-platforms-ai-health/Omnibus-proposal/Proposed-Data-Act-Art.-31(1b)`
+- acts eu-platforms-ai-health · Proposed: tell minors clearly before any purchase, show virtual coins in real money, no designs that lead to impulsive spending, and no loot boxes for minors. `acts/eu-platforms-ai-health/EU-KIDS-proposal/13(1)-(2)`
+- acts eu-platforms-ai-health · Proposed: within six months of application, check existing accounts and disable those of under-15s and those whose age cannot be established. `acts/eu-platforms-ai-health/EU-KIDS-proposal/6(4)`
 - acts eu-platforms-ai-health · The Council agreed a mandate on 21 October 2026, but Parliament is not expected to vote until spring 2027: nothing has changed yet. `acts/eu-platforms-ai-health/Omnibus-proposal/Council-progress-report`
 - acts eu-privacy · Commission proposal, not law: device access for personal data would move into the GDPR, with refusal in one click, no new request for six months after a no, and no consent for a few uses such as own audience measurement and security. `acts/eu-privacy/Omnibus-proposal/3-new-GDPR-88a`
 - acts eu-privacy · Council position, not law: cookie rules would stay in the ePrivacy Directive, with more uses free of consent, and after a refusal no new request for at least four months. Browser signals would be dropped. `acts/eu-privacy/Omnibus-Council/ePrivacy-art-5(3)`
@@ -698,3 +801,9 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - acts us-federal · Bill placed on the Senate calendar on 3 December 2026. Not law. `acts/us-federal/kids-online-safety-act-s-1748/bill-status-119th-Congress`
 - acts us-federal · FTC proposed statement (July 2026): skewing AI output undisclosed, including to satisfy a state law, could be deception under section 5. Not adopted. `acts/us-federal/ftc-proposed-policy-statement/91-FR-(7-July-2026)`
 - acts us-federal · Federal comprehensive privacy bill introduced in April 2026 and only referred to committee. No federal comprehensive privacy law exists on this record. `acts/us-federal/secure-data-act-h-r-8413/bill-status-119th-Congress`
+- acts us-federal · The FCC asked for comments on a petition to say that calling hours do not apply to texts people agreed to, or that the area code shows the local time. No decision was found by 29 December 2026. `acts/us-federal/fcc-tcpa-rules/FCC-public-notice-DA-25-216-(11-March-2025)`
+- acts us-federal · The FCC is asking whether to shorten the time to honour opt-outs, require two-way texting, require a "revoke all" option and cover affiliates. Not adopted. `acts/us-federal/fcc-tcpa-rules/91-FR-67239-(26-October-2026)`
+- acts us-federal · The FTC has asked whether to amend the Negative Option Rule again. This is only an early call for comments: there is no new click-to-cancel duty. `acts/us-federal/ftc-negative-option-rule/91-FR-12318-(13-March-2026)`
+- acts us-federal · The FTC is considering a rule on fees in online food and grocery delivery. Early call for comments, not law. `acts/us-federal/ftc-fee-rulemakings/91-FR-20381-(16-April-2026)`
+- acts us-federal · The FTC is considering a rule on hidden fees in rental housing. Early call for comments, not law. `acts/us-federal/ftc-fee-rulemakings/91-FR-12325-(13-March-2026)`
+- acts us-federal · The FTC is considering duties for search engines, social media and marketplaces whose services help impersonation scams. Early call for comments, not law. `acts/us-federal/rule-on-impersonation-of/91-FR-62347-(1-October-2026)`

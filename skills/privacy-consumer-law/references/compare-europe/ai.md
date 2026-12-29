@@ -11,7 +11,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Bulgaria](../europe/bg.md) | Proposed, not law: a national AI bill was filed on 24 September 2026; no published national implementing law or designated supervisor was found as of 28 October 2026. **[proposal]** | AI providers and deployers | bill |
 | [Croatia](../europe/hr.md) | no national rule found | | |
 | [Cyprus](../europe/cy.md) | A draft law (consultation to 17 September 2026) would set up an AI regulation directorate at the Commissioner of Communications. **[proposal]** | Providers and deployers of AI | draft |
-| [Czechia](../europe/cz.md) | The Czech AI act (ČTÚ as main market surveillance authority) was approved by the government in November 2026 but not adopted. **[proposal]** | AI providers and deployers. | bill |
+| [Czechia](../europe/cz.md) | Government AI bill, tabled 17 December 2026 and not adopted: market surveillance by the telecom office ČTÚ, the Czech National Bank and the data protection office ÚOOÚ. **[proposal]** | AI providers and deployers. | 3(1) |
 | [Denmark](../europe/dk.md) | Denmark's AI supplement names Digitaliseringsstyrelsen, Datatilsynet and the Courts Administration as competent authorities for the AI Act, in force from 2 August 2025. | Providers and deployers of AI systems. | § 2, stk. 1 |
 | [Denmark](../europe/dk.md) | Datatilsynet supervises the AI Act bans in Article 5(1)(d) and (g); Digitaliseringsstyrelsen supervises those in points (a) to (c), (e) and (f). | AI systems that may fall under the prohibitions. | § 2, stk. 2-3 |
 | [Estonia](../europe/ee.md) | no national rule found | | |

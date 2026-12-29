@@ -183,7 +183,7 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
   - Who: platforms, landlords, insurers, public bodies
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 5(1)(c) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «for the evaluation or classification of natural persons or groups of persons over a certain period of time based on their social behaviour»
-- Banned since 2 February 2025: predicting the risk that a person commits a crime based only on profiling or personality traits. Supporting a human assessment already based on objective, verifiable facts is allowed. `acts/eu-ai-act/AIAct/5(1)(d)`
+- <a id="aiact-5-1-d"></a>Banned since 2 February 2025: predicting the risk that a person commits a crime based only on profiling or personality traits. Supporting a human assessment already based on objective, verifiable facts is allowed. `acts/eu-ai-act/AIAct/5(1)(d)`
   - Who: crime-prediction tools
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 5(1)(d) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «based solely on the profiling of a natural person or on assessing their personality traits and characteristics»
@@ -200,7 +200,7 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
   - Who: face, voice or body analysis
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 5(1)(g) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «categorise individually natural persons based on their biometric data to deduce or infer their race, political opinions, trade union membership, religious or philosophical beliefs, sex life or sexual orientation»
-- Banned since 2 February 2025, with narrow exceptions needing prior authorisation: real-time remote biometric identification in publicly accessible spaces for law enforcement. `acts/eu-ai-act/AIAct/5(1)(h)`
+- <a id="aiact-5-1-h"></a>Banned since 2 February 2025, with narrow exceptions needing prior authorisation: real-time remote biometric identification in publicly accessible spaces for law enforcement. `acts/eu-ai-act/AIAct/5(1)(h)`
   - Who: police and those acting for them
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 5(1)(h) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «the use of ‘real-time’ remote biometric identification systems in publicly accessible spaces for the purposes of law enforcement»
@@ -283,7 +283,7 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
   - Who: utilities and traffic operators
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, Annex III, point 2 · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «safety components in the management and operation of critical digital infrastructure, road traffic, or in the supply of water, gas, heating or electricity»
-- Education: deciding access, admission or assignment to schools and training institutions is high-risk, and so is assessing the level of education a person will receive or can access (point 3(c)). **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/Annex-III-points-3(a)-and-3(c)`
+- <a id="aiact-annex-iii-points-3-a-and-3-c"></a>Education: deciding access, admission or assignment to schools and training institutions is high-risk, and so is assessing the level of education a person will receive or can access (point 3(c)). **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/Annex-III-points-3(a)-and-3(c)`
   - Who: admission and placement tools
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, Annex III, points 3(a) and 3(c) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «determine access or admission»
@@ -291,7 +291,7 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
   - Who: grading and adaptive learning tools
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, Annex III, point 3(b) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «evaluate learning outcomes, including when those outcomes are used to steer the learning process»
-- Education: monitoring students and detecting forbidden behaviour during tests is high-risk. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/Annex-III-point-3(d)`
+- <a id="aiact-annex-iii-point-3-d"></a>Education: monitoring students and detecting forbidden behaviour during tests is high-risk. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/Annex-III-point-3(d)`
   - Who: exam proctoring
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, Annex III, point 3(d) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «monitoring and detecting prohibited behaviour of students during tests»
@@ -384,7 +384,7 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 72(1) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «Providers shall establish and document a post-market monitoring system»
   - Note: See the entry on dates.
-- A provider must have the conformity assessment done, draw up the EU declaration of conformity, put on the CE marking and register: from 2 December 2027 for Annex III systems, from 2 August 2028 for AI in Annex I products. This article has a certain date; articles 43, 47, 48 and 49 do not. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/16(f)-to-(i)`
+- <a id="aiact-16-f-to-i"></a>A provider must have the conformity assessment done, draw up the EU declaration of conformity, put on the CE marking and register: from 2 December 2027 for Annex III systems, from 2 August 2028 for AI in Annex I products. This article has a certain date; articles 43, 47, 48 and 49 do not. **[adopted, applies 2027-12-02]** `acts/eu-ai-act/AIAct/16(f)-to-(i)`
   - Who: providers of high-risk AI
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 16(f) to (i) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «undergoes the relevant conformity assessment procedure as referred to in Article 43, prior to its being placed on the market or put into service … comply with the registration obligations referred to in Article 49(1)»
@@ -704,7 +704,7 @@ Authorities: [European Commission, AI Office](https://digital-strategy.ec.europa
   - Who: providers and deployers
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 99(3) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «administrative fines of up to EUR 35 000 000 or, if the offender is an undertaking, up to 7 % of its total worldwide annual turnover for the preceding financial year, whichever is higher»
-- Breaking the duties of providers, deployers, importers or distributors, or the transparency duties of article 50: up to 15 million euros or 3 % of worldwide yearly turnover, whichever is higher. Giving authorities wrong information: up to 7.5 million or 1 % (article 99(5)). `acts/eu-ai-act/AIAct/99(4)-and-99(5)`
+- <a id="aiact-99-4-and-99-5"></a>Breaking the duties of providers, deployers, importers or distributors, or the transparency duties of article 50: up to 15 million euros or 3 % of worldwide yearly turnover, whichever is higher. Giving authorities wrong information: up to 7.5 million or 1 % (article 99(5)). `acts/eu-ai-act/AIAct/99(4)-and-99(5)`
   - Who: all operators
   - Law: AI Act, Regulation (EU) 2024/1689, consolidated text of 27 July 2026, art 99(4) and 99(5) · [official text](http://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «administrative fines of up to EUR 15 000 000 or, if the offender is an undertaking, up to 3 % of its total worldwide annual turnover for the preceding financial year, whichever is higher»

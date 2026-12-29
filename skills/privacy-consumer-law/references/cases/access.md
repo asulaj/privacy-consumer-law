@@ -25,13 +25,6 @@ Generated from the data files: do not edit.
   - Do: Log which inputs and rules produced each automated decision and be able to explain them in plain words.
   - Court of Justice of the EU, C-203/22 · GDPR Art. 15(1)(h) and 22 · [source](https://publications.europa.eu/resource/cellar/44fa73b1-f4ef-11ef-b7db-01aa75ed71a1.0010.05/DOC_1), read 2026-12-29
   - «the procedure and principles actually applied in order to use, by automated means, the personal data concerning that person with a view to obtaining a specific result»
-- not named by the authority (publishing, IE, 2025) [unknown] `cases/north/46`
-  - Asked: Can a small company refuse an access request because reviewing all the records takes too much work?
-  - What: A small publisher refused a very broad access request as excessive. The authority told it to release the data in batches instead.
-  - Why: A large volume and the work of reviewing it are not grounds for refusal.
-  - Do: Build export tools that can deliver large access requests in stages; volume alone is no defence.
-  - Data Protection Commission, Case Studies 2025, Case Study 3 · GDPR Art. 12(5), 15 · [source](https://www.dataprotection.ie/sites/default/files/uploads/2026-06/DPC-Case-Studies-Booklet-2025-Final.pdf), read 2026-12-29
-  - «The fact that a large volume of records containing personal data exists, and that its review requires a large dedication of resources, is not a valid reason for refusing a Subject Access Request»
 - not named by the Court (dental practice, EU, 2023-10-26) `cases/eu/15`
   - Asked: May a patient be charged for a first copy of medical records requested to prepare a claim?
   - What: A dentist would hand over a patient's records only if the patient paid the copying cost, as national law allowed.
@@ -69,19 +62,13 @@ Generated from the data files: do not edit.
   - Do: Offer a redacted transcript export for recorded calls instead of refusing access.
   - Garante per la protezione dei dati personali, Newsletter n. 549 · GDPR art. 15 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10272004), read 2026-12-29
   - «può essere soddisfatta anche mediante la consegna della trascrizione della conversazione»
-- Wargaming Group Limited (online games, CY, 2024-07-18) `cases/east/89`
-  - What: A games company asked a user for a phone number before answering an access request. It changed the process, later met the request, and the case was closed without corrective measures.
-  - Why: Collecting a new number only to verify a requester was excessive, but the company meant to protect the data, cooperated and fixed it.
-  - Do: Verify requesters with data you already hold, such as the account email or a logged-in session.
-  - Office of the Commissioner for Personal Data Protection (Cyprus), 11.17.001.010.089 · GDPR Art. 12(6), 15 · [source](https://www.edpb.europa.eu/system/files/2025-01/cy-2024-07-decisionpublic.pdf), read 2026-12-29
-  - «collecting a telephone number solely to satisfy the data subject’s rights is excessive»
 
 ## Punished
 
-- MTCH (dating apps, IE, 2026-11-13), **EUR 11 000 000** [unknown] `cases/north/4`
-  - What: Fined after an inquiry into how Tinder users' personal data was handled, including an incomplete self-service data download.
-  - Why: The download tool did not give users all the data they were entitled to.
-  - Do: Check your self-service export against the full data inventory; an export button that omits data does not satisfy access.
+- MTCH (dating apps, IE, 2026-11-13), **EUR 11 000 000** [appeal pending] `cases/north/4`
+  - What: Fined and reprimanded because Tinder's self-service download tool did not give users all their personal data: some categories were left out without notice or only summarised.
+  - Why: The tool was presented as the way to get a copy of one's data. Such tools need not give everything, but must be fair and transparent about how much they give.
+  - Do: If a download button does not include everything, say so clearly next to it and give a way to obtain the rest.
   - Data Protection Commission, Inquiry into MTCH (Tinder) · GDPR Art. 15 · [source](https://www.dataprotection.ie/en/news-media/latest-news/data-protection-commission-fines-mtch-eu11-million-following-inquiry-tinder-users-personal-data), read 2026-12-29
   - «This decision concerns MTCH’s failure to provide Tinder users with a complete copy of their personal data on request, pursuant to Article 15(3) GDPR.»
 - Techpartner Srl (IT company, IT, 2026-11), **EUR 25 500** [unknown] `cases/south/62`
@@ -96,7 +83,7 @@ Generated from the data files: do not edit.
   - Do: Make your access-request process able to find and export call recordings and video by time and person before retention deletes them.
   - ANSPDCP · Art. 15(1) and (3) GDPR · [source](https://www.dataprotection.ro/?page=Comunicat_Presa_07.10.2026&lang=ro), read 2026-12-29
   - «a solicitat o copie a unei conversații telefonice purtate cu un angajat al Spitalului, precum și înregistrările video din incinta»
-- TELEPERFORMANCE GREECE (outsourced contact centre, GR, 2026-10-05), **EUR 100 000** [unknown] `cases/east/94`
+- TELEPERFORMANCE GREECE (outsourced contact centre, GR, 2026-10-05), **EUR 100 000** [unknown] `cases/east/93`
   - What: A former employee got an incomplete copy of their data, and data were erased before the employment ended although legal claims were pending.
   - Why: Early deletion, unexplained deadline extension, no information on retention and no proper request procedure.
   - Do: Block automatic deletion for records under a claim or an open access request.
@@ -114,13 +101,13 @@ Generated from the data files: do not edit.
   - Do: Give every access request a due date and an alarm; for HIPAA data the limit is 30 days with one extension.
   - HHS Office for Civil Rights · 45 CFR 164.524(b) · [source](https://www.hhs.gov/hipaa/for-professionals/compliance-enforcement/agreements/ra-cap-with-azul-vision/index.html), read 2026-12-29
   - «Azul Vision did not fulfill the request for Complainant’s access to her PHI until January 6, 2025.»
-- SIA Fitsypro (not stated, LV, 2026-07-30) [unknown] `cases/east/69`
+- SIA Fitsypro (not stated, LV, 2026-07-30) [unknown] `cases/east/68`
   - What: A company never told a person what it had done about their access, rectification and erasure request. The authority applied a corrective measure.
   - Why: The one-month deadline to answer had passed with no reply and no extension notice.
   - Do: Give every rights request a due date and an owner, and always answer within a month, even to refuse.
   - Datu valsts inspekcija · GDPR Art. 12(3), 15-17 · [source](https://www.dvi.gov.lv/lv/media/5038/download?attachment), read 2026-12-29
   - «Tā kā SIA šo pienākumu nav izpildījusi, tās rīcībā ir konstatējams Datu regulas 12. panta 3. punkta pārkāpums»
-- SIA Fitsypro (not stated, LV, 2026-03-24), **EUR 1 500** [unknown] `cases/east/70`
+- SIA Fitsypro (not stated, LV, 2026-03-24), **EUR 1 500** [unknown] `cases/east/69`
   - What: The same company was fined for not answering three requests for information from the authority about that complaint.
   - Why: Not giving the authority the information it asks for is its own infringement, punished apart from the underlying complaint.
   - Do: Make sure letters from a regulator reach someone who answers them.
@@ -138,13 +125,13 @@ Generated from the data files: do not edit.
   - Do: Do not put e-mail confirmation in front of an opt-out. Process it on submit.
   - CalPrivacy (California Privacy Protection Agency) · CCPA · [source](https://privacy.ca.gov/2026/03/ford-to-change-practices-pay-fine-for-adding-unnecessary-friction-to-opt-out-process/), read 2026-12-29
   - «requiring consumers to verify their email address as part of the opt-out process, resulting in unnecessary friction»
-- Timegrip AS (time-tracking software, NO, 2026), **NOK 250 000** [unknown] `cases/north/22`
+- Timegrip AS (time-tracking software, NO, 2026-02-10), **NOK 250 000** [unknown] `cases/north/22`
   - What: A time-tracking supplier refused to release hours to employees of a bankrupt retail chain, though 80 of them had not been paid.
   - Why: Having sole control of the data it was in practice controller and had no basis to refuse.
   - Do: A SaaS processor needs a plan for a customer going bankrupt: who controls the data and how people get theirs.
   - Datatilsynet (Norway), Timegrip decision · GDPR Art. 15, 28 · [source](https://www.datatilsynet.no/en/news/news-2026/administrative-fine-for-failure-to-provide-access-to-information/), read 2026-12-29
   - «there was no valid legal basis for refusing the employees’ request for access»
-- Δημόσια Επιχείρηση Ηλεκτρισμού Ανώνυμη Εταιρεία (ΔΕΗ ΑΕ) (energy supplier, GR, 2025-12-23), **EUR 30 000** [unknown] `cases/east/81`
+- Δημόσια Επιχείρηση Ηλεκτρισμού Ανώνυμη Εταιρεία (ΔΕΗ ΑΕ) (energy supplier, GR, 2025-12-23), **EUR 30 000** [unknown] `cases/east/80`
   - What: Many customers complained that their requests about their data went unanswered. The supplier was fined and ordered to reorganise its procedures and train staff.
   - Why: It repeatedly missed the duty to answer in time or to say why it would not act.
   - Do: Route every rights request to a tracked queue with deadlines and train front-line staff to recognise one.
@@ -162,21 +149,33 @@ Generated from the data files: do not edit.
   - Do: Verify a rights request with the existing login or email, not with an ID scan.
   - AP · Art. 5(1)(c) and 12 GDPR · [source](https://www.autoriteitpersoonsgegevens.nl/documenten/boete-dpg-media-kopie-id-bij-inzageverzoek), read 2026-12-29
   - «omdat mensen die hun persoonsgegevens wilden inzien of laten verwijderen, daarvoor eerst een identiteitsbewijs moesten uploaden.»
-- Εθνική Τράπεζα της Ελλάδος Α.Ε. (bank, GR, 2025-01-09), **EUR 200 000** [unknown] `cases/east/79`
+- Εθνική Τράπεζα της Ελλάδος Α.Ε. (bank, GR, 2025-01-09), **EUR 200 000** [unknown] `cases/east/78`
   - What: A bank was fined after many complaints that customers got no or very late copies of their data, such as recordings of phone calls about fraud. It also received EUR 20 000 and a reprimand on single complaints.
   - Why: Its procedures did not make access easy and had not been designed to do so.
   - Do: Build one intake and tracking flow for access requests, including call recordings, before volume arrives.
   - Hellenic Data Protection Authority, 1/2025 · GDPR Art. 12(2), 15, 25(1) · [source](https://www.dpa.gr/sites/default/files/2025-03/1_2025%20anonym.pdf), read 2026-12-29
   - «ευρώ, για τ η διαπιστωθείσα παράβαση των άρθρων 12 παρ. 2 και 25 παρ. 1 ΓΚΠΔ»
-- doValue Greece Ανώνυμη Εταιρεία Διαχείρισης Απαιτήσεων από Δάνεια και Πιστώσεις (debt servicing, GR, 2025-01-07), **EUR 2 000** [unknown] `cases/east/80`
-  - What: A person asking for recordings of their own calls was told to come to the company's office to collect them, and got them late. Two fines of EUR 1 000 and 2 000 and an order to change the policy.
+- doValue Greece Ανώνυμη Εταιρεία Διαχείρισης Απαιτήσεων από Δάνεια και Πιστώσεις (debt servicing, GR, 2025-01-07), **EUR 2 000** [unknown] `cases/east/79`
+  - What: A person asking for recordings of their own calls was told to come to the company's office to collect them, and got them late. Two fines, EUR 1 000 and EUR 2 000 (EUR 3 000 in total), and an order to change the policy.
   - Why: The internal rule on how to hand over call recordings made exercising the right harder.
   - Do: Deliver data exports remotely and securely; never require a visit to get your own data.
   - Hellenic Data Protection Authority, 4/2025 · GDPR Art. 12(2), 12(3), 15 · [source](https://www.dpa.gr/sites/default/files/2025-02/4_2025%20anonym.pdf), read 2026-12-29
   - «η εσωτερική πολιτική της εταιρείας σχετικά με τον τρόπο ικανοποίησης του δικαιώματος πρόσβασης σε ηχογραφημένες συνομιλίες παραβιάζει»
+- not named by the authority (publishing, IE, 2025) [settled] `cases/north/46`
+  - What: A small publisher refused a very broad access request as excessive. After a complaint the authority told it to release the data in batches while reviewing the rest, and the request was then fulfilled.
+  - Why: A large volume and the work of reviewing it are not grounds for refusal.
+  - Do: Build export tools that can deliver large access requests in stages; volume alone is no defence.
+  - Data Protection Commission, Case Studies 2025, Case Study 3 · GDPR Art. 12(5), 15 · [source](https://www.dataprotection.ie/sites/default/files/uploads/2026-06/DPC-Case-Studies-Booklet-2025-Final.pdf), read 2026-12-29
+  - «The fact that a large volume of records containing personal data exists, and that its review requires a large dedication of resources, is not a valid reason for refusing a Subject Access Request»
 - Oregon Health & Science University (academic health centre, US, 2024-12), **USD 200 000** `cases/us/67`
   - What: Records asked through a personal representative arrived only in part, and fully more than two years later, even after the regulator's first letter.
   - Why: The right of access has deadlines, and they still apply when a vendor handles the requests.
   - Do: Track requests until the full set is delivered, also when a supplier answers them for you; a partial answer is not done.
   - HHS Office for Civil Rights · 45 CFR 164.524 · [source](https://www.hhs.gov/about/news/2025/03/06/hhs-office-civil-rights-imposes-200000-penalty-against-oregon-health-science-university-failure-provide-timely-access-patient-records.html), read 2026-12-29
   - «OHSU did not provide all of the requested records until August 2021, which was nearly a year after OHSU received OCR’s September 2020 letter»
+- Wargaming Group Limited (online games, CY, 2024-07-18) [unknown] `cases/east/88`
+  - What: A games company asked a user for a phone number before answering an access request. It changed the process, later met the request, and the case was closed without corrective measures.
+  - Why: Collecting a new number only to verify a requester was excessive, but the company meant to protect the data, cooperated and fixed it.
+  - Do: Verify requesters with data you already hold, such as the account email or a logged-in session.
+  - Office of the Commissioner for Personal Data Protection (Cyprus), 11.17.001.010.089 · GDPR Art. 12(6), 15 · [source](https://www.edpb.europa.eu/system/files/2025-01/cy-2024-07-decisionpublic.pdf), read 2026-12-29
+  - «collecting a telephone number solely to satisfy the data subject’s rights is excessive»

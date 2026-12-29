@@ -20,11 +20,11 @@ Law: [GDPR 12(1)](../acts/eu-privacy.md#gdpr-12-1), [GDPR-recitals recital 38](.
 
 `<!-- parent -->`
 
-- Who the child is, what the product does, which data, what you are asking, how to say no, how to stop later.
+- Who you are, who the child is, what the product does, which data, who sees it, what you are asking, how to say no, how to stop later, where the whole notice is.
 
-> [[Child's first name]] wants to use [[product]] and is under [[age]]. To do it we would use [[data]] for [[purpose]]. Are you the parent or guardian, and do you agree? [No] [Yes, I am and I agree]
+> We are [[Company]] and we make [[product]]. [[Child's first name]] wants to use it and is under [[age]]. We would use [[data]] for [[purpose]]. It is seen by [[who]]. Are you the parent or guardian, and do you agree? [No] [Yes, I am and I agree] You can change your mind in [[place]]. All the details: [[link]].
 
-Law: [GDPR 8(1)](../acts/eu-privacy.md#gdpr-8-1), [GDPR 8(2)](../acts/eu-privacy.md#gdpr-8-2), [EDPB-05-2020 para 137, footnote 68](../acts/forms-signatures.md#edpb-05-2020-para-137-footnote-68)
+Law: [GDPR 8(1)](../acts/eu-privacy.md#gdpr-8-1), [GDPR 8(2)](../acts/eu-privacy.md#gdpr-8-2), [EDPB-05-2020 para 137, footnote 68](../acts/forms-signatures.md#edpb-05-2020-para-137-footnote-68), [EDPB-05-2020 para 64](../acts/forms-signatures.md#edpb-05-2020-para-64), [GDPR 7(3)](../acts/eu-privacy.md#gdpr-7-3)
 
 ## Who signs and pays
 
@@ -38,6 +38,6 @@ Law: [GDPR 8(3)](../acts/eu-privacy.md#gdpr-8-3)
 
 `<!-- grown -->`
 
-- What changes on which birthday, and what is asked again.
+- What changes on which birthday. The parent's yes stays valid; from that day the young person can confirm it, change it or take it back, and you tell them so.
 
-Law: [EDPB-05-2020 para 110-111](../acts/forms-signatures.md#edpb-05-2020-para-110-111), [GDPR 8(1)](../acts/eu-privacy.md#gdpr-8-1)
+Law: [GDPR 8(1)](../acts/eu-privacy.md#gdpr-8-1), [EDPB-05-2020 paras 147-149](../acts/eu-privacy.md#edpb-05-2020-paras-147-149)

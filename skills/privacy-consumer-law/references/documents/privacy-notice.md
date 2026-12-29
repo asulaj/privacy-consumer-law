@@ -36,18 +36,19 @@ Law: [GDPR 13(1)](../acts/eu-privacy.md#gdpr-13-1), [GDPR 13(1)(d)](../acts/eu-p
 
 `<!-- special -->`
 
-- Which data, for which purpose, on which exception of article 9.
-- That it is optional, who can see it, how to take the consent back.
+- Which data, for which purpose, on which exception of article 9, and on which ordinary basis.
+- If the exception is consent: that it is optional, and how to take it back. Always: who can see the data.
 
-Law: [GDPR 9(1)](../acts/eu-privacy.md#gdpr-9-1), [GDPR 9(2)(a)](../acts/eu-privacy.md#gdpr-9-2-a), [GDPR 7(3)](../acts/eu-privacy.md#gdpr-7-3)
+Law: [GDPR 9(1)](../acts/eu-privacy.md#gdpr-9-1), [GDPR 9(2)(a)](../acts/eu-privacy.md#gdpr-9-2-a), [GDPR 7(3)](../acts/eu-privacy.md#gdpr-7-3), [C-667-21 operative part 3](../acts/eu-privacy.md#c-667-21-operative-part-3)
 
 ## Data we got from others (only with: personal-data)
 
 `<!-- source -->`
 
-- Which data came from somebody else, and from whom.
+- Which data came from somebody else, from whom, and whether the source was public.
+- These people read it within a month, and at the latest in the first message you send them.
 
-Law: [GDPR 14(3)](../acts/eu-privacy.md#gdpr-14-3)
+Law: [GDPR 14(1)-(2)](../acts/eu-privacy.md#gdpr-14-1-2), [GDPR 14(3)](../acts/eu-privacy.md#gdpr-14-3)
 
 ## Who else receives it
 
@@ -81,17 +82,17 @@ Law: [GDPR 13(2)](../acts/eu-privacy.md#gdpr-13-2), [GDPR 5(1)](../acts/eu-priva
 - Access, correction, deletion, limitation, portability, objection, withdrawal of consent: what each one does, and where the button is.
 - An answer within one month, free.
 
-Law: [GDPR 13(2)](../acts/eu-privacy.md#gdpr-13-2), [GDPR 12(3)](../acts/eu-privacy.md#gdpr-12-3), [GDPR 12(5)](../acts/eu-privacy.md#gdpr-12-5), [GDPR 7(3)](../acts/eu-privacy.md#gdpr-7-3)
+Law: [GDPR 13(2)](../acts/eu-privacy.md#gdpr-13-2), [GDPR 12(3)](../acts/eu-privacy.md#gdpr-12-3), [GDPR 12(5)](../acts/eu-privacy.md#gdpr-12-5), [GDPR 7(3)](../acts/eu-privacy.md#gdpr-7-3), [GDPR 12(4)](../acts/eu-privacy.md#gdpr-12-4)
 
 ## You can object
 
 `<!-- object -->`
 
-- The right to object, apart from the others and easy to see. For marketing it always works.
+- The right to object, apart from the others and easy to see: always to marketing, and to what you do for a legitimate interest, for reasons of the person's own situation.
 
-> You can say no to marketing at any time: [[where]]. We stop at once.
+> You can say no to marketing at any time: [[where]]. We stop at once. You can also object, for reasons of your own, to what we do for a legitimate interest: write to [[contact]].
 
-Law: [GDPR 21(4)](../acts/eu-privacy.md#gdpr-21-4), [GDPR 21(2)-(3)](../acts/eu-privacy.md#gdpr-21-2-3)
+Law: [GDPR 21(4)](../acts/eu-privacy.md#gdpr-21-4), [GDPR 21(2)-(3)](../acts/eu-privacy.md#gdpr-21-2-3), [GDPR 21(1)](../acts/eu-privacy.md#gdpr-21-1)
 
 ## Decisions made by software (only with: profiling)
 
@@ -99,7 +100,7 @@ Law: [GDPR 21(4)](../acts/eu-privacy.md#gdpr-21-4), [GDPR 21(2)-(3)](../acts/eu-
 
 - Whether decisions are made by software alone, how they work in plain words, what they change for the person, how to ask for a human.
 
-Law: [GDPR 13(2)](../acts/eu-privacy.md#gdpr-13-2), [GDPR 22(1)](../acts/eu-privacy.md#gdpr-22-1), [GDPR 22(2)-(3)](../acts/eu-privacy.md#gdpr-22-2-3)
+Law: [GDPR 13(2)](../acts/eu-privacy.md#gdpr-13-2), [GDPR 22(1)](../acts/eu-privacy.md#gdpr-22-1), [GDPR 22(2)-(3)](../acts/eu-privacy.md#gdpr-22-2-3), [C-203-22 operative part 1](../acts/eu-privacy.md#c-203-22-operative-part-1)
 
 ## Artificial intelligence (only with: ai)
 
@@ -129,6 +130,7 @@ Law: [GDPR 13(2)](../acts/eu-privacy.md#gdpr-13-2), [GDPR 77(1), 79(2)](../acts/
 
 `<!-- changes -->`
 
-- The date, the version, the old versions, how changes are announced.
+- The date and the version. That people are told directly of a change that matters, and before their data is used for a new purpose.
+- Keep the old versions: it is your proof.
 
-Law: [GDPR 13(3)](../acts/eu-privacy.md#gdpr-13-3)
+Law: [GDPR 13(3)](../acts/eu-privacy.md#gdpr-13-3), [WP260 para 29](../acts/eu-privacy.md#wp260-para-29)

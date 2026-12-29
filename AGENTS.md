@@ -29,5 +29,6 @@ python3 tools/check.py data/europe/it.json
 python3 tools/build.py
 python3 tests/test_dpo.py
 python3 tests/test_documents.py
+python3 tests/test_rules.py
 claude plugin validate .
 ```

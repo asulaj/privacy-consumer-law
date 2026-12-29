@@ -9,7 +9,7 @@ Authorities: [Tietosuojavaltuutettu](https://tietosuoja.fi/) (data protection) �
 - Consent age for online services is 13; contracts with under-18s bind only within narrow limits or with guardian consent.
 - Cookies need consent; e-mail and SMS marketing need prior consent, with a soft opt-in for existing customers.
 - Consumer law gives no fixed defect-liability period for goods; a one-year presumption applies.
-- No statutory renewal reminder, but the Ombudsman opposes automatic renewal of fixed-term contracts.
+- No statutory renewal reminder; by consumer authority guidance a fixed term must not renew as a new fixed term.
 - No social media age ban is in force; proposals are under discussion.
 
 ## authorities
@@ -63,21 +63,22 @@ Authorities: [Tietosuojavaltuutettu](https://tietosuoja.fi/) (data protection) �
   - Who: Marketing that reaches under-18s, including apps.
   - Law: Kuluttajansuojalaki (38/1978), 2 luku 2 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108), read 2026-12-29
   - «Alaikäisille suunnattua tai alaikäiset yleisesti tavoittavaa markkinointia pidetään hyvän tavan vastaisena erityisesti, jos siinä käytetään hyväksi alaikäisen»
-- No social media age ban is in force. A ministry working group's June 2026 interim report discusses options, including a separate act, which it notes could likely target only children and guardians, not platforms. **[proposal]** `europe/fi/stm-working-group-interim-report/5.1.1.1`
+- No social media age ban is in force. The ministry group's June 2026 interim report noted that a separate national act could likely target only children and guardians, not platforms. **[proposal]** `europe/fi/stm-working-group-interim-report/5.1.1.1`
   - Who: Children and platforms.
   - Law: STM working group interim report (reports and memoranda 2026:22), 5.1.1.1 · [official text](https://julkaisut.valtioneuvosto.fi/server/api/core/bitstreams/aa0428b9-faf6-482a-93b0-6621bc733120/content), read 2026-12-29
   - «Näin ollen, jos säädettäisiin ainoastaan erillinen kansallinen laki sosiaalisen median ikärajoista, sitä ei voisi kohdistaa verkkoalustoille»
-- A December 2026 working group proposal would raise the social media age limit above 13 (GDPR allows up to 16); the minister expects a later government to decide. Not law. **[proposal]** `europe/fi/stm-working-group-report-as/21.12.2026`
-  - Who: Children and social media services.
-  - Law: STM working group report, as reported by MTV Uutiset, 21.12.2026 · [**secondary source, law not read**](https://www.mtvuutiset.fi/artikkeli/ministeri-partasen-ja-stm-n-uusi-yritys-some-sappiin-lapsille-ikarajaa-nostamalla/9438226), read 2026-12-29
-  - «työryhmä esittää sosiaalisen median ikärajan nostoa nykyisestä 13 vuodesta.»
+- The group's final report (21.12.2026) recommends no national ban law in its conclusions and calls raising the data consent age from 13 to 15 of uncertain effect. The age stays 13. **[proposal]** `europe/fi/stm-working-group-final-report/5-§-tietosuojalaki-final-report`
+  - Who: Services for children.
+  - Law: STM working group final report (reports and memoranda 2026:38), 5 § tietosuojalaki, final report · [official text](https://julkaisut.valtioneuvosto.fi/server/api/core/bitstreams/8173e87a-3421-4ec0-ae9a-19952b0c4f13/content), read 2026-12-29
+  - «Henkilötietojen käsittelyä koskevan ikärajan nostaminen on työryhmän tavoitteisiin nähden ristiriitainen.»
+  - Note: The report also follows the EU Kids Act proposal, still being negotiated.
 
 ## dpo
 
 - Finland adds no DPO appointment threshold in the data protection act; health and social care client data law refers only to GDPR 37 to 39. Appointing a DPO is listed as a safeguard for processing special categories. `europe/fi/tietosuojalaki-1050-2018/6-§`
   - Who: Controllers processing special data under section 6.
   - Law: Tietosuojalaki (1050/2018), 6 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2018/1050/fin@20261219), read 2026-12-29
-  - «tietosuojavastaavan nimittäminen»
+  - «toimenpiteet, joilla parannetaan henkilötietoja käsittelevän henkilöstön osaamista;…tietosuojavastaavan nimittäminen»
 - For social and health care client data, DPO appointment, position and tasks follow GDPR 37 to 39; the act adds no own threshold there. `europe/fi/laki-sosiaali-ja/10-luku`
   - Who: Social and health care providers and pharmacies.
   - Law: Laki sosiaali- ja terveydenhuollon asiakastietojen käsittelystä (703/2023), 10 luku · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2023/703/fin@20261118), read 2026-12-29
@@ -97,6 +98,10 @@ Authorities: [Tietosuojavaltuutettu](https://tietosuoja.fi/) (data protection) �
   - Who: Staff and processors of any organisation.
   - Law: Tietosuojalaki (1050/2018), 35 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2018/1050/fin@20261219), read 2026-12-29
   - «ei saa oikeudettomasti ilmaista sivulliselle näin saamiaan tietoja»
+- The identity code, alone or with the name, must never be used by itself to verify who someone is (login, account recovery, phone support). Do not print it needlessly. `europe/fi/tietosuojalaki-1050-2018/29-§#2`
+  - Who: Any business.
+  - Law: Tietosuojalaki (1050/2018), 29 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2018/1050/fin@20261219), read 2026-12-29
+  - «ei saa käyttää yksinomaan henkilötunnusta tai henkilötunnuksen ja rekisteröidyn nimen yhdistelmää»
 
 ## dpia-list
 
@@ -108,6 +113,10 @@ Authorities: [Tietosuojavaltuutettu](https://tietosuoja.fi/) (data protection) �
   - Who: Health and testing services.
   - Law: Tietosuojavaltuutetun DPIA-luettelo (GDPR 35(4)), Geneettiset tiedot · [authority](https://tietosuoja.fi/luettelo-vaikutustenarviointia-edellyttavista-kasittelytoimista), read 2026-12-29
   - «35 artiklan 3 kohdan soveltamista, vaikutusten arviointi tulee tehdä, kun geneettisiä tietoja käsitellään ja lisäksi vähintään yksi seuraavista kriteereistä täyttyy»
+- A DPIA is required for location data when at least one listed extra criterion is met (for example scoring, systematic monitoring, sensitive or vulnerable people, matching data sets). `europe/fi/tietosuojavaltuutetun-dpia/Sijaintitiedot`
+  - Who: Apps using location, e.g. run or ride tracking.
+  - Law: Tietosuojavaltuutetun DPIA-luettelo (GDPR 35(4)), Sijaintitiedot · [authority](https://tietosuoja.fi/luettelo-vaikutustenarviointia-edellyttavista-kasittelytoimista), read 2026-12-29
+  - «Kun sijaintietoja käsitellään ja vähintään yksi seuraavista kriteereistä täyttyy»
 
 ## employees
 
@@ -119,7 +128,7 @@ Authorities: [Tietosuojavaltuutettu](https://tietosuoja.fi/) (data protection) �
   - Who: Employers.
   - Law: Laki yksityisyyden suojasta työelämässä (759/2004), 5 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2004/759/fin@20250945), read 2026-12-29
   - «Työnantajalla on oikeus käsitellä työntekijän terveydentilaa koskevia tietoja, jos tiedot on kerätty työntekijältä itseltään tai hänen kirjallisella suostumuksellaan muualta»
-- Camera surveillance is allowed for safety, property and process purposes, not to watch a particular employee, and never in toilets, changing rooms, staff rooms or private offices. `europe/fi/laki-yksityisyyden-suojasta/16-§`
+- Camera surveillance is allowed for safety, property and process purposes, not to watch particular employees, never in toilets, changing rooms, staff rooms or personal offices. Exception: a work point may be targeted if necessary against violence or danger, property crime where valuables are handled, or at the employee's request. `europe/fi/laki-yksityisyyden-suojasta/16-§`
   - Who: Employers with premises cameras.
   - Law: Laki yksityisyyden suojasta työelämässä (759/2004), 16 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2004/759/fin@20250945), read 2026-12-29
   - «Kameravalvontaa ei kuitenkaan saa käyttää tietyn työntekijän tai tiettyjen työntekijöiden tarkkailuun työpaikalla.»
@@ -127,10 +136,26 @@ Authorities: [Tietosuojavaltuutettu](https://tietosuoja.fi/) (data protection) �
   - Who: Employers monitoring staff.
   - Law: Laki yksityisyyden suojasta työelämässä (759/2004), 21 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2004/759/fin@20250945), read 2026-12-29
   - «työnantajan on ennen päätöksentekoa varattava työntekijöille tai heidän edustajilleen tilaisuus tulla kuulluiksi»
-- Breaching the health data, monitoring, camera or e-mail rules intentionally or grossly negligently is punishable by fine. `europe/fi/laki-yksityisyyden-suojasta/24-§`
+- Breaching the health data, drug test, testing, genetic, camera or e-mail rules intentionally or grossly negligently is punishable by fine. `europe/fi/laki-yksityisyyden-suojasta/24-§`
   - Who: Employers and their representatives.
   - Law: Laki yksityisyyden suojasta työelämässä (759/2004), 24 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2004/759/fin@20250945), read 2026-12-29
   - «on tuomittava, jollei teosta muualla laissa säädetä ankarampaa rangaistusta, yksityisyyden suojasta työelämässä annetun lain rikkomisesta sakkoon.»
+- Collect employee data primarily from the employee; collecting from elsewhere needs their consent unless a law provides otherwise. Tell them before using such data in a decision. `europe/fi/laki-yksityisyyden-suojasta/4-§`
+  - Who: Employers and recruiters.
+  - Law: Laki yksityisyyden suojasta työelämässä (759/2004), 4 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2004/759/fin@20250945), read 2026-12-29
+  - «Jos työnantaja kerää henkilötietoja muualta kuin työntekijältä itseltään, työntekijältä on hankittava suostumus tietojen keräämiseen.»
+- Workplace cameras: announce them visibly where installed, inform staff, use recordings only for set purposes (some listed exceptions) and destroy them when no longer needed, at the latest after one year, with narrow extensions. `europe/fi/laki-yksityisyyden-suojasta/17-§`
+  - Who: Employers with cameras.
+  - Law: Laki yksityisyyden suojasta työelämässä (759/2004), 17 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2004/759/fin@20250945), read 2026-12-29
+  - «Tallenteet on hävitettävä heti, kun ne eivät enää ole tarpeen kameravalvonnan tarkoituksen toteuttamiseksi ja viimeistään vuoden kuluttua»
+- An employer may look up or open e-mail in an employee's named work account only after arranging auto-reply, forwarding or a deputy, and only under the strict conditions and procedure of sections 19 and 20, with a written record. `europe/fi/laki-yksityisyyden-suojasta/18-§`
+  - Who: Employers, IT administrators.
+  - Law: Laki yksityisyyden suojasta työelämässä (759/2004), 18 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2004/759/fin@20250945), read 2026-12-29
+  - «Työnantajalla on oikeus hakea esille tai avata työnantajan työntekijän käyttöön osoittamaan sähköpostiosoitteeseen lähetettyjä»
+- Drug test certificates may be required only for listed safety, security or trust-critical jobs; during employment also a justified suspicion of influence or addiction and necessity. `europe/fi/laki-yksityisyyden-suojasta/8-§`
+  - Who: Employers.
+  - Law: Laki yksityisyyden suojasta työelämässä (759/2004), 8 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2004/759/fin@20250945), read 2026-12-29
+  - «Työnantaja voi velvoittaa työntekijän esittämään työsuhteen aikana huumausainetestiä koskevan todistuksen, jos työnantajalla on perusteltua aihetta epäillä»
 
 ## deceased
 
@@ -173,6 +198,10 @@ Authorities: [Tietosuojavaltuutettu](https://tietosuoja.fi/) (data protection) �
   - Who: Persons responsible for websites and apps.
   - Law: Laki sähköisen viestinnän palveluista (917/2014), 349 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2014/917/fin@20260527), read 2026-12-29
   - «laiminlyö 205 §:n 1 momentissa säädetyt velvollisuudet suostumuksen pyytämisestä ja tietojen antamisesta»
+- Traficom's guidance: refusing non-essential cookies must be easy, and so must withdrawing consent later (e.g. a link or icon that reopens the choice). `europe/fi/traficom-cookie-guidance/Guidance#3`
+  - Who: Websites and apps.
+  - Law: Traficom cookie guidance, Guidance · [authority](https://www.kyberturvallisuuskeskus.fi/fi/viestintaverkkojen-ja-palveluiden-saantely/evasteiden-kaytto-verkkosivustoilla-ja-sovelluksissa), read 2026-12-29
+  - «Muista kuin välttämättömistä evästeistä pitää voida kieltäytyä helposti.»
 
 ## marketing
 
@@ -180,6 +209,7 @@ Authorities: [Tietosuojavaltuutettu](https://tietosuoja.fi/) (data protection) �
   - Who: Senders of electronic direct marketing.
   - Law: Laki sähköisen viestinnän palveluista (917/2014), 200 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2014/917/fin@20260527), read 2026-12-29
   - «saa kohdistaa vain sellaisiin luonnollisiin henkilöihin, jotka ovat antaneet siihen ennalta suostumuksensa.»
+  - Note: Intentional breach of 200–203 § is punishable by fine (349 §) unless minor.
 - Other direct marketing to natural persons, such as live phone calls, is allowed unless they have expressly refused; refusing must be easy and free. `europe/fi/laki-sahkoisen-viestinnan/200-§#2`
   - Who: Direct marketers.
   - Law: Laki sähköisen viestinnän palveluista (917/2014), 200 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2014/917/fin@20260527), read 2026-12-29
@@ -218,6 +248,7 @@ Authorities: [Tietosuojavaltuutettu](https://tietosuoja.fi/) (data protection) �
   - Who: Distance and doorstep sellers.
   - Law: Kuluttajansuojalaki (38/1978), 6 luku 9 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108), read 2026-12-29
   - «komission täytäntöönpanoasetuksessa säädetty yhdenmukaistettu ilmoitus tavaroita koskevasta lakisääteisestä virhevastuusta»
+  - Note: The green-transition wording (act 573/2026) applies from 27 September 2026.
 - Before placing an online order with payment the trader must show key information immediately before and get express acceptance of the payment obligation, otherwise the contract does not bind (invoke within one year). `europe/fi/kuluttajansuojalaki-38-1978/6-luku-12-§`
   - Who: Online sellers.
   - Law: Kuluttajansuojalaki (38/1978), 6 luku 12 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108), read 2026-12-29
@@ -234,6 +265,31 @@ Authorities: [Tietosuojavaltuutettu](https://tietosuoja.fi/) (data protection) �
   - Who: Businesses selling or marketing to consumers.
   - Law: Kuluttajansuojalaki (38/1978), 2 luku 10 a § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108), read 2026-12-29
   - «Nimenomaisena suostumuksena ei pidetä sitä, että kuluttaja ei ole hylännyt elinkeinonharjoittajan käyttämää oletusvalintaa lisämaksun hyväksymisestä.»
+- Before an order is placed an online service must explain the technical steps, whether the contract is stored and accessible, how to correct input errors, the contract languages and any codes of conduct. `europe/fi/laki-sahkoisen-viestinnan/177-§`
+  - Who: Online services and shops.
+  - Law: Laki sähköisen viestinnän palveluista (917/2014), 177 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2014/917/fin@20260527), read 2026-12-29
+  - «tallentaako palvelun tarjoaja tehdyn sopimuksen ja onko se toisen osapuolen saatavilla»
+  - Note: Not for contracts made only by e-mail or similar; B2B may agree otherwise.
+- Acknowledge an order electronically without delay (unless the goods or content arrive at once), let the customer find and fix errors before ordering, and give the terms in a storable form. `europe/fi/laki-sahkoisen-viestinnan/179-§`
+  - Who: Online services and shops.
+  - Law: Laki sähköisen viestinnän palveluista (917/2014), 179 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2014/917/fin@20260527), read 2026-12-29
+  - «tietoyhteiskunnan palvelun tarjoajan on viivytyksettä sähköisesti ilmoitettava tilauksen vastaanottamisesta»
+  - Note: Storable terms: 178 §. Not for e-mail-only contracts; B2B may agree otherwise.
+- Before a contract that is not distance or doorstep (e.g. signing up at the desk), give main features, identity and phone, total price, payment terms, legal guarantee information, and duration or how an open-ended or auto-renewing contract ends. `europe/fi/kuluttajansuojalaki-38-1978/2-luku-8-a-§`
+  - Who: Gyms, shops and service providers selling on their premises.
+  - Law: Kuluttajansuojalaki (38/1978), 2 luku 8 a § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108), read 2026-12-29
+  - «tarvittaessa sopimuksen kesto tai, jos sopimus on voimassa toistaiseksi tai sitä jatketaan automaattisesti, sen päättämistä koskevat ehdot»
+  - Note: Not for everyday contracts performed at once, financial services, package travel, passenger transport and other listed cases.
+- If consumers can search offers from several sellers, show the main ranking parameters and their relative weight, reachable from the results page. `europe/fi/kuluttajansuojalaki-38-1978/2-luku-8-d-§`
+  - Who: Marketplaces, comparison and booking apps.
+  - Law: Kuluttajansuojalaki (38/1978), 2 luku 8 d § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108), read 2026-12-29
+  - «tieto keskeisistä muuttujista, jotka määrittävät kuluttajalle hakukyselyn tuloksena esitettävien hyödykkeiden järjestyksen»
+  - Note: Not for online search engines under Regulation (EU) 2019/1150.
+- An online shop offering deferred payment that it grants itself must verify the buyer with strong identification when that method is accepted, and keep the verification data for five years after the debt falls due. `europe/fi/kuluttajansuojalaki-38-1978/6-luku-12-c-§`
+  - Who: Online sellers offering invoice or pay-later.
+  - Law: Kuluttajansuojalaki (38/1978), 6 luku 12 c § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108), read 2026-12-29
+  - «kyseistä maksutapaa tarjoavan elinkeinonharjoittajan on todennettava kuluttajan henkilöllisyys maksutavan hyväksymisen yhteydessä»
+  - Note: Not where consumer credit (ch. 7, 7 a) or payment services law applies, payment on delivery, the seller's own deferral for a service performed other than at a distance, or telesales. Amended from 1 October 2026.
 
 ## withdrawal
 
@@ -245,7 +301,8 @@ Authorities: [Tietosuojavaltuutettu](https://tietosuoja.fi/) (data protection) �
   - Who: Online shops and apps.
   - Law: Kuluttajansuojalaki (38/1978), 6 luku 14 a § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108), read 2026-12-29
   - «Elinkeinonharjoittajan on pidettävä 1 momentissa tarkoitettu peruuttamistoiminto helposti kuluttajan saatavilla ja käytettävissä sekä näkyvästi esillä»
-- No withdrawal right for, among others, date-bound leisure services, accommodation, restaurant, car hire, or started digital content with express consent and acknowledgement. `europe/fi/kuluttajansuojalaki-38-1978/6-luku-16-§`
+  - Note: In force since 19 June 2026 (act 31/2026); older contracts keep the old rules. The function collects name, contract and confirmation address, needs a confirm step and a dated receipt.
+- Unless agreed otherwise, no withdrawal right for, among others: date- or period-bound leisure services, accommodation, restaurant or car hire; a fully performed service (with express request and acknowledgement if paid); started digital content (if paid: consent, acknowledgement and confirmation). `europe/fi/kuluttajansuojalaki-38-1978/6-luku-16-§`
   - Who: Events, classes with a set date, apps.
   - Law: Kuluttajansuojalaki (38/1978), 6 luku 16 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108), read 2026-12-29
   - «majoituksen tarjoamista muuhun kuin asumistarkoitukseen, tavaroiden kuljetusta, autonvuokrauspalvelua, ravintolapalvelua tai vapaa-ajanpalvelua»
@@ -253,7 +310,7 @@ Authorities: [Tietosuojavaltuutettu](https://tietosuoja.fi/) (data protection) �
   - Who: Doorstep sellers.
   - Law: Kuluttajansuojalaki (38/1978), 6 luku 3 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108), read 2026-12-29
   - «Tämän luvun säännöksiä kotimyynnistä ei sovelleta, jos kulutushyödykkeen hinta on pienempi kuin 30 euroa.»
-- Services can start within the period only on express request with acknowledgement of loss of the right after full performance; on withdrawal the consumer pays reasonable compensation. `europe/fi/kuluttajansuojalaki-38-1978/6-luku-19-§`
+- A service starts within the period only on express request and acknowledgement (15 §). On withdrawal the consumer pays reasonable compensation for work done, but nothing if the withdrawal or payment information was missing or there was no express request. `europe/fi/kuluttajansuojalaki-38-1978/6-luku-19-§`
   - Who: Service providers, including gyms and courses sold online.
   - Law: Kuluttajansuojalaki (38/1978), 6 luku 19 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108), read 2026-12-29
   - «kuluttajan on peruuttamistapauksessa maksettava peruuttamisilmoituksen tekemiseen mennessä sopimuksen täyttämiseksi tehdystä suorituksesta elinkeinonharjoittajalle kohtuullinen korvaus.»
@@ -265,6 +322,7 @@ Authorities: [Tietosuojavaltuutettu](https://tietosuoja.fi/) (data protection) �
   - Who: Gyms, subscriptions and other fixed-term contracts.
   - Law: Kuluttaja-asiamiehen linjaus: sopimusehtojen laatiminen, Määräaikainen sopimus · [authority](https://www.kkv.fi/kuluttaja-asiat/tietoa-ja-ohjeita-yrityksille/kuluttaja-asiamiehen-linjaukset/sopimusehtojen-laatiminen/), read 2026-12-29
   - «Sopimus ei voi yleensä jatkua automaattisesti määräajan jälkeen vaan edellyttää aina kuluttajan nimenomaista tahtoa jatkaa sopimusta.»
+  - Note: KKV's general page accepts a fixed term that turns into an open-ended contract, endable on normal notice, if this is told clearly in advance.
 - KKV: chaining fixed terms is prohibited, so a fixed term must not automatically renew as a new fixed term; an open-ended continuation may be allowed if told clearly in advance. `europe/fi/kkv-sopimuksen-kesto/Sopimuksen-kesto`
   - Who: Fixed-term subscriptions and gym contracts.
   - Law: KKV, sopimuksen kesto, Sopimuksen kesto · [authority](https://www.kkv.fi/Tietoa-ja-ohjeita/Ostaminen-myyminen-ja-sopimukset/sopimukset/sopimuksen-kesto/), read 2026-12-29
@@ -284,13 +342,25 @@ Authorities: [Tietosuojavaltuutettu](https://tietosuoja.fi/) (data protection) �
   - Who: Businesses selling or marketing to consumers.
   - Law: Kuluttajansuojalaki (38/1978), 2 luku 9 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108), read 2026-12-29
   - «sopimukseen tai lakiin perustuvien kuluttajan oikeuksien käytön hankaloittaminen»
+- Ombudsman policy: an open-ended contract can generally be ended at any time, with a reasonable notice period and no charges for the time after it. `europe/fi/kuluttaja-asiamiehen-linjaus/Toistaiseksi-voimassa-oleva-sopimus`
+  - Who: Gyms and subscriptions.
+  - Law: Kuluttaja-asiamiehen linjaus: sopimusehtojen laatiminen, Toistaiseksi voimassa oleva sopimus · [authority](https://www.kkv.fi/kuluttaja-asiat/tietoa-ja-ohjeita-yrityksille/kuluttaja-asiamiehen-linjaukset/sopimusehtojen-laatiminen/), read 2026-12-29
+  - «Toistaiseksi voimassa oleva sopimus voidaan yleensä irtisanoa vapaasti milloin tahansa. Irtisanomisajan tulee olla kuluttajan kannalta kohtuullinen.»
+- Ombudsman policy: a fee set in advance for cancelling an order or stopping a service mid-term must be reasonable and match the trader's average real costs. `europe/fi/kuluttaja-asiamiehen-linjaus/Peruutusmaksu`
+  - Who: Gyms, courses, shops.
+  - Law: Kuluttaja-asiamiehen linjaus: sopimusehtojen laatiminen, Peruutusmaksu · [authority](https://www.kkv.fi/kuluttaja-asiat/tietoa-ja-ohjeita-yrityksille/kuluttaja-asiamiehen-linjaukset/sopimusehtojen-laatiminen/), read 2026-12-29
+  - «Korvauksen pitää olla kuitenkin kohtuullinen ja vastata keskimäärin niitä kustannuksia, joita peruuttaminen todellisuudessa aiheuttaa myyjälle.»
 
 ## price-change
 
-- A trader may change continuing digital content or services only if the contract allows it for a stated justified reason, at no extra cost and with clear notice; negative changes give a 30-day free termination right. `europe/fi/kuluttajansuojalaki-38-1978/5-a-luku-27-§`
+- Continuing digital content or services may be changed beyond conformity fixes only for a justified reason stated in the contract, free and with clear notice. If the change is more than minor and harmful, the consumer may end the contract free within 30 days unless offered the old version free. `europe/fi/kuluttajansuojalaki-38-1978/5-a-luku-27-§`
   - Who: Digital subscriptions.
   - Law: Kuluttajansuojalaki (38/1978), 5 a luku 27 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108), read 2026-12-29
   - «kuluttajalla on oikeus purkaa sopimus maksutta 30 päivän kuluessa muutosta koskevan tiedon vastaanottamisesta»
+- Ombudsman policy: a fixed-term contract's terms can generally not be changed mid-term; an open-ended one only on grounds listed in the terms and without a material change for the consumer. A material change needs a new contract. `europe/fi/kuluttaja-asiamiehen-linjaus/Sopimusehtojen-muuttaminen`
+  - Who: Gyms and subscriptions.
+  - Law: Kuluttaja-asiamiehen linjaus: sopimusehtojen laatiminen, Sopimusehtojen muuttaminen · [authority](https://www.kkv.fi/kuluttaja-asiat/tietoa-ja-ohjeita-yrityksille/kuluttaja-asiamiehen-linjaukset/sopimusehtojen-laatiminen/), read 2026-12-29
+  - «yritys voi yksipuolisesti muuttaa sopimusta vain, jos sopimusehdoissa on mainittu perusteet, jolla sopimusta voidaan muuttaa»
 
 ## price-reduction
 
@@ -305,7 +375,7 @@ Authorities: [Tietosuojavaltuutettu](https://tietosuoja.fi/) (data protection) �
   - Who: Businesses selling or marketing to consumers.
   - Law: Kuluttajansuojalaki (38/1978), 3 luku 1 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108), read 2026-12-29
   - «Elinkeinonharjoittaja ei saa käyttää kulutushyödykkeitä tarjotessaan sopimusehtoa, jota kulutushyödykkeen hinta ja muut asiaan vaikuttavat seikat huomioon ottaen on pidettävä kuluttajien kannalta kohtuuttomana.»
-- An unreasonable term, including the price, can be adjusted or ignored in an individual contract; unclear pre-drafted terms are read for the consumer. `europe/fi/kuluttajansuojalaki-38-1978/4-luku-1-§`
+- An unreasonable term, including the price, can be adjusted or ignored in an individual contract. `europe/fi/kuluttajansuojalaki-38-1978/4-luku-1-§`
   - Who: Businesses selling or marketing to consumers.
   - Law: Kuluttajansuojalaki (38/1978), 4 luku 1 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108), read 2026-12-29
   - «Jos tässä laissa tarkoitetun sopimuksen ehto on kuluttajan kannalta kohtuuton tai sen soveltaminen johtaisi kohtuuttomuuteen, ehtoa voidaan sovitella»
@@ -313,6 +383,10 @@ Authorities: [Tietosuojavaltuutettu](https://tietosuoja.fi/) (data protection) �
   - Who: Contracts in general.
   - Law: Laki varallisuusoikeudellisista oikeustoimista (228/1929), 36 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1929/228/fin@20040128), read 2026-12-29
   - «Jos oikeustoimen ehto on kohtuuton tai sen soveltaminen johtaisi kohtuuttomuuteen, ehtoa voidaan joko sovitella tai jättää se huomioon ottamatta.»
+- A pre-drafted term whose meaning is unclear is interpreted in the consumer's favour. `europe/fi/kuluttajansuojalaki-38-1978/4-luku-3-§`
+  - Who: Businesses selling to consumers.
+  - Law: Kuluttajansuojalaki (38/1978), 4 luku 3 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108), read 2026-12-29
+  - «ja ehdon merkityksestä syntyy epätietoisuutta, ehtoa on tulkittava kuluttajan hyväksi»
 
 ## guarantee
 
@@ -328,7 +402,7 @@ Authorities: [Tietosuojavaltuutettu](https://tietosuoja.fi/) (data protection) �
   - Who: Sellers of goods.
   - Law: Kuluttajansuojalaki (38/1978), 5 luku 18 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108), read 2026-12-29
   - «Ostajalla on oikeus valintansa mukaan vaatia, että myyjä joko korjaa virheen tai toimittaa virheettömän tavaran.»
-- For one-off digital content or services a defect appearing within one year of supply is presumed to have existed at supply. `europe/fi/kuluttajansuojalaki-38-1978/5-a-luku-16-§`
+- Digital content or services: a defect in a one-off supply appearing within one year is presumed to have existed at supply; for continuous supply, any defect during the supply period is presumed the trader's. Not if the consumer's digital environment was incompatible as warned. `europe/fi/kuluttajansuojalaki-38-1978/5-a-luku-16-§`
   - Who: Digital sellers and apps.
   - Law: Kuluttajansuojalaki (38/1978), 5 a luku 16 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108), read 2026-12-29
   - «virheen oletetaan olleen olemassa toimitusajankohtana, jos se ilmenee yhden vuoden kuluessa tästä ajankohdasta»
@@ -351,6 +425,10 @@ Authorities: [Tietosuojavaltuutettu](https://tietosuoja.fi/) (data protection) �
   - Who: B2B and competitor claims.
   - Law: Laki sopimattomasta menettelystä elinkeinotoiminnassa (1061/1978), 1 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/1061/fin@20180596), read 2026-12-29
   - «Elinkeinotoiminnassa ei saa käyttää hyvän liiketavan vastaista tai muutoin toisen elinkeinonharjoittajan kannalta sopimatonta menettelyä.»
+- If you publish consumer reviews, say whether you checked that they come from people who used or bought the product, and how. `europe/fi/kuluttajansuojalaki-38-1978/2-luku-8-e-§`
+  - Who: Shops, apps and marketplaces with reviews.
+  - Law: Kuluttajansuojalaki (38/1978), 2 luku 8 e § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108), read 2026-12-29
+  - «kuluttajalle on annettava tieto siitä, onko elinkeinonharjoittaja varmistanut julkaistujen arvostelujen olevan peräisin kuluttajilta»
 
 ## complaints
 
@@ -376,14 +454,15 @@ Authorities: [Tietosuojavaltuutettu](https://tietosuoja.fi/) (data protection) �
 
 ## imprint
 
-- An online service provider must keep its name, geographic address, e-mail, business ID, licensing authority if any and VAT number easily and continuously available. `europe/fi/laki-tietoyhteiskunnan/7-§`
-  - Who: Online service providers.
-  - Law: Laki tietoyhteiskunnan palvelujen tarjoamisesta (458/2002), 7 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2002/458/fin@20120677), read 2026-12-29
+- An online service provider must keep easily and permanently available: name, geographic address, e-mail and other fast contact, trade register and business ID, the supervisory authority if licensed, and VAT number if VAT-liable. `europe/fi/laki-sahkoisen-viestinnan/176-§`
+  - Who: Websites and apps offering services.
+  - Law: Laki sähköisen viestinnän palveluista (917/2014), 176 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2014/917/fin@20260527), read 2026-12-29
   - «palvelun tarjoajan nimi, maantieteellinen osoite sijoittautumisvaltiossa, sähköpostiosoite sekä sellaiset muut yhteystiedot»
+  - Note: Replaces the repealed act 458/2002. Regulated professions must add professional details; stated prices must say if tax and delivery are included.
 
 ## accessibility
 
-- Since 28 June 2025 passenger transport, e-book, online shop, consumer credit, payment and related digital services must meet accessibility requirements; microenterprises are excluded. Older service contracts may run up to five years. `europe/fi/laki-digitaalisten-palvelujen/10-a–10-b-§`
+- Since 28 June 2025 passenger transport, e-book, online shop, consumer credit, payment and some other consumer digital services must be accessible; microenterprises are excluded. Service contracts made before may run on to their end, at latest 28 June 2030. `europe/fi/laki-digitaalisten-palvelujen/10-a–10-b-§`
   - Who: Online shops and listed services.
   - Law: Laki digitaalisten palvelujen tarjoamisesta (306/2019), 10 a–10 b § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2019/306/fin@20261198), read 2026-12-29
   - «Tätä lukua ei sovelleta digitaalisiin palveluihin, joita tuottavat eräiden tuotteiden esteettömyysvaatimuksista annetun lain (102/2023) 4 §:n 2 kohdassa tarkoitetut mikroyritykset.»
@@ -394,7 +473,7 @@ Authorities: [Tietosuojavaltuutettu](https://tietosuoja.fi/) (data protection) �
 
 ## memberships
 
-- Ombudsman and KKV policy applies to gym memberships: fixed terms do not renew by themselves and early exit may be justified by serious life changes. `europe/fi/kkv-sopimuksen-kesto/Sopimuksen-kesto#2`
+- KKV names gym contracts as typical fixed-term contracts: they cannot usually be ended early and must not renew as a new fixed term; they may continue as open-ended if told in advance. Serious life changes can justify early termination. `europe/fi/kkv-sopimuksen-kesto/Sopimuksen-kesto#2`
   - Who: Gyms, clubs and course providers.
   - Law: KKV, sopimuksen kesto, Sopimuksen kesto · [authority](https://www.kkv.fi/Tietoa-ja-ohjeita/Ostaminen-myyminen-ja-sopimukset/sopimukset/sopimuksen-kesto/), read 2026-12-29
   - «Tyypillisiä määräaikaisia sopimuksia ovat esimerkiksi kuntosali-, maksu-tv- sekä laajakaista- ja puhelinliittymäsopimukset.»
@@ -402,10 +481,22 @@ Authorities: [Tietosuojavaltuutettu](https://tietosuoja.fi/) (data protection) �
 
 ## sector-duties
 
-- The DSA is supervised nationally under its own act, which lets competent authorities demand information from intermediary service providers. `europe/fi/laki-verkon-valityspalvelujen/4-§`
+- The DSA has its own national act: authorities may require information from intermediary service providers. `europe/fi/laki-verkon-valityspalvelujen/4-§`
   - Who: Hosting, marketplaces and platforms.
   - Law: Laki verkon välityspalvelujen valvonnasta (18/2024), 4 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2024/18/fin@20260649), read 2026-12-29
   - «Toimivaltaisilla viranomaisilla on digipalveluasetuksen ja tämän lain mukaisia tehtäviä suorittaessaan oikeus salassapitosäännösten estämättä saada tarpeelliset»
+- Filming or watching someone with a device without right in a toilet, changing room or similar place, or in a home-protected place, is a crime (fine or up to one year). `europe/fi/rikoslaki-39-1889/24-luku-6-§`
+  - Who: Gyms, clubs, camera products.
+  - Law: Rikoslaki (39/1889), 24 luku 6 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1889/39-001/fin@20261275), read 2026-12-29
+  - «käymälässä, pukeutumistilassa tai muussa vastaavassa paikassa oleskelevaa henkilöä»
+- A wellbeing app that joins the national Kanta data store (My Kanta PHR) must be notified to the Licensing and Supervision Agency and be in its register before production use; class A needs certification. `europe/fi/laki-sosiaali-ja/80-§`
+  - Who: Health and wellbeing apps connecting to Kanta.
+  - Law: Laki sosiaali- ja terveydenhuollon asiakastietojen käsittelystä (703/2023), 80 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2023/703/fin@20261118), read 2026-12-29
+  - «hyvinvointisovelluksen valmistajan on ilmoitettava hyvinvointisovelluksesta Lupa- ja valvontavirastolle ennen»
+- DSA supervisors: Traficom is coordinator; the Consumer Ombudsman handles platform dark patterns and business-to-consumer ads; the Data Protection Ombudsman handles profiling-based ads rules, recommender and minor-protection articles 27 and 28. `europe/fi/laki-verkon-valityspalvelujen/1–3-§`
+  - Who: Platforms and hosting services.
+  - Law: Laki verkon välityspalvelujen valvonnasta (18/2024), 1–3 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2024/18/fin@20260649), read 2026-12-29
+  - «Digipalveluasetuksen 49 artiklan mukainen valvonnasta vastaava toimivaltainen viranomainen on kuluttaja-asiamies»
 
 ## ai
 
@@ -413,6 +504,7 @@ Authorities: [Tietosuojavaltuutettu](https://tietosuoja.fi/) (data protection) �
   - Who: AI providers and deployers.
   - Law: Laki eräiden tekoälyjärjestelmien valvonnasta (1377/2025), 4–5 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2025/1377/fin@20261281), read 2026-12-29
   - «Tietosuojavaltuutettu valvoo markkinavalvontaviranomaisena tekoälyasetuksen 5 artiklan mukaisten kiellettyjen tekoälyyn liittyvien käytäntöjen noudattamista.»
+  - Note: For Annex III high-risk systems the authority varies by use; the Data Protection Ombudsman covers several areas.
 - Distance sellers must tell consumers when the price has been personalised by automated decision-making. `europe/fi/kuluttajansuojalaki-38-1978/6-luku-9-§#2`
   - Who: Online sellers using personalised prices.
   - Law: Kuluttajansuojalaki (38/1978), 6 luku 9 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108), read 2026-12-29
@@ -420,11 +512,11 @@ Authorities: [Tietosuojavaltuutettu](https://tietosuoja.fi/) (data protection) �
 
 ## consumer-sanctions
 
-- An administrative penalty for consumer law breaches can be up to 4% of the trader's turnover in the preceding year. `europe/fi/laki/18-§`
+- Penalty for listed consumer-law breaches: up to 4% of the previous year's turnover (EUR 2 million if unknown in coordinated EU cases; a natural person 4% of income, at most EUR 40,000). Not imposed for minor breaches. `europe/fi/laki/18-§`
   - Who: Traders breaching listed consumer rules.
   - Law: Laki kuluttajansuojaviranomaisten eräistä toimivaltuuksista (566/2020), 18 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2020/566/fin@20260575), read 2026-12-29
   - «Elinkeinonharjoittajalle määrättävä seuraamusmaksu saa olla enintään neljä prosenttia kyseisen rikkomuksen päättymistä edeltäneen vuoden liikevaihdosta.»
-- The Market Court can prohibit an unfair term under a conditional fine, which the Ombudsman may also order. `europe/fi/kuluttajansuojalaki-38-1978/3-luku-2–3-§`
+- The Market Court, or the Consumer Ombudsman where the law allows, can ban an unfair term, backed by a conditional fine. `europe/fi/kuluttajansuojalaki-38-1978/3-luku-2–3-§`
   - Who: Businesses selling or marketing to consumers.
   - Law: Kuluttajansuojalaki (38/1978), 3 luku 2–3 § · [official text](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1978/38/fin@20261108), read 2026-12-29
   - «Kieltoa on tehostettava uhkasakolla, jollei se erityisestä syystä ole tarpeetonta.»

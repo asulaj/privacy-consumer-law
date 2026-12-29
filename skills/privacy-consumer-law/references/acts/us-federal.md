@@ -7,10 +7,12 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
 **What surprises here**
 
 - No federal comprehensive privacy law: duties come from the FTC Act plus sector laws, and state laws (not covered here) matter a lot.
-- Children under 13: COPPA as amended, fully applicable since 22 April 2026, with active enforcement in December 2026.
-- Subscriptions: ROSCA applies; the 2024 click-to-cancel rule was vacated and is not in force.
-- Marketing: CAN-SPAM for email, TCPA and FCC rules for calls and texts (revocation rules changed on 25 November 2026).
-- Watch litigation: website tracking (wiretap, video privacy) and texting are unsettled.
+- Children under 13: COPPA as amended, fully applicable since 22 April 2026, with active enforcement in December 2026. No federal privacy law covers ages 13 to 17.
+- Subscriptions: ROSCA applies to anything sold online, gym memberships included; the 2024 click-to-cancel rule was struck down and is not in force.
+- Marketing: CAN-SPAM for email (opt-out), TCPA and FCC rules for calls and texts (consent first; opt-out rules changed on 25 November 2026; honour a STOP within ten business days).
+- HIPAA does not cover ordinary fitness or wellness apps, but the FTC's Health Breach Notification Rule and the FTC Act do.
+- Breaking an FTC rule can cost up to $53,088 per violation; a first breach of the FTC Act alone carries no civil penalty.
+- Watch litigation: website tracking (wiretap, video privacy) and marketing texts are unsettled, and courts no longer have to follow the FCC's reading of the TCPA.
 
 ## proposals
 
@@ -39,6 +41,32 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Law: SECURE Data Act (H.R. 8413), bill status, 119th Congress · [official text](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8413.xml), read 2026-12-29
   - «Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary»
   - Note: The 119th Congress ends on 3 January 2027; bills not enacted by then lapse.
+- The FTC has asked whether to amend the Negative Option Rule again. This is only an early call for comments: there is no new click-to-cancel duty. **[proposal]** `acts/us-federal/ftc-negative-option-rule/91-FR-12318-(13-March-2026)`
+  - Who: Watch item for subscription sellers.
+  - Law: FTC Negative Option Rule, 91 FR 12318 (13 March 2026) · [official text](https://www.govinfo.gov/content/pkg/FR-2026-03-13/html/2026-04952.htm), read 2026-12-29
+  - «ACTION: Advance notice of proposed rulemaking; request for public comment.»
+  - Note: Comments closed in April 2026; no proposed text was found by 29 December 2026.
+- The FTC is considering a rule on fees in online food and grocery delivery. Early call for comments, not law. **[proposal]** `acts/us-federal/ftc-fee-rulemakings/91-FR-20381-(16-April-2026)`
+  - Who: Watch item for delivery platforms.
+  - Law: FTC fee rulemakings, 91 FR 20381 (16 April 2026) · [official text](https://www.govinfo.gov/content/pkg/FR-2026-04-16/html/2026-07473.htm), read 2026-12-29
+  - «proposes to commence a rulemaking proceeding to address certain unfair or deceptive acts or practices relating to fees and charges for food and grocery items ordered through online delivery platforms.»
+- The FTC is considering a rule on hidden fees in rental housing. Early call for comments, not law. **[proposal]** `acts/us-federal/ftc-fee-rulemakings/91-FR-12325-(13-March-2026)`
+  - Who: Watch item for rental platforms.
+  - Law: FTC fee rulemakings, 91 FR 12325 (13 March 2026) · [official text](https://www.govinfo.gov/content/pkg/FR-2026-03-13/html/2026-04907.htm), read 2026-12-29
+  - «proposes to commence a rulemaking proceeding to address unfair or deceptive acts or practices relating to advertised rent and other fees and charges in the rental housing industry.»
+- The FTC is considering duties for search engines, social media and marketplaces whose services help impersonation scams. Early call for comments, not law. **[proposal]** `acts/us-federal/rule-on-impersonation-of/91-FR-62347-(1-October-2026)`
+  - Who: Watch item for platforms.
+  - Law: Rule on Impersonation of Government and Businesses, 91 FR 62347 (1 October 2026) · [official text](https://www.govinfo.gov/content/pkg/FR-2026-10-01/html/2026-20143.htm), read 2026-12-29
+  - «to prevent certain unfair or deceptive acts or practices by search engine, social media, and other digital marketplace platforms that further government and business impersonation scams»
+- The FCC is asking whether to shorten the time to honour opt-outs, require two-way texting, require a "revoke all" option and cover affiliates. Not adopted. **[proposal]** `acts/us-federal/fcc-tcpa-rules/91-FR-67239-(26-October-2026)`
+  - Who: Watch item for senders of calls and texts.
+  - Law: FCC TCPA rules, 91 FR 67239 (26 October 2026) · [official text](https://www.govinfo.gov/content/pkg/FR-2026-10-26/html/2026-21820.htm), read 2026-12-29
+  - «we seek comment on reducing the timeframe callers must honor revocation requests, requirements for two-way texting functionality, requiring a revoke all method, and the treatment of affiliates.»
+  - Note: Reply comments were due by 28 December 2026.
+- The FCC asked for comments on a petition to say that calling hours do not apply to texts people agreed to, or that the area code shows the local time. No decision was found by 29 December 2026. **[proposal]** `acts/us-federal/fcc-tcpa-rules/FCC-public-notice-DA-25-216-(11-March-2025)`
+  - Who: Watch item for senders of marketing texts.
+  - Law: FCC TCPA rules, FCC public notice DA 25-216 (11 March 2025) · [official text](https://docs.fcc.gov/public/attachments/DA-25-216A1.pdf), read 2026-12-29
+  - «we seek comment on a petition for a declaratory ruling filed by the Ecommerce Innovation Alliance (EIA) and other petitioners regarding whether consumers who provide prior express written consent to receive text messages can claim damages under the Telephone Consumer Protection Act for telemarketing text messages received outside the hours of 8:00 a.m. to 9:00 p.m.1 Petitioners also request waiver of section 64.1200(c)(1) of the Commission’s rules»
 
 ## coppa-scope
 
@@ -50,10 +78,11 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Online services directed to children under 13, or with actual knowledge of collecting from one; commercial operators of any size; FTC-exempt nonprofits excluded.
   - Law: COPPA Rule, 16 CFR 312.2 (operator) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312), read 2026-12-29
   - «Personal information is collected or maintained on behalf of an operator when: (1) It is collected or maintained by an agent or service provider of the operator; or (2) The operator benefits by allowing another person to collect personal information directly from users of such website or online service.»
-- Nonprofits that are exempt from FTC Act section 5 are not operators. `acts/us-federal/COPPA-rule/16-CFR-312.2-(operator)#2`
+- Nonprofits exempt from FTC Act section 5 are not operators. FTC staff add that a nonprofit run for the profit of its commercial members may still be covered. `acts/us-federal/COPPA-rule/16-CFR-312.2-(operator)#2`
   - Who: Online services directed to children under 13, or with actual knowledge of collecting from one; commercial operators of any size; FTC-exempt nonprofits excluded.
   - Law: COPPA Rule, 16 CFR 312.2 (operator) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312), read 2026-12-29
   - «This definition does not include any nonprofit entity that would otherwise be exempt from coverage under Section 5 of the Federal Trade Commission Act (15 U.S.C. 45).»
+  - Note: The second sentence is FTC staff guidance (COPPA FAQ), not rule text.
 - Persistent identifiers that recognise a user over time and across services (cookie ID, IP address, device serial or unique device ID) are personal information. `acts/us-federal/COPPA-rule/16-CFR-312.2-(personal-information)`
   - Who: Online services directed to children under 13, or with actual knowledge of collecting from one; commercial operators of any size; FTC-exempt nonprofits excluded.
   - Law: COPPA Rule, 16 CFR 312.2 (personal information) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312), read 2026-12-29
@@ -65,8 +94,8 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
 - Biometric identifiers usable for automated recognition (fingerprints, face templates, voiceprints, gait, genetic data) and government identifiers are personal information. `acts/us-federal/COPPA-rule/16-CFR-312.2-(personal-information)#3`
   - Who: Online services directed to children under 13, or with actual knowledge of collecting from one; commercial operators of any size; FTC-exempt nonprofits excluded.
   - Law: COPPA Rule, 16 CFR 312.2 (personal information) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312), read 2026-12-29
-  - «(10) A biometric identifier that can be used for the automated or semi-automated recognition of an individual, such as fingerprints; handprints; retina patterns; iris patterns; genetic data, including a DNA sequence; voiceprints; gait patterns; facial templates; or faceprints;»
-- <a id="coppa-rule-16-cfr-312-2-directed-to-children"></a>Whether a service is directed to children is judged on subject, visuals, characters, music, models, celebrities, advertising, audience evidence, your own marketing and reviews. `acts/us-federal/COPPA-rule/16-CFR-312.2-(directed-to-children)`
+  - «(6) A government-issued identifier, such as a Social Security, State identification card, birth certificate, or passport number; … (10) A biometric identifier that can be used for the automated or semi-automated recognition of an individual, such as fingerprints; handprints; retina patterns; iris patterns; genetic data, including a DNA sequence; voiceprints; gait patterns; facial templates; or faceprints;»
+- <a id="coppa-rule-16-cfr-312-2-directed-to-children"></a>Whether a service is directed to children is judged on subject, visuals, characters, music, models, celebrities, advertising, audience evidence, your own marketing and reviews. Merely linking to a children's service does not make yours one. `acts/us-federal/COPPA-rule/16-CFR-312.2-(directed-to-children)`
   - Who: Online services directed to children under 13, or with actual knowledge of collecting from one; commercial operators of any size; FTC-exempt nonprofits excluded.
   - Law: COPPA Rule, 16 CFR 312.2 (directed to children) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312), read 2026-12-29
   - «the Commission will consider its subject matter, visual content, use of animated characters or child-oriented activities and incentives, music or other audio content, age of models, presence of child celebrities or celebrities who appeal to children, language or other characteristics of the website or online service, as well as whether advertising promoting or appearing»
@@ -74,7 +103,7 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Third-party services embedded in child-directed sites and apps.
   - Law: COPPA Rule, 16 CFR 312.2 (directed to children)(2) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312), read 2026-12-29
   - «(2) A website or online service shall be deemed directed to children when it has actual knowledge that it is collecting personal information directly from users of another website or online service directed to children.»
-- <a id="coppa-rule-16-cfr-312-2-mixed-audience"></a>A mixed-audience service (child-directed but children not the primary audience) may treat users as non-children only after neutral age screening; it must not collect before that, beyond the listed exceptions. `acts/us-federal/COPPA-rule/16-CFR-312.2-(mixed-audience)`
+- <a id="coppa-rule-16-cfr-312-2-mixed-audience"></a>A mixed-audience service (child-directed, but children not the primary audience) must establish neutrally, by asking age or another reasonable means, whether a visitor is a child before it collects personal information, beyond the listed exceptions. Under-13s then get full COPPA protection. `acts/us-federal/COPPA-rule/16-CFR-312.2-(mixed-audience)`
   - Who: Operators whose service appeals to children but mainly targets others.
   - Law: COPPA Rule, 16 CFR 312.2 (mixed audience) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312), read 2026-12-29
   - «but that does not target children as its primary audience, and does not collect personal information from any visitor, other than for the limited purposes set forth in § 312.5(c), prior to collecting age information or using another means that is reasonably calculated, in light of available technology, to determine whether the visitor is a child.»
@@ -93,7 +122,7 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - «The Rule does not require operators to ask the age of visitors.»
 - The 2025 amendments took effect 23 June 2025; full compliance was required from 22 April 2026 (some safe-harbor duties earlier). `acts/us-federal/COPPA-rule/90-FR-16918-(dates)`
   - Who: All COPPA operators.
-  - Law: COPPA Rule, 90 FR 16918 (dates) · [official text](https://www.federalregister.gov/documents/full_text/text/2025/04/22/2025-05904.txt), read 2026-12-29
+  - Law: COPPA Rule, 90 FR 16918 (dates) · [official text](https://www.govinfo.gov/content/pkg/FR-2025-04-22/html/2025-05904.htm), read 2026-12-29
   - «DATES: Effective date: The amended Rule is effective June 23, 2025. Compliance date: Except with respect to Sec. 312.11(d)(1), (d)(4), and (g), regulated entities have until April 22, 2026 to comply.»
 - COPPA approved safe-harbor programmes: an operator following a Commission-approved programme is deemed compliant. `acts/us-federal/COPPA-rule/16-CFR-312.11(h)`
   - Who: Operators who join a safe-harbor programme.
@@ -108,6 +137,11 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Law: COPPA Rule, FTC COPPA FAQ (age screening) · [authority](https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions), read 2026-12-29
   - «you should ask age information in a neutral manner, making sure the data entry point allows users to enter their age accurately and does not default to an age 13 or over.»
   - Note: Staff guidance.
+- A general-audience service may refuse users under 13. A service directed to children, even one that also targets older users, may not simply block them: it must let them take part in a COPPA-compliant way. `acts/us-federal/COPPA-rule/FTC-COPPA-FAQ-(blocking-children)`
+  - Who: All online services that ask age.
+  - Law: COPPA Rule, FTC COPPA FAQ (blocking children) · [official text](https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions), read 2026-12-29
+  - «COPPA does not require you to permit children under age 13 to participate in your general audience website or online service, and you may block children from participating if you so choose. By contrast, you may not block children from participating in a website or online service that is directed to children as defined by the Rule,»
+  - Note: FTC staff guidance, not rule text.
 
 ## coppa-consent
 
@@ -115,16 +149,16 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Online services directed to children under 13, or with actual knowledge of collecting from one; commercial operators of any size; FTC-exempt nonprofits excluded.
   - Law: COPPA Rule, 16 CFR 312.5(a)(1) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312), read 2026-12-29
   - «(a) General requirements. (1) An operator is required to obtain verifiable parental consent before any collection, use, or disclosure of personal information from children, including consent to any material change in the collection, use, or disclosure practices to which the parent has previously consented.»
-- <a id="coppa-rule-16-cfr-312-5-a-2"></a>Let the parent consent to collection and use without consenting to third-party disclosure, and get separate verifiable consent for disclosure unless it is integral to the service (for example, advertising or AI training). `acts/us-federal/COPPA-rule/16-CFR-312.5(a)(2)`
+- <a id="coppa-rule-16-cfr-312-5-a-2"></a>Let the parent consent to collection and use without consenting to disclosure to third parties. Disclosure needs its own verifiable consent unless it is integral to the service. The FTC says disclosures for money, for advertising or to train AI are not integral, so they always need that consent. `acts/us-federal/COPPA-rule/16-CFR-312.5(a)(2)`
   - Who: Operators that share children's data with third parties.
   - Law: COPPA Rule, 16 CFR 312.5(a)(2) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312), read 2026-12-29
   - «(2) An operator must give the parent the option to consent to the collection and use of the child's personal information without consenting to disclosure of his or her personal information to third parties, unless such disclosure is integral to the website or online service. An operator required to give the parent this option must obtain separate verifiable parental consent to such disclosure.»
-  - Note: The advertising and AI-training examples come from the preamble of the 2025 final rule, not the rule text.
+  - Note: The money, advertising and AI-training statement comes from the preamble of the 2025 final rule (90 FR 16918), not the rule text.
 - Any consent method must be reasonably calculated, given available technology, to ensure that the person consenting is the parent. `acts/us-federal/COPPA-rule/16-CFR-312.5(b)(1)`
   - Who: Online services directed to children under 13, or with actual knowledge of collecting from one; commercial operators of any size; FTC-exempt nonprofits excluded.
   - Law: COPPA Rule, 16 CFR 312.5(b)(1) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312), read 2026-12-29
   - «Any method to obtain verifiable parental consent must be reasonably calculated, in light of available technology, to ensure that the person providing consent is the child's parent.»
-- Accepted methods include a signed form, a card or payment system that notifies each transaction, a staffed toll-free line or video call, ID database checks, knowledge-based questions, and photo ID matched to a face. `acts/us-federal/COPPA-rule/16-CFR-312.5(b)(2)(i)-(vii)`
+- Accepted methods include a signed form, a payment method that notifies each transaction, a staffed toll-free line or video call, an ID database check, knowledge-based questions, and photo ID matched to a face by trained staff. Delete the ID and the images promptly after the check. `acts/us-federal/COPPA-rule/16-CFR-312.5(b)(2)(i)-(vii)`
   - Who: Online services directed to children under 13, or with actual knowledge of collecting from one; commercial operators of any size; FTC-exempt nonprofits excluded.
   - Law: COPPA Rule, 16 CFR 312.5(b)(2)(i)-(vii) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312), read 2026-12-29
   - «(i) Providing a consent form to be signed by the parent and returned to the operator by postal mail, facsimile, or electronic scan; (ii) Requiring a parent, in connection with a transaction, to use a credit card, debit card, or other online payment system that provides notification of each discrete transaction to the primary account holder;»
@@ -132,7 +166,7 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Operators that keep children's data internal.
   - Law: COPPA Rule, 16 CFR 312.5(b)(2)(viii)-(ix) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312), read 2026-12-29
   - «(viii) Provided that, an operator that does not “disclose” (as defined by § 312.2) children's personal information, may use an email coupled with additional steps to provide assurances that the person providing the consent is the parent.»
-- No consent is needed to collect parent or child contact details solely to seek consent; delete them if consent does not come within a reasonable time. `acts/us-federal/COPPA-rule/16-CFR-312.5(c)(1)`
+- <a id="coppa-rule-16-cfr-312-5-c-1"></a>No consent is needed to collect parent or child contact details solely to seek consent; delete them if consent does not come within a reasonable time. `acts/us-federal/COPPA-rule/16-CFR-312.5(c)(1)`
   - Who: Online services directed to children under 13, or with actual knowledge of collecting from one; commercial operators of any size; FTC-exempt nonprofits excluded.
   - Law: COPPA Rule, 16 CFR 312.5(c)(1) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312), read 2026-12-29
   - «(1) Where the sole purpose of collecting the name or online contact information of the parent or child is to provide notice and obtain parental consent under § 312.4(c)(1). If the operator has not obtained parental consent after a reasonable time from the date of the information collection, the operator must delete such information from its records;»
@@ -140,11 +174,11 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Online services directed to children under 13, or with actual knowledge of collecting from one; commercial operators of any size; FTC-exempt nonprofits excluded.
   - Law: COPPA Rule, 16 CFR 312.5(c)(3) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312), read 2026-12-29
   - «(3) Where the sole purpose of collecting online contact information from a child is to respond directly on a one-time basis to a specific request from the child, and where such information is not used to re-contact the child or for any other purpose, is not disclosed, and is deleted by the operator from its records promptly after responding to the child's request;»
-- Persistent identifiers alone, used only for internal operations (functioning, authentication, contextual ads, frequency capping, security, compliance), need no consent but require a disclosure in the online notice. `acts/us-federal/COPPA-rule/16-CFR-312.5(c)(7)`
+- Persistent identifiers alone, used only for internal operations (functioning, authentication, contextual ads, frequency capping, personalising content, security, compliance), need no consent but require a disclosure in the online notice. `acts/us-federal/COPPA-rule/16-CFR-312.5(c)(7)`
   - Who: Online services directed to children under 13, or with actual knowledge of collecting from one; commercial operators of any size; FTC-exempt nonprofits excluded.
   - Law: COPPA Rule, 16 CFR 312.5(c)(7) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312), read 2026-12-29
   - «(7) Where an operator collects a persistent identifier and no other personal information and such identifier is used for the sole purpose of providing support for the internal operations of the website or online service. In such case, the operator shall provide notice under § 312.4(d)(3);»
-- Internal operations never cover behavioural advertising, profiling a specific child or contacting them. `acts/us-federal/COPPA-rule/16-CFR-312.2-(support-for-internal-operations)(2)`
+- Internal operations never cover behavioural advertising, building a profile of a specific child or any other purpose, and cover contacting a specific child only where the rule specifically permits it. `acts/us-federal/COPPA-rule/16-CFR-312.2-(support-for-internal-operations)(2)`
   - Who: Online services directed to children under 13, or with actual knowledge of collecting from one; commercial operators of any size; FTC-exempt nonprofits excluded.
   - Law: COPPA Rule, 16 CFR 312.2 (support for internal operations)(2) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312), read 2026-12-29
   - «cannot be used or disclosed to contact a specific individual, including through behavioral advertising, to amass a profile on a specific individual, or for any other purpose.»
@@ -154,14 +188,14 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - «(9) Where an operator collects an audio file containing a child's voice, and no other personal information, for use in responding to a child's specific request and where the operator does not use such information for any other purpose, does not disclose it, and deletes it immediately after responding to the child's request. In such case, there also shall be no obligation to provide a direct notice, but notice shall be required under § 312.4(d).»
 - FTC staff guidance: schools may consent for parents only for an educational purpose, with no other commercial use; the operator must give the school the direct notice. The 2025 amendments did not put this into the rule. `acts/us-federal/COPPA-rule/FTC-COPPA-FAQ-(schools);-90-FR-16918`
   - Who: Ed-tech operators contracting with schools.
-  - Law: COPPA Rule, FTC COPPA FAQ (schools); 90 FR 16918 · [official text](https://www.federalregister.gov/documents/full_text/text/2025/04/22/2025-05904.txt), read 2026-12-29
+  - Law: COPPA Rule, FTC COPPA FAQ (schools); 90 FR 16918 · [official text](https://www.govinfo.gov/content/pkg/FR-2025-04-22/html/2025-05904.htm), read 2026-12-29
   - «the Commission is not finalizing the proposed amendments to the Rule related to ed tech and the role of schools at this time»
   - Note: The FTC says it will keep enforcing COPPA in ed tech consistent with its existing guidance.
-- On request let a parent see the data types, review the data, refuse further use and have it deleted, after checking they are the parent without undue burden. `acts/us-federal/COPPA-rule/16-CFR-312.6(a)`
+- <a id="coppa-rule-16-cfr-312-6-a"></a>On request let a parent see the data types, review the data, refuse further use and have it deleted, after checking they are the parent without undue burden. If the parent refuses further use, you may end the service to that child. `acts/us-federal/COPPA-rule/16-CFR-312.6(a)`
   - Who: Online services directed to children under 13, or with actual knowledge of collecting from one; commercial operators of any size; FTC-exempt nonprofits excluded.
   - Law: COPPA Rule, 16 CFR 312.6(a) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312), read 2026-12-29
   - «(2) The opportunity at any time to refuse to permit the operator's further use or future online collection of personal information from that child, and to direct the operator to delete the child's personal information;»
-- Do not condition a child's participation in a game, prize or activity on disclosing more data than reasonably necessary. `acts/us-federal/COPPA-rule/16-CFR-312.7`
+- <a id="coppa-rule-16-cfr-312-7"></a>Do not condition a child's participation in a game, prize or activity on disclosing more data than reasonably necessary. `acts/us-federal/COPPA-rule/16-CFR-312.7`
   - Who: Online services directed to children under 13, or with actual knowledge of collecting from one; commercial operators of any size; FTC-exempt nonprofits excluded.
   - Law: COPPA Rule, 16 CFR 312.7 · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312), read 2026-12-29
   - «An operator is prohibited from conditioning a child's participation in a game, the offering of a prize, or another activity on the child's disclosing more personal information than is reasonably necessary to participate in such activity.»
@@ -180,10 +214,18 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Law: COPPA Rule, FTC COPPA FAQ (schools) · [authority](https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions), read 2026-12-29
   - «the schools may act as the parent’s agent and can consent under COPPA to the collection of kids’ information on the parent’s behalf. However, the school’s ability to consent for the parent is limited to the educational context»
   - Note: Staff guidance, not rule text.
+- No prior consent is needed to answer a child's request more than once (for example a newsletter) if you use the contact details only for that and make reasonable efforts to notify the parent, who can stop it. `acts/us-federal/COPPA-rule/16-CFR-312.5(c)(4)`
+  - Who: Online services directed to children under 13, or with actual knowledge of collecting from one; commercial operators of any size; FTC-exempt nonprofits excluded.
+  - Law: COPPA Rule, 16 CFR 312.5(c)(4) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312), read 2026-12-29
+  - «(4) Where the purpose of collecting a child's and a parent's online contact information is to respond directly more than once to the child's specific request, and where such information is not used for any other purpose, disclosed, or combined with any other information collected from the child. … ensure that the parent receives notice as described in § 312.4(c)(3).»
+- No prior consent is needed to collect a child's name and contact details only to protect the child's safety (the parent must be notified), or to protect the service's security, limit liability, answer a court or help the police. `acts/us-federal/COPPA-rule/16-CFR-312.5(c)(5)-(6)`
+  - Who: Online services directed to children under 13, or with actual knowledge of collecting from one; commercial operators of any size; FTC-exempt nonprofits excluded.
+  - Law: COPPA Rule, 16 CFR 312.5(c)(5)-(6) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312), read 2026-12-29
+  - «(5) Where the purpose of collecting a child's and a parent's name and online contact information, is to protect the safety of a child, … (6) Where the purpose of collecting a child's name and online contact information is to: (i) Protect the security or integrity of the website or online service;»
 
 ## coppa-notice
 
-- Send the parent a direct notice covering data collected, uses, disclosures, third parties and purposes, how to consent, and the link to the online notice. `acts/us-federal/COPPA-rule/16-CFR-312.4(c)(1)`
+- <a id="coppa-rule-16-cfr-312-4-c-1"></a>Send the parent a direct notice covering data collected, uses, disclosures, third parties and purposes, how to consent, and the link to the online notice. `acts/us-federal/COPPA-rule/16-CFR-312.4(c)(1)`
   - Who: Online services directed to children under 13, or with actual knowledge of collecting from one; commercial operators of any size; FTC-exempt nonprofits excluded.
   - Law: COPPA Rule, 16 CFR 312.4(c)(1) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312), read 2026-12-29
   - «(iv) Where the operator discloses personal information to one or more third parties, the identities or specific categories of such third parties (including the public if making it publicly available) and the purposes for such disclosure,»
@@ -191,7 +233,7 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Online services directed to children under 13, or with actual knowledge of collecting from one; commercial operators of any size; FTC-exempt nonprofits excluded.
   - Law: COPPA Rule, 16 CFR 312.4(d) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312), read 2026-12-29
   - «an operator must post a prominent and clearly labeled link to an online notice of its information practices with regard to children on the home or landing page or screen of its website or online service, and, at each area of the website or online service where personal information is collected from children.»
-- The online notice must list each operator's name, address, phone and email (one contact may answer for all), the data collected, uses, disclosures with third-party identities and categories, and the retention policy. `acts/us-federal/COPPA-rule/16-CFR-312.4(d)(1)-(2)`
+- <a id="coppa-rule-16-cfr-312-4-d-1-2"></a>The online notice must list each operator's name, address, phone and email (one contact may answer for all), the data collected, uses, disclosures with third-party identities and categories, and the retention policy. `acts/us-federal/COPPA-rule/16-CFR-312.4(d)(1)-(2)`
   - Who: Online services directed to children under 13, or with actual knowledge of collecting from one; commercial operators of any size; FTC-exempt nonprofits excluded.
   - Law: COPPA Rule, 16 CFR 312.4(d)(1)-(2) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312), read 2026-12-29
   - «the operator's disclosure practices for such information, including the identities and specific categories of any third parties to which the operator discloses personal information and the purposes for such disclosures; and the operator's data retention policy as required under § 312.10;»
@@ -199,6 +241,10 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Operators using persistent identifiers without consent.
   - Law: COPPA Rule, 16 CFR 312.4(d)(3) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312), read 2026-12-29
   - «(3) If applicable, the specific internal operations for which the operator has collected a persistent identifier pursuant to § 312.5(c)(7); and the means the operator uses to ensure that such identifier is not used or disclosed to contact a specific individual, including through behavioral advertising, to amass a profile on a specific individual, or for any other purpose»
+- Make reasonable efforts to ensure that a parent actually receives a direct notice of your data practices, and a new one for any material change to what the parent agreed. `acts/us-federal/COPPA-rule/16-CFR-312.4(b)`
+  - Who: Online services directed to children under 13, or with actual knowledge of collecting from one; commercial operators of any size; FTC-exempt nonprofits excluded.
+  - Law: COPPA Rule, 16 CFR 312.4(b) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312), read 2026-12-29
+  - «An operator must make reasonable efforts, taking into account available technology, to ensure that a parent of a child receives direct notice of the operator's practices with regard to the collection, use, or disclosure of personal information from children,»
 
 ## coppa-retention-security
 
@@ -224,30 +270,33 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Online services directed to children under 13, or with actual knowledge of collecting from one; commercial operators of any size; FTC-exempt nonprofits excluded.
   - Law: COPPA Rule, 16 CFR 312.9 · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312), read 2026-12-29
   - «a violation of a regulation prescribed under section 6502(a) of this Act shall be treated as a violation of a rule defining an unfair or deceptive act or practice prescribed under section 18(a)(1)(B) of the Federal Trade Commission Act (15 U.S.C. 57a(a)(1)(B)).»
-- A knowing violation of an FTC trade rule can bring civil penalties per violation; continuing failures count each day. `acts/us-federal/ftc-act/15-U.S.C.-45(m)(1)(A)-(C)`
-  - Who: Any business under FTC jurisdiction (excludes banks, common carriers, air carriers and some others); no size threshold.
+- A knowing violation of an FTC trade rule can bring civil penalties per violation; continuing failures count each day. The maximum is now $53,088, not the $10,000 printed in the statute. A first breach of section 5 alone, with no rule or order behind it, carries no civil penalty. `acts/us-federal/ftc-act/15-U.S.C.-45(m)(1)(A)-(C)`
+  - Who: Any business under FTC jurisdiction (banks, common-carrier and air-carrier activities and true nonprofits are outside); no size threshold.
   - Law: FTC Act, 15 U.S.C. 45(m)(1)(A), (C) · [official text](https://www.govinfo.gov/link/uscode/15/45?link-type=html), read 2026-12-29
   - «with actual knowledge or knowledge fairly implied on the basis of objective circumstances that such act is unfair or deceptive and is prohibited by such rule.»
-- Violating a final FTC order (including a consent order) carries a civil penalty per violation. `acts/us-federal/ftc-act/15-U.S.C.-45(l)`
+  - Note: Current figure: 16 CFR 1.98. The last sentence follows from section 45(l) and (m), which list the only cases for a civil penalty.
+- Violating a final FTC order (including a consent order) carries a civil penalty per violation, now up to $53,088 (the statute still prints $10,000). `acts/us-federal/ftc-act/15-U.S.C.-45(l)`
   - Who: Businesses under an FTC order.
   - Law: FTC Act, 15 U.S.C. 45(l) · [official text](https://www.govinfo.gov/link/uscode/15/45?link-type=html), read 2026-12-29
   - «who violates an order of the Commission after it has become final, and while such order is in effect, shall forfeit and pay to the United States a civil penalty of not more than $10,000 for each violation,»
-- The inflation-adjusted maximum civil penalty under FTC Act sections 5(l), 5(m)(1)(A) and (B) is $53,088 per violation. `acts/us-federal/ftc-civil-penalty-adjustment/16-CFR-1.98(c)-(e)`
+- The inflation-adjusted maximum civil penalty under FTC Act sections 5(l), 5(m)(1)(A) and (B) is $53,088 per violation, for penalties assessed after 17 January 2025. `acts/us-federal/ftc-civil-penalty-adjustment/16-CFR-1.98(c)-(e)`
   - Who: Violators of FTC rules and orders.
   - Law: FTC civil penalty adjustment, 16 CFR 1.98(c)-(e) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=1&section=1.98), read 2026-12-29
   - «Section 5(l) of the FTC Act, 15 U.S.C. 45(l)—$53,088; (d) Section 5(m)(1)(A) of the FTC Act»
+  - Note: The FCRA figure is lower: $4,983 (16 CFR 1.98(m)).
 - The FTC confirmed in September 2026 that penalty amounts stay unchanged for 2026: the 2025 levels still apply. `acts/us-federal/ftc-notice-91-fr-15-september/FR-2026-18853`
   - Who: Violators of FTC rules and orders.
   - Law: FTC notice, 91 FR (15 September 2026), FR 2026-18853 · [official text](https://www.govinfo.gov/content/pkg/FR-2026-09-15/html/2026-18853.htm), read 2026-12-29
   - «penalty amounts will remain unchanged during 2026»
-- A ROSCA violation is enforced by the FTC as an FTC rule violation, with civil penalties. `acts/us-federal/ROSCA/15-U.S.C.-8404(a)`
+- A ROSCA violation is enforced by the FTC as an FTC rule violation, with civil penalties of up to $53,088 per violation. `acts/us-federal/ROSCA/15-U.S.C.-8404(a)`
   - Who: Any seller of goods or services on the internet using a negative option (auto-renewal, free-to-paid trial); no size threshold.
   - Law: Restore Online Shoppers' Confidence Act (ROSCA), 15 U.S.C. 8404(a) · [official text](https://www.govinfo.gov/link/uscode/15/8404?link-type=html), read 2026-12-29
   - «Violation of this chapter or any regulation prescribed under this chapter shall be treated as a violation of a rule under section 18 of the Federal Trade Commission Act (15 U.S.C. 57a) regarding unfair or deceptive acts or practices.»
-- State attorneys general can claim statutory damages of up to $250 per message, capped at $2,000,000 (no cap for false headers), trebled for aggravated cases. `acts/us-federal/can-spam-act/15-U.S.C.-7706(f)(3)`
+- For knowing violations state attorneys general can claim statutory damages of up to $250 per message, capped at $2,000,000 (no cap for false headers), up to trebled in wilful or aggravated cases. Internet access providers can sue too; ordinary recipients cannot. The FTC can seek up to $53,088 per violation. `acts/us-federal/can-spam-act/15-U.S.C.-7706(f)(3)`
   - Who: Anyone sending commercial email to US recipients, including business-to-business; no size threshold.
   - Law: CAN-SPAM Act, 15 U.S.C. 7706(f)(3) · [official text](https://www.govinfo.gov/link/uscode/15/7706?link-type=html), read 2026-12-29
   - «with each separately addressed unlawful message received by or addressed to such residents treated as a separate violation) by up to $250.»
+  - Note: That recipients cannot sue follows from the list of who may act in 15 U.S.C. 7706.
 - Breaking the Health Breach Notification Rule is enforced as an FTC rule violation with civil penalties. `acts/us-federal/HBNR/16-CFR-318.7`
   - Who: Vendors of personal health records, related apps and their service providers that are not HIPAA covered entities or business associates; foreign ones included; no size threshold.
   - Law: FTC Health Breach Notification Rule, 16 CFR 318.7 · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=318), read 2026-12-29
@@ -256,24 +305,43 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Anyone calling or texting US numbers, including from abroad; no size threshold.
   - Law: Telephone Consumer Protection Act (TCPA), 47 U.S.C. 227(b)(3) · [official text](https://www.govinfo.gov/link/uscode/47/227?link-type=html), read 2026-12-29
   - «to receive $500 in damages for each such violation, whichever is greater, or (C) both such actions. If the court finds that the defendant willfully or knowingly violated this subsection or the regulations prescribed under this subsection, the court may, in its discretion, increase the amount of the award to an amount equal to not more than 3 times the amount available under subparagraph (B)»
-- For do-not-call and calling-rule breaches, a person with more than one call in 12 months may claim up to $500 each; having and applying reasonable compliance procedures is a defence. `acts/us-federal/TCPA/47-U.S.C.-227(c)(5)`
+- For do-not-call and calling-time breaches, a person with more than one call in 12 months may claim their loss or up to $500 each, up to treble if wilful; having and applying reasonable compliance procedures is a defence. Courts disagree on whether texts count. `acts/us-federal/TCPA/47-U.S.C.-227(c)(5)`
   - Who: Anyone calling or texting US numbers, including from abroad; no size threshold.
   - Law: Telephone Consumer Protection Act (TCPA), 47 U.S.C. 227(c)(5) · [official text](https://www.govinfo.gov/link/uscode/47/227?link-type=html), read 2026-12-29
   - «A person who has received more than one telephone call within any 12-month period by or on behalf of the same entity in violation of the regulations prescribed under this subsection»
-- VPPA private suits can recover at least $2,500 in liquidated damages, plus punitive damages and fees, within two years. `acts/us-federal/VPPA/18-U.S.C.-2710(c)`
+  - Note: Seventh Circuit, July 2026: texts are not "telephone calls" here (see Steidinger). Other courts let such claims proceed.
+- In a VPPA private suit a court may award actual damages of at least $2,500, plus punitive damages and legal fees; the suit must start within two years of the act or of its discovery. `acts/us-federal/VPPA/18-U.S.C.-2710(c)`
   - Who: Businesses that rent, sell or deliver prerecorded video or similar audio-visual materials (streaming, video in apps and sites).
   - Law: Video Privacy Protection Act, 18 U.S.C. 2710(c) · [official text](https://www.govinfo.gov/link/uscode/18/2710?link-type=html), read 2026-12-29
   - «actual damages but not less than liquidated damages in an amount of $2,500;»
-- Wiretap civil damages: actual damages and profits, or statutory damages of $100 a day or $10,000, whichever is greater, within two years of discovery opportunity. `acts/us-federal/ECPA/18-U.S.C.-2520(c)(2)-(e)`
+- Wiretap civil damages: actual damages plus profits, or statutory damages of $100 a day or $10,000, whichever is greater; also punitive damages in proper cases and legal fees. The claim must start within two years of a reasonable chance to discover the violation. `acts/us-federal/ECPA/18-U.S.C.-2520(c)(2)-(e)`
   - Who: Anyone using tools that capture the content of users' communications (session replay, chat, pixels, SDKs).
   - Law: Federal Wiretap Act (ECPA), 18 U.S.C. 2520(c)(2), (e) · [official text](https://www.govinfo.gov/link/uscode/18/2520?link-type=html), read 2026-12-29
   - «statutory damages of whichever is the greater of $100 a day for each day of violation or $10,000.»
-- Civil penalties are the greater of $368,136 (as stated in the rule) or twice the transaction; wilful breaches are criminal. `acts/us-federal/DOJ-bulk-data/28-CFR-202.1301`
+- Civil penalties are up to the greater of the inflation-adjusted IEEPA amount ($377,700 since 2026; the rule text still prints $368,136) or twice the transaction; wilful breaches are criminal. `acts/us-federal/DOJ-bulk-data/28-CFR-202.1301`
   - Who: US persons (including US companies and US subsidiaries of foreign ones) dealing with countries of concern or covered persons; bulk thresholds apply.
   - Law: DOJ rule on access to US sensitive data by countries of concern (28 CFR part 202), 28 CFR 202.1301 · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-28.xml?part=202), read 2026-12-29
   - «the greater of $368,136 or an amount that is twice the amount of the transaction»
-  - Note: The IEEPA figure is inflation-adjusted from time to time; check the current amount.
-- **Not read.** Not checked beyond the figure printed in 28 CFR 202.1301.
+  - Note: The current amount is in the Treasury notice of 25 September 2026 (separate entry).
+- The FTC can also seek civil penalties from a company that knowingly does something the FTC has already condemned in a final order against someone else. It sends "notices of penalty offenses" to give companies that knowledge. `acts/us-federal/ftc-act/15-U.S.C.-45(m)(1)(B)`
+  - Who: Any business under FTC jurisdiction (banks, common-carrier and air-carrier activities and true nonprofits are outside); no size threshold.
+  - Law: FTC Act, 15 U.S.C. 45(m)(1)(B) · [official text](https://www.govinfo.gov/link/uscode/15/45?link-type=html), read 2026-12-29
+  - «then the Commission may commence a civil action to obtain a civil penalty in a district court of the United States against any person, partnership, or corporation which engages in such act or practice— (1) after such cease and desist order becomes final (whether or not such person, partnership, or corporation was subject to such cease and desist order), and (2) with actual knowledge that such act or practice is unfair or deceptive and is unlawful under subsection (a)(1) of this section.»
+  - Note: The FTC's published notices cover, among others, endorsements, money-making claims, education and misuse of confidential information.
+- The FTC cannot get refunds for consumers straight from a court under section 13(b) for a plain section 5 breach; it needs a rule (such as ROSCA or COPPA) or its longer administrative route. `acts/us-federal/ftc-act/AMG-Capital-Management-v.-FTC-No.-19-508-(U.S.-2021)`
+  - Who: Any business under FTC jurisdiction (banks, common-carrier and air-carrier activities and true nonprofits are outside); no size threshold.
+  - Law: FTC Act, AMG Capital Management v. FTC, No. 19-508 (U.S. 2021) · [court](https://www.supremecourt.gov/opinions/20pdf/19-508_l6gn.pdf), read 2026-12-29
+  - «authorizes the Commission to seek, and a court to award, equitable monetary relief such as restitution or disgorgement. We conclude that it does not.»
+  - Note: The second half of the rule describes what remains after the decision (15 U.S.C. 57b, 45(m)); it is not in the quote.
+- A marketplace that breaks the Act is treated as breaking an FTC trade rule, so civil penalties of up to $53,088 per violation are possible; state attorneys general can sue too. `acts/us-federal/INFORM/15-U.S.C.-45f(c)(1)`
+  - Who: Online marketplaces where third parties sell new or unused physical consumer products and pay through the platform; digital goods and services are outside.
+  - Law: INFORM Consumers Act, 15 U.S.C. 45f(c)(1) · [official text](https://www.govinfo.gov/link/uscode/15/45f?link-type=html), read 2026-12-29
+  - «A violation of subsection (a) or (b) by an online marketplace shall be treated as a violation of a rule defining an unfair or deceptive act or practice prescribed under section 18(a)(1)(B) of the Federal Trade Commission Act»
+  - Note: The amount is in 16 CFR 1.98.
+- The maximum civil penalty under IEEPA, which also backs the DOJ data rule, is the greater of $377,700 or twice the transaction. `acts/us-federal/ieepa-civil-penalty-adjustment/91-FR-60821-(25-September-2026)`
+  - Who: US persons (including US companies and US subsidiaries of foreign ones) dealing with countries of concern or covered persons; bulk thresholds apply.
+  - Law: IEEPA civil penalty adjustment, 91 FR 60821 (25 September 2026) · [official text](https://www.govinfo.gov/content/pkg/FR-2026-09-25/html/2026-19678.htm), read 2026-12-29
+  - «IEEPA provides for a maximum civil penalty not to exceed the greater of $377,700 or an amount that is twice the amount of the transaction that is the basis of the violation»
 
 ## enforcer
 
@@ -281,30 +349,45 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: All COPPA operators.
   - Law: Children's Online Privacy Protection Act, 15 U.S.C. 6504 · [official text](https://www.govinfo.gov/link/uscode/15/6504?link-type=html), read 2026-12-29
   - «the State, as parens patriae, may bring a civil action on behalf of the residents of the State in a district court of the United States of appropriate jurisdiction to—»
-- States may not impose liability for COPPA-regulated activities that is inconsistent with the federal treatment. `acts/us-federal/COPPA/15-U.S.C.-6502(d)`
+- States may not impose liability for COPPA-regulated activities that is inconsistent with the federal treatment. Consistent state laws are not blocked (see Jones v. Google). `acts/us-federal/COPPA/15-U.S.C.-6502(d)`
   - Who: Operators facing state children's-data claims.
   - Law: Children's Online Privacy Protection Act, 15 U.S.C. 6502(d) · [official text](https://www.govinfo.gov/link/uscode/15/6502?link-type=html), read 2026-12-29
   - «No State or local government may impose any liability for commercial activities or actions by operators in interstate or foreign commerce in connection with an activity or action described in this chapter that is inconsistent with the treatment of those activities or actions under this section.»
 - <a id="ftc-act-15-u-s-c-45-a-1"></a>The FTC polices unfair or deceptive acts in commerce; this is the general consumer protection and privacy hook for most businesses. `acts/us-federal/ftc-act/15-U.S.C.-45(a)(1)`
-  - Who: Any business under FTC jurisdiction (excludes banks, common carriers, air carriers and some others); no size threshold.
+  - Who: Any business under FTC jurisdiction (banks, common-carrier and air-carrier activities and true nonprofits are outside); no size threshold.
   - Law: FTC Act, 15 U.S.C. 45(a)(1) · [official text](https://www.govinfo.gov/link/uscode/15/45?link-type=html), read 2026-12-29
   - «Unfair methods of competition in or affecting commerce, and unfair or deceptive acts or practices in or affecting commerce, are hereby declared unlawful.»
-- Banks, federal credit unions, common carriers, air carriers and certain others are outside the FTC's section 5 power. `acts/us-federal/ftc-act/15-U.S.C.-45(a)(2)`
+- Banks, federal credit unions, common carriers, air carriers and certain others are outside the FTC's section 5 power. A telecoms company is outside only for its common-carrier services (see FTC v. AT&T Mobility). `acts/us-federal/ftc-act/15-U.S.C.-45(a)(2)`
   - Who: Those sectors.
   - Law: FTC Act, 15 U.S.C. 45(a)(2) · [official text](https://www.govinfo.gov/link/uscode/15/45?link-type=html), read 2026-12-29
   - «except banks, savings and loan institutions described in section 57a(f)(3) of this title, Federal credit unions described in section 57a(f)(4) of this title, common carriers subject to the Acts to regulate commerce, air carriers and foreign air carriers»
-- The FTC reaches conduct involving foreign commerce that causes reasonably foreseeable injury in the US or involves material conduct in the US. `acts/us-federal/ftc-act/15-U.S.C.-45(a)(4)(A)`
+- The FTC reaches conduct involving foreign commerce that causes reasonably foreseeable injury in the US or involves material conduct in the US. **[in force, changes 2027-09-30]** `acts/us-federal/ftc-act/15-U.S.C.-45(a)(4)(A)`
   - Who: Non-US businesses with US users.
   - Law: FTC Act, 15 U.S.C. 45(a)(4)(A) · [official text](https://www.govinfo.gov/link/uscode/15/45?link-type=html), read 2026-12-29
   - «the term "unfair or deceptive acts or practices" includes such acts or practices involving foreign commerce that— (i) cause or are likely to cause reasonably foreseeable injury within the United States; or (ii) involve material conduct occurring within the United States.»
-- State attorneys general may sue in federal court to enforce ROSCA and obtain injunctions. `acts/us-federal/ROSCA/15-U.S.C.-8405`
+  - Note: This wording was added by Pub. L. 109-455 and is repealed on 30 September 2027 unless Congress extends it.
+- State attorneys general may sue in federal court to enforce ROSCA and obtain injunctions, but not while an FTC or federal case about the same violation is already pending. `acts/us-federal/ROSCA/15-U.S.C.-8405`
   - Who: Any seller of goods or services on the internet using a negative option (auto-renewal, free-to-paid trial); no size threshold.
   - Law: Restore Online Shoppers' Confidence Act (ROSCA), 15 U.S.C. 8405 · [official text](https://www.govinfo.gov/link/uscode/15/8405?link-type=html), read 2026-12-29
   - «may bring an action on behalf of the residents of the State in any United States district court for the district in which the defendant is found, resides, or transacts business, or wherever venue is proper under section 1391 of title 28, to obtain appropriate injunctive relief.»
-- The TCPA does not preempt stricter state rules on intrastate calling; state calling laws still need checking. `acts/us-federal/TCPA/47-U.S.C.-227(f)(1)`
+- <a id="tcpa-47-u-s-c-227-f-1"></a>The TCPA does not preempt stricter state rules on intrastate calling; state calling laws still need checking. `acts/us-federal/TCPA/47-U.S.C.-227(f)(1)`
   - Who: Anyone calling or texting US numbers, including from abroad; no size threshold.
   - Law: Telephone Consumer Protection Act (TCPA), 47 U.S.C. 227(f)(1) · [official text](https://www.govinfo.gov/link/uscode/47/227?link-type=html), read 2026-12-29
   - «nothing in this section or in the regulations prescribed under this section shall preempt any State law that imposes more restrictive intrastate requirements or regulations on»
+- COPPA does not stop people from suing under state law over the same conduct COPPA forbids: only state rules that contradict it are blocked. `acts/us-federal/COPPA/Jones-v.-Google-LLC-No.-21-16281-(9th-Cir.-2023)`
+  - Who: Operators facing state claims in the Ninth Circuit (western states).
+  - Law: Children's Online Privacy Protection Act, Jones v. Google LLC, No. 21-16281 (9th Cir. 2023) · [court](https://cdn.ca9.uscourts.gov/datastore/opinions/2023/07/13/21-16281.pdf), read 2026-12-29
+  - «we determine that Congress intended to preempt inconsistent state laws, not state laws that are consistent with COPPA’s substantive requirements»
+  - Note: Amended opinion of 13 July 2023; one appeals court.
+- The FTC reaches companies and associations run for their own profit or that of their members. A true nonprofit is outside section 5, but a trade body or club run for its members' profit is not. `acts/us-federal/ftc-act/15-U.S.C.-44`
+  - Who: Nonprofits, clubs and associations.
+  - Law: FTC Act, 15 U.S.C. 44 · [official text](https://www.govinfo.gov/link/uscode/15/44?link-type=html), read 2026-12-29
+  - «"Corporation" shall be deemed to include any company, trust, so-called Massachusetts trust, or association, incorporated or unincorporated, which is organized to carry on business for its own profit or that of its members, and has shares of capital or capital stock or certificates of interest,»
+- The common-carrier exemption covers only common-carrier services, not the company as a whole: a phone company's other activities stay under the FTC. `acts/us-federal/ftc-act/FTC-v.-AT&T-Mobility-LLC-No.-15-16585-(9th-Cir.-2018)`
+  - Who: Telecoms companies and their apps.
+  - Law: FTC Act, FTC v. AT&T Mobility LLC, No. 15-16585 (9th Cir. 2018) · [court](https://cdn.ca9.uscourts.gov/datastore/opinions/2018/02/26/15-16585.pdf), read 2026-12-29
+  - «provides immunity from FTC regulation only to the extent that a common carrier is engaging in common-carrier services.»
+  - Note: Full-court (en banc) decision of the Ninth Circuit.
 
 ## teens
 
@@ -313,8 +396,8 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Law: FTC Act; COPPA, FTC press release, 22 December 2026 · [authority](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety), read 2026-12-29
   - «Roblox fails to provide notice or obtain parental consent, including for children under 13, before a user creates an account and instead relies on users to check a box to affirm their parents have consented—cutting parents out of the process to generate more sign-ups»
   - Note: Pending lawsuit; nothing has been decided.
-- No national rule found. No federal privacy statute specific to ages 13-17 found; COPPA stops at under 13. State laws not checked here. Looked in: [1](C), [2](O), [3](P), [4](P), [5](A), [6]( ), [7](s), [8](t), [9](a), [10](t), [11](u), [12](t), [13](e), [14]( ), [15](a), [16](n), [17](d), [18]( ), [19](r), [20](u), [21](l), [22](e), [23](;), [24]( ), [25](c), [26](o), [27](n), [28](g), [29](r), [30](e), [31](s), [32](s), [33](.), [34](g), [35](o), [36](v), [37]( ), [38](b), [39](i), [40](l), [41](l), [42]( ), [43](s), [44](t), [45](a), [46](t), [47](u), [48](s)
-- **Not read.** Outside this federal file.
+- No national rule found. No federal privacy statute specific to ages 13-17; COPPA stops at under 13. State laws are not checked here. Looked in: [1](https://www.govinfo.gov/link/uscode/15/6502?link-type=html), [2](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312), [3](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7757.xml), [4](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s836.xml)
+- **Not read.** State privacy, age-verification and social media laws are outside this federal file.
 
 ## ai
 
@@ -324,24 +407,39 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - «The FTC inquiry seeks to understand what steps, if any, companies have taken to evaluate the safety of their chatbots when acting as companions, to limit the products’ use by and potential negative effects on children and teens, and to apprise users and parents of the risks associated with the products.»
 - An executive order creates a Justice Department task force to challenge state AI laws; the order does not itself repeal or preempt any state law. `acts/us-federal/executive-order-14365/secs.-3-and-8`
   - Who: AI developers and deployers.
-  - Law: Executive Order 14365, secs. 3 and 8 · [official text](https://www.federalregister.gov/documents/full_text/text/2025/12/16/2025-23092.txt), read 2026-12-29
+  - Law: Executive Order 14365, secs. 3 and 8 · [official text](https://www.govinfo.gov/content/pkg/FR-2025-12-16/html/2025-23092.htm), read 2026-12-29
   - «the Attorney General shall establish an AI Litigation Task Force (Task Force) whose sole responsibility shall be to challenge State AI laws»
   - Note: State AI laws stay in force unless a court or Congress says otherwise. The "does not repeal" point is a reading of the order's text, which only directs agency action and a legislative proposal.
-- The order's proposed preemption law would spare state child-safety protections, among others. `acts/us-federal/executive-order-14365/sec.-8(b)`
+- The order's proposed preemption law would spare state rules on child safety, AI computing and data-centre infrastructure, and state governments' own purchase and use of AI, among others. `acts/us-federal/executive-order-14365/sec.-8(b)`
   - Who: AI developers and deployers.
-  - Law: Executive Order 14365, sec. 8(b) · [official text](https://www.federalregister.gov/documents/full_text/text/2025/12/16/2025-23092.txt), read 2026-12-29
+  - Law: Executive Order 14365, sec. 8(b) · [official text](https://www.govinfo.gov/content/pkg/FR-2025-12-16/html/2025-23092.htm), read 2026-12-29
   - «shall not propose preempting otherwise lawful State AI laws relating to: (i) child safety protections;»
 - FTC proposed statement (July 2026): skewing AI output undisclosed, including to satisfy a state law, could be deception under section 5. Not adopted. **[proposal]** `acts/us-federal/ftc-proposed-policy-statement/91-FR-(7-July-2026)`
   - Who: AI developers and marketers.
-  - Law: FTC proposed policy statement, 91 FR (7 July 2026) · [official text](https://www.federalregister.gov/documents/full_text/text/2026/07/07/2026-13628.txt), read 2026-12-29
+  - Law: FTC proposed policy statement, 91 FR (7 July 2026) · [official text](https://www.govinfo.gov/content/pkg/FR-2026-07-07/html/2026-13628.htm), read 2026-12-29
   - «The Federal Trade Commission (``Commission'') is proposing a policy statement regarding the application of the prohibition on deceptive acts or practices in section 5 of the Federal Trade Commission Act to companies that market artificial intelligence (``AI'') systems.»
+- Claims about what an AI product can do must be true and backed by evidence; the FTC says existing consumer law applies to AI in full. `acts/us-federal/ftc-act/FTC-press-release-25-September-2024-(AI-claims)`
+  - Who: Anyone selling or advertising AI features.
+  - Law: FTC Act, FTC press release, 25 September 2024 (AI claims) · [official text](https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-announces-crackdown-deceptive-ai-claims-schemes), read 2026-12-29
+  - «The FTC’s enforcement actions make clear that there is no AI exemption from the laws on the books.»
+- No national rule found. No federal statute overriding state AI laws; executive orders and an FTC proposal do not do so by themselves. Looked in: [1](https://www.govinfo.gov/content/pkg/FR-2025-12-16/html/2025-23092.htm), [2](https://www.govinfo.gov/content/pkg/FR-2026-07-07/html/2026-13628.htm), [3](https://www.govinfo.gov/content/pkg/FR-2026-06-05/html/2026-11415.htm), [4](https://www.govinfo.gov/content/pkg/FR-2026-10-02/html/2026-20321.htm)
 
 ## unfair-deceptive
 
 - <a id="ftc-act-15-u-s-c-45-n"></a>An act is unfair only if it causes or is likely to cause substantial injury that consumers cannot reasonably avoid and that benefits do not outweigh. `acts/us-federal/ftc-act/15-U.S.C.-45(n)`
-  - Who: Any business under FTC jurisdiction (excludes banks, common carriers, air carriers and some others); no size threshold.
+  - Who: Any business under FTC jurisdiction (banks, common-carrier and air-carrier activities and true nonprofits are outside); no size threshold.
   - Law: FTC Act, 15 U.S.C. 45(n) · [official text](https://www.govinfo.gov/link/uscode/15/45?link-type=html), read 2026-12-29
   - «unless the act or practice causes or is likely to cause substantial injury to consumers which is not reasonably avoidable by consumers themselves and not outweighed by countervailing benefits to consumers or to competition.»
+- Do not pose as another business, or falsely suggest that a business is linked to you or endorses you. `acts/us-federal/rule-on-impersonation-of/16-CFR-461.3`
+  - Who: Anyone in commerce.
+  - Law: Rule on Impersonation of Government and Businesses, 16 CFR 461.3 · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=461), read 2026-12-29
+  - «materially misrepresent, directly or by implication, affiliation with, including endorsement or sponsorship by, a business or officer thereof,»
+  - Note: The FTC may seek civil penalties because this is a trade rule. 16 CFR 461.2 says the same for government bodies.
+- Label a product "Made in USA" without qualification only if final assembly and all significant processing happen there and all or virtually all parts come from there. `acts/us-federal/made-in-usa-labeling-rule/16-CFR-323.2`
+  - Who: Sellers of labelled products, including in online listings.
+  - Law: Made in USA Labeling Rule, 16 CFR 323.2 · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=323), read 2026-12-29
+  - «to label any product as Made in the United States unless the final assembly or processing of the product occurs in the United States, all significant processing that goes into the product occurs in the United States, and all or virtually all ingredients or components of the product are made and sourced in the United States.»
+  - Note: Unqualified claims only.
 
 ## privacy-promises
 
@@ -353,7 +451,17 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Apps and SDKs collecting location data.
   - Law: FTC Act, FTC press release, 9 January 2024 (X-Mode) · [authority](https://www.ftc.gov/news-events/news/press-releases/2024/01/ftc-order-prohibits-data-broker-x-mode-social-outlogic-selling-sensitive-location-data), read 2026-12-29
   - «X-Mode Social and its successor Outlogic will be prohibited from sharing or selling any sensitive location data to settle Federal Trade Commission allegations that the company sold precise location data that could be used to track people’s visits to sensitive locations such as medical and reproductive health clinics, places of religious worship and domestic abuse shelters.»
-  - Note: A consent order binds the parties; it shows how the FTC reads section 5.
+  - Note: Announced as a proposed order in January 2024 and made final on 12 April 2024. A consent order binds the parties; it shows how the FTC reads section 5.
+- The FTC treats design tricks that lead to unwanted purchases, and children's voice and text chat switched on by default, as unlawful (Epic Games: $520 million in total). `acts/us-federal/COPPA-rule/FTC-press-release-19-December-2022-(Epic-Games)`
+  - Who: Games and apps with in-app purchases or chat.
+  - Law: FTC Act; COPPA Rule, FTC press release, 19 December 2022 (Epic Games) · [official text](https://www.ftc.gov/news-events/news/press-releases/2022/12/fortnite-video-game-maker-epic-games-pay-more-half-billion-dollars-over-ftc-allegations), read 2026-12-29
+  - «pay a total of $520 million in relief over allegations the company violated the Children’s Online Privacy Protection Act (COPPA) and deployed design tricks, known as dark patterns, to dupe millions of players into making unintentional purchases.»
+  - Note: Settled allegations; the orders bind that company and show how the FTC reads the law.
+- The FTC made final its order banning a location-data broker from sharing or selling sensitive location data. `acts/us-federal/ftc-act/FTC-press-release-12-April-2024-(X-Mode)`
+  - Who: Apps and SDKs collecting location data.
+  - Law: FTC Act, FTC press release, 12 April 2024 (X-Mode) · [official text](https://www.ftc.gov/news-events/news/press-releases/2024/04/ftc-finalizes-order-x-mode-successor-outlogic-prohibiting-it-sharing-or-selling-sensitive-location), read 2026-12-29
+  - «The Federal Trade Commission has finalized an order prohibiting data broker X-Mode and its successor Outlogic from sharing or selling any sensitive location data»
+- No national rule found. No enacted federal comprehensive privacy law; the bills of the 119th Congress were not law on 29 December 2026. Looked in: [1](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7757.xml), [2](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s836.xml), [3](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1748.xml), [4](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3149.xml), [5](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8413.xml)
 
 ## health-privacy-enforcement
 
@@ -397,6 +505,22 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Law: Restore Online Shoppers' Confidence Act (ROSCA); FTC Act, FTC press release, 10 December 2026 · [authority](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions), read 2026-12-29
   - «Failing to provide simple mechanisms to cancel negative option offerings that are not difficult, costly, confusing or time consuming and are at least as easy to use as the mechanism the consumer used to consent to the negative option offering»
   - Note: Stipulated order binding that company; it needs the court's signature.
+- The FTC reads "simple" cancellation as at least as easy as sign-up and available through the same medium, without retention offers that unreasonably delay the customer. `acts/us-federal/ROSCA/FTC-enforcement-policy-statement-on-negative-option-marketing-(2021)`
+  - Who: Sellers of subscriptions and free trials.
+  - Law: Restore Online Shoppers' Confidence Act (ROSCA), FTC enforcement policy statement on negative option marketing (2021) · [authority](https://www.ftc.gov/system/files/documents/public_statements/1598063/negative_option_policy_statement-10-22-2021-tobureau.pdf), read 2026-12-29
+  - «negative option sellers should provide cancellation mechanisms that are at least as easy to use as the method the consumer used to initiate the negative option feature.»
+  - Note: Policy statement, not a rule; it explains how the FTC enforces ROSCA and section 5.
+- The FTC sued a large gym chain because members could cancel only in person with one employee or by posted letter. Gyms are a live target under ROSCA and the FTC Act. Allegations only. `acts/us-federal/ROSCA/FTC-press-release-20-August-2025-(LA-Fitness)`
+  - Who: Gyms and clubs with recurring memberships.
+  - Law: Restore Online Shoppers' Confidence Act (ROSCA); FTC Act, FTC press release, 20 August 2025 (LA Fitness) · [official text](https://www.ftc.gov/news-events/news/press-releases/2025/08/ftc-sues-la-fitness-making-it-difficult-consumers-cancel-gym-memberships), read 2026-12-29
+  - «The FTC alleges such practices violate the FTC Act and the Restore Online Shoppers’ Confidence Act (ROSCA).»
+  - Note: The FTC's case page still lists the case as pending; no court decision was found.
+- In a $2.5 billion ROSCA settlement Amazon had to add a clear button to decline, show all material terms at sign-up, and let people cancel by the same method they used to join. `acts/us-federal/ROSCA/FTC-press-release-25-September-2025-(Amazon-Prime)`
+  - Who: Subscription sellers.
+  - Law: Restore Online Shoppers' Confidence Act (ROSCA), FTC press release, 25 September 2025 (Amazon Prime) · [official text](https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-secures-historic-25-billion-settlement-against-amazon), read 2026-12-29
+  - «The process cannot be difficult, costly, or time-consuming and must be available using the same method that consumers used to sign up;»
+  - Note: The order binds that company; it shows what the FTC accepts as simple cancellation.
+- **Not read.** The court file of the FTC case against LA Fitness was not opened; the FTC page, last updated 26 January 2026, lists it as pending.
 
 ## click-to-cancel-status
 
@@ -408,34 +532,34 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Goods clubs using prenotification plans.
   - Law: FTC Negative Option Rule, 16 CFR 425.1(a)(3) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=425), read 2026-12-29
   - «such system must provide the subscriber with at least ten (10) days in which to mail his form.»
-- On 12 February 2026 the FTC restored the pre-2024 text after a court vacated the 2024 amendments. `acts/us-federal/91-fr-6509/Negative-Option-Rule-reinstatement`
+- On 12 February 2026 the FTC restored the pre-2024 text after the Eighth Circuit, in Custom Communications v. FTC (2025), vacated the 2024 "click-to-cancel" amendments. `acts/us-federal/91-fr-6509/Negative-Option-Rule-reinstatement`
   - Who: Sellers running subscription programmes.
-  - Law: 91 FR 6509, Negative Option Rule reinstatement · [official text](https://www.federalregister.gov/documents/full_text/text/2026/02/12/2026-02866.txt), read 2026-12-29
+  - Law: 91 FR 6509, Negative Option Rule reinstatement · [official text](https://www.govinfo.gov/content/pkg/FR-2026-02-12/html/2026-02866.htm), read 2026-12-29
   - «These decisions vacated final rules revising the Negative Option Rule»
-  - Note: See the Federal Register notice for the court decision.
+  - Note: The court vacated the whole rule because the FTC had not issued a preliminary regulatory analysis.
 
 ## free-trials
 
 - In telemarketing with a free-to-pay conversion and pre-acquired account data, get the last four digits of the account from the customer and an audio recording of the whole transaction, plus express agreement. `acts/us-federal/TSR/16-CFR-310.4(a)(7)(i)`
-  - Who: Telemarketers and sellers using telephone calls (plan with more than one interstate call).
+  - Who: Telemarketers and sellers in interstate telephone sales campaigns. Exempt: sales completed only after a face-to-face presentation, most calls the customer starts (not upsells) and most business-to-business calls.
   - Law: Telemarketing Sales Rule, 16 CFR 310.4(a)(7)(i) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=310), read 2026-12-29
   - «In any telemarketing transaction involving preacquired account information and a free-to-pay conversion feature, the seller or telemarketer must: (A) Obtain from the customer, at a minimum, the last four (4) digits of the account number to be charged;»
 
 ## recurring-debits
 
-- Recurring debits from a consumer account need a writing signed or similarly authenticated by the consumer, and you must give them a copy. `acts/us-federal/RegE/12-CFR-1005.10(b)`
-  - Who: Anyone who debits a consumer's bank account on a recurring basis.
+- <a id="rege-12-cfr-1005-10-b"></a>Recurring debits from a consumer account need a writing signed or similarly authenticated by the consumer, and you must give them a copy. `acts/us-federal/RegE/12-CFR-1005.10(b)`
+  - Who: Anyone who takes repeated electronic payments at regular intervals from a consumer's bank account, including by debit card; credit-card charges are not covered.
   - Law: Electronic Fund Transfer Act rules (Regulation E), 12 CFR 1005.10(b) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-12.xml?part=1005&section=1005.10), read 2026-12-29
   - «Preauthorized electronic fund transfers from a consumer's account may be authorized only by a writing signed or similarly authenticated by the consumer. The person that obtains the authorization shall provide a copy to the consumer.»
 - If a recurring debit will differ in amount, send written notice of amount and date at least 10 days before (the consumer may agree to notice only outside a range). `acts/us-federal/RegE/12-CFR-1005.10(d)`
-  - Who: Anyone who debits a consumer's bank account on a recurring basis.
+  - Who: Anyone who takes repeated electronic payments at regular intervals from a consumer's bank account, including by debit card; credit-card charges are not covered.
   - Law: Electronic Fund Transfer Act rules (Regulation E), 12 CFR 1005.10(d) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-12.xml?part=1005&section=1005.10), read 2026-12-29
   - «When a preauthorized electronic fund transfer from the consumer's account will vary in amount from the previous transfer under the same authorization or from the preauthorized amount, the designated payee or the financial institution shall send the consumer written notice of the amount and date of the transfer at least 10 days before the scheduled date of transfer.»
 - Consumers may stop a recurring debit by telling their financial institution at least three business days before it is due. `acts/us-federal/RegE/12-CFR-1005.10(c)`
-  - Who: Anyone who debits a consumer's bank account on a recurring basis.
+  - Who: Consumers and their banks; merchants see the payment stopped.
   - Law: Electronic Fund Transfer Act rules (Regulation E), 12 CFR 1005.10(c) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-12.xml?part=1005&section=1005.10), read 2026-12-29
   - «A consumer may stop payment of a preauthorized electronic fund transfer from the consumer's account by notifying the financial institution orally or in writing at least three business days before the scheduled date of the transfer.»
-- Do not make credit conditional on the consumer repaying by automatic electronic transfer (limited exceptions). `acts/us-federal/RegE/12-CFR-1005.10(e)(1)`
+- Do not make credit conditional on the consumer repaying by automatic electronic transfer, except overdraft credit or credit that keeps a minimum balance in the account. `acts/us-federal/RegE/12-CFR-1005.10(e)(1)`
   - Who: Lenders, buy-now-pay-later and instalment credit providers.
   - Law: Electronic Fund Transfer Act rules (Regulation E), 12 CFR 1005.10(e)(1) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-12.xml?part=1005&section=1005.10), read 2026-12-29
   - «No financial institution or other person may condition an extension of credit to a consumer on the consumer's repayment by preauthorized electronic fund transfers,»
@@ -454,7 +578,7 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Anyone sending commercial email to US recipients, including business-to-business; no size threshold.
   - Law: CAN-SPAM Act, 15 U.S.C. 7704(a)(3)(A) · [official text](https://www.govinfo.gov/link/uscode/15/7704?link-type=html), read 2026-12-29
   - «remains capable of receiving such messages or communications for no less than 30 days after the transmission of the original message.»
-- <a id="can-spam-act-15-u-s-c-7704-a-4-a-i"></a>Stop sending within 10 business days of an opt-out. `acts/us-federal/can-spam-act/15-U.S.C.-7704(a)(4)(A)(i)`
+- <a id="can-spam-act-15-u-s-c-7704-a-4-a-i"></a>Stop sending commercial email within the scope of an opt-out within 10 business days of receiving it, unless the person later gives affirmative consent again. `acts/us-federal/can-spam-act/15-U.S.C.-7704(a)(4)(A)(i)`
   - Who: Anyone sending commercial email to US recipients, including business-to-business; no size threshold.
   - Law: CAN-SPAM Act, 15 U.S.C. 7704(a)(4)(A)(i) · [official text](https://www.govinfo.gov/link/uscode/15/7704?link-type=html), read 2026-12-29
   - «more than 10 business days after the receipt of such request, of a commercial electronic mail message that falls within the scope of the request;»
@@ -478,14 +602,23 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Anyone sending commercial email to US recipients, including business-to-business; no size threshold.
   - Law: CAN-SPAM Rule, 16 CFR 316.5 · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=316), read 2026-12-29
   - «Neither a sender nor any person acting on behalf of a sender may require»
-- Using harvested or computer-generated addresses is an aggravated violation when the message already breaks the rules. `acts/us-federal/can-spam-act/15-U.S.C.-7704(b)(1)`
+- Using addresses harvested from a site that says it will not share them, or generated by computer, is an aggravated violation when the message already breaks the rules. `acts/us-federal/can-spam-act/15-U.S.C.-7704(b)(1)`
   - Who: Anyone sending commercial email to US recipients, including business-to-business; no size threshold.
   - Law: CAN-SPAM Act, 15 U.S.C. 7704(b)(1) · [official text](https://www.govinfo.gov/link/uscode/15/7704?link-type=html), read 2026-12-29
   - «the electronic mail address of the recipient was obtained using an automated means that generates possible electronic mail addresses by combining names, letters, or numbers into numerous permutations.»
-- CAN-SPAM overrides state email laws except those prohibiting falsity or deception. `acts/us-federal/can-spam-act/15-U.S.C.-7707(b)(1)`
+- CAN-SPAM overrides state laws that specifically regulate commercial email, except to the extent they prohibit falsity or deception. General state laws (contract, tort, trespass, fraud, computer crime) are not overridden. `acts/us-federal/can-spam-act/15-U.S.C.-7707(b)(1)`
   - Who: Anyone sending commercial email to US recipients, including business-to-business; no size threshold.
   - Law: CAN-SPAM Act, 15 U.S.C. 7707(b)(1) · [official text](https://www.govinfo.gov/link/uscode/15/7707?link-type=html), read 2026-12-29
   - «This chapter supersedes any statute, regulation, or rule of a State or political subdivision of a State that expressly regulates the use of electronic mail to send commercial messages, except to the extent that any such statute, regulation, or rule prohibits falsity or deception»
+- Messages that only confirm a purchase, give warranty, recall or security information, or tell a member about changes to the account or subscription are transactional: the opt-out and ad-label duties do not apply, but headers must be true. `acts/us-federal/can-spam-rule/16-CFR-316.3(c)`
+  - Who: Anyone emailing existing customers.
+  - Law: CAN-SPAM Rule, 16 CFR 316.3(c) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=316), read 2026-12-29
+  - «To facilitate, complete, or confirm a commercial transaction that the recipient has previously agreed to enter into with the sender;»
+  - Note: The header duty is in 15 U.S.C. 7704(a)(1).
+- When one email advertises several businesses, each is a sender with its own opt-out duties, unless one of them is the sole sender named in the From line and complies with the rules for all. `acts/us-federal/can-spam-rule/16-CFR-316.2(m)`
+  - Who: Partners sharing a mailing.
+  - Law: CAN-SPAM Rule, 16 CFR 316.2(m) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=316), read 2026-12-29
+  - «when more than one person's products, services, or Internet website are advertised or promoted in a single electronic mail message, each such person who is within the Act's definition will be deemed to be a “sender,”»
 
 ## health-breach
 
@@ -493,7 +626,7 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Vendors of personal health records, related apps and their service providers that are not HIPAA covered entities or business associates; foreign ones included; no size threshold.
   - Law: FTC Health Breach Notification Rule, 16 CFR 318.1(a) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=318), read 2026-12-29
   - «This part applies to foreign and domestic vendors of personal health records, PHR related entities, and third party service providers, irrespective of any jurisdictional tests in the Federal Trade Commission (FTC) Act, that maintain information of U.S. citizens or residents.»
-- <a id="hbnr-16-cfr-318-2"></a>Online services that track fitness, fertility, sexual health, sleep, mental health, diet, vital signs and similar count as health care services or supplies. `acts/us-federal/HBNR/16-CFR-318.2`
+- Online services that track fitness, fertility, sexual health, sleep, mental health, diet, vital signs and similar count as health care services or supplies. The breach rule still bites only if your product is a personal health record and you are not covered by HIPAA. `acts/us-federal/HBNR/16-CFR-318.2`
   - Who: Vendors of personal health records, related apps and their service providers that are not HIPAA covered entities or business associates; foreign ones included; no size threshold.
   - Law: FTC Health Breach Notification Rule, 16 CFR 318.2 · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=318), read 2026-12-29
   - «Health care services or supplies means any online service such as a website, mobile application, or internet-connected device that provides mechanisms to track diseases, health conditions, diagnoses or diagnostic testing, treatment, medications, vital signs, symptoms, bodily functions, fitness, fertility, sexual health, sleep, mental health, genetic information, diet, or that provides other health-related services or tools.»
@@ -510,11 +643,11 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Vendors of personal health records, related apps and their service providers that are not HIPAA covered entities or business associates; foreign ones included; no size threshold.
   - Law: FTC Health Breach Notification Rule, 16 CFR 318.2 (breach of security) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=318), read 2026-12-29
   - «Unauthorized acquisition will be presumed to include unauthorized access to unsecured PHR identifiable health information unless the vendor of personal health records, PHR related entity, or third party service provider that experienced the breach has reliable evidence showing that there has not been, or could not reasonably have been, unauthorized acquisition of such information.»
-- <a id="hbnr-16-cfr-318-3-a"></a>Notify affected individuals, the FTC, and, for 500 or more residents of a state, prominent media. `acts/us-federal/HBNR/16-CFR-318.3(a)`
+- <a id="hbnr-16-cfr-318-3-a"></a>After a breach of unsecured health information notify affected individuals, the FTC, and, for 500 or more residents of a state, prominent media. `acts/us-federal/HBNR/16-CFR-318.3(a)`
   - Who: Vendors of personal health records, related apps and their service providers that are not HIPAA covered entities or business associates; foreign ones included; no size threshold.
   - Law: FTC Health Breach Notification Rule, 16 CFR 318.3(a) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=318), read 2026-12-29
   - «(3) Notify prominent media outlets serving a State or jurisdiction, following the discovery of a breach of security, if the unsecured PHR identifiable health information of 500 or more residents of such State or jurisdiction is, or is reasonably believed to have been, acquired during such breach.»
-- <a id="hbnr-16-cfr-318-4-a"></a>Notify without unreasonable delay and no later than 60 calendar days after discovery. `acts/us-federal/HBNR/16-CFR-318.4(a)`
+- <a id="hbnr-16-cfr-318-4-a"></a>Notify without unreasonable delay and no later than 60 calendar days after discovery, unless law enforcement says a notice would harm an investigation. `acts/us-federal/HBNR/16-CFR-318.4(a)`
   - Who: Vendors of personal health records, related apps and their service providers that are not HIPAA covered entities or business associates; foreign ones included; no size threshold.
   - Law: FTC Health Breach Notification Rule, 16 CFR 318.4(a) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=318), read 2026-12-29
   - «shall be sent without unreasonable delay and in no case later than 60 calendar days after the discovery of a breach of security.»
@@ -553,10 +686,46 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: HIPAA business associates.
   - Law: HIPAA, 45 CFR 164.410 · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-45.xml?part=164&section=164.410), read 2026-12-29
   - «a business associate shall provide the notification required by paragraph (a) of this section without unreasonable delay and in no case later than 60 calendar days after discovery of a breach.»
-- Covered entities must notify affected people within 60 days of discovering a breach, and the media for more than 500 residents of a state. `acts/us-federal/hipaa/45-CFR-164.404(b)`
+- Covered entities must notify each affected person without unreasonable delay and within 60 days of discovering a breach of unsecured health information. `acts/us-federal/hipaa/45-CFR-164.404(b)`
   - Who: Health plans, clearinghouses, health care providers doing standard electronic transactions, and their business associates; size does not matter.
   - Law: HIPAA, 45 CFR 164.404(b) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-45.xml?part=164&section=164.404), read 2026-12-29
   - «a covered entity shall provide the notification required by paragraph (a) of this section without unreasonable delay and in no case later than 60 calendar days after discovery of a breach.»
+- You are a business associate, bound by HIPAA, if you handle identifiable health data on behalf of a hospital, doctor or health plan, for example running a health-record app for them. Subcontractors count too. An app people choose for themselves is not one. `acts/us-federal/hipaa/45-CFR-160.103-(business-associate)`
+  - Who: Vendors and app makers working for HIPAA-covered organisations.
+  - Law: HIPAA, 45 CFR 160.103 (business associate) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-45.xml?part=160&section=160.103), read 2026-12-29
+  - «A person that offers a personal health record to one or more individuals on behalf of a covered entity. (iii) A subcontractor that creates, receives, maintains, or transmits protected health information on behalf of the business associate.»
+  - Note: The last sentence follows from "on behalf of".
+- A covered organisation and its vendor need a contract that sets what the vendor may do with health data; the vendor may not do more than the organisation itself could. `acts/us-federal/hipaa/45-CFR-164.504(e)(2)`
+  - Who: HIPAA-covered organisations and their business associates.
+  - Law: HIPAA, 45 CFR 164.504(e)(2) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-45.xml?part=164&section=164.504), read 2026-12-29
+  - «A contract between the covered entity and a business associate must: (i) Establish the permitted and required uses and disclosures of protected health information by the business associate.»
+- Using health data for marketing, or selling it, needs the patient's signed authorisation, with narrow exceptions such as face-to-face talk. `acts/us-federal/hipaa/45-CFR-164.508(a)(3)-(4)`
+  - Who: Health plans, clearinghouses, health care providers doing standard electronic transactions; not ordinary fitness or wellness apps.
+  - Law: HIPAA, 45 CFR 164.508(a)(3)-(4) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-45.xml?part=164&section=164.508), read 2026-12-29
+  - «a covered entity must obtain an authorization for any use or disclosure of protected health information for marketing, except if the communication is in the form of: (A) A face-to-face communication made by a covered entity to an individual;»
+- Protect electronic health data: keep it confidential, correct and available, guard against foreseeable threats and misuse, and make sure staff comply. `acts/us-federal/hipaa/45-CFR-164.306(a)`
+  - Who: HIPAA-covered organisations and their business associates.
+  - Law: HIPAA, 45 CFR 164.306(a) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-45.xml?part=164&section=164.306), read 2026-12-29
+  - «Ensure the confidentiality, integrity, and availability of all electronic protected health information the covered entity or business associate creates, receives, maintains, or transmits.»
+  - Note: A 2025 proposal would tighten the Security Rule (90 FR 898); no final version was found by 29 December 2026.
+- For a breach touching more than 500 residents of one state, a covered organisation must also tell prominent local media within 60 days of discovery. `acts/us-federal/hipaa/45-CFR-164.406`
+  - Who: Health plans, clearinghouses, health care providers doing standard electronic transactions; not ordinary fitness or wellness apps.
+  - Law: HIPAA, 45 CFR 164.406 · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-45.xml?part=164&section=164.406), read 2026-12-29
+  - «For a breach of unsecured protected health information involving more than 500 residents of a State or jurisdiction, a covered entity shall, following the discovery of the breach as provided in § 164.404(a)(2), notify prominent media outlets serving the State or jurisdiction.»
+- Tell HHS about every breach of unsecured health data: at the same time as the individuals if 500 or more are affected, otherwise in a yearly log within 60 days after year-end. `acts/us-federal/hipaa/45-CFR-164.408`
+  - Who: Health plans, clearinghouses, health care providers doing standard electronic transactions; not ordinary fitness or wellness apps.
+  - Law: HIPAA, 45 CFR 164.408 · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-45.xml?part=164&section=164.408), read 2026-12-29
+  - «For breaches of unsecured protected health information involving 500 or more individuals, a covered entity shall, except as provided in § 164.412, provide the notification required by paragraph (a) of this section contemporaneously with the notice required by § 164.404(a)»
+- Give patients access to their records within 30 days of a request (one 30-day extension with a written reason). From 19 July 2027 the first limit falls to 15 calendar days. **[in force, changes 2027-07-19]** `acts/us-federal/hipaa/45-CFR-164.524(b)(2)`
+  - Who: Health plans, clearinghouses, health care providers doing standard electronic transactions; not ordinary fitness or wellness apps.
+  - Law: HIPAA, 45 CFR 164.524(b)(2) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-45.xml?part=164&section=164.524), read 2026-12-29
+  - «the covered entity must act on a request for access no later than 30 days after receipt of the request»
+- New HIPAA privacy rules require access within 15 calendar days and let patients send their records to a health app they choose. They take effect on 19 January 2027; compliance is due by 19 July 2027. **[adopted, applies 2027-07-19]** `acts/us-federal/hipaa/91-FR-74848-(19-November-2026)`
+  - Who: Health plans, clearinghouses, health care providers doing standard electronic transactions; not ordinary fitness or wellness apps.
+  - Law: HIPAA, 91 FR 74848 (19 November 2026) · [official text](https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23429.htm), read 2026-12-29
+  - «The final rule is effective on January 19, 2027. Compliance date: Persons subject to this regulation must comply with the applicable requirements of this final rule by July 19, 2027. … as soon as practicable, but no later than 15 calendar days after receipt of the request,»
+  - Note: Being sent records by a patient does not by itself make the receiving app subject to HIPAA; the FTC breach rule may apply.
+- **Not read.** Only the HIPAA provisions listed above were read, not all of the Privacy and Security Rules.
 
 ## sms-calls
 
@@ -564,27 +733,29 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Anyone calling or texting US numbers, including from abroad; no size threshold.
   - Law: Telephone Consumer Protection Act (TCPA), 47 U.S.C. 227(b)(1) · [official text](https://www.govinfo.gov/link/uscode/47/227?link-type=html), read 2026-12-29
   - «It shall be unlawful for any person within the United States, or any person outside the United States if the recipient is within the United States—»
-- No autodialled or prerecorded/artificial-voice call to a mobile without prior express consent (emergencies excepted). `acts/us-federal/TCPA/47-U.S.C.-227(b)(1)(A)`
+- No autodialled or prerecorded/artificial-voice call to a mobile without prior express consent (emergencies excepted). A text sent with an autodialler counts as a call here, in the FCC's view and the Ninth Circuit's. `acts/us-federal/TCPA/47-U.S.C.-227(b)(1)(A)`
   - Who: Anyone calling or texting US numbers, including from abroad; no size threshold.
   - Law: Telephone Consumer Protection Act (TCPA), 47 U.S.C. 227(b)(1)(A) · [official text](https://www.govinfo.gov/link/uscode/47/227?link-type=html), read 2026-12-29
   - «to make any call (other than a call made for emergency purposes or made with the prior express consent of the called party) using any automatic telephone dialing system or an artificial or prerecorded voice—»
-- The statute defines an autodialer by capacity to store or produce numbers using a random or sequential number generator and dial them. `acts/us-federal/TCPA/47-U.S.C.-227(a)(1)`
+  - Note: Voices generated by AI count as artificial (FCC 24-17).
+- An autodialler is equipment able to store or produce numbers using a random or sequential number generator and dial them. A system that only texts or calls a stored list of your customers is not one (see Facebook v. Duguid). `acts/us-federal/TCPA/47-U.S.C.-227(a)(1)`
   - Who: Anyone calling or texting US numbers, including from abroad; no size threshold.
   - Law: Telephone Consumer Protection Act (TCPA), 47 U.S.C. 227(a)(1) · [official text](https://www.govinfo.gov/link/uscode/47/227?link-type=html), read 2026-12-29
   - «means equipment which has the capacity— (A) to store or produce telephone numbers to be called, using a random or sequential number generator; and (B) to dial such numbers.»
-- Advertising or telemarketing calls with an autodialer or artificial/prerecorded voice to mobiles need prior express written consent (some nonprofit and health exceptions). `acts/us-federal/fcc-tcpa-rules/47-CFR-64.1200(a)(2)`
+- <a id="fcc-tcpa-rules-47-cfr-64-1200-a-2"></a>Advertising or telemarketing calls and texts to mobiles with an autodialler, or with an artificial or prerecorded voice, need prior express written consent under the FCC rule (some nonprofit and health exceptions). `acts/us-federal/fcc-tcpa-rules/47-CFR-64.1200(a)(2)`
   - Who: Anyone calling or texting US numbers, including from abroad; no size threshold.
   - Law: FCC TCPA rules, 47 CFR 64.1200(a)(2) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-47.xml?part=64&section=64.1200), read 2026-12-29
   - «(2) Initiate, or cause to be initiated, any telephone call that includes or introduces an advertisement or constitutes telemarketing, using an automatic telephone dialing system or an artificial or prerecorded voice, to any of the lines or telephone numbers described in paragraphs (a)(1)(i) through (iii) of this section, other than a call made with the prior express written consent of the called party»
+  - Note: The Fifth Circuit no longer applies the written part (see Bradford).
 - <a id="fcc-tcpa-rules-47-cfr-64-1200-f-9"></a>Prior express written consent is a signed agreement naming the seller and number, with a clear disclosure that it authorises such calls and is not a condition of purchase. `acts/us-federal/fcc-tcpa-rules/47-CFR-64.1200(f)(9)`
   - Who: Anyone calling or texting US numbers, including from abroad; no size threshold.
   - Law: FCC TCPA rules, 47 CFR 64.1200(f)(9) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-47.xml?part=64&section=64.1200), read 2026-12-29
   - «(9) The term prior express written consent means an agreement, in writing, bearing the signature of the person called that clearly authorizes the seller to deliver or cause to be delivered to the person called advertisements or telemarketing messages using an automatic telephone dialing system or an artificial or prerecorded voice, and the telephone number to which the signatory authorizes»
-- <a id="fcc-tcpa-rules-47-cfr-64-1200-a-10"></a>People may revoke consent; marketing senders may name exclusive methods (keypress, reply words such as STOP or CANCEL, or a website or number) if they disclose them clearly. `acts/us-federal/fcc-tcpa-rules/47-CFR-64.1200(a)(10)`
+- <a id="fcc-tcpa-rules-47-cfr-64-1200-a-10"></a>People may revoke consent. Any caller, not only a marketer, may name the only valid methods (keypress, a listed reply word such as STOP, or a website or number) if each call or text says so clearly. A STOP to marketing ends all marketing from that caller. Honour it within ten business days. `acts/us-federal/fcc-tcpa-rules/47-CFR-64.1200(a)(10)`
   - Who: Anyone calling or texting US numbers, including from abroad; no size threshold.
   - Law: FCC TCPA rules, 47 CFR 64.1200(a)(10) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-47.xml?part=64&section=64.1200), read 2026-12-29
-  - «Callers may designate any of the following methods as the exclusive means to revoke consent: (i) an automated, interactive voice or key press-activated opt-out mechanism on a call; (ii) replying to an incoming text message with any one of the following standardized words: “stop,” “quit,” “end,” “revoke,” “opt out,” “cancel,” or “unsubscribe”; and/or (iii) pursuant to a website or telephone number designated by the caller to process opt-out requests.»
-- If you do not designate an exclusive method, honour revocations made by any reasonable means. `acts/us-federal/fcc-tcpa-rules/47-CFR-64.1200(a)(11)`
+  - «Callers may designate any of the following methods as the exclusive means to revoke consent: … Revocation requests made in response to calls or text messages that contain an advertisement or constitute telemarketing revoke consent to all future calls or text messages containing an advertisement or constitute telemarketing from that caller. … must be honored within a reasonable time not to exceed ten business days from receipt of such request.»
+- <a id="fcc-tcpa-rules-47-cfr-64-1200-a-11"></a>If you do not designate an exclusive method, honour revocations made by any reasonable means, within ten business days of receipt. `acts/us-federal/fcc-tcpa-rules/47-CFR-64.1200(a)(11)`
   - Who: Anyone calling or texting US numbers, including from abroad; no size threshold.
   - Law: FCC TCPA rules, 47 CFR 64.1200(a)(11) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-47.xml?part=64&section=64.1200), read 2026-12-29
   - «Callers that do not designate an exclusive means to revoke consent pursuant to paragraph (a)(10) of this section must process revocation requests made by any reasonable means.»
@@ -592,9 +763,9 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Anyone calling or texting US numbers, including from abroad; no size threshold.
   - Law: FCC TCPA rules, 47 CFR 64.1200(a)(12) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-47.xml?part=64&section=64.1200), read 2026-12-29
   - «If the confirmation text is sent within five minutes of receipt, it will be presumed to fall within the consumer's prior express consent.»
-- The new revocation rules (exclusive methods, category-specific opt-outs) took effect 25 November 2026 and replaced the rule previously delayed to January 2027. `acts/us-federal/fcc-report-and-order-fcc-26-67/91-FR-(26-October-2026)`
+- New revocation rules took effect 25 November 2026: callers may name exclusive opt-out methods, and an opt-out from an informational message can be limited to that category. They replaced the "one STOP revokes everything" rule that had been delayed to January 2027. `acts/us-federal/fcc-report-and-order-fcc-26-67/91-FR-(26-October-2026)`
   - Who: Anyone calling or texting US numbers, including from abroad; no size threshold.
-  - Law: FCC Report and Order (FCC 26-67), 91 FR (26 October 2026) · [official text](https://www.federalregister.gov/documents/full_text/text/2026/10/26/2026-21821.txt), read 2026-12-29
+  - Law: FCC Report and Order (FCC 26-67), 91 FR (26 October 2026) · [official text](https://www.govinfo.gov/content/pkg/FR-2026-10-26/html/2026-21821.htm), read 2026-12-29
   - «The revised rule amendments contained herein become effective November 25, 2026.»
 - In January 2025 a federal appeals court vacated the FCC's one-to-one consent rule, so consent covering more than one seller is not barred by that rule. `acts/us-federal/TCPA/Insurance-Marketing-Coalition-v.-FCC-No.-24-10277-(11th-Cir.)`
   - Who: Anyone calling or texting US numbers, including from abroad; no size threshold.
@@ -606,66 +777,135 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Law: Telephone Consumer Protection Act (TCPA), Bradford v. Sovereign Pest Control, No. 24-20379 (5th Cir.) · [court](https://www.ca5.uscourts.gov/opinions/pub/24/24-20379-CV0.pdf), read 2026-12-29
   - «because the TCPA requires no more for any type of pre-recorded calls, we AFFIRM»
   - Note: One circuit; the FCC rule text is unchanged. Do not drop written consent on this basis without legal advice.
-- **Not read.** Opinions not opened at the court sites; only law-firm summaries read, so no entries rest on them.
-- *Opinion, not law.* Are marketing texts "calls" under the TCPA do-not-call private action? Daniel Levin (ZwillGen, 2026-03-27): Courts are split, so the usual theory that texts to registered numbers are actionable is no longer a given. [The Rest is Still Unwritten: TCPA Plaintiffs Are Pressure-Testing the FCC’s Rules and Courts Are Continuing to Split](https://www.zwillgen.com/privacy/tcpa-plaintiffs-pressure-testing-fcc-rules-courts-split/)
+- Every prerecorded or artificial-voice message, including an AI voice, must say at the start who is calling and give a working phone number; sales messages must also offer an automatic opt-out during the message. `acts/us-federal/fcc-tcpa-rules/47-CFR-64.1200(b)`
+  - Who: Anyone calling or texting US numbers, including from abroad; no size threshold.
+  - Law: FCC TCPA rules, 47 CFR 64.1200(b) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-47.xml?part=64&section=64.1200), read 2026-12-29
+  - «All artificial or prerecorded voice telephone messages shall: (1) At the beginning of the message, state clearly the identity of the business, individual, or other entity that is responsible for initiating the call.»
+- The FCC treats a call made with an AI-generated human voice as an artificial-voice call, so it needs the same prior consent as a robocall. `acts/us-federal/fcc-declaratory-ruling-24-17/FCC-24-17-(8-February-2024)`
+  - Who: Anyone calling or texting US numbers, including from abroad; no size threshold.
+  - Law: FCC Declaratory Ruling 24-17, FCC 24-17 (8 February 2024) · [official text](https://docs.fcc.gov/public/attachments/FCC-24-17A1.txt), read 2026-12-29
+  - «the TCPA’s restrictions on the use of “artificial or prerecorded voice” encompass current AI technologies that generate human voices.»
+  - Note: An agency reading; courts may differ after McLaughlin (2025).
+- A system is an autodialler only if it can store or produce phone numbers with a random or sequential number generator. Sending texts to your own stored customer list is not enough. `acts/us-federal/TCPA/Facebook-v.-Duguid-No.-19-511-(U.S.-2021)`
+  - Who: Anyone calling or texting US numbers, including from abroad; no size threshold.
+  - Law: Telephone Consumer Protection Act (TCPA), Facebook v. Duguid, No. 19-511 (U.S. 2021) · [court](https://www.supremecourt.gov/opinions/20pdf/19-511_p86b.pdf), read 2026-12-29
+  - «a device must have the capacity either to store a telephone number using a random or sequential generator or to produce a telephone number using a random or sequential number generator.»
+  - Note: Do-not-call, calling-time and prerecorded-voice rules apply without an autodialler. State laws may define autodiallers more widely.
+- Courts deciding private TCPA cases are no longer bound by the FCC's reading of the Act: they decide for themselves, with respect for the FCC's view. FCC rules stay in force, but each can be contested in court. `acts/us-federal/TCPA/McLaughlin-Chiropractic-v.-McKesson-No.-23-1226-(U.S.-2025)`
+  - Who: Anyone calling or texting US numbers, including from abroad; no size threshold.
+  - Law: Telephone Consumer Protection Act (TCPA), McLaughlin Chiropractic v. McKesson, No. 23-1226 (U.S. 2025) · [court](https://www.supremecourt.gov/opinions/24pdf/23-1226_1a72.pdf), read 2026-12-29
+  - «District courts are not bound by the agency’s interpretation, but instead must determine the meaning of the law under ordinary principles of statutory interpretation, affording appropriate respect to the agency’s interpretation.»
+  - Note: The decision came in a private lawsuit and did not strike down any FCC rule.
+- The Seventh Circuit held in July 2026 that people cannot use the do-not-call private claim over unwanted texts, because a text is not a "telephone call" there. The regulator's other powers over texts were left untouched. `acts/us-federal/TCPA/Steidinger-v.-Blackstone-Medical-Services-No.-25-2398-(7th-Cir.-2026)`
+  - Who: Senders to Illinois, Indiana and Wisconsin (Seventh Circuit).
+  - Law: Telephone Consumer Protection Act (TCPA), Steidinger v. Blackstone Medical Services, No. 25-2398 (7th Cir. 2026) · [court](https://www.govinfo.gov/content/pkg/USCOURTS-ca7-25-02398/pdf/USCOURTS-ca7-25-02398-0.pdf), read 2026-12-29
+  - «we find that texts are not calls, so § 227(c)(5) does not authorize the plaintiffs’ suit.»
+  - Note: One circuit. State laws may cover texts expressly. No later review was found by 29 December 2026.
+- The Ninth Circuit held in January 2026 that a text is a "call" under the robocall section, but that a text with a video the person must tap to play is not a prerecorded-voice call. `acts/us-federal/TCPA/Howard-v.-Republican-National-Committee-No.-23-3826-(9th-Cir.-2026)`
+  - Who: Senders to western states (Ninth Circuit).
+  - Law: Telephone Consumer Protection Act (TCPA), Howard v. Republican National Committee, No. 23-3826 (9th Cir. 2026) · [court](https://cdn.ca9.uscourts.gov/datastore/opinions/2026/01/13/23-3826.pdf), read 2026-12-29
+  - «even under de novo review, those same two points support the conclusion that a “text message” constitutes a “call” within the meaning of the TCPA.»
+  - Note: It concerns section 227(b); the Seventh Circuit decision concerns section 227(c)(5).
+- A Delaware court dismissed a claim over texts sent at night: a person who had signed up for marketing texts had given permission, so the calling hours did not apply. The do-not-call claim went on, because that needs a signed written agreement. `acts/us-federal/TCPA/King-v.-Bon-Charge-No.-25-cv-00105-(D.-Del.-30-April-2026)`
+  - Who: Anyone calling or texting US numbers, including from abroad; no size threshold.
+  - Law: Telephone Consumer Protection Act (TCPA), King v. Bon Charge, No. 25-cv-00105 (D. Del. 30 April 2026) · [court](https://www.govinfo.gov/content/pkg/USCOURTS-ded-1_25-cv-00105/pdf/USCOURTS-ded-1_25-cv-00105-1.pdf), read 2026-12-29
+  - «the quiet-hours provision does not require a person’s “prior express invitation or permission” to be “evidenced by a signed, written agreement” … So the texts Bon Charge sent were not “telephone solicitation[s],” and the quiet-hours provision does not apply.»
+  - Note: One trial court, at an early stage. Sending between 8 a.m. and 9 p.m. local time stays the safe choice.
+- **Not read.** Later history of the Seventh Circuit ruling on texts (rehearing, Supreme Court petition) was searched but no docket was opened; other appeals courts' views on texts were not read.
+- *Opinion, not law.* Are marketing texts "calls" under the TCPA do-not-call private action? Daniel Levin (ZwillGen, 2026-03-27): Courts are split on whether texts are calls for the do-not-call claim, so that theory is no longer straightforward; FCC rules still matter and should not be ignored. [The Rest is Still Unwritten: TCPA Plaintiffs Are Pressure-Testing the FCC’s Rules and Courts Are Continuing to Split](https://www.zwillgen.com/privacy/tcpa-plaintiffs-pressure-testing-fcc-rules-courts-split/)
 - *Opinion, not law.* Is the Seventh Circuit ruling a safe harbour for marketing texts? Brian I. Hays (Troutman Pepper Locke, 2026-07-15): No: keep prior express written consent, honour STOP and keep do-not-call compliance, because FCC enforcement is unaffected and state laws expressly cover texts. [Seventh Circuit Rules Text Messages Are Not “Telephone Calls” Under TCPA § 227(c)(5) — A Circuit Split Emerges](https://www.troutman.com/insights/seventh-circuit-rules-text-messages-are-not-telephone-calls-under-tcpa-%C2%A7-227c5-a-circuit-split-emerges/)
 - *Opinion, not law.* Does a consumer's consent remove texts from federal quiet hours? Troy Lieberman (Nixon Peabody, 2026-05-13): A Delaware court said yes at the pleading stage, which helps businesses, but it is one data point and not the final word. [A loud decision on TCPA quiet hours](https://www.nixonpeabody.com/insights/alerts/2026/05/13/a-loud-decision-on-tcpa-quiet-hours)
-- *Opinion, not law.* Can consenting recipients still sue over texts sent outside 8 a.m. to 9 p.m.? Kyle R. Dull (Squire Patton Boggs, undated): Plaintiffs are bringing such claims although the statute's plain reading suggests consent should suffice; an FCC ruling is uncertain. [New Class Action Threat: TCPA Quiet Hours and Marketing Messages](https://natlawreview.com/article/new-class-action-threat-tcpa-quiet-hours-and-marketing-messages)
+- *Opinion, not law.* Are claims over consented marketing texts sent outside 8 a.m. to 9 p.m. sound? Kyle R. Dull (Squire Patton Boggs, 2025-03-14): No: on its plain reading the Act lets consent remove the time limit. Still, send between 8 and 9 in the recipient's area code while courts and the FCC sort it out. [New Class Action Threat: TCPA Quiet Hours and Marketing Messages](https://natlawreview.com/article/new-class-action-threat-tcpa-quiet-hours-and-marketing-messages)
+- *Opinion, not law.* After Bradford, is oral consent enough for marketing robocalls? Troy Lieberman (Nixon Peabody, 2026-02-27): In the Fifth Circuit callers with oral or relationship-based consent now have a stronger defence, even for marketing, but disputes will turn on facts, so records of consent matter more. [Fifth Circuit holds the TCPA does not require prior express written consent—Even for telemarketing calls](https://www.nixonpeabody.com/insights/alerts/2026/02/27/fifth-circuit-holds-the-tcpa-does-not-require-prior-express-written-consent)
+- *Opinion, not law.* Does Bradford change the written-consent rule outside the Fifth Circuit? Yaron Dori (Covington & Burling, 2026-03-03): No: its reach is limited to cases heard in Louisiana, Mississippi and Texas; elsewhere the FCC's written-consent requirement for marketing stays in effect. [Fifth Circuit Effectively Nullifies FCC “Prior Express Written Consent” Requirement, But Reach of Decision is Limited](https://www.insideglobaltech.com/2026/03/03/fifth-circuit-effectively-nullifies-fcc-prior-express-written-consent-requirement-but-reach-of-decision-is-limited/)
 
 ## telemarketing
 
-- No telephone solicitation to a residential subscriber before 8 a.m. or after 9 p.m. local time; FCC rules apply these to mobiles and texts to the extent its 2003 order says. `acts/us-federal/fcc-tcpa-rules/47-CFR-64.1200(c)(1)-(e)`
+- <a id="fcc-tcpa-rules-47-cfr-64-1200-c-1-e"></a>No telephone solicitation to a residential number before 8 a.m. or after 9 p.m. local time; the FCC applies this to mobiles and texts too. A "solicitation" does not include messages sent with the person's permission, to a recent customer, or for a tax-exempt nonprofit. `acts/us-federal/fcc-tcpa-rules/47-CFR-64.1200(c)(1)-(e)`
   - Who: Anyone calling or texting US numbers, including from abroad; no size threshold.
   - Law: FCC TCPA rules, 47 CFR 64.1200(c)(1), (e) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-47.xml?part=64&section=64.1200), read 2026-12-29
   - «(1) Any residential telephone subscriber before the hour of 8 a.m. or after 9 p.m. (local time at the called party's location)»
-- Do not solicit numbers on the National Do Not Call Registry, unless an exception such as written agreement or established business relationship applies. `acts/us-federal/fcc-tcpa-rules/47-CFR-64.1200(c)(2)`
+  - Note: Whether consent lifts these hours for texts is still litigated; one court said yes (King v. Bon Charge). An FCC petition on the point was not found decided.
+- <a id="fcc-tcpa-rules-47-cfr-64-1200-c-2"></a>Do not solicit numbers on the National Do Not Call Registry, unless an exception such as written agreement or established business relationship applies. `acts/us-federal/fcc-tcpa-rules/47-CFR-64.1200(c)(2)`
   - Who: Anyone calling or texting US numbers, including from abroad; no size threshold.
   - Law: FCC TCPA rules, 47 CFR 64.1200(c)(2) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-47.xml?part=64&section=64.1200), read 2026-12-29
   - «(2) A residential telephone subscriber who has registered his or her telephone number on the national do-not-call registry of persons who do not wish to receive telephone solicitations that is maintained by the Federal Government.»
-- Screen against a registry version no more than 31 days old and keep records of doing so. `acts/us-federal/fcc-tcpa-rules/47-CFR-64.1200(c)(2)(i)(D)`
+- To be protected if a registered number is called by mistake, a seller must, among other steps, screen against a registry version no more than 31 days old and keep records of doing so. `acts/us-federal/fcc-tcpa-rules/47-CFR-64.1200(c)(2)(i)(D)`
   - Who: Anyone calling or texting US numbers, including from abroad; no size threshold.
   - Law: FCC TCPA rules, 47 CFR 64.1200(c)(2)(i)(D) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-47.xml?part=64&section=64.1200), read 2026-12-29
   - «employing a version of the national do-not-call registry obtained from the administrator of the registry no more than 31 days prior to the date any call is made, and maintains records documenting this process.»
-- Keep an internal do-not-call list with written policy and staff training, record requests when made and honour them for 5 years. `acts/us-federal/fcc-tcpa-rules/47-CFR-64.1200(d)(6)`
+- Keep an internal do-not-call list with written policy and staff training. Record each request when made, stop within ten business days, and honour it for 5 years. `acts/us-federal/fcc-tcpa-rules/47-CFR-64.1200(d)(6)`
   - Who: Anyone calling or texting US numbers, including from abroad; no size threshold.
   - Law: FCC TCPA rules, 47 CFR 64.1200(d)(6) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-47.xml?part=64&section=64.1200), read 2026-12-29
-  - «A do-not-call request must be honored for 5 years from the time the request is made.»
-- An established business relationship lasts 18 months after a purchase or transaction and 3 months after an inquiry. `acts/us-federal/fcc-tcpa-rules/47-CFR-64.1200(f)(5)`
+  - «must honor a residential subscriber's do-not-call request within a reasonable time from the date such request is made. This period may not exceed ten (10) business days from the receipt of such request. … A do-not-call request must be honored for 5 years from the time the request is made.»
+- An established business relationship lasts 18 months after a purchase or transaction and 3 months after an inquiry, and ends at once for calls when the person asks not to be called. `acts/us-federal/fcc-tcpa-rules/47-CFR-64.1200(f)(5)`
   - Who: Anyone calling or texting US numbers, including from abroad; no size threshold.
   - Law: FCC TCPA rules, 47 CFR 64.1200(f)(5) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-47.xml?part=64&section=64.1200), read 2026-12-29
   - «on the basis of the subscriber's purchase or transaction with the entity within the eighteen (18) months immediately preceding the date of the telephone call or on the basis of the subscriber's inquiry or application regarding products or services offered by the entity within the three months immediately preceding the date of the call»
 - Outbound telemarketing to a residence is allowed only 8 a.m. to 9 p.m. local time without the person's prior consent. `acts/us-federal/TSR/16-CFR-310.4(c)`
-  - Who: Sellers and telemarketers in interstate telephone sales campaigns; some exemptions (face-to-face, customer-initiated, most business-to-business).
+  - Who: Sellers and telemarketers in interstate telephone sales campaigns, including ones that end in a face-to-face sale. Calls the customer starts are mostly exempt (not upsells, nor most answers to phone solicitations); calls to businesses are mostly exempt except from the ban on deception.
   - Law: Telemarketing Sales Rule, 16 CFR 310.4(c) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=310), read 2026-12-29
   - «(c) Calling time restrictions. Without the prior consent of a person, it is an abusive telemarketing act or practice and a violation of this part for a telemarketer to engage in outbound telephone calls to a person's residence at any time other than between 8:00 a.m. and 9:00 p.m. local time at the called person's location.»
-- Prerecorded sales calls need a written agreement obtained after clear disclosure and not as a condition of purchase. `acts/us-federal/TSR/16-CFR-310.4(b)(1)(v)(A)`
-  - Who: Sellers and telemarketers in interstate telephone sales campaigns; some exemptions (face-to-face, customer-initiated, most business-to-business).
+- Prerecorded sales calls need a written agreement, obtained after clear disclosure and not as a condition of purchase, that names the seller and carries the person's number and signature. An earlier business relationship is not enough. The message must also offer an automatic opt-out. `acts/us-federal/TSR/16-CFR-310.4(b)(1)(v)(A)`
+  - Who: Sellers and telemarketers in interstate telephone sales campaigns, including ones that end in a face-to-face sale. Calls the customer starts are mostly exempt (not upsells, nor most answers to phone solicitations); calls to businesses are mostly exempt except from the ban on deception.
   - Law: Telemarketing Sales Rule, 16 CFR 310.4(b)(1)(v)(A) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=310), read 2026-12-29
   - «The seller obtained without requiring, directly or indirectly, that the agreement be executed as a condition of purchasing any good or service;»
-- Before a customer pays, disclose truthfully and clearly the total cost and other material terms. `acts/us-federal/TSR/16-CFR-310.3(a)(1)`
-  - Who: Sellers and telemarketers in interstate telephone sales campaigns; some exemptions (face-to-face, customer-initiated, most business-to-business).
+- Before a customer pays, disclose truthfully and clearly the total cost, restrictions and conditions, any no-refund policy, and for a negative option its terms, charges and dates. `acts/us-federal/TSR/16-CFR-310.3(a)(1)`
+  - Who: Sellers and telemarketers in interstate telephone sales campaigns. Exempt: sales completed only after a face-to-face presentation, most calls the customer starts (not upsells) and most business-to-business calls.
   - Law: Telemarketing Sales Rule, 16 CFR 310.3(a)(1) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=310), read 2026-12-29
   - «(1) Before a customer consents to pay 1 for goods or services offered, failing to disclose truthfully, in a clear and conspicuous manner, the following material information:»
 - Get express informed consent to be charged and to use the identified account. `acts/us-federal/TSR/16-CFR-310.4(a)(7)`
-  - Who: Sellers and telemarketers in interstate telephone sales campaigns; some exemptions (face-to-face, customer-initiated, most business-to-business).
+  - Who: Sellers and telemarketers in interstate telephone sales campaigns. Exempt: sales completed only after a face-to-face presentation, most calls the customer starts (not upsells) and most business-to-business calls.
   - Law: Telemarketing Sales Rule, 16 CFR 310.4(a)(7) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=310), read 2026-12-29
   - «the seller or telemarketer must obtain the express informed consent of the customer or donor to be charged for the goods or services or charitable contribution and to be charged using the identified account.»
+- A "telephone solicitation" is a call or message to sell something. It does not include messages sent with the person's prior express permission, to someone with an established business relationship, or by or for a tax-exempt nonprofit. `acts/us-federal/fcc-tcpa-rules/47-CFR-64.1200(f)(15)`
+  - Who: Anyone calling or texting US numbers, including from abroad; no size threshold.
+  - Law: FCC TCPA rules, 47 CFR 64.1200(f)(15) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-47.xml?part=64&section=64.1200), read 2026-12-29
+  - «such term does not include a call or message: (i) To any person with that person's prior express invitation or permission; (ii) To any person with whom the caller has an established business relationship; or (iii) By or on behalf of a tax-exempt nonprofit organization.»
+  - Note: For numbers on the National Do Not Call Registry the permission must be a signed, written agreement (64.1200(c)(2)(ii)).
+- In any marketing call give the caller's name, the business it is for, and a phone number or address where that business can be reached. `acts/us-federal/fcc-tcpa-rules/47-CFR-64.1200(d)(4)`
+  - Who: Anyone calling or texting US numbers, including from abroad; no size threshold.
+  - Law: FCC TCPA rules, 47 CFR 64.1200(d)(4) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-47.xml?part=64&section=64.1200), read 2026-12-29
+  - «must provide the called party with the name of the individual caller, the name of the person or entity on whose behalf the call is being made, and a telephone number or address at which the person or entity may be contacted.»
+- Do not call anyone who has told you not to, or anyone on the National Do Not Call Registry without their signed written agreement or a recent relationship (purchase within 540 days, inquiry within 90 days). `acts/us-federal/TSR/16-CFR-310.4(b)(1)(iii)`
+  - Who: Sellers and telemarketers in interstate telephone sales campaigns, including ones that end in a face-to-face sale. Calls the customer starts are mostly exempt (not upsells, nor most answers to phone solicitations); calls to businesses are mostly exempt except from the ban on deception.
+  - Law: Telemarketing Sales Rule, 16 CFR 310.4(b)(1)(iii) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=310), read 2026-12-29
+  - «Initiating any outbound telephone call to a person when: (A) That person previously has stated that he or she does not wish to receive an outbound telephone call made by or on behalf of the seller … (B) That person's telephone number is on the “do-not-call” registry,»
+  - Note: The 540 and 90 days are in 16 CFR 310.2(q).
+- At the start of a sales call say who the seller is, that the call is to sell something, and what is being sold. `acts/us-federal/TSR/16-CFR-310.4(d)`
+  - Who: Telemarketers making outbound sales calls or upsells. Exempt: sales completed only after a face-to-face presentation and most business-to-business calls.
+  - Law: Telemarketing Sales Rule, 16 CFR 310.4(d) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=310), read 2026-12-29
+  - «fail to disclose truthfully, promptly, and in a clear and conspicuous manner to the person receiving the call, the following information: (1) The identity of the seller; (2) That the purpose of the call is to sell goods or services; (3) The nature of the goods or services;»
+- Show a true caller ID: transmit your number (and name where possible), or the seller's name and customer-service number. `acts/us-federal/TSR/16-CFR-310.4(a)(8)`
+  - Who: Sellers and telemarketers in interstate telephone sales campaigns, including ones that end in a face-to-face sale. Calls the customer starts are mostly exempt (not upsells, nor most answers to phone solicitations); calls to businesses are mostly exempt except from the ban on deception.
+  - Law: Telemarketing Sales Rule, 16 CFR 310.4(a)(8) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=310), read 2026-12-29
+  - «Failing to transmit or cause to be transmitted the telephone number, and, when made available by the telemarketer's carrier, the name of the telemarketer, to any caller identification service in use by a recipient of a telemarketing call;»
+- Keep telemarketing records (scripts, recordings of prerecorded messages, call logs, consents, do-not-call requests) for five years. `acts/us-federal/TSR/16-CFR-310.5(a)`
+  - Who: Sellers and telemarketers in interstate telephone sales campaigns that are not exempt.
+  - Law: Telemarketing Sales Rule, 16 CFR 310.5(a) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=310), read 2026-12-29
+  - «Any seller or telemarketer must keep, for a period of 5 years from the date the record is produced unless specified otherwise, the following records relating to its telemarketing activities:»
+- Pay for the National Do Not Call Registry before calling: $85 per area code a year, at most $23,425; the first five area codes are free. `acts/us-federal/TSR/16-CFR-310.8(c)`
+  - Who: Businesses that must screen against the registry.
+  - Law: Telemarketing Sales Rule, 16 CFR 310.8(c) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=310&section=310.8), read 2026-12-29
+  - «is $85 for each area code of data accessed, up to a maximum of $23,425; provided, however, that there shall be no charge to any person for accessing the first five area codes of data,»
+  - Note: Amounts since 1 October 2026; they change every year.
 
 ## reviews
 
-- Do not write, create or sell reviews or testimonials that falsely imply the reviewer exists, used the product or had that experience (including AI-generated fakes). `acts/us-federal/Reviews-rule/16-CFR-465.2(a)`
+- <a id="reviews-rule-16-cfr-465-2-a"></a>Do not write, create or sell reviews or testimonials that falsely imply the reviewer exists, used the product or had that experience (including AI-generated fakes). `acts/us-federal/Reviews-rule/16-CFR-465.2(a)`
   - Who: Any business selling goods or services to consumers; no size threshold.
   - Law: Consumer Reviews and Testimonials Rule, 16 CFR 465.2(a) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=465), read 2026-12-29
   - «for a business to write, create, or sell a consumer review, consumer testimonial, or celebrity testimonial that materially misrepresents, expressly or by implication:»
+  - Note: The FTC says in the preamble (89 FR 68034) that AI-generated fake reviews are covered.
 - Do not buy reviews or spread testimonials you know or should know are fake; a general request to buyers and plain review hosting are excluded. `acts/us-federal/Reviews-rule/16-CFR-465.2(b)-(d)`
   - Who: Any business selling goods or services to consumers; no size threshold.
   - Law: Consumer Reviews and Testimonials Rule, 16 CFR 465.2(b), (d) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=465), read 2026-12-29
   - «for a business to purchase a consumer review, or to disseminate or cause the dissemination of a consumer testimonial or celebrity testimonial, about the business or one of the products or services it sells, which the business knew or should have known materially misrepresented»
-- No payment or incentive conditioned, expressly or implicitly, on a positive or negative sentiment. `acts/us-federal/Reviews-rule/16-CFR-465.4`
+- <a id="reviews-rule-16-cfr-465-4"></a>No payment or incentive conditioned, expressly or implicitly, on a positive or negative sentiment. An incentive for any honest review is not banned by this rule, but it must be disclosed (16 CFR 255.5). `acts/us-federal/Reviews-rule/16-CFR-465.4`
   - Who: Any business selling goods or services to consumers; no size threshold.
   - Law: Consumer Reviews and Testimonials Rule, 16 CFR 465.4 · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=465), read 2026-12-29
   - «for a business to provide compensation or other incentives in exchange for, or conditioned expressly or by implication on, the writing or creation of consumer reviews expressing a particular sentiment, whether positive or negative,»
-- Officers and managers who review their own business must disclose the relationship clearly. `acts/us-federal/Reviews-rule/16-CFR-465.5(a)`
+- Officers and managers who review or give testimonials about their own business must disclose the relationship clearly, unless in a testimonial it is already clear to the audience. `acts/us-federal/Reviews-rule/16-CFR-465.5(a)`
   - Who: Any business selling goods or services to consumers; no size threshold.
   - Law: Consumer Reviews and Testimonials Rule, 16 CFR 465.5(a) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=465), read 2026-12-29
   - «for an officer or manager of a business to write or create a consumer review or consumer testimonial about the business or one of the products or services it sells that fails to have a clear and conspicuous disclosure of the officer's or manager's material relationship to the business»
@@ -673,11 +913,11 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Any business selling goods or services to consumers; no size threshold.
   - Law: Consumer Reviews and Testimonials Rule, 16 CFR 465.5(c) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=465), read 2026-12-29
   - «to solicit or demand a consumer review about the business or one of the products or services it sells from any of their immediate relatives or from any employee or agent of the business»
-- Do not present a review site you control as independent. `acts/us-federal/Reviews-rule/16-CFR-465.6`
+- Do not present a website, organisation or other entity you control as giving independent reviews or opinions about products that include your own. `acts/us-federal/Reviews-rule/16-CFR-465.6`
   - Who: Any business selling goods or services to consumers; no size threshold.
   - Law: Consumer Reviews and Testimonials Rule, 16 CFR 465.6 · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=465), read 2026-12-29
   - «that a website, organization, or entity that it controls, owns, or operates provides independent reviews or opinions»
-- No groundless legal threats, physical threats, intimidation or false accusations to stop or remove reviews. `acts/us-federal/Reviews-rule/16-CFR-465.7(a)`
+- <a id="reviews-rule-16-cfr-465-7-a"></a>No groundless legal threats, physical threats, intimidation or false accusations to stop or remove reviews. `acts/us-federal/Reviews-rule/16-CFR-465.7(a)`
   - Who: Anyone.
   - Law: Consumer Reviews and Testimonials Rule, 16 CFR 465.7(a) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=465), read 2026-12-29
   - «to use an unfounded or groundless legal threat, a physical threat, intimidation, or a public false accusation in response to a consumer review»
@@ -693,10 +933,14 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Any business selling goods or services to consumers; no size threshold.
   - Law: Consumer Reviews and Testimonials Rule, 89 FR (22 August 2024), dates · [official text](https://www.govinfo.gov/content/pkg/FR-2024-08-22/html/2024-18519.htm), read 2026-12-29
   - «DATES: This rule is effective October 21, 2024.»
-- <a id="crfa-15-u-s-c-45b-b-1"></a>Form contracts (terms of service) may not ban or penalise honest reviews or take ownership of review content; such clauses are void. `acts/us-federal/CRFA/15-U.S.C.-45b(b)(1)`
-  - Who: Any business using standard terms with individuals.
+- <a id="crfa-15-u-s-c-45b-b-1"></a>Form contracts (terms of service) may not ban or penalise honest reviews or demand ownership of, or an exclusive licence to, review content; such clauses are void. A non-exclusive licence is fine, and a site may still remove unlawful, abusive, clearly false or unrelated reviews. `acts/us-federal/CRFA/15-U.S.C.-45b(b)(1)`
+  - Who: Any business using standard terms with individuals; employment and contractor agreements are excluded.
   - Law: Consumer Review Fairness Act, 15 U.S.C. 45b(b)(1) · [official text](https://www.govinfo.gov/link/uscode/15/45b?link-type=html), read 2026-12-29
   - «a provision of a form contract is void from the inception of such contract if such provision— (A) prohibits or restricts the ability of an individual who is a party to the form contract to engage in a covered communication;»
+- Do not get your managers, staff, agents or their close relatives to post reviews of you on other sites if you know, or should know, that the review misleads about who wrote it or their experience. `acts/us-federal/Reviews-rule/16-CFR-465.2(c)`
+  - Who: Any business selling goods or services to consumers; no size threshold.
+  - Law: Consumer Reviews and Testimonials Rule, 16 CFR 465.2(c) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=465), read 2026-12-29
+  - «to procure a consumer review from its officers, managers, employees, or agents, or any of their immediate relatives, for posting on a third-party platform or website,»
 
 ## endorsements
 
@@ -704,38 +948,50 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Advertisers, influencers, endorsers and agencies; no size threshold.
   - Law: Endorsement Guides, 16 CFR 255.0(b) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=255), read 2026-12-29
   - «Verbal statements, tags in social media posts, demonstrations, depictions of the name, signature, likeness or other identifying personal characteristics of an individual, and the name or seal of an organization can be endorsements.»
+  - Note: The Guides are the FTC's reading of section 5 of the FTC Act, not binding rules; conduct that goes against them can still be pursued as deceptive (16 CFR 255.0(a)).
 - Disclose clearly any connection the audience would not expect: payment, free or discounted products, early access, a chance to win, family or business ties. `acts/us-federal/Endorsement-Guides/16-CFR-255.5(a)`
   - Who: Advertisers, influencers, endorsers and agencies; no size threshold.
   - Law: Endorsement Guides, 16 CFR 255.5(a) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=255), read 2026-12-29
   - «Material connections can include a business, family, or personal relationship. They can include monetary payment or the provision of free or discounted products (including products unrelated to the endorsed product) to an endorser, regardless of whether the advertiser requires an endorsement in return. Material connections can also include other benefits to the endorser, such as early access to a product or the possibility of being paid, of winning a prize»
-- The Guides say that on the internet or social media a disclosure should be unavoidable. `acts/us-federal/Endorsement-Guides/16-CFR-255.0(f)`
+  - Note: The Guides are the FTC's reading of section 5 of the FTC Act, not binding rules; conduct that goes against them can still be pursued as deceptive (16 CFR 255.0(a)).
+- A disclosure must be hard to miss and easy to understand: in the same form as the claim (seen if shown, heard if spoken), and on the internet or social media unavoidable. `acts/us-federal/Endorsement-Guides/16-CFR-255.0(f)`
   - Who: Advertisers, influencers, endorsers and agencies; no size threshold.
   - Law: Endorsement Guides, 16 CFR 255.0(f) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=255), read 2026-12-29
   - «In any communication using an interactive electronic medium, such as social media or the internet, the disclosure should be unavoidable.»
+  - Note: The Guides are the FTC's reading of section 5 of the FTC Act, not binding rules; conduct that goes against them can still be pursued as deceptive (16 CFR 255.0(a)).
 - Advertisers should guide endorsers, monitor compliance and remedy breaches; they can be liable even when the endorser is not. `acts/us-federal/Endorsement-Guides/16-CFR-255.1(d)`
   - Who: Brands using influencers or affiliates.
   - Law: Endorsement Guides, 16 CFR 255.1(d) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=255), read 2026-12-29
   - «An advertiser may be liable for a deceptive endorsement even when the endorser is not liable. Advertisers should: (1) Provide guidance to their endorsers on the need to ensure that their statements are not misleading and to disclose unexpected material connections; (2) Monitor their endorsers' compliance;»
-- If testimonials show results that are not typical and you cannot substantiate typicality, disclose what people generally get. `acts/us-federal/Endorsement-Guides/16-CFR-255.2(b)`
+  - Note: The Guides are the FTC's reading of section 5 of the FTC Act, not binding rules; conduct that goes against them can still be pursued as deceptive (16 CFR 255.0(a)).
+- If testimonials show results that are not typical and you cannot substantiate typicality, disclose what people generally get. A bare "results not typical" is not enough. `acts/us-federal/Endorsement-Guides/16-CFR-255.2(b)`
   - Who: Advertisers using customer results (fitness, health, money).
   - Law: Endorsement Guides, 16 CFR 255.2(b) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=255), read 2026-12-29
   - «If the advertiser does not have substantiation that the endorser's experience is representative of what consumers will generally achieve, the advertisement should clearly and conspicuously disclose the generally expected performance in the depicted circumstances,»
+  - Note: The Guides are the FTC's reading of section 5 of the FTC Act, not binding rules; conduct that goes against them can still be pursued as deceptive (16 CFR 255.0(a)).
 - Do not solicit, filter, boost or edit reviews in ways that distort what customers really think. `acts/us-federal/Endorsement-Guides/16-CFR-255.2(d)`
   - Who: Advertisers, influencers, endorsers and agencies; no size threshold.
   - Law: Endorsement Guides, 16 CFR 255.2(d) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=255), read 2026-12-29
   - «In procuring, suppressing, boosting, organizing, publishing, upvoting, downvoting, reporting, or editing consumer reviews of their products, advertisers should not take actions that have the effect of distorting or otherwise misrepresenting what consumers think of their products,»
+  - Note: The Guides are the FTC's reading of section 5 of the FTC Act, not binding rules; conduct that goes against them can still be pursued as deceptive (16 CFR 255.0(a)).
 - Endorsements in ads aimed at children get extra scrutiny. `acts/us-federal/Endorsement-Guides/16-CFR-255.6`
   - Who: Advertisers targeting children.
   - Law: Endorsement Guides, 16 CFR 255.6 · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=255), read 2026-12-29
   - «Endorsements in advertisements addressed to children may be of special concern because of the character of the audience.»
+  - Note: The Guides are the FTC's reading of section 5 of the FTC Act, not binding rules; conduct that goes against them can still be pursued as deceptive (16 CFR 255.0(a)).
+- A testimonial about results counts as your own claim: have solid evidence, scientific where needed, that the product works. Customer stories are not proof by themselves. `acts/us-federal/Endorsement-Guides/16-CFR-255.2(a)`
+  - Who: Advertisers using customer results (fitness, health, money).
+  - Law: Endorsement Guides, 16 CFR 255.2(a) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=255), read 2026-12-29
+  - «the advertiser must possess and rely upon adequate substantiation, including, when appropriate, competent and reliable scientific evidence, … Consumer endorsements themselves are not competent and reliable scientific evidence.»
+  - Note: The Guides are the FTC's reading of section 5 of the FTC Act, not binding rules; conduct that goes against them can still be pursued as deceptive (16 CFR 255.0(a)).
 
 ## pricing-fees
 
-- The federal junk-fee rule covers only live-event tickets and short-term lodging, not other goods or services. `acts/us-federal/Fees-rule/16-CFR-464.1`
+- <a id="fees-rule-16-cfr-464-1"></a>The federal junk-fee rule covers only live-event tickets and short-term lodging, not other goods or services. `acts/us-federal/Fees-rule/16-CFR-464.1`
   - Who: Sellers of live-event tickets or short-term lodging only (including intermediaries); no size threshold.
   - Law: Rule on Unfair or Deceptive Fees, 16 CFR 464.1 · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=464), read 2026-12-29
   - «Covered good or service means: (1) Live-event tickets; or (2) Short-term lodging, including temporary sleeping accommodations at a hotel, motel, inn, short-term rental, vacation rental, or other place of lodging.»
-- Any advertised price for covered goods must show the total price clearly, more prominently than other price information. `acts/us-federal/Fees-rule/16-CFR-464.2(a)-(b)`
+- <a id="fees-rule-16-cfr-464-2-a-b"></a>Any advertised price for covered goods must show the total price clearly, more prominently than other price information. `acts/us-federal/Fees-rule/16-CFR-464.2(a)-(b)`
   - Who: Sellers of live-event tickets or short-term lodging only (including intermediaries); no size threshold.
   - Law: Rule on Unfair or Deceptive Fees, 16 CFR 464.2(a)-(b) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=464), read 2026-12-29
   - «(a) It is an unfair and deceptive practice and a violation of this part for any business to offer, display, or advertise any price of a covered good or service without clearly and conspicuously disclosing the total price.»
@@ -757,7 +1013,7 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - «is not inconsistent with the provisions of this part if the protection such statute, regulation, order, or interpretation affords any consumer is greater than the protection provided under this part.»
 - The fees rule has applied since 12 May 2025. `acts/us-federal/Fees-rule/90-FR-(10-January-2025)-dates`
   - Who: Sellers of live-event tickets or short-term lodging only (including intermediaries); no size threshold.
-  - Law: Rule on Unfair or Deceptive Fees, 90 FR (10 January 2025), dates · [official text](https://www.federalregister.gov/documents/full_text/text/2025/01/10/2024-30293.txt), read 2026-12-29
+  - Law: Rule on Unfair or Deceptive Fees, 90 FR (10 January 2025), dates · [official text](https://www.govinfo.gov/content/pkg/FR-2025-01-10/html/2024-30293.htm), read 2026-12-29
   - «DATES: This rule is effective May 12, 2025.»
 
 ## deceptive-pricing
@@ -766,39 +1022,46 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Any business selling goods or services to consumers; no size threshold.
   - Law: Guides Against Deceptive Pricing, 16 CFR 233.1(a) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=233), read 2026-12-29
   - «If the former price is the actual, bona fide price at which the article was offered to the public on a regular basis for a reasonably substantial period of time, it provides a legitimate basis for the advertising of a price comparison.»
+  - Note: These Guides are the FTC's view of what section 5 of the FTC Act means, not binding rules.
 - An unexplained "Sale" reduction must not be so small as to be meaningless. `acts/us-federal/Pricing-guides/16-CFR-233.1(e)`
   - Who: Any business selling goods or services to consumers; no size threshold.
   - Law: Guides Against Deceptive Pricing, 16 CFR 233.1(e) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=233), read 2026-12-29
   - «the advertiser must take care that the amount of reduction is not so insignificant as to be meaningless.»
+  - Note: These Guides are the FTC's view of what section 5 of the FTC Act means, not binding rules.
 - Compare with a list price only if substantial sales in your area are actually made at it. `acts/us-federal/Pricing-guides/16-CFR-233.3(d)`
   - Who: Any business selling goods or services to consumers; no size threshold.
   - Law: Guides Against Deceptive Pricing, 16 CFR 233.3(d) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=233), read 2026-12-29
   - «if the list price is significantly in excess of the highest price at which substantial sales in the trade area are made, there is a clear and serious danger of the consumer being misled by an advertised reduction from this price.»
+  - Note: These Guides are the FTC's view of what section 5 of the FTC Act means, not binding rules.
 - Do not claim an offer is limited, or announce a future price rise, unless it is true. `acts/us-federal/Pricing-guides/16-CFR-233.5`
   - Who: Any business selling goods or services to consumers; no size threshold.
   - Law: Guides Against Deceptive Pricing, 16 CFR 233.5 · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=233), read 2026-12-29
   - «They should not offer an advance sale under circumstances where they do not in good faith expect to increase the price at a later date, or make a “limited” offer which, in fact, is not limited.»
+  - Note: These Guides are the FTC's view of what section 5 of the FTC Act means, not binding rules.
 - State all conditions of a "Free" offer clearly at the outset, next to the offer; an asterisked footnote is not enough. `acts/us-federal/guide-on-the-word-free/16-CFR-251.1(c)`
   - Who: Any business selling goods or services to consumers; no size threshold.
   - Law: Guide on the word "Free", 16 CFR 251.1(c) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=251), read 2026-12-29
   - «disclosure of the terms of the offer set forth in a footnote of an advertisement to which reference is made by an asterisk or other symbol placed next to the offer, is not regarded as making disclosure at the outset.»
+  - Note: These Guides are the FTC's view of what section 5 of the FTC Act means, not binding rules.
 - Do not recover the cost of a "Free" item by raising the price of what must be bought; "regular" price means the recent 30-day selling price. `acts/us-federal/guide-on-the-word-free/16-CFR-251.1(b)`
   - Who: Any business selling goods or services to consumers; no size threshold.
   - Law: Guide on the word "Free", 16 CFR 251.1(b) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=251), read 2026-12-29
   - «a purchaser has a right to believe that the merchant will not directly and immediately recover, in whole or in part, the cost of the free merchandise or service by marking up the price of the article which must be purchased»
-- A "Free" offer on one product should not run more than 6 months in 12, with 30 days between offers and no more than three a year in an area. `acts/us-federal/guide-on-the-word-free/16-CFR-251.1(h)`
+  - Note: These Guides are the FTC's view of what section 5 of the FTC Act means, not binding rules.
+- In any one trade area, do not run a "Free" offer on one product size for more than 6 months in 12, leave 30 days between offers, make no more than three a year, and keep the offer below half of that product's sales there. `acts/us-federal/guide-on-the-word-free/16-CFR-251.1(h)`
   - Who: Any business selling goods or services to consumers; no size threshold.
   - Law: Guide on the word "Free", 16 CFR 251.1(h) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=251), read 2026-12-29
   - «should not be advertised with a “Free” offer in a trade area for more than 6 months in any 12-month period.»
+  - Note: These Guides are the FTC's view of what section 5 of the FTC Act means, not binding rules.
 
 ## cooling-off
 
-- <a id="cooling-off-rule-16-cfr-429-0-a-4"></a>US federal law gives no general withdrawal right for online purchases; the three-day rule covers off-premises door-to-door sales, not sales made entirely by mail or telephone. `acts/us-federal/cooling-off-rule/16-CFR-429.0(a)(4)`
+- <a id="cooling-off-rule-16-cfr-429-0-a-4"></a>US federal law gives no general right to withdraw from an online purchase. The three-day rule covers sales made away from the seller's place of business, not sales made entirely by mail, telephone or, in the FTC's words, online. `acts/us-federal/cooling-off-rule/16-CFR-429.0(a)(4)`
   - Who: Sellers soliciting sales away from their place of business (home, fairs, rented rooms, workplaces); $25+ at the home, $130+ elsewhere. Purely online or phone sales are excluded.
   - Law: Cooling-Off Rule, 16 CFR 429.0(a)(4) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=429), read 2026-12-29
   - «(4) Conducted and consummated entirely by mail or telephone; and without any other contact between the buyer and the seller or its representative prior to delivery of the goods or performance of the services;»
-  - Note: The rule text predates e-commerce and does not mention online sales; a purely online sale involves no personal solicitation.
-- Door-to-door sale means a personal solicitation away from your place of business of $25 or more at home, or $130 or more elsewhere; courses and training count. `acts/us-federal/cooling-off-rule/16-CFR-429.0(a)`
+  - Note: The rule text says mail or telephone; the FTC's consumer page (separate entry) adds online. State laws may give rights for gyms, courses and other services.
+- Door-to-door sale means a personal solicitation away from your place of business of $25 or more at the buyer's home, or $130 or more elsewhere; courses and training count, even if taken for work. `acts/us-federal/cooling-off-rule/16-CFR-429.0(a)`
   - Who: Sellers soliciting sales away from their place of business (home, fairs, rented rooms, workplaces); $25+ at the home, $130+ elsewhere. Purely online or phone sales are excluded.
   - Law: Cooling-Off Rule, 16 CFR 429.0(a) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=429), read 2026-12-29
   - «and which has a purchase price of $25 or more if the sale is made at the buyer's residence or a purchase price of $130 or more if the sale is made at locations other than the buyer's residence, whether under single or multiple contracts.»
@@ -814,6 +1077,16 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Sellers soliciting sales away from their place of business (home, fairs, rented rooms, workplaces); $25+ at the home, $130+ elsewhere. Purely online or phone sales are excluded.
   - Law: Cooling-Off Rule, 16 CFR 429.1(e) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=429), read 2026-12-29
   - «(e) Fail to inform each buyer orally, at the time the buyer signs the contract or purchases the goods or services, of the buyer's right to cancel.»
+- The FTC says that sales made entirely online, by mail or by telephone are not covered by the three-day cancellation right. `acts/us-federal/cooling-off-rule/FTC-consumer-guide-to-the-Cooling-Off-Rule`
+  - Who: Online sellers.
+  - Law: Cooling-Off Rule, FTC consumer guide to the Cooling-Off Rule · [authority](https://consumer.ftc.gov/articles/buyers-remorse-ftcs-cooling-rule-may-help), read 2026-12-29
+  - «made entirely online, by mail, or telephone»
+  - Note: Consumer guidance; the rule itself says mail or telephone.
+- The three-day right does not apply if the buyer had first visited your permanent shop, called you for an emergency or a repair, or bought real estate, insurance or securities, or arts and crafts at a fair. `acts/us-federal/cooling-off-rule/16-CFR-429.0(a)(1)-(6)-429.3`
+  - Who: Sellers soliciting sales away from their place of business (home, fairs, rented rooms, workplaces); $25+ at the home, $130+ elsewhere.
+  - Law: Cooling-Off Rule, 16 CFR 429.0(a)(1)-(6), 429.3 · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=429), read 2026-12-29
+  - «Made pursuant to prior negotiations in the course of a visit by the buyer to a retail business establishment having a fixed permanent location where the goods are exhibited or the services are offered for sale on a continuing basis;»
+- No national rule found. No general federal right to withdraw from an online purchase. Looked in: [1](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=429), [2](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=435), [3](https://consumer.ftc.gov/articles/buyers-remorse-ftcs-cooling-rule-may-help)
 
 ## shipping-refunds
 
@@ -829,14 +1102,22 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Sellers of physical merchandise ordered online, by mail or phone; no size threshold.
   - Law: Mail, Internet, or Telephone Order Merchandise Rule, 16 CFR 435.2(b)(1)(iii) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=435), read 2026-12-29
   - «the buyer's order will automatically be deemed to have been cancelled unless»
-- Refunds are due within seven working days, or one billing cycle for credit sales. `acts/us-federal/mail-order/16-CFR-435.1(b)`
+- Refunds must be sent within seven working days, including refunds to a card issued by someone else. One billing cycle is allowed only when the seller itself gave the credit (store credit or its own card). `acts/us-federal/mail-order/16-CFR-435.1(b)`
   - Who: Sellers of physical merchandise ordered online, by mail or phone; no size threshold.
   - Law: Mail, Internet, or Telephone Order Merchandise Rule, 16 CFR 435.1(b) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=435), read 2026-12-29
   - «within seven (7) working days of the date on which the buyer's right to refund vests»
-- Keep records showing your shipping and refund systems; without them the FTC may presume you broke the rule. `acts/us-federal/mail-order/16-CFR-435.2(a)(4)`
+- Keep records showing the system you use to ship on time; without them the FTC may presume you broke the shipping rule. `acts/us-federal/mail-order/16-CFR-435.2(a)(4)`
   - Who: Sellers of physical merchandise ordered online, by mail or phone; no size threshold.
   - Law: Mail, Internet, or Telephone Order Merchandise Rule, 16 CFR 435.2(a)(4) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=435), read 2026-12-29
   - «failure of a respondent-seller to have records or other documentary proof establishing its use of systems and procedures which assure the shipment of merchandise in the ordinary course of business within any applicable time set forth in this part will create a rebuttable presumption»
+- The shipping rule does not cover later deliveries of a subscription after the first one shipped on time, seeds and growing plants, cash on delivery, or prenotification plans. `acts/us-federal/mail-order/16-CFR-435.3(a)`
+  - Who: Sellers of physical merchandise ordered online, by mail or phone; no size threshold.
+  - Law: Mail, Internet, or Telephone Order Merchandise Rule, 16 CFR 435.3(a) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=435), read 2026-12-29
+  - «This part shall not apply to: (1) Subscriptions, such as magazine sales, ordered for serial delivery, after the initial shipment is made in compliance with this part; (2) Orders of seeds and growing plants; (3) Orders made on a collect-on-delivery (C.O.D.) basis;»
+- Keep records of how you handle delay notices, cancellations and refunds; without them the FTC may presume you broke those duties. `acts/us-federal/mail-order/16-CFR-435.2(d)`
+  - Who: Sellers of physical merchandise ordered online, by mail or phone; no size threshold.
+  - Law: Mail, Internet, or Telephone Order Merchandise Rule, 16 CFR 435.2(d) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=435), read 2026-12-29
+  - «the failure of a respondent-seller to have records or other documentary proof establishing its use of systems and procedures which assure compliance, in the ordinary course of business, with any requirement of paragraph (b) or (c) of this section will create a rebuttable presumption»
 
 ## warranties
 
@@ -848,10 +1129,27 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Warrantors and sellers of tangible consumer products costing more than $15 that carry a written warranty.
   - Law: Magnuson-Moss warranty rules, 16 CFR 701.3(a)(9) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=701), read 2026-12-29
   - «This warranty gives you specific legal rights, and you may also have other rights which vary from State to State.»
-- Make warranty terms available before sale; online posting on the warrantor's site is an option if the conditions are met. `acts/us-federal/magnuson-moss-warranty-rules/16-CFR-702.3(b)(2)`
-  - Who: Warrantors and sellers of tangible consumer products costing more than $15 that carry a written warranty.
+- A manufacturer that gives a written warranty may satisfy its duty to provide the terms by posting them on its website, if the product or manual says where, a free paper copy is available on request, and the terms stay clearly posted. `acts/us-federal/magnuson-moss-warranty-rules/16-CFR-702.3(b)(2)`
+  - Who: Manufacturers and others who give a written warranty on consumer products costing more than $15.
   - Law: Magnuson-Moss warranty rules, 16 CFR 702.3(b)(2) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=702), read 2026-12-29
   - «a warrantor may provide the warranty terms in an accessible digital format on the warrantor's Internet Web site.»
+- When you sell a product with a written warranty by catalogue, mail or online, put next to the product description either the full warranty text or where to read it online and how to get a free copy. `acts/us-federal/magnuson-moss-warranty-rules/16-CFR-702.3(c)(2)`
+  - Who: Sellers of consumer products costing more than $15 that carry a written warranty.
+  - Law: Magnuson-Moss warranty rules, 16 CFR 702.3(c)(2) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=702), read 2026-12-29
+  - «shall clearly and conspicuously disclose in such catalog or solicitation in close conjunction to the description of the warranted product, or in an information section of the catalog or solicitation clearly referenced, including a page number, in close conjunction to the description of the warranted product, either: (i) The full text of the written warranty;»
+  - Note: The rule says "catalog or mail order", defined as any offer with ordering instructions that need no visit to the shop; that wording takes in online shops.
+- In a shop, make the written warranty available to read before the sale: next to the product, or on request with signs saying so. `acts/us-federal/magnuson-moss-warranty-rules/16-CFR-702.3(a)`
+  - Who: Sellers of consumer products costing more than $15 that carry a written warranty.
+  - Law: Magnuson-Moss warranty rules, 16 CFR 702.3(a) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=702), read 2026-12-29
+  - «the seller of a consumer product with a written warranty shall make a text of the warranty readily available for examination by the prospective buyer»
+- Do not make a warranty depend on using your own branded parts or repair service, unless you provide them free or the FTC has given a waiver. `acts/us-federal/magnuson-moss-warranty-act/15-U.S.C.-2302(c)`
+  - Who: Companies giving a warranty on consumer products.
+  - Law: Magnuson-Moss Warranty Act, 15 U.S.C. 2302(c) · [official text](https://www.govinfo.gov/link/uscode/15/2302?link-type=html), read 2026-12-29
+  - «No warrantor of a consumer product may condition his written or implied warranty of such product on the consumer's using, in connection with such product, any article or service (other than article or service provided without charge under the terms of the warranty) which is identified by brand, trade, or corporate name;»
+- If you give a written warranty, or sell a service contract within 90 days, you cannot disclaim the implied warranties that state law gives the buyer; a "limited" warranty may only limit how long they last. `acts/us-federal/magnuson-moss-warranty-act/15-U.S.C.-2308(a)`
+  - Who: Suppliers of consumer products.
+  - Law: Magnuson-Moss Warranty Act, 15 U.S.C. 2308(a) · [official text](https://www.govinfo.gov/link/uscode/15/2308?link-type=html), read 2026-12-29
+  - «No supplier may disclaim or modify (except as provided in subsection (b)) any implied warranty to a consumer with respect to such consumer product if (1) such supplier makes any written warranty to the consumer with respect to such consumer Product,»
 
 ## gift-cards
 
@@ -867,10 +1165,18 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Anyone selling or issuing gift certificates, store gift cards or general-use prepaid cards.
   - Law: Gift card rules (Electronic Fund Transfer Act), 15 U.S.C. 1693l-1(b)(3)(B) · [official text](https://www.govinfo.gov/link/uscode/15/1693l-1?link-type=html), read 2026-12-29
   - «informs the purchaser of such charge or fee before such certificate or card is purchased, regardless of whether the certificate or card is purchased in person, over the Internet, or by telephone.»
-- Loyalty or promotional cards given with no money exchanged, paper-only tickets and admission-only codes are outside these rules in part. `acts/us-federal/gift-cards/15-U.S.C.-1693l-1(a)(2)(D)`
+- These rules do not cover paper-only certificates, codes good only for admission to an event or venue, cards not marketed to the public, or loyalty and promotional cards. A loyalty or promotional card is outside only if it carries the disclosures the Bureau requires. `acts/us-federal/gift-cards/15-U.S.C.-1693l-1(a)(2)(D)`
   - Who: Loyalty and ticketing programmes.
   - Law: Gift card rules (Electronic Fund Transfer Act), 15 U.S.C. 1693l-1(a)(2)(D) · [official text](https://www.govinfo.gov/link/uscode/15/1693l-1?link-type=html), read 2026-12-29
   - «(iii) a loyalty, award, or promotional gift card, as defined by the Bureau; (iv) not marketed to the general public; (v) issued in paper form only (including for tickets and events); or (vi) redeemable solely for admission to events or venues»
+- A loyalty, award or promotional card escapes the gift-card rules only if it says on its front that it is promotional and when it expires, and also shows any fees and a free phone number. `acts/us-federal/RegE/12-CFR-1005.20(a)(4)(iii)`
+  - Who: Businesses giving out promotional, reward or bonus cards and codes.
+  - Law: Gift card rules (Regulation E), 12 CFR 1005.20(a)(4)(iii) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-12.xml?part=1005&section=1005.20), read 2026-12-29
+  - «Sets forth the following disclosures, as applicable: (A) A statement indicating that the card, code, or other device is issued for loyalty, award, or promotional purposes, which must be included on the front of the card, code, or other device;»
+- If a gift card has an expiry date, the buyer must be able to get one with at least five years left, the money itself must last at least five years, and the card must show the expiry of the money and how to get a replacement. `acts/us-federal/RegE/12-CFR-1005.20(e)(1)-(3)`
+  - Who: Anyone selling or issuing gift certificates, store gift cards or general-use prepaid cards.
+  - Law: Gift card rules (Regulation E), 12 CFR 1005.20(e)(1)-(3) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-12.xml?part=1005&section=1005.20), read 2026-12-29
+  - «provide consumers with a reasonable opportunity to purchase a certificate or card with at least five years remaining until the certificate or card expiration date;»
 
 ## e-signature
 
@@ -890,41 +1196,50 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Everyone.
   - Law: E-SIGN Act, 15 U.S.C. 7001(b)(2) · [official text](https://www.govinfo.gov/link/uscode/15/7001?link-type=html), read 2026-12-29
   - «require any person to agree to use or accept electronic records or electronic signatures»
+- The e-signature rules do not cover wills, family-law documents, court papers, or notices of utility cut-off, eviction or foreclosure on a home, loss of health or life insurance, or safety recalls. `acts/us-federal/e-sign-act/15-U.S.C.-7003`
+  - Who: Everyone using electronic contracts and notices.
+  - Law: E-SIGN Act, 15 U.S.C. 7003 · [official text](https://www.govinfo.gov/link/uscode/15/7003?link-type=html), read 2026-12-29
+  - «The provisions of section 7001 of this title shall not apply to— (1) court orders or notices, or official court documents … (2) any notice of— (A) the cancellation or termination of utility services … (D) recall of a product, or material failure of a product, that risks endangering health or safety;»
+  - Note: State law may allow some of these electronically.
 
 ## marketplaces
 
 - A high-volume seller is one with 200 or more sales or transactions of new or unused consumer products and $5,000 or more gross revenue within a continuous 12 months in the past 24. `acts/us-federal/INFORM/15-U.S.C.-45f(f)`
-  - Who: Online marketplaces with high-volume third-party sellers (200+ sales and $5,000+ gross in 12 continuous months within 24).
+  - Who: Online marketplaces where third parties sell new or unused physical consumer products and pay through the platform; digital goods and services are outside.
   - Law: INFORM Consumers Act, 15 U.S.C. 45f(f) · [official text](https://www.govinfo.gov/link/uscode/15/45f?link-type=html), read 2026-12-29
   - «200 or more discrete sales or transactions of new or unused consumer products and an aggregate total of $5,000 or more»
 - Collect bank or payee details, contact data or ID, tax ID, and working email and phone within 10 days of a seller qualifying. `acts/us-federal/INFORM/15-U.S.C.-45f(a)(1)`
-  - Who: Online marketplaces with high-volume third-party sellers (200+ sales and $5,000+ gross in 12 continuous months within 24).
+  - Who: Online marketplaces where third parties sell new or unused physical consumer products and pay through the platform; digital goods and services are outside.
   - Law: INFORM Consumers Act, 15 U.S.C. 45f(a)(1) · [official text](https://www.govinfo.gov/link/uscode/15/45f?link-type=html), read 2026-12-29
   - «An online marketplace shall require any high-volume third party seller on such online marketplace's platform to provide, not later than 10 days after qualifying as a high-volume third party seller on the platform, the following information to the online marketplace:»
 - Verify seller information within 10 days of collecting it or of a change. `acts/us-federal/INFORM/15-U.S.C.-45f(a)(2)`
-  - Who: Online marketplaces with high-volume third-party sellers (200+ sales and $5,000+ gross in 12 continuous months within 24).
+  - Who: Online marketplaces where third parties sell new or unused physical consumer products and pay through the platform; digital goods and services are outside.
   - Law: INFORM Consumers Act, 15 U.S.C. 45f(a)(2) · [official text](https://www.govinfo.gov/link/uscode/15/45f?link-type=html), read 2026-12-29
   - «verify the information collected under paragraph (1)(A) not later than 10 days after such collection»
 - Have sellers certify at least yearly that details are current; suspend sales, after a 10-day notice, if they do not. `acts/us-federal/INFORM/15-U.S.C.-45f(a)(1)(B)-(C)`
-  - Who: Online marketplaces with high-volume third-party sellers (200+ sales and $5,000+ gross in 12 continuous months within 24).
+  - Who: Online marketplaces where third parties sell new or unused physical consumer products and pay through the platform; digital goods and services are outside.
   - Law: INFORM Consumers Act, 15 U.S.C. 45f(a)(1)(B)-(C) · [official text](https://www.govinfo.gov/link/uscode/15/45f?link-type=html), read 2026-12-29
   - «after providing the seller with written or electronic notice and an opportunity to provide such information or certification not later than 10 days after the issuance of such notice, suspend any future sales activity of such seller»
-- For sellers with $20,000 or more a year on the platform, disclose name, address and contact details on the listing or order confirmation. `acts/us-federal/INFORM/15-U.S.C.-45f(b)(1)`
-  - Who: Online marketplaces with high-volume third-party sellers (200+ sales and $5,000+ gross in 12 continuous months within 24).
+- For high-volume sellers with $20,000 or more a year on the platform, disclose name, physical address and contact details on the listing or in the order confirmation. A seller who certifies that it has only a home address or a personal phone may have those withheld. `acts/us-federal/INFORM/15-U.S.C.-45f(b)(1)`
+  - Who: Online marketplaces where third parties sell new or unused physical consumer products and pay through the platform; digital goods and services are outside.
   - Law: INFORM Consumers Act, 15 U.S.C. 45f(b)(1) · [official text](https://www.govinfo.gov/link/uscode/15/45f?link-type=html), read 2026-12-29
   - «with an aggregate total of $20,000 or more in annual gross revenues on such online marketplace»
 - Offer a clear electronic and phone way to report suspicious activity on high-volume sellers' listings. `acts/us-federal/INFORM/15-U.S.C.-45f(b)(3)`
-  - Who: Online marketplaces with high-volume third-party sellers (200+ sales and $5,000+ gross in 12 continuous months within 24).
+  - Who: Online marketplaces where third parties sell new or unused physical consumer products and pay through the platform; digital goods and services are outside.
   - Law: INFORM Consumers Act, 15 U.S.C. 45f(b)(3) · [official text](https://www.govinfo.gov/link/uscode/15/45f?link-type=html), read 2026-12-29
   - «a reporting mechanism that allows for electronic and telephonic reporting of suspicious marketplace activity»
 - Use the collected seller data only to comply with the Act, and protect it with reasonable security. `acts/us-federal/INFORM/15-U.S.C.-45f(a)(3)`
-  - Who: Online marketplaces with high-volume third-party sellers (200+ sales and $5,000+ gross in 12 continuous months within 24).
+  - Who: Online marketplaces where third parties sell new or unused physical consumer products and pay through the platform; digital goods and services are outside.
   - Law: INFORM Consumers Act, 15 U.S.C. 45f(a)(3) · [official text](https://www.govinfo.gov/link/uscode/15/45f?link-type=html), read 2026-12-29
   - «Data collected solely to comply with the requirements of this section may not be used for any other purpose»
+- State and local laws that conflict with the Act do not apply. `acts/us-federal/INFORM/15-U.S.C.-45f(g)`
+  - Who: Online marketplaces where third parties sell new or unused physical consumer products and pay through the platform; digital goods and services are outside.
+  - Law: INFORM Consumers Act, 15 U.S.C. 45f(g) · [official text](https://www.govinfo.gov/link/uscode/15/45f?link-type=html), read 2026-12-29
+  - «may establish or continue in effect any law, regulation, rule, requirement, or standard that conflicts with the requirements of this section.»
 
 ## video-records
 
-- A video provider must not knowingly disclose information identifying a consumer as having requested specific videos, except as the statute allows (watch data sent to pixels is the usual claim). `acts/us-federal/VPPA/18-U.S.C.-2710(b)(1)-(a)(3)`
+- A video provider must not knowingly disclose information identifying a consumer as having requested specific videos, except as the statute allows: with the consumer's special consent, or for order fulfilment, request processing, debt collection or transfer of ownership. Watch data sent to pixels is the usual claim. `acts/us-federal/VPPA/18-U.S.C.-2710(b)(1)-(a)(3)`
   - Who: Businesses that rent, sell or deliver prerecorded video or similar audio-visual materials (streaming, video in apps and sites).
   - Law: Video Privacy Protection Act, 18 U.S.C. 2710(b)(1), (a)(3) · [official text](https://www.govinfo.gov/link/uscode/18/2710?link-type=html), read 2026-12-29
   - «A video tape service provider who knowingly discloses, to any person, personally identifiable information»
@@ -940,11 +1255,16 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Businesses that rent, sell or deliver prerecorded video or similar audio-visual materials (streaming, video in apps and sites).
   - Law: Video Privacy Protection Act, 18 U.S.C. 2710(e) · [official text](https://www.govinfo.gov/link/uscode/18/2710?link-type=html), read 2026-12-29
   - «shall destroy personally identifiable information as soon as practicable, but no later than one year from the date the information is no longer necessary»
-- Supreme Court (9 December 2026): anyone who rents, buys or subscribes to any good or service from a video provider is a consumer, even if it is not video (for example a newsletter). `acts/us-federal/VPPA/Salazar-v.-Paramount-Global-No.-25-459`
+- Supreme Court (9 December 2026): anyone who rents, buys or subscribes to any good or service from a video provider is a consumer, even if it is not video (for example a newsletter). The Act still protects only information about the videos they requested. `acts/us-federal/VPPA/Salazar-v.-Paramount-Global-No.-25-459`
   - Who: Businesses that rent, sell or deliver prerecorded video or similar audio-visual materials (streaming, video in apps and sites).
   - Law: Video Privacy Protection Act, Salazar v. Paramount Global, No. 25-459 · [court](https://www.supremecourt.gov/opinions/26pdf/25-459_new_o7jp.pdf), read 2026-12-29
-  - «An individual qualifies as a “consumer” under the VPPA if he rents, purchases, or subscribes»
-  - Note: Other defences (who is a provider, knowing disclosure, consent) were not decided. The newsletter example is from the facts of the case.
+  - «Without some additional limiting language, virtually no listener would understand those words to refer to video goods or services alone. Really, to reach the result Paramount urges, we would have to pencil the word “video” into the statute ourselves.»
+  - Note: Decided for the plaintiff and sent back; who is a provider and what is a knowing disclosure were not decided.
+- Without consent you may share video records for order fulfilment, request processing, debt collection or transfer of the business, and may share names and addresses alone (no titles) if customers were clearly offered an opt-out. `acts/us-federal/VPPA/18-U.S.C.-2710(b)(2)(D)-(E)`
+  - Who: Businesses that rent, sell or deliver prerecorded video or similar audio-visual materials (streaming, video in apps and sites).
+  - Law: Video Privacy Protection Act, 18 U.S.C. 2710(b)(2)(D)-(E) · [official text](https://www.govinfo.gov/link/uscode/18/2710?link-type=html), read 2026-12-29
+  - «the disclosure is solely of the names and addresses of consumers and if— (i) the video tape service provider has provided the consumer with the opportunity, in a clear and conspicuous manner, to prohibit such disclosure; … (E) to any person if the disclosure is incident to the ordinary course of business of the video tape service provider;»
+  - Note: "Ordinary course of business" is defined narrowly in 2710(a)(2) and does not include advertising or analytics.
 - *Opinion, not law.* What is left to defend VPPA claims after Salazar? Gerald L. Maatman, Jr. (Duane Morris, 2026-12-09): The risk of class actions against sites with video grew, but other defences remain open, including standing and questions the Court did not decide. [U.S. Supreme Court Holds That Consuming Any Good Or Service From A Video Tape Service Provider Makes One A “Consumer” Under The VPPA](https://blogs.duanemorris.com/classactiondefense/2026/12/09/u-s-supreme-court-holds-that-consuming-any-good-or-service-from-a-video-tape-service-provider-makes-one-a-consumer-under-the-vppa/)
 
 ## wiretap
@@ -958,8 +1278,14 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Law: Federal Wiretap Act (ECPA), 18 U.S.C. 2511(2)(d) · [official text](https://www.govinfo.gov/link/uscode/18/2511?link-type=html), read 2026-12-29
   - «where such person is a party to the communication or where one of the parties to the communication has given prior consent to such interception unless such communication is intercepted for the purpose of committing any criminal or tortious act in violation of the Constitution or laws of the United States or of any State.»
   - Note: Federal courts are split on when website tracking falls within the crime-tort exception; see opinions.
+- A service that lets the public send or store private messages must not knowingly hand their contents to anyone, except as the law allows (for example to the addressee, with a user's consent, or on legal demand). `acts/us-federal/stored-communications-act-ecpa/18-U.S.C.-2702(a)`
+  - Who: Apps and sites offering messaging, mail or storage to the public.
+  - Law: Stored Communications Act (ECPA), 18 U.S.C. 2702(a) · [official text](https://www.govinfo.gov/link/uscode/18/2702?link-type=html), read 2026-12-29
+  - «a person or entity providing an electronic communication service to the public shall not knowingly divulge to any person or entity the contents of a communication while in electronic storage by that service;»
+  - Note: Exceptions are in 2702(b) and (c).
+- **Not read.** Stein v. Edward-Elmhurst Health, said to be before the Seventh Circuit on the crime-tort exception, could not be opened (page not found; refused).
 - *Opinion, not law.* Does the crime-tort exception expose website operators using trackers under the federal Wiretap Act? Julie Rubash (Sourcepoint, 2026-09-22): Courts reached opposite results on the same day; the federal statute needs one party's consent, but all-party-consent states give plaintiffs a route regardless. [Michigan Court Lets Patients’ Federal Wiretap Act Claim Over Website Tracking Proceed as Pennsylvania Court Reaches the Opposite Result](https://sourcepoint.com/blog/michigan-court-lets-patients-federal-wiretap-act-claim-over-website-tracking-proceed-as-pennsylvania-court-reaches-the-opposite-result/)
-- *Opinion, not law.* How should site operators react to the split over tracking and the federal wiretap law? Usama Kahf (Fisher Phillips, 2026-04-07): Treat it as unsettled: map data flows, disclose tracking accurately, deploy consent tools where needed and tighten vendor contracts. [Multi-Court Split on Website Tracking Federal Wiretapping Claims Creates Compliance Confusion: 6 Strategies to Avoid Risk](https://www.fisherphillips.com/en/insights/insights/multi-court-split-on-website-tracking-federal-wiretapping-claims-creates-compliance-confusion)
+- *Opinion, not law.* How should site operators react to the split over tracking and the federal wiretap law? Usama Kahf (Fisher Phillips, 2026-04-07): Treat it as unsettled: map data flows, disclose tracking accurately, use consent tools where needed, tighten vendor contracts and keep sensitive data away from trackers. [Multi-Court Split on Website Tracking Federal Wiretapping Claims Creates Compliance Confusion: 6 Strategies to Avoid Risk](https://www.fisherphillips.com/en/insights/insights/multi-court-split-on-website-tracking-federal-wiretapping-claims-creates-compliance-confusion)
 
 ## education
 
@@ -975,18 +1301,27 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Vendors of schools and colleges receiving Education Department funds; the duty sits on the institution and passes to vendors by contract.
   - Law: Family Educational Rights and Privacy Act (FERPA) rules, 34 CFR 99.3 (education records) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-34.xml?part=99&section=99.3), read 2026-12-29
   - «those records that are: (1) Directly related to a student; and (2) Maintained by an educational agency or institution or by a party acting for the agency or institution.»
+- The basic rule: a school needs a signed and dated written consent from the parent (or the student from 18 or in college) before it discloses identifiable data from education records, unless an exception applies. `acts/us-federal/FERPA/34-CFR-99.30(a)`
+  - Who: Schools and colleges receiving Education Department funds; vendors are bound through them.
+  - Law: Family Educational Rights and Privacy Act (FERPA) rules, 34 CFR 99.30(a) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-34.xml?part=99&section=99.30), read 2026-12-29
+  - «shall provide a signed and dated written consent before an educational agency or institution discloses personally identifiable information from the student's education records, except as provided in § 99.31.»
+- FERPA binds schools and agencies that receive Education Department funds. A private course provider, gym or tutoring app without such funds is not covered. `acts/us-federal/FERPA/34-CFR-99.1(a)`
+  - Who: Schools, colleges and education agencies.
+  - Law: Family Educational Rights and Privacy Act (FERPA) rules, 34 CFR 99.1(a) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-34.xml?part=99&section=99.1), read 2026-12-29
+  - «this part applies to an educational agency or institution to which funds have been made available under any program administered by the Secretary,»
+  - Note: The second sentence follows from the quoted scope.
 
 ## finance
 
 - The Safeguards Rule covers businesses engaged in financial activities that other regulators do not supervise, including finders, finance companies and account servicers. `acts/us-federal/GLBA/16-CFR-314.1(b)`
-  - Who: Non-bank "financial institutions" under FTC jurisdiction: lenders, finance companies, account servicers, money transmitters, tax preparers, some advisors and finders.
+  - Who: Non-bank "financial institutions" under FTC jurisdiction: lenders, finance companies, account servicers, money transmitters, tax preparers, some advisors and finders. A shop, gym or app that only accepts cards or occasional deferred payment is not one.
   - Law: GLBA Safeguards Rule, 16 CFR 314.1(b) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=314), read 2026-12-29
   - «An entity is a “financial institution” if its business is engaging in an activity that is financial in nature»
 - Name a qualified individual to run a written information security program based on a written risk assessment. `acts/us-federal/GLBA/16-CFR-314.4(a)-(b)`
   - Who: Non-bank "financial institutions" under FTC jurisdiction: lenders, finance companies, account servicers, money transmitters, tax preparers, some advisors and finders.
   - Law: GLBA Safeguards Rule, 16 CFR 314.4(a)-(b) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=314), read 2026-12-29
   - «(a) Designate a qualified individual responsible for overseeing and implementing your information security program»
-- Encrypt customer information in transit and at rest, or use controls your qualified individual approves. `acts/us-federal/GLBA/16-CFR-314.4(c)(3)`
+- Encrypt customer information in transit over external networks and at rest. Other controls are allowed only where encryption is infeasible and your qualified individual approves them. `acts/us-federal/GLBA/16-CFR-314.4(c)(3)`
   - Who: Non-bank "financial institutions" under FTC jurisdiction: lenders, finance companies, account servicers, money transmitters, tax preparers, some advisors and finders.
   - Law: GLBA Safeguards Rule, 16 CFR 314.4(c)(3) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=314), read 2026-12-29
   - «(3) Protect by encryption all customer information held or transmitted by you both in transit over external networks and at rest.»
@@ -1010,7 +1345,24 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Users of consumer reports (lenders, employers, landlords, platforms).
   - Law: Fair Credit Reporting Act, 15 U.S.C. 1681m(a) · [official text](https://www.govinfo.gov/link/uscode/15/1681m?link-type=html), read 2026-12-29
   - «If any person takes any adverse action with respect to any consumer that is based in whole or in part on any information contained in a consumer report, the person shall—»
-- **Not read.** Outside scope; not read.
+- Letting consumers pay a debt in more than four instalments under a written agreement, or charging for credit, can make you a "creditor" with cost-of-credit disclosures to give, even with no interest. It applies if you do this regularly. `acts/us-federal/truth-in-lending-rules/12-CFR-1026.2(a)(17)(i)`
+  - Who: Shops, gyms, course sellers and apps that finance their own customers.
+  - Law: Truth in Lending rules (Regulation Z), 12 CFR 1026.2(a)(17)(i) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-12.xml?part=1026&section=1026.2), read 2026-12-29
+  - «A person who regularly extends consumer credit that is subject to a finance charge or is payable by written agreement in more than four installments (not including a down payment), and to whom the obligation is initially payable»
+  - Note: "Credit" means a right to defer paying a debt; paying month by month for a service as it is supplied may not be credit. "Regularly" generally means more than 25 times a year.
+- If you sell on a consumer credit contract, it must carry the FTC's bold notice that whoever later holds the contract is bound by the customer's claims against you. `acts/us-federal/holder-rule-preservation-of/16-CFR-433.2`
+  - Who: Sellers that take consumer credit contracts or loans arranged with a partner lender.
+  - Law: Holder Rule (Preservation of Consumers' Claims and Defenses), 16 CFR 433.2 · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=433&section=433.2), read 2026-12-29
+  - «for a seller, directly or indirectly, to: (a) Take or receive a consumer credit contract which fails to contain the following provision in at least ten point, bold face, type:»
+- A financial institution must give a privacy notice and a chance to opt out before it shares customers' non-public personal data with unrelated third parties, with exceptions such as service providers. `acts/us-federal/glba-privacy-gramm-leach-bliley/15-U.S.C.-6802(a)-(b)`
+  - Who: Lenders, finance companies, payment and other financial businesses.
+  - Law: GLBA Privacy (Gramm-Leach-Bliley Act), 15 U.S.C. 6802(a)-(b) · [official text](https://www.govinfo.gov/link/uscode/15/6802?link-type=html), read 2026-12-29
+  - «the consumer is given the opportunity, before the time that such information is initially disclosed, to direct that such information not be disclosed to such third party;»
+- Destroy consumer reports, and data taken from them, so that nobody can read or rebuild them (for example shredding paper and wiping files). `acts/us-federal/ftc-disposal-rule/16-CFR-682.3(a)`
+  - Who: Any business holding consumer-report information, including employers and landlords.
+  - Law: FTC Disposal Rule, 16 CFR 682.3(a) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=682), read 2026-12-29
+  - «must properly dispose of such information by taking reasonable measures to protect against unauthorized access to or use of the information in connection with its disposal.»
+- **Not read.** The detailed privacy-notice regulations (12 CFR 1016) and the duties of credit-reporting agencies themselves were not read.
 
 ## accessibility
 
@@ -1026,36 +1378,70 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Public accommodations: businesses serving the public, including gyms, health spas and sales, school and service establishments; no size threshold.
   - Law: Americans with Disabilities Act, title III, DOJ web accessibility guidance (18 March 2022) · [authority](https://www.ada.gov/resources/web-guidance/), read 2026-12-29
   - «all the goods, services, privileges, or activities offered by public accommodations, including those offered on the web.»
-  - Note: Guidance, not a rule. Courts differ on websites of businesses with no physical place; that split was not read at the primary source.
+  - Note: Guidance, not a rule. The Ninth Circuit requires a link to a physical place (see Robles v. Domino's); decisions of other appeals courts were not read here.
 - There is no federal technical standard for private-sector websites; WCAG is cited by the Department as helpful guidance. `acts/us-federal/ADA/DOJ-web-accessibility-guidance-(18-March-2022)#2`
   - Who: Public accommodations: businesses serving the public, including gyms, health spas and sales, school and service establishments; no size threshold.
   - Law: Americans with Disabilities Act, title III, DOJ web accessibility guidance (18 March 2022) · [authority](https://www.ada.gov/resources/web-guidance/), read 2026-12-29
   - «does not have a regulation setting out detailed standards»
-- **Not read.** Not read at the primary source.
+- The Ninth Circuit held that the ADA applies to a business's website and app when they connect customers to its physical places. The lack of a federal technical standard is no excuse. `acts/us-federal/ADA/Robles-v.-Domino's-Pizza-No.-17-55504-(9th-Cir.-2019)`
+  - Who: Businesses with physical premises and a site or app, in the Ninth Circuit (western states).
+  - Law: Americans with Disabilities Act, title III, Robles v. Domino's Pizza, No. 17-55504 (9th Cir. 2019) · [court](https://cdn.ca9.uscourts.gov/datastore/opinions/2019/01/15/17-55504.pdf), read 2026-12-29
+  - «We agree with the district court that the ADA applies to Domino’s website and app. … This nexus between Domino’s website and app and physical restaurants—which Domino’s does not contest—is critical to our analysis.»
+  - Note: The court did not decide online-only businesses.
+- Provide aids and services, such as captions or screen-reader-friendly content, needed to communicate effectively with disabled customers, unless that would fundamentally change what you offer or be an undue burden. `acts/us-federal/ADA/28-CFR-36.303(a)-(c)`
+  - Who: Public accommodations: businesses serving the public, including gyms, health spas and sales, school and service establishments; no size threshold.
+  - Law: Americans with Disabilities Act, title III, 28 CFR 36.303(a), (c) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-28.xml?part=36&section=36.303), read 2026-12-29
+  - «A public accommodation shall furnish appropriate auxiliary aids and services where necessary to ensure effective communication with individuals with disabilities.»
+- Genuine private clubs and religious organisations are outside title III. An ordinary gym that sells memberships to the public is not a private club just because it has members. `acts/us-federal/ADA/42-U.S.C.-12187`
+  - Who: Clubs and religious bodies.
+  - Law: Americans with Disabilities Act, title III, 42 U.S.C. 12187 · [official text](https://www.govinfo.gov/link/uscode/42/12187?link-type=html), read 2026-12-29
+  - «The provisions of this subchapter shall not apply to private clubs or establishments exempted from coverage under title II of the Civil Rights Act of 1964 … or to religious organizations or entities controlled by religious organizations,»
+  - Note: The second sentence is a reading of 42 U.S.C. 12181(7)(L), which lists gyms as public accommodations.
+- A private person who sues under title III can get an order to fix the problem and legal fees, not damages. State laws may add damages. `acts/us-federal/ADA/42-U.S.C.-12188(a)(1)-2000a-3`
+  - Who: Public accommodations.
+  - Law: Americans with Disabilities Act, title III, 42 U.S.C. 12188(a)(1), 2000a-3 · [official text](https://www.govinfo.gov/link/uscode/42/2000a-3?link-type=html), read 2026-12-29
+  - «a civil action for preventive relief, including an application for a permanent or temporary injunction, restraining order, or other order, may be instituted by the person aggrieved»
+  - Note: 12188(a)(1) gives private persons only the remedies of section 2000a-3(a); the Attorney General can seek more.
+- State and local public bodies must make their websites and apps, including ones supplied by contractors, meet WCAG 2.1 level AA: from 26 April 2027 for populations of 50,000 or more, from 26 April 2028 for smaller ones. **[adopted, applies 2027-04-26]** `acts/us-federal/ADA/28-CFR-35.200`
+  - Who: State and local governments, public schools and colleges, and the vendors that serve them.
+  - Law: Americans with Disabilities Act, title II rule on web and apps, 28 CFR 35.200 · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-28.xml?part=35&section=35.200), read 2026-12-29
+  - «Beginning April 26, 2027, a public entity, other than a special district government, with a total population of 50,000 or more shall ensure that the web content and mobile apps that the public entity provides or makes available, directly or through contractual, licensing, or other arrangements, comply with Level A and Level AA success criteria»
+  - Note: Dates moved back one year by an interim final rule of 20 April 2026 (91 FR 20902). Private businesses are not covered.
+- Health and social-care organisations that receive federal health funding must make websites and apps meet WCAG 2.1 level AA: from 11 May 2027 with 15 or more employees, from 10 May 2028 with fewer. **[adopted, applies 2027-05-11]** `acts/us-federal/rehabilitation-act-section-504/45-CFR-84.84`
+  - Who: Recipients of HHS funding (for example providers paid by Medicare or Medicaid) and their app suppliers.
+  - Law: Rehabilitation Act, section 504 rule (HHS), 45 CFR 84.84 · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-45.xml?part=84&section=84.84), read 2026-12-29
+  - «Beginning May 11, 2027, a recipient with fifteen or more employees shall ensure that the web content and mobile apps that the recipient provides or makes available, directly or through contractual, licensing, or other arrangements, comply with Level A and Level AA success criteria and conformance requirements specified in WCAG 2.1,»
+- If your app offers messaging between users, internet calls or video conferencing, make those functions usable by people with disabilities, unless that is not achievable. `acts/us-federal/communications-accessibility-law/47-U.S.C.-617(b)(1)`
+  - Who: Providers of advanced communications services: internet calling, electronic messaging, video conferencing.
+  - Law: Communications accessibility law (47 U.S.C. 617), 47 U.S.C. 617(b)(1) · [official text](https://www.govinfo.gov/link/uscode/47/617?link-type=html), read 2026-12-29
+  - «a provider of advanced communications services shall ensure that such services offered by such provider in or affecting interstate commerce are accessible to and usable by individuals with disabilities, unless the requirements of this subsection are not achievable.»
+  - Note: The FCC may waive this for services designed mainly for another purpose (617(h)(1)); without a waiver, assume it applies.
+- **Not read.** Appeals decisions outside the Ninth Circuit on sites with no physical place of business were not read at the courts' own sites; secondary sources describe a split.
 
 ## foreign-data-transfers
 
-- Data brokers must not sell or make available sensitive data of US individuals to a foreign adversary country or an entity it controls. `acts/us-federal/PADFA/15-U.S.C.-9901(a)`
-  - Who: Data brokers: entities that sell or make available data they did not collect directly from individuals, to non-service-providers.
+- Data brokers must not sell or make available identifiable sensitive data of US individuals to China, Russia, North Korea or Iran, or to an entity they control. `acts/us-federal/PADFA/15-U.S.C.-9901(a)`
+  - Who: Data brokers: entities that, for payment or other value, sell or make available data they did not collect directly from the individuals, to anyone who is not their service provider. Services where sensitive data is not itself the product are outside.
   - Law: Protecting Americans' Data from Foreign Adversaries Act (PADFA), 15 U.S.C. 9901(a) · [official text](https://www.govinfo.gov/link/uscode/15/9901?link-type=html), read 2026-12-29
   - «It shall be unlawful for a data broker to sell, license, rent, trade, transfer, release, disclose, provide access to, or otherwise make available personally identifiable sensitive data of a United States individual to— (1) any foreign adversary country»
+  - Note: The four countries come from 10 U.S.C. 4872(d)(2); the Justice Department's data rule uses a longer list of six.
 - Control includes entities owned 20 percent or more by persons of a foreign adversary country. `acts/us-federal/PADFA/15-U.S.C.-9901(c)(2)`
-  - Who: Data brokers: entities that sell or make available data they did not collect directly from individuals, to non-service-providers.
+  - Who: Data brokers: entities that, for payment or other value, sell or make available data they did not collect directly from the individuals, to anyone who is not their service provider. Services where sensitive data is not itself the product are outside.
   - Law: Protecting Americans' Data from Foreign Adversaries Act (PADFA), 15 U.S.C. 9901(c)(2) · [official text](https://www.govinfo.gov/link/uscode/15/9901?link-type=html), read 2026-12-29
   - «directly or indirectly own at least a 20 percent stake»
-- Sensitive data under PADFA includes health, biometric, genetic, precise location (within 1,850 feet), private messages, log-ins and data on minors. `acts/us-federal/PADFA/15-U.S.C.-9901(c)(6)-(7)`
-  - Who: Data brokers: entities that sell or make available data they did not collect directly from individuals, to non-service-providers.
+- Sensitive data under PADFA includes health, biometric, genetic, financial-account, precise location (within 1,850 feet), private messages, log-ins, race and religion, videos chosen, online activity across sites over time, and any data on people under 17. `acts/us-federal/PADFA/15-U.S.C.-9901(c)(6)-(7)`
+  - Who: Data brokers: entities that, for payment or other value, sell or make available data they did not collect directly from the individuals, to anyone who is not their service provider. Services where sensitive data is not itself the product are outside.
   - Law: Protecting Americans' Data from Foreign Adversaries Act (PADFA), 15 U.S.C. 9901(c)(6)-(7) · [official text](https://www.govinfo.gov/link/uscode/15/9901?link-type=html), read 2026-12-29
   - «with sufficient precision to identify street level location information of an individual or device or the location of an individual or device within a range of 1,850 feet or less.»
 - Countries of concern are China (with Hong Kong and Macau), Cuba, Iran, North Korea, Russia and Venezuela. `acts/us-federal/DOJ-bulk-data/28-CFR-202.601`
   - Who: US persons (including US companies and US subsidiaries of foreign ones) dealing with countries of concern or covered persons; bulk thresholds apply.
   - Law: DOJ rule on access to US sensitive data by countries of concern (28 CFR part 202), 28 CFR 202.601 · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-28.xml?part=202), read 2026-12-29
   - «(1) China; (2) Cuba; (3) Iran; (4) North Korea; (5) Russia; and (6) Venezuela.»
-- Bulk means over 10,000 US persons for health or financial data in 12 months; over 1,000 for biometric identifiers or precise location of devices. `acts/us-federal/DOJ-bulk-data/28-CFR-202.205`
+- Bulk means over 10,000 US persons for health or financial data in the preceding 12 months; over 1,000 for biometric identifiers or precise location of devices. Mixed data sets take the lowest threshold that applies. `acts/us-federal/DOJ-bulk-data/28-CFR-202.205`
   - Who: US persons (including US companies and US subsidiaries of foreign ones) dealing with countries of concern or covered persons; bulk thresholds apply.
   - Law: DOJ rule on access to US sensitive data by countries of concern (28 CFR part 202), 28 CFR 202.205 · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-28.xml?part=202), read 2026-12-29
   - «(b) Biometric identifiers collected about or maintained on more than 1,000 U.S. persons; (c) Precise geolocation data collected about or maintained on more than 1,000 U.S. devices; (d) Personal health data collected about or maintained on more than 10,000 U.S. persons;»
-- Lower thresholds: human genomic data over 100 persons, other omic data over 1,000; general identifiers over 100,000. `acts/us-federal/DOJ-bulk-data/28-CFR-202.205#2`
+- Other thresholds: human genomic data over 100 US persons, other human 'omic data over 1,000, and covered personal identifiers (linked combinations, such as an IP address with an advertising ID) over 100,000. `acts/us-federal/DOJ-bulk-data/28-CFR-202.205#2`
   - Who: US persons (including US companies and US subsidiaries of foreign ones) dealing with countries of concern or covered persons; bulk thresholds apply.
   - Law: DOJ rule on access to US sensitive data by countries of concern (28 CFR part 202), 28 CFR 202.205 · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-28.xml?part=202), read 2026-12-29
   - «(a) Human `omic data collected about or maintained on more than 1,000 U.S. persons, or, in the case of human genomic data, more than 100 U.S. persons;»
@@ -1075,11 +1461,11 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: US persons (including US companies and US subsidiaries of foreign ones) dealing with countries of concern or covered persons; bulk thresholds apply.
   - Law: DOJ rule on access to US sensitive data by countries of concern (28 CFR part 202), 28 CFR 202.401 · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-28.xml?part=202), read 2026-12-29
   - «involving a vendor agreement, employment agreement, or investment agreement with a country of concern or covered person unless the U.S. person complies with the security requirements»
-- Covered persons include entities 50 percent or more owned by countries of concern or organised there, and individuals mainly resident there. `acts/us-federal/DOJ-bulk-data/28-CFR-202.211`
+- Covered persons include foreign entities 50 percent or more owned by countries of concern or by covered persons, or organised or based there, foreign individuals mainly resident there, and foreign employees or contractors of either. `acts/us-federal/DOJ-bulk-data/28-CFR-202.211`
   - Who: US persons (including US companies and US subsidiaries of foreign ones) dealing with countries of concern or covered persons; bulk thresholds apply.
   - Law: DOJ rule on access to US sensitive data by countries of concern (28 CFR part 202), 28 CFR 202.211 · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-28.xml?part=202), read 2026-12-29
   - «is 50% or more owned, directly or indirectly, individually or in the aggregate, by one or more countries of concern»
-- Selling data to other foreign persons requires a contract ban on onward brokerage to countries of concern and reports of breaches within 14 days. `acts/us-federal/DOJ-bulk-data/28-CFR-202.302`
+- Before data brokerage above the bulk thresholds with any other foreign person, get a contract that bans passing the same data on to a country of concern or covered person. Report known or suspected violations of that clause within 14 days. `acts/us-federal/DOJ-bulk-data/28-CFR-202.302`
   - Who: US persons (including US companies and US subsidiaries of foreign ones) dealing with countries of concern or covered persons; bulk thresholds apply.
   - Law: DOJ rule on access to US sensitive data by countries of concern (28 CFR part 202), 28 CFR 202.302 · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-28.xml?part=202), read 2026-12-29
   - «Contractually requires that the foreign person refrain from engaging in a subsequent covered data transaction involving data brokerage of the same data with a country of concern or covered person;»
@@ -1089,20 +1475,34 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - «such record shall be available for examination for at least 10 years»
 - The DOJ sensitive data rule took effect on 8 April 2025. `acts/us-federal/DOJ-bulk-data/90-FR-1636-(dates)`
   - Who: US persons (including US companies and US subsidiaries of foreign ones) dealing with countries of concern or covered persons; bulk thresholds apply.
-  - Law: DOJ rule on access to US sensitive data by countries of concern (28 CFR part 202), 90 FR 1636 (dates) · [official text](https://www.federalregister.gov/documents/full_text/text/2025/01/08/2024-31486.txt), read 2026-12-29
+  - Law: DOJ rule on access to US sensitive data by countries of concern (28 CFR part 202), 90 FR 1636 (dates) · [official text](https://www.govinfo.gov/content/pkg/FR-2025-01-08/html/2024-31486.htm), read 2026-12-29
   - «5 U.S.C. 804(2) and is effective April 8, 2025.»
-- Due diligence programmes and annual audits for restricted transactions, and certain reporting, have applied since 6 October 2025. `acts/us-federal/DOJ-bulk-data/28-CFR-202.1001-202.1002-202.1103-202.1104`
+- Since 6 October 2025: due-diligence programmes and annual audits for restricted transactions; annual reports only for cloud-computing deals by companies at least 25 percent owned by countries of concern or covered persons; a report within 14 days of rejecting a prohibited brokerage offer. `acts/us-federal/DOJ-bulk-data/28-CFR-202.1001-202.1002-202.1103-202.1104`
   - Who: US persons (including US companies and US subsidiaries of foreign ones) dealing with countries of concern or covered persons; bulk thresholds apply.
-  - Law: DOJ rule on access to US sensitive data by countries of concern (28 CFR part 202), 28 CFR 202.1001, 202.1002, 202.1103, 202.1104 · [official text](https://www.federalregister.gov/documents/full_text/text/2025/01/08/2024-31486.txt), read 2026-12-29
+  - Law: DOJ rule on access to US sensitive data by countries of concern (28 CFR part 202), 28 CFR 202.1001, 202.1002, 202.1103, 202.1104 · [official text](https://www.govinfo.gov/content/pkg/FR-2025-01-08/html/2024-31486.htm), read 2026-12-29
   - «U.S. persons that, on or after October 6, 2025, engage in any restricted»
+- A plain contact list is not caught: names linked only to addresses, phone numbers, emails and similar contact data are outside. Add a device ID, advertising ID or account number and it can count. `acts/us-federal/DOJ-bulk-data/28-CFR-202.212(b)`
+  - Who: US persons (including US companies and US subsidiaries of foreign ones) dealing with countries of concern or covered persons; bulk thresholds apply.
+  - Law: DOJ rule on access to US sensitive data by countries of concern (28 CFR part 202), 28 CFR 202.212(b) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-28.xml?part=202), read 2026-12-29
+  - «Demographic or contact data that is linked only to other demographic or contact data (such as first and last name, birthplace, ZIP code, residential street or postal address, phone number, and email address and similar public account identifiers);»
+- Selling ad space can be banned data brokerage: giving IP addresses and advertising IDs of more than 100,000 US users in a year to an ad exchange based in a country of concern is prohibited. `acts/us-federal/DOJ-bulk-data/28-CFR-202.214(b)(4)`
+  - Who: Apps and sites that sell advertising or embed ad SDKs.
+  - Law: DOJ rule on access to US sensitive data by countries of concern (28 CFR part 202), 28 CFR 202.214(b)(4) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-28.xml?part=202), read 2026-12-29
+  - «the U.S. company provides IP addresses and advertising IDs of more than 100,000 U.S. users' devices to an advertising exchange based in a country of concern in a twelve-month period. The U.S. company's provision of this data as part of the sale of advertising space is a covered data transaction involving data brokerage and is a prohibited transaction»
+  - Note: An official example in the rule.
+- Payment and identity data passed on as part of an ordinary online sale is exempt. `acts/us-federal/DOJ-bulk-data/28-CFR-202.505(a)(4)`
+  - Who: Online shops and marketplaces.
+  - Law: DOJ rule on access to US sensitive data by countries of concern (28 CFR part 202), 28 CFR 202.505(a)(4) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-28.xml?part=202), read 2026-12-29
+  - «The transfer of personal financial data or covered personal identifiers incidental to the purchase and sale of goods and services (such as the purchase, sale, or transfer of consumer products and services through online shopping or e-commerce marketplaces);»
 
 ## intimate-images
 
-- Covered platforms must run a process, with a plain-language notice, for people to ask removal of intimate images published without consent (deadline 19 May 2026). `acts/us-federal/TAKE-IT-DOWN/sec.-3(a)(1)-(2)`
+- <a id="take-it-down-sec-3-a-1-2"></a>Covered platforms must run a process, with a plain-language notice, for people to ask removal of intimate images, real or AI-made, published without consent (required since 19 May 2026). `acts/us-federal/TAKE-IT-DOWN/sec.-3(a)(1)-(2)`
   - Who: Websites and apps serving the public that mainly host user content, or regularly carry nonconsensual intimate images; email and broadband excluded.
   - Law: TAKE IT DOWN Act (Pub. L. 119-12), sec. 3(a)(1)-(2) · [official text](https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm), read 2026-12-29
   - «Not later than 1 year after the date of enactment of this Act, a covered platform shall establish a process»
-- Remove reported content as soon as possible and within 48 hours, and make reasonable efforts to remove identical copies. `acts/us-federal/TAKE-IT-DOWN/sec.-3(a)(3)`
+  - Note: The FTC began enforcing on 19 May 2026.
+- <a id="take-it-down-sec-3-a-3"></a>After a valid request (signed, identifying the image, with a good-faith statement that it was published without consent and contact details), remove it as soon as possible and within 48 hours, and make reasonable efforts to find and remove known identical copies. `acts/us-federal/TAKE-IT-DOWN/sec.-3(a)(3)`
   - Who: Websites and apps serving the public that mainly host user content, or regularly carry nonconsensual intimate images; email and broadband excluded.
   - Law: TAKE IT DOWN Act (Pub. L. 119-12), sec. 3(a)(3) · [official text](https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm), read 2026-12-29
   - «but not later than 48 hours after receiving such request-- (A) remove the intimate visual depiction; and (B) make reasonable efforts to identify and remove any known identical copies of such depiction.»
@@ -1110,8 +1510,43 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Websites and apps serving the public that mainly host user content, or regularly carry nonconsensual intimate images; email and broadband excluded.
   - Law: TAKE IT DOWN Act (Pub. L. 119-12), sec. 3(b) · [official text](https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm), read 2026-12-29
   - «A failure to reasonably comply with the notice and takedown obligations under subsection (a) shall be treated as a violation of a rule defining an unfair or a deceptive act or practice»
-- A covered platform is a public website or app that mainly offers a forum for user-generated content (messages, video, images, games, audio). `acts/us-federal/TAKE-IT-DOWN/sec.-4(3)`
+- <a id="take-it-down-sec-4-3"></a>A covered platform is a public website or app that mainly offers a forum for user-generated content (messages, video, images, games, audio). Sites with mainly their own preselected content, where comments or chat are incidental, are outside. `acts/us-federal/TAKE-IT-DOWN/sec.-4(3)`
   - Who: Websites and apps serving the public that mainly host user content, or regularly carry nonconsensual intimate images; email and broadband excluded.
   - Law: TAKE IT DOWN Act (Pub. L. 119-12), sec. 4(3) · [official text](https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm), read 2026-12-29
   - «primarily provides a forum for user-generated content, including messages, videos, images, games, and audio files; or»
-- **Not read.** Returned HTTP 400; the public law text was read instead.
+- It is a federal crime to knowingly publish online an intimate image of an identifiable adult without consent where harm is meant or caused, or such an image of a minor to harass or for sexual purposes. Realistic AI fakes, and threats to publish, count too. `acts/us-federal/TAKE-IT-DOWN/sec.-2-(47-U.S.C.-223(h))`
+  - Who: Everyone; the crime is of the person who publishes.
+  - Law: TAKE IT DOWN Act (Pub. L. 119-12), sec. 2 (47 U.S.C. 223(h)) · [official text](https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm), read 2026-12-29
+  - «it shall be unlawful for any person, in interstate or foreign commerce, to use an interactive computer service to knowingly publish an intimate visual depiction of an identifiable individual who is not a minor if-- … is intended to cause harm; or … causes harm, including psychological, financial, or reputational harm, to the identifiable individual.»
+- The FTC began enforcing the 48-hour removal duty on 19 May 2026 and has opened a public complaint site. `acts/us-federal/TAKE-IT-DOWN/FTC-press-release-19-May-2026`
+  - Who: Covered platforms.
+  - Law: TAKE IT DOWN Act (Pub. L. 119-12), FTC press release, 19 May 2026 · [official text](https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-begins-enforcing-take-it-down-act), read 2026-12-29
+  - «The Federal Trade Commission today began enforcing the TAKE IT DOWN Act (TIDA), a law requiring platforms, at the request of victims, to remove intimate photos or videos shared online without victims’ consent.»
+- **Not read.** The codified text returned an error (HTTP 400); the public law text was read instead.
+
+## data-security
+
+- Poor data security can itself be an unfair practice under section 5: a federal appeals court upheld the FTC's power to act against a company whose weak security exposed customer data. `acts/us-federal/ftc-act/FTC-v.-Wyndham-Worldwide-Corp.-No.-14-3514-(3d-Cir.-2015)`
+  - Who: Any business under FTC jurisdiction (banks, common-carrier and air-carrier activities and true nonprofits are outside); no size threshold.
+  - Law: FTC Act, FTC v. Wyndham Worldwide Corp., No. 14-3514 (3d Cir. 2015) · [court](https://www2.ca3.uscourts.gov/opinarch/143514p.pdf), read 2026-12-29
+  - «whether the FTC has authority to regulate cybersecurity under the unfairness prong of § 45(a); and, if so, whether Wyndham had fair notice its specific cybersecurity practices could fall short of that provision. … We affirm the District Court.»
+  - Note: The appeals court ruled on the FTC's power, not on whether the hotel group was at fault.
+
+## child-safety
+
+- A provider that actually learns of apparent child sexual abuse material or child exploitation on its service must report it to the CyberTipline as soon as reasonably possible. `acts/us-federal/duty-to-report-child-sexual/18-U.S.C.-2258A(a)(1)`
+  - Who: Providers of messaging, hosting, social or storage services to the public.
+  - Law: Duty to report child sexual exploitation (federal criminal code), 18 U.S.C. 2258A(a)(1) · [official text](https://www.govinfo.gov/link/uscode/18/2258A?link-type=html), read 2026-12-29
+  - «shall, as soon as reasonably possible after obtaining actual knowledge of any facts or circumstances described in paragraph (2)(A), take the actions described in subparagraph (B); … making a report of such facts or circumstances to the CyberTipline,»
+
+## employment
+
+- Before you order a background check on a job applicant or worker, tell them in writing in a document with nothing else in it, and get their written permission. `acts/us-federal/FCRA/15-U.S.C.-1681b(b)(2)(A)`
+  - Who: Employers buying reports from background-check or credit agencies.
+  - Law: Fair Credit Reporting Act, 15 U.S.C. 1681b(b)(2)(A) · [official text](https://www.govinfo.gov/link/uscode/15/1681b?link-type=html), read 2026-12-29
+  - «a clear and conspicuous disclosure has been made in writing to the consumer at any time before the report is procured or caused to be procured, in a document that consists solely of the disclosure, … the consumer has authorized in writing»
+- Before you reject, dismiss or otherwise act against someone because of a background report, give them a copy of the report and the official summary of their rights. `acts/us-federal/FCRA/15-U.S.C.-1681b(b)(3)(A)`
+  - Who: Employers buying reports from background-check or credit agencies.
+  - Law: Fair Credit Reporting Act, 15 U.S.C. 1681b(b)(3)(A) · [official text](https://www.govinfo.gov/link/uscode/15/1681b?link-type=html), read 2026-12-29
+  - «before taking any adverse action based in whole or in part on the report, the person intending to take such adverse action shall provide to the consumer to whom the report relates— (i) a copy of the report;»
+  - Note: The after-the-decision notice of 15 U.S.C. 1681m(a) is a separate duty.

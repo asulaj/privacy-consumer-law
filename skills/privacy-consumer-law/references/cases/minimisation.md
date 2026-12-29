@@ -32,13 +32,6 @@ Generated from the data files: do not edit.
   - Do: Show a preview before upload and a prompt that no other person may be visible.
   - CNIL · GDPR art. 25 · [source](https://www.cnil.fr/sites/cnil/files/2023-07/bilan_bac_a_sable_edtech.pdf), read 2026-12-29
   - «insérer un message « pop-up » rappelant qu’aucune tierce personne ne doit être visible»
-- not named by the authority (online retail, DE, 2022-03-24) [unknown] `cases/north/68`
-  - Asked: Must an online shop let customers order without creating a permanent account?
-  - What: The conference of German authorities answered whether online shops may force customers to open an account: a guest checkout must normally be offered.
-  - Why: A permanent account means processing more data than one order needs.
-  - Do: Offer guest checkout; make the account a separate, voluntary choice.
-  - Datenschutzkonferenz, DSK Beschluss 2022-03-24 · GDPR Art. 5-7, 25 · [source](https://www.datenschutzkonferenz-online.de/media/dskb/20222604_beschluss_datenminimierung_onlinehandel.pdf), read 2026-12-29
-  - «müssen ihren Kund*innen unabhängig davon, ob sie ihnen daneben einen registrierten Nutzungszugang (fortlaufendes Kund*innenkonto) zur Verfügung stellen, grundsätzlich einen Gastzugang»
 - Google (mapping and search, US, 2010-10-27) [unknown] `cases/us/43`
   - Asked: Did the company's collection of Wi-Fi payload data by its street-mapping cars call for action?
   - What: Mapping cars collected Wi-Fi traffic contents by mistake. Staff closed the inquiry after the company added privacy reviews in design, training and a privacy director, and promised to delete the data and not use it.
@@ -68,7 +61,7 @@ Generated from the data files: do not edit.
   - Do: Label a display-name field as a nickname unless you truly need the legal name.
   - Datatilsynet (Denmark), 2024-432-0041 · GDPR Art. 5(1)(c) · [source](https://www.datatilsynet.dk/afgoerelser/afgoerelser/2025/okt/datatilsynet-har-undersoegt-dr%E2%80%99s-obligatoriske-login), read 2026-12-29
   - «Vælg et profilnavn – Profilnavnet fungerer som et kaldenavn til din profil og du behøver derfor ikke at benytte dit rigtige navn»
-- not named by the authority (motor insurer, SK, 2025) [unknown] `cases/east/76`
+- not named by the authority (motor insurer, SK, 2025) [unknown] `cases/east/75`
   - What: An applicant objected to being asked for the national identification number just to get an online car insurance quote. The authority rejected the complaint.
   - Why: A statute on compulsory motor insurance lets insurers ask for it at quote stage to check vehicle data, claims history and fraud.
   - Do: A sensitive identifier at quote stage needs a specific legal provision; write down which one before making the field required.
@@ -80,10 +73,16 @@ Generated from the data files: do not edit.
   - Do: Match the request to data you already hold; do not demand an ID document for an opt-out.
   - CalPrivacy Enforcement Division, Enforcement Advisory 2024-01 · CCPA; 11 CCR § 7002(d); Enforcement Advisory 2024-01 · [source](https://cppa.ca.gov/pdf/enfadvisory202401.pdf), read 2026-12-29
   - «Data minimization principles apply to the processing of consumers’ CCPA requests.»
+- not named by the authority (online retail, DE, 2022-03-24) [unknown] `cases/north/68`
+  - What: The conference of German authorities resolved that online shops must normally offer a guest checkout, whether or not they also offer a customer account.
+  - Why: A permanent account means processing more data than one order needs.
+  - Do: Offer guest checkout; make the account a separate, voluntary choice.
+  - Datenschutzkonferenz, DSK Beschluss 2022-03-24 · GDPR Art. 5-7, 25 · [source](https://www.datenschutzkonferenz-online.de/media/dskb/20222604_beschluss_datenminimierung_onlinehandel.pdf), read 2026-12-29
+  - «müssen ihren Kund*innen unabhängig davon, ob sie ihnen daneben einen registrierten Nutzungszugang (fortlaufendes Kund*innenkonto) zur Verfügung stellen, grundsätzlich einen Gastzugang»
 
 ## Punished
 
-- SOKRATES Private Primary School (private school, PL, 2026-11-18), **PLN 52 511** [unknown] `cases/east/14`
+- SOKRATES Private Primary School (private school, PL, 2026-11-18), **PLN 52 511** [appeal pending] `cases/east/14`
   - What: It had filmed pupils inside classrooms, recording around the clock, under a decision taken in 2007 and never reviewed.
   - Why: Safety can be reached with less intrusive means, so constant classroom filming of children had no legal basis.
   - Do: Do not put cameras in training or class rooms by default; write down the alternative you considered and review the decision every year.
@@ -101,25 +100,25 @@ Generated from the data files: do not edit.
   - Do: Tie each dataset to one stated purpose and block any new use or sale until notice and consent are redone.
   - California Attorney General · CCPA; Unfair Competition Law · [source](https://oag.ca.gov/news/press-releases/when-it-comes-data-privacy-consumers-must-be-driver%E2%80%99s-seat-attorney-general), read 2026-12-29
   - «its illegal sale of hundreds of thousands of Californians’ location and driving data to two data brokers»
-- Restaurant Partner Polska Ltd. (food delivery app (Glovo), PL, 2026-02-19), **EUR 1 404 000** [unknown] `cases/east/92`
-  - What: On suspicion of fraud the app made users send a scan or photo of their identity document. The company was fined and ordered to comply.
+- Restaurant Partner Polska Ltd. (food delivery app (Glovo), PL, 2026-02-19), **EUR 1 404 000** [unknown] `cases/east/91`
+  - What: On suspicion of fraud the app made users send a scan or photo of their identity document. The company was fined.
   - Why: Legitimate interest could not cover collecting whole identity documents, despite a DPIA and a balancing test.
   - Do: Do not build an ID-upload step for fraud checks; verify with less data.
   - Urząd Ochrony Danych Osobowych · GDPR Art. 5(1)(a), (c), 5(2), 6(1) · [source](https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en), read 2026-12-29
   - «the company’s reliance on the ‘legitimate interest of the controller’ was insufficient in the light of the wide range of personal data»
-- not named by the authority (not named, MT, 2026) [unknown] `cases/east/54`
+- not named by the authority (not named, MT, 2026) [unknown] `cases/east/53`
   - What: It demanded a selfie holding a proof of address in front of the home.
   - Why: That is more than needed to check an address.
   - Do: Verify an address with a document or a code by post, not a selfie at the door.
   - IDPC · Art. 5(1)(c) GDPR · [source](https://idpc.org.mt/decisions/), read 2026-12-29
   - «the controller requested excessive information, specifically, a selfie holding proof of address in front of the residence»
-- not named by the authority (retail chain with a loyalty programme, CZ, 2025) [unknown] `cases/east/58`
+- not named by the authority (retail chain with a loyalty programme, CZ, 2025) [unknown] `cases/east/57`
   - What: Its sign-up form forced people to choose male or female, and it based the programme on consent although membership is a contract.
   - Why: Gender was not needed, even to address people correctly in Czech; a free choice of how to be addressed would do.
   - Do: Make gender optional or ask how the person wants to be addressed; rest membership on the contract, and ask consent only for extras.
   - ÚOOÚ, UOOU-03118/21 · Art. 5(1)(c), 6(1)(a)-(b) and 7(4) GDPR · [source](https://uoou.gov.cz/cinnost/ochrana-osobnich-udaju/ukoncene-kontroly/kontroly-za-rok-2025/kontrolni-cinnost-v-oblasti-ochrany-osobnich-udaju-2025/obchodni-retezec-uoou-0311821), read 2026-12-29
   - «Dle Úřadu není pro účel gramaticky správného oslovení osobní údaj o pohlaví zcela nezbytný.»
-- not named by the authority (real estate broker, CZ, 2025) [unknown] `cases/east/60`
+- not named by the authority (real estate broker, CZ, 2025) [unknown] `cases/east/59`
   - What: She collected bank account, permanent address, birthplace and marital status from people who only wanted to view or rent, though no lease was drawn up.
   - Why: Data must be asked when it is needed for the step actually being taken.
   - Do: Ask for contract details only when the contract is being prepared, not at the enquiry or viewing stage.
@@ -131,7 +130,7 @@ Generated from the data files: do not edit.
   - Do: When a customer leaves, delete their data on a set date; encrypt, separate tenants and require MFA.
   - FTC · FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2024/02/ftc-order-will-require-blackbaud-delete-unnecessary-data-boost-safeguards-settle-charges-its-lax), read 2026-12-29
   - «Blackbaud held onto data far longer than was necessary for the purpose for which it was maintained, including information belonging to former customers»
-- not named by the authority (betting shop chain, HR, 2023-05-19), **EUR 380 000** [unknown] `cases/east/48`
+- not named by the authority (betting shop chain, HR, 2023-05-18), **EUR 380 000** [unknown] `cases/east/48`
   - What: To pay winnings to a card it asked players to email a two-sided copy of the bank card, did not inform them and did not encrypt the data.
   - Why: Card copies were not needed even for anti-money-laundering checks.
   - Do: Never ask users to send a photo of their payment card; use the payment provider's tokens.

@@ -17,7 +17,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Croatia](../europe/hr.md) | Product labels and information must be clear, legible and in Croatian and Latin script. | Sellers of products. | 6(2) |
 | [Cyprus](../europe/cy.md) | Required distance-selling information must be in at least one official language of the Republic (that is also an EU language), or one the parties agree. | Traders selling at a distance or off-premises | 19(7) / 17(7) |
 | [Czechia](../europe/cz.md) | All statements to consumers must be clear and in the language of the contract. | Businesses. | 1811(1) |
-| [Czechia](../europe/cz.md) | Written consumer information (use, price, complaints, ADR) must be in Czech. | Sellers. | 11(1) |
+| [Czechia](../europe/cz.md) | Written information on the product, price, complaints and receipts, and the main features and trader identity, must be in Czech. | Sellers. | 11(1) |
 | [Denmark](../europe/dk.md) | If goods or services were marketed in Danish, the mandatory consumer information must be in Danish unless the consumer expressly consents to another language. | Businesses selling or marketing to consumers. | § 8, stk. 4 |
 | [Denmark](../europe/dk.md) | The terms of a commercial guarantee must be in Danish if the marketing was in Danish. | Sellers and producers giving guarantees. | § 17, stk. 4 |
 | [Estonia](../europe/ee.md) | Information given to consumers must be in Estonian unless the consumer has agreed to another language. | All traders selling to consumers. | § 4(3) |

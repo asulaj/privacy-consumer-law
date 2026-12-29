@@ -42,6 +42,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Finland](../europe/fi.md) | Traficom's guidance says consent to non-essential cookies must not be pre-selected. | Websites and apps. | Guidance |
 | [Finland](../europe/fi.md) | Continuing to use a site or changing browser settings is not enough as consent. | Websites and apps. | Guidance |
 | [Finland](../europe/fi.md) | Intentional breach of the cookie consent and information duty is a punishable violation, fined unless trivial. | Persons responsible for websites and apps. | 349 § |
+| [Finland](../europe/fi.md) | Traficom's guidance: refusing non-essential cookies must be easy, and so must withdrawing consent later (e.g. a link or icon that reopens the choice). | Websites and apps. | Guidance |
 | [France](../europe/fr.md) | Reading or writing on a user's device needs clear prior information and consent, except purely for communication or strictly necessary for a service the user expressly requested. | Any website, app or connected device | 82 |
 | [France](../europe/fr.md) | Exemption from consent: trackers whose sole purpose is enabling communication, or strictly necessary for a service the user asked for. | All publishers | 82 |
 | [France](../europe/fr.md) | Refusing trackers must be as simple as accepting them; continuing to browse is not consent; the business must be able to prove consent. | Websites of businesses | 82 |

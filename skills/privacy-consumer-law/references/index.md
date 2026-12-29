@@ -7,9 +7,9 @@ Generated from the data files: do not edit.
 - [EU AI Act (Regulation (EU) 2024/1689, as amended in July 2026)](acts/eu-ai-act.md): 189 rules, 12 opinions, 9 not read. Checked 2026-12-29
 - [EU consumer law for businesses selling online (and in person)](acts/eu-consumer.md): 544 rules, 11 opinions, 3 not read. Checked 2026-12-29
 - [EU privacy law (GDPR, ePrivacy, EDPB guidance, case law)](acts/eu-privacy.md): 345 rules, 8 opinions, 8 not read. Checked 2026-12-29
-- [EU: platforms, app stores, minors, devices, data and health](acts/eu-platforms-ai-health.md): 294 rules, 6 opinions, 7 not read. Checked 2026-12-29
+- [EU: platforms, app stores, minors, devices, data and health](acts/eu-platforms-ai-health.md): 446 rules, 6 opinions, 8 not read. Checked 2026-12-29
 - [Forms, consents and signatures: how each thing must be collected](acts/forms-signatures.md): 160 rules, 16 opinions, 11 not read. Checked 2026-12-29
-- [United States (federal)](acts/us-federal.md): 237 rules, 7 opinions, 7 not read. Checked 2026-12-29
+- [United States (federal)](acts/us-federal.md): 324 rules, 9 opinions, 8 not read. Checked 2026-12-29
 
 ## EU and EEA countries
 
@@ -18,14 +18,14 @@ Generated from the data files: do not edit.
 - [Bulgaria](europe/bg.md): 104 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Croatia](europe/hr.md): 83 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Cyprus](europe/cy.md): 53 rules, 2 opinions, 2 not read. Checked 2026-12-29
-- [Czechia](europe/cz.md): 83 rules, 1 opinions, 0 not read. Checked 2026-12-29
-- [Denmark](europe/dk.md): 96 rules, 1 opinions, 0 not read. Checked 2026-12-29
+- [Czechia](europe/cz.md): 92 rules, 1 opinions, 0 not read. Checked 2026-12-29
+- [Denmark](europe/dk.md): 106 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Estonia](europe/ee.md): 80 rules, 1 opinions, 0 not read. Checked 2026-12-29
-- [Finland](europe/fi.md): 81 rules, 1 opinions, 0 not read. Checked 2026-12-29
+- [Finland](europe/fi.md): 101 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [France](europe/fr.md): 251 rules, 5 opinions, 4 not read. Checked 2026-12-29
 - [Germany](europe/de.md): 262 rules, 2 opinions, 6 not read. Checked 2026-12-29
 - [Greece](europe/gr.md): 94 rules, 1 opinions, 0 not read. Checked 2026-12-29
-- [Hungary](europe/hu.md): 91 rules, 2 opinions, 0 not read. Checked 2026-12-29
+- [Hungary](europe/hu.md): 103 rules, 2 opinions, 0 not read. Checked 2026-12-29
 - [Iceland](europe/is.md): 79 rules, 1 opinions, 2 not read. Checked 2026-12-29
 - [Ireland](europe/ie.md): 117 rules, 1 opinions, 1 not read. Checked 2026-12-29
 - [Italy](europe/it.md): 225 rules, 5 opinions, 6 not read. Checked 2026-12-29
@@ -39,10 +39,10 @@ Generated from the data files: do not edit.
 - [Poland](europe/pl.md): 119 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Portugal](europe/pt.md): 223 rules, 3 opinions, 4 not read. Checked 2026-12-29
 - [Romania](europe/ro.md): 101 rules, 1 opinions, 0 not read. Checked 2026-12-29
-- [Slovakia](europe/sk.md): 84 rules, 1 opinions, 1 not read. Checked 2026-12-29
+- [Slovakia](europe/sk.md): 97 rules, 1 opinions, 1 not read. Checked 2026-12-29
 - [Slovenia](europe/si.md): 116 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Spain](europe/es.md): 183 rules, 2 opinions, 4 not read. Checked 2026-12-29
-- [Sweden](europe/se.md): 83 rules, 1 opinions, 0 not read. Checked 2026-12-29
+- [Sweden](europe/se.md): 90 rules, 1 opinions, 0 not read. Checked 2026-12-29
 
 Compare all by question (EU and EEA countries):
 
@@ -83,8 +83,8 @@ Compare all by question (EU and EEA countries):
 - [Alaska](us/ak.md): 31 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Arizona](us/az.md): 42 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Arkansas](us/ar.md): 57 rules, 1 opinions, 0 not read. Checked 2026-12-29
-- [California](us/ca.md): 227 rules, 3 opinions, 2 not read. Checked 2026-12-29
-- [Colorado](us/co.md): 76 rules, 1 opinions, 1 not read. Checked 2026-12-29
+- [California](us/ca.md): 232 rules, 3 opinions, 1 not read. Checked 2026-12-29
+- [Colorado](us/co.md): 134 rules, 2 opinions, 2 not read. Checked 2026-12-29
 - [Connecticut](us/ct.md): 57 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Delaware](us/de.md): 59 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [District of Columbia](us/dc.md): 37 rules, 1 opinions, 0 not read. Checked 2026-12-29
@@ -125,7 +125,7 @@ Compare all by question (EU and EEA countries):
 - [Utah](us/ut.md): 67 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Vermont](us/vt.md): 42 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Virginia](us/va.md): 55 rules, 1 opinions, 0 not read. Checked 2026-12-29
-- [Washington](us/wa.md): 85 rules, 1 opinions, 1 not read. Checked 2026-12-29
+- [Washington](us/wa.md): 85 rules, 2 opinions, 1 not read. Checked 2026-12-29
 - [West Virginia](us/wv.md): 31 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Wisconsin](us/wi.md): 34 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Wyoming](us/wy.md): 30 rules, 0 opinions, 0 not read. Checked 2026-12-29

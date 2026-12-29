@@ -20,11 +20,11 @@ Law: [AIAct 50(1)](../acts/eu-ai-act.md#aiact-50-1), [AIAct 50(5)](../acts/eu-ai
 
 `<!-- first-words -->`
 
-- The notice before the first answer, in the interface. This page does not replace it.
+- The notice before the first answer, in the interface. This page does not replace it. The Commission's reading: the word «assistant» alone is not enough.
 
-> You are writing to an automatic assistant, not to a person. It can be wrong. [Talk to a person]
+> You are writing to an AI, not to a person. It can be wrong. [Talk to a person]
 
-Law: [AIAct 50(1)](../acts/eu-ai-act.md#aiact-50-1), [AIAct 50(5)](../acts/eu-ai-act.md#aiact-50-5)
+Law: [AIAct 50(1)](../acts/eu-ai-act.md#aiact-50-1), [AIAct 50(5)](../acts/eu-ai-act.md#aiact-50-5), [Guidelines-Art50 paragraph 38](../acts/eu-ai-act.md#guidelines-art50-section-on-article-50-1-paragraph-38)
 
 ## What was made by AI
 

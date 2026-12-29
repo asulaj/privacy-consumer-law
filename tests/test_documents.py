@@ -216,6 +216,15 @@ class Documents(unittest.TestCase):
         self.assertNotIn("right basis for injuries", public)
         self.assertIn("Stripe takes the payments", public)
 
+    def test_european_phrases_do_not_block_an_american_document(self):
+        words = "The service is provided as is. By continuing to use the site you consent to our emails."
+        american = self.judge(paper({"near-button": words}, {"countries": "US-CA"}, facts={**FACTS, "countries": ["US-CA"]}, kind="us-subscription-terms"), {**FACTS, "countries": ["US-CA"]})
+        self.assertFalse([said for _, said in american if "as is" in said])
+        self.assertEqual([level for level, said in american if "is not a consent" in said], ["READ"])
+        european = self.judge(paper({"who": words}))
+        self.assertTrue([said for level, said in european if level == "STOP" and "as is" in said])
+        self.assertTrue([said for level, said in european if level == "STOP" and "is not a consent" in said])
+
     def test_every_skeleton_has_every_section_and_is_not_ready(self):
         facts = {**FACTS, "countries": ["IT", "US-CA"]}
         for name, spec in check.DOCUMENTS.items():

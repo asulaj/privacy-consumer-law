@@ -33,7 +33,7 @@ Authorities: [Nevada Attorney General](https://ag.nv.gov/) (Enforces privacy and
 
 ## comprehensive-privacy
 
-- An operator must publish a notice listing covered information collected, third parties, any review or change process, change notification, third-party tracking over time, and the effective date. `us/nv/nevada-revised-statutes/NRS-603A.340`
+- <a id="nevada-revised-statutes-nrs-603a-340"></a>An operator must publish a notice listing covered information collected, third parties, any review or change process, change notification, third-party tracking over time, and the effective date. `us/nv/nevada-revised-statutes/NRS-603A.340`
   - Who: Commercial websites and online services that collect covered information from Nevada residents and have nexus with Nevada
   - Law: Nevada Revised Statutes, NRS 603A.340 · [private copy of the text](https://nevada.public.law/statutes/nrs_603a.340), read 2026-12-29
   - «Identifies the categories of covered information that the operator collects through its Internet website or online service»
@@ -71,12 +71,12 @@ Authorities: [Nevada Attorney General](https://ag.nv.gov/) (Enforces privacy and
   - Law: Nevada SB 370 (2023), consumer health data, NRS 603A.465 · [**secondary source, law not read**](https://openagreements.org/practice-guides/privacy/us/nevada), read 2026-12-29
   - «Alone or with other persons, determines the purpose and means of processing, sharing or selling consumer health data.»
   - Note: NRS 603A.400-603A.550 was not on the consolidated site; statute text is quoted as reproduced in this practice guide.
-- Collecting consumer health data needs affirmative voluntary consent, or necessity for a product the consumer requested. Sharing needs a separate consent or the same necessity or legal basis. `us/nv/nevada-sb-370-2023-consumer/NRS-603A.500`
+- <a id="nevada-sb-370-2023-consumer-nrs-603a-500"></a>Collecting consumer health data needs affirmative voluntary consent, or necessity for a product the consumer requested. Sharing needs a separate consent or the same necessity or legal basis. `us/nv/nevada-sb-370-2023-consumer/NRS-603A.500`
   - Who: Regulated entities
   - Law: Nevada SB 370 (2023), consumer health data, NRS 603A.500 · [**secondary source, law not read**](https://openagreements.org/practice-guides/privacy/us/nevada), read 2026-12-29
   - «which must be separate and distinct from the consent provided pursuant to subsection 1 for the collection of the data»
   - Note: NRS 603A.400-603A.550 was not on the consolidated site; statute text is quoted as reproduced in this practice guide.
-- Publish a consumer health data privacy policy with the listed contents and link it conspicuously on the main website. `us/nv/nevada-sb-370-2023-consumer/NRS-603A.495`
+- <a id="nevada-sb-370-2023-consumer-nrs-603a-495"></a>Publish a consumer health data privacy policy with the listed contents and link it conspicuously on the main website. `us/nv/nevada-sb-370-2023-consumer/NRS-603A.495`
   - Who: Regulated entities
   - Law: Nevada SB 370 (2023), consumer health data, NRS 603A.495 · [**secondary source, law not read**](https://openagreements.org/practice-guides/privacy/us/nevada), read 2026-12-29
   - «A regulated entity shall post conspicuously on the main Internet website maintained by the regulated entity a hyperlink to the policy»
@@ -91,7 +91,7 @@ Authorities: [Nevada Attorney General](https://ag.nv.gov/) (Enforces privacy and
   - Law: Nevada SB 370 (2023), consumer health data, NRS 603A.510 · [**secondary source, law not read**](https://openagreements.org/practice-guides/privacy/us/nevada), read 2026-12-29
   - «without undue delay and not later than 45 days after authenticating the request»
   - Note: NRS 603A.400-603A.550 was not on the consolidated site; statute text is quoted as reproduced in this practice guide.
-- Selling consumer health data needs a signed plain-language written authorization, revocable and expiring after one year; goods or services cannot be conditioned on it. `us/nv/nevada-sb-370-2023-consumer/NRS-603A.535`
+- <a id="nevada-sb-370-2023-consumer-nrs-603a-535"></a>Selling consumer health data needs a signed plain-language written authorization, revocable and expiring after one year; goods or services cannot be conditioned on it. `us/nv/nevada-sb-370-2023-consumer/NRS-603A.535`
   - Who: Regulated entities and any person
   - Law: Nevada SB 370 (2023), consumer health data, NRS 603A.535 · [**secondary source, law not read**](https://openagreements.org/practice-guides/privacy/us/nevada), read 2026-12-29
   - «A statement that the consumer may revoke the written authorization at any time»
@@ -246,7 +246,7 @@ Authorities: [Nevada Attorney General](https://ag.nv.gov/) (Enforces privacy and
   - Law: Nevada Revised Statutes, NRS 598.180 · [private copy of the text](https://nevada.public.law/statutes/nrs_598.180), read 2026-12-29
   - «with a purchase price of $25 or more which is the result of any door-to-door solicitation or personal solicitation»
   - Note: Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show.
-- Gym and dance studio buyers may cancel in writing within 3 business days of receiving the contract; all money comes back within 15 days. `us/nv/nevada-revised-statutes/NRS-598.950`
+- <a id="nevada-revised-statutes-nrs-598-950"></a>Gym and dance studio buyers may cancel in writing within 3 business days of receiving the contract; all money comes back within 15 days. `us/nv/nevada-revised-statutes/NRS-598.950`
   - Who: Gyms, health clubs, dance studios
   - Law: Nevada Revised Statutes, NRS 598.950 · [private copy of the text](https://nevada.public.law/statutes/nrs_598.950), read 2026-12-29
   - «The studio or club shall return all money paid by the buyer within 15 days after it receives the notice of cancellation»

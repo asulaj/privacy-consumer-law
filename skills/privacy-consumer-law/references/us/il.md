@@ -73,12 +73,12 @@ Authorities: [Illinois Attorney General](https://illinoisattorneygeneral.gov/) (
   - Law: Biometric Information Privacy Act, 740 ILCS 14, 740 ILCS 14/10 · [official text](https://web.archive.org/web/20250618004944id_/https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=3004&ChapterID=57), read 2026-12-29
   - «"Biometric identifier" means a retina or iris scan, fingerprint, voiceprint, or scan of hand or face geometry.»
   - Note: Official ILGA text read through an Internet Archive snapshot (date in the URL) because ilga.gov did not answer; later amendments may be missing.
-- A public written retention schedule is required; destroy data when the purpose ends or within 3 years of the last interaction, whichever is first. `us/il/BIPA/740-ILCS-14/15(a)`
+- <a id="bipa-740-ilcs-14-15-a"></a>A public written retention schedule is required; destroy data when the purpose ends or within 3 years of the last interaction, whichever is first. `us/il/BIPA/740-ILCS-14/15(a)`
   - Who: Any private entity
   - Law: Biometric Information Privacy Act, 740 ILCS 14, 740 ILCS 14/15(a) · [official text](https://web.archive.org/web/20250618004944id_/https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=3004&ChapterID=57), read 2026-12-29
   - «when the initial purpose for collecting or obtaining such identifiers or information has been satisfied or within 3 years of the individual's last interaction with the private entity, whichever occurs first.»
   - Note: Official ILGA text read through an Internet Archive snapshot (date in the URL) because ilga.gov did not answer; later amendments may be missing.
-- Before collecting, tell the person in writing what, why and how long, and get a written release from the person or their authorized representative. `us/il/BIPA/740-ILCS-14/15(b)`
+- <a id="bipa-740-ilcs-14-15-b"></a>Before collecting, tell the person in writing what, why and how long, and get a written release from the person or their authorized representative. `us/il/BIPA/740-ILCS-14/15(b)`
   - Who: Any private entity
   - Law: Biometric Information Privacy Act, 740 ILCS 14, 740 ILCS 14/15(b) · [official text](https://web.archive.org/web/20250618004944id_/https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=3004&ChapterID=57), read 2026-12-29
   - «informs the subject or the subject's legally authorized representative in writing that a biometric identifier or biometric information is being collected or stored;»
@@ -88,7 +88,7 @@ Authorities: [Illinois Attorney General](https://illinoisattorneygeneral.gov/) (
   - Law: Biometric Information Privacy Act, 740 ILCS 14, 740 ILCS 14/10 'Written release' · [official text](https://web.archive.org/web/20250618004944id_/https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=3004&ChapterID=57), read 2026-12-29
   - «"Written release" means informed written consent, electronic signature, or, in the context of employment, a release executed by an employee as a condition of employment.»
   - Note: Official ILGA text read through an Internet Archive snapshot (date in the URL) because ilga.gov did not answer; later amendments may be missing.
-- No selling, leasing, trading or otherwise profiting from biometric data. `us/il/BIPA/740-ILCS-14/15(c)`
+- <a id="bipa-740-ilcs-14-15-c"></a>No selling, leasing, trading or otherwise profiting from biometric data. `us/il/BIPA/740-ILCS-14/15(c)`
   - Who: Any private entity
   - Law: Biometric Information Privacy Act, 740 ILCS 14, 740 ILCS 14/15(c) · [official text](https://web.archive.org/web/20250618004944id_/https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=3004&ChapterID=57), read 2026-12-29
   - «may sell, lease, trade, or otherwise profit from a person's or a customer's biometric identifier or biometric information.»
@@ -103,7 +103,7 @@ Authorities: [Illinois Attorney General](https://illinoisattorneygeneral.gov/) (
   - Law: Biometric Information Privacy Act, 740 ILCS 14, 740 ILCS 14/15(e) · [official text](https://web.archive.org/web/20250618004944id_/https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=3004&ChapterID=57), read 2026-12-29
   - «in a manner that is the same as or more protective than the manner in which the private entity stores, transmits, and protects other confidential and sensitive information.»
   - Note: Official ILGA text read through an Internet Archive snapshot (date in the URL) because ilga.gov did not answer; later amendments may be missing.
-- Any person aggrieved may sue: $1,000 (negligent) or $5,000 (intentional or reckless) liquidated damages or actual damages if greater, plus attorney fees and injunctions. `us/il/BIPA/740-ILCS-14/20(a)`
+- <a id="bipa-740-ilcs-14-20-a"></a>Any person aggrieved may sue: $1,000 (negligent) or $5,000 (intentional or reckless) liquidated damages or actual damages if greater, plus attorney fees and injunctions. `us/il/BIPA/740-ILCS-14/20(a)`
   - Who: Any private entity
   - Law: Biometric Information Privacy Act, 740 ILCS 14, 740 ILCS 14/20(a) · [official text](https://web.archive.org/web/20250618004944id_/https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=3004&ChapterID=57), read 2026-12-29
   - «against a private entity that intentionally or recklessly violates a provision of this Act, liquidated damages of $5,000 or actual damages, whichever is greater;»
@@ -158,7 +158,7 @@ Authorities: [Illinois Attorney General](https://illinoisattorneygeneral.gov/) (
 
 ## tracking-notice
 
-- Secretly recording a private conversation or intercepting private electronic communications needs all parties' consent. `us/il/criminal-code-eavesdropping-720/720-ILCS-5/14-2(a)`
+- <a id="criminal-code-eavesdropping-720-720-ilcs-5-14-2-a"></a>Secretly recording a private conversation or intercepting private electronic communications needs all parties' consent. `us/il/criminal-code-eavesdropping-720/720-ILCS-5/14-2(a)`
   - Who: Anyone
   - Law: Criminal Code eavesdropping, 720 ILCS 5/14-2, 720 ILCS 5/14-2(a) · [official text](https://web.archive.org/web/20251116023207id_/https://www.ilga.gov/Documents/legislation/ilcs/documents/072000050K14-2.htm), read 2026-12-29
   - «for the purpose of transmitting or recording all or any part of any private conversation to which he or she is a party unless he or she does so with the consent of all other parties»
@@ -170,7 +170,7 @@ Authorities: [Illinois Attorney General](https://illinoisattorneygeneral.gov/) (
 
 ## auto-renewal
 
-- Disclose renewal terms clearly next to the consent request, get consent before charging, and send a retainable acknowledgment with cancellation information. `us/il/automatic-contract-renewal-act/815-ILCS-601/10(a)`
+- <a id="automatic-contract-renewal-act-815-ilcs-601-10-a"></a>Disclose renewal terms clearly next to the consent request, get consent before charging, and send a retainable acknowledgment with cancellation information. `us/il/automatic-contract-renewal-act/815-ILCS-601/10(a)`
   - Who: Any seller with auto-renewal
   - Law: Automatic Contract Renewal Act, 815 ILCS 601, 815 ILCS 601/10(a) · [official text](https://web.archive.org/web/20250413112158id_/https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=081506010K10), read 2026-12-29
   - «disclose the automatic renewal offer terms clearly and conspicuously in the contract before the subscription or purchasing agreement is fulfilled and in visual proximity»
@@ -185,7 +185,7 @@ Authorities: [Illinois Attorney General](https://illinoisattorneygeneral.gov/) (
   - Law: Automatic Contract Renewal Act, 815 ILCS 601, 815 ILCS 601/10(b) · [official text](https://web.archive.org/web/20250413112158id_/https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=081506010K10), read 2026-12-29
   - «Written notice shall be provided to the consumer no less than 30 days and no more than 60 days before the cancellation deadline»
   - Note: Official ILGA text read through an Internet Archive snapshot (date in the URL) because ilga.gov did not answer; later amendments may be missing.
-- Online sign-ups must be cancellable exclusively online, by link or ready termination email. `us/il/automatic-contract-renewal-act/815-ILCS-601/10(b-5)`
+- <a id="automatic-contract-renewal-act-815-ilcs-601-10-b-5"></a>Online sign-ups must be cancellable exclusively online, by link or ready termination email. `us/il/automatic-contract-renewal-act/815-ILCS-601/10(b-5)`
   - Who: Online sellers
   - Law: Automatic Contract Renewal Act, 815 ILCS 601, 815 ILCS 601/10(b-5) · [official text](https://web.archive.org/web/20250413112158id_/https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=081506010K10), read 2026-12-29
   - «A consumer who accepts an automatic renewal or continuous service offer online must be allowed to terminate the automatic renewal or continuous service exclusively online»
@@ -292,7 +292,7 @@ Authorities: [Illinois Attorney General](https://illinoisattorneygeneral.gov/) (
 
 ## ai
 
-- From January 1, 2026, employers may not use AI in hiring and employment decisions with discriminatory effect or zip-code proxies, and must give notice of AI use. `us/il/illinois-human-rights-act-775/775-ILCS-5/2-102(L)`
+- <a id="illinois-human-rights-act-775-775-ilcs-5-2-102-l"></a>From January 1, 2026, employers may not use AI in hiring and employment decisions with discriminatory effect or zip-code proxies, and must give notice of AI use. `us/il/illinois-human-rights-act-775/775-ILCS-5/2-102(L)`
   - Who: Employers
   - Law: Illinois Human Rights Act, 775 ILCS 5/2-102, 775 ILCS 5/2-102(L) · [official text](https://web.archive.org/web/20260122234309id_/https://www.ilga.gov/Documents/legislation/ilcs/documents/077500050K2-102.htm), read 2026-12-29
   - «for an employer to use artificial intelligence that has the effect of subjecting employees to discrimination on the basis of protected classes under this Article or to use zip codes as a proxy»

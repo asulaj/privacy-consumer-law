@@ -30,7 +30,7 @@ Authorities: [Office of the Attorney General of Texas, Consumer Protection Divis
   - Who: Entity-level and data-level exemptions
   - Law: Texas Data Privacy and Security Act, Bus. & Com. Code ch. 541, 541.002(b) · [official text](https://tcss.legis.texas.gov/resources/BC/htm/BC.541.htm), read 2026-12-29
   - «(4) a nonprofit organization; (5) an institution of higher education; or (6) an electric utility»
-- Consumers may access, correct, delete, get a portable copy, and opt out of targeted advertising, sale and profiling behind legal or similarly significant decisions. A parent exercises them for a child under 13. `us/tx/texas-data-privacy-and-security/541.051(b)`
+- <a id="texas-data-privacy-and-security-541-051-b"></a>Consumers may access, correct, delete, get a portable copy, and opt out of targeted advertising, sale and profiling behind legal or similarly significant decisions. A parent exercises them for a child under 13. `us/tx/texas-data-privacy-and-security/541.051(b)`
   - Who: Controllers
   - Law: Texas Data Privacy and Security Act, Bus. & Com. Code ch. 541, 541.051(b) · [official text](https://tcss.legis.texas.gov/resources/BC/htm/BC.541.htm), read 2026-12-29
   - «confirm whether a controller is processing the consumer's personal data and to access the personal data»
@@ -50,7 +50,7 @@ Authorities: [Office of the Attorney General of Texas, Consumer Protection Divis
 
 ## sensitive-data
 
-- No processing of sensitive data without consent (health diagnosis, biometric or genetic data used to identify, precise location within 1,750 feet, race, religion, sexuality, immigration status, data of a known child). `us/tx/texas-data-privacy-and-security/541.101(b)(4)`
+- <a id="texas-data-privacy-and-security-541-101-b-4"></a>No processing of sensitive data without consent (health diagnosis, biometric or genetic data used to identify, precise location within 1,750 feet, race, religion, sexuality, immigration status, data of a known child). `us/tx/texas-data-privacy-and-security/541.101(b)(4)`
   - Who: Controllers that are not SBA small businesses
   - Law: Texas Data Privacy and Security Act, Bus. & Com. Code ch. 541, 541.101(b)(4) · [official text](https://tcss.legis.texas.gov/resources/BC/htm/BC.541.htm), read 2026-12-29
   - «process the sensitive data of a consumer without obtaining the consumer's consent»
@@ -58,7 +58,7 @@ Authorities: [Office of the Attorney General of Texas, Consumer Protection Divis
   - Who: Small businesses
   - Law: Texas Data Privacy and Security Act, Bus. & Com. Code ch. 541, 541.107(a) · [official text](https://tcss.legis.texas.gov/resources/BC/htm/BC.541.htm), read 2026-12-29
   - «may not engage in the sale of personal data that is sensitive data without receiving prior consent from the consumer»
-- A controller selling sensitive data must post 'NOTICE: We may sell your sensitive personal data.' (and a like notice for biometric data). `us/tx/texas-data-privacy-and-security/541.102(b)`
+- <a id="texas-data-privacy-and-security-541-102-b"></a>A controller selling sensitive data must post 'NOTICE: We may sell your sensitive personal data.' (and a like notice for biometric data). `us/tx/texas-data-privacy-and-security/541.102(b)`
   - Who: Controllers that sell
   - Law: Texas Data Privacy and Security Act, Bus. & Com. Code ch. 541, 541.102(b) · [official text](https://tcss.legis.texas.gov/resources/BC/htm/BC.541.htm), read 2026-12-29
   - «"NOTICE: We may sell your sensitive personal data." The notice must be posted in the same location and in the same manner as the privacy notice»
@@ -144,7 +144,7 @@ Authorities: [Office of the Attorney General of Texas, Consumer Protection Divis
 
 ## biometrics
 
-- Before capturing a retina or iris scan, fingerprint, voiceprint or hand or face geometry for a commercial purpose, inform the person and get consent. `us/tx/biometric-identifiers-bus-com/503.001(b)`
+- <a id="biometric-identifiers-bus-com-503-001-b"></a>Before capturing a retina or iris scan, fingerprint, voiceprint or hand or face geometry for a commercial purpose, inform the person and get consent. `us/tx/biometric-identifiers-bus-com/503.001(b)`
   - Who: Any person
   - Law: Biometric identifiers, Bus. & Com. Code § 503.001, 503.001(b) · [official text](https://tcss.legis.texas.gov/resources/BC/htm/BC.503.htm), read 2026-12-29
   - «may not capture a biometric identifier of an individual for a commercial purpose unless the person»
@@ -213,7 +213,7 @@ Authorities: [Office of the Attorney General of Texas, Consumer Protection Divis
   - Who: Successful plaintiff
   - Law: Interception of communication, Civ. Prac. & Rem. Code ch. 123, 123.004 · [official text](https://tcss.legis.texas.gov/resources/CP/htm/CP.123.htm), read 2026-12-29
   - «statutory damages of $10,000 for each occurrence»
-- Post a privacy notice with categories, purposes, rights and appeal, sharing and request methods; disclose sale and targeted advertising and how to opt out. `us/tx/texas-data-privacy-and-security/541.102(a)-541.103`
+- <a id="texas-data-privacy-and-security-541-102-a-541-103"></a>Post a privacy notice with categories, purposes, rights and appeal, sharing and request methods; disclose sale and targeted advertising and how to opt out. `us/tx/texas-data-privacy-and-security/541.102(a)-541.103`
   - Who: Controllers
   - Law: Texas Data Privacy and Security Act, Bus. & Com. Code ch. 541, 541.102(a), 541.103 · [official text](https://tcss.legis.texas.gov/resources/BC/htm/BC.541.htm), read 2026-12-29
   - «A controller shall provide consumers with a reasonably accessible and clear privacy notice that includes»
@@ -244,7 +244,7 @@ Authorities: [Office of the Attorney General of Texas, Consumer Protection Divis
   - Law: Health Spa Act, Occupations Code ch. 702, 702.101, 702.151 · [official text](https://tcss.legis.texas.gov/resources/OC/htm/OC.702.htm), read 2026-12-29
   - «may not operate a health spa or offer for sale, or sell, a membership in a health spa unless the person holds a health spa operator's certificate of registration»
   - Note: Exemption (702.202) e.g. if no contract, recurring debit or prepayment beyond 31 days.
-- Cancel for full refund by certified mail by midnight of the third business day after the contract date; refund within 30 days. `us/tx/health-spa-act-occupations-code/702.307(a)-(b)`
+- <a id="health-spa-act-occupations-code-702-307-a-b"></a>Cancel for full refund by certified mail by midnight of the third business day after the contract date; refund within 30 days. `us/tx/health-spa-act-occupations-code/702.307(a)-(b)`
   - Who: Health spa members
   - Law: Health Spa Act, Occupations Code ch. 702, 702.307(a)-(b) · [official text](https://tcss.legis.texas.gov/resources/OC/htm/OC.702.htm), read 2026-12-29
   - «not later than midnight of the third business day after the contract date, written notice of cancellation, accompanied by proof of payment»

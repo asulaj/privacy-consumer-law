@@ -15,6 +15,7 @@ personal or secret are masked. Standard library only, Python 3.8+.
 import argparse
 import collections
 import concurrent.futures
+import functools
 import itertools
 import json
 import os
@@ -22,7 +23,13 @@ import pathlib
 import re
 import subprocess
 import sys
+import threading
 import time
+
+try:
+    from re import _parser as regex_parser  # Python 3.11 and newer
+except ImportError:
+    import sre_parse as regex_parser
 
 HERE = pathlib.Path(__file__).resolve().parent
 VENDORS = json.loads((HERE / "vendors.json").read_text(encoding="utf-8"))
@@ -39,15 +46,99 @@ MANIFESTS = {"package.json", "podfile", "package.swift", "package.resolved", "bu
              "pipfile", "composer.json", "gemfile", "pubspec.yaml", "go.mod", "cargo.toml", "project.pbxproj", "podfile.lock"}
 MAX_BYTES = 1_500_000
 
-TEST_PATH = re.compile(r"(^|/)(tests?|__tests__|specs?|e2e|fixtures?|mocks?|__mocks__|testdata|examples?|cypress|playwright)(/|$)|\.(test|spec|stories)\.|[_-]test\.|Tests?\.(swift|kt|java)$", re.I)
-DOC_PATH = re.compile(r"\.(md|mdx|rst|txt)$", re.I)
-DATA_PATH = re.compile(r"\.(csv|tsv|sql|json|ya?ml|txt)$", re.I)
 
-CONSENT_WORD = re.compile(r"consent|consens|newsletter|marketing|promo(?!te)|offer(?!ing)|offert|opt[_-]?in|partner|third[ _-]?part|terze parti|profil(?:ing|azione)|tracking|analytics|"
+def words_needed(pattern, flags):
+    """What a text must contain, in lower case, before the pattern can match: a word, ("all", …) or ("any", …). None when it cannot be told."""
+    def together(how, nodes):
+        nodes = list(dict.fromkeys(nodes))
+        return nodes[0] if len(nodes) == 1 else (how, *nodes)
+
+    def read(parts):
+        found, run = [], ""
+        for kind, value in [*parts, ("END", None)]:
+            kind = str(kind)
+            if kind == "LITERAL":
+                run += chr(value).lower()
+                continue
+            if len(run) > 1:
+                found.append(run)
+            run, inside = "", None
+            if kind == "SUBPATTERN":
+                inside = read(value[-1])
+            elif kind == "BRANCH":
+                branches = [read(one) for one in value[1]]
+                inside = together("any", branches) if all(branches) else None
+            elif kind in ("MAX_REPEAT", "MIN_REPEAT") and value[0] >= 1:
+                inside = read(value[2])
+            if inside:
+                found.append(inside)
+        return together("all", found) if found else None
+
+    try:
+        return read(regex_parser.parse(pattern, flags))
+    except Exception:  # an unknown Python: every pattern is then simply tried
+        return None
+
+
+def contains(low, need):
+    if isinstance(need, str):
+        return need in low
+    test = all if need[0] == "all" else any
+    return test(contains(low, one) for one in need[1:])
+
+
+LAST = ["", ""]
+
+
+def lowered(text):
+    if len(text) < 2000:
+        return text.lower()
+    if text is not LAST[0]:
+        LAST[:] = [text, text.lower()]
+    return LAST[1]
+
+
+class Look:
+    """A pattern that is tried only when one of the words it needs is in the text. Most files have none, and looking for a word is far cheaper than a pattern."""
+
+    def __init__(self, pattern, flags=0):
+        self.regex = re.compile(pattern, flags)
+        self.words = words_needed(pattern, flags)
+
+    def possible(self, text):
+        return self.words is None or contains(lowered(text), self.words)
+
+    def search(self, text, *place):
+        return self.regex.search(text, *place) if self.possible(text) else None
+
+    def match(self, text):
+        return self.regex.match(text)
+
+    def finditer(self, text):
+        return self.regex.finditer(text) if self.possible(text) else iter(())
+
+
+look = functools.lru_cache(maxsize=None)(Look)
+
+
+TEST_PATH = Look(r"(^|/)(tests?|testing|androidTest|(?-i:\w+Tests)|__tests__|specs?|e2e|fixtures?|mocks?|__mocks__|testdata|examples?|cypress|playwright|src/debug)(/|$)|\.(test|spec|stories|fixture)\.|[_-]test\.|Tests?\.(swift|kt|java)$", re.I)
+DOC_PATH = Look(r"\.(md|mdx|rst|txt)$", re.I)
+DOC_FOLDER = Look(r"^(?:(?!src/)[^/]+/)*(?:docs?|documentation|mockups?|wireframes?|prototypes?|\.agents|\.claude|\.codex|\.cursor|\.github)/", re.I)
+# a line that compares an address with a name, or a list of names: it recognises a link, nothing is loaded
+ONLY_RECOGNISED = re.compile(r"\.(?:host(?:name)?|origin)\b|\bhost(?:name)?\.(?:includes|endsWith|startsWith|contains|hasSuffix)\(|^\s*[\"'](?:https?://)?[\w.-]+[\"'],?\s*$")
+LEGAL_TEXT = Look(r"(?:privacy|legal|terms|informativa|notice)[^/]*\.(?:json|ya?ml|xml|strings|html?)$", re.I)
+DATA_PATH = Look(r"\.(csv|tsv|sql|json|ya?ml|txt)$", re.I)
+
+CONSENT_WORD = Look(r"consent|consens|newsletter|marketing|promo(?!te)|offer(?!ing)|offert|opt[_-]?in|partner|third[ _-]?part|terze parti|profil(?:ing|azione)|tracking|analytics|"
                           r"terms|privacy|informativa|datenschutz|einwillig|werbung|consentement|publicit|consentimiento|publicidad|zustimm|nieuwsbrief|zgod", re.I)
-OPTIONAL_COST = re.compile(r"insurance|assicuraz|donat|donaz|add[_-]?on|extra|warranty|garanzia|protection|upgrade|versicherung|assurance|seguro", re.I)
+OPTIONAL_COST = Look(r"insurance|assicuraz|donat|donaz|add[_-]?on|extra|warranty|garanzia|protection|upgrade|versicherung|assurance|seguro", re.I)
 CONSENT_FIELD = r"[A-Za-z_]*(?:marketing|newsletter|promo|consent|opt_?in|profiling|tracking|analytics|advertis|third_?party|partner_?share|share_?with|personali[sz]ed_?ads)[A-Za-z_]*"
-CONSENT_FIELD_RE = re.compile(r"\b" + CONSENT_FIELD + r"\b", re.I)
+CONSENT_FIELD_RE = Look(r"\b(?!(?:can|could|may|supports?)(?-i:[A-Z_]))" + CONSENT_FIELD + r"\b", re.I)
+STARTS_ON_YES = Look(r"@default\(true\)|(?<![A-Za-z])default\s*[=:(]\s*true|default=True|\bDEFAULT\s+(?:TRUE|1|'1'|'t')\b|useState(?:<\w+>)?\(\s*true\s*\)|mutableStateOf\(\s*true\s*\)|\bvar\s+\w+\s*(?::\s*Bool\s*)?=\s*true|:\s*Boolean\s*=\s*true", re.I)
+NOT_A_CONSENT = Look(r"required|need|has_?asked|show|visible|loading|enabled_?feature|pending|is_?open", re.I)
+CHECKBOX = Look(r"<(input\b|(?:[A-Z]\w*)?(?:Checkbox|Switch|Toggle)\b|mat-checkbox\b|ion-(?:checkbox|toggle)\b)")
+TICKED = Look(r"\bdefault(?:Checked|Value)\b(?!\s*=\s*\{?\s*(?:false|[a-z]\w*[.\w]*\s*\}))|(?::|\[)?\bchecked\]?\s*=\s*(?:[\"']?(?:true|checked)[\"']?|\{\s*true\s*\})")
+TICKED_BARE = Look(r"(?<![:\w@\[.-])checked(?!\s*=)(?=[\s/>])")
 
 PERSONAL = {
     "online": r"ip_?address|ip_?addr|user_?agent|device_?id|advertising_?id|idfa|push_?token|fcm_?token|session_?id|fingerprint_?id",
@@ -61,94 +152,101 @@ PERSONAL = {
     "CHILD": r"guardian|parent_?(?:name|email|phone|id|consent)|genitore|tutore|minor_|is_?minor|child_?(?:name|age)|under_?age",
     "secret": r"password|passwd|pin_?code|secret|access_?token|refresh_?token|api_?key|otp",
 }
-PERSONAL_RE = {kind: re.compile(r"(?:^|_)(?:" + words + (r")[a-z]*(?:_|\d|$)" if kind == "SPECIAL" else r")s?(?:_|\d|$)")) for kind, words in PERSONAL.items()}
-END_DATE = re.compile(r"delet|expir|retention|anonymi|purge|erased?|scaden|keep_?until|ttl", re.I)
-ERASE_PATH = re.compile(r"delet|eras|anonym|purge|retention|forget|clean_?up|prune|gdpr|dsar|account.?clos|right.?to", re.I)
-EXPORT_PATH = re.compile(r"export|takeout|portab|gdpr|dsar|data.?request|download.?(?:my|user).?data", re.I)
+PERSONAL_RE = {kind: Look(r"(?:^|_)(?:" + words + (r")[a-z]*(?:_|\d|$)" if kind == "SPECIAL" else r")s?(?:_|\d|$)")) for kind, words in PERSONAL.items()}
+END_DATE = Look(r"delet|expir|retention|anonymi|purge|erased?|scaden|keep_?until|ttl", re.I)
+ERASE_PATH = Look(r"delet|eras|anonym|purge|retention|forget|clean_?up|prune|gdpr|dsar|account.?clos|right.?to", re.I)
+EXPORT_PATH = Look(r"export|takeout|portab|gdpr|dsar|data.?request|download.?(?:my|user).?data", re.I)
 
-LOG_CALL = re.compile(r"(?:console\.(?:log|info|warn|error|debug|trace)|\blog(?:ger|ging)?\.(?:\w+)|\bLog\.[dewiv]|\bTimber\.\w+|\bNSLog|\bos_log|\bprint(?:ln|f)?|\bfmt\.Print\w*|System\.out\.print\w*|"
-                      r"\bRails\.logger\.\w+|\berror_log|\bvar_dump|\bdd|\bSentry\.capture\w+|\btrack(?:Event)?|\blogEvent|\bcapture)\s*\(")
-LOG_SECRET = re.compile(r"\b\w*(?:password|passwd|secret|access_?token|refresh_?token|api_?key|authorization|card_?number|cvv|iban|codice_?fiscale|fiscal_?code|ssn|diagnos\w*|medical\w*|health\w*|otp)\b", re.I)
-LOG_PERSON = re.compile(r"\b(?:\w*\.)?(?:e_?mail|user_?email|phone\w*|address|birth\w*|dob|first_?name|last_?name|full_?name|surname|ip_?address|latitude|longitude|push_?token)\b", re.I)
-LOG_WHOLE = re.compile(r"\b(?:req(?:uest)?\.(?:body|headers|user|cookies)\b(?!\s*\??\.)|ctx\.request|JSON\.stringify\((?:user|member|customer|patient|client|req)\b)", re.I)
+LOG_CALL = Look(r"(?:console\.(?:log|info|warn|error|debug|trace)|\blog(?:ger|ging)?\.(?:\w+)|\bLog\.[dewiv]|\bTimber\.\w+|\bNSLog|\bos_log|\bprint(?:ln|f)?|\bfmt\.Print\w*|System\.out\.print\w*|"
+                      r"\bRails\.logger\.\w+|\berror_log|\bvar_dump|\bSentry\.capture\w+|(?<!fun )(?<!func )(?<!function )\btrack(?:Event)?|\blogEvent|\b(?:posthog|analytics|mixpanel|amplitude|umami|plausible)\w*\??\.(?:capture|identify|register))\s*\(")
+ONLY_A_TEST = re.compile(r"!+[\w.]+|[\w.]+\s*\?(?![.?:])|\b(?:has|is|no|missing)(?=[A-Z_])\w+")
+LOG_SECRET = Look(r"\b\w*(?:password|passwd|secret|access_?token|refresh_?token|api_?key|authorization|card_?number|cvv|iban|codice_?fiscale|fiscal_?code|ssn|diagnos\w*|medical\w*|health\w*|otp)\b", re.I)
+LOG_PERSON = Look(r"\b(?:\w*\.)?(?:e_?mail|user_?email|phone\w*|address|birth\w*|dob|first_?name|last_?name|full_?name|surname|ip_?address|latitude|longitude|push_?token)\b", re.I)
+LOG_WHOLE = Look(r"\b(?:req(?:uest)?\.(?:body|headers|user|cookies)\b(?!\s*\??\.)|ctx\.request|JSON\.stringify\((?:user|member|customer|patient|client|req)\b)", re.I)
 
-URL_PERSON = re.compile(r"[?&](?:e?mail|email_?address|phone|tel|password|pwd|token|access_token|first_?name|last_?name|name|dob|birth\w*|ssn|cf|codice_?fiscale|iban|lat|lng)=(?:\$\{|\"\s*\+|'\s*\+|\\\(|%s|\{|<%|\$)", re.I)
-ROUTE_PERSON = re.compile(r"(?:@(?:Get|Post|Put|Patch|Delete)\(|\.(?:get|post|put|patch|delete)\(|path\(|route\()\s*[\"'`][^\"'`]*[:{<](?:e?mail|phone|ssn|cf|codice_?fiscale|birth\w*)\b", re.I)
+URL_PERSON = Look(r"[?&](?:e?mail|email_?address|phone|tel|password|pwd|token|access_token|first_?name|last_?name|name|dob|birth\w*|ssn|cf|codice_?fiscale|iban|lat|lng)=(?:\$\{|\"\s*\+|'\s*\+|\\\(|%s|\{|<%|\$)", re.I)
+ROUTE_PERSON = Look(r"(?:@(?:Get|Post|Put|Patch|Delete)\(|\.(?:get|post|put|patch|delete)\(|path\(|route\()\s*[\"'`][^\"'`]*[:{<](?:e?mail|phone|ssn|cf|codice_?fiscale|birth\w*)\b", re.I)
 
-SECRETS = [("private key", re.compile(r"-----BEGIN (?:RSA |EC |OPENSSH |DSA |PGP )?PRIVATE KEY(?: BLOCK)?-----(?:\\n|\s)+[A-Za-z0-9+/=]{40,}")), ("Stripe live key", re.compile(r"\b[sr]k_live_[0-9A-Za-z]{16,}")),
-           ("AWS access key", re.compile(r"\bAKIA[0-9A-Z]{16}\b")), ("GitHub token", re.compile(r"\bgh[pousr]_[A-Za-z0-9]{36,}\b")), ("Slack token", re.compile(r"\bxox[abprs]-[0-9A-Za-z-]{20,}")),
-           ("Google API key", re.compile(r"\bAIza[0-9A-Za-z_-]{35}\b")), ("Anthropic key", re.compile(r"\bsk-ant-[A-Za-z0-9_-]{30,}")), ("OpenAI key", re.compile(r"\bsk-(?:proj-)?[A-Za-z0-9]{40,}"))]
+SECRETS = [("private key", Look(r"-----BEGIN (?:RSA |EC |OPENSSH |DSA |PGP )?PRIVATE KEY(?: BLOCK)?-----(?:\\n|\s)+[A-Za-z0-9+/=]{40,}")), ("Stripe live key", Look(r"\b[sr]k_live_[0-9A-Za-z]{16,}")),
+           ("AWS access key", Look(r"\bAKIA[0-9A-Z]{16}\b")), ("GitHub token", Look(r"\bgh[pousr]_[A-Za-z0-9]{36,}\b")), ("Slack token", Look(r"\bxox[abprs]-[0-9A-Za-z-]{20,}")),
+           ("Anthropic key", Look(r"\bsk-ant-[A-Za-z0-9_-]{30,}")), ("OpenAI key", Look(r"\bsk-(?:proj-)?[A-Za-z0-9]{40,}"))]
+
+GOOGLE_KEY = Look(r"\bAIza[0-9A-Za-z_-]{35}\b")
 
 PRIVACY_NAME = (r"privacy (?:policy|notice|statement)|privacy|informativa(?: sulla)?(?: privacy)?|datenschutz(?:erklärung|bestimmungen|hinweise)?|politique de confidentialité|política de privacidad|"
                 r"política de privacidade|privacyverklaring|privacybeleid|polityk[aęi] prywatności")
 YES = r"accept|agree|allow|accetta|consenti|akzeptier|zustimmen|accepter|autoriser|aceptar|permitir|aceitar|akkoord|accepteren|akceptuj"
 NO = r"reject|refuse|decline|deny|only necessary|necessary only|rifiuta|solo necessari|ablehnen|nur notwendige|refuser|continuer sans|rechazar|recusar|rejeitar|weiger|odrzu"
-BIG_YES = re.compile(rf"<button\b[^>]*>\s*(?:<[^>]+>\s*)*(?:{YES})", re.I)
-SMALL_NO = re.compile(rf"<(?:a|Link|span)\b[^>]*>\s*(?:<[^>]+>\s*)*(?:{NO})", re.I)
-COOKIE_WORD = re.compile(r"cookie|traceur|tracking", re.I)
+BIG_YES = Look(rf"<button\b[^>]*>\s*(?:<[^>]+>\s*)*(?:{YES})", re.I)
+SMALL_NO = Look(rf"<(?:a|Link|span)\b[^>]*>\s*(?:<[^>]+>\s*)*(?:{NO})", re.I)
+COOKIE_WORD = Look(r"cookie|traceur|tracking", re.I)
 ACCEPT = r"accept|agree|accetto|accetti|akzeptiere|stimme|einverstanden|accepte|acepto|aceito|akkoord|akceptuj"
 TERMS_NAME = r"terms|conditions|t&c|termini|condizioni|\bAGB\b|nutzungsbedingungen|conditions générales|términos|termos|voorwaarden|regulamin"
 PROMO_NAME = r"newsletter|marketing|promotion|offers|offerte|promozion|werbung|angebote|offres|publicit|ofertas|publicidad|aanbiedingen|marketingow"
-ACCEPT_RE, TERMS_RE, PROMO_RE, PRIVACY_RE = (re.compile(r"(?<![\w-])(?:" + x + r")\w{0,5}(?![\w-])", re.I) for x in (ACCEPT, TERMS_NAME, PROMO_NAME, PRIVACY_NAME))
-COMMENT = re.compile(r"\s*(?://|/?\*|#|<!--|--|import\b|from\b)")
+ACCEPT_RE, TERMS_RE, PROMO_RE, PRIVACY_RE = (Look(r"(?<![\w-])(?:" + x + r")\w{0,5}(?![\w-])", re.I) for x in (ACCEPT, TERMS_NAME, PROMO_NAME, PRIVACY_NAME))
+NOT_ACCEPTED = Look(r"\b(?:no|not|without|nothing to|senza|non|ohne|keine?|sans|pas|sin|sem|zonder|geen|bez|nie) (?:\w+ )?(?:accept|agree|accett|akzept|zustimm|einwillig|acept|aceit|akkoord|akcept|acceptance)|before you accept", re.I)
+COMMENT = Look(r"\s*(?://|/?\*|#|<!--|--|import\b|from\b)")
 
 
 def sentences(line):
     """The parts of a line that a person could read, without tags, names of variables or code."""
     plain = re.sub(r"</?[A-Za-z][^>]*>", " ", re.sub(r"[$#]?\{+[^{}]*\}+", " … ", line))
-    return [part for part in re.split(r"[{}()=;]|\\n|\"\s*[:,]\s*\"", plain) if part.count(" ") >= 3]
+    plain = re.sub(r"[\"']?\b\w+[\"']?\s*:\s*(?=[\"'`])", " ", plain)
+    return [part for part in re.split(r"[{}()=;]|\\n|\"\s*[:,]\s*\"", plain) if part.count(" ") >= 3 and not re.search(r"&&|\|\||\?[^?]*\w\.\w", part)]
 
 
-IMPLIED = re.compile(r"\b(?:by (?:continuing|using|signing|registering|clicking|browsing|proceeding)|continuando|proseguendo|registrandoti|utilizzando|durch (?:die )?(?:nutzung|weitere)|en (?:continuant|poursuivant)|al (?:continuar|registrarte)|ao continuar)\b"
+IMPLIED = Look(r"\b(?:by (?:continuing|using|signing|registering|clicking|browsing|proceeding)|continuando|proseguendo|registrandoti|utilizzando|durch (?:die )?(?:nutzung|weitere)|en (?:continuant|poursuivant)|al (?:continuar|registrarte)|ao continuar)\b"
                      r"[^<\n]{0,160}\b(?:agree|consent|accept|accetti|acconsenti|stimm\w*|accept\w*|acept\w*|aceit\w*|consient\w*)", re.I)
-SHAME = re.compile(r"\bno,? thanks?,? (?:i|we) (?:don'?t|hate|prefer|would rather|am not|'m not)|\bno,? grazie,? (?:non (?:mi|voglio|sono)|preferisco)|\bnein,? danke,? ich (?:will|möchte|bin)|\bnon merci,? je (?:ne|préfère)", re.I)
+SHAME = Look(r"\bno,? thanks?,? (?:i|we) (?:don'?t|hate|prefer|would rather|am not|'m not)|\bno,? grazie,? (?:non (?:mi|voglio|sono)|preferisco)|\bnein,? danke,? ich (?:will|möchte|bin)|\bnon merci,? je (?:ne|préfère)", re.I)
 COUNT = r"(?:\d+|[$#]?\{+[^}\n]*\}+|%[ds@]|<[^>\n]*>[^<\n]*</\w+>)"
-URGENCY = re.compile(r"\bonly " + COUNT + r" (?:\w+ )?(?:left|remaining|spots?|places?|seats?)|" + COUNT + r" people (?:are )?(?:viewing|looking|watching)|\boffer (?:ends|expires) in|\b(?:solo|ultimi) " + COUNT + r" (?:posti|pezzi)|"
+URGENCY = Look(r"\bonly " + COUNT + r" (?:\w+ )?(?:(?:left|remaining)(?! to (?:pay|go)| in (?:the|your|this) (?:package|plan|account|pack|bundle|subscription))|spots?|places?|seats?)|" + COUNT + r" people (?:are )?(?:viewing|looking|watching)|\boffer (?:ends|expires) in|\b(?:solo|ultimi) " + COUNT + r" (?:posti|pezzi)|"
                      r"\bpersone (?:stanno guardando|lo stanno)|\bl'?offerta (?:scade|termina) (?:tra|fra)|count_?down_?timer|\bnur noch " + COUNT + r" (?:\w+ )?(?:verfügbar|plätze|stück)|\bplus que " + COUNT + r" (?:places?|articles?|restant)", re.I)
-CLOSED_ODR = re.compile(r"ec\.europa\.eu/consumers/odr", re.I)
+CLOSED_ODR = Look(r"ec\.europa\.eu/consumers/odr", re.I)
 
-CHECKOUT = re.compile(r"check_?out|pay_?wall|purchase|subscribe|subscription|payment|order_?(?:summary|review|confirm)|cart|basket|carrello|acquist|abbonament|pricing", re.I)
+CHECKOUT = Look(r"check_?out|pay_?wall|purchase|subscribe|subscription|payment|order_?(?:summary|review|confirm)|(?-i:[cC]art(?![a-z])|CART)|basket(?!b)|carrello|acquist|abbonament|pricing", re.I)
 WEAK_LABEL = {"continue", "confirm", "next", "submit", "start", "start now", "start free trial", "start trial", "try for free", "try free", "get started", "sign up", "join", "join now", "subscribe",
               "register", "complete", "complete order", "place order", "order", "book", "book now", "go", "ok", "done", "activate", "continua", "conferma", "avanti", "invia", "inizia", "prova gratis",
               "inizia la prova gratuita", "iscriviti", "abbonati", "registrati", "completa", "ordina", "prenota", "attiva", "weiter", "bestätigen", "anmelden", "bestellen", "jetzt starten",
               "kostenlos testen", "abonnieren", "continuer", "confirmer", "valider", "s'abonner", "commander", "continuar", "confirmar", "suscribirse", "empezar"}
-PAID_LABEL = re.compile(r"\bpay\b|\bbuy\b|purchase|obligation to pay|\bpaga|acquist|compra|ordine con obbligo|zahlungspflichtig|\bkaufen\b|\bzahlen\b|payer|acheter|obligation de paiement|\bpagar\b|betalen|kopen|zapłat|kup", re.I)
-LABEL = re.compile(r"<(?:button|Button|[A-Z]\w*Button)\b[^>]*>\s*([^<>{}\n]{2,60}?)\s*</|(?:label|title|text|children|buttonText|cta)\s*[=:]\s*[\"'`]([^\"'`\n]{2,60})[\"'`]|\bButton\(\s*\"([^\"\n]{2,60})\"|\bText\(\s*(?:text\s*=\s*)?\"([^\"\n]{2,60})\"\s*\)")
-WITHDRAW = re.compile(r"withdraw(?:al)? from (?:the |this |your )?contract|right of withdrawal|withdraw contract|recedi (?:dal|qui)|recesso|vertrag widerrufen|widerruf|rétractation|se rétracter|desistimiento|desistir del contrato|"
+PAID_LABEL = Look(r"\bpay\b|\bbuy\b|purchase|obligation to pay|\bpaga|acquist|compra|ordine con obbligo|zahlungspflichtig|\bkaufen\b|\bzahlen\b|payer|acheter|obligation de paiement|\bpagar\b|betalen|kopen|zapłat|kup", re.I)
+LABEL = Look(r"<(?:button|Button|[A-Z]\w*Button)\b[^>]*>\s*([^<>{}\n]{2,60}?)\s*</|(?:label|title|text|children|buttonText|cta)\s*[=:]\s*[\"'`]([^\"'`\n]{2,60})[\"'`]|\bButton\(\s*\"([^\"\n]{2,60})\"|\bText\(\s*(?:text\s*=\s*)?\"([^\"\n]{2,60})\"\s*\)")
+WITHDRAW = Look(r"withdraw(?:al)? from (?:the |this |your )?contract|right of withdrawal|withdraw contract|recedi (?:dal|qui)|recesso|vertrag widerrufen|widerruf|rétractation|se rétracter|desistimiento|desistir del contrato|"
                       r"direito de livre resolução|ontbinden|herroeping|odstąpi", re.I)
-CANCEL = re.compile(r"cancel_?(?:my_?|the_?|your_?)?(?:subscription|membership|plan|renewal)|subscription\.?cancel|cancelAtPeriodEnd|cancel_at_period_end|disdici|disdetta|kündig|résili|cancelar (?:la )?suscripción|unsubscribe_from_plan|manageSubscriptions", re.I)
-RENEW_NOTICE = re.compile(r"renewal_?(?:reminder|notice|notification|email)|reminder_?(?:of_?)?renewal|upcoming_?(?:renewal|invoice)|invoice\.upcoming|avviso_?(?:di_?)?rinnovo|promemoria_?rinnovo|trial_?(?:ending|will_end|reminder)|trial_will_end", re.I)
-RECURRING = re.compile(r"subscriptions?\.create|mode:\s*[\"']subscription|recurring|auto_?renew|autoRenew|\.autoRenewable|billing_?cycle|SubscriptionPlan|rinnovo automatico|automatic renewal", re.I)
-OLD_PRICE = re.compile(r"compare_?at_?price|old_?price|original_?price|was_?price|previous_?price|list_?price|strike_?through|prezzo_?(?:pieno|originale|precedente)|line-through|<(?:s|del|strike)\b[^>]*>\s*(?:€|\$|\{)", re.I)
-LOWEST = re.compile(r"lowest_?price|lowest.{0,20}30|30.{0,8}(?:days|giorni|tage|jours|días)|omnibus|price_?history", re.I)
-ACCOUNT_DELETE = re.compile(r"delete_?(?:my_?|user_?|own_?)?account|account_?delet|deleteUser|delete_?user|remove_?account|elimina(?:re|zione)?_?(?:il_?|tuo_?)?(?:\s?)account|konto löschen|supprimer (?:mon|le) compte|close_?account", re.I)
-DATA_EXPORT = re.compile(r"export_?(?:my_?|user_?|personal_?)data|data_?export|download_?(?:my_?|your_?)data|gdpr_?export|esporta_?(?:i_?)?(?:tuoi_?)?dati|dsar", re.I)
-UNSUBSCRIBE = re.compile(r"unsubscribe|list-unsubscribe|disiscriv|annulla l'iscrizione|abmelden|désabonner|se désinscrire|darse de baja|opt[_-]?out", re.I)
-AGE_WORD = re.compile(r"birth|(?<!max-)(?<!max_)\bage\b|date_?of_?birth|dob|data_?nascita|min_?age|is_?minor|under_?age|age_?gate|età", re.I)
-MIN_AGE = re.compile(r"\b(?:min(?:imum)?|required|legal|consent)_?age\w*\b\s*[:=]\s*(\d{1,2})\b", re.I)
-SIGNUP = re.compile(r"sign_?up|register|registration|registrazione|create_?account|onboarding", re.I)
-CONFESSION = re.compile(r"\b(?:TODO|FIXME|HACK|XXX)\b[^\n]{0,80}(?i:gdpr|consent|privacy|cookie|legal|unsubscribe|retention|delete user|anonymi|parental|dpo|dpia)")
-FINGERPRINT = re.compile(r"fingerprintjs|canvas\.?fingerprint|getInstalledPackages|getInstalledApplications|ANDROID_ID|getImei|getDeviceId\(|identifierForVendor|ASIdentifierManager|advertisingIdentifier|UIPasteboard\.general\.(?:string|items)|navigator\.clipboard\.read|WifiInfo|getMacAddress|WebGLDebugRendererInfo", re.I)
-TRAINING = re.compile(r"fine[_-]?tun|training_?(?:data|set|example)|train_?model|model\.fit\(", re.I)
+CANCEL = Look(r"cancel_?(?:my_?|the_?|your_?)?(?:subscription|membership|plan|renewal)|subscription\.?cancel|cancelAtPeriodEnd|cancel_at_period_end|disdici|disdetta|kündig|résili|cancelar (?:la )?suscripción|unsubscribe_from_plan|manageSubscriptions", re.I)
+RENEW_NOTICE = Look(r"renewal_?(?:reminder|notice|notification|email)|reminder_?(?:of_?)?renewal|upcoming_?(?:renewal|invoice)|invoice\.upcoming|avviso_?(?:di_?)?rinnovo|promemoria_?rinnovo|trial_?(?:ending|will_end|reminder)|trial_will_end", re.I)
+RECURRING = Look(r"subscriptions?\.create|mode:\s*[\"']subscription|recurring|auto_?renew|autoRenew|\.autoRenewable|billing_?cycle|SubscriptionPlan|rinnovo automatico|automatic renewal", re.I)
+OLD_PRICE = Look(r"compare_?at_?price|old_?price|original_?price|was_?price|previous_?price|list_?price|strike_?through|prezzo_?(?:pieno|originale|precedente)|line-through|(?:<s|<del|<strike)\b[^>]*>\s*(?:€|\$|\{)", re.I)
+LOWEST = Look(r"lowest_?price|lowest.{0,20}30|30.{0,8}(?:days|giorni|tage|jours|días)|omnibus|price_?history", re.I)
+ACCOUNT_DELETE = Look(r"delete_?(?:my_?|user_?|own_?)?account|account_?delet|deleteUser|delete_?user|remove_?account|elimina(?:re|zione)?_?(?:il_?|tuo_?)?(?:\s?)account|konto löschen|supprimer (?:mon|le) compte|close_?account", re.I)
+DATA_EXPORT = Look(r"export_?(?:my_?|user_?|personal_?)data|data_?export|download_?(?:my_?|your_?)data|gdpr_?export|esporta_?(?:i_?)?(?:tuoi_?)?dati|dsar", re.I)
+UNSUBSCRIBE = Look(r"unsubscribe|list-unsubscribe|disiscriv|annulla l'iscrizione|abmelden|désabonner|se désinscrire|darse de baja|opt[_-]?out", re.I)
+AGE_WORD = Look(r"birth|(?<!max-)(?<!max_)\bage\b|date_?of_?birth|dob|data_?nascita|min_?age|is_?minor|under_?age|age_?gate|età", re.I)
+MIN_AGE = Look(r"\b(?:min(?:imum)?|required|legal|consent)_?age\w*\b\s*[:=]\s*(\d{1,2})\b", re.I)
+SIGNUP = Look(r"sign_?up|register|registration|registrazione|create_?account|onboarding", re.I)
+CONFESSION = Look(r"\b(?:TODO|FIXME|HACK|XXX)\b[^\n]{0,80}(?i:gdpr|consent|privacy|cookie|legal|unsubscribe|retention|delete user|anonymi|parental|dpo|dpia)")
+FINGERPRINT = Look(r"fingerprintjs|canvas\.?fingerprint|getInstalledPackages|getInstalledApplications|ANDROID_ID|getImei|getDeviceId\(|identifierForVendor|ASIdentifierManager|advertisingIdentifier|UIPasteboard\.general\.(?:string|items)(?!\s*=[^=])|navigator\.clipboard\.read|WifiInfo|getMacAddress|WebGLDebugRendererInfo", re.I)
+MACHINE_LEARNING = Look(r"fine[_-]?tun|dataset|jsonl|embedding|epoch|\bllm\b|openai|torch|tensorflow|sklearn|model\.(?:fit|train)|train_?model", re.I)
+TRAINING = Look(r"fine[_-]?tun|training_?(?:data|set|example)|train_?model|model\.fit\(", re.I)
 
 WEAK_SECURITY = [
-    ("red", "certificate checks are switched off", re.compile(r"rejectUnauthorized\s*:\s*false|verify\s*=\s*False|InsecureSkipVerify\s*:\s*true|NODE_TLS_REJECT_UNAUTHORIZED\s*=\s*[\"']?0|CURLOPT_SSL_VERIFYPEER\s*,\s*(?:false|0)|trustAllCerts|ALLOW_ALL_HOSTNAME", re.I)),
-    ("red", "clear-text traffic is allowed", re.compile(r"usesCleartextTraffic\s*=\s*\"true\"|cleartextTrafficPermitted\s*=\s*\"true\"")),
-    ("amber", "the app's data can end up in a device backup", re.compile(r"android:allowBackup\s*=\s*\"true\"")),
-    ("red", "a password goes through a hash that is not made for passwords", re.compile(r"(?:md5|sha1|sha256)\s*\(\s*[^)\n]*passw|passw\w*[^\n]{0,30}(?:md5|sha1)\b", re.I)),
-    ("red", "a storage bucket or file is public", re.compile(r"public-read(?:-write)?\b|\"Principal\"\s*:\s*\"\*\"|[\"']allUsers[\"']|makePublic\(")),
-    ("amber", "every site may call the API with the person's session", re.compile(r"origin\s*:\s*(?:true|[\"']\*[\"'])[^\n]{0,80}credentials\s*:\s*true|credentials\s*:\s*true[^\n]{0,80}origin\s*:\s*(?:true|[\"']\*[\"'])")),
-    ("amber", "a session token sits where any script on the page can read it", re.compile(r"(?:localStorage|sessionStorage|AsyncStorage|UserDefaults\.standard|SharedPreferences)[^\n]{0,60}(?:token|jwt|password|secret)", re.I)),
+    ("red", "certificate checks are switched off", Look(r"rejectUnauthorized\s*:\s*false|verify\s*=\s*False|InsecureSkipVerify\s*:\s*true|NODE_TLS_REJECT_UNAUTHORIZED\s*=\s*[\"']?0|CURLOPT_SSL_VERIFYPEER\s*,\s*(?:false|0)|trustAllCerts|ALLOW_ALL_HOSTNAME", re.I)),
+    ("red", "clear-text traffic is allowed", Look(r"usesCleartextTraffic\s*=\s*\"true\"|cleartextTrafficPermitted\s*=\s*\"true\"")),
+    ("amber", "the app's data can end up in a device backup", Look(r"android:allowBackup\s*=\s*\"true\"")),
+    ("red", "a password goes through a hash that is not made for passwords", Look(r"(?:md5|sha1|sha256)\s*\(\s*[^)\n]*passw|passw\w*[^\n]{0,30}(?:md5|sha1)\b", re.I)),
+    ("red", "a storage bucket or file is public", Look(r"public-read(?:-write)?\b|\"Principal\"\s*:\s*\"\*\"|[\"']allUsers[\"']|\.makePublic\(\s*\)")),
+    ("amber", "every site may call the API with the person's session", Look(r"origin\s*:\s*(?:true|[\"']\*[\"'])[^\n]{0,80}credentials\s*:\s*true|credentials\s*:\s*true[^\n]{0,80}origin\s*:\s*(?:true|[\"']\*[\"'])")),
+    ("amber", "a session token sits where any script on the page can read it", Look(r"(?:localStorage|sessionStorage)[^\n]{0,60}(?:token|jwt|password|secret)", re.I)),
+    ("amber", "a token or password is kept on the phone outside the protected storage of the system", Look(r"(?:AsyncStorage|UserDefaults\.standard|(?<!Encrypted)SharedPreferences)[^\n]{0,60}(?:token|jwt|password|secret)", re.I)),
 ]
-HTTP_CALL = re.compile(r"[\"'`]http://(?!localhost|127\.|0\.0\.0\.0|10\.|192\.168\.|172\.(?:1[6-9]|2\d|3[01])\.|\[?::1|www\.w3\.org|www\.sitemaps\.org|www\.google\.com/schemas|schemas\.|xmlns|ns\.adobe|xml\.|java\.sun|purl\.org|example\.|[a-z0-9-]+(?:[:/\"'`]|$)|[^\"'`/]*\.(?:local|test|internal|localhost)\b)([^\"'`\s/]+)", re.I)
+HTTP_CALL = Look(r"[\"'`]http://(?!localhost|127\.|0\.0\.0\.0|10\.|192\.168\.|172\.(?:1[6-9]|2\d|3[01])\.|\[?::1|www\.w3\.org|www\.sitemaps\.org|www\.google\.com/schemas|schemas\.|xmlns|ns\.adobe|xml\.|java\.sun|purl\.org|example\.|[a-z0-9-]+(?:[:/\"'`]|$)|[^\"'`/]*\.(?:local|test|internal|localhost|invalid|example)\b)([^\"'`\s/]+)", re.I)
 
-IOS_USAGE = re.compile(r"<key>(NS\w+UsageDescription)</key>\s*<string>([^<]*)</string>")
-ANDROID_PERMISSION = re.compile(r"uses-permission[^>]*android:name=\"(?:android\.permission|com\.google\.android\.gms\.permission)\.([A-Z_]+)\"([^>]*)")
+IOS_USAGE = Look(r"<key>(NS\w+UsageDescription)</key>\s*<string>([^<]*)</string>")
+ANDROID_PERMISSION = Look(r"uses-permission[^>]*android:name=\"(?:android\.permission|com\.google\.android\.gms\.permission)\.([A-Z_]+)\"([^>]*)")
 HEAVY_PERMISSIONS = {"ACCESS_BACKGROUND_LOCATION", "READ_CONTACTS", "READ_SMS", "RECEIVE_SMS", "READ_CALL_LOG", "RECORD_AUDIO", "QUERY_ALL_PACKAGES", "READ_PHONE_STATE", "READ_CALENDAR", "ACCESS_FINE_LOCATION", "BODY_SENSORS",
                      "BODY_SENSORS_BACKGROUND", "AD_ID", "READ_MEDIA_IMAGES", "READ_EXTERNAL_STORAGE"}
 
 DOCUMENTS = {
-    "privacy notice": r"privacy[ _-]?(?:policy|notice|statement)|informativa|datenschutzerkl|politique-de-confid|/privacy(?:\.|/|$)",
+    "privacy notice": r"privacy[ _-]?(?:policy|notice|statement)|legal[ _-]?documents?|informativa|datenschutzerkl|politique-de-confid|/privacy(?:\.|/|$)",
     "terms": r"terms|termini|condizioni|\bagb\b|/tos(?:\.|/|$)|conditions-generales",
     "cookie notice": r"cookie",
     "register of processing": r"ropa\b|register[ _-]of[ _-]processing|processing[ _-](?:register|record|activities)|registro[ _-](?:dei[ _-])?trattament|verarbeitungsverzeichnis",
@@ -246,13 +344,13 @@ def nir_ok(value):
     return len(digits) == 15 and digits.isdigit() and 97 - int(digits[:13]) % 97 == int(digits[13:])
 
 
-KNOWN_TEST = re.compile(r"^(?:DE89370400440532013000|GB82WEST12345698765432|GB29NWBK60161331926819|IT60X0542811101000000123456|FR1420041010050500013M02606|ES9121000418450200051332|NL91ABNA0417164300|"
+KNOWN_TEST = Look(r"^(?:DE89370400440532013000|GB82WEST12345698765432|GB29NWBK60161331926819|IT60X0542811101000000123456|FR1420041010050500013M02606|ES9121000418450200051332|NL91ABNA0417164300|"
                         r"4242424242424242|4000\d{12}|4111111111111111|4012888888881881|5555555555554444|5105105105105100|5200828282828210|378282246310005|371449635398431|6011111111111117|3530111333300000|RSSMRA\w{10}|VRDGPP\w{10})$")
-NUMBERS = [("IBAN", re.compile(r"\b[A-Z]{2}\d{2}(?:[ ]?[0-9A-Z]{4}){2,7}(?:[ ]?[0-9A-Z]{1,3})?\b"), iban_ok), ("payment card", re.compile(r"(?<![\w.-])(?:\d[ -]?){13,19}(?![\w.-])"), luhn_ok),
-           ("Italian tax code", re.compile(r"\b[A-Z]{6}\d{2}[A-EHLMPRST]\d{2}[A-Z]\d{3}[A-Z]\b"), fiscal_code_ok), ("Spanish DNI", re.compile(r"\b\d{8}[A-HJ-NP-TV-Z]\b"), dni_ok),
-           ("French social security number", re.compile(r"\b[12]\d{2}(?:0[1-9]|1[0-2])\d{10}\b"), nir_ok)]
-EMAIL = re.compile(r"\b[\w.+-]{2,}@((?:[\w-]+\.)+[a-z]{2,})\b", re.I)
-FAKE_MAIL = re.compile(r"(?:^|\.)(?:example|test|invalid|localhost|local)(?:\.|$)|^(?:example|test|email|domain|yourdomain|company|acme|foo|bar|mail)\.\w+$|noreply|users\.github|^(?:info|support|privacy|contact|hello|help|admin|sales|dpo|legal|press|team|office|mail|billing|security|abuse|postmaster|webmaster|protocollo|garante|urp)[\w.+-]*@", re.I)
+NUMBERS = [("IBAN", Look(r"\b[A-Z]{2}\d{2}(?:[ ]?[0-9A-Z]{4}){2,7}(?:[ ]?[0-9A-Z]{1,3})?\b"), iban_ok), ("payment card", Look(r"(?<![\w.-])(?:\d[ -]?){13,19}(?![\w.-])"), luhn_ok),
+           ("Italian tax code", Look(r"\b[A-Z]{6}\d{2}[A-EHLMPRST]\d{2}[A-Z]\d{3}[A-Z]\b"), fiscal_code_ok), ("Spanish DNI", Look(r"\b\d{8}[A-HJ-NP-TV-Z]\b"), dni_ok),
+           ("French social security number", Look(r"\b[12]\d{2}(?:0[1-9]|1[0-2])\d{10}\b"), nir_ok)]
+EMAIL = Look(r"\b[\w.+-]{2,}@((?:[\w-]+\.)+[a-z]{2,})\b", re.I)
+FAKE_MAIL = Look(r"(?:^|\.)(?:example|test|invalid|localhost|local)(?:\.|$)|^(?:example|test|email|domain|yourdomain|company|acme|foo|bar|mail)\.\w+$|noreply|users\.github|^(?:info|support|privacy|contact|hello|help|admin|sales|dpo|legal|press|team|office|mail|billing|security|abuse|postmaster|webmaster|protocollo|garante|urp)[\w.+-]*@", re.I)
 
 
 # ---- one file at a time ------------------------------------------------------------------------------------------------------------------------------------
@@ -266,6 +364,26 @@ def code_only(line):
     return QUOTED.sub(lambda quoted: " ".join("".join(group for group in one.groups() if group) for one in INSERTED.finditer(quoted.group(0))), line)
 
 
+def open_tag(text, start):
+    """An opening tag, whole even when an arrow function inside it has a «>», and the same tag without what stands between braces."""
+    depth, quote, outside = 0, "", []
+    for place in range(start, min(len(text), start + 3000)):
+        letter = text[place]
+        if depth:
+            depth += (letter == "{") - (letter == "}")
+        elif quote:
+            quote = "" if letter == quote else quote
+        elif letter == "{":
+            depth = 1
+            outside.append("{}")
+        else:
+            outside.append(letter)
+            if letter == ">":
+                return text[start:place + 1], "".join(outside)
+            quote = letter if letter in "\"'" else ""
+    return text[start:start + 300], "".join(outside)[:300]
+
+
 def read_file(job):
     root, name = job
     try:
@@ -274,7 +392,8 @@ def read_file(job):
         return name, [], {}
     path = pathlib.PurePosixPath(name)
     suffix, base = path.suffix.lower(), path.name.lower()
-    is_test, is_doc = bool(TEST_PATH.search(name)), bool(DOC_PATH.search(name))
+    is_test, in_documents = bool(TEST_PATH.search(name)), bool(DOC_FOLDER.search(name))
+    is_doc = in_documents or bool(DOC_PATH.search(name))
     is_code = suffix in CODE
     found, facts = [], collections.defaultdict(list)
     lines = text.split("\n")
@@ -287,71 +406,84 @@ def read_file(job):
 
     # who receives data
     manifest = base in MANIFESTS
+    hosts_count = not is_doc and not LEGAL_TEXT.search(name)
     for vendor in VENDORS["vendors"]:
         hit = None
         if manifest and vendor["packages"]:
             hit = re.search(r"(?<![\w@/.-])(?:" + "|".join(vendor["packages"]) + r")(?![\w-])(?!\.\w)", text)
-        if not hit and not is_doc and base not in ("package-lock.json", "yarn.lock", "pnpm-lock.yaml", "bun.lock"):
+        if not hit and hosts_count and base not in ("package-lock.json", "yarn.lock", "pnpm-lock.yaml", "bun.lock"):
             for host in vendor["hosts"]:
                 position = text.find(host)
-                if position >= 0 and (position == 0 or text[position - 1] in "/.\"'`@ *(=:"):
-                    hit = re.compile(re.escape(host)).search(text, position)
+                while position >= 0:
+                    if position == 0 or text[position - 1] in "/.\"'`@ *(=:":
+                        number = line_of(text, position)
+                        if not ONLY_RECOGNISED.search(lines[number - 1]):
+                            hit = re.compile(re.escape(host)).search(text, position)
+                            break
+                        facts["recognised_vendors"].append((vendor["name"], mask(lines[number - 1]), number))
+                    position = text.find("\n", position)
+                    position = text.find(host, position) if position >= 0 else -1
+                if hit:
                     break
         if hit:
             number = line_of(text, hit.start())
             facts["vendors"].append((vendor["name"], mask(lines[number - 1]), number))
     if suffix in {".html", ".htm", ".hbs", ".ejs", ".erb", ".twig", ".liquid", ".njk", ".php", ".astro"} and not is_test:
-        for tag in re.finditer(r"<(script|iframe|img|link)\b[^>]*?(?:src|href)\s*=\s*[\"']([^\"']+)[\"'][^>]*>", text, re.I):
+        told = set()
+        for tag in look(r"<(script|iframe|img|link)\b[^>]*?(?:src|href)\s*=\s*[\"']([^\"']+)[\"'][^>]*>", re.I).finditer(text):
             for vendor in VENDORS["vendors"]:
                 if any(host in tag.group(2) for host in vendor["hosts"]):
                     held = re.search(r"type\s*=\s*[\"']text/plain|data-(?:consent|cookie|category|src)", tag.group(0), re.I)
                     if vendor["kind"] in CONSENT_FIRST and not held:
                         add("red", "CONS-8", f"{vendor['name']} ({vendor['kind']}) loads with the page, before anyone chose", line_of(text, tag.start()), tag.group(0), "tracker-tag")
-                    elif vendor["kind"] in ("fonts", "video", "maps", "support chat"):
+                    elif vendor["kind"] in ("fonts", "video", "maps", "support chat") and in_documents:
+                        facts["outside_documents"].append((vendor["name"], line_of(text, tag.start())))
+                    elif vendor["kind"] in ("fonts", "video", "maps", "support chat") and vendor["name"] not in told:
+                        told.add(vendor["name"])
                         add("amber", "CONS-8", f"{vendor['name']} receives the visitor's IP address as soon as the page opens", line_of(text, tag.start()), tag.group(0), "outside-content")
                     break
-        for script in re.finditer(r"<script\b(?![^>]*text/plain)[^>]*>(.*?)</script>", text, re.I | re.S):
+        for script in look(r"<script\b(?![^>]*text/plain)[^>]*>(.*?)</script>", re.I | re.S).finditer(text):
             for vendor in VENDORS["vendors"]:
                 host = next((host for host in vendor["hosts"] if vendor["kind"] in CONSENT_FIRST and host in script.group(1)), None)
                 if host:
                     start = text.find(host, script.start())
                     add("amber", "CONS-8", f"{vendor['name']} ({vendor['kind']}) is started by a script in the page: which click starts it, and does «reject» stop it?", line_of(text, start), detector="tracker-script")
     if is_code and not is_doc:
-        for hit in re.finditer(r"gtag\(\s*[\"']consent[\"']\s*,\s*[\"']default[\"'][^)]*[\"']granted[\"']", text, re.S):
+        for hit in look(r"gtag\(\s*[\"']consent[\"']\s*,\s*[\"']default[\"'][^)]*[\"']granted[\"']", re.S).finditer(text):
             add("red", "CONS-8", "Google consent mode starts as «granted»", line_of(text, hit.start()), hit.group(0), "consent-default")
 
         # consent controls and their stored defaults
         if suffix in MARKUP:
-            for tag in re.finditer(r"<(?:input\b[^>]*type\s*=\s*[\"'{]*checkbox|(?:[A-Z]\w*)?(?:Checkbox|Switch|Toggle)\b|mat-checkbox\b|ion-(?:checkbox|toggle)\b)[^>]*>", text):
-                on = re.search(r"\bdefault(?:Checked|Value)\b(?!\s*=\s*\{?\s*(?:false|[a-z]\w*[.\w]*\s*\}))|(?<![:\w@\[.-])checked(?!\s*=)(?=[\s/>])|(?::|\[)?\bchecked\]?\s*=\s*(?:[\"']?(?:true|checked)[\"']?|\{\s*true\s*\})", tag.group(0))
-                if not on:
+            for tag in CHECKBOX.finditer(text):
+                whole_tag, outside = open_tag(text, tag.start())
+                if tag.group(1) == "input" and not re.search(r"type\s*=\s*[\"'{]*checkbox", whole_tag):
+                    continue
+                if not TICKED.search(whole_tag) and not TICKED_BARE.search(outside):
                     continue
                 start = line_of(text, tag.start())
                 near = " ".join(lines[max(0, start - 4):start + 6])
                 if CONSENT_WORD.search(near):
-                    add("red", "CONS-1", "a consent box is already ticked", start, tag.group(0) + " … " + near[:120], "preticked")
+                    add("red", "CONS-1", "a consent box is already ticked", start, whole_tag + " … " + near[:120], "preticked")
                 elif OPTIONAL_COST.search(near):
-                    add("red", "SHOP-7", "an optional cost is already chosen", start, tag.group(0) + " … " + near[:120], "preticked")
+                    add("red", "SHOP-7", "an optional cost is already chosen", start, whole_tag + " … " + near[:120], "preticked")
         # one look at the whole file first: most files have none of these, and going line by line is what costs time
         live = {pattern for pattern in (CONSENT_FIELD_RE, CONFESSION, FINGERPRINT, TRAINING, LOG_CALL, URL_PERSON, ROUTE_PERSON, HTTP_CALL, *(one[2] for one in WEAK_SECURITY)) if pattern.search(text)}
         for number, line in enumerate(lines, 1) if live else ():
             if len(line) > 600:
                 continue
-            if CONSENT_FIELD_RE in live and any(CONSENT_FIELD_RE.search(part) and re.search(
-                    r"@default\(true\)|default\s*[=:(]\s*true|default=True|\bDEFAULT\s+(?:TRUE|1|'1'|'t')\b|useState(?:<\w+>)?\(\s*true\s*\)|mutableStateOf\(\s*true\s*\)|\bvar\s+\w+\s*(?::\s*Bool\s*)?=\s*true|:\s*Boolean\s*=\s*true", part, re.I) for part in (line.split(",") if suffix == ".sql" else [line])) \
-                    and not re.search(r"required|need|has_?asked|show|visible|loading|enabled_?feature|pending|is_?open", line, re.I):
+            if CONSENT_FIELD_RE in live and any(CONSENT_FIELD_RE.search(part) and STARTS_ON_YES.search(part) for part in (line.split(",") if suffix == ".sql" else [line])) and not NOT_A_CONSENT.search(line):
                 add("red", "CONS-1", "a consent is stored as «yes» before the person said it", number, detector="default-yes")
             if CONFESSION in live and CONFESSION.search(line):
                 add("amber", "ROLE-3", "the code admits an open privacy or legal problem", number, detector="confession")
             if FINGERPRINT in live and FINGERPRINT.search(line):
                 add("amber", "CONS-8", "reads an identifier or content of the device", number, detector="device-read")
-            if TRAINING in live and TRAINING.search(line) and not re.search(r"train(?:er|ing_?(?:plan|session|day|log|program))", line, re.I):
+            if TRAINING in live and TRAINING.search(line) and MACHINE_LEARNING.search(text) and not re.search(r"train(?:er|ing_?(?:plan|session|day|log|program))", line, re.I):
                 add("amber", "ROLE-5", "looks like data used to train a model: whose data, on what ground?", number, detector="training")
 
             # personal data that leaks sideways
             call = LOG_CALL.search(line) if LOG_CALL in live and not is_test else None
             if call:
-                shown = code_only(line[call.end():])
+                shown = ONLY_A_TEST.sub(" ", QUOTED.sub(" ", code_only(line[call.end():])))
                 if LOG_SECRET.search(shown):
                     add("red", "SAFE-3", "a secret or very sensitive value is written to a log or to analytics", number, detector="log")
                 elif LOG_WHOLE.search(shown):
@@ -360,16 +492,16 @@ def read_file(job):
                     add("amber", "SAFE-3", "personal data is written to a log or to analytics", number, detector="log")
             if not is_test and ((URL_PERSON in live and URL_PERSON.search(line)) or (ROUTE_PERSON in live and ROUTE_PERSON.search(line))):
                 add("red" if re.search(r"password|pwd|ssn|codice_?fiscale|iban", line, re.I) else "amber", "SAFE-3", "personal data travels in a URL, so it stays in every log on the way", number, detector="url")
-            if not is_test:
+            if not is_test and not COMMENT.match(line):
                 for level, what, pattern in WEAK_SECURITY:
                     if pattern in live and pattern.search(line):
                         add(level, "SAFE-1", what, number, detector="security")
                 clear = HTTP_CALL.search(line) if HTTP_CALL in live else None
-                if clear and not COMMENT.match(line) and not re.search(r"xmlns[:\w]*\s*=\s*$", line[:clear.start()]) and not clear.group(1).startswith(("$", "{")):
+                if clear and not re.search(r"xmlns[:\w]*\s*=\s*$", line[:clear.start()]) and not clear.group(1).startswith(("$", "{")):
                     add("amber", "SAFE-1", f"clear-text address: {clear.group(1)}", number, detector="security")
 
         # cookies and storage
-        for hit in re.finditer(r"document\.cookie\s*=(?!=)|\b(?:res|response|reply)\.(?:cookie|setCookie)\(|\bcookies\(\)\.set\(|\bCookies\.set\(|Set-Cookie|\bsetcookie\(|(?:localStorage|sessionStorage)\.setItem\(", text, re.I):
+        for hit in look(r"document\.cookie\s*=(?!=)|\b(?:res|response|reply)\.(?:cookie|setCookie)\(|\bcookies\(\)\.set\(|\bCookies\.set\(|Set-Cookie|\bsetcookie\(|(?:localStorage|sessionStorage)\.setItem\(", re.I).finditer(text):
             number = line_of(text, hit.start())
             chunk = " ".join(lines[number - 1:number + 6])
             facts["cookies"].append((mask(lines[number - 1]), number))
@@ -392,6 +524,8 @@ def read_file(job):
                 continue
             for said in sentences(line) if accepted and ACCEPT_RE.search(line) else ():
                 if not ACCEPT_RE.search(said):
+                    continue
+                if NOT_ACCEPTED.search(said):
                     continue
                 privacy, terms, promo = PRIVACY_RE.search(said), TERMS_RE.search(said), PROMO_RE.search(said)
                 if promo and (privacy or terms):
@@ -429,7 +563,7 @@ def read_file(job):
                 facts[key].append((mask(hit.group(0)), line_of(text, hit.start())))
         if SIGNUP.search(name):
             facts["signup"].append((name, 1))
-        for hit in MIN_AGE.finditer(text) if not re.search(r"(^|/)ads?(/|\.|-)", name) else ():
+        for hit in MIN_AGE.finditer(text) if not look(r"(^|/)ads?(/|\.|-)", re.I).search(name) else ():
             facts["min_age"].append((hit.group(1), line_of(text, hit.start())))
     elif not is_test and not is_doc and suffix in {".json", ".strings", ".xcstrings", ".arb", ".po", ".xml", ".yml", ".yaml"}:
         for key, pattern in (("withdraw", WITHDRAW), ("unsubscribe", UNSUBSCRIBE)):
@@ -455,14 +589,19 @@ def read_file(job):
     # secrets and real people
     for what, pattern in SECRETS:
         hit = pattern.search(text)
-        if hit:
+        if hit and is_test and what == "private key":
+            add("amber", "SAFE-1", "a private key in a test file: prove that it opens nothing real", line_of(text, hit.start()), detector="secret")
+        elif hit:
             add("red", "SAFE-1", f"{what} in the repository: revoke it, removing the line is not enough", line_of(text, hit.start()), detector="secret")
+    if GOOGLE_KEY.search(text):
+        add("amber", "SAFE-1", "a Google key that travels with the app, where anyone can read it: limit it to this app and to the services it needs", line_of(text, GOOGLE_KEY.search(text).start()), detector="client-key")
     if base not in ("package-lock.json", "yarn.lock", "pnpm-lock.yaml", "bun.lock", "podfile.lock", "cargo.lock", "composer.lock", "package.resolved") and suffix not in {".pbxproj", ".lock", ".svg"}:
+        talks_of_cards = look(r"card|carta|pan\b|karte|carte|nir\b|securit", re.I).search(text)
         for what, pattern, check in NUMBERS:
+            if what in ("payment card", "French social security number") and not talks_of_cards:
+                continue
             hits = [hit for hit in pattern.finditer(text) if check(re.sub(r"[ -]", "", hit.group(0)) if what != "French social security number" else hit.group(0))
                     and not KNOWN_TEST.match(re.sub(r"[ -]", "", hit.group(0)))]
-            if what in ("payment card", "French social security number") and not re.search(r"card|carta|pan\b|karte|carte|nir\b|securit", text, re.I):
-                hits = []
             if hits:
                 add("amber" if is_test and len(hits) < 3 else "red", "SAFE-4", f"{len(hits)} valid {what} number(s): a real person until you prove that it is invented", line_of(text, hits[0].start()), detector="real-person")
         if DATA_PATH.search(name) or is_test:
@@ -472,11 +611,11 @@ def read_file(job):
 
     # phones
     for hit in IOS_USAGE.finditer(text):
-        words = hit.group(2).strip()
+        words = re.sub(r"^\$\(\w+\)\s*", "", hit.group(2).strip())
         facts["permissions"].append((hit.group(1), line_of(text, hit.start())))
-        if len(words) < 25 or re.search(r"^\$\(|(?:this )?app (?:needs|requires|would like) (?:access|permission)", words, re.I):
+        if len(words) < 25 or re.search(r"(?:this )?app (?:needs|requires|would like) (?:access|permission)", words, re.I):
             add("amber", "INFO-1", f"{hit.group(1)} does not say why: «{words}»", line_of(text, hit.start()), hit.group(0), "permission")
-    if re.search(r"NSAllowsArbitraryLoads</key>\s*<true", text):
+    if look(r"NSAllowsArbitraryLoads</key>\s*<true").search(text):
         add("red", "SAFE-1", "the iOS app may talk in clear text to any server", line_of(text, text.find("NSAllowsArbitraryLoads")), detector="security")
     for hit in ANDROID_PERMISSION.finditer(text):
         if "tools:node=\"remove\"" in hit.group(2):
@@ -485,10 +624,10 @@ def read_file(job):
         if hit.group(1) in HEAVY_PERMISSIONS:
             add("amber", "ROLE-4", f"asks for {hit.group(1)}: which feature stops working without it?", line_of(text, hit.start()), hit.group(0), "permission")
     if base == "androidmanifest.xml" and not is_test:
-        for hit in re.finditer(r"usesCleartextTraffic\s*=\s*[\"']true", text):
+        for hit in look(r"usesCleartextTraffic\s*=\s*[\"']true").finditer(text):
             add("red", "SAFE-1", "the app may send data without encryption", line_of(text, hit.start()), hit.group(0), "cleartext")
     if suffix == ".plist" and not is_test:
-        for hit in re.finditer(r"NSAllowsArbitraryLoads</key>\s*<true", text):
+        for hit in look(r"NSAllowsArbitraryLoads</key>\s*<true").finditer(text):
             add("red", "SAFE-1", "the app may send data without encryption", line_of(text, hit.start()), hit.group(0), "cleartext")
     if suffix == ".plist" or base == "project.pbxproj":
         facts["ios"].append((name, 1))
@@ -498,7 +637,7 @@ def read_file(job):
         facts["android"].append((name, 1))
 
     # documents
-    if not is_test and (is_doc or suffix in MARKUP | {".pdf"}):
+    if not is_test and (is_doc or suffix in MARKUP | {".pdf"} or LEGAL_TEXT.search(name)):
         for kind, pattern in DOCUMENTS.items():
             if re.search(pattern, name, re.I) or (is_doc and re.search(pattern, "\n".join(lines[:5]), re.I)):
                 facts["documents"].append((kind, 1))
@@ -507,7 +646,7 @@ def read_file(job):
         if re.search(DOCUMENTS["privacy notice"] + "|" + DOCUMENTS["processor list"] + "|" + DOCUMENTS["register of processing"], name + "\n" + "\n".join(lines[:5]), re.I):
             facts["named_vendors"] += [(vendor["name"], 1) for vendor in VENDORS["vendors"] if any(re.search(r"\b" + re.escape(word) + r"\b", lowered) for word in vendor["words"])]
     if is_code and not is_test:
-        if ERASE_PATH.search(name) or ACCOUNT_DELETE.search(text) or re.search(r"anonymi[sz]e|retention|purge", text, re.I):
+        if ERASE_PATH.search(name) or ACCOUNT_DELETE.search(text) or look(r"anonymi[sz]e|retention|purge", re.I).search(text):
             facts["erase_words"].append((set(re.findall(r"\w+", text)), 1))
         if EXPORT_PATH.search(name) or DATA_EXPORT.search(text):
             facts["export_words"].append((set(re.findall(r"\w+", text)), 1))
@@ -532,29 +671,29 @@ def models(text, suffix, base):
         out.append((name, line_of(text, start), [f for f in fields if f], bool(re.search(r"onDelete:\s*Cascade|ON DELETE CASCADE|dependent:\s*:destroy|on_delete=(?:models\.)?CASCADE|cascade\s*[:=]\s*(?:true|\[?[\"']?(?:all|remove|delete))", body, re.I))))
 
     if suffix == ".prisma":
-        for hit in re.finditer(r"^model\s+(\w+)\s*\{", text, re.M):
+        for hit in look(r"^model\s+(\w+)\s*\{", re.M).finditer(text):
             body = block(hit.start())
             give(hit.group(1), hit.start(), re.findall(r"^\s*(\w+)\s+\w", body, re.M), body)
     elif suffix == ".sql":
-        for hit in re.finditer(r"CREATE\s+TABLE\s+(?:IF\s+NOT\s+EXISTS\s+)?[\"`\[]?(?:\w+[\"`\]]?\.[\"`\[]?)?(\w+)", text, re.I):
+        for hit in look(r"CREATE\s+TABLE\s+(?:IF\s+NOT\s+EXISTS\s+)?[\"`\[]?(?:\w+[\"`\]]?\.[\"`\[]?)?(\w+)", re.I).finditer(text):
             body = block(hit.end(), "(", ")")
             give(hit.group(1), hit.start(), re.findall(r"(?:^|,)\s*[\"`\[]?(\w+)[\"`\]]?\s+[A-Za-z]", body, re.M), body)
     elif suffix in {".ts", ".js", ".mjs", ".cjs", ".java", ".kt", ".swift", ".cs"}:
-        for hit in re.finditer(r"@(?:Entity|Table|Model|ObjectType)\b[^{;]{0,300}?\bclass\s+(\w+)", text):
+        for hit in look(r"@(?:Entity|Table|Model|ObjectType)\b[^{;]{0,300}?\bclass\s+(\w+)").finditer(text):
             body = block(hit.end())
             if suffix == ".kt":
                 body = block(hit.end(), "(", ")") or body
             give(hit.group(1), hit.start(), re.findall(r"^\s*(?:@\w+(?:\([^)]*\))?\s*)*(?:(?:public|private|protected|internal|readonly|final|var|let|val|lateinit|static)\s+)*(?:[\w<>,.?\[\]]+\s+)?(\w+)\s*[!?]?\s*[:;=]", body, re.M), body)
-        for hit in re.finditer(r"(?:const|let|var)\s+(\w+)\s*=\s*new\s+(?:mongoose\.)?Schema\s*\(|\b(?:pgTable|mysqlTable|sqliteTable)\(\s*[\"'](\w+)[\"']", text):
+        for hit in look(r"(?:const|let|var)\s+(\w+)\s*=\s*new\s+(?:mongoose\.)?Schema\s*\(|\b(?:pgTable|mysqlTable|sqliteTable)\(\s*[\"'](\w+)[\"']").finditer(text):
             body = block(hit.end())
             give(hit.group(1) or hit.group(2), hit.start(), re.findall(r"^\s*(\w+)\s*:", body, re.M), body)
     elif suffix == ".py":
-        for hit in re.finditer(r"^class\s+(\w+)\((?:[^)]*\b(?:models\.Model|Base|db\.Model|SQLModel|DeclarativeBase|Document)\b[^)]*)\):", text, re.M):
+        for hit in look(r"^class\s+(\w+)\((?:[^)]*\b(?:models\.Model|Base|db\.Model|SQLModel|DeclarativeBase|Document)\b[^)]*)\):", re.M).finditer(text):
             end = re.search(r"^\S", text[hit.end():], re.M)
             body = text[hit.end():hit.end() + end.start() if end else len(text)]
             give(hit.group(1), hit.start(), re.findall(r"^\s+(\w+)\s*(?::[^=\n]+)?=", body, re.M), body)
     elif base == "schema.rb" or (suffix == ".rb" and "create_table" in text):
-        for hit in re.finditer(r"create_table\s+[\"':](\w+)", text):
+        for hit in look(r"create_table\s+[\"':](\w+)").finditer(text):
             end = re.search(r"^\s*end\b", text[hit.end():], re.M)
             body = text[hit.end():hit.end() + end.start() if end else len(text)]
             give(hit.group(1), hit.start(), re.findall(r"\bt\.\w+\s+[\"':](\w+)", body), body)
@@ -595,6 +734,17 @@ def whole(results, partial):
             continue
         if has_document and vendor not in named:
             add("red", "INFO-4", "undeclared-vendor", f"{vendor} ({kinds[vendor]}) is in the code and in no privacy notice, processor list or register found here", where, where[1])
+    pages = {}
+    seen_links = {}
+    for file, vendor, shown, line in facts["recognised_vendors"]:
+        if vendor not in vendors and not TEST_PATH.search(file):
+            seen_links.setdefault(vendor, (file, shown, line))
+    for vendor, where in sorted(seen_links.items()):
+        add("amber", "INFO-4", "vendor-link", f"the code recognises addresses of {vendor} ({kinds[vendor]}): does anything load from there, or is it only a link?", where, where[1])
+    for file, vendor, line in facts["outside_documents"]:
+        pages.setdefault(vendor, []).append((file, line))
+    for vendor, places in sorted(pages.items()):
+        add("amber", "CONS-8", "outside-content", f"{vendor} is loaded by {len({file for file, _ in places})} page(s) in folders of documents: it matters only if visitors can open them", places[0])
     if partial:
         return found, vendors, facts
 
@@ -689,6 +839,15 @@ def tags_of(findings, vendors, facts):
     return sorted(tags)
 
 
+def leave_with(parent):
+    """A worker ends when the scan that started it is gone, also when it was stopped by force."""
+    def watch():
+        while os.getppid() == parent:
+            time.sleep(2)
+        os._exit(1)
+    threading.Thread(target=watch, daemon=True).start()
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("folder", nargs="?", default=".")
@@ -704,7 +863,7 @@ def main():
     names, skipped = files_of(root, options.since)
     if not names:
         sys.exit("Nothing to read here. A scan of nothing is not a pass." if not options.since else 0)
-    with concurrent.futures.ProcessPoolExecutor() as pool:
+    with concurrent.futures.ProcessPoolExecutor(initializer=leave_with, initargs=(os.getpid(),)) as pool:
         results = list(pool.map(read_file, [(str(root), name) for name in names], chunksize=16))
     findings = [one for _, found, _ in results for one in found]
     more, vendors, facts = whole(results, bool(options.since))

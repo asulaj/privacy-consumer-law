@@ -29,7 +29,7 @@ Generated from the data files: do not edit.
 
 ## Punished
 
-- bol (online marketplace, NL, 2026-12-09) [settled] `cases/west/55`
+- bol (online marketplace, NL, 2026-12-09) [settled] `cases/west/54`
   - What: ACM accepted commitments on fairer top offers, explaining the 'usual price' next to it, contact options and reporting illegal content.
   - Why: Improves protection of consumers and sellers after an investigation.
   - Do: Explain any reference price where you show it and give users a visible way to reach you and to report content.

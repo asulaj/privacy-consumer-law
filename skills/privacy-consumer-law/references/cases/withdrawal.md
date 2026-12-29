@@ -14,6 +14,12 @@ Generated from the data files: do not edit.
 
 ## Done right
 
+- not named (online learning, AT, 2023-11-13) `cases/north/72`
+  - What: A consumer association sought to stop an online learning platform that gave no new withdrawal right when a free 30-day trial turned into a paid subscription, or when that renewed. The Supreme Court upheld the dismissal of the claim.
+  - Why: Following the EU Court in C-565/22, the right exists only once where the consumer is told clearly and expressly at conclusion that the service becomes paid after the free period; here the total price was also shown clearly and prominently.
+  - Do: For a free trial that turns into a paid plan, show the total price and the fact that it becomes paid clearly and prominently when the contract is made, and give the withdrawal information then.
+  - Oberster Gerichtshof, 3 Ob 191/23v · Consumer Rights Directive 2011/83/EU, art. 9(1); Austrian distance-selling rules · [source](https://www.ogh.gv.at/entscheidungen/entscheidungen-ogh/ruecktrittsrecht-im-fernabsatz/), read 2026-12-29
+  - «Kein abermaliges Recht zum Rücktritt, wenn sich der Vertrag wie zu Beginn vereinbart automatisch verlängert»
 - Sofatutor (online learning subscriptions, EU, 2023-10-05) `cases/eu/6`
   - What: It offered 30 free days, then a paid subscription that renewed automatically, and gave one right of withdrawal at sign-up.
   - Why: One withdrawal right is enough, provided the consumer was told clearly and explicitly at sign-up that payment starts after the free period.

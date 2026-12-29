@@ -2,7 +2,7 @@
 
 **For:** The people who run the company.
 
-**When:** Always: the answer is written also when it is no.
+**When:** Always. The authorities advise writing the answer also when it is no.
 
 **Read the national rules on:** dpo. `python3 SKILL/scripts/rules.py dpo --in it,de`
 
@@ -10,7 +10,7 @@
 
 `<!-- questions -->`
 
-- Public body? Regular and systematic monitoring on a large scale at the heart of what you do? Special data on a large scale? A national rule, such as a number of staff? Facts and numbers for each.
+- Public body? Regular and systematic monitoring on a large scale at the heart of what you do? Special data, or data on crimes, on a large scale? A national rule, such as a number of staff? Facts and numbers for each.
 
 Law: [GDPR 37(1)(a)](../acts/eu-privacy.md#gdpr-37-1-a), [GDPR 37(1)(b)](../acts/eu-privacy.md#gdpr-37-1-b), [GDPR 37(1)(c)](../acts/eu-privacy.md#gdpr-37-1-c), [GDPR 37(4)](../acts/eu-privacy.md#gdpr-37-4), [WP243 2.1.3](../acts/eu-privacy.md#wp243-2-1-3)
 

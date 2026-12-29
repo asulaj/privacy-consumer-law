@@ -2,7 +2,7 @@
 
 **For:** People with disabilities, and the authority.
 
-**When:** Consumer services covered by directive 2019/882, online shops included. Very small service companies are exempt.
+**When:** Consumer services covered by directive 2019/882, online shops included. A company that provides services, with fewer than 10 people and at most 2 million euros of turnover or balance sheet, is exempt.
 
 **Read the national rules on:** accessibility. `python3 SKILL/scripts/rules.py accessibility --in it,de`
 
@@ -28,9 +28,9 @@ Law: [EAA 13(2)](../acts/eu-consumer.md#eaa-13-2), [EAA Annex I section III(c)](
 
 `<!-- gaps -->`
 
-- Honest list, date of the fix. If the burden is out of proportion: the written assessment.
+- Honest list, date of the fix. Tell the national authority of each country at once: a line on this page is not enough. If the burden is out of proportion: the written assessment.
 
-Law: [EAA 13(4)](../acts/eu-platforms-ai-health.md#eaa-13-4), [EAA 14(2)-(5)](../acts/eu-consumer.md#eaa-14-2-5)
+Law: [EAA 13(4)](../acts/eu-platforms-ai-health.md#eaa-13-4), [EAA 14(2)-(5)](../acts/eu-consumer.md#eaa-14-2-5), [EAA 14(8)](../acts/eu-consumer.md#eaa-14-8)
 
 ## Tell us
 

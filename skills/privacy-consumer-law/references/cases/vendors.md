@@ -39,7 +39,7 @@ Generated from the data files: do not edit.
   - Do: Choose cloud vendors that adhere to an approved code, or adhere yourself; it does not by itself allow transfers outside the EEA.
   - Belgian Data Protection Authority, after EDPB Opinion 16/2021, Decision 05/2021 · GDPR Art. 28, 40 and 41 · [source](https://www.dataprotectionauthority.be/citizen/the-be-dpa-approves-its-first-european-code-of-conduct), read 2026-12-29
   - «The EU Cloud CoC concretizes requirements of Art. 28 GDPR (concerning the processor) – and other relevant related Articles of the GDPR – for practical implementation within the cloud market»
-- NLdigital (IT sector association, NL, 2020-08-27) `cases/west/46`
+- NLdigital (IT sector association, NL, 2020-08-27) `cases/west/45`
   - What: The AP approved the sector's Data Pro Code for processors, later with an accredited monitoring body.
   - Why: It helps IT processors meet their GDPR duties and show clients their safeguards.
   - Do: Give each client a plain data processing statement describing what your software does and how it is protected.
@@ -66,7 +66,7 @@ Generated from the data files: do not edit.
   - Do: Check the source and accuracy of contact data and audit the vendors who use it.
   - Garante per la protezione dei dati personali, Newsletter n. 549 · GDPR arts 5, 28 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10272004), read 2026-12-29
   - «30mila euro alla società incaricata del recupero del credito»
-- DPD Poland Ltd. (courier, PL, 2026-02-05), **EUR 2 728 232** [unknown] `cases/east/93`
+- DPD Poland Ltd. (courier, PL, 2026-02-05), **EUR 2 728 232** [unknown] `cases/east/92`
   - What: Outside carriers handled parcel data without processing agreements, and authorisations were generated automatically after a knowledge test. Two fines totalling EUR 2 728 232.
   - Why: Processors need a contract, and an automatic certificate is not an authorisation from the controller.
   - Do: Sign processing terms with every subcontractor that sees customer data and grant access deliberately, by role.
@@ -96,7 +96,7 @@ Generated from the data files: do not edit.
   - Do: Monitor your consent tool: an automated test that submits an opt-out and checks the tags stop, with an alert when it fails.
   - CalPrivacy (California Privacy Protection Agency) · CCPA · [source](https://cppa.ca.gov/announcements/2025/20250506.html), read 2026-12-29
   - «Failing to oversee and configure properly the technical infrastructure of its privacy portal, resulting in a failure to process consumer requests»
-- not named by the authority (investment intermediary, CZ, 2025) [unknown] `cases/east/59`
+- not named by the authority (investment intermediary, CZ, 2025) [unknown] `cases/east/58`
   - What: It processed client data passed on by an estate agent without a legal ground, told clients little, and its processor contracts missed almost every required clause.
   - Why: Every processor contract must contain the items listed in Article 28(3), and data received from a partner needs its own ground and notice.
   - Do: Use one processor agreement template with every Article 28(3) item and do not import partner contact lists without a ground and a notice.

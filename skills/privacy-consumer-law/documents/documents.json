@@ -58,13 +58,14 @@
      "title": "Health and other sensitive data",
      "if": "health",
      "say": [
-      "Which data, for which purpose, on which exception of article 9.",
-      "That it is optional, who can see it, how to take the consent back."
+      "Which data, for which purpose, on which exception of article 9, and on which ordinary basis.",
+      "If the exception is consent: that it is optional, and how to take it back. Always: who can see the data."
      ],
      "law": [
       "acts/eu-privacy/GDPR/9(1)",
       "acts/eu-privacy/GDPR/9(2)(a)",
-      "acts/eu-privacy/GDPR/7(3)"
+      "acts/eu-privacy/GDPR/7(3)",
+      "acts/eu-privacy/C-667-21/operative-part-3"
      ]
     },
     {
@@ -72,9 +73,11 @@
      "title": "Data we got from others",
      "if": "personal-data",
      "say": [
-      "Which data came from somebody else, and from whom."
+      "Which data came from somebody else, from whom, and whether the source was public.",
+      "These people read it within a month, and at the latest in the first message you send them."
      ],
      "law": [
+      "acts/eu-privacy/GDPR/14(1)-(2)",
       "acts/eu-privacy/GDPR/14(3)"
      ]
     },
@@ -125,20 +128,22 @@
       "acts/eu-privacy/GDPR/13(2)",
       "acts/eu-privacy/GDPR/12(3)",
       "acts/eu-privacy/GDPR/12(5)",
-      "acts/eu-privacy/GDPR/7(3)"
+      "acts/eu-privacy/GDPR/7(3)",
+      "acts/eu-privacy/GDPR/12(4)"
      ]
     },
     {
      "id": "object",
      "title": "You can object",
      "say": [
-      "The right to object, apart from the others and easy to see. For marketing it always works."
+      "The right to object, apart from the others and easy to see: always to marketing, and to what you do for a legitimate interest, for reasons of the person's own situation."
      ],
      "law": [
       "acts/eu-privacy/GDPR/21(4)",
-      "acts/eu-privacy/GDPR/21(2)-(3)"
+      "acts/eu-privacy/GDPR/21(2)-(3)",
+      "acts/eu-privacy/GDPR/21(1)"
      ],
-     "model": "You can say no to marketing at any time: [[where]]. We stop at once."
+     "model": "You can say no to marketing at any time: [[where]]. We stop at once. You can also object, for reasons of your own, to what we do for a legitimate interest: write to [[contact]]."
     },
     {
      "id": "machine",
@@ -150,7 +155,8 @@
      "law": [
       "acts/eu-privacy/GDPR/13(2)",
       "acts/eu-privacy/GDPR/22(1)",
-      "acts/eu-privacy/GDPR/22(2)-(3)"
+      "acts/eu-privacy/GDPR/22(2)-(3)",
+      "acts/eu-privacy/C-203-22/operative-part-1"
      ]
     },
     {
@@ -192,10 +198,12 @@
      "id": "changes",
      "title": "Changes and dates",
      "say": [
-      "The date, the version, the old versions, how changes are announced."
+      "The date and the version. That people are told directly of a change that matters, and before their data is used for a new purpose.",
+      "Keep the old versions: it is your proof."
      ],
      "law": [
-      "acts/eu-privacy/GDPR/13(3)"
+      "acts/eu-privacy/GDPR/13(3)",
+      "acts/eu-privacy/WP260/para-29"
      ]
     }
    ],
@@ -226,7 +234,7 @@
       "acts/eu-privacy/GDPR/7(3)",
       "acts/eu-privacy/EDPB-05-2020/para-39"
      ],
-     "model": "We would like to use [[purpose, for example: statistics by X]]. It is not needed to use the site. [Refuse] [Accept] [Choose]"
+     "model": "We would like to use [[purpose, for example: statistics by X]]. It is not needed to use the site. You can change your mind in [[place]]. [Refuse] [Accept] [Choose]"
     },
     {
      "id": "table",
@@ -302,13 +310,13 @@
      "title": "Health data",
      "if": "health",
      "say": [
-      "Which data, for what, who will see it. A sentence that begins with «I consent», and a yes that answers only that."
+      "Which data, for what, everybody who will see it. A sentence that begins with «I consent», and a yes that answers only that."
      ],
      "law": [
       "acts/eu-privacy/GDPR/9(2)(a)",
       "acts/forms-signatures/EDPB-05-2020/para-96-example-17"
      ],
-     "model": "I consent to [[Company]] using [[the injuries I write here]] to [[adapt my programme]]. Only [[my coach]] sees them. I can take this back in [[place]]. [No] [Yes, I consent]"
+     "model": "I consent to [[Company]] using [[the injuries I write here]] to [[adapt my programme]]. They are seen by [[my coach]]. I can take this back in [[place]]. [No] [Yes, I consent]"
     },
     {
      "id": "others",
@@ -334,7 +342,9 @@
       "acts/eu-consumer/CRD/8(8)",
       "acts/forms-signatures/Commission-2011-83/section-5.6.1",
       "acts/forms-signatures/C-234-25/operative-part",
-      "acts/eu-consumer/CRD/16(m)"
+      "acts/eu-consumer/CRD/16(m)",
+      "acts/eu-consumer/CRD/16(a)",
+      "acts/eu-consumer/CRD/14(3)"
      ],
      "model": "☐ I ask to start now, before the 14 days end. If I change my mind I pay for the days used, and once the service has been fully provided I can no longer withdraw."
     },
@@ -342,11 +352,13 @@
      "id": "proof",
      "title": "Proof",
      "say": [
-      "What is stored for each yes: person, exact text and version, time, screen, withdrawal."
+      "What is stored for each yes: person, exact text and version, time, screen, withdrawal. Nothing more than the proof needs, and deleted when nobody can ask for it any more."
      ],
      "law": [
       "acts/eu-privacy/GDPR/7(1)",
-      "acts/forms-signatures/EDPB-05-2020/para-108"
+      "acts/forms-signatures/EDPB-05-2020/para-108",
+      "acts/forms-signatures/EDPB-05-2020/para-106",
+      "acts/forms-signatures/EDPB-05-2020/para-107"
      ]
     }
    ],
@@ -474,7 +486,8 @@
      "title": "Change your mind in 14 days",
      "if": "sells",
      "say": [
-      "The right, the period, the function on the site, the model form, the refund in 14 days, what is paid if the service had started on request.",
+      "The right, the period and the day it starts (for a service the day of the contract, for goods the day they arrive), the function on the site, the model form, the refund in 14 days, what is paid if the service had started on request.",
+      "Goods: they go back within 14 days of the message. Say who pays the return; if you say nothing, you do.",
       "If an exception applies: which one and why.",
       "With a free trial: the 14 days run from the start of the trial, so say what happens in the days that are free and in those that are paid. If the trial lasts 14 days, there is nothing to pay for a withdrawal in time."
      ],
@@ -484,23 +497,28 @@
       "acts/eu-consumer/CRD/11a(1)",
       "acts/eu-consumer/CRD/13(1)",
       "acts/eu-consumer/CRD/14(3)",
-      "acts/eu-consumer/CRD/6(1)(k)"
+      "acts/eu-consumer/CRD/6(1)(k)",
+      "acts/eu-consumer/CRD/9(2)(a)(c)",
+      "acts/eu-consumer/CRD/9(2)(b)",
+      "acts/eu-consumer/CRD/14(1)",
+      "acts/eu-consumer/CRD/6(1)(i)"
      ],
-     "model": "You have 14 days to change your mind, without giving a reason. Use «[[withdraw from the contract here]]» in [[place]], the form below or any clear message. We give back everything within 14 days. If you asked us to start at once and withdraw, you pay only for the days used; free days cost nothing.",
+     "model": "You have 14 days from [[the contract / the day the goods arrive]] to change your mind, without giving a reason. Use «[[withdraw from the contract here]]» in [[place]], the form below or any clear message. We give your money back within 14 days. If you asked us to start at once, we keep only the part for the days used; free days cost nothing.",
      "official": "somewhere"
     },
     {
      "id": "changes",
      "title": "If something changes",
      "say": [
-      "The reasons that allow a change of price, service or terms, the notice, the right to leave for free. A right to change anything at any time does not hold."
+      "The reasons that allow a change of price, service or terms, the notice, the right to leave for free: for a digital service at least 30 days when the change makes it worse. A right to change anything at any time does not hold."
      ],
      "law": [
       "acts/eu-consumer/UTD/Annex-point-1(j)",
       "acts/eu-consumer/UTD/Annex-point-1(k)",
       "acts/eu-consumer/UTD/Annex-point-1(l)",
       "acts/eu-consumer/DCD/19(1)",
-      "acts/eu-consumer/DCD/19(2)"
+      "acts/eu-consumer/DCD/19(2)",
+      "acts/eu-consumer/UTD/Annex-point-2(b)"
      ]
     },
     {
@@ -508,13 +526,17 @@
      "title": "If something is wrong",
      "if": "sells",
      "say": [
-      "The legal guarantee for goods and digital products: repair or fix, price reduction, end of the contract. Never sold as a favour of yours."
+      "The legal guarantee for goods and digital products: repair or fix, price reduction, end of the contract. For goods at least two years; for a digital service as long as the contract lasts. Never sold as a favour of yours.",
+      "For goods the reminder uses the official EU notice."
      ],
      "law": [
       "acts/eu-consumer/DCD/14(3)",
       "acts/eu-consumer/DCD/14(4)",
       "acts/eu-consumer/SGD/10(1)-(3)",
-      "acts/eu-consumer/UCPD/Annex-I-point-10"
+      "acts/eu-consumer/UCPD/Annex-I-point-10",
+      "acts/eu-consumer/DCD/11(3)",
+      "acts/eu-consumer/CRD/6(1)(l)",
+      "acts/eu-consumer/CRD/6(1)(lb)"
      ]
     },
     {
@@ -533,26 +555,30 @@
      "id": "liability",
      "title": "Responsibility",
      "say": [
-      "What you answer for. Never exclude injury, death, serious fault or the rights the law gives."
+      "What you answer for. Never exclude injury or death, or what the law gives when you do not do what you promised. National law often adds serious fault: read the country page."
      ],
      "law": [
       "acts/eu-consumer/UTD/Annex-point-1(a)",
       "acts/eu-consumer/UTD/6(1)",
-      "acts/eu-consumer/CRD/25"
+      "acts/eu-consumer/CRD/25",
+      "acts/eu-consumer/UTD/Annex-point-1(b)",
+      "acts/eu-consumer/DCD/22(1)"
      ]
     },
     {
      "id": "disputes",
      "title": "Complaints, law and courts",
      "say": [
-      "How to complain and how soon you answer. The dispute body, when due. The consumer keeps the protection and the court of their own country. No link to the closed EU platform."
+      "How to complain: a postal address, an email, a phone number, and how soon you answer. The dispute body, when due. The consumer keeps the protection and the court of their own country, and the text says so next to any choice of law. No link to the closed EU platform."
      ],
      "law": [
       "acts/eu-consumer/RomeI/6(2)",
       "acts/eu-consumer/BrusselsI/18(1)",
       "acts/eu-consumer/BrusselsI/18(2)",
       "acts/eu-consumer/ADR/13(1)-(2)",
-      "acts/eu-consumer/regulation-eu-2024-3228/1"
+      "acts/eu-consumer/regulation-eu-2024-3228/1",
+      "acts/eu-consumer/Services/27(1)",
+      "acts/eu-consumer/C-191-15/Operative-part-2"
      ]
     },
     {
@@ -594,7 +620,9 @@
       "acts/eu-consumer/CRD/16(a)",
       "acts/eu-consumer/CRD/16(l)",
       "acts/eu-consumer/CRD/16(m)",
-      "acts/forms-signatures/C-234-25/operative-part"
+      "acts/forms-signatures/C-234-25/operative-part",
+      "acts/eu-consumer/CRD/16(c)",
+      "acts/eu-consumer/CRD/16(d)-(e)"
      ]
     },
     {
@@ -637,13 +665,13 @@
      "id": "receipt",
      "title": "Receipt",
      "say": [
-      "What was withdrawn, the date and the time received, what is refunded and by when."
+      "What the person wrote, the date and the time received: the law wants these on something they can keep. Then what is refunded and by when."
      ],
      "law": [
       "acts/eu-consumer/CRD/11a(4)",
       "acts/eu-consumer/CRD/13(1)"
      ],
-     "model": "We received your withdrawal from [[contract]] on [[date]] at [[time]]. We will refund [[amount]] to [[means of payment]] by [[date]]."
+     "model": "We received your withdrawal from [[contract]] on [[date]] at [[time]]. You wrote: [[the statement]]. We will refund [[amount]] to [[means of payment]] by [[date]]."
     }
    ],
    "for_public": true
@@ -701,10 +729,11 @@
      "id": "cancelled",
      "title": "Receipt of the cancellation",
      "say": [
-      "Received on, ends on, last payment, what happens to the data."
+      "Received on, ends on, last payment, what happens to the data. Practice everywhere, law in some countries: Germany wants it at once and in text."
      ],
      "law": [
-      "acts/eu-consumer/UCPD/9(d)"
+      "acts/eu-consumer/UCPD/9(d)",
+      "europe/de/BGB/312k(3)-(5)"
      ]
     }
    ],
@@ -740,13 +769,14 @@
      "id": "first-words",
      "title": "The words on the screen",
      "say": [
-      "The notice before the first answer, in the interface. This page does not replace it."
+      "The notice before the first answer, in the interface. This page does not replace it. The Commission's reading: the word «assistant» alone is not enough."
      ],
      "law": [
       "acts/eu-ai-act/AIAct/50(1)",
-      "acts/eu-ai-act/AIAct/50(5)"
+      "acts/eu-ai-act/AIAct/50(5)",
+      "acts/eu-ai-act/Guidelines-Art50/section-on-article-50(1)-paragraph-38"
      ],
-     "model": "You are writing to an automatic assistant, not to a person. It can be wrong. [Talk to a person]"
+     "model": "You are writing to an AI, not to a person. It can be wrong. [Talk to a person]"
     },
     {
      "id": "content",
@@ -803,7 +833,7 @@
    "title": "AI policy for the people who work here",
    "region": "eu",
    "for": "Staff, contractors, partners.",
-   "when": "Anybody at work uses AI, also a free account.",
+   "when": "Anybody at work uses AI, also a free account. No law asks for a paper with this name: it is the simplest way to show that staff were taught and that data is under instructions.",
    "software": [
     "ai-data",
     "ai-risk"
@@ -840,7 +870,7 @@
      "id": "forbidden",
      "title": "Never use it for this",
      "say": [
-      "The banned uses, with examples from this job: reading the mood of staff, scoring people, altering intimate images."
+      "The banned uses, with examples from this job: reading the mood of staff from their face or voice, scoring people for one thing and punishing them for another, undressing a real person in a picture."
      ],
      "law": [
       "acts/eu-ai-act/AIAct/5(1)(a)",
@@ -923,11 +953,12 @@
      "id": "instructions",
      "title": "Instructions",
      "say": [
-      "Only on documented instructions, transfers included. No use for the vendor's own purposes, training of models included."
+      "Only on documented instructions, transfers included. The vendor says so at once when an instruction seems unlawful. No use for the vendor's own purposes, training of models included."
      ],
      "law": [
       "acts/eu-privacy/GDPR/28(3)(a)",
-      "acts/eu-privacy/GDPR/28(10)"
+      "acts/eu-privacy/GDPR/28(10)",
+      "acts/eu-privacy/GDPR/28(3)(g)-(h)"
      ]
     },
     {
@@ -946,7 +977,7 @@
      "id": "subs",
      "title": "Sub-processors",
      "say": [
-      "The list, how changes are announced, how many days to object, the same duties down the chain."
+      "The list, how changes are announced, how many days to object, the same duties down the chain. The vendor answers for its own vendors."
      ],
      "law": [
       "acts/eu-privacy/GDPR/28(2)",
@@ -957,7 +988,7 @@
      "id": "help",
      "title": "Help",
      "say": [
-      "Rights requests, breaches (in how many hours), impact assessments."
+      "Rights requests, security, breaches (in how many hours), impact assessments and questions to the authority."
      ],
      "law": [
       "acts/eu-privacy/GDPR/28(3)(b)-(f)",
@@ -967,9 +998,10 @@
     },
     {
      "id": "end",
-     "title": "At the end",
+     "title": "At the end, and checks",
      "say": [
-      "Deletion or return, when, backups included, with written confirmation. Audits and information."
+      "Deletion or return, as the customer chooses, when, backups included. Written confirmation is good practice.",
+      "The information that proves all this, and audits, also by somebody the customer sends."
      ],
      "law": [
       "acts/eu-privacy/GDPR/28(3)(g)-(h)"
@@ -1050,7 +1082,8 @@
      "id": "exemption",
      "title": "Do we need it?",
      "say": [
-      "Headcount, risk, the answer, the date. Keeping it anyway is the simplest proof of everything else."
+      "Until 17 January 2027 only a company under 250 people whose processing is occasional and harmless, with no health or other special data, can do without: nearly nobody. From 18 January 2027, under 1000 people, only what is likely to be of high risk, or is the reason why an officer is compulsory, has to be recorded.",
+      "Write the answer and its date. Keeping the whole record anyway is the simplest proof of everything else."
      ],
      "law": [
       "acts/eu-privacy/GDPR/30(5)-(current-text)",
@@ -1062,7 +1095,7 @@
      "id": "controller",
      "title": "What we do for ourselves",
      "say": [
-      "For each purpose: people, data, recipients, transfers, end date, security. Your name and contacts, and the officer's."
+      "For each purpose: people, data, recipients, transfers, end date, security. Your name and contacts, those of who decides together with you, of the representative and of the officer."
      ],
      "law": [
       "acts/eu-privacy/GDPR/30(1)",
@@ -1073,7 +1106,7 @@
      "id": "processor",
      "title": "What we do for others",
      "say": [
-      "For each customer: categories of processing, transfers, security."
+      "For each customer: name and contacts, categories of processing, transfers, security. Your contacts, those of the representative and of the officer."
      ],
      "law": [
       "acts/eu-privacy/GDPR/30(2)"
@@ -1102,7 +1135,7 @@
      "id": "needed",
      "title": "Is it needed?",
      "say": [
-      "The nine criteria one by one, the three compulsory cases, the national list. The answer in writing also when it is no."
+      "The nine criteria one by one, the three compulsory cases, the national list. Write the answer also when it is no: it is the authorities' advice and your proof."
      ],
      "law": [
       "acts/eu-privacy/GDPR/35(1)",
@@ -1277,11 +1310,12 @@
      "id": "hold",
      "title": "When deletion stops",
      "say": [
-      "Only for a real claim: who decides, for which data, until when."
+      "Only for a real claim or a duty by law: who decides, for which data, until when, and on which legal basis. «We may need it in court» is not a basis by itself."
      ],
      "law": [
       "acts/eu-privacy/GDPR/17(3)",
-      "acts/eu-privacy/GDPR/18(1)-(2)"
+      "acts/eu-privacy/GDPR/18(1)-(2)",
+      "acts/eu-privacy/C-484-24/operative-part-2"
      ]
     }
    ],
@@ -1329,11 +1363,13 @@
      "id": "authority",
      "title": "Notice to the authority",
      "say": [
-      "Nature, people and records, contact, consequences, measures. Within 72 hours, in stages if needed. The link to the national form."
+      "Nature, people and records, contact, consequences, measures. Within 72 hours, in stages if needed; if later, why. The link to the national form.",
+      "A company outside the EU with no office inside writes to the authority of every country where affected people live."
      ],
      "law": [
       "acts/eu-privacy/GDPR/33(1)",
-      "acts/eu-privacy/GDPR/33(3)-(4)"
+      "acts/eu-privacy/GDPR/33(3)-(4)",
+      "acts/eu-privacy/EDPB-9-2022/section-II.C.2"
      ]
     },
     {
@@ -1343,7 +1379,8 @@
       "What happened, what it can mean for you, what we did, what you can do, who to write to. No excuses, no «we take security seriously»."
      ],
      "law": [
-      "acts/eu-privacy/GDPR/34(1)"
+      "acts/eu-privacy/GDPR/34(1)",
+      "acts/eu-privacy/GDPR/34(2)"
      ],
      "model": "On [[date]] [[what happened]]. Your [[data]] was involved. This may mean [[consequence]]. We have [[measure]]. We suggest you [[step]]. Write to [[contact]]."
     },
@@ -1356,6 +1393,20 @@
      "law": [
       "acts/eu-privacy/GDPR/33(2)",
       "acts/eu-privacy/EDPB-9-2022/para-44"
+     ]
+    },
+    {
+     "id": "product",
+     "title": "If the flaw is in an app or a device we sell",
+     "if": "device",
+     "say": [
+      "A flaw that somebody is already using, or a serious attack on the product: a first warning in 24 hours, the notification in 72, through the European reporting platform. Then the users are told.",
+      "It is a duty of its own: it is due also when no personal data was touched."
+     ],
+     "law": [
+      "acts/eu-platforms-ai-health/CRA/14(1)-(2)",
+      "acts/eu-platforms-ai-health/CRA/14(3)-(4)",
+      "acts/eu-platforms-ai-health/CRA/14(8)"
      ]
     },
     {
@@ -1390,7 +1441,7 @@
      "id": "what",
      "title": "What we use and why",
      "say": [
-      "As in the privacy notice: purpose, basis, period, recipients. Consent is almost never the basis."
+      "As in the privacy notice: who decides, purpose, basis, period, recipients, transfers, rights, complaint. Consent is almost never the basis."
      ],
      "law": [
       "acts/eu-privacy/GDPR/13(1)",
@@ -1466,14 +1517,16 @@
      "id": "parent",
      "title": "Message to the parent",
      "say": [
-      "Who the child is, what the product does, which data, what you are asking, how to say no, how to stop later."
+      "Who you are, who the child is, what the product does, which data, who sees it, what you are asking, how to say no, how to stop later, where the whole notice is."
      ],
      "law": [
       "acts/eu-privacy/GDPR/8(1)",
       "acts/eu-privacy/GDPR/8(2)",
-      "acts/forms-signatures/EDPB-05-2020/para-137-footnote-68"
+      "acts/forms-signatures/EDPB-05-2020/para-137-footnote-68",
+      "acts/forms-signatures/EDPB-05-2020/para-64",
+      "acts/eu-privacy/GDPR/7(3)"
      ],
-     "model": "[[Child's first name]] wants to use [[product]] and is under [[age]]. To do it we would use [[data]] for [[purpose]]. Are you the parent or guardian, and do you agree? [No] [Yes, I am and I agree]"
+     "model": "We are [[Company]] and we make [[product]]. [[Child's first name]] wants to use it and is under [[age]]. We would use [[data]] for [[purpose]]. It is seen by [[who]]. Are you the parent or guardian, and do you agree? [No] [Yes, I am and I agree] You can change your mind in [[place]]. All the details: [[link]]."
     },
     {
      "id": "contract",
@@ -1489,11 +1542,11 @@
      "id": "grown",
      "title": "When you grow up",
      "say": [
-      "What changes on which birthday, and what is asked again."
+      "What changes on which birthday. The parent's yes stays valid; from that day the young person can confirm it, change it or take it back, and you tell them so."
      ],
      "law": [
-      "acts/forms-signatures/EDPB-05-2020/para-110-111",
-      "acts/eu-privacy/GDPR/8(1)"
+      "acts/eu-privacy/GDPR/8(1)",
+      "acts/eu-privacy/EDPB-05-2020/paras-147-149"
      ]
     }
    ],
@@ -1527,36 +1580,52 @@
      "id": "report",
      "title": "Report something",
      "say": [
-      "Where, what to write, what happens after."
+      "Where, what to write (why it is illegal, the exact place, name and email), what happens after. No account is needed. For images of child abuse no name is asked."
      ],
      "law": [
       "acts/eu-platforms-ai-health/DSA/16(1)",
-      "acts/eu-platforms-ai-health/DSA/16(4)-(5)"
+      "acts/eu-platforms-ai-health/DSA/16(4)-(5)",
+      "acts/eu-platforms-ai-health/DSA/16(2)"
      ]
     },
     {
      "id": "decide",
      "title": "How we decide",
      "say": [
-      "People and software, the possible measures, warnings, repeated abuse."
+      "People and software, the possible measures, warnings, repeated abuse. Platforms that are not micro or small write how long a suspension lasts and what counts."
      ],
      "law": [
       "acts/eu-platforms-ai-health/DSA/14(1)",
       "acts/eu-platforms-ai-health/DSA/14(4)",
-      "acts/eu-platforms-ai-health/DSA/16(6)"
+      "acts/eu-platforms-ai-health/DSA/16(6)",
+      "acts/eu-platforms-ai-health/DSA/23(4)"
      ]
     },
     {
      "id": "reasons",
      "title": "If we act on your content",
      "say": [
-      "What you receive: measure, facts, rule, how to object."
+      "What you receive: measure, where and for how long, facts, whether somebody reported it, whether software was used, the law or the rule, how to object: with us, before an outside body, in court."
      ],
      "law": [
       "acts/eu-platforms-ai-health/DSA/17(1)",
       "acts/eu-platforms-ai-health/DSA/17(3)"
      ],
-     "model": "We [[hid / removed]] [[content]] on [[date]] because [[facts]]. This breaks [[rule]]. [[Software / a person]] noticed it and a person decided. If you disagree: [[how]], by [[date]]."
+     "model": "We [[hid / removed / suspended]] [[content or account]] on [[date]], [[until when, in which countries]], because [[facts]]. This breaks [[the law or the rule]]. [[A report / our own check]] brought it up. [[A person / software]] decided. If you disagree: [[how]], by [[date]]. You can also go to [[outside body]] or to a court."
+    },
+    {
+     "id": "complain",
+     "title": "If you disagree",
+     "say": [
+      "Micro and small platforms may leave this out, and say so.",
+      "The complaint: free, on the screen, for six months, answered by qualified people and not by software alone. The outside bodies that can settle it."
+     ],
+     "law": [
+      "acts/eu-platforms-ai-health/DSA/19(1)",
+      "acts/eu-platforms-ai-health/DSA/20(1)-(2)",
+      "acts/eu-platforms-ai-health/DSA/20(6)",
+      "acts/eu-platforms-ai-health/DSA/21(1)"
+     ]
     },
     {
      "id": "order",
@@ -1574,15 +1643,139 @@
      "id": "contact",
      "title": "Contacts",
      "say": [
-      "One for users, one for authorities, languages."
+      "One for users, one for authorities, languages. A provider outside the EU also names its representative inside it."
      ],
      "law": [
       "acts/eu-platforms-ai-health/DSA/11(1)-(3)",
-      "acts/eu-platforms-ai-health/DSA/12(1)"
+      "acts/eu-platforms-ai-health/DSA/12(1)",
+      "acts/eu-platforms-ai-health/DSA/13(1)",
+      "acts/eu-platforms-ai-health/DSA/13(4)"
+     ]
+    },
+    {
+     "id": "changes",
+     "title": "Changes to these rules",
+     "say": [
+      "How users are told of a change that matters. Services made for minors, or used mostly by them, explain the rules in words they understand."
+     ],
+     "law": [
+      "acts/eu-platforms-ai-health/DSA/14(2)",
+      "acts/eu-platforms-ai-health/DSA/14(3)"
      ]
     }
    ],
    "for_public": true
+  },
+  {
+   "id": "business-terms",
+   "title": "Terms for the businesses that sell on the platform",
+   "region": "eu",
+   "for": "Companies and professionals that reach consumers through you.",
+   "when": "Businesses established in the EU offer goods or services to consumers through your site or app, under a contract with you.",
+   "software": [
+    "ranking",
+    "sellers",
+    "moderation"
+   ],
+   "topics": [
+    "sector-duties"
+   ],
+   "sections": [
+    {
+     "id": "clear",
+     "title": "What you get and what you pay",
+     "say": [
+      "The service, the price, what happens to their name, brand and works, other channels or partners where you may show their offers. In plain words, and readable before they sign up."
+     ],
+     "law": [
+      "acts/eu-platforms-ai-health/P2B/3(1)"
+     ]
+    },
+    {
+     "id": "changes",
+     "title": "Changes",
+     "say": [
+      "Notice on something they can keep, at least 15 days before, longer when they have to adapt. They can leave before the change starts. Nothing changes backwards. A change without notice is void."
+     ],
+     "law": [
+      "acts/eu-platforms-ai-health/P2B/3(2)",
+      "acts/eu-platforms-ai-health/P2B/3(3)",
+      "acts/eu-platforms-ai-health/P2B/8(a)"
+     ],
+     "model": "We tell you by [[email]] at least [[15]] days before a change to these terms. You can end the contract before it starts."
+    },
+    {
+     "id": "suspension",
+     "title": "When we limit, suspend or close an account",
+     "say": [
+      "The reasons, listed. A message with the facts and the reason, before the measure or with it. Thirty days before an account is closed for good, with the few exceptions of the law."
+     ],
+     "law": [
+      "acts/eu-platforms-ai-health/P2B/3(1)",
+      "acts/eu-platforms-ai-health/P2B/4(1)",
+      "acts/eu-platforms-ai-health/P2B/4(2)",
+      "acts/eu-platforms-ai-health/P2B/4(3)"
+     ]
+    },
+    {
+     "id": "ranking",
+     "title": "How offers are put in order",
+     "say": [
+      "The main criteria and why they weigh more than the others. Whether paying helps, and how."
+     ],
+     "law": [
+      "acts/eu-platforms-ai-health/P2B/5(1)-(3)"
+     ]
+    },
+    {
+     "id": "our-own",
+     "title": "Our own offers",
+     "say": [
+      "Whether you also sell, and what your own offers get that the others do not. Extra goods or services added at the till, and whether the business can add its own."
+     ],
+     "law": [
+      "acts/eu-platforms-ai-health/P2B/7(1)",
+      "acts/eu-platforms-ai-health/P2B/6"
+     ]
+    },
+    {
+     "id": "data",
+     "title": "Data",
+     "say": [
+      "Which data you see, which they see, what goes to others and why, what they can still get after the contract ends. Personal data of customers also needs the arrangement or the agreement of the GDPR."
+     ],
+     "law": [
+      "acts/eu-platforms-ai-health/P2B/9",
+      "acts/eu-platforms-ai-health/P2B/8(b)-(c)",
+      "acts/eu-privacy/GDPR/26(1)-(3)",
+      "acts/eu-privacy/GDPR/28(3)"
+     ]
+    },
+    {
+     "id": "elsewhere",
+     "title": "Better prices elsewhere",
+     "say": [
+      "If you forbid them, the reasons, in public."
+     ],
+     "law": [
+      "acts/eu-platforms-ai-health/P2B/10(1)"
+     ]
+    },
+    {
+     "id": "complaints",
+     "title": "Complaints and mediators",
+     "say": [
+      "A free way to complain, answered in reasonable time, and at least two mediators by name. Small companies are exempt from both."
+     ],
+     "law": [
+      "acts/eu-platforms-ai-health/P2B/11(1)",
+      "acts/eu-platforms-ai-health/P2B/11(5)",
+      "acts/eu-platforms-ai-health/P2B/12(1)",
+      "acts/eu-platforms-ai-health/P2B/12(7)"
+     ]
+    }
+   ],
+   "for_public": false
   },
   {
    "id": "rights-replies",
@@ -1612,12 +1805,27 @@
      "id": "yes",
      "title": "Here it is",
      "say": [
-      "For access: the data and the information of article 15. For deletion: what was deleted, what stays, under which law, until when."
+      "For access: the data and the information of article 15, with the names of who received it. For correction, deletion and limitation: what was done, what stays, under which law, until when, and that whoever received the data was told. For portability: a file a machine can read."
      ],
      "law": [
       "acts/eu-privacy/GDPR/15(1)-(3)",
       "acts/eu-privacy/GDPR/17(1)",
-      "acts/eu-privacy/GDPR/17(3)"
+      "acts/eu-privacy/GDPR/17(3)",
+      "acts/eu-privacy/C-154-21/operative-part",
+      "acts/eu-privacy/GDPR/19",
+      "acts/eu-privacy/GDPR/20(1)"
+     ]
+    },
+    {
+     "id": "objection",
+     "title": "We have stopped",
+     "say": [
+      "For an objection to marketing: stopped, no reasons asked. For other objections: stopped, or the compelling reason to go on, and meanwhile the data is only stored."
+     ],
+     "law": [
+      "acts/eu-privacy/GDPR/21(1)",
+      "acts/eu-privacy/GDPR/21(2)-(3)",
+      "acts/eu-privacy/GDPR/18(1)-(2)"
      ]
     },
     {
@@ -1649,7 +1857,7 @@
    "title": "Accessibility information",
    "region": "eu",
    "for": "People with disabilities, and the authority.",
-   "when": "Consumer services covered by directive 2019/882, online shops included. Very small service companies are exempt.",
+   "when": "Consumer services covered by directive 2019/882, online shops included. A company that provides services, with fewer than 10 people and at most 2 million euros of turnover or balance sheet, is exempt.",
    "software": [
     "who-we-are"
    ],
@@ -1684,11 +1892,12 @@
      "id": "gaps",
      "title": "What does not work yet",
      "say": [
-      "Honest list, date of the fix. If the burden is out of proportion: the written assessment."
+      "Honest list, date of the fix. Tell the national authority of each country at once: a line on this page is not enough. If the burden is out of proportion: the written assessment."
      ],
      "law": [
       "acts/eu-platforms-ai-health/EAA/13(4)",
-      "acts/eu-consumer/EAA/14(2)-(5)"
+      "acts/eu-consumer/EAA/14(2)-(5)",
+      "acts/eu-consumer/EAA/14(8)"
      ]
     },
     {
@@ -1709,7 +1918,7 @@
    "title": "Do we need a data protection officer?",
    "region": "eu",
    "for": "The people who run the company.",
-   "when": "Always: the answer is written also when it is no.",
+   "when": "Always. The authorities advise writing the answer also when it is no.",
    "software": [],
    "topics": [
     "dpo"
@@ -1719,7 +1928,7 @@
      "id": "questions",
      "title": "The questions",
      "say": [
-      "Public body? Regular and systematic monitoring on a large scale at the heart of what you do? Special data on a large scale? A national rule, such as a number of staff? Facts and numbers for each."
+      "Public body? Regular and systematic monitoring on a large scale at the heart of what you do? Special data, or data on crimes, on a large scale? A national rule, such as a number of staff? Facts and numbers for each."
      ],
      "law": [
       "acts/eu-privacy/GDPR/37(1)(a)",
@@ -1782,7 +1991,8 @@
      "id": "tool",
      "title": "On what ground",
      "say": [
-      "Adequacy (for the United States: is that company on the list today?), standard clauses with the right module, or an exception, which stays an exception."
+      "Adequacy (for the United States: is that company on the list today?), standard clauses with the right module, or an exception, which stays an exception.",
+      "The 2021 clauses are written for a receiver that is not itself under the GDPR. If it is, ask the lawyer."
      ],
      "law": [
       "acts/eu-privacy/GDPR/45(1)",
@@ -1799,6 +2009,18 @@
       "Law and practice of the country for that kind of data, what encryption or pseudonyms change, the conclusion."
      ],
      "law": [
+      "acts/eu-privacy/C-311-18/operative-part-2",
+      "acts/eu-privacy/EDPB-01-2020/executive-summary"
+     ]
+    },
+    {
+     "id": "decision",
+     "title": "What we add, and the decision",
+     "say": [
+      "Encryption with keys kept here, pseudonyms, less data, clauses. Go, change or stop; who decided; when it is read again."
+     ],
+     "law": [
+      "acts/eu-privacy/EDPB-01-2020/executive-summary",
       "acts/eu-privacy/C-311-18/operative-part-2"
      ]
     }
@@ -1810,7 +2032,7 @@
    "title": "Privacy policy for people in the United States",
    "region": "us",
    "for": "Users in the states where you operate.",
-   "when": "Always: several states ask for it and the federal authority punishes one that is not true.",
+   "when": "Always. California and Nevada ask for it from nearly every site and app, twenty or so states from companies above their thresholds, and the federal authority punishes one that is not true.",
    "software": [
     "us-choices",
     "us-children",
@@ -1829,10 +2051,16 @@
      "id": "collect",
      "title": "What we collect and why",
      "say": [
-      "Categories, sources, purposes, how long. State words where the state gives them: read the page."
+      "Categories, sources, purposes, how long. State words where the state gives them: read the page.",
+      "California: the same list, short, is shown when the data is taken, and the policy covers the last 12 months."
      ],
      "law": [
-      "acts/us-federal/ftc-act/15-U.S.C.-45(a)(1)"
+      "acts/us-federal/ftc-act/15-U.S.C.-45(a)(1)",
+      "us/ca/caloppa/B&P-22575(b)(1)-(4)",
+      "us/ca/california-consumer-privacy-act/Civ.-Code-1798.100(a)",
+      "us/ca/california-consumer-privacy-act/Civ.-Code-1798.130(a)(5);-11-CCR-7011",
+      "us/nv/nevada-revised-statutes/NRS-603A.340",
+      "us/tx/texas-data-privacy-and-security/541.102(a)-541.103"
      ]
     },
     {
@@ -1843,17 +2071,27 @@
      ],
      "law": [
       "acts/us-federal/ftc-act/15-U.S.C.-45(a)(1)",
-      "acts/us-federal/HBNR/FTC-press-release-1-February-2023"
+      "acts/us-federal/HBNR/FTC-press-release-1-February-2023",
+      "us/ca/california-consumer-privacy-act/Civ.-Code-1798.120-1798.140(ad)-(ah)",
+      "us/co/colorado-privacy-act-c-r-s-6-1/6-1-1306(1)(a)(III)-6-1-1308(1)(b)",
+      "us/tx/texas-data-privacy-and-security/541.102(b)"
      ]
     },
     {
      "id": "choices",
      "title": "Your choices",
      "say": [
-      "Access, delete, correct, opt out, limit, appeal. By state, with the way to ask and the time. Browser signals and what they do."
+      "Access, delete, correct, opt out, limit, appeal. By state, with the way to ask and the time. Browser signals and what they do, «Do Not Track» included.",
+      "If data is sold or shared for adverts, the link to stop it is also on the home page."
      ],
      "law": [
-      "acts/us-federal/ftc-act/15-U.S.C.-45(a)(1)"
+      "us/ca/california-consumer-privacy-act/Civ.-Code-1798.110",
+      "us/ca/california-consumer-privacy-act/Civ.-Code-1798.105(c)",
+      "us/ca/california-consumer-privacy-act/Civ.-Code-1798.130(a)(2)-(b)",
+      "us/ca/california-consumer-privacy-act/Civ.-Code-1798.135;-11-CCR-7025(e)",
+      "us/ca/caloppa/B&P-22575(b)(5)-(6)",
+      "us/co/colorado-privacy-act-c-r-s-6-1/6-1-1306(1)-(3)",
+      "us/tx/texas-data-privacy-and-security/541.051(b)"
      ]
     },
     {
@@ -1861,11 +2099,27 @@
      "title": "Children",
      "if": "minors",
      "say": [
-      "Under 13: the full notice of the COPPA rule, or how you keep them out if the product is not for them."
+      "Under 13: the full notice of the COPPA rule, with a link at every place where a child's data is asked, and the direct message to the parent before anything is collected. Or how you keep children out, if the product is not for them."
      ],
      "law": [
       "acts/us-federal/COPPA-rule/16-CFR-312.4(d)",
-      "acts/us-federal/COPPA-rule/16-CFR-312.10"
+      "acts/us-federal/COPPA-rule/16-CFR-312.10",
+      "acts/us-federal/COPPA-rule/16-CFR-312.4(d)(1)-(2)",
+      "acts/us-federal/COPPA-rule/16-CFR-312.4(c)(1)",
+      "acts/us-federal/COPPA-rule/16-CFR-312.5(a)(1)"
+     ]
+    },
+    {
+     "id": "body",
+     "title": "Face, finger and voice",
+     "if": "biometrics",
+     "say": [
+      "What is taken, why, for how long and when it is destroyed: Illinois wants this public. The signature is asked apart, before the first scan."
+     ],
+     "law": [
+      "us/il/BIPA/740-ILCS-14/15(a)",
+      "us/il/BIPA/740-ILCS-14/15(b)",
+      "us/tx/biometric-identifiers-bus-com/503.001(b)"
      ]
     },
     {
@@ -1875,7 +2129,8 @@
       "Name, address, email, date, how changes are told. Using old data for new purposes needs more than a new date on the page."
      ],
      "law": [
-      "acts/us-federal/ftc-act/15-U.S.C.-45(a)(1)"
+      "acts/us-federal/ftc-act/15-U.S.C.-45(a)(1)",
+      "us/ca/caloppa/B&P-22575(b)(1)-(4)"
      ]
     }
    ],
@@ -1898,32 +2153,40 @@
      "id": "separate",
      "title": "A page of its own",
      "say": [
-      "Its own link, apart from the general policy, with what the state's law lists: categories, purposes, sources, sharing, rights."
+      "Its own link on the home page, apart from the general policy, with what the state's law lists: categories, purposes, sources, what is shared and with whom, rights and how to use them. Nothing outside this list without a new yes."
      ],
      "law": [
-      "acts/us-federal/HBNR/16-CFR-318.2"
+      "us/wa/MHMDA/19.373.020(1)",
+      "us/wa/MHMDA/19.373.020(1)(c)-(d)",
+      "us/wa/MHMDA/19.373.040(1)",
+      "us/nv/nevada-sb-370-2023-consumer/NRS-603A.495"
      ]
     },
     {
      "id": "consents",
      "title": "Two consents",
      "say": [
-      "To collect beyond what is needed, and to share. For selling, a signed authorisation where the state wants it."
+      "One to collect, one to share, each asked apart. Neither is needed for what the person asked you to do. For selling, a signed document of its own."
      ],
      "law": [
-      "acts/us-federal/HBNR/16-CFR-318.2-(breach-of-security)"
+      "us/wa/MHMDA/19.373.030(1)(a)",
+      "us/wa/MHMDA/19.373.030(1)(b)",
+      "us/wa/MHMDA/19.373.030(1)(c)",
+      "us/wa/MHMDA/19.373.070;-19.373.010(26)",
+      "us/nv/nevada-sb-370-2023-consumer/NRS-603A.500"
      ]
     },
     {
      "id": "breach",
      "title": "If it leaks",
      "say": [
-      "Who is told, and by when."
+      "Who is told, and by when. The federal rule asks you to do it, not to write it on this page: write it only if you will keep it. Giving health data to others without a yes counts as a leak."
      ],
      "law": [
       "acts/us-federal/HBNR/16-CFR-318.3(a)",
       "acts/us-federal/HBNR/16-CFR-318.4(a)",
-      "acts/us-federal/HBNR/16-CFR-318.6(a)"
+      "acts/us-federal/HBNR/16-CFR-318.6(a)",
+      "acts/us-federal/HBNR/16-CFR-318.2-(breach-of-security)"
      ]
     }
    ],
@@ -1954,7 +2217,9 @@
      ],
      "law": [
       "acts/us-federal/ROSCA/15-U.S.C.-8403(1)",
-      "acts/us-federal/ROSCA/15-U.S.C.-8403(2)"
+      "acts/us-federal/ROSCA/15-U.S.C.-8403(2)",
+      "us/ca/automatic-renewal-law/B&P-17601-17602(a)(1)",
+      "us/il/automatic-contract-renewal-act/815-ILCS-601/10(a)"
      ],
      "model": "Renews every [[period]] at [[price]] until you cancel. Cancel in [[place]] before [[date]]. ☐ I agree to be charged each [[period]]."
     },
@@ -1962,20 +2227,30 @@
      "id": "after",
      "title": "After the purchase",
      "say": [
-      "A copy they can keep, with the way to cancel, and the reminders of the state."
+      "A copy they can keep, with the way to cancel, and the reminders of the state. Whoever joined online leaves online."
      ],
      "law": [
-      "acts/us-federal/ROSCA/15-U.S.C.-8403(3)"
+      "acts/us-federal/ROSCA/15-U.S.C.-8403(3)",
+      "us/ca/automatic-renewal-law/B&P-17602(a)(3)",
+      "us/ca/automatic-renewal-law/B&P-17602(b)",
+      "us/ca/automatic-renewal-law/B&P-17602(d)",
+      "us/ca/automatic-renewal-law/B&P-17602(h)"
      ]
     },
     {
      "id": "membership",
      "title": "Membership contract",
      "say": [
-      "The compulsory words, sizes and rights of the state: days to cancel, moving, illness, closing."
+      "The compulsory words, sizes and rights of the state: days to cancel, longest term, moving, illness, closing. Written, with a copy given at once."
      ],
      "law": [
-      "acts/us-federal/cooling-off-rule/16-CFR-429.0(a)(4)"
+      "acts/us-federal/cooling-off-rule/16-CFR-429.0(a)(4)",
+      "us/ca/health-studio-services-contract/Civ.-Code-1812.85(b)",
+      "us/ca/health-studio-services-contract/Civ.-Code-1812.84-1812.98",
+      "us/wa/health-studio-services-act-rcw/19.142.040(9)",
+      "us/wa/health-studio-services-act-rcw/19.142.040(7)(a)-(d)",
+      "us/nv/nevada-revised-statutes/NRS-598.950",
+      "us/tx/health-spa-act-occupations-code/702.307(a)-(b)"
      ]
     },
     {
@@ -1995,6 +2270,7 @@
  "wording": [
   {
    "id": "odr",
+   "region": "eu",
    "level": "stop",
    "why": "The European platform for online disputes is closed. Take the link out.",
    "words": [
@@ -2011,82 +2287,170 @@
    "level": "stop",
    "why": "Continuing, scrolling or using the product is not a consent.",
    "words": [
-    "by (?:continuing|using|browsing|accessing)[^.]{0,80}\\b(?:you|agree|accept|consent)",
-    "(?:continuando|proseguendo|navigando)[^.]{0,80}(?:accett|acconsent|consens)",
+    "by (?:continuing|using|browsing|accessing)(?![^.]{0,25}\\b(?:without|not|sans|senza|ohne|sin|sem|zonder)\\b)[^.]{0,80}\\b(?:agree|accept|consent)",
+    "(?:continuando|proseguendo|navigando)(?![^.]{0,25}\\b(?:without|not|sans|senza|ohne|sin|sem|zonder)\\b)[^.]{0,80}(?:accett|acconsent|consens)",
     "(?:weitere|fortgesetzte) (?:Nutzung|Surfen)[^.]{0,80}(?:zu|einverstanden|akzeptier)",
-    "en (?:poursuivant|continuant)[^.]{0,80}(?:accept|consent)",
-    "(?:si|al) (?:contin[uú]a|sigue|seguir|continuar|navegar)[^.]{0,80}(?:acept|consent|consient)",
-    "ao (?:continuar|navegar|utilizar)[^.]{0,80}(?:aceit|consent|concord)",
+    "en (?:poursuivant|continuant)(?![^.]{0,25}\\b(?:without|not|sans|senza|ohne|sin|sem|zonder)\\b)[^.]{0,80}(?:accept|consent)",
+    "(?:si|al) (?:contin[uú]a|sigue|seguir|continuar|navegar)(?![^.]{0,25}\\b(?:without|not|sans|senza|ohne|sin|sem|zonder)\\b)[^.]{0,80}(?:acept|consent|consient)",
+    "ao (?:continuar|navegar|utilizar)(?![^.]{0,25}\\b(?:without|not|sans|senza|ohne|sin|sem|zonder)\\b)[^.]{0,80}(?:aceit|consent|concord)",
     "door (?:verder|gebruik)[^.]{0,80}(?:akkoord|accepte|toestem)"
    ],
    "law": [
     "acts/eu-privacy/GDPR-recitals/recital-32",
-    "acts/eu-privacy/GDPR/4(11)"
+    "acts/eu-privacy/GDPR/4(11)",
+    "acts/forms-signatures/C-673-17/para-58-59"
    ]
   },
   {
    "id": "consent-in-terms",
    "level": "stop",
-   "why": "A consent hidden in the terms or in the notice is not a consent. Ask for it apart.",
+   "why": "A consent hidden in the terms, in the notice or in the sign-up is not a consent. Ask for it apart.",
    "words": [
-    "by accepting (?:these|the|our) (?:terms|conditions|policy|privacy)[^.]{0,120}(?:consent|marketing|newsletter|personal data)",
+    "by accepting (?:these|the|our) (?:terms|conditions|policy|privacy)[^.]{0,120}(?:consent|marketing|newsletter|(?:agree|authori[sz]e)[^.]{0,60}personal data)",
     "accettando (?:i|le|la|questi|queste|i presenti)[^.]{0,120}(?:acconsent|consenso|marketing|newsletter|trattamento)",
     "mit (?:der )?(?:Annahme|Zustimmung)[^.]{0,80}(?:AGB|Bedingungen)[^.]{0,80}(?:willig|Werbung|Newsletter)",
     "en acceptant (?:les|ces|nos)[^.]{0,120}(?:consent|marketing|newsletter|données)",
-    "al aceptar (?:las|los|estas|estos|nuestr)[^.]{0,120}(?:consient|marketing|bolet|datos)"
+    "al aceptar (?:las|los|estas|estos|nuestr)[^.]{0,120}(?:consient|marketing|bolet|datos)",
+    "by (?:signing up|registering|creating an account|buying|ordering|booking|joining)(?! (?:to|for) (?:the|our) newsletter)[^.]{0,80}(?:agree|consent|accept)[^.]{0,60}(?:receiv|marketing|newsletter|offers|promot)",
+    "(?:registrandoti|registrandosi|iscrivendoti|iscrivendosi|creando un account|acquistando|ordinando|prenotando)(?! alla (?:nostra )?newsletter)[^.]{0,80}(?:accett|acconsent|autorizz)[^.]{0,60}(?:ricever|marketing|newsletter|offerte|promozion|comunicazioni commerciali)",
+    "mit (?:der|deiner|Ihrer) (?:Registrierung|Anmeldung|Bestellung|Buchung)(?! (?:zum|für den) Newsletter)[^.]{0,80}(?:einverstanden|stimm|willig)[^.]{0,60}(?:Werbung|Newsletter|Angebote)",
+    "en (?:vous inscrivant|t['’]inscrivant|créant un compte|commandant|réservant)(?! à (?:la|notre) newsletter)[^.]{0,80}(?:accept|consent)[^.]{0,60}(?:recevoir|newsletter|offres|promotion)",
+    "al (?:registrar\\w+|crear (?:una|tu|su) cuenta|comprar|reservar|hacer (?:un|el|tu|su) pedido)[^.]{0,80}(?:acept|consient|autoriz)[^.]{0,60}(?:recibir|bolet|ofertas|promocion|marketing)"
    ],
    "law": [
+    "acts/eu-privacy/GDPR/7(2)",
+    "acts/forms-signatures/EDPB-05-2020/para-81",
+    "acts/forms-signatures/C-673-17/para-58-59"
+   ]
+  },
+  {
+   "id": "accept-the-notice",
+   "level": "read",
+   "why": "A privacy notice informs. Nobody has to accept it. Write «Here is how we use your data».",
+   "words": [
+    "\\b(?:accept(?:ed|ing)?|agree (?:to|with)|consent to)\\b[^.]{0,40}privacy (?:policy|notice|statement)",
+    "(?:accett\\w+|acconsent\\w+)[^.]{0,40}(?:informativa|privacy policy)",
+    "(?:akzeptier|stimm)\\w*[^.]{0,40}Datenschutz(?:erklärung|hinweis|bestimmung|richtlinie)|Datenschutz(?:erklärung|hinweis|bestimmung|richtlinie)\\w*[^.]{0,30}(?:akzeptier|einverstanden|stimme)",
+    "accept\\w*[^.]{0,40}politique de (?:confidentialité|protection)",
+    "acept\\w*[^.]{0,40}(?:política|aviso) de privacidad",
+    "aceit\\w*[^.]{0,40}(?:política|aviso) de privacidade"
+   ],
+   "law": [
+    "acts/forms-signatures/GDPR/13(1)",
     "acts/eu-privacy/GDPR/7(2)"
    ]
   },
   {
+   "id": "unnamed-partners",
+   "level": "read",
+   "why": "Which ones? A yes to companies without a name does not count for them, and the notice at least says their kind.",
+   "words": [
+    "\\b(?:our|trusted|selected|third[- ]party|carefully chosen|commercial|marketing) partners\\b",
+    "(?:nostri|terzi|selezionati) partner\\b|partner (?:selezionati|commerciali|terzi|di fiducia)",
+    "(?:unsere[nr]?|ausgewählte[nr]?|vertrauenswürdige[nr]?) Partner",
+    "nos partenaires|partenaires (?:commerciaux|de confiance|sélectionnés)",
+    "nuestros partners|socios (?:comerciales|de confianza|seleccionados)",
+    "nossos parceiros|parceiros (?:comerciais|de confiança|selecionados)"
+   ],
+   "law": [
+    "acts/forms-signatures/EDPB-05-2020/para-65",
+    "acts/eu-privacy/GDPR/13(1)"
+   ]
+  },
+  {
    "id": "change-anytime",
+   "region": "eu",
    "level": "stop",
    "why": "You cannot keep the right to change everything when you like. Say the reasons, the notice and the free way out.",
    "words": [
-    "(?:may|can|reserve[^.]{0,30}right to)[^.]{0,60}(?:chang|modif|amend|updat)[^.]{0,80}(?:at any time|without (?:prior )?notice|sole discretion)",
-    "(?:modific|aggiorn|variar|cambiar)[^.]{0,80}(?:in qualsiasi momento|in ogni momento|senza (?:alcun )?preavviso|a (?:sua|nostra|propria) discrezione)",
-    "(?:in qualsiasi momento|senza preavviso)[^.]{0,60}(?:modific|variar|cambiar)",
-    "jederzeit[^.]{0,60}(?:ändern|anzupassen|anpassen)",
-    "(?:modifier|changer)[^.]{0,80}(?:à tout moment|sans préavis)",
-    "(?:modificar|cambiar)[^.]{0,80}(?:en cualquier momento|sin previo aviso)",
-    "(?:alterar|modificar)[^.]{0,80}(?:a qualquer momento|sem aviso prévio)"
+    "\\b(?:we|company|provider|operator|seller)\\b(?:(?!\\byou\\b)[^.]){0,40}\\b(?:may|can|might|could|reserves?)\\b(?:(?!\\byou\\b)[^.]){0,80}(?:chang|modif|amend|updat|revis)(?:(?!\\byou\\b)[^.]){0,80}(?:at any time|without (?:prior )?notice|sole discretion)",
+    "\\b(?:we|company|provider|operator|seller)\\b(?:(?!\\byou\\b)[^.]){0,40}\\b(?:may|can|might|could|reserves?)\\b(?:(?!\\byou\\b)[^.]){0,60}(?:at any time|without (?:prior )?notice|sole discretion)(?:(?!\\byou\\b)[^.]){0,60}(?:chang|modif|amend|updat|revis)",
+    "\\b(?:terms|conditions|notice|policy|prices?|fees)\\b(?:(?!\\byou\\b)[^.]){0,30}\\b(?:may|can|might|could)\\b(?:(?!\\byou\\b)[^.]){0,20}(?:chang|modif|amend|updat|revis)(?:(?!\\byou\\b)[^.]){0,80}(?:at any time|without (?:prior )?notice|sole discretion)",
+    "(?:riserv\\w+|possiamo|potremo|(?:società|titolare|fornitore|gestore|azienda|palestra)\\b[^.]{0,30}\\b(?:può|potrà)|(?:condizioni|termini|prezz\\w+|informativa|serviz\\w+)\\b[^.]{0,30}\\b(?:può|possono|potrà|potranno)\\b)(?:(?!\\b(?:puoi|potrai|potete|lei può)\\b)[^.]){0,80}(?:modific|aggiorn|variar|cambiar|cambiat|variat)(?:(?!\\b(?:puoi|potrai|potete|lei può)\\b)[^.]){0,80}(?:in qualsiasi momento|in ogni momento|senza (?:alcun )?preavviso|a (?:sua|nostra|propria) discrezione)",
+    "(?:riserv\\w+|possiamo|potremo|(?:società|titolare|fornitore|gestore|azienda|palestra)\\b[^.]{0,30}\\b(?:può|potrà)|(?:condizioni|termini|prezz\\w+|informativa|serviz\\w+)\\b[^.]{0,30}\\b(?:può|possono|potrà|potranno)\\b)(?:(?!\\b(?:puoi|potrai|potete|lei può)\\b)[^.]){0,60}(?:in qualsiasi momento|in ogni momento|senza (?:alcun )?preavviso|a (?:sua|nostra|propria) discrezione)(?:(?!\\b(?:puoi|potrai|potete|lei può)\\b)[^.]){0,60}(?:modific|aggiorn|variar|cambiar|cambiat|variat)",
+    "(?:\\bwir\\b|\\buns\\b|vorbehalt\\w*|Anbieter|Betreiber|Gesellschaft|Bedingungen|\\bAGB\\b|Preise)(?:(?!\\b(?:Sie können|du kannst|können Sie|kannst du)\\b)[^.]){0,80}(?:jederzeit|ohne (?:vorherige )?Ankündigung)(?:(?!\\b(?:Sie können|du kannst|können Sie|kannst du)\\b)[^.]){0,60}(?:änder|geändert|anzupassen|anpassen|angepasst)",
+    "(?:\\bnous\\b|réserv\\w+|société|éditeur|prestataire|conditions|tarifs|prix)(?:(?!\\b(?:vous|tu)\\b)[^.]){0,80}(?:modifi|chang)(?:(?!\\b(?:vous|tu)\\b)[^.]){0,80}(?:à tout moment|sans préavis)",
+    "(?:\\bnous\\b|réserv\\w+|société|éditeur|prestataire|conditions|tarifs|prix)(?:(?!\\b(?:vous|tu)\\b)[^.]){0,60}(?:à tout moment|sans préavis)(?:(?!\\b(?:vous|tu)\\b)[^.]){0,60}(?:modifi|chang)",
+    "(?:reserva\\w*|podemos|podremos|(?:empresa|sociedad|titular|proveedor|prestador|condiciones|precios|términos)\\b[^.]{0,30}\\b(?:puede|podrá)\\w*)(?:(?!\\b(?:puedes|podrás|usted|tú)\\b)[^.]){0,80}(?:modific|cambi)(?:(?!\\b(?:puedes|podrás|usted|tú)\\b)[^.]){0,80}(?:en cualquier momento|sin previo aviso)",
+    "(?:reserv\\w+|podemos|poderemos|(?:empresa|sociedade|fornecedor|prestador|condições|preços|termos)\\b[^.]{0,30}\\bpode\\w*)(?:(?!\\b(?:você|podes|poderás)\\b)[^.]){0,80}(?:alter|modific)(?:(?!\\b(?:você|podes|poderás)\\b)[^.]){0,80}(?:a qualquer momento|sem aviso prévio)"
    ],
    "law": [
     "acts/eu-consumer/UTD/Annex-point-1(j)",
     "acts/eu-consumer/UTD/Annex-point-1(k)",
-    "acts/eu-consumer/DCD/19(1)"
+    "acts/eu-consumer/DCD/19(1)",
+    "acts/eu-consumer/UTD/Annex-point-2(b)"
    ]
   },
   {
    "id": "no-refunds",
+   "region": "eu",
    "level": "stop",
-   "why": "«No refunds» hides the withdrawal and the guarantee. Write when money goes back and when it does not, with the reason.",
+   "why": "«Never a refund» hides the withdrawal and the guarantee. Write when money goes back and when it does not, with the reason.",
    "words": [
-    "\\b(?:no refunds?|non[- ]refundable|not refundable)\\b",
-    "\\bnon (?:è |sono |saranno )?(?:rimborsabil|previst[oi] (?:alcun )?rimbors)",
-    "keine (?:Rück)?erstattung|nicht erstattungsfähig",
-    "(?:non|pas) remboursable|aucun remboursement",
-    "no (?:es |son |se )?reembols",
-    "não (?:é |são )?reembols|sem reembolso"
+    "all sales are final|(?:non[- ]refundable|not refundable|no refunds?)[^.]{0,30}(?:in (?:any|every) case|under any circumstances|for any reason|whatsoever)|(?:in no case|under no circumstances|never)[^.]{0,40}\\brefund|\\bno refunds?\\s*(?:[.!;]|$)",
+    "(?:in nessun caso|per nessun motivo|\\bmai\\b)[^.]{0,40}rimbors|rimbors[^.]{0,40}(?:in nessun caso|per nessun motivo)|\\bnon rimborsabil\\w+ in ogni caso|\\bnessun rimborso\\s*(?:[.!;]|$)",
+    "(?:in keinem Fall|niemals|unter keinen Umständen)[^.]{0,40}erstatt|erstatt[^.]{0,40}(?:in keinem Fall|unter keinen Umständen)|keine (?:Rück)?erstattung\\s*(?:[.!;]|$)",
+    "(?:en aucun cas|jamais)[^.]{0,40}rembours|rembours[^.]{0,40}en aucun cas|aucun remboursement\\s*(?:[.!;]|$)",
+    "(?:en ningún caso|nunca)[^.]{0,40}reembols|no reembols\\w+[^.]{0,30}en ningún caso|(?:sin|no hay) reembolsos?\\s*(?:[.!;]|$)",
+    "(?:em caso algum|nunca)[^.]{0,40}reembols|sem reembolso\\s*(?:[.!;]|$)"
    ],
    "law": [
     "acts/eu-consumer/CRD/9(1)",
     "acts/eu-consumer/CRD/13(1)",
+    "acts/eu-consumer/CRD/25",
+    "acts/eu-consumer/UTD/Annex-point-1(b)"
+   ]
+  },
+  {
+   "id": "non-refundable",
+   "region": "eu",
+   "level": "read",
+   "why": "True only where the law gives no withdrawal, such as a ticket with a date or goods made to measure, and never for what does not work. Say which case it is.",
+   "words": [
+    "\\bnon[- ]refundable\\b|\\bnot refundable\\b|\\bno refunds?\\b(?!\\s*(?:[.!;]|$))",
+    "\\bnon (?:è |sono |saranno )?(?:rimborsabil|previst[oi] (?:alcun )?rimbors)",
+    "nicht (?:erstattungsfähig|erstattet|rückerstattet)",
+    "\\b(?:non|pas) remboursable",
+    "\\bno (?:es |son |se )?reembols",
+    "\\bnão (?:é |são )?reembols"
+   ],
+   "law": [
+    "acts/eu-consumer/CRD/16(l)",
+    "acts/eu-consumer/CRD/16(c)",
+    "acts/eu-consumer/DCD/14(4)"
+   ]
+  },
+  {
+   "id": "lose-withdrawal",
+   "region": "eu",
+   "level": "read",
+   "why": "Lost at once only for a real download or file, with its three steps. A service, an app subscription included, keeps the right until it has been fully provided.",
+   "words": [
+    "\\b(?:los(?:e|ing)|waiv(?:e|ing)|giv(?:e|ing) up|forfeit)\\b[^.]{0,40}\\b(?:right (?:to withdraw|of withdrawal|to cancel)|withdrawal right)",
+    "(?:perd(?:o|i|e|erai|erà|ere)|rinunci\\w+)\\b[^.]{0,40}recesso",
+    "(?:verlier\\w+|erlischt|verzicht\\w*)[^.]{0,60}Widerrufsrecht|Widerrufsrecht\\w*[^.]{0,40}(?:verlier|erlischt|verzicht)",
+    "(?:perd\\w*|renonc\\w+)[^.]{0,60}droit de rétractation",
+    "(?:pierd\\w+|perder\\w*|renunci\\w+)[^.]{0,60}desistimiento"
+   ],
+   "law": [
+    "acts/forms-signatures/C-234-25/operative-part",
+    "acts/eu-consumer/CRD/16(a)",
+    "acts/eu-consumer/CRD/16(m)",
     "acts/eu-consumer/CRD/25"
    ]
   },
   {
    "id": "only-our-court",
+   "region": "eu",
    "level": "stop",
    "why": "A consumer can go to the court of their own country, and cannot be sued elsewhere.",
    "words": [
-    "exclusive(?:ly)? jurisdiction|exclusive competence|courts of [^.]{0,60}(?:shall )?(?:have )?exclusive",
-    "foro (?:competente )?(?:in via )?esclusiv|competente (?:in via esclusiva|esclusivamente)",
-    "ausschließliche[rn]? Gerichtsstand",
-    "compétence exclusive|seuls compétents",
-    "(?:jurisdicción|competencia) exclusiva|renuncia[^.]{0,40}fuero",
-    "foro exclusivo|exclusivamente competente"
+    "(?<!non-)(?<!non )(?:exclusive(?:ly)? jurisdiction|exclusive competence)(?![^.]{0,90}(?:consum|where you live|your (?:own )?country|residen|domicil|Verbraucher|Wohnsitz))|courts of [^.]{0,60}(?:shall )?(?:have )?(?<!non-)exclusive(?![^.]{0,90}(?:consum|where you live|your (?:own )?country|residen|domicil|Verbraucher|Wohnsitz))",
+    "foro (?:competente )?(?:in via )?esclusiv(?![^.]{0,90}(?:consum|where you live|your (?:own )?country|residen|domicil|Verbraucher|Wohnsitz))|competente (?:in via esclusiva|esclusivamente)(?![^.]{0,90}(?:consum|where you live|your (?:own )?country|residen|domicil|Verbraucher|Wohnsitz))",
+    "ausschließliche[rn]? Gerichtsstand(?![^.]{0,90}(?:consum|where you live|your (?:own )?country|residen|domicil|Verbraucher|Wohnsitz))",
+    "compétence exclusive(?![^.]{0,90}(?:consum|where you live|your (?:own )?country|residen|domicil|Verbraucher|Wohnsitz))|seuls compétents(?![^.]{0,90}(?:consum|where you live|your (?:own )?country|residen|domicil|Verbraucher|Wohnsitz))",
+    "(?:jurisdicción|competencia) exclusiva(?![^.]{0,90}(?:consum|where you live|your (?:own )?country|residen|domicil|Verbraucher|Wohnsitz))|renuncia[^.]{0,40}fuero",
+    "foro exclusivo(?![^.]{0,90}(?:consum|where you live|your (?:own )?country|residen|domicil|Verbraucher|Wohnsitz))|exclusivamente competente(?![^.]{0,90}(?:consum|where you live|your (?:own )?country|residen|domicil|Verbraucher|Wohnsitz))"
    ],
    "law": [
     "acts/eu-consumer/BrusselsI/18(1)",
@@ -2094,7 +2458,25 @@
    ]
   },
   {
+   "id": "our-law",
+   "region": "eu",
+   "level": "read",
+   "why": "You may choose your law only if the same sentence says that the consumer keeps the protection of the country where they live.",
+   "words": [
+    "governed by (?:the )?(?:\\w+ ){0,3}laws?\\b",
+    "(?:regolat|disciplinat|soggett)\\w+[^.]{0,20}(?:dalla|alla) legge",
+    "(?:gilt|findet|unterlieg\\w+)[^.]{0,40}(?:deutsche[sm]?|österreichische[sm]?|irische[sm]?) Recht|Recht der (?:Bundesrepublik|Republik)",
+    "(?:régi|soumis)\\w*[^.]{0,30}(?:droit|loi) (?:français|belge|luxembourgeois)",
+    "(?:se rig\\w+|sujet\\w+)[^.]{0,40}(?:ley|leyes|legislación|derecho) español"
+   ],
+   "law": [
+    "acts/eu-consumer/C-191-15/Operative-part-2",
+    "acts/eu-consumer/RomeI/6(2)"
+   ]
+  },
+  {
    "id": "no-liability",
+   "region": "eu",
    "level": "stop",
    "why": "You cannot exclude injury, death, or the rights that the law gives.",
    "words": [
@@ -2112,9 +2494,28 @@
    ]
   },
   {
+   "id": "as-is",
+   "region": "eu",
+   "level": "stop",
+   "why": "It does not bind a consumer who pays: what you sell works as promised, and as people can expect.",
+   "words": [
+    "\\b(?:provided|supplied|offered|sold|delivered)\\b[^.]{0,40}\\bas[- ]is\\b",
+    "(?:fornit|offert|vendut)\\w+[^.]{0,30}(?:così com['’]è|così come sono|nello stato in cui)",
+    "(?:bereitgestellt|verkauft|angeboten|geliefert)[^.]{0,30}wie (?:besehen|gesehen)|unter Ausschluss (?:jeglicher|der|jeder) Gewährleistung",
+    "(?:fourni|vendu|proposé)\\w*[^.]{0,30}(?:en l['’]état|tel(?:le)?s? quel)",
+    "(?:proporciona|ofrece|vende)\\w*[^.]{0,30}\\btal cual\\b"
+   ],
+   "law": [
+    "acts/eu-consumer/DCD/22(1)",
+    "acts/eu-consumer/SGD/21(1)",
+    "acts/eu-consumer/UTD/Annex-point-1(b)"
+   ]
+  },
+  {
    "id": "arbitration",
+   "region": "eu",
    "level": "read",
-   "why": "A consumer in the EU is not forced into private arbitration. In the United States ask the lawyer.",
+   "why": "A consumer in the EU cannot be forced into private arbitration that keeps them from the courts. In the United States ask the lawyer.",
    "words": [
     "binding arbitration|class action waiver",
     "clausola compromissoria|arbitrato",
@@ -2143,7 +2544,24 @@
    ]
   },
   {
+   "id": "maybe",
+   "level": "read",
+   "why": "Do you, or do you not? «We may» tells nobody what happens to their data.",
+   "words": [
+    "\\bwe (?:may|might|could)(?: also)? (?:use|share|collect|disclose|process|transfer|store|combine)\\b",
+    "\\bpotremmo (?:anche )?(?:usare|utilizzare|condividere|raccogliere|comunicare|trattare|trasferire)",
+    "\\bwir könn(?:t)?en[^.]{0,60}\\bDaten\\b[^.]{0,40}(?:verwenden|nutzen|weitergeben|teilen|erheben)",
+    "\\bnous (?:pourrions|sommes susceptibles)[^.]{0,20}(?:utilis|partag|collect|communiqu)",
+    "\\bpodríamos[^.]{0,20}(?:usar|utilizar|compartir|recoger|comunicar)"
+   ],
+   "law": [
+    "acts/eu-privacy/WP260/para-13",
+    "acts/eu-privacy/GDPR/12(1)"
+   ]
+  },
+  {
    "id": "unnamed-interest",
+   "region": "eu",
    "level": "read",
    "why": "Which interest? The law wants it in words.",
    "words": [
@@ -2163,7 +2581,7 @@
    "why": "Nobody can promise this, and a promise that is not true is a misleading statement.",
    "words": [
     "(?:fully|100 ?%|completely) (?:gdpr[- ])?compliant",
-    "gdpr[- ](?:certified|approved)",
+    "gdpr[- ]approved|approved by the (?:data protection )?authority",
     "100 ?% (?:secure|safe|sicur|sicher|sécuris|segur)",
     "(?:pienamente|completamente|totalmente) conform[ei]",
     "vollständig (?:DSGVO|rechts)[- ]?konform",
@@ -2171,6 +2589,23 @@
     "totalmente conforme"
    ],
    "law": [
+    "acts/eu-consumer/UCPD/6(1)"
+   ]
+  },
+  {
+   "id": "certified",
+   "level": "read",
+   "why": "A certificate exists only for a named processing, lasts three years at most and does not make the company compliant. Say which one and who gave it, or take the word out.",
+   "words": [
+    "gdpr[- ]certified|certified (?:under|for) (?:the )?gdpr",
+    "certificat\\w+ GDPR",
+    "DSGVO[- ]zertifiziert",
+    "certifié\\w* RGPD",
+    "certificad\\w+ (?:RGPD|GDPR)"
+   ],
+   "law": [
+    "acts/eu-privacy/GDPR/42(3)-(4)",
+    "acts/eu-privacy/GDPR/42(7)",
     "acts/eu-consumer/UCPD/6(1)"
    ]
   },
@@ -2235,19 +2670,37 @@
    ]
   },
   {
-   "id": "deemed-accepted",
+   "id": "silent-consent",
    "level": "stop",
-   "why": "Silence is not a yes. For a change that costs or takes something away ask for a real yes, or leave a free way out.",
+   "why": "Silence is not a consent. Ask, and wait for the yes.",
    "words": [
-    "(?:deemed|considered) (?:to have )?(?:been )?(?:accept|agree|consent)",
-    "si (?:intend|riten)\\w+ accettat",
-    "gilt[^.]{0,30}als (?:erteilt|angenommen|zugestimmt)",
-    "réputé[^.]{0,20}(?:accept|consent)",
-    "se (?:entender|considerar)[^.]{0,20}aceptad"
+    "(?:deemed|considered|taken)[^.]{0,30}\\bconsent",
+    "si (?:intend|riten|consider)\\w+[^.]{0,20}(?:prestat|acconsent|consenso)|consenso si (?:intend|riten|consider)\\w+",
+    "Einwilligung[^.]{0,40}gilt[^.]{0,30}als (?:erteilt|gegeben)|gilt[^.]{0,30}als (?:Einwilligung|eingewilligt)",
+    "réputé[^.]{0,20}consent|consentement[^.]{0,30}réputé",
+    "(?:se )?(?:entender|entiend|considera)\\w*[^.]{0,30}consentimiento|consentimiento se (?:entender|entiend|considera)"
+   ],
+   "law": [
+    "acts/eu-privacy/GDPR-recitals/recital-32",
+    "acts/eu-privacy/GDPR/4(11)"
+   ]
+  },
+  {
+   "id": "deemed-accepted",
+   "region": "eu",
+   "level": "read",
+   "why": "A change accepted by silence holds only if the contract gives a valid reason, or the contract has no end, and people get a notice in time and can leave free. Some countries want more: read the page.",
+   "words": [
+    "(?:deemed|considered) (?:to have )?(?:been )?(?:accept|agree)",
+    "si (?:intend|riten|consider)\\w+ accettat",
+    "(?:gilt|gelten)[^.]{0,30}als (?:angenommen|genehmigt|zugestimmt)",
+    "réputé[^.]{0,20}accept",
+    "se (?:entender|entiend|considera)\\w*[^.]{0,20}aceptad"
    ],
    "law": [
     "acts/eu-consumer/UTD/Annex-point-1(j)",
-    "acts/eu-privacy/GDPR-recitals/recital-32"
+    "acts/eu-consumer/UTD/Annex-point-2(b)",
+    "acts/eu-consumer/DCD/19(1)"
    ]
   },
   {

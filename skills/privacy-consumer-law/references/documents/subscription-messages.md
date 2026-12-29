@@ -38,6 +38,6 @@ Law: [UTD Annex point 1(l)](../acts/eu-consumer.md#utd-annex-point-1-l), [DCD 19
 
 `<!-- cancelled -->`
 
-- Received on, ends on, last payment, what happens to the data.
+- Received on, ends on, last payment, what happens to the data. Practice everywhere, law in some countries: Germany wants it at once and in text.
 
-Law: [UCPD 9(d)](../acts/eu-consumer.md#ucpd-9-d)
+Law: [UCPD 9(d)](../acts/eu-consumer.md#ucpd-9-d), [BGB 312k(3)-(5)](../europe/de.md#bgb-312k-3-5)

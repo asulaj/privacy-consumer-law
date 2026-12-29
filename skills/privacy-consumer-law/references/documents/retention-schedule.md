@@ -27,6 +27,6 @@ Law: [GDPR 17(1)](../acts/eu-privacy.md#gdpr-17-1), [GDPR 32(1)](../acts/eu-priv
 
 `<!-- hold -->`
 
-- Only for a real claim: who decides, for which data, until when.
+- Only for a real claim or a duty by law: who decides, for which data, until when, and on which legal basis. «We may need it in court» is not a basis by itself.
 
-Law: [GDPR 17(3)](../acts/eu-privacy.md#gdpr-17-3), [GDPR 18(1)-(2)](../acts/eu-privacy.md#gdpr-18-1-2)
+Law: [GDPR 17(3)](../acts/eu-privacy.md#gdpr-17-3), [GDPR 18(1)-(2)](../acts/eu-privacy.md#gdpr-18-1-2), [C-484-24 operative part 2](../acts/eu-privacy.md#c-484-24-operative-part-2)

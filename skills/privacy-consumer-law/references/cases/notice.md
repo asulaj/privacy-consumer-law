@@ -26,12 +26,18 @@ Generated from the data files: do not edit.
   - Do: Say who can see an application, limit internal views by role and log them.
   - Garante per la protezione dei dati personali, provv. 746 and 747 · GDPR arts 5, 13 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10310445), read 2026-12-29
   - «Poste Italiane è stata sanzionata per 48mila euro, mentre Deutsche Bank per 33mila euro»
-- SWDE (water utility call centre, BE, 2026-05-12), **EUR 86 000** [unknown] `cases/west/62`
-  - What: Calls were recorded and listened to with poor information to callers, a processor contract missing for about five years and recordings kept beyond one month.
+- SWDE (water utility call centre, BE, 2026-05-12), **EUR 86 000** [appeal pending] `cases/west/61`
+  - What: Calls were recorded and listened to with poor information to callers, a processor contract missing for about five years and no guarantee that recordings were erased within one month.
   - Why: Information depended on internet access although water is a service for everyone, and people could not object in time.
   - Do: Announce recording at the start of the call with a way to object, sign the processor terms first and delete recordings automatically.
   - APD/GBA, 102/2026 · Art. 13, 21 and 28 GDPR · [source](https://www.gegevensbeschermingsautoriteit.be/burger/de-geschillenkamer-legt-3-boetes-op), read 2026-12-29
   - «Gebrek aan transparantie ten aanzien van bellers : de GBA heeft het gebrek aan transparantie ten aanzien van bellers van wie de gesprekken zijn opgenomen en/of afgeluisterd, gesanctioneerd»
+- Posti Jakelu Oy (postal service, FI, 2025-11-03) [appeal pending] `cases/north/58`
+  - What: Opening a Posti account also opened an electronic mailbox. The court held this processing was needed for the contract and cancelled the EUR 2.4 million fine, but kept the reprimand and order because customers were not told enough about it.
+  - Why: A company may bundle its electronic services into one, but must tell people clearly what is opened for them and what follows.
+  - Do: If signing up opens a second service, say so plainly at sign-up and explain what will happen in it.
+  - Helsinki Administrative Court, 6850/2025 · GDPR, legal basis of contract and information duties · [source](https://www.tuomioistuimet.fi/ajankohtaista/tiedotteet/helsingin-hallinto-oikeus-kumosi-posti-jakelu-oylle-omaposti-palvelun-tietosuojapuutteista-maaratyn-24-miljoonan-euron-seuraamusmaksun/), read 2026-12-29
+  - «Hallinto-oikeus yhtyi tietosuojavaltuutetun näkemykseen siitä, että OmaPosti-laatikon avaamiseen ja käyttöönottoon liittyvä informointi ei ollut ollut riittävää»
 - Experian Nederland (credit scoring, NL, 2025-10-17), **EUR 2 700 000** `cases/west/36`
   - What: It built credit scores from many sources and did not always tell people their data were used.
   - Why: The use was not justified and information was missing.
@@ -50,19 +56,19 @@ Generated from the data files: do not edit.
   - Do: Before a button that shares data with a third-party app, say plainly what is collected, why and who receives it.
   - Bundesgerichtshof, I ZR 186/17 · GDPR Art. 12-13; UWG · [source](https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2025/2025059.html), read 2026-12-29
   - «ein Verstoß des Betreibers eines sozialen Netzwerks gegen die datenschutzrechtliche Verpflichtung, die Nutzer dieses Netzwerks über Umfang und Zweck der Erhebung und Verwendung ihrer personenbezogenen Daten zu unterrichten»
-- Netflix (streaming, NL, 2024-12-18), **EUR 4 750 000** [appeal pending] `cases/west/31`
+- Netflix (streaming, NL, 2024-12-18), **EUR 4 750 000** [unknown] `cases/west/31`
   - What: Between 2018 and 2020 the privacy statement and the answers to access requests did not explain clearly enough what was done with customer data.
   - Why: Information must be clear and complete.
   - Do: Write for each data type the purpose, legal basis, recipients and retention, and return the same detail in the access export.
   - AP · Art. 12-15 GDPR · [source](https://www.autoriteitpersoonsgegevens.nl/actueel/boete-netflix-voor-niet-goed-informeren-klanten), read 2026-12-29
   - «Netflix gaf klanten tussen 2018 en 2020 niet genoeg informatie over wat het bedrijf met hun persoonsgegevens doet.»
-- S.W.P. Distribution OÜ (retail, EE, 2024-05-06) [unknown] `cases/east/65`
+- S.W.P. Distribution OÜ (retail, EE, 2024-05-06) [unknown] `cases/east/64`
   - What: A shop with cameras ignored the authority's proposals. It was ordered to publish proper privacy terms and a legitimate interest analysis, cut recording retention to 72 hours and stop the cameras until done, with EUR 2 000 per unmet point.
   - Why: Privacy terms and the balancing test did not meet the GDPR and recordings were kept longer than shown to be needed.
   - Do: Give camera or log data a short, justified retention period in code and publish it with the balancing test.
   - Andmekaitse Inspektsioon, 2.1.-4/23/658-2354-8 · GDPR Art. 5, 6(1)(f), 13 · [source](https://www.aki.ee/sites/default/files/documents/2025-05/Ettekirjutus-hoiatus%20isikuandmete%20kaitse%20asjas%20eraisik%20S.W.P.%20Distribution%20O%C3%9C.pdf), read 2026-12-29
   - «muuta videosalvestite säilitustähtaega 72 tunnini»
-- Uber (ride-hailing platform, NL, 2024-01-31), **EUR 10 000 000** [unknown] `cases/west/37`
+- Uber (ride-hailing platform, NL, 2024-01-31), **EUR 10 000 000** [appeal pending] `cases/west/37`
   - What: It did not say clearly how long driver data were kept or to which countries they were sent, and exercising rights was hard.
   - Why: Transparency and easy exercise of rights are required.
   - Do: List exact retention periods and destination countries, and offer the access and deletion request inside the app.

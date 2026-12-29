@@ -95,6 +95,16 @@ class Scanner(unittest.TestCase):
             (folder / name).write_text(text, encoding="utf-8")
         return scan(folder, folder.parent / f"{folder.name}.json")
 
+    def test_recognising_a_link_is_not_using_a_vendor(self):
+        notice = {"privacy-policy.md": "# Privacy policy\nWe collect your name. Legal basis: contract. Retention: ten years.\n"}
+        for body, level in (
+            ("export function check(link: URL) {\n  return ['youtube.com', 'youtu.be'].includes(link.hostname);\n}\n", "amber"),
+            ("export function check(link: URL) {\n  return ['youtube.com', 'youtu.be'].includes(link.hostname);\n}\nexport const player = 'https://www.youtube.com/embed/';\n", "red"),
+        ):
+            found = [item["level"] for item in self.folder({**notice, "src/video.ts": body})["findings"] if item["check"] == "INFO-4" and "YouTube" in item["what"] and item["level"] != "fact"]
+            with self.subTest(level=level):
+                self.assertEqual(found, [level])
+
     def test_secrets_and_real_looking_numbers(self):
         body = "K0300203280839251746035"  # invented; the check digits are computed, because the public samples are ignored on purpose
         digits = "".join(str(int(one, 36)) for one in body + "IT00")
@@ -105,6 +115,65 @@ class Scanner(unittest.TestCase):
         self.assertTrue(any(item["check"] == "SAFE-4" and item["file"] == "b.csv" for item in reds), "a valid IBAN was not found")
         self.assertNotIn(iban, json.dumps(found))
         self.assertNotIn("4eC39HqLyjWDarjtT1zdp7dc", json.dumps(found))
+
+    def hits(self, files, *detectors):
+        """(level, detector, file) of what the scan says about some files, only for the detectors asked."""
+        return sorted({(item["level"], item["detector"], item["file"]) for item in self.folder(files)["findings"] if item["detector"] in detectors})
+
+    def test_a_consent_that_starts_on_yes(self):
+        self.assertEqual(self.hits({
+            "quiet/select.ts": "const brand = await db.brand.findUnique({ where: { id }, select: { isPlatformDefault: true, healthConsentSwitch: true } })\n",
+            "quiet/Card.kt": "val canShareWithClub: Boolean = true,\n", "quiet/Card.swift": "var canShareWithClub = true\n",
+            "loud/schema.prisma": "model User {\n  id String @id\n  marketingConsent Boolean @default(true)\n}\n", "loud/user.ts": "newsletterOptIn: { type: Boolean, default: true },\n",
+            "loud/Form.kt": "var marketingConsent by remember { mutableStateOf(true) }\n", "loud/Form.swift": "var shareWithPartners = true\n", "loud/Form.tsx": "const [newsletter, setNewsletter] = useState(true)\n",
+            "loud/users.sql": "CREATE TABLE users (id int, marketing_consent boolean NOT NULL DEFAULT true);\n",
+        }, "default-yes"), [("red", "default-yes", f"loud/{one}") for one in ("Form.kt", "Form.swift", "Form.tsx", "schema.prisma", "user.ts", "users.sql")])
+
+    def test_a_box_that_is_already_ticked(self):
+        words = "\n  <span>Send me the newsletter</span>\n"
+        self.assertEqual(self.hits({
+            "quiet/state.tsx": '<input type="checkbox" checked={checked} disabled={ busy || (!checked && left !== null) } onChange={() => pick(!checked)} />' + words,
+            "quiet/prop.tsx": "<Checkbox checked={isOn} defaultChecked={value} />" + words, "quiet/no.tsx": "<Switch defaultChecked={false} />" + words,
+            "loud/a.html": '<input type="checkbox" name="news" checked>' + words, "loud/b.tsx": "<Checkbox defaultChecked />" + words,
+            "loud/c.tsx": '<input type="checkbox" onChange={(event) => save(event)} checked={true} />' + words, "loud/d.tsx": "<Switch defaultChecked={saved ?? true} />" + words, "loud/e.vue": '<input type="checkbox" :checked="true">' + words,
+        }, "preticked"), [("red", "preticked", f"loud/{one}") for one in ("a.html", "b.tsx", "c.tsx", "d.tsx", "e.vue")])
+
+    def test_keys_that_are_public_and_keys_that_are_not(self):
+        key = "-----BEGIN " + "PRIVATE KEY-----\n" + "MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQ\n"
+        self.assertEqual(self.hits({"app/google-services.json": '{"current_key": "AIza' + "B" * 35 + '"}\n', "src/testing/chain.fixture.ts": f"export const KEY = `{key}`\n", "src/chain.ts": f"export const KEY = `{key}`\n"}, "secret", "client-key"),
+                         [("amber", "client-key", "app/google-services.json"), ("amber", "secret", "src/testing/chain.fixture.ts"), ("red", "secret", "src/chain.ts")])
+
+    def test_what_is_code_and_what_only_looks_like_it(self):
+        found = self.hits({
+            "quiet/reviews.kt": "suspend fun makePublic(id: String) = client.makePublic(id)\n", "quiet/bucket.ts": "/**\n * The public-read policy is set by operations, not here.\n */\n",
+            "quiet/scope.kt": "val scope = RequestScope.capture(tokens.accessToken, brand())\n", "quiet/log.ts": "console.log(`auth: ${secret ? 'with a secret' : 'open'}`)\n",
+            "quiet/copy.swift": "UIPasteboard.general.string = link.absoluteString\n", "quiet/CartaCard.swift": 'Text("Prenota")\n', "quiet/basketball/Match.tsx": "<button>Join</button>\n",
+            "quiet/en.json": '{\n  "a": "Only {amount} is left to pay on this invoice",\n  "b": "Privacy notice only. No acceptance requested."\n}\n', "quiet/example.ts": 'return t("settings.training_example")\n', "quiet/ns.ts": "const url = new URL(path, 'http://fake.invalid')\n",
+            "loud/bucket.ts": "await storage.bucket(name).file(path).makePublic()\n", "loud/log.ts": "console.log(`auth: ${secret}`)\n", "loud/track.ts": "posthog.capture('login', { access_token })\n", "loud/paste.swift": "let code = UIPasteboard.general.string\n",
+            "loud/CartView.tsx": "<button>Continue</button>\n", "loud/en.json": '{\n  "a": "Only 3 left in stock!",\n  "b": "I have read and accept the privacy policy"\n}\n', "loud/train.py": "training_data = load(dataset)\nmodel.train(training_data)\n",
+        }, "security", "log", "device-read", "order-button", "urgency", "accept-notice", "training")
+        self.assertEqual([one for one in found if one[2].startswith("quiet/")], [])
+        self.assertEqual({(one[1], one[2]) for one in found}, {("security", "loud/bucket.ts"), ("log", "loud/log.ts"), ("log", "loud/track.ts"), ("device-read", "loud/paste.swift"), ("order-button", "loud/CartView.tsx"),
+                                                               ("urgency", "loud/en.json"), ("accept-notice", "loud/en.json"), ("training", "loud/train.py")})
+
+    def test_documents_are_not_the_product(self):
+        page = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter">\n<link rel="preconnect" href="https://fonts.googleapis.com">\n'
+        found = self.folder({"docs/one.html": page, "docs/two.html": page, "web/index.html": page, "privacy-policy.md": "# Privacy policy\n\nWe use nothing.\n", "docs/klarna.html": '<a href="https://klarna.com/pay">x</a>\n'})["findings"]
+        fonts = [(item["file"], item["line"]) for item in found if item["detector"] == "outside-content"]
+        self.assertEqual(fonts, [("docs/one.html", 1), ("web/index.html", 1)])
+        self.assertEqual({item["file"] for item in found if item["detector"] == "undeclared-vendor"}, {"web/index.html"})
+
+    def test_the_quick_look_never_hides_a_match(self):
+        """The scanner skips a pattern when none of its words is in the file. Here every planted file is read again without that shortcut."""
+        sys.path.insert(0, str(DPO))
+        import scan as scanner
+        quick = [value for value in vars(scanner).values() if isinstance(value, scanner.Look)] + [one[2] for one in scanner.WEAK_SECURITY] + [one[1] for one in scanner.SECRETS]
+        self.assertGreater(sum(1 for one in quick if one.words), 30)
+        for file in SHOP.rglob("*"):
+            if file.is_file():
+                text = file.read_text(encoding="utf-8", errors="replace")
+                for one in quick:
+                    self.assertTrue(one.possible(text) or not one.regex.search(text), f"{one.regex.pattern[:60]} hidden in {file.name}")
 
     def test_clean_code_is_silent(self):
         found = self.folder({"sum.ts": "export const sum = (a: number, b: number) => a + b\n", "README.md": "# Sums\n\nAdds two numbers.\n"})

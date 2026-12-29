@@ -2,35 +2,31 @@
 
 Generated from the data files: do not edit.
 
-## Companies asked first: what the authority answered
-
-- not named by the authority (gyms, BE, 2025-01-23) [unknown] `cases/west/66`
-  - Asked: What must a gym show and respect before a consumer signs?
-  - What: The economy ministry answers consumers' recurring questions on fitness contracts after many complaints about renewal, cancellation and prices.
-  - Why: Prices must be readable and visible from outside; many centres signed a code of conduct with extra rules.
-  - Do: Show all membership prices publicly without requiring a visit or personal data.
-  - SPF Economie · Code of Economic Law · [source](https://news.economie.fgov.be/246211-un-corps-d-athlete-en-2025-attention-aux-contrats-de-fitness-trop-muscles/), read 2026-12-29
-  - «Les prix doivent toujours être affichés de manière lisible, visible et non équivoque.»
-
 ## Done right
 
-- not named by the authority (twelve gym chains, NL, 2015-05-22) [settled] `cases/west/59`
+- not named by the authority (gyms, BE, 2025-01-23) [unknown] `cases/west/65`
+  - What: The economy ministry published questions and answers on fitness contracts after the problems consumers reported in 2024.
+  - Why: Prices must be readable and visible from outside; many centres signed a code of conduct with extra rules.
+  - Do: Display prices where they can be read from outside the premises; if members can sign up online, show the prices on the website too.
+  - SPF Economie · Code of Economic Law · [source](https://news.economie.fgov.be/246211-un-corps-d-athlete-en-2025-attention-aux-contrats-de-fitness-trop-muscles/), read 2026-12-29
+  - «Les prix doivent toujours être affichés de manière lisible, visible et non équivoque.»
+- not named by the authority (twelve gym chains, NL, 2015-05-22) [settled] `cases/west/58`
   - What: Twelve chains with 330 sites changed terms and websites on tariffs and cancellation after ACM approached them.
   - Why: Members must know what they pay and how to cancel.
-  - Do: Show every fixed fee inside the price and state the cancellation rules before signup.
+  - Do: Show every fixed fee inside the price or right next to it and state the cancellation rules before signup.
   - ACM · Price and renewal rules · [source](https://www.acm.nl/nl/publicaties/publicatie/14258/Twaalf-sportschoolketens-passen-voorwaarden-en-website-aan), read 2026-12-29
   - «Twaalf grote landelijke sportschoolketens met in totaal 330 vestigingen passen hun voorwaarden en website aan.»
-- Fit For Free (gym chain, NL, 2015-02-09) [settled] `cases/west/58`
-  - What: The chain dropped a fee charged on withdrawal and applied the renewal and cancellation rules.
+- Fit For Free (gym chain, NL, 2015-02-09) [settled] `cases/west/57`
+  - What: After ACM objected, the chain stopped charging a fee for withdrawal in the cooling off period, showed prices more clearly and applied the renewal and cancellation rules.
   - Why: Its terms did not comply.
-  - Do: Charge nothing for withdrawal in the cooling off period and allow monthly cancellation after year one.
+  - Do: For withdrawal in the cooling off period charge nothing except the real cost of services the member expressly asked to start; after year one allow monthly cancellation.
   - ACM · Withdrawal and renewal rules · [source](https://www.acm.nl/nl/publicaties/publicatie/13817/Fit-for-Free-past-onsportieve-voorwaarden-aan), read 2026-12-29
   - «Zo stopt het bedrijf met het vragen van een vergoeding als de consument binnen de bedenktijd opzegt»
 
 ## Punished
 
-- Elkjøp (electronics retail, NO, 2026), **NOK 20 000 000** [unknown] `cases/north/21`
-  - What: Fined over its customer club: consent was not valid, new uses and legitimate interest were not properly assessed, and rights requests went unanswered. It can be appealed.
+- Elkjøp (electronics retail, NO, 2026-06-05), **NOK 20 000 000** [unknown] `cases/north/21`
+  - What: Fined over its customer club: consent was not valid, new uses and legitimate interest were not properly assessed, and rights requests were not answered in time. It could be appealed.
   - Why: Club data was used for marketing on a consent that did not meet the law.
   - Do: Do not tie checkout discounts to broad data use; give each use its own choice and answer requests on time.
   - Datatilsynet (Norway), Elkjøp decision · GDPR Art. 6, 7, 12 · [source](https://www.datatilsynet.no/en/news/news-2026/administrative-fine-imposed-on-elkjop/), read 2026-12-29
@@ -42,7 +38,7 @@ Generated from the data files: do not edit.
   - New York Attorney General · New York Health Club Services law · [source](https://ag.ny.gov/press-release/2025/attorney-general-james-secures-refunds-and-policy-changes-queens-gym-misled), read 2026-12-29
   - «Aneva Gym required customers to cancel their memberships in writing and in person, when the law requires that customers be able to make cancellations via website, email, mail, telephone, or in person.»
 - not named by the authority (fitness chain, DK, 2025-01-07), **DKK 600 000** [appeal pending] `cases/north/45`
-  - What: A fitness chain advertised free or cheap training without clearly saying that taking it up also enrolled people in a paid running membership. Both sides appealed the fine.
+  - What: A fitness chain advertised free or cheap training without clearly saying that taking it up also enrolled people in an ongoing paid membership. Both sides appealed the fine.
   - Why: Consumers were misled about signing up to a membership with at least one full month to pay.
   - Do: Show that a trial becomes a paid membership, with price and earliest exit, on the same screen as the free offer.
   - Københavns Byret (reported by Forbrugerombudsmanden), 24/04821 · Markedsføringsloven · [source](https://forbrugerombudsmanden.dk/find-sager/sager/markedsfoeringsloven/sager-efter-markedsfoeringsloven/vildledning/2404821-fitnesskaede-idoemt-boede-for-vildledende-tilbud-om-traening), read 2026-12-29

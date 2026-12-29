@@ -27,9 +27,9 @@ Generated from the data files: do not edit.
   - CalPrivacy (California Privacy Protection Agency) · CCPA; Minnesota Consumer Data Privacy Act (separate settlement) · [source](https://privacy.ca.gov/2026/11/calprivacy-and-minnesota-attorney-general-collaborate-on-privacy-enforcement-against-powersports-leader-polaris/), read 2026-12-29
   - «by engaging in multiple prohibited sales and shares after consumer opt outs, and by requiring verification of opt-out requests»
 - Xandr (online advertising, NO, 2026-10-12), **NOK 92 000 000** `cases/north/9`
-  - What: The advertising service processed and shared sensitive personal data unlawfully. It did not appeal.
-  - Why: Sensitive data was shared in the advertising chain in breach of data protection law.
-  - Do: Strip or block sensitive categories before any data enters ad bidding or data marketplaces.
+  - What: The advertising intermediary relayed data of Grindr users in Norway, including data revealing sexual orientation, to potentially thousands of companies in real-time bidding, without a legal basis. It did not appeal.
+  - Why: It could not rely on assuming that the app had collected consent: each company must itself be able to show its processing is lawful.
+  - Do: If you relay data in ad bidding, check and document your own legal basis and keep sensitive data out.
   - Datatilsynet (Norway), Xandr decision · GDPR Art. 6, 9 · [source](https://www.datatilsynet.no/en/regulations-and-tools/regulations/avgjorelser-fra-datatilsynet/2026/microsoft-company-fined-nok-92-million-for-unlawfully-sharing-personal-data/), read 2026-12-29
   - «Update 3rd November 2026 Xandr has not appealed and the decision is final.»
 - Kochava (data broker, US, 2026-05) [settled] `cases/us/5`
@@ -50,7 +50,7 @@ Generated from the data files: do not edit.
   - Do: Ask a separate, explicit opt-in before uploading contacts to any ad platform, and filter the export by it.
   - CNIL · Art. 6 GDPR · [source](https://www.cnil.fr/fr/transmission-de-donnees-un-reseau-social-des-fins-publicitaires-sanction), read 2026-12-29
   - «pour avoir transmis les données de membres de son programme de fidélité à un réseau social à des fins de ciblage publicitaire, sans consentement valable.»
-- Infobel (data broker, BE, 2025-11-27), **EUR 5 000** [reduced on appeal] `cases/west/65`
+- Infobel (data broker, BE, 2025-11-27), **EUR 5 000** [reduced on appeal] `cases/west/64`
   - What: It resold a person's contact data for direct marketing, relying on acceptance of a telecom operator's general terms.
   - Why: Accepting general terms is not consent to resale; the Market Court annulled part of the decision and set the fine at EUR 5 000 instead of EUR 40 000.
   - Do: Never bundle data resale into terms of service; require a separate opt-in that you can prove.
@@ -62,18 +62,18 @@ Generated from the data files: do not edit.
   - Do: Do not hand member lists to sponsors without consent or a documented balancing test with prior notice and objection.
   - AP · Art. 5 and 6 GDPR · [source](https://www.autoriteitpersoonsgegevens.nl/actueel/ap-en-knltb-beeindigen-zaak-rond-boete), read 2026-12-29
   - «De KNLTB erkent dat het anders had moeten handelen bij het verstrekken van persoonsgegevens van leden aan partners.»
+- Avast Software s. r. o. (security software, CZ, 2025-09-30), **CZK 351 000 000** [appeal pending] `cases/east/63`
+  - What: The company passed browsing histories of antivirus users to a sister analytics firm, treating them as anonymous. The Prague Municipal Court agreed they were personal data and the breach stood, but annulled the confirmation of the CZK 351 million fine, so the amount is not final. Avast has since lodged a cassation complaint.
+  - Why: Only parts of the identifiers had been removed, so people could still be identified by combining the data with other sources.
+  - Do: Do not call data anonymous because you stripped some identifiers; test whether rows can be linked back before sharing or selling them.
+  - Městský soud v Praze (on a fine of the Úřad pro ochranu osobních údajů), 5 A 56/2024-206 · GDPR Art. 6(1), 13 · [source](https://msp.gov.cz/documents/d/mestsky-soud-v-praze/5a_56_2024_57), read 2026-12-29
+  - «Osobní údaje tak nebyly dostatečně anonymizovány a s využitím veřejně dostupných informací či při spojení s jinými data sety mohly být subjekty údajů identifikovány»
 - not named by the authority (real estate data vendor and agencies, IT, 2025-05-30), **EUR 100 000** [unknown] `cases/south/45`
   - What: A vendor sold enriched owner lists and agencies messaged owners without consent; the vendor got EUR 100 000, agencies up to EUR 40 000.
   - Why: Marketing on bought data without valid consent.
   - Do: Do not buy lists without consent proof you can show for each person; the buyer is liable too.
   - Garante per la protezione dei dati personali, Newsletter n. 535 · GDPR arts 6, 14; Codice art. 130 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10135126), read 2026-12-29
   - «sanzionare prima la società fornitrice dei dati per 100mila euro e successivamente le prime nove agenzie coinvolte»
-- Avast Software s. r. o. (security software, CZ, 2025), **CZK 351 000 000** [annulled] `cases/east/64`
-  - What: The company passed browsing histories of antivirus users to a sister analytics firm as anonymous data. The court agreed the data were personal and the breach stood, but it cancelled the confirmation of the fine amount, so the figure is not final.
-  - Why: Only parts of the identifiers had been removed, so people could still be identified by combining the data with other sources.
-  - Do: Do not call data anonymous because you stripped some identifiers; test whether rows can be linked back before sharing or selling them.
-  - Městský soud v Praze (on a fine of the Úřad pro ochranu osobních údajů), 5 A 56/2024-206 · GDPR Art. 6(1), 13 · [source](https://msp.gov.cz/documents/d/mestsky-soud-v-praze/5a_56_2024_57), read 2026-12-29
-  - «Osobní údaje tak nebyly dostatečně anonymizovány a s využitím veřejně dostupných informací či při spojení s jinými data sety mohly být subjekty údajů identifikovány»
 - Avast (antivirus and browser extension, US, 2024-02), **USD 16 500 000** [settled] `cases/us/32`
   - What: Privacy software collected browsing history, kept it indefinitely and sold re-identifiable data to over 100 companies.
   - Why: No adequate notice or consent, and the product claimed to block tracking.

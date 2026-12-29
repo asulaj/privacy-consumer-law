@@ -4,13 +4,6 @@ Generated from the data files: do not edit.
 
 ## Companies asked first: what the authority answered
 
-- not named by the authority (rental, DK, 2023) [unknown] `cases/north/65`
-  - Asked: May terms forbid customers from posting negative reviews?
-  - What: A rental firm asked for a prior opinion, and the Ombudsman noticed a term barring customers from writing negative reviews. It found the term unfair.
-  - Why: It took away consumers' freedom to express dissatisfaction, for instance on Trustpilot.
-  - Do: Never put non-disparagement clauses in consumer terms; answer false reviews one by one instead.
-  - Forbrugerombudsmanden, Årsberetning 2023 · Markedsføringsloven § 3; Aftaleloven § 36, 38 c · [source](https://forbrugerombudsmanden.dk/media/orbbdywu/forbrugerombudsmandens-aarsberetning-2023.pdf), read 2026-12-29
-  - «virksomhedens tavshedsklausul fratog forbrugerne retten til frit at kunne ytre sig om deres utilfredshed med virksomheden og skrive negative anmeldelser»
 - Yotpo (review management software, US, 2020-11-17) [unknown] `cases/us/38`
   - Asked: Did the vendor's star-rating and sentiment filters give shops the means to suppress negative reviews?
   - What: A review software vendor was investigated over star-rating and sentiment filters that let shops hide bad reviews. Staff closed the case after it committed to guidance for shops and automatic posting of unanswered negative reviews.
@@ -49,8 +42,8 @@ Generated from the data files: do not edit.
 
 ## Punished
 
-- R4E (seller of online reviews, PL, 2026-11-12), **PLN 70 000** [appeal pending] `cases/east/8`
-  - What: It sold packages of Google Business reviews written by people who had never used the business, approved by the client before publication. A second sole trader was fined for the same.
+- R4E (seller of online reviews, PL, 2026-11-12), **PLN 70 000** [unknown] `cases/east/8`
+  - What: It sold packages of Google Business reviews written by people who had never used the business, approved by the client before publication. A sole trader selling similar services was fined separately.
   - Why: Reviews that do not come from real customers mislead consumers and hurt honest competitors; two managers were fined personally.
   - Do: Never buy, write or commission reviews. Only publish reviews linked to a verified booking or purchase, and say how you verify them.
   - UOKiK · Act on competition and consumer protection (unfair market practices) · [source](https://uokik.gov.pl/en/reviews-you-cannot-trust-further-decisions-by-the-president-of-uokik), read 2026-12-29
@@ -79,7 +72,13 @@ Generated from the data files: do not edit.
   - Do: Publish next to your reviews how you collect, check and filter them.
   - GVH, VJ/51/2022 · Hungarian Unfair Commercial Practices Act · [source](https://www.gvh.hu/en/press_room/press_releases/press-releases-2024/gymbeam-mislead-consumers-with-its-communication-the-company-pays-a-huf-100-million-fine), read 2026-12-29
   - «it did not display certain information related to the management and filtering of consumer reviews, as required by law»
-- TrendX (dropshipping webshop, NL, 2022-12-09), **EUR 100 000** [unknown] `cases/west/51`
+- not named by the authority (rental, DK, 2023) [settled] `cases/north/65`
+  - What: A rental firm's terms barred customers from writing negative reviews. The Ombudsman noticed it while handling another request from the firm, found the term unfair, and the firm removed it.
+  - Why: It took away consumers' freedom to express dissatisfaction, for instance on Trustpilot.
+  - Do: Never put non-disparagement clauses in consumer terms; answer false reviews one by one instead.
+  - Forbrugerombudsmanden, Årsberetning 2023 · Markedsføringsloven § 3; Aftaleloven § 36, 38 c · [source](https://forbrugerombudsmanden.dk/media/orbbdywu/forbrugerombudsmandens-aarsberetning-2023.pdf), read 2026-12-29
+  - «virksomhedens tavshedsklausul fratog forbrugerne retten til frit at kunne ytre sig om deres utilfredshed med virksomheden og skrive negative anmeldelser»
+- TrendX (dropshipping webshop, NL, 2022-12-09), **EUR 100 000** [unknown] `cases/west/50`
   - What: It posted fake positive reviews, hid negative ones from real customers and was unclear on delivery time.
   - Why: Consumers were misled.
   - Do: Publish all verified reviews with the same rule for good and bad, never write them yourself, and show the real delivery time.

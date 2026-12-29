@@ -736,7 +736,7 @@ Authorities: [State (Länder) data protection authorities, coordinated in the Da
   - Who: Online subscriptions
   - Law: BGH I ZR 200/25, 16 July 2026, § 312k(2) BGB · [court](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2025/I_ZR_200-25.pdf?__blob=publicationFile), read 2026-12-29
   - «hinaus keine wei- teren Angaben, Angebote oder Informationen»
-- Federal Court of Justice: a smartphone app that exchanges contract data online counts as a website, so the cancel-button duty applies in apps too. It covers only contracts where the consumer must pay money: a free sign-up or paying with personal data is not enough. `europe/de/bgh-i-zr-243-25-21-october-2026/§-312k-BGB`
+- <a id="bgh-i-zr-243-25-21-october-2026-312k-bgb"></a>Federal Court of Justice: a smartphone app that exchanges contract data online counts as a website, so the cancel-button duty applies in apps too. It covers only contracts where the consumer must pay money: a free sign-up or paying with personal data is not enough. `europe/de/bgh-i-zr-243-25-21-october-2026/§-312k-BGB`
   - Who: Apps selling subscriptions
   - Law: BGH I ZR 243/25, 21 October 2026, § 312k BGB · [court](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2025/I_ZR_243-25.pdf?__blob=publicationFile), read 2026-12-29
   - «eine Webseite im Sinne von § 312k Abs. 1 Satz 1, Abs. 2 Satz 1 BGB dar.»
@@ -745,7 +745,7 @@ Authorities: [State (Länder) data protection authorities, coordinated in the Da
   - Who: Prepaid and fixed-term plans sold online
   - Law: BGH I ZR 161/24, 22 May 2025, § 312k(1)-(2) BGB · [court](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2024/I_ZR_161-24.pdf?__blob=publicationFile), read 2026-12-29
   - «für die vertraglichen Leistungen des Unter- nehmers ein einmaliges Entgelt zu entrichten hat und der Vertrag nach der vereinbar- ten Laufzeit automatisch endet.»
-- After an online cancellation, confirm at once in text form the content, date and time received, and the end date. The consumer must be able to save the declaration with date and time. If no date is given, the contract ends at the earliest possible moment. `europe/de/BGB/312k(3)-(5)`
+- <a id="bgb-312k-3-5"></a>After an online cancellation, confirm at once in text form the content, date and time received, and the end date. The consumer must be able to save the declaration with date and time. If no date is given, the contract ends at the earliest possible moment. `europe/de/BGB/312k(3)-(5)`
   - Who: Online subscriptions
   - Law: Bürgerliches Gesetzbuch (BGB), 312k(3)-(5) · [official text](https://www.gesetze-im-internet.de/bgb/__312k.html), read 2026-12-29
   - «sofort auf elektronischem Wege in Textform zu bestätigen»
@@ -1251,12 +1251,12 @@ Authorities: [State (Länder) data protection authorities, coordinated in the Da
   - Who: Traders contracting with consumers
   - Law: EGBGB, Art. 246a § 1(1) no 6 · [official text](https://www.gesetze-im-internet.de/bgbeg/art_246a__1.html), read 2026-12-29
   - «dass der Preis auf der Grundlage einer automatisierten Entscheidungsfindung personalisiert wurde»
-- Since 20 November 2026, a score predicting how a person will behave in a contract, or whether they will pay, must not use special-category data, age, gender, name, address, social-network data or bank account movements. It must not concern minors and must rest on a recognised statistical method. `europe/de/bundesdatenschutzgesetz-bdsg/37a(1)-(2)`
+- <a id="bundesdatenschutzgesetz-bdsg-37a-1-2"></a>Since 20 November 2026, a score predicting how a person will behave in a contract, or whether they will pay, must not use special-category data, age, gender, name, address, social-network data or bank account movements. It must not concern minors and must rest on a recognised statistical method. `europe/de/bundesdatenschutzgesetz-bdsg/37a(1)-(2)`
   - Who: Businesses scoring customers or applicants for contracts
   - Law: Bundesdatenschutzgesetz (BDSG), 37a(1)-(2) · [official text](https://www.gesetze-im-internet.de/bdsg_2018/__37a.html), read 2026-12-29
   - «das Alter, das Geschlecht, der Name der betroffenen Person oder personenbezogene Daten aus der Nutzung sozialer Netzwerke»
   - Note: Start date read in the DSK decision of 26 November 2026. The scores may not be used for other purposes. Credit agencies may count only certain unpaid claims (§ 37a(3)).
-- Who builds such a score must, on request and within the GDPR time limit, explain the data and criteria used, their weight, what the score means and who received it, and keep this information for one year. The person can contest a decision and have a human decide. `europe/de/bundesdatenschutzgesetz-bdsg/37a(4)-(5)`
+- <a id="bundesdatenschutzgesetz-bdsg-37a-4-5"></a>Who builds such a score must, on request and within the GDPR time limit, explain the data and criteria used, their weight, what the score means and who received it, and keep this information for one year. The person can contest a decision and have a human decide. `europe/de/bundesdatenschutzgesetz-bdsg/37a(4)-(5)`
   - Who: Businesses scoring customers or applicants for contracts
   - Law: Bundesdatenschutzgesetz (BDSG), 37a(4)-(5) · [official text](https://www.gesetze-im-internet.de/bdsg_2018/__37a.html), read 2026-12-29
   - «Die hierfür erforderlichen Informationen sind für ein Jahr zu speichern.»

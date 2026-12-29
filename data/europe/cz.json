@@ -24,6 +24,7 @@
   "No DPO duty for businesses beyond GDPR art. 37.",
   "Online withdrawal button (§ 1830a of the Civil Code) applies from 1 January 2027; the same day new greenwashing, guarantee-notice and repair rules start.",
   "Telemarketing is opt-in: only numbers marked in a public directory as wanting marketing, or with consent.",
+  "The Digital Economy Act, signed 21 December 2026 and awaiting publication, replaces the e-mail marketing act, adds a 2-year limit on marketing to old customers and much higher fines.",
   "Standard terms that auto-renew with a too-early opt-out deadline or let the trader change rights at will are always unfair."
  ],
  "entries": [
@@ -77,10 +78,10 @@
   },
   {
    "topic": "employees",
-   "rule": "A 15-year-old who has finished compulsory schooling may bind themselves to employment; work under 15 is banned except artistic, cultural, advertising or sport activity.",
+   "rule": "A 15-year-old who has finished compulsory schooling may take a job. Younger children may only do artistic, cultural, advertising or sport activity, except 14-year-olds working in the summer holidays under set conditions.",
    "applies_to": "Minors and employers.",
    "law": "Zákon č. 89/2012 Sb., občanský zákoník",
-   "article": "34, 35",
+   "article": "34(1)-(2), 35(1)",
    "status": "in force",
    "source": "official",
    "url": "https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2012%2F89%2F2026-01-01/fragmenty?cisloStranky=0",
@@ -137,7 +138,7 @@
   },
   {
    "topic": "special-data",
-   "rule": "An employer may not require information on pregnancy, family, property, orientation, origin, union, party or church membership, or criminal record unless objectively justified.",
+   "rule": "An employer may require only information directly linked to the job. Never sexual orientation, origin, union, party or church membership; pregnancy, family, property or criminal record only if the nature of the work justifies it.",
    "applies_to": "Employers.",
    "law": "Zákon č. 262/2006 Sb., zákoník práce",
    "article": "316(4)",
@@ -221,10 +222,10 @@
   },
   {
    "topic": "privacy-sanctions",
-   "rule": "Unauthorised handling of personal data gathered in the exercise of public power, causing serious harm even by negligence, is a crime (up to 3 years; 8 in aggravated cases).",
+   "rule": "It is a crime to misuse, even negligently and causing serious harm, personal data gathered by public power, or data obtained through a job that carries a legal duty of secrecy (up to 3 years, more if aggravated).",
    "applies_to": "Anyone.",
    "law": "Zákon č. 40/2009 Sb., trestní zákoník",
-   "article": "180",
+   "article": "180(1)-(2)",
    "status": "in force",
    "source": "official",
    "url": "https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2009%2F40%2F2026-01-01/fragmenty?cisloStranky=1",
@@ -301,7 +302,8 @@
    "source": "official",
    "url": "https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2004%2F480%2F2023-03-23/fragmenty?cisloStranky=0",
    "quote": "Podrobnosti elektronického kontaktu lze za účelem šíření obchodních sdělení elektronickými prostředky využít pouze ve vztahu k uživatelům, kteří k tomu dali předchozí souhlas.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Act 480/2004 is repealed by the Digital Economy Act, signed 21 December 2026, from the 15th day after its publication (not yet published on 29 December 2026). See the adopted entries."
   },
   {
    "topic": "marketing",
@@ -313,7 +315,8 @@
    "source": "official",
    "url": "https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2004%2F480%2F2023-03-23/fragmenty?cisloStranky=0",
    "quote": "za předpokladu, že zákazník má jasnou a zřetelnou možnost jednoduchým způsobem, zdarma nebo na účet této fyzické nebo právnické osoby odmítnout souhlas",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Act 480/2004 is repealed by the Digital Economy Act, signed 21 December 2026, from the 15th day after its publication (not yet published on 29 December 2026). See the adopted entries."
   },
   {
    "topic": "marketing",
@@ -349,7 +352,8 @@
    "source": "official",
    "url": "https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2004%2F480%2F2023-03-23/fragmenty?cisloStranky=0",
    "quote": "10 000 000 Kč, jde-li o přestupek podle odstavce 2 písm. a) nebo odstavce 3 nebo 4",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Act 480/2004 is repealed by the Digital Economy Act, signed 21 December 2026, from the 15th day after its publication (not yet published on 29 December 2026). See the adopted entries."
   },
   {
    "topic": "consumer-definition",
@@ -413,10 +417,10 @@
   },
   {
    "topic": "withdrawal",
-   "rule": "14 days to withdraw from a distance or off-premises contract.",
+   "rule": "14 days to withdraw from a distance or off-premises contract, counted from the contract; for goods, from delivery.",
    "applies_to": "Consumers.",
    "law": "Zákon č. 89/2012 Sb., občanský zákoník",
-   "article": "1829(1)",
+   "article": "1829(1)-(2)",
    "status": "in force",
    "source": "official",
    "url": "https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2012%2F89%2F2026-01-01/fragmenty?cisloStranky=5",
@@ -425,7 +429,7 @@
   },
   {
    "topic": "withdrawal",
-   "rule": "If the consumer was not told of the right, they have one year after the normal period.",
+   "rule": "If the consumer was not told of the right, they have one year after the normal period. If told during that year, 14 days run from then.",
    "applies_to": "Distance and off-premises contracts.",
    "law": "Zákon č. 89/2012 Sb., občanský zákoník",
    "article": "1829(4)",
@@ -714,7 +718,7 @@
   },
   {
    "topic": "precontract",
-   "rule": "From 1 January 2027: goods sellers must show the EU harmonised legal guarantee notice, durability guarantee label, software update period and repairability data.",
+   "rule": "From 1 January 2027: goods sellers must show the EU harmonised legal guarantee notice, durability guarantee label, software update period and repairability data. The label applies only to free producer durability guarantees over 2 years; update period and repair data only if the supplier provides them.",
    "applies_to": "Traders.",
    "law": "Zákon č. 271/2026 Sb., amending the consumer act and Civil Code",
    "article": "Art. III: §§ 1811, 1820",
@@ -736,11 +740,11 @@
    "url": "https://www.zakonyprolidi.cz/cs/2026-271",
    "quote": "uvádí tvrzení, že výrobek nebo služba má díky kompenzaci emisí skleníkových plynů neutrální, snížený nebo pozitivní dopad na životní prostředí",
    "read": "2026-12-29",
-   "note": "Official e-Sbírka text of 271/2026 not yet structured."
+   "note": "Official e-Sbírka text of 271/2026 not yet structured. Products made or placed on the market by 27 September 2026 count as compliant on environmental claims and labels for 24 months."
   },
   {
    "topic": "sector-duties",
-   "rule": "Product repair act from 2027: makers of products with EU repairability requirements must repair them at a reasonable price and not block repair by software.",
+   "rule": "Product repair act from 2027: makers of products with EU repairability requirements must repair them at a reasonable price and not block repair by software. Software or hardware blocks are allowed only for legitimate, objective reasons.",
    "applies_to": "Manufacturers, importers, distributors.",
    "law": "Zákon č. 272/2026 Sb., on repair obligations",
    "article": "3, 6",
@@ -777,7 +781,7 @@
   },
   {
    "topic": "unfair-practices",
-   "rule": "A consumer harmed by an unfair practice may withdraw within 90 days or claim a price reduction.",
+   "rule": "A consumer harmed by an unfair practice may withdraw within 90 days or claim a price reduction. No withdrawal if the seller shows it would be disproportionate.",
    "applies_to": "Consumers.",
    "law": "Zákon č. 634/1992 Sb., o ochraně spotřebitele",
    "article": "5d(1)",
@@ -801,7 +805,7 @@
   },
   {
    "topic": "complaints",
-   "rule": "A defect claim must be resolved and the consumer informed within 30 days unless a longer period is agreed; else the consumer may withdraw or claim a discount.",
+   "rule": "A defect claim must be resolved and the consumer informed within 30 days unless a longer period is agreed; else the consumer may withdraw or claim a discount. Digital content and services: within a reasonable time.",
    "applies_to": "Sellers.",
    "law": "Zákon č. 634/1992 Sb., o ochraně spotřebitele",
    "article": "19(3)-(4)",
@@ -837,7 +841,7 @@
   },
   {
    "topic": "language",
-   "rule": "Written consumer information (use, price, complaints, ADR) must be in Czech.",
+   "rule": "Written information on the product, price, complaints and receipts, and the main features and trader identity, must be in Czech.",
    "applies_to": "Sellers.",
    "law": "Zákon č. 634/1992 Sb., o ochraně spotřebitele",
    "article": "11(1)",
@@ -934,29 +938,28 @@
   },
   {
    "topic": "sector-duties",
-   "rule": "Digital economy act (DSA; ČTÚ supervision) was passed on 15 December 2026 and signed on 21 December; publication was pending.",
+   "rule": "The Digital Economy Act (Czech Digital Services Act rules, telecom office ČTÚ as coordinator) was passed and signed on 21 December 2026. It applies from the 15th day after publication, which had not happened.",
    "applies_to": "Online platforms and intermediaries.",
-   "law": "Government bill on the digital economy, PSP print 69",
-   "article": "print 69",
-   "status": "proposal",
-   "source": "secondary",
-   "url": "https://arws.cz/novinky-v-arrows/provozujete-e-shop-trziste-nebo-platformu-kdo-vas-bude-kontrolovat-a-jake-pokuty-hrozi",
-   "quote": "Sněmovna senátní návrh 15. 12. 2026 odmítla a zákon potvrdila v původním znění",
+   "law": "Act on the digital economy (PSP print 69, text of the Chamber)",
+   "article": "84",
+   "status": "adopted, start date not set",
+   "source": "official",
+   "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283438",
+   "quote": "Tento zákon nabývá účinnosti patnáctým dnem po jeho vyhlášení",
    "read": "2026-12-29",
-   "note": "Signature date taken from psp.cz print 69 history; not yet in the Collection up to 320/2026. Effective date depends on publication."
+   "note": "Signature: psp.cz history of print 69. Fines under the act reach 6% of worldwide annual turnover."
   },
   {
    "topic": "ai",
-   "rule": "The Czech AI act (ČTÚ as main market surveillance authority) was approved by the government in November 2026 but not adopted.",
+   "rule": "Government AI bill, tabled 17 December 2026 and not adopted: market surveillance by the telecom office ČTÚ, the Czech National Bank and the data protection office ÚOOÚ.",
    "applies_to": "AI providers and deployers.",
-   "law": "Government AI bill",
-   "article": "bill",
+   "law": "Government bill implementing the AI Act (PSP print 387)",
+   "article": "3(1)",
    "status": "proposal",
-   "source": "secondary",
-   "url": "https://www.ceska-justice.cz/2026/11/cesky-zakon-ai-pravo-digitalizace/",
-   "quote": "Návrh zákona adaptující českou právní úpravu evropského aktu o umělé inteligenci schválila vláda až letos 9. listopadu.",
-   "read": "2026-12-29",
-   "note": "News report; no PSP print number found as of 19 November 2026."
+   "source": "official",
+   "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=284319",
+   "quote": "Orgány dozoru nad trhem podle čl. 70 odst. 1 nařízení o umělé inteligenci jsou Český telekomunikační úřad, Česká národní banka a Úřad pro ochranu osobních údajů",
+   "read": "2026-12-29"
   },
   {
    "topic": "consumer-sanctions",
@@ -1016,7 +1019,8 @@
    "source": "official",
    "url": "https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2004%2F480%2F2023-03-23/fragmenty?cisloStranky=0",
    "quote": "pro šíření obchodních sdělení podle § 7 Úřad pro ochranu osobních údajů",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Act 480/2004 is repealed by the Digital Economy Act, signed 21 December 2026, from the 15th day after its publication (not yet published on 29 December 2026). See the adopted entries."
   },
   {
    "topic": "authorities",
@@ -1028,6 +1032,114 @@
    "source": "official",
    "url": "https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2023%2F424%2F2026-12-03/fragmenty?cisloStranky=0",
    "quote": "Orgánem dozoru nad dodržováním povinností stanovených tímto zákonem pro služby je Česká obchodní inspekce",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "30 days, not 14, to withdraw from contracts made on a trader's sales trip or an unrequested visit to the consumer's home.",
+   "applies_to": "Off-premises sales, including door to door.",
+   "law": "Zákon č. 89/2012 Sb., občanský zákoník",
+   "article": "1829a",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2012%2F89%2F2026-01-01/fragmenty?cisloStranky=6",
+   "quote": "platí namísto lhůty čtrnácti dnů podle § 1829 lhůta třiceti dnů",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "No withdrawal once a service is fully performed; for paid services only if it started with prior express consent and the consumer was told the right would be lost.",
+   "applies_to": "Services.",
+   "law": "Zákon č. 89/2012 Sb., občanský zákoník",
+   "article": "1837(a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2012%2F89%2F2026-01-01/fragmenty?cisloStranky=6",
+   "quote": "o poskytování služeb, jestliže byly v plném rozsahu poskytnuty; v případě plnění za úplatu, pouze pokud započalo s předchozím výslovným souhlasem spotřebitele",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "A consumer may withdraw by any clear statement. If the site offers an online form, the trader must confirm receipt in text form without delay.",
+   "applies_to": "Traders with online forms.",
+   "law": "Zákon č. 89/2012 Sb., občanský zákoník",
+   "article": "1830(1)-(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2012%2F89%2F2026-01-01/fragmenty?cisloStranky=6",
+   "quote": "potvrdí spotřebiteli bez zbytečného odkladu v textové podobě jeho přijetí",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Pestering people with marketing through electronic communications (including unwanted calls) can be fined up to CZK 50 million or 10% of net turnover, whichever is higher.",
+   "applies_to": "Companies and sole traders.",
+   "law": "Zákon č. 127/2005 Sb., o elektronických komunikacích",
+   "article": "118(1)(j), (26)(c)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2005%2F127%2F2026-12-03/fragmenty?cisloStranky=2",
+   "quote": "c) 50 000 000 Kč nebo do výše 10 % z čistého obratu pachatele přestupku dosaženého za poslední ukončené účetní období",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Once the Digital Economy Act applies, using a customer's e-mail for similar products without consent also ends 2 years after the last message (first possible expiry 24 months after the start).",
+   "applies_to": "Sellers e-mailing existing customers.",
+   "law": "Act on the digital economy (PSP print 69, text of the Chamber)",
+   "article": "10(1), 71(2)",
+   "status": "adopted, start date not set",
+   "source": "official",
+   "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283438",
+   "quote": "od zaslání posledního obchodního sdělení zákazníkovi uplynuly nejvýše 2 roky",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Under the Digital Economy Act, companies that mass- or repeatedly send commercial messages unlawfully face fines up to EUR 20 million or 4% of worldwide turnover, whichever is higher.",
+   "applies_to": "Companies and sole traders.",
+   "law": "Act on the digital economy (PSP print 69, text of the Chamber)",
+   "article": "53(2)-(5)",
+   "status": "adopted, start date not set",
+   "source": "official",
+   "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283438",
+   "quote": "částky odpovídající 20 000 000 EUR nebo, je-li pachatel přestupku podnikem podle čl. 4 bodu 18",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "The Digital Economy Act moves the Civil Code e-shop duties (steps to order, error correction, languages, terms in text form, order confirmation) to new §§ 1784a-1784d and repeals §§ 1826-1827.",
+   "applies_to": "Online contracting.",
+   "law": "Act on the digital economy (PSP print 69, text of the Chamber)",
+   "article": "80",
+   "status": "adopted, start date not set",
+   "source": "official",
+   "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283438",
+   "quote": "Využívá-li podnikatel k uzavření smlouvy elektronické prostředky, sdělí druhé straně jasně a srozumitelně předtím, než ta učiní objednávku",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "Bill: product liability would expressly cover software, and damage would include loss of non-professional data (new EU product liability directive). Not adopted.",
+   "applies_to": "Makers of software, apps and connected products.",
+   "law": "Government bill amending the Civil Code (PSP print 295)",
+   "article": "2939, 2940",
+   "status": "proposal",
+   "source": "official",
+   "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=279322",
+   "quote": "Výrobkem se rozumí též programové vybavení",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "dpia-list",
+   "rule": "Negative list: single-visit profiling on a website based on items the customer picks or views needs no DPIA, if no special or highly personal data and no targeting of vulnerable people.",
+   "applies_to": "Shops and service websites.",
+   "law": "ÚOOÚ, Seznam druhů operací zpracování (ne)podléhajících požadavku na DPIA, verze 1.0",
+   "article": "negative list, point 4",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://uoou.gov.cz/media/profesional/seznam-operaci-zpracovani-nepodlehajicich-pozadavku-na-dpia.pdf",
+   "quote": "Zpracování (operace zpracování) spojené s jednotlivou návštěvou zákazníka na webové stránce správce, a to včetně profilování zákazníka",
    "read": "2026-12-29"
   }
  ],
@@ -1048,10 +1160,10 @@
   {
    "topic": "minors-online",
    "looked_in": [
-    "https://e-sbirka.gov.cz/sb/2026/320",
-    "https://zpravy.aktualne.cz/ekonomika/snemovna-schvalila-zakon-o-digitalni-ekonomice-kvuli-zpozdeni-celi-cesko-soudnimu-rizeni/r~aaa295253f36a262c88dda25ae317ceb/"
+    "https://zpravy.aktualne.cz/ekonomika/snemovna-schvalila-zakon-o-digitalni-ekonomice-kvuli-zpozdeni-celi-cesko-soudnimu-rizeni/r~aaa295253f36a262c88dda25ae317ceb/",
+    "https://www.psp.cz/sqw/historie.sqw?o=10&t=387"
    ],
-   "note": "No statute or tabled bill setting a minimum age for social media was found; the government has voiced support for an under-15 ban only in the press."
+   "note": "No statute or tabled bill setting a minimum age for social media was found; the government has voiced support for an under-15 ban only in the press. PSP prints 70-459 showed no such bill by title on 29 December 2026."
   }
  ],
  "not_read": []

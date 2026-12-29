@@ -2,183 +2,219 @@
 
 Checked on 2026-12-29. Generated from the data files: do not edit.
 
-Authorities: [European Commission, Digital Services Act](https://digital-strategy.ec.europa.eu/en/policies/digital-services-act) (DSA enforcement for very large platforms; policy) · [Digital Services Coordinators](https://digital-strategy.ec.europa.eu/en/policies/dsa-dscs) (National DSA enforcement) · [European Commission, DMA](https://digital-markets-act.ec.europa.eu/index_en) (Digital Markets Act enforcement) · [European Commission, medical devices](https://health.ec.europa.eu/medical-devices-sector_en) (Medical devices policy and MDCG guidance) · [European Commission, EHDS](https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en) (European Health Data Space) · [ENISA](https://www.enisa.europa.eu/) (Cybersecurity, CRA vulnerability reporting) · [European Banking Authority](https://www.eba.europa.eu/) (Payment services supervision coordination) · [ERGA](https://erga-online.eu/) (Video-sharing and media regulators group)
+Authorities: [European Commission, Digital Services Act](https://digital-strategy.ec.europa.eu/en/policies/digital-services-act) (DSA enforcement for very large platforms; policy) · [Digital Services Coordinators](https://digital-strategy.ec.europa.eu/en/policies/dsa-dscs) (National DSA enforcement) · [European Commission, DMA](https://digital-markets-act.ec.europa.eu/index_en) (Digital Markets Act enforcement) · [European Commission, medical devices](https://health.ec.europa.eu/medical-devices-sector_en) (Medical devices policy and MDCG guidance) · [European Commission, EHDS](https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en) (European Health Data Space) · [ENISA](https://www.enisa.europa.eu/) (Cybersecurity, CRA vulnerability reporting) · [European Banking Authority](https://www.eba.europa.eu/) (Payment services supervision coordination) · [European Board for Media Services](https://media-board.europa.eu/index_en) (Video-sharing and media regulators group; replaced ERGA)
 
 **What surprises here**
 
 - EU platform, app store, minors, device, data and health rules; the AI Act is in a separate file (eu-ai-act.json).
 - DSA duties depend on what the service does and its size: micro and small firms are exempt from several platform duties, not from all of them.
-- Many dates are still ahead: European Health Data Space from 2027 and 2029, Cyber Resilience Act mostly from 11 December 2027, some Data Act duties in 2027.
+- New in 2026: since 11 September, exploited vulnerabilities in apps and connected products must be reported (Cyber Resilience Act); since 20 November, new consumer credit rules; since 9 December, software is covered by the new product liability directive.
+- Many dates are still ahead: other Data Act duties in 2027, identity wallet acceptance by 24 December 2027, Cyber Resilience Act in full from 11 December 2027, European Health Data Space mostly from 2027, 2029 and 2031.
 - Directives (NIS2, PSD2, consumer credit, accessibility, audiovisual, product liability) apply through national law: check the country file.
-- Entries marked proposal (KIDS Act, Digital Fairness Act, omnibus amendments, Payment Services Regulation not yet published) are not law.
+- Entries marked proposal (KIDS Act, Digital Fairness Act, omnibus amendments, medical device and NIS2 changes) are not law. The Payment Services Regulation is adopted but we found no publication in the Official Journal, so its start date is open.
 
 ## platform-type
 
 - The DSA applies to intermediary services offered to people established or located in the EU, wherever the provider is established. `acts/eu-platforms-ai-health/DSA/2(1)`
   - Who: Any provider of an intermediary service (hosting, network, caching) offered to users in the EU, any size, wherever established
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 2(1) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 2(1) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «This Regulation shall apply to intermediary services offered to recipients of the service that have their place of establishment or are located in the Union, irrespective of where the providers of those intermediary services have their place of establishment»
-- A hosting service is storage of information provided by, and at the request of, a user. Any app that stores user-uploaded content is at least this. `acts/eu-platforms-ai-health/DSA/3(g)(iii)`
+  - Note: It needs a substantial connection to the EU, see Art. 3(d)-(e). Services that are not intermediary services stay outside: Art. 2(2).
+- A hosting service is storage of information provided by, and at the request of, a user. An app that stores content for its users is at least this, for that part of what it does. `acts/eu-platforms-ai-health/DSA/3(g)(iii)`
   - Who: Any hosting service storing users' content (cloud storage, app with user content), any size
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 3(g)(iii) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 3(g)(iii) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «a ‘hosting’ service, consisting of the storage of information provided by, and at the request of, a recipient of the service»
-- A hosting service that stores and disseminates user content to the public is an online platform, unless that is only a minor, purely ancillary feature or minor functionality that cannot be used without the main service, and the integration does not circumvent the DSA. `acts/eu-platforms-ai-health/DSA/3(i)`
+- A hosting service that stores and shows user content to the public is an online platform, unless that is only a minor, purely ancillary feature or a minor function which, for objective and technical reasons, cannot be used without the main service, and it is not built in to avoid the DSA. `acts/eu-platforms-ai-health/DSA/3(i)`
   - Who: Any hosting service that shows user content to others
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 3(i) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 3(i) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «online platform’ means a hosting service that, at the request of a recipient of the service, stores and disseminates information to the public, unless that activity is a minor and purely ancillary feature of another service or a minor functionality of the principal service and, for objective and technical reasons, cannot be used without that other service»
+  - Note: Recital 13 gives an example: the comments section of an online newspaper can be such a minor feature; comments in a social network are not.
 - Dissemination to the public means making information available, at the request of the user who provided it, to a potentially unlimited number of third parties. `acts/eu-platforms-ai-health/DSA/3(k)`
   - Who: Any hosting service that shows user content to others
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 3(k) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 3(k) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «dissemination to the public’ means making information available, at the request of the recipient of the service who provided the information, to a potentially unlimited number of third parties»
-- A host is not liable for user content if it has no actual knowledge of illegality or, once it gains knowledge or awareness, acts expeditiously to remove or disable access. `acts/eu-platforms-ai-health/DSA/6(1)`
+- A host is not liable for user content if it does not know it is illegal (for damages: is not aware of facts that make it apparent) or, once it knows, acts quickly to remove it or block access. `acts/eu-platforms-ai-health/DSA/6(1)`
   - Who: Any hosting service storing users' content (cloud storage, app with user content), any size
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 6(1) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 6(1) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «does not have actual knowledge of illegal activity or illegal content and, as regards claims for damages, is not aware of facts or circumstances from which the illegal activity or illegal content is apparent; or (b) upon obtaining such knowledge or awareness, acts expeditiously to remove or to disable access to the illegal content»
-- Publish on the interface, at least every six months, the average monthly active EU users over the past six months. `acts/eu-platforms-ai-health/DSA/24(2)`
+  - Note: No shield where the user acts under your authority or control (Art. 6(2)). Courts and authorities can still order you to stop or prevent an infringement (Art. 6(4)).
+- <a id="dsa-24-2"></a>Publish on the interface, at least every six months, the average monthly active EU users over the past six months. `acts/eu-platforms-ai-health/DSA/24(2)`
   - Who: Online platform (stores and shows user content to the public); not micro or small enterprises
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 24(2) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 24(2) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «at least once every six months thereafter, providers shall publish for each online platform or online search engine, in a publicly available section of their online interface, information on the average monthly active recipients of the service in the Union»
 - Very large status applies to platforms and search engines with 45 million or more average monthly active EU users that the Commission designates. `acts/eu-platforms-ai-health/DSA/33(1)`
   - Who: Very large online platform or search engine designated by the Commission (45 million+ monthly EU users), any enterprise size
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 33(1) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 33(1) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «equal to or higher than 45 million, and which are designated as very large online platforms»
+  - Note: The extra duties of Section 5 start four months after the designation is notified (Art. 33(6)).
 - Assess systemic risks at least yearly and before launching critical features, including effects on minors, mental well-being and fundamental rights; keep supporting documents three years. `acts/eu-platforms-ai-health/DSA/34(1)-(3)`
   - Who: Very large online platform or search engine designated by the Commission (45 million+ monthly EU users), any enterprise size
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 34(1)-(3) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 34(1)-(3) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «They shall carry out the risk assessments by the date of application referred to in Article 33(6), second subparagraph, and at least once every year thereafter»
 - Put in place reasonable, proportionate, effective measures to mitigate the identified systemic risks, which may include design changes, age verification, parental controls and marking deepfakes. `acts/eu-platforms-ai-health/DSA/35(1)`
   - Who: Very large online platform or search engine designated by the Commission (45 million+ monthly EU users), any enterprise size
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 35(1) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 35(1) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall put in place reasonable, proportionate and effective mitigation measures»
 - Undergo an independent audit of DSA compliance at least once a year, at your own expense. `acts/eu-platforms-ai-health/DSA/37(1)`
   - Who: Very large online platform or search engine designated by the Commission (45 million+ monthly EU users), any enterprise size
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 37(1) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 37(1) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «at their own expense and at least once a year, to independent audits»
-- An online intermediation service is an online service that lets business users offer goods or services to consumers to facilitate direct transactions, under a contract with those business users. `acts/eu-platforms-ai-health/P2B/2(2)`
+- Being reachable from the EU is not enough. The DSA needs a substantial connection: an establishment in the EU, a significant number of users there compared with the population, or activities aimed at one or more Member States. `acts/eu-platforms-ai-health/DSA/3(d)-(e)`
+  - Who: Any provider of an intermediary service (hosting, network, caching) offered to users in the EU, any size, wherever based
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 3(d)-(e) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «a significant number of recipients of the service in one or more Member States in relation to its or their population; or … the targeting of activities towards one or more Member States»
+- Content in a group is «public» only if people are let in automatically, with no human deciding who enters. Email and private messaging are not online platforms; public groups and open channels can be. `acts/eu-platforms-ai-health/DSA/Recital-14`
+  - Who: Apps with groups, chats, communities or member areas
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Recital 14 · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «recipients of the service seeking to access the information are automatically registered or admitted without a human decision or selection of whom to grant access»
+  - Note: Recital: it explains how to read Art. 3(k).
+- The DSA has applied in full since 17 February 2024; user-number reporting and the rules for designating very large platforms since 16 November 2022. `acts/eu-platforms-ai-health/DSA/93(2)`
+  - Who: All in scope
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 93(2) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «This Regulation shall apply from 17 February 2024»
+- The Commission publishes the list of designated very large platforms and search engines in the Official Journal. The two large mobile app stores have been on it since April 2023; three services were added on 31 August 2026. `acts/eu-platforms-ai-health/list-of-very-large-online/List-of-designated-services`
+  - Who: Anyone checking whether a service has the extra duties of DSA Section 5
+  - Law: List of very large online platforms and search engines, C/2026/5181 (6 October 2026), List of designated services · [official text](http://publications.europa.eu/resource/cellar/1413af37-c11e-11f1-988f-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «App Store Very large online platform 25 April 2023»
+- An online intermediation service is an online service that lets business users offer goods or services to consumers and helps start direct transactions between them, wherever these are finally concluded, under a contract with those business users. `acts/eu-platforms-ai-health/P2B/2(2)`
   - Who: Any service connecting businesses with consumers
-  - Law: Regulation (EU) 2019/1150 (P2B), Art. 2(2) · [official text](https://eur-lex.europa.eu/eli/reg/2019/1150/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2019/1150 (P2B), Art. 2(2) · [official text](http://publications.europa.eu/resource/cellar/6c6c2c06-a3b4-11e9-9d01-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «online intermediation services’ means services which meet all of the following requirements … between the provider of those services and business users which offer goods or services to consumers»
-- **Not read.** Not read.
-- *Opinion, not law.* When is an interactive feature only a minor, ancillary feature that does not make a service an online platform (e.g. in games)? Martin Sas (KU Leuven Centre for IT and IP Law (with Simone van der Hof, Leiden), undated): The DSA gives no workable criteria; whether public chat or similar features are central to a game is debatable, so authorities may diverge. [Digital games, a missed target of the Digital Services Act?](https://lirias.kuleuven.be/retrieve/3848e9f9-11b1-46a8-a2df-4ba30e4f0443)
+- **Not read.** Not read: they concern very large platforms.
+- *Opinion, not law.* When is an interactive feature only a minor, ancillary feature that does not make a service an online platform (e.g. in games)? Martin Sas (KU Leuven Centre for IT and IP Law (doctoral researcher), with Simone van der Hof, professor at Leiden, 2025-07-14): The DSA gives no workable criteria; whether public chat or similar features are central to a game is debatable, so authorities may diverge. [Digital games, a missed target of the Digital Services Act?](https://lirias.kuleuven.be/retrieve/3848e9f9-11b1-46a8-a2df-4ba30e4f0443)
 
 ## trader-traceability
 
 - The hosting liability shield does not cover consumer-law liability when a marketplace presents an item or transaction so that an average consumer would believe the platform itself, or someone under its control, provides it. `acts/eu-platforms-ai-health/DSA/6(3)`
   - Who: Online platform letting consumers conclude distance contracts with traders, any size
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 6(3) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 6(3) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Paragraph 1 shall not apply with respect to the liability under consumer protection law of online platforms that allow consumers to conclude distance contracts with traders, where such an online platform presents the specific item of information or otherwise enables the specific transaction at issue in a way that would lead an average consumer to believe»
-- <a id="dsa-30-1"></a>Before a trader can sell to EU consumers, obtain name, address, phone, email, ID document, payment account, trade register number where applicable, and self-certification of compliance with EU law. `acts/eu-platforms-ai-health/DSA/30(1)`
+- <a id="dsa-30-1"></a>Before a trader can advertise or sell to EU consumers on your platform, obtain, where they apply to it: name, address, phone, email, ID document or e-identification, payment account, trade register and number, and its written commitment to offer only what complies with EU law. `acts/eu-platforms-ai-health/DSA/30(1)`
   - Who: Online platform where consumers conclude distance contracts with traders; not micro or small enterprises
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 30(1) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 30(1) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «prior to the use of their services for those purposes, they have obtained the following information»
 - <a id="dsa-30-2"></a>Make best efforts to check trader data against official databases or reliable documents before letting the trader use the service. `acts/eu-platforms-ai-health/DSA/30(2)`
   - Who: Online platform where consumers conclude distance contracts with traders; not micro or small enterprises
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 30(2) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 30(2) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «make best efforts to assess whether the information referred to in paragraph 1, points (a) to (e), is reliable and complete»
 - If trader data is inaccurate, incomplete or outdated, ask for correction; if not fixed, swiftly suspend the trader until it is. `acts/eu-platforms-ai-health/DSA/30(3)`
   - Who: Online platform where consumers conclude distance contracts with traders; not micro or small enterprises
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 30(3) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 30(3) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall swiftly suspend the provision of its service to that trader»
+  - Note: The refused or suspended trader can complain through your complaint system (Art. 30(4)).
 - Keep trader data securely for six months after the relationship ends, then delete it. `acts/eu-platforms-ai-health/DSA/30(5)`
   - Who: Online platform where consumers conclude distance contracts with traders; not micro or small enterprises
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 30(5) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 30(5) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «for a period of six months after the end of the contractual relationship with the trader concerned. They shall subsequently delete the information»
 - <a id="dsa-30-7"></a>Show buyers the trader's name, address, phone, email, register number and self-certification, at least where the product or service is presented. `acts/eu-platforms-ai-health/DSA/30(7)`
   - Who: Online platform where consumers conclude distance contracts with traders; not micro or small enterprises
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 30(7) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 30(7) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «make the information referred to in paragraph 1, points (a), (d) and (e) available on its online platform to the recipients of the service in a clear, easily accessible and comprehensible manner»
 - Design the interface so traders can give pre-contract, compliance and product safety information, identify their products, and show their brand and required labels. `acts/eu-platforms-ai-health/DSA/31(1)-(2)`
   - Who: Online platform where consumers conclude distance contracts with traders; not micro or small enterprises
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 31(1)-(2) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 31(1)-(2) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «designed and organised in a way that enables traders to comply with their obligations regarding pre-contractual information»
 - Check before listing that trader information is given, and afterwards make reasonable random checks in official databases for illegal products or services. `acts/eu-platforms-ai-health/DSA/31(3)`
   - Who: Online platform where consumers conclude distance contracts with traders; not micro or small enterprises
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 31(3) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 31(3) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «make reasonable efforts to randomly check in any official, freely accessible and machine-readable online database»
-- If you learn a product or service was illegal, inform consumers who bought it in the previous six months; without their contacts, publish the information on the interface. `acts/eu-platforms-ai-health/DSA/32(1)-(2)`
+- If you learn that a product or service sold through you was illegal, tell the consumers who bought it in the previous six months: that it is illegal, who the trader is and what redress they have. Without their contacts, publish it on the interface. `acts/eu-platforms-ai-health/DSA/32(1)-(2)`
   - Who: Online platform where consumers conclude distance contracts with traders; not micro or small enterprises
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 32(1)-(2) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 32(1)-(2) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «limited to purchases of illegal products or services made within the six months preceding»
 
 ## notice-and-action
 
 - Providers have no general duty to monitor what they transmit or store, or to actively look for illegal activity. `acts/eu-platforms-ai-health/DSA/8`
   - Who: Any provider of an intermediary service (hosting, network, caching) offered to users in the EU, any size, wherever established
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 8 · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 8 · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «No general obligation to monitor the information which providers of intermediary services transmit or store, nor actively to seek facts or circumstances indicating illegal activity shall be imposed on those providers»
 - <a id="dsa-16-1"></a>Offer an easy, electronic mechanism for any person or entity to report specific content they consider illegal. `acts/eu-platforms-ai-health/DSA/16(1)`
   - Who: Any hosting service storing users' content (cloud storage, app with user content), any size, including micro
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 16(1) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 16(1) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «put mechanisms in place to allow any individual or entity to notify them of the presence on their service of specific items of information that the individual or entity considers to be illegal content»
 - <a id="dsa-16-2"></a>The notice form must enable: reasons why the content is illegal, its exact location (URL), the notifier's name and email (not required for child sexual abuse offences), and a good-faith statement. `acts/eu-platforms-ai-health/DSA/16(2)`
   - Who: Any hosting service storing users' content (cloud storage, app with user content), any size, including micro
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 16(2) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 16(2) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «facilitate the submission of notices containing all of the following elements»
 - A notice that lets a diligent provider identify illegality without detailed legal examination gives actual knowledge for that item, which affects the hosting liability shield. `acts/eu-platforms-ai-health/DSA/16(3)`
   - Who: Any hosting service storing users' content (cloud storage, app with user content), any size
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 16(3) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 16(3) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Notices referred to in this Article shall be considered to give rise to actual knowledge or awareness for the purposes of Article 6 in respect of the specific item of information concerned where they allow a diligent provider of hosting services to identify the illegality of the relevant activity or information without a detailed legal examination»
 - <a id="dsa-16-4-5"></a>Confirm receipt to the notifier without undue delay where contact details exist, then notify the decision and the redress options. `acts/eu-platforms-ai-health/DSA/16(4)-(5)`
   - Who: Any hosting service storing users' content (cloud storage, app with user content), any size
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 16(4)-(5) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 16(4)-(5) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «send a confirmation of receipt of the notice to that individual or entity»
 - <a id="dsa-16-6"></a>Decide notices timely, diligently, non-arbitrarily and objectively; if automated means are used, say so in the decision notification. `acts/eu-platforms-ai-health/DSA/16(6)`
   - Who: Any hosting service storing users' content (cloud storage, app with user content), any size
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 16(6) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 16(6) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «in a timely, diligent, non-arbitrary and objective manner. Where they use automated means for that processing or decision-making, they shall include information on such use in the notification»
-- If you learn of information raising a suspicion of a criminal offence threatening someone's life or safety, promptly inform law enforcement or judicial authorities of the Member State concerned. `acts/eu-platforms-ai-health/DSA/18(1)`
+- <a id="dsa-18-1"></a>If you learn of information raising a suspicion of a criminal offence threatening someone's life or safety, promptly inform law enforcement or judicial authorities of the Member State concerned. `acts/eu-platforms-ai-health/DSA/18(1)`
   - Who: Any hosting service storing users' content (cloud storage, app with user content), any size
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 18(1) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 18(1) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «becomes aware of any information giving rise to a suspicion that a criminal offence involving a threat to the life or safety of a person or persons has taken place, is taking place or is likely to take place, it shall promptly inform the law enforcement or judicial authorities of the Member State or Member States concerned»
 - Process notices from certified trusted flaggers with priority and without undue delay. `acts/eu-platforms-ai-health/DSA/22(1)`
   - Who: Online platform (stores and shows user content to the public); not micro or small enterprises
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 22(1) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 22(1) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «ensure that notices submitted by trusted flaggers … are given priority»
+- Users, and organisations acting for them, can complain about you to the Digital Services Coordinator of the country where the user lives or is established. `acts/eu-platforms-ai-health/DSA/53`
+  - Who: Any provider of an intermediary service (hosting, network, caching) offered to users in the EU, any size, wherever based
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 53 · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «shall have the right to lodge a complaint against providers of intermediary services alleging an infringement of this Regulation with the Digital Services Coordinator»
+- Users can claim compensation for damage or loss caused by your breach of a DSA duty, under EU and national law. `acts/eu-platforms-ai-health/DSA/54`
+  - Who: Any provider of an intermediary service (hosting, network, caching) offered to users in the EU, any size, wherever based
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 54 · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «compensation from providers of intermediary services, in respect of any damage or loss suffered due to an infringement by those providers of their obligations under this Regulation»
 
 ## contact-points
 
 - On a national order to act against illegal content, tell the issuing authority without undue delay what effect was given to it, and when. `acts/eu-platforms-ai-health/DSA/9(1)`
   - Who: Any provider of an intermediary service (hosting, network, caching) offered to users in the EU, any size, wherever established
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 9(1) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 9(1) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall inform the authority issuing the order, or any other authority specified in the order, of any effect given to the order without undue delay, specifying if and when effect was given to the order»
 - At the latest when giving effect to a content order, tell the affected user about the order and its effect, with a statement of reasons, redress options and territorial scope. `acts/eu-platforms-ai-health/DSA/9(5)`
   - Who: Any provider of an intermediary service (hosting, network, caching) offered to users in the EU, any size, wherever established
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 9(5) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 9(5) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «At the latest when effect is given to the order or, where applicable, at the time provided by the issuing authority in its order, providers of intermediary services shall inform the recipient of the service concerned of the order received and to the effect given to it»
 - On a national order for information about specific users, tell the issuing authority without undue delay that it was received and what was done. `acts/eu-platforms-ai-health/DSA/10(1)`
   - Who: Any provider of an intermediary service (hosting, network, caching) offered to users in the EU, any size, wherever established
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 10(1) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 10(1) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Upon receipt of an order to provide specific information … effect given to the order»
-- <a id="dsa-11-1-3"></a>Designate one electronic point of contact for authorities and the Commission, publish how to reach it, and state the languages accepted, including an official language of the Member State of main establishment or of the legal representative. `acts/eu-platforms-ai-health/DSA/11(1)-(3)`
+  - Note: At the latest when you give effect to the order, tell the user too, with reasons and redress (Art. 10(5)). The order may only ask for data you already collected to provide the service (Art. 10(2)(b)). National criminal procedure rules prevail (Art. 10(6)).
+- <a id="dsa-11-1-3"></a>Designate one electronic contact point for authorities and the Commission, publish how to reach it and the languages it accepts: one broadly understood by as many EU citizens as possible, plus an official language of the country of your main establishment or legal representative. `acts/eu-platforms-ai-health/DSA/11(1)-(3)`
   - Who: Any provider of an intermediary service (hosting, network, caching) offered to users in the EU, any size, wherever established
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 11(1)-(3) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 11(1)-(3) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «designate a single point of contact to enable them to communicate directly, by electronic means, with Member States’ authorities»
 - <a id="dsa-12-1"></a>Give users a single point of contact to reach you directly and quickly by electronic means, letting them choose the means of communication; it must not rely solely on automated tools. `acts/eu-platforms-ai-health/DSA/12(1)`
   - Who: Any provider of an intermediary service (hosting, network, caching) offered to users in the EU, any size, wherever established
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 12(1) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 12(1) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «designate a single point of contact to enable recipients of the service to communicate directly and rapidly with them, by electronic means and in a user-friendly manner, including by allowing recipients of the service to choose the means of communication, which shall not solely rely on automated tools»
 
 ## legal-representative
 
-- A non-EU provider must designate in writing a legal representative in one Member State where it offers its services. `acts/eu-platforms-ai-health/DSA/13(1)`
+- <a id="dsa-13-1"></a>A non-EU provider must designate in writing a legal representative in one Member State where it offers its services. `acts/eu-platforms-ai-health/DSA/13(1)`
   - Who: Intermediary service with no EU establishment that offers services in the EU, any size
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 13(1) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 13(1) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Providers of intermediary services which do not have an establishment in the Union but which offer services in the Union shall designate, in writing, a legal or natural person to act as their legal representative in one of the Member States where the provider offers its services»
 - The legal representative can itself be held liable for non-compliance with the DSA, without prejudice to action against the provider. `acts/eu-platforms-ai-health/DSA/13(3)`
   - Who: Non-EU intermediary services and their EU representatives, any size
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 13(3) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 13(3) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «It shall be possible for the designated legal representative to be held liable»
-- Notify the representative's name, postal address, email and telephone to the Digital Services Coordinator of its Member State and keep them public and up to date. `acts/eu-platforms-ai-health/DSA/13(4)`
+- <a id="dsa-13-4"></a>Notify the representative's name, postal address, email and telephone to the Digital Services Coordinator of its Member State and keep them public and up to date. `acts/eu-platforms-ai-health/DSA/13(4)`
   - Who: Non-EU intermediary services, any size
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 13(4) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 13(4) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «notify the name, postal address, email address and telephone number of their legal representative to the Digital Services Coordinator»
+- The country of your main EU establishment supervises you. Without one, it is the country of your legal representative. With no representative either, every Member State can act. `acts/eu-platforms-ai-health/DSA/56(1)-(6)-and-(7)`
+  - Who: Any provider of an intermediary service (hosting, network, caching) offered to users in the EU, any size, wherever based (separate rules for very large platforms)
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 56(1), (6) and (7) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «Where a provider of intermediary services fails to appoint a legal representative in accordance with Article 13, all Member States»
 - A non-EU device manufacturer may place a device on the EU market only after designating a sole authorised representative. `acts/eu-platforms-ai-health/MDR/11(1)`
   - Who: Device makers not established in a Member State
-  - Law: Regulation (EU) 2017/745 (Medical Devices), Art. 11(1) · [official text](https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng), read 2026-12-29
+  - Law: Regulation (EU) 2017/745 (Medical Devices), Art. 11(1) · [official text](http://publications.europa.eu/resource/cellar/6b8f1c36-d230-11f1-9458-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
   - «Where the manufacturer of a device is not established in a Member State»
 - These providers fall under the Member State of main establishment; non-EU providers offering services in the EU must designate a representative. `acts/eu-platforms-ai-health/NIS2/26(1)(b)-and-(3)`
   - Who: Cloud, managed service, marketplace, search and social network providers
-  - Law: Directive (EU) 2022/2555 (NIS2), Art. 26(1)(b) and (3) · [official text](https://eur-lex.europa.eu/eli/dir/2022/2555/2022-12-27/eng), read 2026-12-29
+  - Law: Directive (EU) 2022/2555 (NIS2), Art. 26(1)(b) and (3) · [official text](http://publications.europa.eu/resource/cellar/2910a5ae-0a8c-11ee-b12e-01aa75ed71a1.0005.02/DOC_1), read 2026-12-29
   - «fall under the jurisdiction of the Member State in which they have their main establishment in the Union»
   - Note: Art. 26(3) covers designation of the representative.
 
@@ -186,625 +222,918 @@ Authorities: [European Commission, Digital Services Act](https://digital-strateg
 
 - <a id="dsa-14-1"></a>Terms must explain restrictions on user content: moderation policies and tools, algorithmic decision-making, human review and complaint procedure, in clear plain language, public, easily accessible and machine-readable. `acts/eu-platforms-ai-health/DSA/14(1)`
   - Who: Any provider of an intermediary service (hosting, network, caching) offered to users in the EU, any size, wherever established
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 14(1) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 14(1) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «include information on any restrictions that they impose in relation to the use of their service in respect of information provided by the recipients of the service, in their terms and conditions»
-- Inform users of any significant change to the terms and conditions. `acts/eu-platforms-ai-health/DSA/14(2)`
+- <a id="dsa-14-2"></a>Inform users of any significant change to the terms and conditions. `acts/eu-platforms-ai-health/DSA/14(2)`
   - Who: Any provider of an intermediary service (hosting, network, caching) offered to users in the EU, any size, wherever established
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 14(2) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 14(2) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall inform the recipients of the service of any significant change to the terms and conditions»
 - <a id="dsa-14-4"></a>Apply and enforce content restrictions diligently, objectively and proportionately, with regard to users' fundamental rights. `acts/eu-platforms-ai-health/DSA/14(4)`
   - Who: Any provider of an intermediary service (hosting, network, caching) offered to users in the EU, any size, wherever established
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 14(4) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 14(4) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall act in a diligent, objective and proportionate manner in applying and enforcing the restrictions»
 - Publish a concise machine-readable summary of the terms, with remedies, and publish the terms in the official languages of all Member States where the service is offered. `acts/eu-platforms-ai-health/DSA/14(5)-(6)`
   - Who: Very large online platform or search engine designated by the Commission (45 million+ monthly EU users), any enterprise size
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 14(5)-(6) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 14(5)-(6) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall publish their terms and conditions in the official languages of all the Member States»
 - Publish at least yearly a machine-readable report on content moderation: orders, notices, own-initiative measures, complaints and use of automated tools. `acts/eu-platforms-ai-health/DSA/15(1)`
   - Who: Any provider of an intermediary service (hosting, network, caching) offered to users in the EU, any size, wherever established; micro and small exempt (Art. 15(2))
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 15(1) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 15(1) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall make publicly available, in a machine-readable format and in an easily accessible manner, at least once a year»
-- After a prior warning, suspend for a reasonable time users who frequently post manifestly illegal content, and suspend handling of notices or complaints from those who frequently file manifestly unfounded ones. `acts/eu-platforms-ai-health/DSA/23(1)-(2)`
+- <a id="dsa-23-1-2"></a>After a prior warning, suspend for a reasonable time users who frequently post manifestly illegal content, and suspend handling of notices or complaints from those who frequently file manifestly unfounded ones. `acts/eu-platforms-ai-health/DSA/23(1)-(2)`
   - Who: Online platform (stores and shows user content to the public); not micro or small enterprises
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 23(1)-(2) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 23(1)-(2) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall suspend, for a reasonable period of time and after having issued a prior warning, the provision of their services to recipients of the service that frequently provide manifestly illegal content»
-- Set out the misuse-suspension policy in the terms, with examples of the circumstances considered and the length of suspension. `acts/eu-platforms-ai-health/DSA/23(4)`
+- <a id="dsa-23-4"></a>Set out the misuse-suspension policy in the terms, with examples of the circumstances considered and the length of suspension. `acts/eu-platforms-ai-health/DSA/23(4)`
   - Who: Online platform (stores and shows user content to the public); not micro or small enterprises
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 23(4) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 23(4) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall set out, in a clear and detailed manner, in their terms and conditions their policy in respect of the misuse»
 - Add to yearly reports the number and outcomes of out-of-court disputes and the number of misuse suspensions. `acts/eu-platforms-ai-health/DSA/24(1)`
   - Who: Online platform (stores and shows user content to the public); not micro or small enterprises
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 24(1) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 24(1) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «the number of disputes submitted to the out-of-court dispute settlement bodies referred to in Article 21, the outcomes of the dispute settlement, and the median time needed for completing»
+- Before suspending or limiting content of a declared media provider for breach of your terms, send reasons and give 24 hours to reply. Not for measures on illegal content, systemic risks or minors. `acts/eu-platforms-ai-health/regulation-eu-2024-1083-european/18(4)`
+  - Who: Very large online platforms only
+  - Law: Regulation (EU) 2024/1083 (European Media Freedom Act), Art. 18(4) · [official text](http://publications.europa.eu/resource/cellar/d9f4ded9-fc54-11ee-a251-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «give the media service provider the opportunity to reply to the statement of reasons referred to in point (a) of the first subparagraph of this paragraph within 24 hours of receiving it»
+- DSA transparency reports must use the official template, as a CSV or XLSX file. A free-form page or PDF is not enough. `acts/eu-platforms-ai-health/Commission-2024-2835/1(1)`
+  - Who: Everyone who must publish a DSA transparency report; micro and small enterprises are exempt from the report itself
+  - Law: Commission Implementing Regulation (EU) 2024/2835 (DSA transparency report templates), Art. 1(1) · [official text](http://publications.europa.eu/resource/cellar/a4d55805-9b18-11ef-a130-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «shall use the CSV- or XLSX-version of the templates set out under Annex I to this Regulation»
+- The report covers 1 January to 31 December and must be public within two months of the end of the period, so by the end of February. Very large platforms report every six months. `acts/eu-platforms-ai-health/Commission-2024-2835/2(1)-and-(3)`
+  - Who: Everyone who must publish a DSA transparency report
+  - Law: Commission Implementing Regulation (EU) 2024/2835 (DSA transparency report templates), Art. 2(1) and (3) · [official text](http://publications.europa.eu/resource/cellar/a4d55805-9b18-11ef-a130-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «publicly available at the latest by two months after the date of the conclusion of each reporting period»
+- Keep each transparency report public for at least five years. `acts/eu-platforms-ai-health/Commission-2024-2835/3`
+  - Who: Everyone who must publish a DSA transparency report
+  - Law: Commission Implementing Regulation (EU) 2024/2835 (DSA transparency report templates), Art. 3 · [official text](http://publications.europa.eu/resource/cellar/a4d55805-9b18-11ef-a130-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «shall retain the transparency reports for at least five years after their publication»
 
 ## minors-online
 
 - <a id="dsa-14-3"></a>Explain the conditions and restrictions of use in a way minors can understand. `acts/eu-platforms-ai-health/DSA/14(3)`
   - Who: Intermediary service primarily directed at or predominantly used by minors, any size
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 14(3) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 14(3) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Where an intermediary service is primarily directed at minors or is predominantly used by them, the provider of that intermediary service shall explain the conditions for, and any restrictions on, the use of the service in a way that minors can understand»
 - <a id="dsa-28-1"></a>Take appropriate and proportionate measures for a high level of privacy, safety and security of minors. `acts/eu-platforms-ai-health/DSA/28(1)`
   - Who: Online platform accessible to minors; not micro or small
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 28(1) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 28(1) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «accessible to minors shall put in place appropriate and proportionate measures to ensure a high level of privacy, safety, and security of minors, on their service»
+  - Note: «Accessible to minors»: the terms allow them, the service is aimed at or mostly used by them, or you know some users are minors (recital 71).
 - <a id="dsa-28-2"></a>No profiling-based ads to a user you are aware, with reasonable certainty, is a minor. `acts/eu-platforms-ai-health/DSA/28(2)`
   - Who: Online platform; not micro or small
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 28(2) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 28(2) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall not present advertisements on their interface based on profiling as defined in Article 4, point (4), of Regulation (EU) 2016/679 using personal data of the recipient of the service when they are aware with reasonable certainty that the recipient of the service is a minor»
+- Do not target political ads at a person you know with reasonable certainty to be at least one year under the national voting age. You need not collect extra data to find out. `acts/eu-platforms-ai-health/regulation-eu-2024-900-political/18(2)`
+  - Who: Anyone targeting or delivering political ads with personal data
+  - Law: Regulation (EU) 2024/900 (political advertising), Art. 18(2) · [official text](http://publications.europa.eu/resource/cellar/825b8717-e65c-11ee-8b2b-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «known by the controller with reasonable certainty to be at least one year under the voting age established by national rules are prohibited»
 - Minors' data collected for age verification or parental controls must not be used for marketing, profiling or behavioural ads. `acts/eu-platforms-ai-health/AVMSD/28b(3)-last-subparagraph`
   - Who: Video-sharing platform providers (service, section or essential functionality devoted to videos), any size
-  - Law: Directive 2010/13/EU (Audiovisual Media Services), Art. 28b(3) last subparagraph · [official text](https://eur-lex.europa.eu/eli/dir/2010/13/2025-02-08/eng), read 2026-12-29
+  - Law: Directive 2010/13/EU (Audiovisual Media Services), Art. 28b(3) last subparagraph · [official text](http://publications.europa.eu/resource/cellar/f5e5072d-e2ff-11ef-be2a-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
   - «shall not be processed for commercial purposes, such as direct marketing, profiling and behaviourally targeted advertising»
   - Note: Directive: applies through national law; only video-sharing platforms under a Member State's jurisdiction.
-- Set minors' accounts to the most private and safe level by default. `acts/eu-platforms-ai-health/Guidelines-DSA28/Recommendations-on-default-settings`
+- <a id="guidelines-dsa28-recommendations-on-default-settings"></a>Set minors' accounts to the most private and safe level by default. `acts/eu-platforms-ai-health/Guidelines-DSA28/Recommendations-on-default-settings`
   - Who: Online platforms accessible to minors; micro and small enterprises are excluded from Art. 28
-  - Law: Commission Guidelines on Art. 28(4) DSA (protection of minors), 2025, Recommendations on default settings · [authority](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025XC05519), read 2026-12-29
+  - Law: Commission Guidelines on Art. 28(4) DSA (protection of minors), 2025, Recommendations on default settings · [authority](http://publications.europa.eu/resource/cellar/7a8e0348-a571-11f0-a7c5-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Set accounts for minors to the highest level of privacy, safety and security by default»
   - Note: Non-binding guidance used to assess Art. 28(1) compliance.
 - For minors, autoplay and live streams off by default. `acts/eu-platforms-ai-health/Guidelines-DSA28/Recommendations-on-default-settings#2`
   - Who: Online platforms accessible to minors; micro and small enterprises are excluded from Art. 28
-  - Law: Commission Guidelines on Art. 28(4) DSA (protection of minors), 2025, Recommendations on default settings · [authority](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025XC05519), read 2026-12-29
+  - Law: Commission Guidelines on Art. 28(4) DSA (protection of minors), 2025, Recommendations on default settings · [authority](http://publications.europa.eu/resource/cellar/7a8e0348-a571-11f0-a7c5-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «the default autoplay of videos and hosting live streams are turned off»
   - Note: Non-binding guidance used to assess Art. 28(1) compliance.
-- For minors, push notifications off by default and always off during sleep hours. `acts/eu-platforms-ai-health/Guidelines-DSA28/Recommendations-on-default-settings#3`
+- <a id="guidelines-dsa28-recommendations-on-default-settings-3"></a>For minors, push notifications off by default and always off during sleep hours. `acts/eu-platforms-ai-health/Guidelines-DSA28/Recommendations-on-default-settings#3`
   - Who: Online platforms accessible to minors; micro and small enterprises are excluded from Art. 28
-  - Law: Commission Guidelines on Art. 28(4) DSA (protection of minors), 2025, Recommendations on default settings · [authority](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025XC05519), read 2026-12-29
+  - Law: Commission Guidelines on Art. 28(4) DSA (protection of minors), 2025, Recommendations on default settings · [authority](http://publications.europa.eu/resource/cellar/7a8e0348-a571-11f0-a7c5-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «push notifications are turned off by default and are always off during core sleep hours»
   - Note: Non-binding guidance used to assess Art. 28(1) compliance.
-- For minors, features driving excessive use such as likes counts, streaks, typing indicators and read receipts are turned off. `acts/eu-platforms-ai-health/Guidelines-DSA28/Recommendations-on-default-settings#4`
+- <a id="guidelines-dsa28-recommendations-on-default-settings-4"></a>For minors, features driving excessive use such as likes counts, streaks, typing indicators and read receipts are turned off. `acts/eu-platforms-ai-health/Guidelines-DSA28/Recommendations-on-default-settings#4`
   - Who: Online platforms accessible to minors; micro and small enterprises are excluded from Art. 28
-  - Law: Commission Guidelines on Art. 28(4) DSA (protection of minors), 2025, Recommendations on default settings · [authority](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025XC05519), read 2026-12-29
+  - Law: Commission Guidelines on Art. 28(4) DSA (protection of minors), 2025, Recommendations on default settings · [authority](http://publications.europa.eu/resource/cellar/7a8e0348-a571-11f0-a7c5-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «features that may contribute to excessive use, such as the number of ‘likes’ or ‘reactions’, “streaks’, the”... is typing’ function and ‘read receipts’ are turned off»
   - Note: Non-binding guidance used to assess Art. 28(1) compliance.
-- AI features should not activate automatically and minors should not be enticed to use them. `acts/eu-platforms-ai-health/Guidelines-DSA28/Recommendations-on-AI-features`
+- <a id="guidelines-dsa28-recommendations-on-ai-features"></a>AI features should not activate automatically and minors should not be enticed to use them. `acts/eu-platforms-ai-health/Guidelines-DSA28/Recommendations-on-AI-features`
   - Who: Online platforms accessible to minors; micro and small enterprises are excluded from Art. 28 with chatbots or AI filters
-  - Law: Commission Guidelines on Art. 28(4) DSA (protection of minors), 2025, Recommendations on AI features · [authority](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025XC05519), read 2026-12-29
+  - Law: Commission Guidelines on Art. 28(4) DSA (protection of minors), 2025, Recommendations on AI features · [authority](http://publications.europa.eu/resource/cellar/7a8e0348-a571-11f0-a7c5-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «they are not activated automatically and minors are not encouraged or enticed to use them»
   - Note: Non-binding guidance used to assess Art. 28(1) compliance.
-- Minors should not be exposed to paid loot boxes or other random or gambling-like purchases. `acts/eu-platforms-ai-health/Guidelines-DSA28/Recommendations-on-commercial-practices`
+- <a id="guidelines-dsa28-recommendations-on-commercial-practices"></a>Minors should not be exposed to paid loot boxes or other random or gambling-like purchases. `acts/eu-platforms-ai-health/Guidelines-DSA28/Recommendations-on-commercial-practices`
   - Who: Online platforms accessible to minors; micro and small enterprises are excluded from Art. 28
-  - Law: Commission Guidelines on Art. 28(4) DSA (protection of minors), 2025, Recommendations on commercial practices · [authority](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025XC05519), read 2026-12-29
+  - Law: Commission Guidelines on Art. 28(4) DSA (protection of minors), 2025, Recommendations on commercial practices · [authority](http://publications.europa.eu/resource/cellar/7a8e0348-a571-11f0-a7c5-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «ensuring that minors are not exposed to virtual items such as paid loot boxes»
+  - Note: Non-binding guidance used to assess Art. 28(1) compliance.
+- Writing «no under-18s» in your terms does not put you outside the rules: without effective measures that keep minors out, the platform counts as accessible to them. `acts/eu-platforms-ai-health/Guidelines-DSA28/Para.-6`
+  - Who: Online platforms accessible to minors; micro and small enterprises are excluded from Art. 28
+  - Law: Commission Guidelines on Art. 28(4) DSA (protection of minors), 2025, Para. 6 · [authority](http://publications.europa.eu/resource/cellar/7a8e0348-a571-11f0-a7c5-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «cannot solely rely on a statement in its terms and conditions prohibiting access to minors»
+  - Note: Non-binding guidance used to assess Art. 28(1) compliance.
+- For minors, by default: only accepted contacts can message, comment or see their content; no download of what they share; location, microphone, camera and contact sync off; no suggested accounts. `acts/eu-platforms-ai-health/Guidelines-DSA28/Para.-57(b)(i)-(v)-and-(x)`
+  - Who: Online platforms accessible to minors; micro and small enterprises are excluded from Art. 28
+  - Law: Commission Guidelines on Art. 28(4) DSA (protection of minors), 2025, Para. 57(b)(i)-(v) and (x) · [authority](http://publications.europa.eu/resource/cellar/7a8e0348-a571-11f0-a7c5-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «only accounts that the minor has previously accepted can see their content, posts and account information»
+  - Note: Non-binding guidance used to assess Art. 28(1) compliance.
+- Do not show minors designs that aim mainly at more time on the platform, such as endless scroll, automatic video, or notifications timed or invented to bring them back. `acts/eu-platforms-ai-health/Guidelines-DSA28/Recommendations-on-tools-and-design`
+  - Who: Online platforms accessible to minors; micro and small enterprises are excluded from Art. 28
+  - Law: Commission Guidelines on Art. 28(4) DSA (protection of minors), 2025, Recommendations on tools and design · [authority](http://publications.europa.eu/resource/cellar/7a8e0348-a571-11f0-a7c5-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «persuasive design features that are aimed predominantly at engagement and that may lead to extensive use or overuse»
   - Note: Non-binding guidance used to assess Art. 28(1) compliance.
 
 ## micro-small-exemption
 
 - Micro and small enterprises need not publish the Art. 15 transparency report. `acts/eu-platforms-ai-health/DSA/15(2)`
-  - Who: Micro (under 10 staff) and small (under 50 staff) enterprises that are not very large platforms
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 15(2) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Who: Micro (under 10 staff and up to EUR 2 million turnover or balance sheet) and small (under 50 staff and up to EUR 10 million) enterprises, partner and linked firms counted, that are not very large platforms
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 15(2) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Paragraph 1 of this Article shall not apply to providers of intermediary services that qualify as micro or small enterprises»
-- <a id="dsa-19-1"></a>Micro and small platforms are exempt from the whole online-platform section (complaints, out-of-court bodies, trusted flaggers, dark patterns, ad and recommender transparency, minors duty) except Art. 24(3). Liability, notice-and-action and statements of reasons still apply. `acts/eu-platforms-ai-health/DSA/19(1)`
+- <a id="dsa-19-1"></a>Micro and small platforms are exempt from the whole online-platform section (complaints, out-of-court bodies, trusted flaggers, dark patterns, ad and recommender transparency, minors duty) except Art. 24(3). Arts. 11-14 and 16-18 still apply: contact points, terms, notices, statements of reasons. `acts/eu-platforms-ai-health/DSA/19(1)`
   - Who: Online platforms that are micro or small enterprises
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 19(1) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 19(1) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «This Section, with the exception of Article 24(3) thereof, shall not apply to providers of online platforms that qualify as micro or small enterprises»
 - The exemption continues for 12 months after a platform loses micro or small status, unless it is a very large platform. `acts/eu-platforms-ai-health/DSA/19(1)-second-subparagraph`
   - Who: Platforms that have just outgrown small status
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 19(1) second subparagraph · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 19(1) second subparagraph · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «during the 12 months following their loss of that status pursuant to Article 4(2) thereof, except when they are very large online platforms in accordance with Article 33»
+  - Note: Small status itself is lost only when the ceilings are passed in two consecutive accounting periods (Recommendation 2003/361/EC, Annex Art. 4(2)).
 - <a id="dsa-29-1"></a>Micro and small marketplaces are exempt from trader traceability, compliance by design and buyer notification, unless designated very large. `acts/eu-platforms-ai-health/DSA/29(1)`
   - Who: Marketplaces that are micro or small enterprises
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 29(1) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 29(1) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «This Section shall not apply to providers of online platforms allowing consumers to conclude distance contracts with traders that qualify as micro or small enterprises»
 - Even micro and small platforms must give their average monthly active EU users to the Digital Services Coordinator or Commission on request. `acts/eu-platforms-ai-health/DSA/24(3)`
   - Who: All online platforms including micro and small ones
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 24(3) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 24(3) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall communicate to the Digital Services Coordinator of establishment and the Commission, upon their request and without undue delay, the information referred to in paragraph 2»
 - <a id="p2b-11-5"></a>Small enterprises need not run the internal business-user complaint system. `acts/eu-platforms-ai-health/P2B/11(5)`
-  - Who: Small enterprises (under 50 staff and EUR 10 million turnover or balance sheet)
-  - Law: Regulation (EU) 2019/1150 (P2B), Art. 11(5) · [official text](https://eur-lex.europa.eu/eli/reg/2019/1150/oj/eng), read 2026-12-29
+  - Who: Micro and small enterprises (under 50 staff and up to EUR 10 million turnover or balance sheet)
+  - Law: Regulation (EU) 2019/1150 (P2B), Art. 11(5) · [official text](http://publications.europa.eu/resource/cellar/6c6c2c06-a3b4-11e9-9d01-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «The provisions of this Article shall not apply to providers of online intermediation services that are small enterprises»
-- Small enterprises need not name mediators. `acts/eu-platforms-ai-health/P2B/12(7)`
-  - Who: Small enterprises
-  - Law: Regulation (EU) 2019/1150 (P2B), Art. 12(7) · [official text](https://eur-lex.europa.eu/eli/reg/2019/1150/oj/eng), read 2026-12-29
+- <a id="p2b-12-7"></a>Small enterprises need not name mediators. `acts/eu-platforms-ai-health/P2B/12(7)`
+  - Who: Micro and small enterprises (under 50 staff and up to EUR 10 million turnover or balance sheet)
+  - Law: Regulation (EU) 2019/1150 (P2B), Art. 12(7) · [official text](http://publications.europa.eu/resource/cellar/6c6c2c06-a3b4-11e9-9d01-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «The obligation set out in paragraph 1 shall not apply to providers of online intermediation services that are small enterprises»
-- The user data-access duties do not apply to products or services of micro or small enterprises without larger partner or linked firms and not acting as subcontractors. `acts/eu-platforms-ai-health/DataAct/7(1)`
+- <a id="dataact-7-1"></a>The user data-access duties do not apply to products or services of micro or small enterprises without larger partner or linked firms and not acting as subcontractors. `acts/eu-platforms-ai-health/DataAct/7(1)`
   - Who: Micro and small enterprises; medium ones for under a year
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 7(1) · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 7(1) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «The obligations of this Chapter shall not apply to data generated through the use of connected products manufactured or designed or related services provided by a microenterprise or a small enterprise»
 - The exemption also covers firms medium-sized for under a year, and a medium firm's connected products for one year after they are placed on the market. `acts/eu-platforms-ai-health/DataAct/7(1)-second-subparagraph`
   - Who: Enterprises medium-sized for less than one year; products of medium enterprises
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 7(1) second subparagraph · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 7(1) second subparagraph · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «qualified as a medium-sized enterprise under Article 2 of the Annex to Recommendation 2003/361/EC for less than one year»
 - Individuals and microenterprises are exempt from health data holder duties for secondary use, unless national law extends the duties to them. **[adopted, applies 2029-03-26]** `acts/eu-platforms-ai-health/EHDS/50(1)`
-  - Who: Natural persons and microenterprises (under 10 staff and EUR 2 million)
-  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 50(1) · [official text](https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng), read 2026-12-29
+  - Who: Natural persons and microenterprises (under 10 staff and up to EUR 2 million turnover or balance sheet, partner and linked firms counted)
+  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 50(1) · [official text](http://publications.europa.eu/resource/cellar/531b8c37-f962-11ef-b7db-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «The following categories of health data holders shall be exempt from the obligations on health data holders laid down in this Chapter: (a) natural persons, including individual researchers; (b) legal persons that qualify as microenterprises»
 - Micro and small firms get no fine for missing the 24-hour early-warning deadline; other duties remain. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/64(10)(a)`
   - Who: Micro and small manufacturers
-  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 64(10)(a) · [official text](https://eur-lex.europa.eu/eli/reg/2024/2847/2024-11-20/eng), read 2026-12-29
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 64(10)(a) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
   - «manufacturers that qualify as microenterprises or small enterprises with regard to any failure to meet the deadline»
 - Member States may exempt SME sellers from admission and registration when granting interest-free deferred payment on their own goods as an ancillary activity. `acts/eu-platforms-ai-health/CCD2/37(3)`
   - Who: Micro, small and medium suppliers giving free deferred payment on their own goods
-  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 37(3) · [official text](https://eur-lex.europa.eu/eli/dir/2023/2225/2023-10-30/eng), read 2026-12-29
+  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 37(3) · [official text](http://publications.europa.eu/resource/cellar/ec039927-c4fe-11ee-95d9-01aa75ed71a1.0019.02/DOC_1), read 2026-12-29
   - «Member States may decide not to apply admission and registration requirements as referred to in paragraph 1 to suppliers of goods»
   - Note: Directive: national measures apply from 20 November 2026; check each country.
-- Microenterprises providing services are exempt from the accessibility requirements and related obligations. `acts/eu-platforms-ai-health/EAA/4(5)`
+- Microenterprises providing services, such as an online shop with fewer than 10 staff, are exempt from the accessibility requirements and related duties. Micro firms making or selling covered products are not. `acts/eu-platforms-ai-health/EAA/4(5)`
   - Who: Microenterprises providing services (under 10 staff and EUR 2 million turnover or balance sheet)
-  - Law: Directive (EU) 2019/882 (European Accessibility Act), Art. 4(5) · [official text](https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng), read 2026-12-29
+  - Law: Directive (EU) 2019/882 (European Accessibility Act), Art. 4(5) · [official text](http://publications.europa.eu/resource/cellar/6eb3ceb5-8905-11e9-9369-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Microenterprises providing services shall be exempt from complying with the accessibility requirements»
   - Note: Directive: applies through national transposing law.
 - An integrator has no recourse against a micro or small software supplier where it contractually waived that right. `acts/eu-platforms-ai-health/PLD/12(2)`
   - Who: Micro and small software component suppliers
-  - Law: Directive (EU) 2024/2853 (Product Liability), Art. 12(2) · [official text](https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng), read 2026-12-29
+  - Law: Directive (EU) 2024/2853 (Product Liability), Art. 12(2) · [official text](http://publications.europa.eu/resource/cellar/10bdc8d8-a54e-11ef-85f0-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall not have a right of recourse against the manufacturer of a defective software component»
   - Note: Directive: national transposing law applies; transposition deadline 9 December 2026.
 - <a id="commission-2003-361-annex-art-2-2-3"></a>Small: under 50 staff and turnover or balance sheet up to EUR 10 million. Micro: under 10 staff and up to EUR 2 million. Linked and partner firms count. `acts/eu-platforms-ai-health/Commission-2003-361/Annex-Art.-2(2)-(3)`
   - Who: All exemptions that refer to micro or small enterprises
-  - Law: Commission Recommendation 2003/361/EC (SME definition), Annex Art. 2(2)-(3) · [official text](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32003H0361), read 2026-12-29
+  - Law: Commission Recommendation 2003/361/EC (SME definition), Annex Art. 2(2)-(3) · [official text](http://publications.europa.eu/resource/cellar/6ca8d655-126b-4a42-ada4-e9058fa45155.0004.01/DOC_1), read 2026-12-29
   - «a small enterprise is defined as an enterprise which employs fewer than 50 persons and whose annual turnover and/or annual balance sheet total does not exceed EUR 10 million. 3. Within the SME category, a microenterprise is defined as an enterprise which employs fewer than 10 persons and whose annual turnover and/or annual balance sheet total does not exceed EUR 2 million»
 - SME: fewer than 250 staff and turnover up to EUR 50 million or balance sheet up to EUR 43 million. `acts/eu-platforms-ai-health/Commission-2003-361/Annex-Art.-2(1)`
   - Who: SME thresholds
-  - Law: Commission Recommendation 2003/361/EC (SME definition), Annex Art. 2(1) · [official text](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32003H0361), read 2026-12-29
+  - Law: Commission Recommendation 2003/361/EC (SME definition), Annex Art. 2(1) · [official text](http://publications.europa.eu/resource/cellar/6ca8d655-126b-4a42-ada4-e9058fa45155.0004.01/DOC_1), read 2026-12-29
   - «fewer than 250 persons and which have an annual turnover not exceeding EUR 50 million»
+- You gain or lose micro or small status only after two consecutive accounting years above or below the limits. `acts/eu-platforms-ai-health/Commission-2003-361/Annex-Art.-4(2)`
+  - Who: All exemptions that refer to micro or small enterprises
+  - Law: Commission Recommendation 2003/361/EC (SME definition), Annex Art. 4(2) · [official text](http://publications.europa.eu/resource/cellar/6ca8d655-126b-4a42-ada4-e9058fa45155.0004.01/DOC_1), read 2026-12-29
+  - «will not result in the loss or acquisition of the status of medium-sized, small or microenterprise unless those ceilings are exceeded over two consecutive accounting periods»
+- Count your group: add 100% of the staff and figures of linked companies, and a proportional share of partner companies (holdings of 25% or more). `acts/eu-platforms-ai-health/Commission-2003-361/Annex-Arts.-3-and-6(2)`
+  - Who: All exemptions that refer to micro or small enterprises
+  - Law: Commission Recommendation 2003/361/EC (SME definition), Annex Arts. 3 and 6(2) · [official text](http://publications.europa.eu/resource/cellar/6ca8d655-126b-4a42-ada4-e9058fa45155.0004.01/DOC_1), read 2026-12-29
+  - «Aggregation is proportional to the percentage interest in the capital or voting rights»
+- Staff is counted in full-time years: part-time and seasonal people count as fractions, working owners and partners count, apprentices on a training contract do not. `acts/eu-platforms-ai-health/Commission-2003-361/Annex-Art.-5`
+  - Who: All exemptions that refer to micro or small enterprises
+  - Law: Commission Recommendation 2003/361/EC (SME definition), Annex Art. 5 · [official text](http://publications.europa.eu/resource/cellar/6ca8d655-126b-4a42-ada4-e9058fa45155.0004.01/DOC_1), read 2026-12-29
+  - «The work of persons who have not worked the full year, the work of those who have worked part-time, regardless of duration, and the work of seasonal workers are counted as fractions of AWU»
 
 ## statement-of-reasons
 
 - <a id="dsa-17-1"></a>Give affected users a specific statement of reasons for removal, demotion or visibility limits, payment restrictions, service suspension or account suspension or termination, based on illegality or your terms. `acts/eu-platforms-ai-health/DSA/17(1)`
   - Who: Any hosting service storing users' content (cloud storage, app with user content), any size, including micro
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 17(1) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 17(1) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall provide a clear and specific statement of reasons to any affected recipients of the service for any of the following restrictions»
 - The duty applies only where the user's electronic contact details are known, at the latest when the restriction is imposed, and not to deceptive high-volume commercial content. `acts/eu-platforms-ai-health/DSA/17(2)`
   - Who: Any hosting service storing users' content (cloud storage, app with user content), any size
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 17(2) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 17(2) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Paragraph 1 shall only apply where the relevant electronic contact details are known to the provider. It shall apply at the latest from the date that the restriction is imposed, regardless of why or how it was imposed. Paragraph 1 shall not apply where the information is deceptive high-volume commercial content»
 - <a id="dsa-17-3"></a>The statement must give the measure and its scope and duration, facts relied on, use of automation, the legal or contractual ground with explanation, and redress options. `acts/eu-platforms-ai-health/DSA/17(3)`
   - Who: Any hosting service storing users' content (cloud storage, app with user content), any size
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 17(3) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 17(3) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «The statement of reasons referred to in paragraph 1 shall at least contain the following information»
-- Offer a free electronic internal complaint system for at least six months after a moderation decision, covering removals, visibility, suspensions, account and monetisation decisions, and refusals to act on notices. `acts/eu-platforms-ai-health/DSA/20(1)-(2)`
+- <a id="dsa-20-1-2"></a>Offer a free electronic internal complaint system for at least six months after a moderation decision, covering removals, visibility, suspensions, account and monetisation decisions, and refusals to act on notices. `acts/eu-platforms-ai-health/DSA/20(1)-(2)`
   - Who: Online platform (stores and shows user content to the public); not micro or small enterprises
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 20(1)-(2) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 20(1)-(2) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «for a period of at least six months following the decision referred to in this paragraph, with access to an effective internal complaint-handling system that enables them to lodge complaints, electronically and free of charge»
-- Complaint decisions must be taken under the supervision of qualified staff, not solely by automated means. `acts/eu-platforms-ai-health/DSA/20(6)`
+- <a id="dsa-20-6"></a>Complaint decisions must be taken under the supervision of qualified staff, not solely by automated means. `acts/eu-platforms-ai-health/DSA/20(6)`
   - Who: Online platform (stores and shows user content to the public); not micro or small enterprises
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 20(6) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 20(6) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «are taken under the supervision of appropriately qualified staff, and not solely on the basis of automated means»
-- Users may choose a certified out-of-court dispute body for moderation decisions; make this information easily accessible in the interface and engage in good faith. `acts/eu-platforms-ai-health/DSA/21(1)`
+- <a id="dsa-21-1"></a>Users may choose a certified out-of-court dispute body for moderation decisions; make this information easily accessible in the interface and engage in good faith. `acts/eu-platforms-ai-health/DSA/21(1)`
   - Who: Online platform (stores and shows user content to the public); not micro or small enterprises
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 21(1) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 21(1) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall be entitled to select any out-of-court dispute settlement body that has been certified»
+  - Note: The body cannot impose a binding settlement; you may refuse if the same dispute was already resolved (Art. 21(2)). Going to court stays possible at any stage.
 - Certified dispute bodies decide within 90 calendar days, extendable by up to 90 more in highly complex cases. `acts/eu-platforms-ai-health/DSA/21(4)`
-  - Who: Online platform (stores and shows user content to the public); not micro or small enterprises
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 21(4) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Who: Certified out-of-court dispute bodies that handle disputes between users and online platforms
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 21(4) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «no later than 90 calendar days after the receipt of the complaint. In the case of highly complex disputes, the certified out-of-court dispute settlement body may, at its own discretion, extend the 90 calendar day period for an additional period that shall not exceed 90 days, resulting in a maximum total duration of 180 days»
 - If the user wins an out-of-court dispute, the platform pays the body's fees and the user's reasonable expenses; if the platform wins, the user repays nothing unless in manifest bad faith. `acts/eu-platforms-ai-health/DSA/21(5)`
   - Who: Online platform (stores and shows user content to the public); not micro or small enterprises
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 21(5) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 21(5) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «the provider of the online platform shall bear all the fees charged by the out-of-court dispute settlement body»
+  - Note: For the user the procedure is free or costs a nominal fee.
 - Send moderation decisions and statements of reasons, without personal data, to the Commission's public database without undue delay. `acts/eu-platforms-ai-health/DSA/24(5)`
   - Who: Online platform (stores and shows user content to the public); not micro or small enterprises
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 24(5) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 24(5) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «submit to the Commission the decisions and the statements of reasons referred to in Article 17(1) for the inclusion in a publicly accessible machine-readable database»
+- Handle complaints promptly, fairly and without discrimination. If the complaint shows the decision was wrong, reverse it without undue delay. Then tell the user your reasoned decision and that out-of-court settlement is possible. `acts/eu-platforms-ai-health/DSA/20(4)-(5)`
+  - Who: Online platform (stores and shows user content to the public); not micro or small enterprises
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 20(4)-(5) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «shall inform complainants without undue delay of their reasoned decision in respect of the information to which the complaint relates and of the possibility of out-of-court dispute settlement»
 
 ## dark-patterns
 
-- Do not design, organise or operate interfaces in a way that deceives or manipulates users or materially distorts or impairs their free and informed decisions. `acts/eu-platforms-ai-health/DSA/25(1)`
+- <a id="dsa-25-1"></a>Do not design, organise or operate interfaces in a way that deceives or manipulates users or materially distorts or impairs their free and informed decisions. `acts/eu-platforms-ai-health/DSA/25(1)`
   - Who: Online platform (stores and shows user content to the public); not micro or small enterprises
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 25(1) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 25(1) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall not design, organise or operate their online interfaces in a way that deceives or manipulates»
 - The DSA dark-pattern ban does not apply to practices covered by the Unfair Commercial Practices Directive or the GDPR, which then govern. `acts/eu-platforms-ai-health/DSA/25(2)`
   - Who: Online platform (stores and shows user content to the public); not micro or small enterprises
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 25(2) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 25(2) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «The prohibition in paragraph 1 shall not apply to practices covered by Directive 2005/29/EC or Regulation (EU) 2016/679»
 - Do not make users' data rights unduly difficult, including through non-neutral choices or interface design that impairs their decisions. `acts/eu-platforms-ai-health/DataAct/4(4)`
   - Who: Makers of connected products (e.g. wearables) and providers of related services (e.g. companion apps) for the EU market, any place of establishment; micro and small enterprises exempt (Art. 7)
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 4(4) · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 4(4) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Data holders shall not make the exercise of choices or rights under this Article by the user unduly difficult»
 
 ## ads-transparency
 
 - <a id="dsa-26-1"></a>For each ad, show in real time that it is an ad, on whose behalf, who paid if different, and the main targeting parameters, with how to change them. `acts/eu-platforms-ai-health/DSA/26(1)`
   - Who: Online platform (stores and shows user content to the public); not micro or small enterprises
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 26(1) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 26(1) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «for each specific advertisement presented to each individual recipient, the recipients of the service are able to identify, in a clear, concise and unambiguous manner and in real time, the following»
 - Let users declare that their content is a commercial communication and show it clearly to other users. `acts/eu-platforms-ai-health/DSA/26(2)`
   - Who: Online platform (stores and shows user content to the public); not micro or small enterprises
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 26(2) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 26(2) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «provide recipients of the service with a functionality to declare whether the content they provide is or contains commercial communications»
 - <a id="dsa-26-3"></a>Do not target ads by profiling on special categories of data such as health, religion, politics or sexual orientation. `acts/eu-platforms-ai-health/DSA/26(3)`
   - Who: Online platform (stores and shows user content to the public); not micro or small enterprises
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 26(3) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 26(3) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall not present advertisements to recipients of the service based on profiling as defined in Article 4, point (4), of Regulation (EU) 2016/679 using special categories of personal data»
 - Keep a public searchable ad repository with API, covering each ad until one year after its last display, without recipients' personal data. `acts/eu-platforms-ai-health/DSA/39(1)`
   - Who: Very large online platform or search engine designated by the Commission (45 million+ monthly EU users), any enterprise size that show ads
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 39(1) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 39(1) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «compile and make publicly available in a specific section of their online interface … until one year after the advertisement»
-- **Not read.** Not opened; relevant only if a service carries political ads or news media content.
+- Each political ad must clearly say that it is one, who the sponsor and its owner are, which election or law it concerns, whether targeting was used, and link to a transparency notice. `acts/eu-platforms-ai-health/regulation-eu-2024-900-political/11(1)`
+  - Who: Publishers of political advertising shown in the EU, wherever based, including websites and apps that accept such ads
+  - Law: Regulation (EU) 2024/900 (political advertising), Art. 11(1) · [official text](http://publications.europa.eu/resource/cellar/825b8717-e65c-11ee-8b2b-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «each political advertisement is made available together with the following information in a clear, salient and unambiguous way: (a) a statement that it is a political advertisement»
+- Online political ads may be targeted with personal data only if you collected the data from the person, they gave separate explicit consent for political ads, and no profiling on special categories such as health or beliefs is used. `acts/eu-platforms-ai-health/regulation-eu-2024-900-political/18(1)`
+  - Who: Anyone targeting or delivering online political ads with personal data
+  - Law: Regulation (EU) 2024/900 (political advertising), Art. 18(1) · [official text](http://publications.europa.eu/resource/cellar/825b8717-e65c-11ee-8b2b-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «the data subject has provided explicit consent … to the processing of personal data separately for the purpose of political advertising»
+- The political advertising rules have applied since 10 October 2025. `acts/eu-platforms-ai-health/regulation-eu-2024-900-political/30(2)`
+  - Who: All in scope
+  - Law: Regulation (EU) 2024/900 (political advertising), Art. 30(2) · [official text](http://publications.europa.eu/resource/cellar/825b8717-e65c-11ee-8b2b-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «It shall apply from 10 October 2025»
+- **Not read.** Read only for the duties of platforms, advertisers and app publishers cited here.
 
 ## recommender
 
 - <a id="dsa-27-1-2"></a>State in the terms, in plain language, the main parameters of recommender systems, why content is suggested, and any options to change them. `acts/eu-platforms-ai-health/DSA/27(1)-(2)`
   - Who: Online platform (stores and shows user content to the public); not micro or small enterprises that use recommender systems
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 27(1)-(2) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 27(1)-(2) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall set out in their terms and conditions, in plain and intelligible language, the main parameters used in their recommender systems»
 - <a id="dsa-27-3"></a>Where several ranking options exist, give a directly accessible control to choose and change the preferred one at any time. `acts/eu-platforms-ai-health/DSA/27(3)`
   - Who: Online platform (stores and shows user content to the public); not micro or small enterprises offering several ranking options
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 27(3) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 27(3) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «make available a functionality that allows the recipient of the service to select and to modify at any time their preferred option»
 - Offer at least one option for each recommender system that is not based on profiling. `acts/eu-platforms-ai-health/DSA/38`
   - Who: Very large online platform or search engine designated by the Commission (45 million+ monthly EU users), any enterprise size
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 38 · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 38 · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall provide at least one option for each of their recommender systems which is not based on profiling»
 - If business users can pay to influence ranking, describe that possibility and its effect on ranking. `acts/eu-platforms-ai-health/P2B/5(3)`
   - Who: Online intermediation services (marketplaces, app stores, booking or listing platforms) with contracts with business users, any size
-  - Law: Regulation (EU) 2019/1150 (P2B), Art. 5(3) · [official text](https://eur-lex.europa.eu/eli/reg/2019/1150/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2019/1150 (P2B), Art. 5(3) · [official text](http://publications.europa.eu/resource/cellar/6c6c2c06-a3b4-11e9-9d01-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Where the main parameters include the possibility to influence ranking against any direct or indirect remuneration»
 
 ## age-assurance
 
 - <a id="dsa-28-3"></a>Complying with the minors duties does not oblige you to collect extra personal data to find out whether a user is a minor. `acts/eu-platforms-ai-health/DSA/28(3)`
   - Who: Online platform; not micro or small
-  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 28(3) · [official text](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 28(3) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall not oblige providers of online platforms to process additional personal data in order to assess whether the recipient of the service is a minor»
 - Measures include, as appropriate, age verification and user-controlled parental controls for content that may impair minors. `acts/eu-platforms-ai-health/AVMSD/28b(3)(f)-and-(h)`
   - Who: Video-sharing platform providers (service, section or essential functionality devoted to videos), any size
-  - Law: Directive 2010/13/EU (Audiovisual Media Services), Art. 28b(3)(f) and (h) · [official text](https://eur-lex.europa.eu/eli/dir/2010/13/2025-02-08/eng), read 2026-12-29
+  - Law: Directive 2010/13/EU (Audiovisual Media Services), Art. 28b(3)(f) and (h) · [official text](http://publications.europa.eu/resource/cellar/f5e5072d-e2ff-11ef-be2a-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
   - «establishing and operating age verification systems for users of video-sharing platforms»
   - Note: Directive: applies through national law; only video-sharing platforms under a Member State's jurisdiction.
-- Such services must accept EU Digital Identity Wallets on the user's request within 36 months of the wallet implementing acts. `acts/eu-platforms-ai-health/regulation-eu-2024-1183-european/5f(2)-as-inserted`
+- Services that must use strong user authentication by law or contract must accept the EU Digital Identity Wallet, if the user wants it, by 24 December 2027. **[adopted, applies 2027-12-24]** `acts/eu-platforms-ai-health/regulation-eu-2024-1183-european/5f(2)-as-inserted`
   - Who: Private services required by law or contract to use strong user authentication; not micro or small enterprises
-  - Law: Regulation (EU) 2024/1183 (European Digital Identity), Art. 5f(2) as inserted · [official text](https://eur-lex.europa.eu/eli/reg/2024/1183/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2024/1183 (European Digital Identity), Art. 5f(2) as inserted · [official text](http://publications.europa.eu/resource/cellar/459993a1-068e-11ef-a251-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «with the exception of microenterprises and small enterprises … also accept European Digital Identity Wallets that are provided in accordance with this Regulation»
-  - Note: Exact deadline depends on the entry into force of the implementing acts, not checked here.
+  - Note: The law says 36 months from the entry into force of the implementing acts; the date is our count from 24 December 2024 (Regulations (EU) 2024/2977, 2979, 2981 and others, published on 4 December 2024). Health, education, transport and banking are named as examples.
 - Very large platforms that require login must accept the wallet on the user's voluntary request, with minimum data. `acts/eu-platforms-ai-health/regulation-eu-2024-1183-european/5f(3)-as-inserted`
   - Who: Very large online platforms requiring authentication
-  - Law: Regulation (EU) 2024/1183 (European Digital Identity), Art. 5f(3) as inserted · [official text](https://eur-lex.europa.eu/eli/reg/2024/1183/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2024/1183 (European Digital Identity), Art. 5f(3) as inserted · [official text](http://publications.europa.eu/resource/cellar/459993a1-068e-11ef-a251-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «very large online platforms as referred to in Article 33 of Regulation (EU) 2022/2065 … only upon the voluntary request of the user»
+- Every EU country must offer at least one digital identity wallet within 24 months of the implementing acts, that is by 24 December 2026. `acts/eu-platforms-ai-health/regulation-eu-2024-1183-european/5a(1)-as-inserted`
+  - Who: Member States; apps that want to check age or identity with the wallet
+  - Law: Regulation (EU) 2024/1183 (European Digital Identity), Art. 5a(1) as inserted · [official text](http://publications.europa.eu/resource/cellar/459993a1-068e-11ef-a251-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «shall provide at least one European Digital Identity Wallet within 24 months of the date of entry into force of the implementing acts»
+  - Note: The date is our count from 24 December 2024. Which countries were ready on time was not checked.
+- The wallet is voluntary. Do not restrict or disadvantage people who do not use it, and keep other ways to identify themselves. `acts/eu-platforms-ai-health/regulation-eu-2024-1183-european/5a(15)-as-inserted`
+  - Who: Services that accept the wallet
+  - Law: Regulation (EU) 2024/1183 (European Digital Identity), Art. 5a(15) as inserted · [official text](http://publications.europa.eu/resource/cellar/459993a1-068e-11ef-a251-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «Access to public and private services, access to the labour market and freedom to conduct business shall not in any way be restricted or made disadvantageous»
+- To read data from the wallet, first register in your country and say what you will ask for. Ask only for that, and do not refuse pseudonyms when the law does not require identification. `acts/eu-platforms-ai-health/regulation-eu-2024-1183-european/5b(1)-(3)-and-(9)-as-inserted`
+  - Who: Apps and shops that want to rely on the wallet, any size
+  - Law: Regulation (EU) 2024/1183 (European Digital Identity), Art. 5b(1)-(3) and (9) as inserted · [official text](http://publications.europa.eu/resource/cellar/459993a1-068e-11ef-a251-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «Relying parties shall not request users to provide any data other than that indicated pursuant to paragraph 2, point (c)»
+- The detailed rules for registering services that use the wallet, national registers and certificates apply from 24 December 2026. `acts/eu-platforms-ai-health/Commission-2025-848/11`
+  - Who: Apps and shops that want to rely on the wallet, any size
+  - Law: Commission Implementing Regulation (EU) 2025/848 (registration of wallet-relying parties), Art. 11 · [official text](http://publications.europa.eu/resource/cellar/a6ba31dd-2adb-11f0-8a44-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «It shall apply from the 24 December 2026»
 - <a id="guidelines-dsa28-section-on-age-assurance"></a>Self-declaration of age is not considered an appropriate age assurance method. `acts/eu-platforms-ai-health/Guidelines-DSA28/Section-on-age-assurance`
   - Who: Online platforms accessible to minors; micro and small enterprises are excluded from Art. 28
-  - Law: Commission Guidelines on Art. 28(4) DSA (protection of minors), 2025, Section on age assurance · [authority](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025XC05519), read 2026-12-29
+  - Law: Commission Guidelines on Art. 28(4) DSA (protection of minors), 2025, Section on age assurance · [authority](http://publications.europa.eu/resource/cellar/7a8e0348-a571-11f0-a7c5-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «does not consider self-declaration to be an appropriate age assurance method»
   - Note: Non-binding guidance used to assess Art. 28(1) compliance.
 - Access restrictions with age verification are considered appropriate where products or services pose a high risk to minors that milder measures cannot mitigate. `acts/eu-platforms-ai-health/Guidelines-DSA28/Section-on-age-verification`
   - Who: Online platforms accessible to minors; micro and small enterprises are excluded from Art. 28 offering high-risk products or content
-  - Law: Commission Guidelines on Art. 28(4) DSA (protection of minors), 2025, Section on age verification · [authority](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025XC05519), read 2026-12-29
+  - Law: Commission Guidelines on Art. 28(4) DSA (protection of minors), 2025, Section on age verification · [authority](http://publications.europa.eu/resource/cellar/7a8e0348-a571-11f0-a7c5-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Where certain products or services pose a high risk to minors and those risks cannot be mitigated»
+  - Note: Non-binding guidance used to assess Art. 28(1) compliance.
+- The Commission expects age verification for alcohol, tobacco or drugs sales, pornography and gambling, and also where your own terms say 18+ because of risks to minors. `acts/eu-platforms-ai-health/Guidelines-DSA28/Para.-37(a)-(b)`
+  - Who: Online platforms accessible to minors; micro and small enterprises are excluded from Art. 28
+  - Law: Commission Guidelines on Art. 28(4) DSA (protection of minors), 2025, Para. 37(a)-(b) · [authority](http://publications.europa.eu/resource/cellar/7a8e0348-a571-11f0-a7c5-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «require a user to be 18 years or older to access the service even if there is no formal age requirement established by law»
+  - Note: Non-binding guidance used to assess Art. 28(1) compliance.
+- If you check age, offer more than one method, so that nobody is shut out because one does not work for them. `acts/eu-platforms-ai-health/Guidelines-DSA28/Para.-48`
+  - Who: Online platforms accessible to minors; micro and small enterprises are excluded from Art. 28
+  - Law: Commission Guidelines on Art. 28(4) DSA (protection of minors), 2025, Para. 48 · [authority](http://publications.europa.eu/resource/cellar/7a8e0348-a571-11f0-a7c5-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «it should offer on its platform more than one age assurance method»
   - Note: Non-binding guidance used to assess Art. 28(1) compliance.
 - The Commission recommends that countries make an EU age verification solution available by 31 December 2026, in the identity wallet or as an app. `acts/eu-platforms-ai-health/Commission-2026-1035/Recommendation-on-availability`
   - Who: Member States; platforms may use the resulting solutions
-  - Law: Commission Recommendation (EU) 2026/1035 (age verification), Recommendation on availability · [authority](https://eur-lex.europa.eu/eli/reco/2026/1035/oj/eng), read 2026-12-29
+  - Law: Commission Recommendation (EU) 2026/1035 (age verification), Recommendation on availability · [authority](http://publications.europa.eu/resource/cellar/658ea796-4a76-11f1-8095-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «the Commission recommends that Member States make available, by 31 December 2026, an EU age verification solution»
   - Note: Recommendation addressed to Member States; not binding on businesses.
 - No national rule found. No single EU statute in force found that sets one minimum age for social media accounts; the KIDS Act is only a proposal. Looked in: [1](R), [2](e), [3](g), [4](u), [5](l), [6](a), [7](t), [8](i), [9](o), [10](n), [11]( ), [12]((), [13](E), [14](U), [15]()), [16]( ), [17](2), [18](0), [19](2), [20](2), [21](/), [22](2), [23](0), [24](6), [25](5), [26]( ), [27](A), [28](r), [29](t), [30](.), [31]( ), [32](2), [33](8), [34](;), [35]( ), [36](C), [37](o), [38](m), [39](m), [40](i), [41](s), [42](s), [43](i), [44](o), [45](n), [46]( ), [47](g), [48](u), [49](i), [50](d), [51](e), [52](l), [53](i), [54](n), [55](e), [56](s), [57]( ), [58](2), [59](0), [60](2), [61](5), [62](;), [63]( ), [64](R), [65](e), [66](c), [67](o), [68](m), [69](m), [70](e), [71](n), [72](d), [73](a), [74](t), [75](i), [76](o), [77](n), [78]( ), [79]((), [80](E), [81](U), [82]()), [83]( ), [84](2), [85](0), [86](2), [87](6), [88](/), [89](1), [90](0), [91](3), [92](5)
-- *Opinion, not law.* Does the free Commission age verification app change what platforms must do? Raphaël Fleischer (King & Spalding (with Helleputte, Otaola and Vermynck), 2026-04-24): Self-declaration is finished; the Commission's app is likely to become the practical benchmark that alternative methods are measured against. [When Regulators Build the Age Verification App](https://www.jdsupra.com/legalnews/when-regulators-build-the-age-8852426/)
+- *Opinion, not law.* Does the free Commission age verification app change what platforms must do? Raphaël Fleischer (King & Spalding (senior associate), with Helleputte, Otaola and Vermynck, 2026-04-24): Using the Commission's app is not mandatory, but anyone choosing another method will have to show that it protects privacy and checks age equally well; asking users to state their age is no longer enough. [When Regulators Build the Age Verification App](https://www.jdsupra.com/legalnews/when-regulators-build-the-age-8852426/)
+
+## fines
+
+- Maximum fines set by each country: 6% of yearly worldwide turnover for breaking a DSA duty, 1% for wrong information or refusing an inspection, and periodic penalties up to 5% of average daily turnover. `acts/eu-platforms-ai-health/DSA/52(3)-(4)`
+  - Who: Any provider of an intermediary service (hosting, network, caching) offered to users in the EU, any size, wherever based
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 52(3)-(4) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «the maximum amount of fines that may be imposed for a failure to comply with an obligation laid down in this Regulation shall be 6 % of the annual worldwide turnover»
+- For very large platforms and search engines the Commission itself can fine up to 6% of total yearly worldwide turnover. `acts/eu-platforms-ai-health/DSA/74(1)`
+  - Who: Very large online platform or search engine designated by the Commission (45 million+ monthly EU users), any establishment
+  - Law: Regulation (EU) 2022/2065 (Digital Services Act), Art. 74(1) · [official text](http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «the Commission may impose on the provider of the very large online platform or of the very large online search engine concerned fines not exceeding 6 % of its total worldwide annual turnover»
+- Each country sets the penalties for breaking the Data Act; they must be effective, proportionate and dissuasive. `acts/eu-platforms-ai-health/DataAct/40(1)`
+  - Who: All in scope
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 40(1) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «shall lay down the rules on penalties applicable to infringements of this Regulation»
+  - Note: Amounts differ by country and are not in this file.
+- Health data holders that break their duties risk fines up to EUR 10 million or 2% of worldwide yearly turnover, whichever is higher. Late delivery can also cost a daily penalty (Art. 63(4)). **[adopted, applies 2029-03-26]** `acts/eu-platforms-ai-health/EHDS/64(4)`
+  - Who: Health data holders in health or care, including developers of health products and wellness apps; not individuals or microenterprises unless national law says so
+  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 64(4) · [official text](http://publications.europa.eu/resource/cellar/531b8c37-f962-11ef-b7db-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «administrative fines of a maximum of EUR 10 000 000 or, in the case of an undertaking, of a maximum of 2 % of its total worldwide annual turnover»
+- Breaching essential requirements or Arts. 13-14: up to EUR 15 million or 2.5% of worldwide turnover, whichever is higher. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/64(2)`
+  - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 64(2) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
+  - «administrative fines of up to EUR 15 000 000 or, if the offender is an undertaking, up to 2,5 % of the its total worldwide annual turnover for the preceding financial year, whichever is higher»
+  - Note: The fines article applies from 11 December 2027, although reporting under Art. 14 has been due since 11 September 2026 (Art. 71(2)). Other duties: up to EUR 10 million or 2% (Art. 64(3)); wrong information to authorities: EUR 5 million or 1% (Art. 64(4)).
+- For breaches of the security-measures or incident-reporting duties, maximum fines of at least EUR 10 million or 2% of worldwide yearly turnover, whichever is higher. `acts/eu-platforms-ai-health/NIS2/34(4)`
+  - Who: Essential entities
+  - Law: Directive (EU) 2022/2555 (NIS2), Art. 34(4) · [official text](http://publications.europa.eu/resource/cellar/2910a5ae-0a8c-11ee-b12e-01aa75ed71a1.0005.02/DOC_1), read 2026-12-29
+  - «essential entities are subject, in accordance with paragraphs 2 and 3 of this Article, to administrative fines of a maximum of at least EUR 10 000 000 or of a maximum of at least 2 % of the total worldwide annual turnover»
+  - Note: Directive: duties bite through each country's transposing law.
+- For breaches of the security-measures or incident-reporting duties, maximum fines of at least EUR 7 million or 1.4% of worldwide yearly turnover, whichever is higher. `acts/eu-platforms-ai-health/NIS2/34(5)`
+  - Who: Important entities
+  - Law: Directive (EU) 2022/2555 (NIS2), Art. 34(5) · [official text](http://publications.europa.eu/resource/cellar/2910a5ae-0a8c-11ee-b12e-01aa75ed71a1.0005.02/DOC_1), read 2026-12-29
+  - «important entities are subject, in accordance with paragraphs 2 and 3 of this Article, to administrative fines of a maximum of at least EUR 7 000 000 or of a maximum of at least 1,4 % of the total worldwide annual turnover»
+  - Note: Directive: duties bite through each country's transposing law.
+- Member States set effective, proportionate and dissuasive penalties with remedial action; amounts differ by country. `acts/eu-platforms-ai-health/EAA/30(1)-(2)`
+  - Who: All in scope
+  - Law: Directive (EU) 2019/882 (European Accessibility Act), Art. 30(1)-(2) · [official text](http://publications.europa.eu/resource/cellar/6eb3ceb5-8905-11e9-9369-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «The penalties provided for shall be effective, proportionate and dissuasive. Those penalties shall also be accompanied by effective remedial action»
+  - Note: Directive: applies through national transposing law.
+- Fines up to 10% of worldwide turnover, up to 20% for a repeated infringement within eight years. `acts/eu-platforms-ai-health/DMA/30(1)-(2)`
+  - Who: Designated gatekeepers
+  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 30(1)-(2) · [official text](http://publications.europa.eu/resource/cellar/b4326c28-49cd-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «fines not exceeding 10 % of its total worldwide turnover»
+  - Note: Up to 1% for missing or wrong information (Art. 30(3)); periodic penalties up to 5% of average daily turnover (Art. 31).
 
 ## p2b-terms
 
 - <a id="p2b-1-2"></a>P2B applies where business users are established in the EU and offer goods or services to consumers in the EU, wherever the platform is established. `acts/eu-platforms-ai-health/P2B/1(2)`
   - Who: Online intermediation services (marketplaces, app stores, booking or listing platforms) with contracts with business users, any size
-  - Law: Regulation (EU) 2019/1150 (P2B), Art. 1(2) · [official text](https://eur-lex.europa.eu/eli/reg/2019/1150/oj/eng), read 2026-12-29
-  - «This Regulation shall apply to online intermediation services and online search engines provided … irrespective of the law otherwise applicable»
+  - Law: Regulation (EU) 2019/1150 (P2B), Art. 1(2) · [official text](http://publications.europa.eu/resource/cellar/6c6c2c06-a3b4-11e9-9d01-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «that have their place of establishment or residence in the Union and that, through those online intermediation services or online search engines, offer goods or services to consumers located in the Union, irrespective of the place of establishment»
 - <a id="p2b-3-1"></a>Business terms must be plain, available including before contract, state grounds for suspension, termination or restriction, describe other distribution channels and affiliate programmes, and explain effects on business users' intellectual property. `acts/eu-platforms-ai-health/P2B/3(1)`
   - Who: Online intermediation services (marketplaces, app stores, booking or listing platforms) with contracts with business users, any size
-  - Law: Regulation (EU) 2019/1150 (P2B), Art. 3(1) · [official text](https://eur-lex.europa.eu/eli/reg/2019/1150/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2019/1150 (P2B), Art. 3(1) · [official text](http://publications.europa.eu/resource/cellar/6c6c2c06-a3b4-11e9-9d01-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall ensure that their terms and conditions: (a) are drafted in plain and intelligible language»
-- <a id="p2b-3-2"></a>Notify changes to business terms on a durable medium with at least 15 days' notice; the business user may terminate before the period expires. `acts/eu-platforms-ai-health/P2B/3(2)`
+- <a id="p2b-3-2"></a>Notify changes to business terms on a durable medium at least 15 days before, longer if business users must adapt technically or commercially. They may terminate before the period ends, or waive it. `acts/eu-platforms-ai-health/P2B/3(2)`
   - Who: Online intermediation services (marketplaces, app stores, booking or listing platforms) with contracts with business users, any size
-  - Law: Regulation (EU) 2019/1150 (P2B), Art. 3(2) · [official text](https://eur-lex.europa.eu/eli/reg/2019/1150/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2019/1150 (P2B), Art. 3(2) · [official text](http://publications.europa.eu/resource/cellar/6c6c2c06-a3b4-11e9-9d01-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «That notice period shall be at least 15 days from the date»
-- Terms that breach the content rules, and changes made without the required notice, are null and void. `acts/eu-platforms-ai-health/P2B/3(3)`
+  - Note: No notice period where the law forces a sudden change or to stop fraud, malware or similar dangers (Art. 3(4)).
+- <a id="p2b-3-3"></a>Terms that breach the content rules, and changes made without the required notice, are null and void. `acts/eu-platforms-ai-health/P2B/3(3)`
   - Who: Online intermediation services (marketplaces, app stores, booking or listing platforms) with contracts with business users, any size
-  - Law: Regulation (EU) 2019/1150 (P2B), Art. 3(3) · [official text](https://eur-lex.europa.eu/eli/reg/2019/1150/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2019/1150 (P2B), Art. 3(3) · [official text](http://publications.europa.eu/resource/cellar/6c6c2c06-a3b4-11e9-9d01-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Terms and conditions, or specific provisions thereof, which do not comply with the requirements of paragraph 1, as well as changes to terms and conditions implemented by a provider of online intermediation services contrary to the provisions of paragraph 2 shall be null and void»
 - Make the identity of the business user offering goods or services clearly visible. `acts/eu-platforms-ai-health/P2B/3(5)`
   - Who: Online intermediation services (marketplaces, app stores, booking or listing platforms) with contracts with business users, any size
-  - Law: Regulation (EU) 2019/1150 (P2B), Art. 3(5) · [official text](https://eur-lex.europa.eu/eli/reg/2019/1150/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2019/1150 (P2B), Art. 3(5) · [official text](http://publications.europa.eu/resource/cellar/6c6c2c06-a3b4-11e9-9d01-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «ensure that the identity of the business user providing the goods or services on the online intermediation services is clearly visible»
 - <a id="p2b-4-1"></a>When restricting or suspending a business user's goods or services, give a statement of reasons on a durable medium before or when it takes effect. `acts/eu-platforms-ai-health/P2B/4(1)`
   - Who: Online intermediation services (marketplaces, app stores, booking or listing platforms) with contracts with business users, any size
-  - Law: Regulation (EU) 2019/1150 (P2B), Art. 4(1) · [official text](https://eur-lex.europa.eu/eli/reg/2019/1150/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2019/1150 (P2B), Art. 4(1) · [official text](http://publications.europa.eu/resource/cellar/6c6c2c06-a3b4-11e9-9d01-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «decides to restrict or suspend the provision of its online intermediation services to a given business user in relation to individual goods or services offered by that business user, it shall provide the business user concerned, prior to or at the time of the restriction or suspension taking effect, with a statement of reasons for that decision on a durable medium»
-- Before terminating a business user entirely, give the reasons on a durable medium at least 30 days in advance (exceptions: legal duty, imperative reason, repeated breaches). `acts/eu-platforms-ai-health/P2B/4(2)`
+  - Note: The reasons must give the specific facts and the grounds in your terms; no statement where the law forbids it or the business user repeatedly broke the terms and was terminated (Art. 4(5)).
+- <a id="p2b-4-2"></a>Before terminating a business user entirely, give the reasons on a durable medium at least 30 days in advance (exceptions: legal duty, imperative reason, repeated breaches). `acts/eu-platforms-ai-health/P2B/4(2)`
   - Who: Online intermediation services (marketplaces, app stores, booking or listing platforms) with contracts with business users, any size
-  - Law: Regulation (EU) 2019/1150 (P2B), Art. 4(2) · [official text](https://eur-lex.europa.eu/eli/reg/2019/1150/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2019/1150 (P2B), Art. 4(2) · [official text](http://publications.europa.eu/resource/cellar/6c6c2c06-a3b4-11e9-9d01-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «at least 30 days prior to the termination taking effect, with a statement of reasons for that decision on a durable medium»
-- Let the business user clarify the facts in the complaint process; if the measure is revoked, reinstate them without undue delay with their data access. `acts/eu-platforms-ai-health/P2B/4(3)`
+- <a id="p2b-4-3"></a>Let the business user clarify the facts in the complaint process; if the measure is revoked, reinstate them without undue delay with their data access. `acts/eu-platforms-ai-health/P2B/4(3)`
   - Who: Online intermediation services (marketplaces, app stores, booking or listing platforms) with contracts with business users, any size
-  - Law: Regulation (EU) 2019/1150 (P2B), Art. 4(3) · [official text](https://eur-lex.europa.eu/eli/reg/2019/1150/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2019/1150 (P2B), Art. 4(3) · [official text](http://publications.europa.eu/resource/cellar/6c6c2c06-a3b4-11e9-9d01-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall give the business user the opportunity to clarify the facts and circumstances»
-- State in the terms the main ranking parameters and why they weigh more than others, including whether paying influences ranking and how. `acts/eu-platforms-ai-health/P2B/5(1)-(3)`
+- <a id="p2b-5-1-3"></a>State in the terms the main ranking parameters and why they weigh more than others, including whether paying influences ranking and how. `acts/eu-platforms-ai-health/P2B/5(1)-(3)`
   - Who: Online intermediation services (marketplaces, app stores, booking or listing platforms) with contracts with business users, any size; search engines too
-  - Law: Regulation (EU) 2019/1150 (P2B), Art. 5(1)-(3) · [official text](https://eur-lex.europa.eu/eli/reg/2019/1150/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2019/1150 (P2B), Art. 5(1)-(3) · [official text](http://publications.europa.eu/resource/cellar/6c6c2c06-a3b4-11e9-9d01-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall set out in their terms and conditions the main parameters determining ranking and the reasons for the relative importance»
-- If add-on goods or services, including financial products, are offered to consumers, describe them and say whether the business user may offer its own. `acts/eu-platforms-ai-health/P2B/6`
+- <a id="p2b-6"></a>If add-on goods or services, including financial products, are offered to consumers, describe them and say whether the business user may offer its own. `acts/eu-platforms-ai-health/P2B/6`
   - Who: Online intermediation services (marketplaces, app stores, booking or listing platforms) with contracts with business users, any size that offer add-ons
-  - Law: Regulation (EU) 2019/1150 (P2B), Art. 6 · [official text](https://eur-lex.europa.eu/eli/reg/2019/1150/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2019/1150 (P2B), Art. 6 · [official text](http://publications.europa.eu/resource/cellar/6c6c2c06-a3b4-11e9-9d01-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall set out in its terms and conditions a description of the type of ancillary goods and services offered»
-- Describe in the terms any different treatment given to your own or controlled offers compared with other business users. `acts/eu-platforms-ai-health/P2B/7(1)`
+- <a id="p2b-7-1"></a>Describe in the terms any different treatment given to your own or controlled offers compared with other business users. `acts/eu-platforms-ai-health/P2B/7(1)`
   - Who: Online intermediation services (marketplaces, app stores, booking or listing platforms) with contracts with business users, any size
-  - Law: Regulation (EU) 2019/1150 (P2B), Art. 7(1) · [official text](https://eur-lex.europa.eu/eli/reg/2019/1150/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2019/1150 (P2B), Art. 7(1) · [official text](http://publications.europa.eu/resource/cellar/6c6c2c06-a3b4-11e9-9d01-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «include in their terms and conditions a description of any differentiated treatment which they give, or might give»
-- Do not change business terms retroactively, except for a legal duty or to the business user's benefit. `acts/eu-platforms-ai-health/P2B/8(a)`
+- <a id="p2b-8-a"></a>Do not change business terms retroactively, except for a legal duty or to the business user's benefit. `acts/eu-platforms-ai-health/P2B/8(a)`
   - Who: Online intermediation services (marketplaces, app stores, booking or listing platforms) with contracts with business users, any size
-  - Law: Regulation (EU) 2019/1150 (P2B), Art. 8(a) · [official text](https://eur-lex.europa.eu/eli/reg/2019/1150/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2019/1150 (P2B), Art. 8(a) · [official text](http://publications.europa.eu/resource/cellar/6c6c2c06-a3b4-11e9-9d01-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «not impose retroactive changes to terms and conditions, except when they are required to respect a legal or regulatory obligation or when the retroactive changes are beneficial for the business users»
-- Terms must state how business users can terminate and what access to their information they keep after the contract ends. `acts/eu-platforms-ai-health/P2B/8(b)-(c)`
+- <a id="p2b-8-b-c"></a>Terms must state how business users can terminate and what access to their information they keep after the contract ends. `acts/eu-platforms-ai-health/P2B/8(b)-(c)`
   - Who: Online intermediation services (marketplaces, app stores, booking or listing platforms) with contracts with business users, any size
-  - Law: Regulation (EU) 2019/1150 (P2B), Art. 8(b)-(c) · [official text](https://eur-lex.europa.eu/eli/reg/2019/1150/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2019/1150 (P2B), Art. 8(b)-(c) · [official text](http://publications.europa.eu/resource/cellar/6c6c2c06-a3b4-11e9-9d01-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «include information on the conditions under which business users can terminate the contractual relationship»
-- Describe what access you and business users have to personal and other data generated, whether it goes to third parties, why, and any opt-out. `acts/eu-platforms-ai-health/P2B/9`
+- <a id="p2b-9"></a>Describe what access you and business users have to personal and other data generated, whether it goes to third parties, why, and any opt-out. `acts/eu-platforms-ai-health/P2B/9`
   - Who: Online intermediation services (marketplaces, app stores, booking or listing platforms) with contracts with business users, any size
-  - Law: Regulation (EU) 2019/1150 (P2B), Art. 9 · [official text](https://eur-lex.europa.eu/eli/reg/2019/1150/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2019/1150 (P2B), Art. 9 · [official text](http://publications.europa.eu/resource/cellar/6c6c2c06-a3b4-11e9-9d01-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «include in their terms and conditions a description of the technical and contractual access, or absence thereof, of business users»
-- If you stop business users offering better conditions elsewhere, state the grounds in the terms and make them public. `acts/eu-platforms-ai-health/P2B/10(1)`
+- <a id="p2b-10-1"></a>If you stop business users offering better conditions elsewhere, state the grounds in the terms and make them public. `acts/eu-platforms-ai-health/P2B/10(1)`
   - Who: Online intermediation services (marketplaces, app stores, booking or listing platforms) with contracts with business users, any size
-  - Law: Regulation (EU) 2019/1150 (P2B), Art. 10(1) · [official text](https://eur-lex.europa.eu/eli/reg/2019/1150/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2019/1150 (P2B), Art. 10(1) · [official text](http://publications.europa.eu/resource/cellar/6c6c2c06-a3b4-11e9-9d01-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «restrict the ability of business users to offer the same goods and services to consumers under different conditions through other means than through those services, they shall include the grounds for that restriction»
-- Provide a free, easily accessible internal complaint system for business users and handle complaints within a reasonable time. `acts/eu-platforms-ai-health/P2B/11(1)`
-  - Who: Online intermediation services (marketplaces, app stores, booking or listing platforms) with contracts with business users, any size; small enterprises exempt
-  - Law: Regulation (EU) 2019/1150 (P2B), Art. 11(1) · [official text](https://eur-lex.europa.eu/eli/reg/2019/1150/oj/eng), read 2026-12-29
+- <a id="p2b-11-1"></a>Provide a free, easily accessible internal complaint system for business users and handle complaints within a reasonable time. `acts/eu-platforms-ai-health/P2B/11(1)`
+  - Who: Online intermediation services (marketplaces, app stores, booking or listing platforms) with contracts with business users; not small enterprises
+  - Law: Regulation (EU) 2019/1150 (P2B), Art. 11(1) · [official text](http://publications.europa.eu/resource/cellar/6c6c2c06-a3b4-11e9-9d01-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «provide for an internal system for handling the complaints of business users. That internal complaint-handling system shall be easily accessible and free of charge for business users»
 - Publish information on how the complaint system works, with numbers, types, times and outcomes, checked at least annually. `acts/eu-platforms-ai-health/P2B/11(4)`
-  - Who: Online intermediation services (marketplaces, app stores, booking or listing platforms) with contracts with business users, any size; small enterprises exempt
-  - Law: Regulation (EU) 2019/1150 (P2B), Art. 11(4) · [official text](https://eur-lex.europa.eu/eli/reg/2019/1150/oj/eng), read 2026-12-29
+  - Who: Online intermediation services (marketplaces, app stores, booking or listing platforms) with contracts with business users; not small enterprises
+  - Law: Regulation (EU) 2019/1150 (P2B), Art. 11(4) · [official text](http://publications.europa.eu/resource/cellar/6c6c2c06-a3b4-11e9-9d01-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall verify the information at least annually and where significant changes are needed, they shall update that information. That information shall include the total number of complaints lodged, the main types of complaints, the average time period needed to process the complaints and aggregated information regarding the outcome of the complaints»
-- Name in the terms two or more mediators you are willing to use for disputes with business users. `acts/eu-platforms-ai-health/P2B/12(1)`
-  - Who: Online intermediation services (marketplaces, app stores, booking or listing platforms) with contracts with business users, any size; small enterprises exempt
-  - Law: Regulation (EU) 2019/1150 (P2B), Art. 12(1) · [official text](https://eur-lex.europa.eu/eli/reg/2019/1150/oj/eng), read 2026-12-29
+- <a id="p2b-12-1"></a>Name in the terms two or more mediators you are willing to use for disputes with business users. `acts/eu-platforms-ai-health/P2B/12(1)`
+  - Who: Online intermediation services (marketplaces, app stores, booking or listing platforms) with contracts with business users; not small enterprises
+  - Law: Regulation (EU) 2019/1150 (P2B), Art. 12(1) · [official text](http://publications.europa.eu/resource/cellar/6c6c2c06-a3b4-11e9-9d01-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «identify in their terms and conditions two or more mediators with which they are willing to engage»
 - The platform bears a reasonable share of the total mediation costs. `acts/eu-platforms-ai-health/P2B/12(4)`
   - Who: Online intermediation services (marketplaces, app stores, booking or listing platforms) with contracts with business users, any size; small enterprises exempt
-  - Law: Regulation (EU) 2019/1150 (P2B), Art. 12(4) · [official text](https://eur-lex.europa.eu/eli/reg/2019/1150/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2019/1150 (P2B), Art. 12(4) · [official text](http://publications.europa.eu/resource/cellar/6c6c2c06-a3b4-11e9-9d01-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall bear a reasonable proportion of the total costs of mediation in each individual case»
-- Representative organisations and public bodies can sue to stop breaches of P2B. `acts/eu-platforms-ai-health/P2B/14(1)`
+- Organisations that represent business users, if properly set up, non-profit and with a lasting aim to do so, and public bodies can sue to stop breaches of P2B. `acts/eu-platforms-ai-health/P2B/14(1)`
   - Who: Online intermediation services (marketplaces, app stores, booking or listing platforms) with contracts with business users, any size
-  - Law: Regulation (EU) 2019/1150 (P2B), Art. 14(1) · [official text](https://eur-lex.europa.eu/eli/reg/2019/1150/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2019/1150 (P2B), Art. 14(1) · [official text](http://publications.europa.eu/resource/cellar/6c6c2c06-a3b4-11e9-9d01-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «have the right to take action before competent national courts in the Union, in accordance with the rules of the law of the Member State where the action is brought, to stop or prohibit any non-compliance»
 - P2B has applied since 12 July 2020. `acts/eu-platforms-ai-health/P2B/19(2)`
   - Who: Online intermediation services (marketplaces, app stores, booking or listing platforms) with contracts with business users, any size
-  - Law: Regulation (EU) 2019/1150 (P2B), Art. 19(2) · [official text](https://eur-lex.europa.eu/eli/reg/2019/1150/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2019/1150 (P2B), Art. 19(2) · [official text](http://publications.europa.eu/resource/cellar/6c6c2c06-a3b4-11e9-9d01-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «It shall apply from 12 July 2020»
+  - Note: Still in force. The Digital Omnibus on data, COM(2025) 837, proposes to repeal most of it: not adopted.
 
 ## connected-products
 
 - A connected product is an item that obtains or generates data on its use or environment, can communicate it, and whose main function is not storing or processing data for others. `acts/eu-platforms-ai-health/DataAct/2(5)`
   - Who: Makers of connected products (e.g. wearables) and providers of related services (e.g. companion apps) for the EU market, any place of establishment
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 2(5) · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 2(5) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «connected product’ means an item that obtains, generates or collects data concerning its use or environment and that is able to communicate product data via an electronic communications service, physical connection or on-device access, and whose primary function is not the storing, processing or transmission of data on behalf of any party other than the user»
-- A related service is a digital service, including software, without which the product could not do a function, or which is later connected to add to or adapt its functions. A companion app can qualify. `acts/eu-platforms-ai-health/DataAct/2(6)`
+- A related service is a digital service, including software, without which the product could not do a function, or which is later connected to add to or adapt its functions. A companion app can qualify if it exchanges data with the product and affects how it works. `acts/eu-platforms-ai-health/DataAct/2(6)`
   - Who: Makers of connected products (e.g. wearables) and providers of related services (e.g. companion apps) for the EU market, any place of establishment
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 2(6) · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 2(6) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «related service’ means a digital service … the functions of the connected product»
-- Design products and related services so product and service data are by default accessible to the user free, secure, machine-readable and, where feasible, directly. Applies to products and services placed on the market after 12 September 2026. `acts/eu-platforms-ai-health/DataAct/3(1)`
+  - Note: Services that do not affect how the product works and send it no data or commands are not related services, for example analytics, advice, finance, regular repair (recital 17).
+- <a id="dataact-3-1"></a>Design products and related services so product and service data are by default accessible to the user free, secure, machine-readable and, where feasible, directly. Applies to products and services placed on the market after 12 September 2026. `acts/eu-platforms-ai-health/DataAct/3(1)`
   - Who: Makers of connected products (e.g. wearables) and providers of related services (e.g. companion apps) for the EU market, any place of establishment; micro and small enterprises exempt (Art. 7)
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 3(1) · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 3(1) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Connected products shall be designed and manufactured … directly accessible to the user»
-- Before sale, rent or lease of a connected product, tell the user the data type, format and volume, real-time capability, storage and retention, and how to access or erase. `acts/eu-platforms-ai-health/DataAct/3(2)`
-  - Who: Makers of connected products (e.g. wearables) and providers of related services (e.g. companion apps) for the EU market, any place of establishment; micro and small enterprises exempt (Art. 7)
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 3(2) · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+- Before selling, renting or leasing a connected product, tell the customer the type, format and volume of data it can generate, whether continuously and in real time, where and how long it is stored, and how to access, retrieve or erase it. `acts/eu-platforms-ai-health/DataAct/3(2)`
+  - Who: Whoever sells, rents or leases a connected product to a user: maker, shop, or a business that rents or leases equipment. Exempt when the maker of the product is micro or small (Art. 7)
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 3(2) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Before concluding a contract for the purchase, rent, or lease of a connected product … at least the following information to the user»
 - Before a related-service contract, give the data to be generated and obtained, access, storage and retention, own and third-party use, data holder identity and contact, sharing controls, complaint right, trade secrets, duration and termination. `acts/eu-platforms-ai-health/DataAct/3(3)`
-  - Who: Makers of connected products (e.g. wearables) and providers of related services (e.g. companion apps) for the EU market, any place of establishment; micro and small enterprises exempt (Art. 7)
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 3(3) · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Who: Providers of related services such as a companion app; exempt when the provider is micro or small (Art. 7)
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 3(3) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «before concluding a contract for the provision of a related service … in a clear and comprehensible manner»
-- Where the user cannot access data directly, make readily available data and metadata accessible without undue delay, free, machine-readable and, where feasible, continuously and in real time, on a simple electronic request. `acts/eu-platforms-ai-health/DataAct/4(1)`
+- <a id="dataact-4-1"></a>If the user cannot reach the data directly, give them the readily available data and metadata on a simple electronic request, without undue delay, free, in the same quality you have, machine-readable and, where feasible, continuously and in real time. `acts/eu-platforms-ai-health/DataAct/4(1)`
   - Who: Makers of connected products (e.g. wearables) and providers of related services (e.g. companion apps) for the EU market, any place of establishment; micro and small enterprises exempt (Art. 7)
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 4(1) · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 4(1) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «data holders shall make readily available data, as well as the relevant metadata necessary to interpret and use those data, accessible to the user without undue delay»
+  - Note: Limits: agreed security restrictions (Art. 4(2)) and trade secrets (Art. 4(6)-(8)), always with written reasons and notice to the authority when you refuse.
 - If the user is not the data subject, give them personal data only with a GDPR legal basis and, where relevant, Art. 9 and ePrivacy conditions. `acts/eu-platforms-ai-health/DataAct/4(12)`
   - Who: Makers of connected products (e.g. wearables) and providers of related services (e.g. companion apps) for the EU market, any place of establishment; micro and small enterprises exempt (Art. 7)
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 4(12) · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 4(12) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Where the user is not the data subject whose personal data is requested, any personal data generated by the use of a connected product or related service shall be made available by the data holder to the user only where there is a valid legal basis»
 - Use readily available non-personal data only under a contract with the user. `acts/eu-platforms-ai-health/DataAct/4(13)`
   - Who: Makers of connected products (e.g. wearables) and providers of related services (e.g. companion apps) for the EU market, any place of establishment; micro and small enterprises exempt (Art. 7)
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 4(13) · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 4(13) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «A data holder shall only use any readily available data that is non-personal data on the basis of a contract with the user»
 - Do not give non-personal product data to third parties except to fulfil the user contract. `acts/eu-platforms-ai-health/DataAct/4(14)`
   - Who: Makers of connected products (e.g. wearables) and providers of related services (e.g. companion apps) for the EU market, any place of establishment; micro and small enterprises exempt (Art. 7)
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 4(14) · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 4(14) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Data holders shall not make available non-personal product data to third parties for commercial or non-commercial purposes other than the fulfilment of their contract with the user»
-- On the user's request, share readily available data with a third party without undue delay, free to the user, machine-readable. `acts/eu-platforms-ai-health/DataAct/5(1)`
+- <a id="dataact-5-1"></a>On the user's request, share readily available data with a third party without undue delay, free to the user, machine-readable. `acts/eu-platforms-ai-health/DataAct/5(1)`
   - Who: Makers of connected products (e.g. wearables) and providers of related services (e.g. companion apps) for the EU market, any place of establishment; micro and small enterprises exempt (Art. 7)
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 5(1) · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 5(1) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Upon request by a user, or by a party acting on behalf of a user, the data holder shall make available readily available data, as well as the relevant metadata necessary to interpret and use those data, to a third party without undue delay»
+  - Note: The business that receives the data can be asked for reasonable compensation (Art. 9). Not for products still in testing and not yet on the market (Art. 5(2)).
 - Designated gatekeepers cannot receive data under the user's third-party sharing right. `acts/eu-platforms-ai-health/DataAct/5(3)`
   - Who: Undertakings designated as gatekeepers under the DMA
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 5(3) · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 5(3) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall not be an eligible third party under this Article»
 - Use received data only for agreed purposes and erase it when no longer necessary (non-personal data may be agreed otherwise). `acts/eu-platforms-ai-health/DataAct/6(1)`
   - Who: Third parties receiving data at a user's request
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 6(1) · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 6(1) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «A third party shall process the data made available to it pursuant to Article 5 only for the purposes … no longer necessary for the agreed purpose»
 - Do not profile with received data unless necessary to provide the service the user asked for. `acts/eu-platforms-ai-health/DataAct/6(2)(b)`
   - Who: Third parties receiving data at a user's request
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 6(2)(b) · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 6(2)(b) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «use the data it receives for the profiling, unless it is necessary to provide the service requested by the user»
 - Contract terms that exclude or weaken the user's data rights to their detriment do not bind them. `acts/eu-platforms-ai-health/DataAct/7(2)`
   - Who: Makers of connected products (e.g. wearables) and providers of related services (e.g. companion apps) for the EU market, any place of establishment
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 7(2) · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 7(2) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Any contractual term which, to the detriment of the user, excludes the application of, derogates from or varies the effect of the user’s rights under this Chapter shall not be binding on the user»
-- The Data Act applies from 12 September 2025; the design duty of Art. 3(1) covers products and related services placed on the market after 12 September 2026. `acts/eu-platforms-ai-health/DataAct/50`
+- The Data Act applies from 12 September 2025. The design duty of Art. 3(1) covers products and related services placed on the market after 12 September 2026. Rules on unfair data terms reach older long contracts from 12 September 2027. `acts/eu-platforms-ai-health/DataAct/50`
   - Who: All in scope
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 50 · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 50 · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «It shall apply from 12 September 2025. The obligation resulting from Article 3(1) shall apply to connected products and the services related to them placed on the market after 12 September 2026»
+- The «user» with data rights is whoever owns the product, rents or leases it by contract, or receives the related service. There can be several users of one product. `acts/eu-platforms-ai-health/DataAct/2(12)`
+  - Who: Makers of connected products (e.g. wearables) and providers of related services (e.g. companion apps) for the EU market, any place of establishment
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 2(12) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «user’ means a natural or legal person that owns a connected product or to whom temporary rights to use that connected product have been contractually transferred, or that receives related services»
+- Health and lifestyle equipment is named among connected products, so fitness trackers and connected training machines are covered. Prototypes are not. `acts/eu-platforms-ai-health/DataAct/Recital-14`
+  - Who: Makers of connected products (e.g. wearables) and providers of related services (e.g. companion apps) for the EU market, any place of establishment
+  - Law: Regulation (EU) 2023/2854 (Data Act), Recital 14 · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «private, civil or commercial infrastructure, vehicles, health and lifestyle equipment»
+  - Note: Recital. The two examples are ours.
+- When the user is a business and the data is about someone else, such as a customer or employee, the business is a data controller: it needs a GDPR legal basis to ask for that data and must inform the person. `acts/eu-platforms-ai-health/DataAct/Recital-34`
+  - Who: Businesses that own or rent connected equipment used by customers or staff
+  - Law: Regulation (EU) 2023/2854 (Data Act), Recital 34 · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «Where the user is not the data subject but an enterprise, including a sole trader, and not in cases of shared household use of the connected product, the user is considered to be a controller»
+  - Note: Recital: it explains how to read Art. 4(12).
+- Products used by several people should allow separate accounts or several people on one account, let users delete the account and erase its data, and answer data requests automatically. `acts/eu-platforms-ai-health/DataAct/Recital-21`
+  - Who: Makers of connected products (e.g. wearables) and providers of related services (e.g. companion apps) for the EU market, any place of establishment
+  - Law: Regulation (EU) 2023/2854 (Data Act), Recital 21 · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «should put in place the necessary mechanisms to allow separate user accounts for individual persons, where relevant»
+  - Note: Recital, not a duty by itself.
+- The Data Act never replaces privacy law. If the two conflict, the GDPR and ePrivacy rules win. `acts/eu-platforms-ai-health/DataAct/1(5)`
+  - Who: All in scope
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 1(5) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «the relevant Union or national law on the protection of personal data or privacy shall prevail»
+- To check that someone is the user, ask only for what is necessary, and keep access logs only as long as needed for the request and for security. `acts/eu-platforms-ai-health/DataAct/4(5)`
+  - Who: Makers of connected products (e.g. wearables) and providers of related services (e.g. companion apps) for the EU market, any place of establishment
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 4(5) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «a data holder shall not require that person to provide any information beyond what is necessary»
+- Trade secrets do not justify a general refusal. Identify them, agree confidentiality measures, and withhold only if these are not agreed or are broken. A full refusal needs proof of likely serious economic damage, in writing, and notice to the authority. `acts/eu-platforms-ai-health/DataAct/4(6)-(8)`
+  - Who: Makers of connected products (e.g. wearables) and providers of related services (e.g. companion apps) for the EU market, any place of establishment
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 4(6)-(8) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «able to demonstrate that it is highly likely to suffer serious economic damage from the disclosure of trade secrets»
+- Data received at a user's request: do not pass it on without a contract with the user, never to a designated gatekeeper, do not build a competing product with it, and do not stop a consumer from giving it to others. `acts/eu-platforms-ai-health/DataAct/6(2)(c)-(h)`
+  - Who: Third parties receiving data at a user's request
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 6(2)(c)-(h) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «use the data it receives to develop a product that competes with the connected product from which the accessed data originate»
+- A business that receives data can be charged a fair, non-discriminatory price, with a margin. If it is a small or medium enterprise without larger linked firms, only the cost of making the data available. `acts/eu-platforms-ai-health/DataAct/9(1)-and-(4)`
+  - Who: Data holders and the businesses that receive data from them
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 9(1) and (4) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «shall be non- discriminatory and reasonable and may include a margin»
+- A term on data access, use or liability that one business imposes on another, without room to negotiate, does not bind it if unfair. Consumers are protected by other law. `acts/eu-platforms-ai-health/DataAct/13(1)`
+  - Who: Contracts between businesses about data, any size
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 13(1) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «which has been unilaterally imposed by an enterprise on another enterprise, shall not be binding on the latter enterprise if it is unfair»
+- Always unfair: no liability for intent or gross negligence, no remedies, only one side decides if the data is right. Presumed unfair: stopping the other business from using or copying its own data, or from leaving within a reasonable time. `acts/eu-platforms-ai-health/DataAct/13(4)-(5)`
+  - Who: Contracts between businesses about data, any size
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 13(4)-(5) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «prevent the party upon whom the term has been unilaterally imposed from obtaining a copy of the data provided or generated by that party»
+- The rule on unfair data terms covers contracts made after 12 September 2025. From 12 September 2027 it also covers older ones that have no end date or run at least 10 years from 11 January 2024. **[in force, changes 2027-09-12]** `acts/eu-platforms-ai-health/DataAct/50-(Chapter-IV)`
+  - Who: Contracts between businesses about data, any size
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 50 (Chapter IV) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «Chapter IV shall apply from 12 September 2027 to contracts concluded on or before 12 September 2025»
+- Someone who uses a product only as part of a service, without a right over the object, is not its «user»: the Commission's example is an airline passenger. By the same logic a gym that owns the machines is the user, not the member. `acts/eu-platforms-ai-health/commission-faq-on-the-data-act/Question-14`
+  - Who: Businesses that let customers use their connected equipment, and makers of that equipment
+  - Law: Commission FAQ on the Data Act, version 1.4 (22 January 2026), Question 14 · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/108144), read 2026-12-29
+  - «that does not transfer property-type of rights on the object itself, the person using the connected product (plane passenger) is not a ‘user’ according to the Data Act»
+  - Note: Guidance, not binding law. The gym example is ours. A member who receives a linked app can be a user as receiver of a related service (Art. 2(12)).
 
 ## cloud-switching
 
 - A data processing service gives a customer on-demand network access to a shared pool of scalable, elastic computing resources, rapidly provisioned with minimal provider effort. `acts/eu-platforms-ai-health/DataAct/2(8)`
   - Who: Providers of data processing services (cloud, infrastructure, and SaaS that meets the definition), any size
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 2(8) · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 2(8) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «data processing service’ means a digital service that is provided to a customer and that enables ubiquitous and on-demand network access to a shared pool of configurable, scalable and elastic computing resources of a centralised, distributed or highly distributed nature that can be rapidly provisioned and released with minimal management effort or service provider interaction»
 - Remove commercial, technical and contractual obstacles to customers terminating, moving to another provider or on-premises, porting data and assets, including from free tiers. `acts/eu-platforms-ai-health/DataAct/23`
   - Who: Providers of data processing services (cloud, infrastructure, and SaaS that meets the definition), any size
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 23 · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 23 · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall not impose and shall remove pre-commercial, commercial, technical, contractual and organisational obstacles»
-- Set out switching rights and duties in a written contract available before signing in a storable form. `acts/eu-platforms-ai-health/DataAct/25(1)`
+- <a id="dataact-25-1"></a>Set out switching rights and duties in a written contract available before signing in a storable form. `acts/eu-platforms-ai-health/DataAct/25(1)`
   - Who: Providers of data processing services (cloud, infrastructure, and SaaS that meets the definition), any size
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 25(1) · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 25(1) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall be clearly set out in a written contract»
-- The contract must let the customer switch or port without undue delay, with a transition of at most 30 calendar days after the notice period, with assistance, continuity and security. `acts/eu-platforms-ai-health/DataAct/25(2)(a)`
+- <a id="dataact-25-2-a"></a>The contract must let the customer switch or port without undue delay, with a transition of at most 30 calendar days after the notice period, with assistance, continuity and security. `acts/eu-platforms-ai-health/DataAct/25(2)(a)`
   - Who: Providers of data processing services (cloud, infrastructure, and SaaS that meets the definition), any size
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 25(2)(a) · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 25(2)(a) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «without undue delay and in any event not after the mandatory maximum transitional period of 30 calendar days»
+  - Note: The contract must also let the customer extend the transition once, for the time it considers right (Art. 25(5)).
 - The notice period to start switching may not exceed two months. `acts/eu-platforms-ai-health/DataAct/25(2)(d)`
   - Who: Providers of data processing services (cloud, infrastructure, and SaaS that meets the definition), any size
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 25(2)(d) · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 25(2)(d) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «a maximum notice period for initiation of the switching process, which shall not exceed two months»
 - Allow at least 30 calendar days to retrieve data after the transition, then guarantee full erasure if switching succeeded. `acts/eu-platforms-ai-health/DataAct/25(2)(g)-(h)`
   - Who: Providers of data processing services (cloud, infrastructure, and SaaS that meets the definition), any size
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 25(2)(g)-(h) · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 25(2)(g)-(h) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «a minimum period for data retrieval of at least 30 calendar days»
 - If 30 days is technically unfeasible, tell the customer within 14 working days, justify it and give an alternative transition of no more than seven months. `acts/eu-platforms-ai-health/DataAct/25(4)`
   - Who: Providers of data processing services (cloud, infrastructure, and SaaS that meets the definition), any size
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 25(4) · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 25(4) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «notify the customer within 14 working days of the making of the switching request, and shall duly justify the technical unfeasibility and indicate an alternative transitional period, which shall not exceed seven months»
+  - Note: You must keep the service running during the longer transition.
 - Give customers information on switching methods, formats and limits, and an up-to-date online register of data structures, formats and standards. `acts/eu-platforms-ai-health/DataAct/26`
   - Who: Providers of data processing services (cloud, infrastructure, and SaaS that meets the definition), any size
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 26 · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 26 · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «information on available procedures for switching and porting to the data processing service»
 - Publish on your website the jurisdiction of the infrastructure used and the measures preventing unlawful third-country government access to non-personal data. `acts/eu-platforms-ai-health/DataAct/28(1)`
   - Who: Providers of data processing services (cloud, infrastructure, and SaaS that meets the definition), any size
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 28(1) · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 28(1) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «the jurisdiction to which the ICT infrastructure deployed for data processing of their individual services is subject»
 - From 12 January 2027 no switching charges may be imposed; until then only reduced charges no higher than directly linked costs. **[in force, changes 2027-01-12]** `acts/eu-platforms-ai-health/DataAct/29(1)-(3)`
   - Who: Providers of data processing services (cloud, infrastructure, and SaaS that meets the definition), any size
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 29(1)-(3) · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 29(1)-(3) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «From 12 January 2027, providers of data processing services shall not impose any switching charges»
 - Before contracting, state standard fees, early termination penalties and any reduced switching charges. `acts/eu-platforms-ai-health/DataAct/29(4)`
   - Who: Providers of data processing services (cloud, infrastructure, and SaaS that meets the definition), any size
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 29(4) · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 29(4) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall provide the prospective customer with clear information on the standard service fees and early termination penalties»
 - Offer open interfaces free to all customers and destination providers; without published interoperability standards, export all exportable data on request in a structured machine-readable format. `acts/eu-platforms-ai-health/DataAct/30(2)-and-(5)`
   - Who: Providers of data processing services (cloud, infrastructure, and SaaS that meets the definition), any size above the infrastructure layer
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 30(2) and (5) · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 30(2) and (5) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall make open interfaces available to an equal extent to all their customers and the concerned destination providers of data processing services free of charge to facilitate the switching process»
-- Some switching duties (functional equivalence, charges ban, infrastructure and standards duties) do not apply to mostly custom-built services not sold at broad scale. `acts/eu-platforms-ai-health/DataAct/31(1)`
+- The duties on functional equivalence, the ban on switching charges and the interoperability standards do not apply to services mostly custom-built, or fully developed, for one customer and not sold at broad commercial scale. `acts/eu-platforms-ai-health/DataAct/31(1)`
   - Who: Providers of data processing services (cloud, infrastructure, and SaaS that meets the definition), any size delivering custom-built services
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 31(1) · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 31(1) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall not apply to data processing services of which the majority of main features has been custom-built»
 - Time-limited non-production test versions are outside the switching chapter; tell the customer before contracting which duties do not apply. `acts/eu-platforms-ai-health/DataAct/31(2)-(3)`
   - Who: Providers of data processing services (cloud, infrastructure, and SaaS that meets the definition), any size
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 31(2)-(3) · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 31(2)-(3) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall not apply to data processing services provided as a non-production version for testing and evaluation purposes»
 - Tell the customer before complying with a third-country authority's request for their data, except where law enforcement effectiveness requires silence. `acts/eu-platforms-ai-health/DataAct/32(5)`
   - Who: Providers of data processing services (cloud, infrastructure, and SaaS that meets the definition), any size
-  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 32(5) · [official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2023/2854 (Data Act), Art. 32(5) · [official text](http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall inform the customer about the existence of a request of a third-country authority to access its data before complying»
-- *Opinion, not law.* Is every SaaS product a data processing service under the Data Act switching rules? Maciej Lis (Lis.Legal, 2026-10-06): The SaaS label alone does not decide: test the statutory definition; exceptions for small manufacturers cannot be carried into the switching chapter. [Data Act, SaaS switching, data export and exit plan](https://lis.legal/en/insights/data-act-saas-switching-data-export-exit-plan/)
+- The Commission publishes ready-made contract texts: model terms for sharing product data and standard clauses for cloud contracts, including switching. They are voluntary and can be adapted. `acts/eu-platforms-ai-health/Commission-2026-2394/Points-1-2`
+  - Who: Businesses writing data-sharing or cloud contracts
+  - Law: Commission Recommendation (EU) 2026/2394 (model terms for data sharing and cloud contracts), Points 1-2 · [authority](http://publications.europa.eu/resource/cellar/fea1d35a-d982-11f1-8501-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «That contracting parties use the standard contractual clauses as set out in Annexes I and VI to XII for cloud computing contracts»
+  - Note: Recommendation, not binding. The clauses do not cover the GDPR: a data processing agreement is still needed.
+- The Commission reads the switching rules as covering every kind of SaaS that has the features of the definition: on-demand network access, elastic, quickly started with little provider effort. What counts is the features, not the label. `acts/eu-platforms-ai-health/commission-faq-on-the-data-act/Question-58a`
+  - Who: Providers of data processing services (cloud, infrastructure, and SaaS that meets the definition), any size
+  - Law: Commission FAQ on the Data Act, version 1.4 (22 January 2026), Question 58a · [authority](https://ec.europa.eu/newsroom/dae/redirection/document/108144), read 2026-12-29
+  - «does not make a distinction between different types of SaaS, and thus applies to all SaaS types which display the characteristics listed in the definition»
+  - Note: Guidance, not binding law. Someone who only uses a function that runs on a cloud, such as listening to music, may not be a «customer» of the cloud service.
+- *Opinion, not law.* Is every SaaS product a data processing service under the Data Act switching rules? Maciej Lis (Lis.Legal (Polish attorney-at-law), 2026-10-06): The SaaS label alone does not decide: test the statutory definition; exceptions for small manufacturers cannot be carried into the switching chapter. [Data Act, SaaS switching, data export and exit plan](https://lis.legal/en/insights/data-act-saas-switching-data-export-exit-plan/)
 
 ## ehr-systems
 
 - An EHR system is software, alone or with hardware, that stores, exchanges, converts, edits or shows priority-category personal health data, intended for healthcare providers in patient care or patients accessing their data. **[adopted, applies 2027-03-26]** `acts/eu-platforms-ai-health/EHDS/2(2)(k)`
   - Who: Manufacturers and suppliers of EHR systems used by healthcare providers or patients, any size
-  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 2(2)(k) · [official text](https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 2(2)(k) · [official text](http://publications.europa.eu/resource/cellar/531b8c37-f962-11ef-b7db-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «electronic health record system’ or ‘EHR system’ means any system … when accessing their electronic health data»
+  - Note: General-purpose software used in a healthcare environment is outside these rules (Art. 25(2)).
 - EHR systems must include the European interoperability and logging software components; from 2029 or 2031 depending on data category. **[adopted, applies 2029-03-26]** `acts/eu-platforms-ai-health/EHDS/25(1)`
   - Who: Manufacturers and suppliers of EHR systems used by healthcare providers or patients, any size
-  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 25(1) · [official text](https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 25(1) · [official text](http://publications.europa.eu/resource/cellar/531b8c37-f962-11ef-b7db-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «EHR systems shall include a European interoperability software component for EHR systems and a European logging software component»
   - Note: Categories in Art. 14(1)(d)-(f) from 26 March 2031.
-- EHR systems may be placed on the market only if compliant; EHR systems offered as a service to an EU customer count as put into service. **[adopted, applies 2029-03-26]** `acts/eu-platforms-ai-health/EHDS/26(1)-(2)`
+- An EHR system may be placed on the EU market or put into service only if it complies with the chapter on EHR systems. **[adopted, applies 2029-03-26]** `acts/eu-platforms-ai-health/EHDS/26(1)-(2)`
   - Who: Manufacturers and suppliers of EHR systems used by healthcare providers or patients, any size
-  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 26(1)-(2) · [official text](https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng), read 2026-12-29
-  - «EHR systems shall be placed on the market or put into service only if they comply … shall be considered as having been put into service»
-- Information sheets, instructions and ads must not mislead about purpose, interoperability or security, for example by claiming functions the system lacks. **[adopted, applies 2027-03-26]** `acts/eu-platforms-ai-health/EHDS/28`
+  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 26(1)-(2) · [official text](http://publications.europa.eu/resource/cellar/531b8c37-f962-11ef-b7db-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «EHR systems shall be placed on the market or put into service only if they comply with the provisions laid down in this Chapter»
+  - Note: From 26 March 2029 for systems handling patient summaries and prescriptions, 2031 for images, test results and discharge reports. EHR systems offered as a service or made in-house: 26 March 2031 (Art. 105).
+- Information sheets, instructions and ads for an EHR system must not mislead its professional users, for example by claiming functions it lacks, hiding limits on interoperability or security, or suggesting other uses. **[adopted, applies 2027-03-26]** `acts/eu-platforms-ai-health/EHDS/28`
   - Who: Manufacturers and suppliers of EHR systems used by healthcare providers or patients, any size
-  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 28 · [official text](https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 28 · [official text](http://publications.europa.eu/resource/cellar/531b8c37-f962-11ef-b7db-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «it shall be prohibited to use text, names, trademarks, pictures and figurative or other signs that may mislead»
-- EHDS applies from 26 March 2027 generally; EHR-system and wellness-app rules from 26 March 2029 (first priority data) and 26 March 2031; secondary use from 26 March 2029. **[adopted, applies 2027-03-26]** `acts/eu-platforms-ai-health/EHDS/105`
+- EHDS applies from 26 March 2027 in general. EHR-system and wellness-app rules: 26 March 2029 (summaries, prescriptions) and 26 March 2031 (images, tests, discharge reports, and all EHR systems offered as a service). Secondary use: 26 March 2029, some data categories 2031. **[adopted, applies 2027-03-26]** `acts/eu-platforms-ai-health/EHDS/105`
   - Who: Manufacturers and suppliers of EHR systems used by healthcare providers or patients, any size; wellness app makers
-  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 105 · [official text](https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 105 · [official text](http://publications.europa.eu/resource/cellar/531b8c37-f962-11ef-b7db-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «This Regulation shall apply from 26 March 2027. However, Articles 3 to 15, Article 23(2) to (6), Articles 25, 26, 27, 47, 48 and 49 shall apply as follows: (a) from 26 March 2029 to priority categories»
+- An EHR system offered online as a service (SaaS) to someone in the EU, or made and used inside a health institution, counts as put into service. For these the EHR chapter starts later: 26 March 2031. **[adopted, applies 2031-03-26]** `acts/eu-platforms-ai-health/EHDS/26(2)-and-Art.-105`
+  - Who: Manufacturers and suppliers of EHR systems used by healthcare providers or patients, any size
+  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 26(2) and Art. 105 · [official text](http://publications.europa.eu/resource/cellar/531b8c37-f962-11ef-b7db-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «Chapter III shall apply to EHR systems put into service in the Union referred to in Article 26(2) from 26 March 2031»
+- General-purpose software used in a healthcare environment, such as a word processor or messaging tool, is outside the EHR-system chapter. **[adopted, applies 2029-03-26]** `acts/eu-platforms-ai-health/EHDS/25(2)`
+  - Who: Suppliers of general-purpose software to healthcare
+  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 25(2) · [official text](http://publications.europa.eu/resource/cellar/531b8c37-f962-11ef-b7db-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «This Chapter shall not apply to general purpose software used in a healthcare environment»
+  - Note: The examples are ours.
 
 ## wellness-apps
 
 - A wellness application is software or hardware-software intended for a person to process health data to give health information or deliver care for purposes other than healthcare. **[adopted, applies 2027-03-26]** `acts/eu-platforms-ai-health/EHDS/2(2)(ab)`
   - Who: Manufacturers of wellness apps (and their suppliers and distributors), any size
-  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 2(2)(ab) · [official text](https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 2(2)(ab) · [official text](http://publications.europa.eu/resource/cellar/531b8c37-f962-11ef-b7db-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «wellness application’ means any software, or any combination of hardware and software, intended by the manufacturer to be used by a natural person, for the processing of electronic health data, specifically for providing information on the health of natural persons, or the delivery of care for purposes other than the provision of healthcare»
 - A wellness app that claims interoperability with EHR systems must meet the specifications and carry a manufacturer-issued label. No claim, no label. **[adopted, applies 2029-03-26]** `acts/eu-platforms-ai-health/EHDS/47(1)`
   - Who: Manufacturers of wellness apps (and their suppliers and distributors), any size
-  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 47(1) · [official text](https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 47(1) · [official text](http://publications.europa.eu/resource/cellar/531b8c37-f962-11ef-b7db-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Where a manufacturer of a wellness application claims interoperability with an EHR system in relation to the harmonised software components of EHR systems and therefore compliance with the common specifications referred to in Article 36 and essential requirements laid down in Annex II, such wellness application shall be accompanied by a label»
   - Note: Priority categories in Art. 14(1)(d)-(f) from 26 March 2031.
 - The label is valid for at most three years. **[adopted, applies 2029-03-26]** `acts/eu-platforms-ai-health/EHDS/47(5)`
   - Who: Manufacturers of wellness apps (and their suppliers and distributors), any size
-  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 47(5) · [official text](https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 47(5) · [official text](http://publications.europa.eu/resource/cellar/531b8c37-f962-11ef-b7db-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «The validity of the label shall not exceed three years»
 - For software-only apps the label is digital and shown in the app; if embedded in a device, shown in the app or on the device. **[adopted, applies 2029-03-26]** `acts/eu-platforms-ai-health/EHDS/47(6)`
   - Who: Manufacturers of wellness apps (and their suppliers and distributors), any size
-  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 47(6) · [official text](https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 47(6) · [official text](http://publications.europa.eu/resource/cellar/531b8c37-f962-11ef-b7db-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Where the wellness application consists only of software, the label shall have a digital format and shall be shown in the application itself»
 - Suppliers ship the label with each unit free; distributors make it available electronically at the point of sale. **[adopted, applies 2029-03-26]** `acts/eu-platforms-ai-health/EHDS/47(8)-(9)`
   - Who: Manufacturers of wellness apps (and their suppliers and distributors), any size
-  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 47(8)-(9) · [official text](https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 47(8)-(9) · [official text](http://publications.europa.eu/resource/cellar/531b8c37-f962-11ef-b7db-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Each distributor of a wellness application for which a label has been issued shall make the label available to customers at the point of sale»
 - Claim interoperability only if the common specifications and essential requirements are met, and tell users what it means. **[adopted, applies 2029-03-26]** `acts/eu-platforms-ai-health/EHDS/48(1)`
   - Who: Manufacturers of wellness apps (and their suppliers and distributors), any size
-  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 48(1) · [official text](https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 48(1) · [official text](http://publications.europa.eu/resource/cellar/531b8c37-f962-11ef-b7db-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «may claim interoperability with an EHR system, provided that the relevant common specifications and essential requirements referred to in Article 36 and Annex II, respectively, are met. In the event of such claim, those manufacturers shall duly inform users of the interoperability of such wellness applications and the effects of such interoperability»
 - Interoperability does not allow automatic sharing to the EHR; it needs the person's consent, limited to those purposes, with choice of which data categories are shared. **[adopted, applies 2029-03-26]** `acts/eu-platforms-ai-health/EHDS/48(2)`
   - Who: Manufacturers of wellness apps (and their suppliers and distributors), any size
-  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 48(2) · [official text](https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 48(2) · [official text](http://publications.europa.eu/resource/cellar/531b8c37-f962-11ef-b7db-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall not entail the automatic sharing of all or part of the health data from the wellness application with, or automatic transmission of all or part of such data to, the EHR system. The sharing or transmission of such data shall only be possible if it is in accordance with Article 5 and after consent is given by the natural person concerned»
 - Register a labelled wellness app or EHR system in the EU database before placing it on the market. **[adopted, applies 2029-03-26]** `acts/eu-platforms-ai-health/EHDS/49(2)`
   - Who: Manufacturers of wellness apps (and their suppliers and distributors), any size; also EHR system makers
-  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 49(2) · [official text](https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 49(2) · [official text](http://publications.europa.eu/resource/cellar/531b8c37-f962-11ef-b7db-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall enter the required data as referred to in paragraph 4 of this Article into the EU database»
-- Developers of wellness applications can be health data holders, who must make data available for secondary use. **[adopted, applies 2027-03-26]** `acts/eu-platforms-ai-health/EHDS/2(2)(t)`
+- A maker of health products or wellness apps is a «health data holder» only if, as controller, it has the right or duty to process health data for care, public health, research, innovation, statistics or safety, or if it controls access to non-personal health data through the product. **[adopted, applies 2027-03-26]** `acts/eu-platforms-ai-health/EHDS/2(2)(t)`
   - Who: Health data holders in health or care, including developers of health products and wellness apps
-  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 2(2)(t) · [official text](https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 2(2)(t) · [official text](http://publications.europa.eu/resource/cellar/531b8c37-f962-11ef-b7db-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «health data holder’ means any natural or legal person, public authority, agency or other body in the healthcare or the care sectors, including reimbursement services where necessary, as well as any natural or legal person developing products or services intended for the health, healthcare or care sectors, developing or manufacturing wellness applications»
 - Data from wellness applications is among the categories that holders must make available for secondary use through permits. **[adopted, applies 2029-03-26]** `acts/eu-platforms-ai-health/EHDS/51(1)(i)`
   - Who: Health data holders in health or care, including developers of health products and wellness apps; not microenterprises unless national law says so
-  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 51(1)(i) · [official text](https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 51(1)(i) · [official text](http://publications.europa.eu/resource/cellar/531b8c37-f962-11ef-b7db-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Health data holders shall make the following categories of electronic health data available for secondary use … data from wellness applications»
-- *Opinion, not law.* Are wellness, lifestyle, booking or billing apps medical devices? Mery Verónica Cabrera Rendón (Cabrera Law, 2026-12-21): Wellness, lifestyle, booking and billing software is not a medical device as such; the manufacturer's intended purpose decides. [Gesundheits-App oder Medizinprodukt](https://cabreralaw.co/at/wirtschaftsrecht/gruendung-startups/gesundheits-app-medizinprodukt-software-mdr-klassifizierung-digital-health-startup-oesterreich)
+  - Note: People can opt out at any time (Art. 71). Countries may add stricter safeguards for wellness-app data (Art. 51(4)).
+- Wellness apps need no certification under the EHDS. The only label is the mandatory one for apps that claim to work with EHR systems. **[adopted, applies 2027-03-26]** `acts/eu-platforms-ai-health/EHDS/Recital-49`
+  - Who: Manufacturers of wellness apps (and their suppliers and distributors), any size
+  - Law: Regulation (EU) 2025/327 (European Health Data Space), Recital 49 · [official text](http://publications.europa.eu/resource/cellar/531b8c37-f962-11ef-b7db-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «a certification scheme for these applications would not be proportionate»
+  - Note: Recital: it explains Art. 47.
+- A health data holder must hand over requested data within three months (up to three more in justified cases), describe its datasets to the health data access body and check that description every year. **[adopted, applies 2029-03-26]** `acts/eu-platforms-ai-health/EHDS/60(2)-(3)`
+  - Who: Health data holders in health or care, including developers of health products and wellness apps; not individuals or microenterprises unless national law says so
+  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 60(2)-(3) · [official text](http://publications.europa.eu/resource/cellar/531b8c37-f962-11ef-b7db-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «no later than three months from the receipt of the request by the health data access body»
+- People can opt out of the secondary use of their health data at any time, without giving a reason, and can change their mind. **[adopted, applies 2029-03-26]** `acts/eu-platforms-ai-health/EHDS/71(1)`
+  - Who: Health data holders in health or care, including developers of health products and wellness apps; not individuals or microenterprises unless national law says so
+  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 71(1) · [official text](http://publications.europa.eu/resource/cellar/531b8c37-f962-11ef-b7db-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «shall have the right to opt out at any time, and without providing any reason, from the processing of personal electronic health data relating to them for secondary use»
+- Health data obtained through the EHDS may never be used for advertising or marketing, for job offers, to refuse or price insurance or credit, or for other decisions against the person. **[adopted, applies 2029-03-26]** `acts/eu-platforms-ai-health/EHDS/54`
+  - Who: Anyone who gets health data through the EHDS for secondary use
+  - Law: Regulation (EU) 2025/327 (European Health Data Space), Art. 54 · [official text](http://publications.europa.eu/resource/cellar/531b8c37-f962-11ef-b7db-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «decisions detrimental to a natural person or a group of natural persons based on their electronic health data»
+- The Commission has fixed the minimum description (metadata) that health data holders must give for each dataset, applicable from 26 March 2029. **[adopted, applies 2029-03-26]** `acts/eu-platforms-ai-health/Commission-2026-2098/1(1)-and-Art.-4`
+  - Who: Health data holders in health or care, including developers of health products and wellness apps; not individuals or microenterprises unless national law says so
+  - Law: Commission Implementing Regulation (EU) 2026/2098 (EHDS dataset descriptions), Art. 1(1) and Art. 4 · [official text](http://publications.europa.eu/resource/cellar/a1db9a95-b554-11f1-81de-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «lays down the minimum metadata elements for dataset descriptions, and the characteristics of those elements, that health data holders are required to provide»
+- *Opinion, not law.* Are wellness, lifestyle, booking or billing apps medical devices? Mery Verónica Cabrera Rendón (Cabrera Law (European lawyer registered in Vienna), 2026-12-21): Wellness, lifestyle, booking and billing software is not a medical device as such; the manufacturer's intended purpose decides. [Gesundheits-App oder Medizinprodukt](https://cabreralaw.co/at/wirtschaftsrecht/gruendung-startups/gesundheits-app-medizinprodukt-software-mdr-klassifizierung-digital-health-startup-oesterreich)
 
 ## medical-device-or-not
 
-- <a id="mdr-2-1"></a>Software is a medical device when the maker intends it for a medical purpose such as diagnosis, prevention, monitoring, prediction, prognosis or treatment of disease, or monitoring or compensating an injury or disability. `acts/eu-platforms-ai-health/MDR/2(1)`
+- <a id="mdr-2-1"></a>Software is a medical device when its maker intends it for diagnosis, prevention, monitoring, prediction, prognosis or treatment of disease, for an injury or disability, or to investigate or change the body or a physiological process. `acts/eu-platforms-ai-health/MDR/2(1)`
   - Who: Anyone who develops an app, software or wearable with a stated medical purpose and markets it under their name, any size
-  - Law: Regulation (EU) 2017/745 (Medical Devices), Art. 2(1) · [official text](https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng), read 2026-12-29
+  - Law: Regulation (EU) 2017/745 (Medical Devices), Art. 2(1) · [official text](http://publications.europa.eu/resource/cellar/6b8f1c36-d230-11f1-9458-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
   - «medical device’ means any instrument, apparatus, appliance, software, implant, reagent, material or other article intended by the manufacturer to be used, alone or in combination, for human beings for one or more of the following specific medical purposes: — diagnosis, prevention, monitoring, prediction, prognosis, treatment or alleviation of disease»
+  - Note: Also information from tests on body samples, and devices for the control or support of conception, see the separate entry.
 - <a id="mdr-2-12"></a>Intended purpose comes from your label, instructions, sales and promotional material, statements and clinical evaluation. Marketing text can make an app a medical device. `acts/eu-platforms-ai-health/MDR/2(12)`
   - Who: Anyone who develops an app, software or wearable with a stated medical purpose and markets it under their name, any size
-  - Law: Regulation (EU) 2017/745 (Medical Devices), Art. 2(12) · [official text](https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng), read 2026-12-29
+  - Law: Regulation (EU) 2017/745 (Medical Devices), Art. 2(12) · [official text](http://publications.europa.eu/resource/cellar/6b8f1c36-d230-11f1-9458-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
   - «intended purpose’ means the use for which a device is intended according to the data supplied by the manufacturer on the label, in the instructions for use or in promotional or sales materials or statements and as specified by the manufacturer in the clinical evaluation»
 - The manufacturer is whoever makes or has the device made and markets it under their own name or trademark. `acts/eu-platforms-ai-health/MDR/2(30)`
   - Who: Anyone who develops an app, software or wearable with a stated medical purpose and markets it under their name, any size
-  - Law: Regulation (EU) 2017/745 (Medical Devices), Art. 2(30) · [official text](https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng), read 2026-12-29
+  - Law: Regulation (EU) 2017/745 (Medical Devices), Art. 2(30) · [official text](http://publications.europa.eu/resource/cellar/6b8f1c36-d230-11f1-9458-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
   - «manufacturer’ means a natural or legal person who manufactures or fully refurbishes a device or has a device designed, manufactured or fully refurbished, and markets that device under its name or trade mark»
 - A medical device may be placed on the market only if it complies with the MDR. `acts/eu-platforms-ai-health/MDR/5(1)`
   - Who: Anyone who develops an app, software or wearable with a stated medical purpose and markets it under their name, any size
-  - Law: Regulation (EU) 2017/745 (Medical Devices), Art. 5(1) · [official text](https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng), read 2026-12-29
+  - Law: Regulation (EU) 2017/745 (Medical Devices), Art. 5(1) · [official text](http://publications.europa.eu/resource/cellar/6b8f1c36-d230-11f1-9458-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
   - «A device may be placed on the market or put into service only if it complies with this Regulation»
 - A device offered through online services to a person established in the EU must comply with the MDR. `acts/eu-platforms-ai-health/MDR/6(1)`
   - Who: Devices offered online to people in the EU, including from outside the EU
-  - Law: Regulation (EU) 2017/745 (Medical Devices), Art. 6(1) · [official text](https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng), read 2026-12-29
+  - Law: Regulation (EU) 2017/745 (Medical Devices), Art. 6(1) · [official text](http://publications.europa.eu/resource/cellar/6b8f1c36-d230-11f1-9458-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
   - «A device offered by means of information society services, as defined in point (b) of Article 1(1) of Directive (EU) 2015/1535, to a natural or legal person established in the Union shall comply with this Regulation»
 - Do not mislead in labelling, instructions or ads by ascribing functions the device lacks, creating false impressions of treatment or diagnosis, omitting risks or suggesting other uses. `acts/eu-platforms-ai-health/MDR/7`
   - Who: Anyone who develops an app, software or wearable with a stated medical purpose and markets it under their name, any size
-  - Law: Regulation (EU) 2017/745 (Medical Devices), Art. 7 · [official text](https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng), read 2026-12-29
+  - Law: Regulation (EU) 2017/745 (Medical Devices), Art. 7 · [official text](http://publications.europa.eu/resource/cellar/6b8f1c36-d230-11f1-9458-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
   - «it shall be prohibited to use text, names, trade marks, pictures and»
 - Devices are class I, IIa, IIb or III according to intended purpose and risk, applying Annex VIII. `acts/eu-platforms-ai-health/MDR/51(1)`
   - Who: Anyone who develops an app, software or wearable with a stated medical purpose and markets it under their name, any size
-  - Law: Regulation (EU) 2017/745 (Medical Devices), Art. 51(1) · [official text](https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng), read 2026-12-29
+  - Law: Regulation (EU) 2017/745 (Medical Devices), Art. 51(1) · [official text](http://publications.europa.eu/resource/cellar/6b8f1c36-d230-11f1-9458-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
   - «Devices shall be divided into classes I, IIa, IIb and III»
 - Software giving information used for diagnostic or therapeutic decisions is at least class IIa; higher if decisions could cause death, irreversible deterioration, serious deterioration or surgery. `acts/eu-platforms-ai-health/MDR/Annex-VIII-Rule-11`
   - Who: Anyone who develops an app, software or wearable with a stated medical purpose and markets it under their name, any size
-  - Law: Regulation (EU) 2017/745 (Medical Devices), Annex VIII, Rule 11 · [official text](https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng), read 2026-12-29
+  - Law: Regulation (EU) 2017/745 (Medical Devices), Annex VIII, Rule 11 · [official text](http://publications.europa.eu/resource/cellar/6b8f1c36-d230-11f1-9458-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
   - «Software intended to provide information which is used to take decisions with diagnosis or therapeutic purposes is classified as class IIa»
 - Software monitoring physiological processes is class IIa, or IIb for vital parameters where variations could cause immediate danger. `acts/eu-platforms-ai-health/MDR/Annex-VIII-Rule-11#2`
   - Who: Anyone who develops an app, software or wearable with a stated medical purpose and markets it under their name, any size
-  - Law: Regulation (EU) 2017/745 (Medical Devices), Annex VIII, Rule 11 · [official text](https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng), read 2026-12-29
+  - Law: Regulation (EU) 2017/745 (Medical Devices), Annex VIII, Rule 11 · [official text](http://publications.europa.eu/resource/cellar/6b8f1c36-d230-11f1-9458-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
   - «Software intended to monitor physiological processes is classified as class IIa, except if it is intended for monitoring of vital physiological parameters, where the nature of variations of those parameters is such that it could result in immediate danger to the patient»
 - All other medical device software is class I. `acts/eu-platforms-ai-health/MDR/Annex-VIII-Rule-11#3`
   - Who: Anyone who develops an app, software or wearable with a stated medical purpose and markets it under their name, any size
-  - Law: Regulation (EU) 2017/745 (Medical Devices), Annex VIII, Rule 11 · [official text](https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng), read 2026-12-29
+  - Law: Regulation (EU) 2017/745 (Medical Devices), Annex VIII, Rule 11 · [official text](http://publications.europa.eu/resource/cellar/6b8f1c36-d230-11f1-9458-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
   - «All other software is classified as class I»
 - Class IIa devices need a notified body in the conformity assessment before marketing. `acts/eu-platforms-ai-health/MDR/52(6)`
   - Who: Class IIa device makers
-  - Law: Regulation (EU) 2017/745 (Medical Devices), Art. 52(6) · [official text](https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng), read 2026-12-29
+  - Law: Regulation (EU) 2017/745 (Medical Devices), Art. 52(6) · [official text](http://publications.europa.eu/resource/cellar/6b8f1c36-d230-11f1-9458-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
   - «Manufacturers of class IIa devices, other than custom-made or investigational devices, shall be subject to a conformity assessment as specified in Chapters I and III of Annex IX»
 - Class I makers declare conformity themselves after drawing up technical documentation (notified body only for sterile, measuring or reusable surgical devices). `acts/eu-platforms-ai-health/MDR/52(7)`
   - Who: Class I device makers
-  - Law: Regulation (EU) 2017/745 (Medical Devices), Art. 52(7) · [official text](https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng), read 2026-12-29
+  - Law: Regulation (EU) 2017/745 (Medical Devices), Art. 52(7) · [official text](http://publications.europa.eu/resource/cellar/6b8f1c36-d230-11f1-9458-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
   - «Manufacturers of class I devices, other than custom-made or investigational devices, shall declare the conformity of their products»
 - <a id="mdr-recital-19"></a>General-purpose software, even in healthcare, and lifestyle or well-being software is not a medical device (recital). `acts/eu-platforms-ai-health/MDR/Recital-19`
   - Who: Anyone who develops an app, software or wearable with a stated medical purpose and markets it under their name, any size
-  - Law: Regulation (EU) 2017/745 (Medical Devices), Recital 19 · [official text](https://eur-lex.europa.eu/eli/reg/2017/745/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2017/745 (Medical Devices), Recital 19 · [official text](http://publications.europa.eu/resource/cellar/83bdc18f-315d-11e7-9412-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «software for general purposes, even when used in a healthcare setting, or software intended for life-style and well-being purposes is not a medical device»
+- Products to control or support conception are always medical devices. An app that tells users their fertile days to avoid or plan a pregnancy falls here, even if sold as lifestyle. `acts/eu-platforms-ai-health/MDR/2(1)-last-subparagraph`
+  - Who: Fertility, cycle and contraception apps, any size
+  - Law: Regulation (EU) 2017/745 (Medical Devices), Art. 2(1), last subparagraph · [official text](http://publications.europa.eu/resource/cellar/6b8f1c36-d230-11f1-9458-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
+  - «The following products shall also be deemed to be medical devices: — devices for the control or support of conception»
+  - Note: The app example is ours. A calendar that only records periods is a different case: the intended purpose decides.
+- A device used for contraception is class IIb, so it needs a notified body. `acts/eu-platforms-ai-health/MDR/Annex-VIII-Rule-15`
+  - Who: Contraception apps and devices
+  - Law: Regulation (EU) 2017/745 (Medical Devices), Annex VIII, Rule 15 · [official text](http://publications.europa.eu/resource/cellar/6b8f1c36-d230-11f1-9458-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
+  - «All devices used for contraception or prevention of the transmission of sexually transmitted diseases are classified as class IIb»
+- Active devices, such as sensors, that directly diagnose or monitor vital body functions are class IIa, or IIb if changes could put the patient in immediate danger. `acts/eu-platforms-ai-health/MDR/Annex-VIII-Rule-10`
+  - Who: Makers of sensors and wearables with a medical purpose
+  - Law: Regulation (EU) 2017/745 (Medical Devices), Annex VIII, Rule 10 · [official text](http://publications.europa.eu/resource/cellar/6b8f1c36-d230-11f1-9458-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
+  - «if they are intended to allow direct diagnosis or monitoring of vital physiological processes, unless they are specifically intended for monitoring of vital physiological parameters»
+- A medical device need not be sold to be covered: using it to give an online diagnosis or therapy service to people in the EU, paid or free, is enough. `acts/eu-platforms-ai-health/MDR/6(2)`
+  - Who: Online health services using a device or medical software for people in the EU
+  - Law: Regulation (EU) 2017/745 (Medical Devices), Art. 6(2) · [official text](http://publications.europa.eu/resource/cellar/6b8f1c36-d230-11f1-9458-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
+  - «a device that is not placed on the market but used in the context of a commercial activity, whether in return for payment or free of charge, for the provision of a diagnostic or therapeutic service»
+- Even a class I app maker needs risk management, a clinical evaluation, technical documentation, a declaration of conformity with CE marking, a quality management system and monitoring after launch. `acts/eu-platforms-ai-health/MDR/10(1)-(10)`
+  - Who: Anyone who develops an app, software or wearable with a stated medical purpose and markets it under their name, any size
+  - Law: Regulation (EU) 2017/745 (Medical Devices), Art. 10(1)-(10) · [official text](http://publications.europa.eu/resource/cellar/6b8f1c36-d230-11f1-9458-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
+  - «Manufacturers shall establish, document, implement and maintain a system for risk management as described in Section 3 of Annex I»
+- Have a qualified person responsible for regulatory compliance in the company. Micro and small firms may use an outside person, always available. `acts/eu-platforms-ai-health/MDR/15(1)-(2)`
+  - Who: Anyone who develops an app, software or wearable with a stated medical purpose and markets it under their name, any size
+  - Law: Regulation (EU) 2017/745 (Medical Devices), Art. 15(1)-(2) · [official text](http://publications.europa.eu/resource/cellar/6b8f1c36-d230-11f1-9458-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
+  - «shall not be required to have the person responsible for regulatory compliance within their organisation but shall have such person permanently and continuously at their disposal»
+- Report serious incidents to the authority at once and at the latest in 15 days; 10 days for a death or unexpected serious harm; 2 days for a serious public health threat. `acts/eu-platforms-ai-health/MDR/87(3)-(5)`
+  - Who: Anyone who develops an app, software or wearable with a stated medical purpose and markets it under their name, any size
+  - Law: Regulation (EU) 2017/745 (Medical Devices), Art. 87(3)-(5) · [official text](http://publications.europa.eu/resource/cellar/6b8f1c36-d230-11f1-9458-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
+  - «not later than 15 days after they become aware of the incident»
+- Before selling a medical device, a shop or marketplace seller checks CE marking, declaration of conformity, instructions and label, importer details and device identifier. `acts/eu-platforms-ai-health/MDR/14(2)`
+  - Who: Shops and resellers of medical devices, online included
+  - Law: Regulation (EU) 2017/745 (Medical Devices), Art. 14(2) · [official text](http://publications.europa.eu/resource/cellar/6b8f1c36-d230-11f1-9458-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
+  - «Before making a device available on the market, distributors shall verify that all of the following requirements are met: (a) the device has been CE marked»
+- Software that was class I under the old directive and now needs a notified body may stay on sale until 31 December 2028, only if unchanged in design and purpose, with a quality system and a notified-body application by 26 May 2024 and an agreement by 26 September 2024. **[in force, changes 2028-12-31]** `acts/eu-platforms-ai-health/MDR/120(3b)-(3c)`
+  - Who: Makers of older medical software up-classified by the MDR
+  - Law: Regulation (EU) 2017/745 (Medical Devices), Art. 120(3b)-(3c) · [official text](http://publications.europa.eu/resource/cellar/6b8f1c36-d230-11f1-9458-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
+  - «may be placed on the market or put into service until 31 December 2028»
+- Register in Eudamed as manufacturer, importer or representative, and register each device, before selling it: mandatory six months after the notice of 27 November 2025. Devices already on sale that stay on sale: within 12 months of the notice. `acts/eu-platforms-ai-health/MDR/123(3)(d)-(e)-with-Arts.-29-and-31`
+  - Who: Anyone who develops an app, software or wearable with a stated medical purpose and markets it under their name, any size
+  - Law: Regulation (EU) 2017/745 (Medical Devices), Art. 123(3)(d)-(e) with Arts. 29 and 31 · [official text](http://publications.europa.eu/resource/cellar/6b8f1c36-d230-11f1-9458-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
+  - «no later than 12 months from the date of publication of the notice referred to in Article 34(3)»
+  - Note: The dates follow from the notice, Decision (EU) 2025/2371: late May 2026 and late November 2026.
+- The EU medical device database (Eudamed) is officially working for company registration, devices and identifiers, certificates and market surveillance. The notice came out on 27 November 2025 and started the deadlines for registering. `acts/eu-platforms-ai-health/Commission-2025-2371/1`
+  - Who: Anyone who develops an app, software or wearable with a stated medical purpose and markets it under their name, any size
+  - Law: Commission Decision (EU) 2025/2371 (Eudamed notice), Art. 1 · [official text](http://publications.europa.eu/resource/cellar/52629153-cb32-11f0-8da2-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «the UDI database and the electronic system for registration of devices referred to in Articles 28 and 29 of Regulation (EU) 2017/745»
 - Guidance: wellness and fitness apps, communication, word processing and back-up software do not qualify as medical device software. `acts/eu-platforms-ai-health/MDCG-2019-11/Section-3.1`
   - Who: Anyone who develops an app, software or wearable with a stated medical purpose and markets it under their name, any size
   - Law: MDCG 2019-11 rev.1 (guidance on qualification of software), Section 3.1 · [authority](https://health.ec.europa.eu/document/download/b45335c5-1679-4c71-a91c-fc7a4d37f12b_en?filename=mdcg_2019_11_en.pdf), read 2026-12-29
@@ -830,559 +1159,956 @@ Authorities: [European Commission, Digital Services Act](https://digital-strateg
   - Law: MDCG 2019-11 rev.1 (guidance on qualification of software), Section 3.2 · [authority](https://health.ec.europa.eu/document/download/b45335c5-1679-4c71-a91c-fc7a4d37f12b_en?filename=mdcg_2019_11_en.pdf), read 2026-12-29
   - «MDSW intended to assess, monitor, and manage depression»
   - Note: Guidance, not binding law.
-- *Opinion, not law.* Which heart-rate or health functions turn an app into a medical device? Theo Funk (Kanzlei Theo Funk, 2026-10-29): Supporting detection of atrial fibrillation is a medical purpose, merely showing the pulse generally is not; leaving the function out of marketing does not help if other documents describe it. [Software-Qualifizierung nach MDCG 2019-11 und Regel 11](https://www.kanzlei-theofunk.de/software-qualifizierung-mdcg-2019-11.html)
-- *Opinion, not law.* Would the Commission's proposal to change MDR Rule 11 move most software to a lower class? Vaisakh Shaji (Timelex (with Marta Wilińska), 2026-06-26): It is not a general down-classification, and its wording is unclear because key terms are not defined. [Software Classification Under the MDR and IVDR](https://www.timelex.eu/en/blog/software-classification-under-mdr-and-ivdr-what-european-commissions-simplification-proposal)
+- **Not read.** No web search was available during the review, so none was looked for beyond the pages cited.
+- *Opinion, not law.* Which heart-rate or health functions turn an app into a medical device? Theo Funk (Kanzlei Theo Funk (Rechtsanwalt), 2026-10-29): Supporting detection of atrial fibrillation is a medical purpose, merely showing the pulse generally is not; leaving the function out of marketing does not help if other documents describe it. [Software-Qualifizierung nach MDCG 2019-11 und Regel 11](https://www.kanzlei-theofunk.de/software-qualifizierung-mdcg-2019-11.html)
+- *Opinion, not law.* Would the Commission's proposal to change MDR Rule 11 move most software to a lower class? Vaisakh Shaji (Timelex (attorney-at-law), with Marta Wilińska, 2026-06-26): It is not a general down-classification, and its wording is unclear because key terms are not defined. [Software Classification Under the MDR and IVDR](https://www.timelex.eu/en/blog/software-classification-under-mdr-and-ivdr-what-european-commissions-simplification-proposal)
 
 ## cyber-resilience
 
 - The CRA covers products with digital elements whose use includes a direct or indirect data connection to a device or network. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/2(1)`
   - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
-  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 2(1) · [official text](https://eur-lex.europa.eu/eli/reg/2024/2847/2024-11-20/eng), read 2026-12-29
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 2(1) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
   - «applies to products with digital elements made available on the market, the intended purpose or reasonably foreseeable use of which includes a direct or indirect logical or physical data connection to a device or network»
 - Products covered by the Medical Devices or IVD Regulations are outside the CRA. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/2(2)`
   - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
-  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 2(2) · [official text](https://eur-lex.europa.eu/eli/reg/2024/2847/2024-11-20/eng), read 2026-12-29
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 2(2) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
   - «This Regulation does not apply to products with digital elements to which the following Union legal acts apply: (a) Regulation (EU) 2017/745»
 - A product with digital elements is software or hardware including its remote data processing solutions, such as a backend the app needs. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/3(1)`
   - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
-  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 3(1) · [official text](https://eur-lex.europa.eu/eli/reg/2024/2847/2024-11-20/eng), read 2026-12-29
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 3(1) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
   - «product with digital elements’ means a software or hardware product and its remote data processing solutions»
 - A backend counts as part of the product when the maker designed it or is responsible for it and a product function fails without it. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/3(2)`
   - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
-  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 3(2) · [official text](https://eur-lex.europa.eu/eli/reg/2024/2847/2024-11-20/eng), read 2026-12-29
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 3(2) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
   - «remote data processing’ means data processing at a distance for which the software is designed and developed by the manufacturer, or under the responsibility of the manufacturer, and the absence of which would prevent the product with digital elements from performing one of its functions»
 - You are the manufacturer if you market the product under your name, whether paid, monetised or free. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/3(13)`
   - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
-  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 3(13) · [official text](https://eur-lex.europa.eu/eli/reg/2024/2847/2024-11-20/eng), read 2026-12-29
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 3(13) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
   - «manufacturer’ means a natural or legal person who develops or manufactures products with digital elements or has products with digital elements designed, developed or manufactured, and markets them under its name or trademark, whether for payment, monetisation or free of charge»
 - <a id="cra-13-1"></a>Design, develop and produce the product to the Annex I essential cybersecurity requirements. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/13(1)`
   - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
-  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 13(1) · [official text](https://eur-lex.europa.eu/eli/reg/2024/2847/2024-11-20/eng), read 2026-12-29
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 13(1) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
   - «shall ensure that it has been designed, developed and produced in accordance with the essential cybersecurity requirements»
 - Assess and document cybersecurity risks, use the result through the whole lifecycle and update it during the support period. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/13(2)-(3)`
   - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
-  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 13(2)-(3) · [official text](https://eur-lex.europa.eu/eli/reg/2024/2847/2024-11-20/eng), read 2026-12-29
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 13(2)-(3) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
   - «shall undertake an assessment of the cybersecurity risks associated with a product with digital elements»
 - Do due diligence on third-party components, including open-source ones, so they do not compromise security. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/13(5)`
   - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
-  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 13(5) · [official text](https://eur-lex.europa.eu/eli/reg/2024/2847/2024-11-20/eng), read 2026-12-29
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 13(5) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
   - «shall exercise due diligence when integrating components sourced from third parties»
 - <a id="cra-13-8"></a>Support period must reflect expected use and be at least five years, unless the product is expected to be used for less, then that time. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/13(8)`
   - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
-  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 13(8) · [official text](https://eur-lex.europa.eu/eli/reg/2024/2847/2024-11-20/eng), read 2026-12-29
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 13(8) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
   - «the support period shall be at least five years. Where the product with digital elements is expected to be in use for less than five years, the support period shall correspond to the expected use time»
 - Keep each security update available for at least 10 years or the rest of the support period, whichever is longer. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/13(9)`
   - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
-  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 13(9) · [official text](https://eur-lex.europa.eu/eli/reg/2024/2847/2024-11-20/eng), read 2026-12-29
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 13(9) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
   - «remains available after it has been issued for a minimum of 10 years or for the remainder of the support period»
 - Give users a single point of contact, easy to find, not limited to automated tools, including for vulnerability reports. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/13(17)`
   - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
-  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 13(17) · [official text](https://eur-lex.europa.eu/eli/reg/2024/2847/2024-11-20/eng), read 2026-12-29
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 13(17) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
   - «shall designate a single point of contact to enable users to communicate directly and rapidly with them»
 - Show the support end date (at least month and year) at the time of purchase. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/13(19)`
   - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
-  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 13(19) · [official text](https://eur-lex.europa.eu/eli/reg/2024/2847/2024-11-20/eng), read 2026-12-29
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 13(19) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
   - «ensure that the end date of the support period referred to in paragraph 8, including at least the month and the year, is clearly and understandably specified at the time of purchase in an easily accessible manner»
-- Vulnerabilities must be fixable by security updates, with automatic updates by default where applicable and an easy opt-out. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/Annex-I-Part-I(2)(c)`
+  - Note: When support ends, also show users a notice, where technically feasible (Art. 13(19)).
+- Vulnerabilities must be fixable by security updates: automatic by default where applicable, with an easy opt-out, a notice when an update is available and the option to postpone it. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/Annex-I-Part-I(2)(c)`
   - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
-  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Annex I Part I(2)(c) · [official text](https://eur-lex.europa.eu/eli/reg/2024/2847/2024-11-20/eng), read 2026-12-29
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Annex I Part I(2)(c) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
   - «ensure that vulnerabilities can be addressed through security updates, including, where applicable, through automatic security updates that are installed within an appropriate timeframe enabled as a default setting, with a clear and easy-to-use opt-out mechanism»
 - Process only data adequate, relevant and limited to what the intended purpose needs. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/Annex-I-Part-I(2)(g)`
   - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
-  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Annex I Part I(2)(g) · [official text](https://eur-lex.europa.eu/eli/reg/2024/2847/2024-11-20/eng), read 2026-12-29
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Annex I Part I(2)(g) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
   - «process only data, personal or other, that are adequate, relevant and limited to what is necessary»
 - Identify components and vulnerabilities, including a machine-readable software bill of materials of at least top-level dependencies. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/Annex-I-Part-II(1)`
   - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
-  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Annex I Part II(1) · [official text](https://eur-lex.europa.eu/eli/reg/2024/2847/2024-11-20/eng), read 2026-12-29
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Annex I Part II(1) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
   - «drawing up a software bill of materials in a commonly used and machine-readable format covering at the very least the top-level dependencies»
-- <a id="cra-14-1-2"></a>Since 11 September 2026, report actively exploited vulnerabilities to the CSIRT and ENISA: early warning in 24 hours, notification in 72 hours, final report 14 days after a fix. `acts/eu-platforms-ai-health/CRA/14(1)-(2)`
+- <a id="cra-14-1-2"></a>Since 11 September 2026, when you learn that a vulnerability in your product is being actively exploited, report it on the single platform to the national CSIRT and ENISA: early warning in 24 hours, notification in 72 hours, final report 14 days after a fix is available. `acts/eu-platforms-ai-health/CRA/14(1)-(2)`
   - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size; also products already on the market
-  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 14(1)-(2) · [official text](https://eur-lex.europa.eu/eli/reg/2024/2847/2024-11-20/eng), read 2026-12-29
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 14(1)-(2) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
   - «an early warning notification of an actively exploited vulnerability, without undue delay and in any event within 24 hours»
   - Note: 72-hour and 14-day steps are in Art. 14(2)(b)-(c).
 - <a id="cra-14-3-4"></a>Report severe incidents affecting product security: early warning in 24 hours, notification in 72 hours, final report within a month. `acts/eu-platforms-ai-health/CRA/14(3)-(4)`
   - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size; also products already on the market
-  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 14(3)-(4) · [official text](https://eur-lex.europa.eu/eli/reg/2024/2847/2024-11-20/eng), read 2026-12-29
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 14(3)-(4) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
   - «within one month after the submission of the incident notification»
-- Tell impacted users, and where appropriate all users, about an exploited vulnerability or severe incident and what they can do. `acts/eu-platforms-ai-health/CRA/14(8)`
+  - Note: Severe: it harms, or can harm, the protection of sensitive or important data or functions, or lets malicious code in (Art. 14(5)).
+- <a id="cra-14-8"></a>Tell impacted users, and where appropriate all users, about an exploited vulnerability or severe incident and what they can do. `acts/eu-platforms-ai-health/CRA/14(8)`
   - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
-  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 14(8) · [official text](https://eur-lex.europa.eu/eli/reg/2024/2847/2024-11-20/eng), read 2026-12-29
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 14(8) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
   - «the manufacturer shall inform the impacted users of the product with digital elements»
 - Products placed before 11 December 2027 must meet the CRA only if substantially modified after that date. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/69(2)`
   - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
-  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 69(2) · [official text](https://eur-lex.europa.eu/eli/reg/2024/2847/2024-11-20/eng), read 2026-12-29
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 69(2) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
   - «placed on the market before 11 December 2027 shall be subject to the requirements set out in this Regulation only if»
+  - Note: The Commission reads this narrowly: if the change does not affect the security of the whole product, only the changed parts must comply (guidance C/2026/6013, para. 124).
 - <a id="cra-69-3"></a>The reporting duties of Art. 14 apply to all in-scope products, including those placed before 11 December 2027. `acts/eu-platforms-ai-health/CRA/69(3)`
   - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
-  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 69(3) · [official text](https://eur-lex.europa.eu/eli/reg/2024/2847/2024-11-20/eng), read 2026-12-29
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 69(3) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
   - «the obligations laid down in Article 14 shall apply to all products with digital elements»
 - <a id="cra-71-2"></a>The CRA applies from 11 December 2027; reporting from 11 September 2026; notified body rules from 11 June 2026. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/71(2)`
   - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
-  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 71(2) · [official text](https://eur-lex.europa.eu/eli/reg/2024/2847/2024-11-20/eng), read 2026-12-29
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 71(2) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
   - «This Regulation shall apply from 11 December 2027. However, Article 14 shall apply from 11 September 2026 and Chapter IV (Articles 35 to 51) shall apply from 11 June 2026»
-- Such wearables are 'important' products (class I), needing stricter conformity assessment than ordinary products. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/Annex-III-Class-I-item-19`
+- Health-monitoring wearables that are not medical devices, and wearables for children, are «important» products (class I). A third party must assess them if harmonised standards are missing or not fully applied; otherwise self-assessment is allowed. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/Annex-III-Class-I-item-19`
   - Who: Makers of health-tracking wearables that are not medical devices, or wearables for children
-  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Annex III, Class I, item 19 · [official text](https://eur-lex.europa.eu/eli/reg/2024/2847/2024-11-20/eng), read 2026-12-29
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Annex III, Class I, item 19 · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
   - «Personal wearable products to be worn or placed on a human body that have a health monitoring (such as tracking) purpose and to which Regulation (EU) 2017/745 or (EU) No 2017/746 do not apply, or personal wearable products that are intended for the use by and for children»
+  - Note: Conformity route: Art. 32(1)-(2). Building such a wearable into another product does not by itself make that product «important» (Art. 7(1)).
 - Websites not supporting a product's function, and cloud services outside the maker's responsibility, are not in scope (recital). **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/Recital-12`
   - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
-  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Recital 12 · [official text](https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Recital 12 · [official text](http://publications.europa.eu/resource/cellar/21b7d4eb-a6e2-11ef-85f0-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «websites that do not support the functionality of a product with digital elements, or cloud services designed and developed outside the responsibility of a manufacturer»
 - Commercial supply includes more than charging a price, for example monetising through a platform or other means (recital). **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/Recital-15`
   - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
-  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Recital 15 · [official text](https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Recital 15 · [official text](http://publications.europa.eu/resource/cellar/21b7d4eb-a6e2-11ef-85f0-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Supply in the course of a commercial activity might be characterised not only by charging a price for a product with digital elements, but also by charging a price for technical support services where this does not serve only the recuperation of actual costs, by an intention to monetise»
-- **Not read.** Not opened.
-
-## fines
-
-- Breaching essential requirements or Arts. 13-14: up to EUR 15 million or 2.5% of worldwide turnover, whichever is higher. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/64(2)`
+- If your mobile app needs an API or a database from a service you developed, that service is part of the product and must meet the CRA too. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/Recital-11`
   - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
-  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 64(2) · [official text](https://eur-lex.europa.eu/eli/reg/2024/2847/2024-11-20/eng), read 2026-12-29
-  - «administrative fines of up to EUR 15 000 000 or, if the offender is an undertaking, up to 2,5 % of the its total worldwide annual turnover for the preceding financial year, whichever is higher»
-- Maximum fines of at least EUR 10 million or 2% of worldwide turnover. `acts/eu-platforms-ai-health/NIS2/34(4)`
-  - Who: Essential entities
-  - Law: Directive (EU) 2022/2555 (NIS2), Art. 34(4) · [official text](https://eur-lex.europa.eu/eli/dir/2022/2555/2022-12-27/eng), read 2026-12-29
-  - «essential entities are subject, in accordance with paragraphs 2 and 3 of this Article, to administrative fines of a maximum of at least EUR 10 000 000 or of a maximum of at least 2 % of the total worldwide annual turnover»
-  - Note: Directive: duties bite through each country's transposing law.
-- Maximum fines of at least EUR 7 million or 1.4% of worldwide turnover. `acts/eu-platforms-ai-health/NIS2/34(5)`
-  - Who: Important entities
-  - Law: Directive (EU) 2022/2555 (NIS2), Art. 34(5) · [official text](https://eur-lex.europa.eu/eli/dir/2022/2555/2022-12-27/eng), read 2026-12-29
-  - «important entities are subject, in accordance with paragraphs 2 and 3 of this Article, to administrative fines of a maximum of at least EUR 7 000 000 or of a maximum of at least 1,4 % of the total worldwide annual turnover»
-  - Note: Directive: duties bite through each country's transposing law.
-- Member States set effective, proportionate and dissuasive penalties with remedial action; amounts differ by country. `acts/eu-platforms-ai-health/EAA/30(1)-(2)`
-  - Who: All in scope
-  - Law: Directive (EU) 2019/882 (European Accessibility Act), Art. 30(1)-(2) · [official text](https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng), read 2026-12-29
-  - «The penalties provided for shall be effective, proportionate and dissuasive. Those penalties shall also be accompanied by effective remedial action»
-  - Note: Directive: applies through national transposing law.
-- Fines up to 10% of worldwide turnover, up to 20% for a repeated infringement within eight years. `acts/eu-platforms-ai-health/DMA/30(1)-(2)`
-  - Who: Designated gatekeepers
-  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 30(1)-(2) · [official text](https://eur-lex.europa.eu/eli/reg/2022/1925/oj/eng), read 2026-12-29
-  - «fines not exceeding 10 % of its total worldwide turnover»
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Recital 11 · [official text](http://publications.europa.eu/resource/cellar/21b7d4eb-a6e2-11ef-85f0-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «the situation where a mobile application requires access to an application programming interface or to a database provided by means of a service developed by the manufacturer»
+  - Note: Recital: it explains Art. 3(2).
+- Free and open-source software that its makers do not monetise is not a commercial activity, so the CRA does not apply to it. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/Recital-18`
+  - Who: Publishers of free and open-source software
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Recital 18 · [official text](http://publications.europa.eu/resource/cellar/21b7d4eb-a6e2-11ef-85f0-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «qualifying as free and open-source software that are not monetised by their manufacturers should not be considered to be a commercial activity»
+  - Note: Recital. Foundations that support open-source projects used commercially have lighter duties of their own (Art. 24) and cannot be fined (Art. 64(10)(b)).
+- Before release, prepare technical documentation and check conformity. Most apps can be self-assessed. Then sign the EU declaration of conformity and affix the CE marking. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/13(12)-and-Art.-32(1)`
+  - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 13(12) and Art. 32(1) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
+  - «by using any of the following procedures: (a) the internal control procedure (based on module A) set out in Annex VIII»
+  - Note: «Important» and «critical» products in Annexes III and IV can need a third party (Art. 32(2)-(4)).
+- For software you may fix vulnerabilities only in the latest version, if users of older versions can move to it free of charge and without extra hardware or software costs. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/13(10)`
+  - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 13(10) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
+  - «have access to the version last placed on the market free of charge and do not incur additional costs»
+- Give users clear instructions for installing and using the product safely, in a language they easily understand, and keep them available for at least 10 years or the support period, whichever is longer. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/13(18)`
+  - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 13(18) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
+  - «shall ensure that products with digital elements are accompanied by the information and instructions to the user set out in Annex II»
+- Release with no known exploitable vulnerabilities and with secure settings by default, with a way to reset the product to its original state. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/Annex-I-Part-I(2)(a)-(b)`
+  - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Annex I Part I(2)(a)-(b) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
+  - «be made available on the market without known exploitable vulnerabilities»
+- Protect against unauthorised access with login and access control, and protect stored and transmitted data, for example with state-of-the-art encryption. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/Annex-I-Part-I(2)(d)-(e)`
+  - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Annex I Part I(2)(d)-(e) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
+  - «such as by encrypting relevant data at rest or in transit by state of the art mechanisms»
+- Let users easily and permanently delete all their data and settings, and move them securely where transfer is possible. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/Annex-I-Part-I(2)(m)`
+  - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Annex I Part I(2)(m) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
+  - «provide the possibility for users to securely and easily remove on a permanent basis all data and settings»
+- Fix vulnerabilities without delay, with security updates separate from new features where feasible. Publish what was fixed once the update is out, and have a policy for people who report vulnerabilities. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/Annex-I-Part-II(2)-and-(4)-(5)`
+  - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Annex I Part II(2) and (4)-(5) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
+  - «where technically feasible, new security updates shall be provided separately from functionality updates»
+- Shops check the CE marking and that maker and importer gave their details, instructions and support end date. Importers check that conformity was assessed and documented. Do not sell a product you believe is not compliant. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/19(2)-and-Art.-20(2)`
+  - Who: Shops, resellers and app distributors of hardware or software with digital elements; importers
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 19(2) and Art. 20(2) · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
+  - «Before making a product with digital elements available on the market, distributors shall verify that: (a) the product with digital elements bears the CE marking»
+- A shop or importer that sells a product under its own name or brand, or changes it substantially, takes on the manufacturer's duties, reporting included. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/CRA/21`
+  - Who: Importers and resellers, white-label sellers included
+  - Law: Regulation (EU) 2024/2847 (Cyber Resilience Act), Art. 21 · [official text](http://publications.europa.eu/resource/cellar/343ab8c4-d80e-11ef-be2a-01aa75ed71a1.0001.02/DOC_3), read 2026-12-29
+  - «shall be considered to be a manufacturer for the purposes of this Regulation and shall be subject to Articles 13 and 14»
+- Health-monitoring wearables include fitness trackers, smartwatches, smart jewellery, smart clothing and sports apparel that sense and process health information. Wearables for children means for under 14. **[adopted, applies 2027-12-11]** `acts/eu-platforms-ai-health/Commission-2025-2392/Annex-I-Class-I-item-19`
+  - Who: Makers of health-tracking wearables that are not medical devices, or wearables for children
+  - Law: Commission Implementing Regulation (EU) 2025/2392 (important products under the CRA), Annex I, Class I, item 19 · [official text](http://publications.europa.eu/resource/cellar/2d4a6388-ce5f-11f0-8da2-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «fitness trackers, smartwatches, smart jewellery, smart clothing and sports apparel that meet this description»
+- A web app used only in the browser is not a product under the CRA, unless it supports a product, such as the backend of a mobile app. An app installed on the user's device is one. `acts/eu-platforms-ai-health/Commission-2026-6013/Para.-21-Example-5`
+  - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
+  - Law: Commission guidance on the Cyber Resilience Act, C/2026/6013 (17 November 2026), Para. 21, Example 5 · [authority](http://publications.europa.eu/resource/cellar/dcbc848b-e227-11f1-aefc-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «a web application accessed by the user exclusively through a web browser is not a product with digital elements»
+  - Note: Guidance, not binding law. The mobile-app example is ours, from recital 11.
+- A fitness wearable and the phone app needed to read and set it count as one product, even if the app is downloaded separately from a store. `acts/eu-platforms-ai-health/Commission-2026-6013/Example-9`
+  - Who: Makers of wearables with companion apps
+  - Law: Commission guidance on the Cyber Resilience Act, C/2026/6013 (17 November 2026), Example 9 · [authority](http://publications.europa.eu/resource/cellar/dcbc848b-e227-11f1-aefc-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «the wearable and the application together constitute a single product with digital elements»
+  - Note: Guidance, not binding law.
+- A free open-source app is still commercial supply if people can use it only by accepting that their data is used for targeted ads or unrelated analytics. `acts/eu-platforms-ai-health/Commission-2026-6013/Example-16`
+  - Who: Publishers of free and open-source apps
+  - Law: Commission guidance on the Cyber Resilience Act, C/2026/6013 (17 November 2026), Example 16 · [authority](http://publications.europa.eu/resource/cellar/dcbc848b-e227-11f1-aefc-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «By requiring such data processing as a condition for use, the application is therefore considered placed on the market in the course of a commercial activity»
+  - Note: Guidance, not binding law.
+- A small feature can be a «substantial modification» that needs a new assessment if it adds security risk: the example is a «remember me» login. Security updates usually are not. `acts/eu-platforms-ai-health/Commission-2026-6013/Paras.-107-108-Example-44`
+  - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
+  - Law: Commission guidance on the Cyber Resilience Act, C/2026/6013 (17 November 2026), Paras. 107-108, Example 44 · [authority](http://publications.europa.eu/resource/cellar/dcbc848b-e227-11f1-aefc-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «The assessment of substantial modification should therefore not be based on the scale or complexity of the change»
+  - Note: Guidance, not binding law.
+- The duty to report exploited vulnerabilities covers products released before December 2027 and goes on after support has ended. The duty to fix vulnerabilities does not. `acts/eu-platforms-ai-health/Commission-2026-6013/Para.-210`
+  - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
+  - Law: Commission guidance on the Cyber Resilience Act, C/2026/6013 (17 November 2026), Para. 210 · [authority](http://publications.europa.eu/resource/cellar/dcbc848b-e227-11f1-aefc-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «the reporting obligations continue to apply after a product with digital elements is no longer supported»
+  - Note: Guidance, not binding law.
+- You need not report exploitation you already knew about before 11 September 2026. If you knew the vulnerability but learn of its exploitation after that date, you must. `acts/eu-platforms-ai-health/Commission-2026-6013/Para.-217`
+  - Who: Manufacturers of software or hardware products with digital elements (apps, firmware, wearables) marketed commercially, any size
+  - Law: Commission guidance on the Cyber Resilience Act, C/2026/6013 (17 November 2026), Para. 217 · [authority](http://publications.europa.eu/resource/cellar/dcbc848b-e227-11f1-aefc-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «does not require the retroactive reporting of such vulnerabilities»
+  - Note: Guidance, not binding law.
+- **Not read.** Read around the points on apps, web apps, wearables, updates and reporting, not end to end.
 
 ## nis2
 
-- <a id="nis2-2-1"></a>NIS2 covers Annex I and II entity types that are at least medium-sized and operate in the EU. `acts/eu-platforms-ai-health/NIS2/2(1)`
+- <a id="nis2-2-1"></a>NIS2 covers the types of organisation in Annexes I and II that are at least medium-sized (50 staff, or over EUR 10 million in both turnover and balance sheet) and operate in the EU. Some are covered at any size. `acts/eu-platforms-ai-health/NIS2/2(1)`
   - Who: Entities of a type in Annex I or II (incl. cloud/SaaS, managed services, online marketplaces, search, social networks, healthcare) that are medium or larger
-  - Law: Directive (EU) 2022/2555 (NIS2), Art. 2(1) · [official text](https://eur-lex.europa.eu/eli/dir/2022/2555/2022-12-27/eng), read 2026-12-29
+  - Law: Directive (EU) 2022/2555 (NIS2), Art. 2(1) · [official text](http://publications.europa.eu/resource/cellar/2910a5ae-0a8c-11ee-b12e-01aa75ed71a1.0005.02/DOC_1), read 2026-12-29
   - «applies to public or private entities of a type referred to in Annex I or II which qualify as medium-sized enterprises»
   - Note: Directive: duties bite through each country's transposing law.
 - Annex I entities larger than medium are 'essential' entities. `acts/eu-platforms-ai-health/NIS2/3(1)(a)`
   - Who: Annex I entities above the medium-size ceilings
-  - Law: Directive (EU) 2022/2555 (NIS2), Art. 3(1)(a) · [official text](https://eur-lex.europa.eu/eli/dir/2022/2555/2022-12-27/eng), read 2026-12-29
+  - Law: Directive (EU) 2022/2555 (NIS2), Art. 3(1)(a) · [official text](http://publications.europa.eu/resource/cellar/2910a5ae-0a8c-11ee-b12e-01aa75ed71a1.0005.02/DOC_1), read 2026-12-29
   - «entities of a type referred to in Annex I which exceed the ceilings for medium-sized enterprises»
-  - Note: Directive: duties bite through each country's transposing law.
+  - Note: Directive: duties bite through each country's transposing law. Also essential: qualified trust services, domain registries and DNS providers at any size, medium-sized telecoms, and entities the country designates (Art. 3(1)(b)-(g)).
 - In-scope entities that are not essential are 'important' entities. `acts/eu-platforms-ai-health/NIS2/3(2)`
   - Who: Other in-scope Annex I or II entities
-  - Law: Directive (EU) 2022/2555 (NIS2), Art. 3(2) · [official text](https://eur-lex.europa.eu/eli/dir/2022/2555/2022-12-27/eng), read 2026-12-29
+  - Law: Directive (EU) 2022/2555 (NIS2), Art. 3(2) · [official text](http://publications.europa.eu/resource/cellar/2910a5ae-0a8c-11ee-b12e-01aa75ed71a1.0005.02/DOC_1), read 2026-12-29
   - «do not qualify as essential entities pursuant to paragraph 1 of this Article shall be considered to be important entities»
   - Note: Directive: duties bite through each country's transposing law.
 - Management bodies must approve and oversee the security measures and can be held liable for infringements. `acts/eu-platforms-ai-health/NIS2/20(1)`
   - Who: Essential and important entities
-  - Law: Directive (EU) 2022/2555 (NIS2), Art. 20(1) · [official text](https://eur-lex.europa.eu/eli/dir/2022/2555/2022-12-27/eng), read 2026-12-29
+  - Law: Directive (EU) 2022/2555 (NIS2), Art. 20(1) · [official text](http://publications.europa.eu/resource/cellar/2910a5ae-0a8c-11ee-b12e-01aa75ed71a1.0005.02/DOC_1), read 2026-12-29
   - «approve the cybersecurity risk-management measures taken by those entities in order to comply with Article 21, oversee its implementation and can be held liable for infringements»
   - Note: Directive: duties bite through each country's transposing law.
 - Members of management bodies must follow cybersecurity training. `acts/eu-platforms-ai-health/NIS2/20(2)`
   - Who: Essential and important entities
-  - Law: Directive (EU) 2022/2555 (NIS2), Art. 20(2) · [official text](https://eur-lex.europa.eu/eli/dir/2022/2555/2022-12-27/eng), read 2026-12-29
+  - Law: Directive (EU) 2022/2555 (NIS2), Art. 20(2) · [official text](http://publications.europa.eu/resource/cellar/2910a5ae-0a8c-11ee-b12e-01aa75ed71a1.0005.02/DOC_1), read 2026-12-29
   - «members of the management bodies of essential and important entities are required to follow training»
   - Note: Directive: duties bite through each country's transposing law.
 - Take appropriate and proportionate technical, operational and organisational security measures. `acts/eu-platforms-ai-health/NIS2/21(1)`
   - Who: Essential and important entities
-  - Law: Directive (EU) 2022/2555 (NIS2), Art. 21(1) · [official text](https://eur-lex.europa.eu/eli/dir/2022/2555/2022-12-27/eng), read 2026-12-29
+  - Law: Directive (EU) 2022/2555 (NIS2), Art. 21(1) · [official text](http://publications.europa.eu/resource/cellar/2910a5ae-0a8c-11ee-b12e-01aa75ed71a1.0005.02/DOC_1), read 2026-12-29
   - «take appropriate and proportionate technical, operational and organisational measures to manage the risks»
   - Note: Directive: duties bite through each country's transposing law.
 - Required measures include multi-factor or continuous authentication where appropriate, plus supply-chain security, cryptography and hygiene training. `acts/eu-platforms-ai-health/NIS2/21(2)(j)`
   - Who: Essential and important entities
-  - Law: Directive (EU) 2022/2555 (NIS2), Art. 21(2)(j) · [official text](https://eur-lex.europa.eu/eli/dir/2022/2555/2022-12-27/eng), read 2026-12-29
+  - Law: Directive (EU) 2022/2555 (NIS2), Art. 21(2)(j) · [official text](http://publications.europa.eu/resource/cellar/2910a5ae-0a8c-11ee-b12e-01aa75ed71a1.0005.02/DOC_1), read 2026-12-29
   - «the use of multi-factor authentication or continuous authentication solutions»
   - Note: Directive: duties bite through each country's transposing law.
 - Send an early warning of a significant incident within 24 hours of awareness. `acts/eu-platforms-ai-health/NIS2/23(4)(a)`
   - Who: Essential and important entities
-  - Law: Directive (EU) 2022/2555 (NIS2), Art. 23(4)(a) · [official text](https://eur-lex.europa.eu/eli/dir/2022/2555/2022-12-27/eng), read 2026-12-29
+  - Law: Directive (EU) 2022/2555 (NIS2), Art. 23(4)(a) · [official text](http://publications.europa.eu/resource/cellar/2910a5ae-0a8c-11ee-b12e-01aa75ed71a1.0005.02/DOC_1), read 2026-12-29
   - «within 24 hours of becoming aware of the significant incident, an early warning»
   - Note: Directive: duties bite through each country's transposing law.
 - Send the incident notification within 72 hours of awareness. `acts/eu-platforms-ai-health/NIS2/23(4)(b)`
   - Who: Essential and important entities
-  - Law: Directive (EU) 2022/2555 (NIS2), Art. 23(4)(b) · [official text](https://eur-lex.europa.eu/eli/dir/2022/2555/2022-12-27/eng), read 2026-12-29
+  - Law: Directive (EU) 2022/2555 (NIS2), Art. 23(4)(b) · [official text](http://publications.europa.eu/resource/cellar/2910a5ae-0a8c-11ee-b12e-01aa75ed71a1.0005.02/DOC_1), read 2026-12-29
   - «within 72 hours of becoming aware of the significant incident, an incident notification»
   - Note: Directive: duties bite through each country's transposing law.
 - File a final report within one month after the incident notification. `acts/eu-platforms-ai-health/NIS2/23(4)(d)`
   - Who: Essential and important entities
-  - Law: Directive (EU) 2022/2555 (NIS2), Art. 23(4)(d) · [official text](https://eur-lex.europa.eu/eli/dir/2022/2555/2022-12-27/eng), read 2026-12-29
+  - Law: Directive (EU) 2022/2555 (NIS2), Art. 23(4)(d) · [official text](http://publications.europa.eu/resource/cellar/2910a5ae-0a8c-11ee-b12e-01aa75ed71a1.0005.02/DOC_1), read 2026-12-29
   - «a final report not later than one month after the submission of the incident notification»
   - Note: Directive: duties bite through each country's transposing law.
 - Tell potentially affected service recipients, without undue delay, what they can do about a significant cyber threat. `acts/eu-platforms-ai-health/NIS2/23(2)`
   - Who: Essential and important entities
-  - Law: Directive (EU) 2022/2555 (NIS2), Art. 23(2) · [official text](https://eur-lex.europa.eu/eli/dir/2022/2555/2022-12-27/eng), read 2026-12-29
+  - Law: Directive (EU) 2022/2555 (NIS2), Art. 23(2) · [official text](http://publications.europa.eu/resource/cellar/2910a5ae-0a8c-11ee-b12e-01aa75ed71a1.0005.02/DOC_1), read 2026-12-29
   - «communicate, without undue delay, to the recipients of their services that are potentially affected by a significant cyber threat»
   - Note: Directive: duties bite through each country's transposing law.
 - These providers had to submit registration details to the competent authority by 17 January 2025 and update changes within three months. `acts/eu-platforms-ai-health/NIS2/27(2)`
   - Who: Cloud, data centre, managed service, marketplace, search, social network, DNS providers
-  - Law: Directive (EU) 2022/2555 (NIS2), Art. 27(2) · [official text](https://eur-lex.europa.eu/eli/dir/2022/2555/2022-12-27/eng), read 2026-12-29
+  - Law: Directive (EU) 2022/2555 (NIS2), Art. 27(2) · [official text](http://publications.europa.eu/resource/cellar/2910a5ae-0a8c-11ee-b12e-01aa75ed71a1.0005.02/DOC_1), read 2026-12-29
   - «submit the following information to the competent authorities by 17 January 2025»
   - Note: Directive: duties bite through each country's transposing law.
-- **Not read.** Not read for this file; thresholds and sanctions can differ by country.
+- Covered at any size: public telecoms and messaging services, trust services, domain name (DNS) and registry services, domain registration, and any Annex I or II entity that is a country's only provider or critical to safety. `acts/eu-platforms-ai-health/NIS2/2(2)-(4)`
+  - Who: Small providers in these categories
+  - Law: Directive (EU) 2022/2555 (NIS2), Art. 2(2)-(4) · [official text](http://publications.europa.eu/resource/cellar/2910a5ae-0a8c-11ee-b12e-01aa75ed71a1.0005.02/DOC_1), read 2026-12-29
+  - «Regardless of their size, this Directive also applies to entities of a type referred to in Annex I or II, where»
+  - Note: Directive: duties bite through each country's transposing law.
+- Software as a service (SaaS) counts as cloud computing under NIS2, so a medium-sized SaaS company can be in scope. `acts/eu-platforms-ai-health/NIS2/Recital-33`
+  - Who: SaaS and cloud companies of at least medium size
+  - Law: Directive (EU) 2022/2555 (NIS2), Recital 33 · [official text](http://publications.europa.eu/resource/cellar/9b84d482-85bd-11ed-9887-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «Infrastructure as a Service (IaaS), Platform as a Service (PaaS), Software as a Service (SaaS) and Network as a Service (NaaS)»
+  - Note: Directive: duties bite through each country's transposing law. Recital. The service must still fit the definition of cloud computing in Art. 6(30).
+- Annex I («high criticality») includes healthcare providers, cloud, data centres and managed IT services. Annex II includes online marketplaces, search engines and social networks. Gyms and ordinary shops are not listed. `acts/eu-platforms-ai-health/NIS2/Annex-I-and-Annex-II`
+  - Who: Companies checking whether they are covered
+  - Law: Directive (EU) 2022/2555 (NIS2), Annex I and Annex II · [official text](http://publications.europa.eu/resource/cellar/2910a5ae-0a8c-11ee-b12e-01aa75ed71a1.0005.02/DOC_1), read 2026-12-29
+  - «Providers of online marketplaces — Providers of online search engines — Providers of social networking services platforms»
+  - Note: Directive: duties bite through each country's transposing law. The last sentence is our reading of the lists: no sport or retail entry found.
+- Tell the users of your service without undue delay about a significant incident likely to affect it. `acts/eu-platforms-ai-health/NIS2/23(1)`
+  - Who: Essential and important entities
+  - Law: Directive (EU) 2022/2555 (NIS2), Art. 23(1) · [official text](http://publications.europa.eu/resource/cellar/2910a5ae-0a8c-11ee-b12e-01aa75ed71a1.0005.02/DOC_1), read 2026-12-29
+  - «the recipients of their services of significant incidents that are likely to adversely affect the provision of those services»
+  - Note: Directive: duties bite through each country's transposing law.
+- Covered organisations must give the national authority their name, contacts, IP ranges, sector and countries served, and report changes within two weeks. `acts/eu-platforms-ai-health/NIS2/3(4)`
+  - Who: Essential and important entities
+  - Law: Directive (EU) 2022/2555 (NIS2), Art. 3(4) · [official text](http://publications.europa.eu/resource/cellar/2910a5ae-0a8c-11ee-b12e-01aa75ed71a1.0005.02/DOC_1), read 2026-12-29
+  - «without delay, and, in any event, within two weeks of the date of the change»
+  - Note: Directive: duties bite through each country's transposing law. Countries may set up a national way to register yourself: check yours.
+- For these digital providers an incident is significant, so reportable, if it can cost more than EUR 500 000 or 5% of yearly turnover, whichever is lower. `acts/eu-platforms-ai-health/Commission-2024-2690/3(1)(a)`
+  - Who: Cloud and SaaS, data centre, managed service, marketplace, search, social network, DNS and trust service providers covered by NIS2
+  - Law: Commission Implementing Regulation (EU) 2024/2690 (NIS2 for digital providers), Art. 3(1)(a) · [official text](http://publications.europa.eu/resource/cellar/28f15de8-8ce9-11ef-a130-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «direct financial loss for the relevant entity that exceeds EUR 500 000 or 5 % of the relevant entity’s total annual turnover in the preceding financial year, whichever is lower»
+- For cloud and SaaS providers an incident is also significant if the service is fully down for more than 30 minutes, limited for over 5% or 1 million EU users for over an hour, or data is compromised by a suspected attack. `acts/eu-platforms-ai-health/Commission-2024-2690/7`
+  - Who: Cloud and SaaS providers covered by NIS2
+  - Law: Commission Implementing Regulation (EU) 2024/2690 (NIS2 for digital providers), Art. 7 · [official text](http://publications.europa.eu/resource/cellar/28f15de8-8ce9-11ef-a130-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «a cloud computing service provided is completely unavailable for more than 30 minutes»
+- For marketplaces an incident is significant if it stops or limits the service for over 5% of EU users or 1 million, whichever is smaller, or data is compromised by a suspected attack. `acts/eu-platforms-ai-health/Commission-2024-2690/11`
+  - Who: Online marketplaces covered by NIS2
+  - Law: Commission Implementing Regulation (EU) 2024/2690 (NIS2 for digital providers), Art. 11 · [official text](http://publications.europa.eu/resource/cellar/28f15de8-8ce9-11ef-a130-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «an online marketplace is completely unavailable for more than 5 % of an online marketplace’s users in the Union, or for more than 1 million»
+- Small incidents with the same apparent cause that happen at least twice in six months and together pass the financial-loss limit count as one significant incident. `acts/eu-platforms-ai-health/Commission-2024-2690/4`
+  - Who: Cloud and SaaS, data centre, managed service, marketplace, search, social network, DNS and trust service providers covered by NIS2
+  - Law: Commission Implementing Regulation (EU) 2024/2690 (NIS2 for digital providers), Art. 4 · [official text](http://publications.europa.eu/resource/cellar/28f15de8-8ce9-11ef-a130-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «they have occurred at least twice within 6 months»
+- **Not read.** Not read for this file; thresholds, exemptions and sanctions can differ by country, and some countries may be late.
 
 ## recurring-payments
 
 - A surcharge for using a payment method may not exceed your direct cost of that method. `acts/eu-platforms-ai-health/PSD2/62(3)`
   - Who: Merchants taking card or account payments from consumers, any size
-  - Law: Directive (EU) 2015/2366 (PSD2), Art. 62(3) · [official text](https://eur-lex.europa.eu/eli/dir/2015/2366/2025-01-17/eng), read 2026-12-29
+  - Law: Directive (EU) 2015/2366 (PSD2), Art. 62(3) · [official text](http://publications.europa.eu/resource/cellar/7968d8a5-d7ed-11ef-be2a-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
   - «Any charges applied shall not exceed the direct costs borne by the payee»
-  - Note: Directive: applies through national transposing law.
+  - Note: Directive: applies through national transposing law. A country may ban or limit surcharges altogether (Art. 62(5)): check national law.
 - No surcharge at all on consumer cards with regulated interchange fees or on SEPA credit transfers and direct debits. `acts/eu-platforms-ai-health/PSD2/62(4)`
   - Who: Merchants taking card or account payments from consumers, any size
-  - Law: Directive (EU) 2015/2366 (PSD2), Art. 62(4) · [official text](https://eur-lex.europa.eu/eli/dir/2015/2366/2025-01-17/eng), read 2026-12-29
+  - Law: Directive (EU) 2015/2366 (PSD2), Art. 62(4) · [official text](http://publications.europa.eu/resource/cellar/7968d8a5-d7ed-11ef-be2a-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
   - «the payee shall not request charges for the use of payment instruments for which interchange fees are regulated»
   - Note: Directive: applies through national transposing law.
 - A payer can withdraw consent to a series of payments; later payments are then unauthorised. `acts/eu-platforms-ai-health/PSD2/64(3)`
   - Who: Merchants taking card or account payments from consumers, any size
-  - Law: Directive (EU) 2015/2366 (PSD2), Art. 64(3) · [official text](https://eur-lex.europa.eu/eli/dir/2015/2366/2025-01-17/eng), read 2026-12-29
+  - Law: Directive (EU) 2015/2366 (PSD2), Art. 64(3) · [official text](http://publications.europa.eu/resource/cellar/7968d8a5-d7ed-11ef-be2a-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
   - «Consent to execute a series of payment transactions may also be withdrawn, in which case any future payment transaction shall be considered to be unauthorised»
   - Note: Directive: applies through national transposing law.
 - A payer can claim a refund of a payee-initiated payment whose amount was not specified when authorised and exceeds what they could reasonably expect. `acts/eu-platforms-ai-health/PSD2/76(1)`
   - Who: Merchants taking card or account payments from consumers, any size initiating payments of variable amounts
-  - Law: Directive (EU) 2015/2366 (PSD2), Art. 76(1) · [official text](https://eur-lex.europa.eu/eli/dir/2015/2366/2025-01-17/eng), read 2026-12-29
+  - Law: Directive (EU) 2015/2366 (PSD2), Art. 76(1) · [official text](http://publications.europa.eu/resource/cellar/7968d8a5-d7ed-11ef-be2a-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
   - «the authorisation did not specify the exact amount of the payment transaction when the authorisation was made; (b) the amount of the payment transaction exceeded the amount the payer could reasonably have expected»
   - Note: Directive: applies through national transposing law.
 - Such refunds can be requested for 8 weeks from debit; the provider refunds or justifies refusal within 10 business days. `acts/eu-platforms-ai-health/PSD2/77(1)-(2)`
   - Who: Merchants taking card or account payments from consumers, any size
-  - Law: Directive (EU) 2015/2366 (PSD2), Art. 77(1)-(2) · [official text](https://eur-lex.europa.eu/eli/dir/2015/2366/2025-01-17/eng), read 2026-12-29
+  - Law: Directive (EU) 2015/2366 (PSD2), Art. 77(1)-(2) · [official text](http://publications.europa.eu/resource/cellar/7968d8a5-d7ed-11ef-be2a-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
   - «for a period of 8 weeks from the date on which the funds were debited. 2. Within 10 business days of receiving a request for a refund»
-  - Note: Directive: applies through national transposing law.
+  - Note: Directive: applies through national transposing law. For SEPA direct debits the provider cannot refuse within the 8 weeks (Arts. 76(1) and 77(2)).
 - <a id="psd2-97-1"></a>Payment providers apply strong customer authentication when the payer accesses the account online, initiates an electronic payment or does risky remote actions. `acts/eu-platforms-ai-health/PSD2/97(1)`
   - Who: Merchants taking card or account payments from consumers, any size
-  - Law: Directive (EU) 2015/2366 (PSD2), Art. 97(1) · [official text](https://eur-lex.europa.eu/eli/dir/2015/2366/2025-01-17/eng), read 2026-12-29
+  - Law: Directive (EU) 2015/2366 (PSD2), Art. 97(1) · [official text](http://publications.europa.eu/resource/cellar/7968d8a5-d7ed-11ef-be2a-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
   - «payment service provider applies strong customer authentication where the payer: (a) accesses its payment account online; (b) initiates an electronic payment transaction»
   - Note: Directive: applies through national transposing law.
 - A payee or its provider that fails to accept strong customer authentication must refund the resulting loss to the payer's provider. `acts/eu-platforms-ai-health/PSD2/74(2)`
   - Who: Merchants taking card or account payments from consumers, any size
-  - Law: Directive (EU) 2015/2366 (PSD2), Art. 74(2) · [official text](https://eur-lex.europa.eu/eli/dir/2015/2366/2025-01-17/eng), read 2026-12-29
+  - Law: Directive (EU) 2015/2366 (PSD2), Art. 74(2) · [official text](http://publications.europa.eu/resource/cellar/7968d8a5-d7ed-11ef-be2a-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
   - «Where the payee or the payment service provider of the payee fails to accept strong customer authentication»
+  - Note: Directive: applies through national transposing law.
+- A SEPA direct debit can always be reversed: for 8 weeks the payer gets the money back from the bank, with no reason needed, even if they had authorised it. `acts/eu-platforms-ai-health/PSD2/76(1)-last-subparagraph`
+  - Who: Merchants collecting fees by SEPA direct debit
+  - Law: Directive (EU) 2015/2366 (PSD2), Art. 76(1) last subparagraph · [official text](http://publications.europa.eu/resource/cellar/7968d8a5-d7ed-11ef-be2a-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
+  - «for direct debits as referred to in Article 1 of Regulation (EU) No 260/2012, the payer has an unconditional right to a refund within the time limits laid down in Article 77»
+  - Note: Directive: applies through national transposing law. The refund does not settle whether the customer still owes you the fee under the contract.
+- A marketplace that holds customers' money for sellers may need a payment licence. The «commercial agent» exclusion works only if you negotiate or conclude for the buyer only or the seller only. `acts/eu-platforms-ai-health/PSD2/3(b)`
+  - Who: Marketplaces and platforms that collect money for others
+  - Law: Directive (EU) 2015/2366 (PSD2), Art. 3(b) · [official text](http://publications.europa.eu/resource/cellar/7968d8a5-d7ed-11ef-be2a-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
+  - «through a commercial agent authorised via an agreement to negotiate or conclude the sale or purchase of goods or services on behalf of only the payer or only the payee»
   - Note: Directive: applies through national transposing law.
 - <a id="commission-2018-389-14-2"></a>Strong authentication is needed when a series of same-amount, same-payee transactions is created, amended or first started; later ones may be exempt. `acts/eu-platforms-ai-health/Commission-2018-389/14(2)`
   - Who: Merchants taking card or account payments from consumers, any size running subscriptions
-  - Law: Commission Delegated Regulation (EU) 2018/389 (SCA standards), Art. 14(2) · [official text](https://eur-lex.europa.eu/eli/reg_del/2018/389/oj/eng), read 2026-12-29
+  - Law: Commission Delegated Regulation (EU) 2018/389 (SCA standards), Art. 14(2) · [official text](http://publications.europa.eu/resource/cellar/b4132ce8-5736-11ee-9220-01aa75ed71a1.0009.02/DOC_1), read 2026-12-29
   - «creates, amends, or initiates for the first time, a series of recurring transactions with the same amount and with the same payee»
-- Adopted payment services regulation: it will apply 21 months after entry into force, replacing much of PSD2. **[proposal]** `acts/eu-platforms-ai-health/PSR/124`
+- Adopted payment services regulation: it will apply 21 months after entry into force, replacing much of PSD2. **[adopted, start date not set]** `acts/eu-platforms-ai-health/PSR/124`
   - Who: Merchants taking card or account payments from consumers, any size
   - Law: Payment Services Regulation (PE-CONS 73/26, adopted text), Art. 124 · [official text](https://data.consilium.europa.eu/doc/document/PE-73-2026-INIT/en/pdf), read 2026-12-29
   - «It shall apply from … [21 months from the date of entry into force»
-  - Note: Parliament adopted it on 15 December 2026; publication in the Official Journal not found. Not yet law.
-- **Not read.** PSD3 text not read; no Official Journal publication of the PSR found.
+  - Note: Final vote on 15 December 2026, signed on 16 December 2026, not found in the Official Journal by 29 December 2026. Arts. 51 and 58 apply after 27 months; Arts. 92 and 118 from entry into force. The companion directive (PSD3, PE-CONS 72/26) is in the same position.
+- Under the new regulation, charges you start without the customer being involved need no strong authentication, but setting up the mandate online with the payment provider involved does. **[adopted, start date not set]** `acts/eu-platforms-ai-health/PSR/91(2)-(3)`
+  - Who: Merchants running subscriptions and card-on-file charges
+  - Law: Payment Services Regulation (PE-CONS 73/26, adopted text), Art. 91(2)-(3) · [official text](https://data.consilium.europa.eu/doc/document/PE-73-2026-INIT/en/pdf), read 2026-12-29
+  - «Payment transactions that are initiated by the payee shall not be subject to strong customer authentication to the extent that those transactions are initiated without any interaction or involvement of the payer»
+  - Note: Signed on 16 December 2026, not yet published in the Official Journal: until it applies, PSD2 and national law stay.
+- The refund rules for variable charges and the no-questions 8-week refund for direct debits stay. The payment provider will have 15 business days to refund or, except for direct debits, refuse with reasons. **[adopted, start date not set]** `acts/eu-platforms-ai-health/PSR/Arts.-65-66`
+  - Who: Merchants taking card or account payments from consumers, any size
+  - Law: Payment Services Regulation (PE-CONS 73/26, adopted text), Arts. 65-66 · [official text](https://data.consilium.europa.eu/doc/document/PE-73-2026-INIT/en/pdf), read 2026-12-29
+  - «for direct debits, the payer shall have an unconditional right to a refund within the time limits laid down in Article 66»
+  - Note: Signed on 16 December 2026, not yet published in the Official Journal: until it applies, PSD2 and national law stay.
+- The «commercial agent» exclusion gets stricter: you must act solely for the buyer or solely for the seller, and have real room to negotiate or conclude the sale. **[adopted, start date not set]** `acts/eu-platforms-ai-health/PSR/2(3)(c)`
+  - Who: Marketplaces and platforms that collect money for others
+  - Law: Payment Services Regulation (PE-CONS 73/26, adopted text), Art. 2(3)(c) · [official text](https://data.consilium.europa.eu/doc/document/PE-73-2026-INIT/en/pdf), read 2026-12-29
+  - «such agreement gives the commercial agent actual scope to negotiate with the payer or payee or to conclude the sale or purchase of goods or services»
+  - Note: Signed on 16 December 2026, not yet published in the Official Journal: until it applies, PSD2 and national law stay.
+- A technical payment provider or card scheme whose failure prevents strong authentication must compensate the merchant or its bank for direct loss, up to the transaction amount. **[adopted, start date not set]** `acts/eu-platforms-ai-health/PSR/59`
+  - Who: Payment gateways and other technical service providers
+  - Law: Payment Services Regulation (PE-CONS 73/26, adopted text), Art. 59 · [official text](https://data.consilium.europa.eu/doc/document/PE-73-2026-INIT/en/pdf), read 2026-12-29
+  - «shall be liable for direct financial damage caused to the payee, or to the payee’s or payer’s payment service provider»
+  - Note: Signed on 16 December 2026, not yet published in the Official Journal: until it applies, PSD2 and national law stay.
+- **Not read.** Not found by 29 December 2026: application dates cannot be computed. Of the directive only the final dates were read.
 
 ## instalments-credit
 
 - Credit above EUR 100,000 is generally outside the directive. `acts/eu-platforms-ai-health/CCD2/2(2)(c)`
   - Who: Merchants offering instalments, pay-later or deferred payment to consumers, any size unless stated
-  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 2(2)(c) · [official text](https://eur-lex.europa.eu/eli/dir/2023/2225/2023-10-30/eng), read 2026-12-29
+  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 2(2)(c) · [official text](http://publications.europa.eu/resource/cellar/ec039927-c4fe-11ee-95d9-01aa75ed71a1.0019.02/DOC_1), read 2026-12-29
   - «credit agreements involving a total amount of credit of more than EUR 100 000»
-  - Note: Directive: national measures apply from 20 November 2026; check each country.
+  - Note: Directive: national measures apply from 20 November 2026; check each country. Unsecured credit to renovate a home is covered even above that amount (Art. 2(3)).
 - <a id="ccd2-2-2-h"></a>Merchant deferred payment is outside if no third party gives credit, it is interest- and charge-free except limited late fees, and paid within 50 days of delivery. `acts/eu-platforms-ai-health/CCD2/2(2)(h)`
   - Who: Merchants offering instalments, pay-later or deferred payment to consumers, any size unless stated; SMEs and offline
-  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 2(2)(h) · [official text](https://eur-lex.europa.eu/eli/dir/2023/2225/2023-10-30/eng), read 2026-12-29
+  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 2(2)(h) · [official text](http://publications.europa.eu/resource/cellar/ec039927-c4fe-11ee-95d9-01aa75ed71a1.0019.02/DOC_1), read 2026-12-29
   - «a supplier of goods or a provider of services, without a third party offering credit … within 50 days of the delivery of the good or service»
   - Note: Directive: national measures apply from 20 November 2026; check each country.
 - Large online sellers get the exclusion only with no third party offering or buying credit, payment within 14 days, and no interest or charges beyond limited late fees. `acts/eu-platforms-ai-health/CCD2/2(2)(h)-second-subparagraph`
   - Who: Non-SME online sellers
-  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 2(2)(h) second subparagraph · [official text](https://eur-lex.europa.eu/eli/dir/2023/2225/2023-10-30/eng), read 2026-12-29
+  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 2(2)(h) second subparagraph · [official text](http://publications.europa.eu/resource/cellar/ec039927-c4fe-11ee-95d9-01aa75ed71a1.0019.02/DOC_1), read 2026-12-29
   - «a third party is neither offering nor purchasing credit; (ii) the payment is to be entirely executed within 14 days of the delivery of the goods or services»
   - Note: Directive: national measures apply from 20 November 2026; check each country.
 - Paying for a continuing service or repeated supply of the same goods in instalments is not a credit agreement. `acts/eu-platforms-ai-health/CCD2/3(3)`
   - Who: Sellers of subscriptions and continuing services
-  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 3(3) · [official text](https://eur-lex.europa.eu/eli/dir/2023/2225/2023-10-30/eng), read 2026-12-29
+  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 3(3) · [official text](http://publications.europa.eu/resource/cellar/ec039927-c4fe-11ee-95d9-01aa75ed71a1.0019.02/DOC_1), read 2026-12-29
   - «except for agreements for the provision on a continuing basis of services or for the supply of goods of the same kind, where the consumer pays»
   - Note: Directive: national measures apply from 20 November 2026; check each country.
 - Credit financing a specific purchase, forming one commercial unit with it, is a linked credit agreement. `acts/eu-platforms-ai-health/CCD2/3(20)`
   - Who: Merchants offering instalments, pay-later or deferred payment to consumers, any size unless stated
-  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 3(20) · [official text](https://eur-lex.europa.eu/eli/dir/2023/2225/2023-10-30/eng), read 2026-12-29
+  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 3(20) · [official text](http://publications.europa.eu/resource/cellar/ec039927-c4fe-11ee-95d9-01aa75ed71a1.0019.02/DOC_1), read 2026-12-29
   - «the credit serves exclusively to finance an agreement for the supply of specific goods»
   - Note: Directive: national measures apply from 20 November 2026; check each country.
 - Credit advertising must carry a clear warning such as 'Caution! Borrowing money costs money'. `acts/eu-platforms-ai-health/CCD2/8(1)`
   - Who: Merchants offering instalments, pay-later or deferred payment to consumers, any size unless stated
-  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 8(1) · [official text](https://eur-lex.europa.eu/eli/dir/2023/2225/2023-10-30/eng), read 2026-12-29
+  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 8(1) · [official text](http://publications.europa.eu/resource/cellar/ec039927-c4fe-11ee-95d9-01aa75ed71a1.0019.02/DOC_1), read 2026-12-29
   - «using the wording ‘Caution! Borrowing money costs money’ or an equivalent wording»
   - Note: Directive: national measures apply from 20 November 2026; check each country.
-- Member States must ban credit ads suggesting credit improves finances, increases resources or replaces savings, or that other debts barely matter. `acts/eu-platforms-ai-health/CCD2/8(7)`
+- Credit ads may not suggest that credit improves your finances, increases your resources, replaces savings or raises living standards, nor say that existing debts have little influence on whether credit is granted. `acts/eu-platforms-ai-health/CCD2/8(7)`
   - Who: Merchants offering instalments, pay-later or deferred payment to consumers, any size unless stated
-  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 8(7) · [official text](https://eur-lex.europa.eu/eli/dir/2023/2225/2023-10-30/eng), read 2026-12-29
+  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 8(7) · [official text](http://publications.europa.eu/resource/cellar/ec039927-c4fe-11ee-95d9-01aa75ed71a1.0019.02/DOC_1), read 2026-12-29
   - «encourages consumers to seek credit by suggesting that credit would improve the financial situation»
   - Note: Directive: national measures apply from 20 November 2026; check each country.
-- Give the pre-contractual credit information in good time before the consumer is bound; if given less than a day before, send a reminder about withdrawal. `acts/eu-platforms-ai-health/CCD2/10(1)`
+- Give the credit information in good time before the consumer is bound. If you give it less than a day before, send a reminder of the right to withdraw between one and seven days after the agreement. `acts/eu-platforms-ai-health/CCD2/10(1)`
   - Who: Merchants offering instalments, pay-later or deferred payment to consumers, any size unless stated
-  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 10(1) · [official text](https://eur-lex.europa.eu/eli/dir/2023/2225/2023-10-30/eng), read 2026-12-29
+  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 10(1) · [official text](http://publications.europa.eu/resource/cellar/ec039927-c4fe-11ee-95d9-01aa75ed71a1.0019.02/DOC_1), read 2026-12-29
   - «less than one day before the consumer is bound»
   - Note: Directive: national measures apply from 20 November 2026; check each country.
 - Member States ban tying credit to other products where credit is not available separately. `acts/eu-platforms-ai-health/CCD2/14(1)`
   - Who: Merchants offering instalments, pay-later or deferred payment to consumers, any size unless stated
-  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 14(1) · [official text](https://eur-lex.europa.eu/eli/dir/2023/2225/2023-10-30/eng), read 2026-12-29
+  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 14(1) · [official text](http://publications.europa.eu/resource/cellar/ec039927-c4fe-11ee-95d9-01aa75ed71a1.0019.02/DOC_1), read 2026-12-29
   - «Member States shall allow bundling practices but shall prohibit tying practices»
-  - Note: Directive: national measures apply from 20 November 2026; check each country.
+  - Note: Directive: national measures apply from 20 November 2026; check each country. Countries may allow some exceptions, such as a payment account tied to the credit, or relevant insurance (Art. 14).
 - Assess the consumer's creditworthiness thoroughly before concluding the credit agreement. `acts/eu-platforms-ai-health/CCD2/18(1)`
   - Who: Merchants offering instalments, pay-later or deferred payment to consumers, any size unless stated
-  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 18(1) · [official text](https://eur-lex.europa.eu/eli/dir/2023/2225/2023-10-30/eng), read 2026-12-29
+  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 18(1) · [official text](http://publications.europa.eu/resource/cellar/ec039927-c4fe-11ee-95d9-01aa75ed71a1.0019.02/DOC_1), read 2026-12-29
   - «carry out a thorough assessment of the consumer’s creditworthiness»
   - Note: Directive: national measures apply from 20 November 2026; check each country.
-- The consumer has 14 calendar days to withdraw from the credit agreement without reason. `acts/eu-platforms-ai-health/CCD2/26(1)`
+- The consumer has 14 calendar days to withdraw from the credit agreement without giving a reason, counted from the agreement or, if later, from receiving the terms and mandatory information. `acts/eu-platforms-ai-health/CCD2/26(1)`
   - Who: Merchants offering instalments, pay-later or deferred payment to consumers, any size unless stated
-  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 26(1) · [official text](https://eur-lex.europa.eu/eli/dir/2023/2225/2023-10-30/eng), read 2026-12-29
+  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 26(1) · [official text](http://publications.europa.eu/resource/cellar/ec039927-c4fe-11ee-95d9-01aa75ed71a1.0019.02/DOC_1), read 2026-12-29
   - «the consumer may withdraw from the credit agreement without giving any reason within a period of 14 calendar days»
-  - Note: Directive: national measures apply from 20 November 2026; check each country.
+  - Note: Directive: national measures apply from 20 November 2026; check each country. Missing information: up to 12 months and 14 days, with no end if the right was never explained (Art. 26(2)). Credit linked to goods with a longer full-refund policy follows that policy (Art. 26(3)).
 - The consumer may repay early at any time and gets a proportionate cut in the total cost of credit. `acts/eu-platforms-ai-health/CCD2/29(1)`
   - Who: Merchants offering instalments, pay-later or deferred payment to consumers, any size unless stated
-  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 29(1) · [official text](https://eur-lex.europa.eu/eli/dir/2023/2225/2023-10-30/eng), read 2026-12-29
+  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 29(1) · [official text](http://publications.europa.eu/resource/cellar/ec039927-c4fe-11ee-95d9-01aa75ed71a1.0019.02/DOC_1), read 2026-12-29
   - «at any time entitled to early repayment. In such cases, the consumer shall be entitled to a reduction in the total cost of the credit to the consumer»
-  - Note: Directive: national measures apply from 20 November 2026; check each country.
+  - Note: Directive: national measures apply from 20 November 2026; check each country. While the rate is fixed the lender may ask for compensation of up to 1% of the amount repaid early, 0.5% in the last year (Art. 29(2)); countries may vary this.
 - Non-bank creditors and credit intermediaries need an admission process, registration and supervision. `acts/eu-platforms-ai-health/CCD2/37(1)`
   - Who: Merchants offering instalments, pay-later or deferred payment to consumers, any size unless stated
-  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 37(1) · [official text](https://eur-lex.europa.eu/eli/dir/2023/2225/2023-10-30/eng), read 2026-12-29
+  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 37(1) · [official text](http://publications.europa.eu/resource/cellar/ec039927-c4fe-11ee-95d9-01aa75ed71a1.0019.02/DOC_1), read 2026-12-29
   - «creditors and credit intermediaries are subject to an adequate admission process, to registration and to supervision arrangements»
+  - Note: Directive: national measures apply from 20 November 2026; check each country. Not needed for banks, nor for payment and e-money institutions granting credit under their own licence (Art. 37(2)).
+- A shop that, for a fee or other benefit, presents a lender's pay-later or instalment offer at checkout, or helps the customer apply, is a «credit intermediary» with duties of its own. `acts/eu-platforms-ai-health/CCD2/3(12)`
+  - Who: Merchants offering third-party instalments or pay-later
+  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 3(12) · [official text](http://publications.europa.eu/resource/cellar/ec039927-c4fe-11ee-95d9-01aa75ed71a1.0019.02/DOC_1), read 2026-12-29
+  - «in the course of that person’s trade, business or profession, for remuneration, which may take a pecuniary form or any other agreed form of financial consideration: (a) presents or offers credit agreements to consumers»
+  - Note: Directive: national measures apply from 20 November 2026; check each country. Merely introducing the consumer to a lender is not enough.
+- If a credit ad shows a rate or any cost figure, it must also show, with an example, the rate and charges, total credit, annual percentage rate (APR), duration, total payable and instalment amount. `acts/eu-platforms-ai-health/CCD2/8(2)-(4)`
+  - Who: Merchants offering instalments, pay-later or deferred payment to consumers, any size unless stated
+  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 8(2)-(4) · [official text](http://publications.europa.eu/resource/cellar/ec039927-c4fe-11ee-95d9-01aa75ed71a1.0019.02/DOC_1), read 2026-12-29
+  - «(a) the borrowing rate, fixed or variable or both, together with particulars of any charges included in the total cost of the credit to the consumer; (b) the total amount of credit; (c) the annual percentage rate of charge»
+  - Note: Directive: national measures apply from 20 November 2026; check each country.
+- Give the information before the contract on the standard EU form (SECCI, Annex I), on paper or another durable medium the consumer chooses. `acts/eu-platforms-ai-health/CCD2/10(2)`
+  - Who: Merchants offering instalments, pay-later or deferred payment to consumers, any size unless stated
+  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 10(2) · [official text](http://publications.europa.eu/resource/cellar/ec039927-c4fe-11ee-95d9-01aa75ed71a1.0019.02/DOC_1), read 2026-12-29
+  - «by means of the Standard European Consumer Credit Information form set out in Annex I»
+  - Note: Directive: national measures apply from 20 November 2026; check each country.
+- No pre-ticked boxes for credit or its add-ons, and no credit the consumer did not ask for and expressly accept. `acts/eu-platforms-ai-health/CCD2/Arts.-15-and-17`
+  - Who: Merchants offering instalments, pay-later or deferred payment to consumers, any size unless stated
+  - Law: Directive (EU) 2023/2225 (consumer credit), Arts. 15 and 17 · [official text](http://publications.europa.eu/resource/cellar/ec039927-c4fe-11ee-95d9-01aa75ed71a1.0019.02/DOC_1), read 2026-12-29
+  - «Default options include pre-ticked boxes»
+  - Note: Directive: national measures apply from 20 November 2026; check each country.
+- The credit check must not use health data or other sensitive categories, nor data from social networks. `acts/eu-platforms-ai-health/CCD2/18(3)`
+  - Who: Merchants offering instalments, pay-later or deferred payment to consumers, any size unless stated
+  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 18(3) · [official text](http://publications.europa.eu/resource/cellar/ec039927-c4fe-11ee-95d9-01aa75ed71a1.0019.02/DOC_1), read 2026-12-29
+  - «That information shall not include special categories of data referred to in Article 9(1) of Regulation (EU) 2016/679»
+  - Note: Directive: national measures apply from 20 November 2026; check each country.
+- If the credit check is automated, the consumer can ask for a clear explanation, give their view and have a person review it. On refusal, tell them without delay that it was automated. `acts/eu-platforms-ai-health/CCD2/18(8)-(9)`
+  - Who: Merchants offering instalments, pay-later or deferred payment to consumers, any size unless stated
+  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 18(8)-(9) · [official text](http://publications.europa.eu/resource/cellar/ec039927-c4fe-11ee-95d9-01aa75ed71a1.0019.02/DOC_1), read 2026-12-29
+  - «the consumer has the right to request and obtain from the creditor human intervention»
+  - Note: Directive: national measures apply from 20 November 2026; check each country.
+- If the customer validly withdraws from the purchase of goods or services under EU law, the credit linked to it ends too. `acts/eu-platforms-ai-health/CCD2/27(1)`
+  - Who: Merchants offering instalments, pay-later or deferred payment to consumers, any size unless stated
+  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 27(1) · [official text](http://publications.europa.eu/resource/cellar/ec039927-c4fe-11ee-95d9-01aa75ed71a1.0019.02/DOC_1), read 2026-12-29
+  - «a consumer who has exercised the right of withdrawal, based on Union law, concerning a contract for the supply of goods or the provision of services, is no longer bound by a linked credit agreement»
+  - Note: Directive: national measures apply from 20 November 2026; check each country.
+- Credit agreements that already existed on 20 November 2026 stay under the old directive until they end; a few new rules reach existing open-end credit. `acts/eu-platforms-ai-health/CCD2/2(2)(l)-and-Art.-47`
+  - Who: Merchants offering instalments, pay-later or deferred payment to consumers, any size unless stated
+  - Law: Directive (EU) 2023/2225 (consumer credit), Art. 2(2)(l) and Art. 47 · [official text](http://publications.europa.eu/resource/cellar/ec039927-c4fe-11ee-95d9-01aa75ed71a1.0019.02/DOC_1), read 2026-12-29
+  - «Directive 2008/48/EC shall continue to apply to credit agreements existing on 20 November 2026 until their termination»
   - Note: Directive: national measures apply from 20 November 2026; check each country.
 
 ## accessibility
 
-- The Accessibility Act covers services provided to consumers after 28 June 2025, including e-commerce, e-books, consumer banking, electronic communications and media access services. `acts/eu-platforms-ai-health/EAA/2(2)`
+- The Accessibility Act covers services provided to consumers after 28 June 2025, including online sales, e-books, consumer banking, electronic communications, access to audiovisual media, and the websites, apps and tickets of passenger transport. `acts/eu-platforms-ai-health/EAA/2(2)`
   - Who: Providers of these services to consumers, any place of establishment
-  - Law: Directive (EU) 2019/882 (European Accessibility Act), Art. 2(2) · [official text](https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng), read 2026-12-29
+  - Law: Directive (EU) 2019/882 (European Accessibility Act), Art. 2(2) · [official text](http://publications.europa.eu/resource/cellar/6eb3ceb5-8905-11e9-9369-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «this Directive applies to the following services provided to consumers after 28 June 2025»
   - Note: Directive: applies through national transposing law.
 - E-commerce services are services provided at a distance through websites and mobile apps, on a consumer's request, with a view to concluding a consumer contract. Selling a subscription in an app qualifies. `acts/eu-platforms-ai-health/EAA/3(30)`
   - Who: Providers of consumer e-commerce, e-book, banking, electronic communications, media-access or passenger transport services (apps and websites); micro firms exempt
-  - Law: Directive (EU) 2019/882 (European Accessibility Act), Art. 3(30) · [official text](https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng), read 2026-12-29
+  - Law: Directive (EU) 2019/882 (European Accessibility Act), Art. 3(30) · [official text](http://publications.europa.eu/resource/cellar/6eb3ceb5-8905-11e9-9369-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «e-commerce services’ means services provided at a distance, through websites and mobile device-based services by electronic means and at the individual request of a consumer with a view to concluding a consumer contract»
   - Note: Directive: applies through national transposing law.
 - Third-party content you neither fund, develop nor control is outside the directive. `acts/eu-platforms-ai-health/EAA/2(4)(d)`
   - Who: Providers of consumer e-commerce, e-book, banking, electronic communications, media-access or passenger transport services (apps and websites); micro firms exempt
-  - Law: Directive (EU) 2019/882 (European Accessibility Act), Art. 2(4)(d) · [official text](https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng), read 2026-12-29
+  - Law: Directive (EU) 2019/882 (European Accessibility Act), Art. 2(4)(d) · [official text](http://publications.europa.eu/resource/cellar/6eb3ceb5-8905-11e9-9369-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «third-party content that is neither funded, developed by, or under the control of»
   - Note: Directive: applies through national transposing law.
 - Design and provide the service to meet the Annex I accessibility requirements. `acts/eu-platforms-ai-health/EAA/13(1)`
   - Who: Providers of consumer e-commerce, e-book, banking, electronic communications, media-access or passenger transport services (apps and websites); micro firms exempt
-  - Law: Directive (EU) 2019/882 (European Accessibility Act), Art. 13(1) · [official text](https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng), read 2026-12-29
+  - Law: Directive (EU) 2019/882 (European Accessibility Act), Art. 13(1) · [official text](http://publications.europa.eu/resource/cellar/6eb3ceb5-8905-11e9-9369-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Service providers shall ensure that they design and provide services in accordance with the accessibility requirements»
   - Note: Directive: applies through national transposing law.
 - Publish information explaining how the service meets accessibility requirements, in written and oral form and accessibly, for as long as it operates. `acts/eu-platforms-ai-health/EAA/13(2)`
   - Who: Providers of consumer e-commerce, e-book, banking, electronic communications, media-access or passenger transport services (apps and websites); micro firms exempt
-  - Law: Directive (EU) 2019/882 (European Accessibility Act), Art. 13(2) · [official text](https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng), read 2026-12-29
+  - Law: Directive (EU) 2019/882 (European Accessibility Act), Art. 13(2) · [official text](http://publications.europa.eu/resource/cellar/6eb3ceb5-8905-11e9-9369-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall explain how the services meet the applicable accessibility requirements. The information shall be made available to the public in written and oral format, including in a manner which is accessible to persons with disabilities»
   - Note: Directive: applies through national transposing law.
 - <a id="eaa-13-4"></a>If the service does not conform, fix it and immediately inform the national authorities where it is provided. `acts/eu-platforms-ai-health/EAA/13(4)`
   - Who: Providers of consumer e-commerce, e-book, banking, electronic communications, media-access or passenger transport services (apps and websites); micro firms exempt
-  - Law: Directive (EU) 2019/882 (European Accessibility Act), Art. 13(4) · [official text](https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng), read 2026-12-29
+  - Law: Directive (EU) 2019/882 (European Accessibility Act), Art. 13(4) · [official text](http://publications.europa.eu/resource/cellar/6eb3ceb5-8905-11e9-9369-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «service providers shall immediately inform the competent national authorities of the Member States in which the service is provided»
   - Note: Directive: applies through national transposing law.
 - Requirements yield only to fundamental alteration or disproportionate burden, which you must assess, document and keep for five years. `acts/eu-platforms-ai-health/EAA/14(1)-(3)`
   - Who: Providers of consumer e-commerce, e-book, banking, electronic communications, media-access or passenger transport services (apps and websites); micro firms exempt
-  - Law: Directive (EU) 2019/882 (European Accessibility Act), Art. 14(1)-(3) · [official text](https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng), read 2026-12-29
+  - Law: Directive (EU) 2019/882 (European Accessibility Act), Art. 14(1)-(3) · [official text](http://publications.europa.eu/resource/cellar/6eb3ceb5-8905-11e9-9369-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Economic operators shall document the assessment referred to in paragraph 2. Economic operators shall keep all relevant results for a period of five years»
-  - Note: Directive: applies through national transposing law.
+  - Note: Directive: applies through national transposing law. Tell the national authority when you rely on this (Art. 14(8)). You cannot plead burden if you got outside funding for accessibility (Art. 14(6)).
 - Renew the disproportionate-burden assessment when the service changes, when asked, and at least every five years. `acts/eu-platforms-ai-health/EAA/14(5)`
   - Who: Providers of consumer e-commerce, e-book, banking, electronic communications, media-access or passenger transport services (apps and websites); micro firms exempt relying on disproportionate burden
-  - Law: Directive (EU) 2019/882 (European Accessibility Act), Art. 14(5) · [official text](https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng), read 2026-12-29
+  - Law: Directive (EU) 2019/882 (European Accessibility Act), Art. 14(5) · [official text](http://publications.europa.eu/resource/cellar/6eb3ceb5-8905-11e9-9369-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «in any event, at least every five years»
   - Note: Directive: applies through national transposing law.
 - Manufacturers design and make covered products to the accessibility requirements, with technical documentation and CE marking. `acts/eu-platforms-ai-health/EAA/7(1)`
   - Who: Makers, importers and distributors of covered consumer products (computers, phones, tablets, terminals, e-readers)
-  - Law: Directive (EU) 2019/882 (European Accessibility Act), Art. 7(1) · [official text](https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng), read 2026-12-29
+  - Law: Directive (EU) 2019/882 (European Accessibility Act), Art. 7(1) · [official text](http://publications.europa.eu/resource/cellar/6eb3ceb5-8905-11e9-9369-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «manufacturers shall ensure that the products have been designed and manufactured in accordance with the applicable accessibility requirements»
   - Note: Directive: applies through national transposing law.
 - National measures apply from 28 June 2025. `acts/eu-platforms-ai-health/EAA/31(2)`
   - Who: All in scope
-  - Law: Directive (EU) 2019/882 (European Accessibility Act), Art. 31(2) · [official text](https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng), read 2026-12-29
+  - Law: Directive (EU) 2019/882 (European Accessibility Act), Art. 31(2) · [official text](http://publications.europa.eu/resource/cellar/6eb3ceb5-8905-11e9-9369-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «They shall apply those measures from 28 June 2025»
   - Note: Directive: applies through national transposing law.
 - Contracts agreed before 28 June 2025 may run unchanged until expiry, at most five years; services may keep using previously lawful products until 28 June 2030. `acts/eu-platforms-ai-health/EAA/32(1)`
   - Who: Service providers with older contracts or equipment
-  - Law: Directive (EU) 2019/882 (European Accessibility Act), Art. 32(1) · [official text](https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng), read 2026-12-29
+  - Law: Directive (EU) 2019/882 (European Accessibility Act), Art. 32(1) · [official text](http://publications.europa.eu/resource/cellar/6eb3ceb5-8905-11e9-9369-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «Service contracts agreed before 28 June 2025 may continue without alteration until they expire»
+  - Note: Directive: applies through national transposing law. Covers contracts and the equipment you use, not your website or app. Countries may allow old self-service terminals for up to 20 years from first use (Art. 32(2)).
+- Websites and mobile apps must be perceivable, operable, understandable and robust: usable with screen readers, keyboard, large text and good contrast. `acts/eu-platforms-ai-health/EAA/Annex-I-Section-III(c)`
+  - Who: Providers of consumer e-commerce, e-book, banking, electronic communications, media-access or passenger transport services (apps and websites); micro firms exempt
+  - Law: Directive (EU) 2019/882 (European Accessibility Act), Annex I Section III(c) · [official text](http://publications.europa.eu/resource/cellar/6eb3ceb5-8905-11e9-9369-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «mobile device-based services, including mobile applications, accessible in a consistent and adequate way by making them perceivable, operable, understandable and robust»
+  - Note: Directive: applies through national transposing law. The examples are ours.
+- In online shops, show the accessibility information sellers give about products and services, and make login, security and payment steps accessible. `acts/eu-platforms-ai-health/EAA/Annex-I-Section-IV(g)`
+  - Who: Online shops and sellers of services online; micro firms exempt
+  - Law: Directive (EU) 2019/882 (European Accessibility Act), Annex I Section IV(g) · [official text](http://publications.europa.eu/resource/cellar/6eb3ceb5-8905-11e9-9369-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «ensuring the accessibility of the functionality for identification, security and payment when delivered as part of a service»
+  - Note: Directive: applies through national transposing law.
+- The e-commerce duties cover the online sale of any product or service, so a gym selling memberships or a school selling courses online is in, unless it is a micro firm. `acts/eu-platforms-ai-health/EAA/Recital-43`
+  - Who: Anyone selling online to consumers; micro firms exempt
+  - Law: Directive (EU) 2019/882 (European Accessibility Act), Recital 43 · [official text](http://publications.europa.eu/resource/cellar/6eb3ceb5-8905-11e9-9369-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «should apply to the online sale of any product or service»
+  - Note: Directive: applies through national transposing law. Recital: it explains Art. 2(2)(f). The gym and school examples are ours.
+- Old content is outside: recorded video and audio and office files published before 28 June 2025, and archive pages not updated after that date. `acts/eu-platforms-ai-health/EAA/2(4)(a)-(b)-and-(e)`
+  - Who: Providers of consumer e-commerce, e-book, banking, electronic communications, media-access or passenger transport services (apps and websites); micro firms exempt
+  - Law: Directive (EU) 2019/882 (European Accessibility Act), Art. 2(4)(a)-(b) and (e) · [official text](http://publications.europa.eu/resource/cellar/6eb3ceb5-8905-11e9-9369-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «pre-recorded time-based media published before 28 June 2025; (b) office file formats published before 28 June 2025»
   - Note: Directive: applies through national transposing law.
 
 ## app-stores
 
 - A software application store is an online intermediation service for software applications, one of the DMA's core platform services. `acts/eu-platforms-ai-health/DMA/2(14)`
   - Who: App stores
-  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 2(14) · [official text](https://eur-lex.europa.eu/eli/reg/2022/1925/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 2(14) · [official text](http://publications.europa.eu/resource/cellar/b4326c28-49cd-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «software application stores’ means a type of online intermediation services, which is focused on software applications»
 - Gatekeeper status is presumed at EUR 7.5 billion EU turnover or EUR 75 billion market value, plus 45 million monthly EU end users and 10,000 yearly EU business users. `acts/eu-platforms-ai-health/DMA/3(2)`
   - Who: Undertakings providing core platform services
-  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 3(2) · [official text](https://eur-lex.europa.eu/eli/reg/2022/1925/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 3(2) · [official text](http://publications.europa.eu/resource/cellar/b4326c28-49cd-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «at least 45 million monthly active end users established or located in the Union and at least 10 000 yearly active business users»
+  - Note: Measured over the last three financial years, with the same service in at least three EU countries. The Commission can also designate a company below the thresholds (Art. 3(8)).
 - Gatekeepers may not stop business users offering different prices or conditions through other stores or their own direct sales channel. `acts/eu-platforms-ai-health/DMA/5(3)`
   - Who: Duty on designated gatekeepers only; rights that app developers and other business users of their app stores and operating systems can rely on
-  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 5(3) · [official text](https://eur-lex.europa.eu/eli/reg/2022/1925/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 5(3) · [official text](http://publications.europa.eu/resource/cellar/b4326c28-49cd-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall not prevent business users from offering the same products or services to end users through third-party online intermediation services»
 - Business users may, free of charge, tell users acquired through the gatekeeper about other offers and contract with them outside its services. `acts/eu-platforms-ai-health/DMA/5(4)`
   - Who: Duty on designated gatekeepers only; rights that app developers and other business users of their app stores and operating systems can rely on
-  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 5(4) · [official text](https://eur-lex.europa.eu/eli/reg/2022/1925/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 5(4) · [official text](http://publications.europa.eu/resource/cellar/b4326c28-49cd-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall allow business users, free of charge, to communicate and promote offers»
 - Users may use content and subscriptions in a business user's app even if bought outside the gatekeeper. `acts/eu-platforms-ai-health/DMA/5(5)`
   - Who: Duty on designated gatekeepers only; rights that app developers and other business users of their app stores and operating systems can rely on
-  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 5(5) · [official text](https://eur-lex.europa.eu/eli/reg/2022/1925/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 5(5) · [official text](http://publications.europa.eu/resource/cellar/b4326c28-49cd-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «access and use, through its core platform services, content, subscriptions, features or other items, by using the software application of a business user, including where those end users acquired such items from the relevant business user without using the core platform services of the gatekeeper»
 - Gatekeepers may not require business users to use or offer their identification service, browser engine, payment service or in-app payment system. `acts/eu-platforms-ai-health/DMA/5(7)`
   - Who: Duty on designated gatekeepers only; rights that app developers and other business users of their app stores and operating systems can rely on
-  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 5(7) · [official text](https://eur-lex.europa.eu/eli/reg/2022/1925/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 5(7) · [official text](http://publications.europa.eu/resource/cellar/b4326c28-49cd-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall not require end users to use, or business users to use, to offer, or to interoperate with, an identification service, a web browser engine or a payment service»
 - Users must be able to uninstall non-essential apps easily and change default settings on the operating system, assistant and browser. `acts/eu-platforms-ai-health/DMA/6(3)`
   - Who: Duty on designated gatekeepers only; rights that app developers and other business users of their app stores and operating systems can rely on
-  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 6(3) · [official text](https://eur-lex.europa.eu/eli/reg/2022/1925/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 6(3) · [official text](http://publications.europa.eu/resource/cellar/b4326c28-49cd-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «allow and technically enable end users to easily un-install any software applications on the operating system»
 - Gatekeeper operating systems must allow third-party apps and app stores, installable outside the gatekeeper's own store, subject to proportionate security measures. `acts/eu-platforms-ai-health/DMA/6(4)`
   - Who: Duty on designated gatekeepers only; rights that app developers and other business users of their app stores and operating systems can rely on
-  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 6(4) · [official text](https://eur-lex.europa.eu/eli/reg/2022/1925/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 6(4) · [official text](http://publications.europa.eu/resource/cellar/b4326c28-49cd-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «installation and effective use of third-party software applications or software application stores using, or interoperating with, its operating system»
+  - Note: Security measures must be strictly necessary and proportionate, and justified by the gatekeeper.
 - Service and hardware providers get free, effective interoperability with the operating system and hardware features available to the gatekeeper's own services. `acts/eu-platforms-ai-health/DMA/6(7)`
   - Who: Duty on designated gatekeepers only; rights that app developers and other business users of their app stores and operating systems can rely on
-  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 6(7) · [official text](https://eur-lex.europa.eu/eli/reg/2022/1925/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 6(7) · [official text](http://publications.europa.eu/resource/cellar/b4326c28-49cd-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall allow providers of services and providers of hardware, free of charge, effective interoperability with»
 - App stores must apply fair, reasonable and non-discriminatory access conditions, publish them and offer an alternative dispute mechanism. `acts/eu-platforms-ai-health/DMA/6(12)`
   - Who: Duty on designated gatekeepers only; rights that app developers and other business users of their app stores and operating systems can rely on
-  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 6(12) · [official text](https://eur-lex.europa.eu/eli/reg/2022/1925/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 6(12) · [official text](http://publications.europa.eu/resource/cellar/b4326c28-49cd-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall apply fair, reasonable, and non-discriminatory general conditions of access for business users to its software application stores»
 - Termination conditions must not be disproportionate and must be exercisable without undue difficulty. `acts/eu-platforms-ai-health/DMA/6(13)`
   - Who: Duty on designated gatekeepers only; rights that app developers and other business users of their app stores and operating systems can rely on
-  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 6(13) · [official text](https://eur-lex.europa.eu/eli/reg/2022/1925/oj/eng), read 2026-12-29
+  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 6(13) · [official text](http://publications.europa.eu/resource/cellar/b4326c28-49cd-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall not have general conditions for terminating the provision of a core platform service that are disproportionate»
+- A gatekeeper needs the user's consent to combine or reuse personal data across its services or from other companies' services. After a refusal it can ask again only once a year. `acts/eu-platforms-ai-health/DMA/5(2)`
+  - Who: Duty on designated gatekeepers only
+  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 5(2) · [official text](http://publications.europa.eu/resource/cellar/b4326c28-49cd-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «unless the end user has been presented with the specific choice and has given consent»
+- A gatekeeper may not stop you from raising a complaint about it with authorities or courts. `acts/eu-platforms-ai-health/DMA/5(6)`
+  - Who: Duty on designated gatekeepers only; rights that app developers and other business users of their app stores and operating systems can rely on
+  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 5(6) · [official text](http://publications.europa.eu/resource/cellar/b4326c28-49cd-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «shall not directly or indirectly prevent or restrict business users or end users from raising any issue of non-compliance»
+- A gatekeeper may not use non-public data generated by you or your customers on its platform to compete with you. `acts/eu-platforms-ai-health/DMA/6(2)`
+  - Who: Duty on designated gatekeepers only; rights that app developers and other business users of their app stores and operating systems can rely on
+  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 6(2) · [official text](http://publications.europa.eu/resource/cellar/b4326c28-49cd-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «shall not use, in competition with business users, any data that is not publicly available»
+- A gatekeeper must not rank its own products or services above similar ones of others, and must rank on transparent, fair and non-discriminatory conditions. `acts/eu-platforms-ai-health/DMA/6(5)`
+  - Who: Duty on designated gatekeepers only; rights that app developers and other business users of their app stores and operating systems can rely on
+  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 6(5) · [official text](http://publications.europa.eu/resource/cellar/b4326c28-49cd-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «shall not treat more favourably, in ranking and related indexing and crawling, services and products offered by the gatekeeper itself»
+- Users can move the data they gave to or generated on a gatekeeper's service, free of charge and in real time, also through an app they authorise. `acts/eu-platforms-ai-health/DMA/6(9)`
+  - Who: Duty on designated gatekeepers only; useful to apps that import a user's data
+  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 6(9) · [official text](http://publications.europa.eu/resource/cellar/b4326c28-49cd-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «with effective portability of data provided by the end user or generated through the activity of the end user»
+- On request, a gatekeeper gives you free, real-time access to the data your offer and your customers generate on its platform; personal data only if the customer consents. `acts/eu-platforms-ai-health/DMA/6(10)`
+  - Who: Duty on designated gatekeepers only; rights that app developers and other business users of their app stores and operating systems can rely on
+  - Law: Regulation (EU) 2022/1925 (Digital Markets Act), Art. 6(10) · [official text](http://publications.europa.eu/resource/cellar/b4326c28-49cd-11ed-92ed-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «with effective, high-quality, continuous and real-time access to, and use of, aggregated and non-aggregated data»
+- Google must open to other companies' AI services a set of Android features that its own AI services use. `acts/eu-platforms-ai-health/Commission-2026-5428/6(7);-para.-4`
+  - Who: Developers of AI assistants and AI features for that operating system
+  - Law: Commission decision of 16 July 2026 (summary C/2026/5428), Case DMA.100220, Alphabet, Android and AI, Art. 6(7); para. 4 · [authority](http://publications.europa.eu/resource/cellar/b187f428-cd2f-11f1-8b4c-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «the Commission identified a number of Google Android features necessary for third parties to provide AI services for which interoperability needed to be improved»
+  - Note: The single features and their dates are in the full decision, which we did not read.
+- Google Search must stop showing its own specialised services more favourably than similar services of others. Fine: EUR 460 million; 60 days to comply. `acts/eu-platforms-ai-health/Commission-2026-4985/6(5);-paras.-11-15`
+  - Who: Businesses found through that search engine
+  - Law: Commission decision of 23 July 2026 (summary C/2026/4985), Case DMA.100193, Alphabet, Google Search, Art. 6(5); paras. 11-15 · [authority](http://publications.europa.eu/resource/cellar/d3ee00e6-b879-11f1-81de-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «the Decision imposes a fine of EUR 460 000 000 on Alphabet»
+  - Note: We did not check whether the decision was appealed.
+- Google Play must let developers send users to any site or store, also from inside the app and without a steering fee; only a fee for first acquiring the user may remain. Fine: EUR 430 million; 60 days to comply. `acts/eu-platforms-ai-health/Commission-2026-5546/5(4);-paras.-27-30`
+  - Who: App developers selling digital content or subscriptions on that store
+  - Law: Commission decision of 23 July 2026 (summary C/2026/5546), Case DMA.100075, Alphabet, Google Play, Art. 5(4); paras. 27-30 · [authority](http://publications.europa.eu/resource/cellar/fca3966d-ce79-11f1-9458-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «steer end users to any destination or channel of their choice»
+  - Note: The fee for first acquisition cannot reach users you already have. We did not check whether the decision was appealed, nor the store terms in force today.
+- Apple was fined EUR 500 million because its App Store terms stopped or restricted developers from telling users about offers elsewhere and concluding contracts outside the store. It had 60 days to end this. `acts/eu-platforms-ai-health/Commission-2025-3348/5(4);-paras.-20-25`
+  - Who: App developers selling digital content or subscriptions on that store
+  - Law: Commission decision of 23 April 2025 (summary C/2025/3348), Case DMA.100109, Apple, App Store, Art. 5(4); paras. 20-25 · [authority](http://publications.europa.eu/resource/cellar/ad0c6360-4a73-11f0-85ba-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «the Decision imposes a fine of EUR 500 000 000 on Apple»
+  - Note: Apple has challenged the decision in court. We did not check the store terms in force today.
+- At the end of 2025 seven groups were gatekeepers: Alphabet, Amazon, Apple, ByteDance, Meta, Microsoft and Booking. The duties apply to the services named in each designation decision. `acts/eu-platforms-ai-health/commission-annual-report-com/Para.-6`
+  - Who: App developers and sellers checking who has these duties
+  - Law: Commission annual report COM(2026) 247 on the DMA in 2025, Para. 6 · [authority](http://publications.europa.eu/resource/cellar/ba7862b4-5512-11f1-b3e2-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
+  - «At the end of the reporting period there were seven gatekeepers»
+  - Note: Check the current list on the Commission's DMA website: designations change.
 - Proposed: app stores must not let minors access or buy apps inappropriate for their age under an age-rating system. **[proposal]** `acts/eu-platforms-ai-health/EU-KIDS-proposal/16(2)`
   - Who: Software application store providers
-  - Law: Proposal for an EU KIDS Act, COM(2026) 681, Art. 16(2) · [official text](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0681), read 2026-12-29
+  - Law: Proposal for an EU KIDS Act, COM(2026) 681, Art. 16(2) · [official text](http://publications.europa.eu/resource/cellar/a9ea9e22-b271-11f1-b9e5-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «shall not allow minors to access or purchase software applications that are inappropriate for their respective age»
   - Note: Proposal of 17 September 2026; not law, text may change.
-- No national rule found. No in-force EU rule found requiring every app store to verify users' ages; the KIDS Act proposes age rules for stores. Looked in: [1](R), [2](e), [3](g), [4](u), [5](l), [6](a), [7](t), [8](i), [9](o), [10](n), [11]( ), [12]((), [13](E), [14](U), [15]()), [16]( ), [17](2), [18](0), [19](2), [20](2), [21](/), [22](2), [23](0), [24](6), [25](5), [26](,), [27]( ), [28]((), [29](E), [30](U), [31]()), [32]( ), [33](2), [34](0), [35](1), [36](9), [37](/), [38](1), [39](1), [40](5), [41](0), [42](,), [43]( ), [44]((), [45](E), [46](U), [47]()), [48]( ), [49](2), [50](0), [51](2), [52](2), [53](/), [54](1), [55](9), [56](2), [57](5), [58]( ), [59](a), [60](s), [61]( ), [62](r), [63](e), [64](a), [65](d)
-- **Not read.** Not opened: this file does not say which app stores are designated.
+- Proposed: app stores must give every app an age rating and publish how they set it. **[proposal]** `acts/eu-platforms-ai-health/EU-KIDS-proposal/16(1)`
+  - Who: Software application store providers
+  - Law: Proposal for an EU KIDS Act, COM(2026) 681, Art. 16(1) · [official text](http://publications.europa.eu/resource/cellar/a9ea9e22-b271-11f1-b9e5-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
+  - «shall put in place an age-rating system to allow to establish the age-appropriateness of software applications»
+  - Note: Proposal of 17 September 2026; not law, text may change.
+- No national rule found. No in-force EU rule found requiring every app store to verify users' ages; the KIDS Act proposes age rules for stores. Looked in: [1](R), [2](e), [3](g), [4](u), [5](l), [6](a), [7](t), [8](i), [9](o), [10](n), [11]( ), [12]((), [13](E), [14](U), [15]()), [16]( ), [17](2), [18](0), [19](2), [20](2), [21](/), [22](2), [23](0), [24](6), [25](5), [26](,), [27]( ), [28]((), [29](E), [30](U), [31]()), [32]( ), [33](2), [34](0), [35](1), [36](9), [37](/), [38](1), [39](1), [40](5), [41](0), [42](,), [43]( ), [44]((), [45](E), [46](U), [47]()), [48]( ), [49](2), [50](0), [51](2), [52](2), [53](/), [54](1), [55](9), [56](2), [57](5), [58]( ), [59](a), [60](s), [61]( ), [62](r), [63](e), [64](a), [65](d), [66](;), [67]( ), [68](C), [69](o), [70](m), [71](m), [72](i), [73](s), [74](s), [75](i), [76](o), [77](n), [78]( ), [79](g), [80](u), [81](i), [82](d), [83](e), [84](l), [85](i), [86](n), [87](e), [88](s), [89]( ), [90](2), [91](0), [92](2), [93](5), [94](;), [95]( ), [96](R), [97](e), [98](c), [99](o), [100](m), [101](m), [102](e), [103](n), [104](d), [105](a), [106](t), [107](i), [108](o), [109](n), [110]( ), [111]((), [112](E), [113](U), [114]()), [115]( ), [116](2), [117](0), [118](2), [119](6), [120](/), [121](1), [122](0), [123](3), [124](5)
+- **Not read.** Only the official summaries were read.
 
 ## product-liability
 
-- Strict liability covers products placed on the market or put into service after 9 December 2026; non-commercial free and open-source software is excluded. `acts/eu-platforms-ai-health/PLD/2(1)-(2)`
+- The new liability rules cover products placed on the market or put into service from 9 December 2026 on. Free and open-source software supplied outside a commercial activity is excluded. `acts/eu-platforms-ai-health/PLD/2(1)-(2)`
   - Who: Manufacturers of products including software and apps, any size; importers, representatives and distributors
-  - Law: Directive (EU) 2024/2853 (Product Liability), Art. 2(1)-(2) · [official text](https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng), read 2026-12-29
-  - «products placed on the market or put into service after 9 December 2026. 2. This Directive does not apply to free and open-source software that is developed or supplied outside the course of a commercial activity»
-  - Note: Directive: national transposing law applies; transposition deadline 9 December 2026.
+  - Law: Directive (EU) 2024/2853 (Product Liability), Art. 2(1)-(2) · [official text](http://publications.europa.eu/resource/cellar/fb6c09bb-49ac-11f1-8095-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «This Directive shall apply to products placed on the market or put into service after 8 December 2026»
+  - Note: Directive: national transposing law applies; transposition deadline 9 December 2026. Date as corrected on 7 May 2026 (OJ L 2026/90364). The open-source exclusion is in Art. 2(2).
 - Software is a product, so a defective app can create liability without fault. `acts/eu-platforms-ai-health/PLD/4(1)`
   - Who: Manufacturers of products including software and apps, any size; importers, representatives and distributors
-  - Law: Directive (EU) 2024/2853 (Product Liability), Art. 4(1) · [official text](https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng), read 2026-12-29
+  - Law: Directive (EU) 2024/2853 (Product Liability), Art. 4(1) · [official text](http://publications.europa.eu/resource/cellar/10bdc8d8-a54e-11ef-85f0-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «it includes electricity, digital manufacturing files, raw materials and software»
   - Note: Directive: national transposing law applies; transposition deadline 9 December 2026.
 - A digital service integrated or interconnected with a product, without which it cannot perform a function, is a related service and can be a component. `acts/eu-platforms-ai-health/PLD/4(3)`
   - Who: Manufacturers of products including software and apps, any size; importers, representatives and distributors
-  - Law: Directive (EU) 2024/2853 (Product Liability), Art. 4(3) · [official text](https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng), read 2026-12-29
+  - Law: Directive (EU) 2024/2853 (Product Liability), Art. 4(3) · [official text](http://publications.europa.eu/resource/cellar/10bdc8d8-a54e-11ef-85f0-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «related service’ means a digital service that is integrated into, or inter-connected with, a product»
   - Note: Directive: national transposing law applies; transposition deadline 9 December 2026.
 - Compensable damage: death or personal injury including medically recognised psychological harm, damage to non-professional property, and loss or corruption of non-professional data. `acts/eu-platforms-ai-health/PLD/6(1)`
   - Who: Manufacturers of products including software and apps, any size; importers, representatives and distributors
-  - Law: Directive (EU) 2024/2853 (Product Liability), Art. 6(1) · [official text](https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng), read 2026-12-29
+  - Law: Directive (EU) 2024/2853 (Product Liability), Art. 6(1) · [official text](http://publications.europa.eu/resource/cellar/10bdc8d8-a54e-11ef-85f0-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «destruction or corruption of data that are not used for professional purposes»
-  - Note: Directive: national transposing law applies; transposition deadline 9 December 2026.
+  - Note: Directive: national transposing law applies; transposition deadline 9 December 2026. Excluded: the defective product itself and property used only for work; property of mixed use is covered (Art. 6(1)(b)).
 - Defectiveness weighs all circumstances, including self-learning features and safety-relevant cybersecurity requirements. `acts/eu-platforms-ai-health/PLD/7(2)`
   - Who: Manufacturers of products including software and apps, any size; importers, representatives and distributors
-  - Law: Directive (EU) 2024/2853 (Product Liability), Art. 7(2) · [official text](https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng), read 2026-12-29
+  - Law: Directive (EU) 2024/2853 (Product Liability), Art. 7(2) · [official text](http://publications.europa.eu/resource/cellar/10bdc8d8-a54e-11ef-85f0-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «relevant product safety requirements, including safety-relevant cybersecurity requirements»
   - Note: Directive: national transposing law applies; transposition deadline 9 December 2026.
 - For a non-EU maker, the importer, authorised representative or, failing them, the fulfilment provider is also liable. `acts/eu-platforms-ai-health/PLD/8(1)(c)`
   - Who: EU importers, authorised representatives and fulfilment providers of non-EU makers
-  - Law: Directive (EU) 2024/2853 (Product Liability), Art. 8(1)(c) · [official text](https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng), read 2026-12-29
+  - Law: Directive (EU) 2024/2853 (Product Liability), Art. 8(1)(c) · [official text](http://publications.europa.eu/resource/cellar/10bdc8d8-a54e-11ef-85f0-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «in the case of a manufacturer of a product or a component established outside the Union»
   - Note: Directive: national transposing law applies; transposition deadline 9 December 2026.
 - Whoever substantially modifies a product outside the maker's control and supplies it is treated as its manufacturer. `acts/eu-platforms-ai-health/PLD/8(2)`
   - Who: Anyone substantially modifying a product
-  - Law: Directive (EU) 2024/2853 (Product Liability), Art. 8(2) · [official text](https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng), read 2026-12-29
+  - Law: Directive (EU) 2024/2853 (Product Liability), Art. 8(2) · [official text](http://publications.europa.eu/resource/cellar/10bdc8d8-a54e-11ef-85f0-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «substantially modifies a product outside the manufacturer’s control»
   - Note: Directive: national transposing law applies; transposition deadline 9 December 2026.
-- A marketplace that leads consumers to believe it supplies the product can be liable like a distributor. `acts/eu-platforms-ai-health/PLD/8(4)`
+- A marketplace that makes the average consumer believe it supplies the product is liable if, when the injured person asks, it does not name within one month a liable company in the EU or its own supplier. `acts/eu-platforms-ai-health/PLD/8(4)`
   - Who: Online marketplaces
-  - Law: Directive (EU) 2024/2853 (Product Liability), Art. 8(4) · [official text](https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng), read 2026-12-29
+  - Law: Directive (EU) 2024/2853 (Product Liability), Art. 8(4) · [official text](http://publications.europa.eu/resource/cellar/10bdc8d8-a54e-11ef-85f0-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «shall also apply to any provider of an online platform that allows consumers to conclude distance contracts with traders»
   - Note: Directive: national transposing law applies; transposition deadline 9 December 2026.
 - A claimant with a plausible case can have the court order the defendant to disclose relevant evidence. `acts/eu-platforms-ai-health/PLD/9(1)`
   - Who: Defendants in court
-  - Law: Directive (EU) 2024/2853 (Product Liability), Art. 9(1) · [official text](https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng), read 2026-12-29
+  - Law: Directive (EU) 2024/2853 (Product Liability), Art. 9(1) · [official text](http://publications.europa.eu/resource/cellar/10bdc8d8-a54e-11ef-85f0-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «the defendant is required to disclose relevant evidence that is at the defendant’s disposal»
   - Note: Directive: national transposing law applies; transposition deadline 9 December 2026.
 - A maker stays liable for defects arising later from software, updates, a related service or missing safety updates within its control. `acts/eu-platforms-ai-health/PLD/11(2)`
   - Who: Manufacturers of products including software and apps, any size; importers, representatives and distributors
-  - Law: Directive (EU) 2024/2853 (Product Liability), Art. 11(2) · [official text](https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng), read 2026-12-29
+  - Law: Directive (EU) 2024/2853 (Product Liability), Art. 11(2) · [official text](http://publications.europa.eu/resource/cellar/10bdc8d8-a54e-11ef-85f0-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «a lack of software updates or upgrades necessary to maintain safety»
   - Note: Directive: national transposing law applies; transposition deadline 9 December 2026.
-- Claims expire 10 years after the product was placed on the market, 25 years for latent personal injury. `acts/eu-platforms-ai-health/PLD/17`
+- Claims expire 10 years after the product was placed on the market or substantially modified; 25 years if the person could not sue in time because the injury was slow to appear. `acts/eu-platforms-ai-health/PLD/17`
   - Who: All claims
-  - Law: Directive (EU) 2024/2853 (Product Liability), Art. 17 · [official text](https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng), read 2026-12-29
+  - Law: Directive (EU) 2024/2853 (Product Liability), Art. 17 · [official text](http://publications.europa.eu/resource/cellar/10bdc8d8-a54e-11ef-85f0-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «the expiry of a period of 25 years»
+  - Note: Directive: national transposing law applies; transposition deadline 9 December 2026.
+- Products first sold before 9 December 2026 stay under the old liability directive (85/374/EEC). `acts/eu-platforms-ai-health/PLD/21`
+  - Who: Manufacturers of products including software and apps, any size; importers, representatives and distributors
+  - Law: Directive (EU) 2024/2853 (Product Liability), Art. 21 · [official text](http://publications.europa.eu/resource/cellar/10bdc8d8-a54e-11ef-85f0-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «it shall continue to apply with regard to products placed on the market or put into service before that date»
+  - Note: Directive: national transposing law applies; transposition deadline 9 December 2026.
+- Software counts as a product whether it is installed, reached through the cloud or sold as a service (SaaS). Information, the content of files such as videos or e-books, and mere source code do not. `acts/eu-platforms-ai-health/PLD/Recital-13`
+  - Who: Manufacturers of products including software and apps, any size; importers, representatives and distributors
+  - Law: Directive (EU) 2024/2853 (Product Liability), Recital 13 · [official text](http://publications.europa.eu/resource/cellar/10bdc8d8-a54e-11ef-85f0-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «supplied through a software-as-a-service model. Information is not, however, to be considered a product»
+  - Note: Directive: national transposing law applies; transposition deadline 9 December 2026. Recital: it explains Art. 4(1).
+- A health-monitoring service that uses a device's sensors to follow activity or health data can be a «related service», so a fault in it counts as a fault of the device. `acts/eu-platforms-ai-health/PLD/Recital-17`
+  - Who: Makers of wearables and connected fitness equipment, with their apps
+  - Law: Directive (EU) 2024/2853 (Product Liability), Recital 17 · [official text](http://publications.europa.eu/resource/cellar/10bdc8d8-a54e-11ef-85f0-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «a health monitoring service that relies on a physical product’s sensors to track the user’s physical activity or health metrics»
+  - Note: Directive: national transposing law applies; transposition deadline 9 December 2026. Recital: it explains Art. 4(3)-(4). The service must be within the maker's control.
+- Free software is not outside if it is supplied for a price, or in exchange for personal data used for more than improving its security, compatibility or interoperability. `acts/eu-platforms-ai-health/PLD/Recital-14`
+  - Who: Publishers of free and open-source apps
+  - Law: Directive (EU) 2024/2853 (Product Liability), Recital 14 · [official text](http://publications.europa.eu/resource/cellar/10bdc8d8-a54e-11ef-85f0-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «where software is supplied in exchange for a price, or for personal data used other than exclusively for improving the security, compatibility or interoperability»
+  - Note: Directive: national transposing law applies; transposition deadline 9 December 2026. Recital: it explains Art. 2(2).
+- A shop is liable for a defective product if, when the injured person asks, it does not name within one month a liable company in the EU or its own supplier. `acts/eu-platforms-ai-health/PLD/8(3)`
+  - Who: Shops and other distributors
+  - Law: Directive (EU) 2024/2853 (Product Liability), Art. 8(3) · [official text](http://publications.europa.eu/resource/cellar/10bdc8d8-a54e-11ef-85f0-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «fails to identify an economic operator or its own distributor, as referred to in point (a), within one month of receiving the request»
+  - Note: Directive: national transposing law applies; transposition deadline 9 December 2026.
+- Courts presume the defect if you do not disclose evidence, break mandatory safety rules or the product obviously malfunctioned, and can presume defect or cause when proof is too technically hard. You can prove the contrary. `acts/eu-platforms-ai-health/PLD/10(2)-(4)`
+  - Who: Manufacturers of products including software and apps, any size; importers, representatives and distributors
+  - Law: Directive (EU) 2024/2853 (Product Liability), Art. 10(2)-(4) · [official text](http://publications.europa.eu/resource/cellar/10bdc8d8-a54e-11ef-85f0-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «The defectiveness of the product shall be presumed where any of the following conditions are met: (a) the defendant fails to disclose relevant evidence»
+  - Note: Directive: national transposing law applies; transposition deadline 9 December 2026.
+- Terms of service cannot exclude or limit this liability towards the injured person. `acts/eu-platforms-ai-health/PLD/15`
+  - Who: Manufacturers of products including software and apps, any size; importers, representatives and distributors
+  - Law: Directive (EU) 2024/2853 (Product Liability), Art. 15 · [official text](http://publications.europa.eu/resource/cellar/10bdc8d8-a54e-11ef-85f0-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «limited or excluded by a contractual provision or by national law»
+  - Note: Directive: national transposing law applies; transposition deadline 9 December 2026.
+- The injured person has three years to sue, from when they knew or should have known of the damage, the defect and who is liable. `acts/eu-platforms-ai-health/PLD/16(1)`
+  - Who: Manufacturers of products including software and apps, any size; importers, representatives and distributors
+  - Law: Directive (EU) 2024/2853 (Product Liability), Art. 16(1) · [official text](http://publications.europa.eu/resource/cellar/10bdc8d8-a54e-11ef-85f0-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «a limitation period of three years applies to the initiation of proceedings»
   - Note: Directive: national transposing law applies; transposition deadline 9 December 2026.
 
 ## video-platforms
 
 - A service counts as video-sharing when its main purpose, a separable section or an essential functionality is offering user videos or programmes to the public without editorial responsibility. `acts/eu-platforms-ai-health/AVMSD/1(1)(aa)`
   - Who: Video-sharing platform providers (service, section or essential functionality devoted to videos), any size
-  - Law: Directive 2010/13/EU (Audiovisual Media Services), Art. 1(1)(aa) · [official text](https://eur-lex.europa.eu/eli/dir/2010/13/2025-02-08/eng), read 2026-12-29
+  - Law: Directive 2010/13/EU (Audiovisual Media Services), Art. 1(1)(aa) · [official text](http://publications.europa.eu/resource/cellar/f5e5072d-e2ff-11ef-be2a-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
   - «video-sharing platform service’ means a service as defined by Articles 56 and 57 of the Treaty on the Functioning of the European Union, where the principal purpose of the service or of a dissociable section thereof or an essential functionality of the service is devoted to providing programmes, user-generated videos, or both, to the general public»
   - Note: Directive: applies through national law; only video-sharing platforms under a Member State's jurisdiction.
 - Take appropriate measures to protect minors from content and ads that may impair their development. `acts/eu-platforms-ai-health/AVMSD/28b(1)(a)`
   - Who: Video-sharing platform providers (service, section or essential functionality devoted to videos), any size
-  - Law: Directive 2010/13/EU (Audiovisual Media Services), Art. 28b(1)(a) · [official text](https://eur-lex.europa.eu/eli/dir/2010/13/2025-02-08/eng), read 2026-12-29
+  - Law: Directive 2010/13/EU (Audiovisual Media Services), Art. 28b(1)(a) · [official text](http://publications.europa.eu/resource/cellar/f5e5072d-e2ff-11ef-be2a-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
   - «minors from programmes, user-generated videos and audiovisual commercial communications which may impair»
   - Note: Directive: applies through national law; only video-sharing platforms under a Member State's jurisdiction.
 - Uploaders must be able to declare that videos contain commercial communications. `acts/eu-platforms-ai-health/AVMSD/28b(3)(c)`
   - Who: Video-sharing platform providers (service, section or essential functionality devoted to videos), any size
-  - Law: Directive 2010/13/EU (Audiovisual Media Services), Art. 28b(3)(c) · [official text](https://eur-lex.europa.eu/eli/dir/2010/13/2025-02-08/eng), read 2026-12-29
+  - Law: Directive 2010/13/EU (Audiovisual Media Services), Art. 28b(3)(c) · [official text](http://publications.europa.eu/resource/cellar/f5e5072d-e2ff-11ef-be2a-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
   - «having a functionality for users who upload user-generated videos to declare whether such videos contain audiovisual commercial communications»
   - Note: Directive: applies through national law; only video-sharing platforms under a Member State's jurisdiction.
 - Countries may impose more detailed or stricter measures than the directive lists. `acts/eu-platforms-ai-health/AVMSD/28b(6)`
   - Who: Video-sharing platform providers (service, section or essential functionality devoted to videos), any size
-  - Law: Directive 2010/13/EU (Audiovisual Media Services), Art. 28b(6) · [official text](https://eur-lex.europa.eu/eli/dir/2010/13/2025-02-08/eng), read 2026-12-29
+  - Law: Directive 2010/13/EU (Audiovisual Media Services), Art. 28b(6) · [official text](http://publications.europa.eu/resource/cellar/f5e5072d-e2ff-11ef-be2a-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
   - «may impose on video-sharing platform providers measures that are more detailed or stricter»
   - Note: Directive: applies through national law; only video-sharing platforms under a Member State's jurisdiction.
+- Also protect the public from videos and ads that incite violence or hatred, or that are criminal content such as terrorist provocation, child sexual abuse material or racist offences. `acts/eu-platforms-ai-health/AVMSD/28b(1)(b)-(c)`
+  - Who: Video-sharing platform providers (service, section or essential functionality devoted to videos), any size
+  - Law: Directive 2010/13/EU (Audiovisual Media Services), Art. 28b(1)(b)-(c) · [official text](http://publications.europa.eu/resource/cellar/f5e5072d-e2ff-11ef-be2a-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
+  - «containing incitement to violence or hatred directed against a group of persons or a member of a group»
+  - Note: Directive: applies through national law; only video-sharing platforms under a Member State's jurisdiction.
+- Tell viewers clearly when a video contains advertising, if the uploader declared it or you know it. `acts/eu-platforms-ai-health/AVMSD/28b(2)-third-subparagraph`
+  - Who: Video-sharing platform providers (service, section or essential functionality devoted to videos), any size
+  - Law: Directive 2010/13/EU (Audiovisual Media Services), Art. 28b(2) third subparagraph · [official text](http://publications.europa.eu/resource/cellar/f5e5072d-e2ff-11ef-be2a-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
+  - «clearly inform users where programmes and user-generated videos contain audiovisual commercial communications, provided that such communications are declared»
+  - Note: Directive: applies through national law; only video-sharing platforms under a Member State's jurisdiction.
+- As appropriate to your size and service: easy tools to report such videos, an explanation of what happened to each report, and a complaints procedure. `acts/eu-platforms-ai-health/AVMSD/28b(3)(d)-(e)-and-(i)`
+  - Who: Video-sharing platform providers (service, section or essential functionality devoted to videos), any size
+  - Law: Directive 2010/13/EU (Audiovisual Media Services), Art. 28b(3)(d)-(e) and (i) · [official text](http://publications.europa.eu/resource/cellar/f5e5072d-e2ff-11ef-be2a-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
+  - «establishing and operating transparent and user-friendly mechanisms for users of a video-sharing platform to report or flag»
+  - Note: Directive: applies through national law; only video-sharing platforms under a Member State's jurisdiction. Measures must be practicable and proportionate; no general upload filtering against the e-commerce rules (Art. 28b(3)).
 - **Not read.** Only the definition and video-sharing platform duties were used.
 
 ## proposals
 
-- Proposed: no autonomous account below 15 where the service poses a risk to the minor's privacy, safety or security. **[proposal]** `acts/eu-platforms-ai-health/EU-KIDS-proposal/6(1)`
+- Proposed: no autonomous account below 15 on a service with live streaming to the public, contact with strangers, recommendations based on profiling or from strangers, or designs for endless use. **[proposal]** `acts/eu-platforms-ai-health/EU-KIDS-proposal/6(1)`
   - Who: Social networking and video-sharing services
-  - Law: Proposal for an EU KIDS Act, COM(2026) 681, Art. 6(1) · [official text](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0681), read 2026-12-29
+  - Law: Proposal for an EU KIDS Act, COM(2026) 681, Art. 6(1) · [official text](http://publications.europa.eu/resource/cellar/a9ea9e22-b271-11f1-b9e5-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «shall not allow a natural person below the age of 15 years to create an account»
   - Note: Proposal of 17 September 2026; not law, text may change.
-- Proposed: guardians may set up limited accounts for children from 13 to under 15. **[proposal]** `acts/eu-platforms-ai-health/EU-KIDS-proposal/6(2)`
+- Proposed: guardians may set up limited accounts for children from 13 to under 15, with guardian tools always on, at most one hour a day, and contacts they can approve in advance. **[proposal]** `acts/eu-platforms-ai-health/EU-KIDS-proposal/6(2)`
   - Who: Social networking and video-sharing services
-  - Law: Proposal for an EU KIDS Act, COM(2026) 681, Art. 6(2) · [official text](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0681), read 2026-12-29
+  - Law: Proposal for an EU KIDS Act, COM(2026) 681, Art. 6(2) · [official text](http://publications.europa.eu/resource/cellar/a9ea9e22-b271-11f1-b9e5-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «may allow guardians to set up accounts for minors above the age of 13 years and below the age of 15 years»
   - Note: Proposal of 17 September 2026; not law, text may change.
-- Proposed: within six months of application, find holders of existing accounts who are under 15 and disable them. **[proposal]** `acts/eu-platforms-ai-health/EU-KIDS-proposal/6(4)`
+- Proposed: within six months of application, check existing accounts and disable those of under-15s and those whose age cannot be established. **[proposal]** `acts/eu-platforms-ai-health/EU-KIDS-proposal/6(4)`
   - Who: Social networking and video-sharing services
-  - Law: Proposal for an EU KIDS Act, COM(2026) 681, Art. 6(4) · [official text](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0681), read 2026-12-29
+  - Law: Proposal for an EU KIDS Act, COM(2026) 681, Art. 6(4) · [official text](http://publications.europa.eu/resource/cellar/a9ea9e22-b271-11f1-b9e5-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «shall by 6 months after the entry into application of this Regulation establish whether the holders of existing accounts»
   - Note: Proposal of 17 September 2026; not law, text may change.
 - Proposed: most rules would apply six months after entry into force. **[proposal]** `acts/eu-platforms-ai-health/EU-KIDS-proposal/43`
   - Who: All in scope
-  - Law: Proposal for an EU KIDS Act, COM(2026) 681, Art. 43 · [official text](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0681), read 2026-12-29
+  - Law: Proposal for an EU KIDS Act, COM(2026) 681, Art. 43 · [official text](http://publications.europa.eu/resource/cellar/a9ea9e22-b271-11f1-b9e5-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «This Regulation shall apply from [same day as entry into force plus 6 months»
+  - Note: Proposal of 17 September 2026; not law, text may change. Art. 5 would apply at once, Arts. 33 and 35 after 12 months.
+- Proposed: it would cover social networks, video-sharing, app stores, online games, operating systems, AI companions and general chatbots that minors can access. Exempt: school services, non-profit encyclopaedias, research and public services, among others. **[proposal]** `acts/eu-platforms-ai-health/EU-KIDS-proposal/2(1)-and-(4)`
+  - Who: Providers of these services in the EU, wherever based
+  - Law: Proposal for an EU KIDS Act, COM(2026) 681, Art. 2(1) and (4) · [official text](http://publications.europa.eu/resource/cellar/a9ea9e22-b271-11f1-b9e5-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
+  - «This Regulation applies to providers of the following services or systems accessible to minors»
+  - Note: Proposal of 17 September 2026; not law, text may change.
+- Proposed: no designs that push minors to excessive use, such as endless autoplay, notifications unrelated to what they did, rewards for streaming, or streaks with penalties. Daily limits and breaks required. **[proposal]** `acts/eu-platforms-ai-health/EU-KIDS-proposal/9(1)-(2)`
+  - Who: Social networking and video-sharing services
+  - Law: Proposal for an EU KIDS Act, COM(2026) 681, Art. 9(1)-(2) · [official text](http://publications.europa.eu/resource/cellar/a9ea9e22-b271-11f1-b9e5-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
+  - «incentivising engagement at regular times or with greater frequency, including through penalties or loss of benefits for failing to engage regularly»
+  - Note: Proposal of 17 September 2026; not law, text may change.
+- Proposed: for minors, location and tracking, microphone, camera, suggested accounts, contact sync and push notifications off by default. Only over-15s could change them, after clear information and consent. **[proposal]** `acts/eu-platforms-ai-health/EU-KIDS-proposal/11(1)-(2)`
+  - Who: Social networking and video-sharing services
+  - Law: Proposal for an EU KIDS Act, COM(2026) 681, Art. 11(1)-(2) · [official text](http://publications.europa.eu/resource/cellar/a9ea9e22-b271-11f1-b9e5-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
+  - «(c) recommendations of other accounts and synchronisation of contacts»
+  - Note: Proposal of 17 September 2026; not law, text may change.
+- Proposed: tell minors clearly before any purchase, show virtual coins in real money, no designs that lead to impulsive spending, and no loot boxes for minors. **[proposal]** `acts/eu-platforms-ai-health/EU-KIDS-proposal/13(1)-(2)`
+  - Who: Social networking and video-sharing services
+  - Law: Proposal for an EU KIDS Act, COM(2026) 681, Art. 13(1)-(2) · [official text](http://publications.europa.eu/resource/cellar/a9ea9e22-b271-11f1-b9e5-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
+  - «not exposing minors to variable reward systems including when purchased are carried out with virtual currencies»
+  - Note: Proposal of 17 September 2026; not law, text may change. Art. 14(1)(c) extends this to chatbots and AI companions.
+- Proposed for chatbots and AI companions: no designs that create emotional dependence in minors, safe settings, no memory of earlier chats by default, access under 13 only through guardians, and risk testing. **[proposal]** `acts/eu-platforms-ai-health/EU-KIDS-proposal/14(1)-(2)`
+  - Who: Providers of AI companions and general chatbots; micro and small firms exempt only from monitoring after release
+  - Law: Proposal for an EU KIDS Act, COM(2026) 681, Art. 14(1)-(2) · [official text](http://publications.europa.eu/resource/cellar/a9ea9e22-b271-11f1-b9e5-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
+  - «by avoiding design features and system behaviours that simulate interpersonal relations that are likely to create emotional dependencies»
+  - Note: Proposal of 17 September 2026; not law, text may change.
+- Proposed for online games: no features that push minors to excessive play, safe settings and contacts by default, guardian tools, and access under 13 only through guardians. **[proposal]** `acts/eu-platforms-ai-health/EU-KIDS-proposal/15(1)-(2)`
+  - Who: Providers of online games
+  - Law: Proposal for an EU KIDS Act, COM(2026) 681, Art. 15(1)-(2) · [official text](http://publications.europa.eu/resource/cellar/a9ea9e22-b271-11f1-b9e5-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
+  - «ensuring that compulsive or excessive use of the game by minors is not encouraged»
   - Note: Proposal of 17 September 2026; not law, text may change.
 - Proposed: a general ban on dark patterns that deceive, manipulate or materially distort consumers' economic behaviour. **[proposal]** `acts/eu-platforms-ai-health/DFA-proposal/10(1)`
   - Who: All traders with online interfaces
-  - Law: Proposal for a Digital Fairness Act, COM(2026) 1100, Art. 10(1) · [official text](https://commission.europa.eu/document/download/0575d59f-554f-4a9e-b54b-e6b717175809_en?filename=Proposal+for+a+Digital+Fairness+Act_0.pdf), read 2026-12-29
+  - Law: Proposal for a Digital Fairness Act, COM(2026) 1100, Art. 10(1) · [official text](http://publications.europa.eu/resource/cellar/ce41d25c-de86-11f1-ba80-01aa75ed71a1.0001.02/DOC_1), read 2026-12-29
   - «Traders shall not design, organise or operate their online interfaces, including visual»
   - Note: Proposal of 11 November 2026; not law.
 - Proposed: remind before a free trial ends; without reminder or express agreement the consumer is not bound to pay. **[proposal]** `acts/eu-platforms-ai-health/DFA-proposal/20(1)-(2)`
   - Who: Traders offering free trials online
-  - Law: Proposal for a Digital Fairness Act, COM(2026) 1100, Art. 20(1)-(2) · [official text](https://commission.europa.eu/document/download/0575d59f-554f-4a9e-b54b-e6b717175809_en?filename=Proposal+for+a+Digital+Fairness+Act_0.pdf), read 2026-12-29
-  - «Where the reminder has not been sent to the consumer in accordance with par agraph 1 or the consumer has not expressly agreed before the end of the trial period to continue the contract on a paid basis, the consumer shall not be bound by the contract»
+  - Law: Proposal for a Digital Fairness Act, COM(2026) 1100, Art. 20(1)-(2) · [official text](http://publications.europa.eu/resource/cellar/ce41d25c-de86-11f1-ba80-01aa75ed71a1.0001.02/DOC_1), read 2026-12-29
+  - «Where the reminder has not been sent to the consumer in accordance with paragraph 1 or the consumer has not expressly agreed before the end of the trial period to continue the contract on a paid basis, the consumer shall not be bound by the contract»
   - Note: Proposal of 11 November 2026; not law.
-- Proposed: restrictions on unfair personalised ads and prices that target minors. **[proposal]** `acts/eu-platforms-ai-health/DFA-proposal/Commission-summary`
-  - Who: Businesses targeting minors
-  - Law: Proposal for a Digital Fairness Act, COM(2026) 1100, Commission summary · [**secondary source, law not read**](https://commission.europa.eu/news-and-media/news/making-your-online-experience-fairer-2026-11-11_en), read 2026-12-29
-  - «a restriction on unfair personalised ads and prices that target minors»
-  - Note: Commission news summary of the proposal.
+- Proposed: no ads based on profiling with data of a consumer you know, with reasonable certainty, to be a minor, and no personalised prices likely to harm minors or vulnerable people. **[proposal]** `acts/eu-platforms-ai-health/DFA-proposal/12(a)-and-Art.-13(a)`
+  - Who: All traders selling to consumers; the ads rule excludes online platforms already covered by DSA Chapter III Section 3
+  - Law: Proposal for a Digital Fairness Act, COM(2026) 1100, Art. 12(a) and Art. 13(a) · [official text](http://publications.europa.eu/resource/cellar/ce41d25c-de86-11f1-ba80-01aa75ed71a1.0001.02/DOC_1), read 2026-12-29
+  - «by using personal data of the consumer where the trader is aware with reasonable certainty that the consumer is a minor»
+  - Note: Proposal of 11 November 2026; not law, text may change.
+- Proposed: no ads based on profiling with health data or other sensitive data, with or without the consumer's consent. **[proposal]** `acts/eu-platforms-ai-health/DFA-proposal/12(b)`
+  - Who: All traders; online platforms already covered by DSA Chapter III Section 3 excluded
+  - Law: Proposal for a Digital Fairness Act, COM(2026) 1100, Art. 12(b) · [official text](http://publications.europa.eu/resource/cellar/ce41d25c-de86-11f1-ba80-01aa75ed71a1.0001.02/DOC_1), read 2026-12-29
+  - «by using special categories of personal data of the consumer referred to in Article 9(1) of Regulation (EU) 2016/679»
+  - Note: Proposal of 11 November 2026; not law, text may change. The text has no exception for consent; the DSA already bans this on online platforms (Art. 26(3)).
+- Proposed: influencers must label each paid post explicitly, with the words «advertisement» or «commercial collaboration». **[proposal]** `acts/eu-platforms-ai-health/DFA-proposal/11(1)`
+  - Who: Traders carrying out influencer marketing
+  - Law: Proposal for a Digital Fairness Act, COM(2026) 1100, Art. 11(1) · [official text](http://publications.europa.eu/resource/cellar/ce41d25c-de86-11f1-ba80-01aa75ed71a1.0001.02/DOC_1), read 2026-12-29
+  - «through the terms ‘advertisement’ or ‘commercial collaboration’»
+  - Note: Proposal of 11 November 2026; not law, text may change.
+- Proposed: if you sell coins or other virtual currency, show the real-money value of what they buy. **[proposal]** `acts/eu-platforms-ai-health/DFA-proposal/14(1)`
+  - Who: Apps and games that sell virtual currencies; social networks, video-sharing and AI companions have their own rules
+  - Law: Proposal for a Digital Fairness Act, COM(2026) 1100, Art. 14(1) · [official text](http://publications.europa.eu/resource/cellar/ce41d25c-de86-11f1-ba80-01aa75ed71a1.0001.02/DOC_1), read 2026-12-29
+  - «shall indicate the corresponding monetary value of those virtual items»
+  - Note: Proposal of 11 November 2026; not law, text may change.
+- Proposed: for paid loot boxes, show what can come out and the odds, and let users turn them off. None for minors. **[proposal]** `acts/eu-platforms-ai-health/DFA-proposal/15`
+  - Who: Apps and games with paid random rewards
+  - Law: Proposal for a Digital Fairness Act, COM(2026) 1100, Art. 15 · [official text](http://publications.europa.eu/resource/cellar/ce41d25c-de86-11f1-ba80-01aa75ed71a1.0001.02/DOC_1), read 2026-12-29
+  - «types of products or virtual items available in such variable reward systems and the probability of obtaining them»
+  - Note: Proposal of 11 November 2026; not law, text may change.
+- Proposed: no paying to win or to progress in products aimed at minors, or that you know with reasonable certainty minors use. **[proposal]** `acts/eu-platforms-ai-health/DFA-proposal/16`
+  - Who: Games and apps used by minors
+  - Law: Proposal for a Digital Fairness Act, COM(2026) 1100, Art. 16 · [official text](http://publications.europa.eu/resource/cellar/ce41d25c-de86-11f1-ba80-01aa75ed71a1.0001.02/DOC_1), read 2026-12-29
+  - «the trader shall not offer pay-to-progress and pay-to-win mechanisms to minors»
+  - Note: Proposal of 11 November 2026; not law, text may change.
+- Proposed: if your app has designs that encourage excessive use, give users an easy switch to turn off autoplay, unrelated notifications, streaks with penalties and chatty prompts. **[proposal]** `acts/eu-platforms-ai-health/DFA-proposal/17(1)`
+  - Who: Traders with digital products, apps included
+  - Law: Proposal for a Digital Fairness Act, COM(2026) 1100, Art. 17(1) · [official text](http://publications.europa.eu/resource/cellar/ce41d25c-de86-11f1-ba80-01aa75ed71a1.0001.02/DOC_1), read 2026-12-29
+  - «effective tools enabling them to disable, individually or all at once, the following features that encourage such use»
+  - Note: Proposal of 11 November 2026; not law, text may change.
+- Proposed: for contracts of six months or more that renew automatically, send a reminder between one month and 14 days before. Without it the consumer can leave free of charge at any time until you send it. **[proposal]** `acts/eu-platforms-ai-health/DFA-proposal/21`
+  - Who: Traders with automatically renewing contracts concluded online
+  - Law: Proposal for a Digital Fairness Act, COM(2026) 1100, Art. 21 · [official text](http://publications.europa.eu/resource/cellar/ce41d25c-de86-11f1-ba80-01aa75ed71a1.0001.02/DOC_1), read 2026-12-29
+  - «no earlier than 1 month and no later than fourteen days before the date on which the contract is automatically extended»
+  - Note: Proposal of 11 November 2026; not law, text may change.
+- Proposed: for renewing contracts shorter than six months, such as monthly plans, send a reminder a week before the renewal that reaches six months in total or the tenth renewal, whichever comes first. **[proposal]** `acts/eu-platforms-ai-health/DFA-proposal/22(1)`
+  - Who: Traders with automatically renewing contracts concluded online
+  - Law: Proposal for a Digital Fairness Act, COM(2026) 1100, Art. 22(1) · [official text](http://publications.europa.eu/resource/cellar/ce41d25c-de86-11f1-ba80-01aa75ed71a1.0001.02/DOC_1), read 2026-12-29
+  - «at the latest one week before the automatic extension which either results in the initial contract duration (or any subsequent extension period) to reach six months»
+  - Note: Proposal of 11 November 2026; not law, text may change.
+- Proposed: if consumers can sign up online, they must be able to end the contract online with a visible button such as «terminate the contract here», however they signed up. **[proposal]** `acts/eu-platforms-ai-health/DFA-proposal/23(1)-(2)`
+  - Who: All traders selling to consumers through a website or app
+  - Law: Proposal for a Digital Fairness Act, COM(2026) 1100, Art. 23(1)-(2) · [official text](http://publications.europa.eu/resource/cellar/ce41d25c-de86-11f1-ba80-01aa75ed71a1.0001.02/DOC_1), read 2026-12-29
+  - «irrespective of the manner in which the contract was concluded»
+  - Note: Proposal of 11 November 2026; not law, text may change.
+- Proposed: in online customer service after a sale, a person must be available when the consumer asks and other means do not work. **[proposal]** `acts/eu-platforms-ai-health/DFA-proposal/25`
+  - Who: All traders with online customer service
+  - Law: Proposal for a Digital Fairness Act, COM(2026) 1100, Art. 25 · [official text](http://publications.europa.eu/resource/cellar/ce41d25c-de86-11f1-ba80-01aa75ed71a1.0001.02/DOC_1), read 2026-12-29
+  - «communication with a human being is made available»
+  - Note: Proposal of 11 November 2026; not law, text may change.
+- Proposed: it would apply 12 months after entry into force. **[proposal]** `acts/eu-platforms-ai-health/DFA-proposal/40`
+  - Who: All in scope
+  - Law: Proposal for a Digital Fairness Act, COM(2026) 1100, Art. 40 · [official text](http://publications.europa.eu/resource/cellar/ce41d25c-de86-11f1-ba80-01aa75ed71a1.0001.02/DOC_1), read 2026-12-29
+  - «It shall apply from [12 months after the entry into force]»
+  - Note: Proposal of 11 November 2026; not law, text may change.
 - The Council agreed a mandate on 21 October 2026, but Parliament is not expected to vote until spring 2027: nothing has changed yet. **[proposal]** `acts/eu-platforms-ai-health/Omnibus-proposal/Council-progress-report`
   - Who: Businesses subject to the GDPR, Data Act and related data rules
   - Law: Digital Omnibus on data, COM(2025) 837 (2025/0360(COD)), Council progress report · [official text](https://data.consilium.europa.eu/doc/document/ST-16354-2026-INIT/en/pdf), read 2026-12-29
   - «the Parliament is not expected to vote on its mandate until spring 2027»
   - Note: Would amend data rules including the Data Act; not adopted.
+- Proposed: small and medium cloud and SaaS providers would escape most switching duties for contracts made up to 12 September 2025, and fixed-term contracts could have proportionate early termination penalties. Not law. **[proposal]** `acts/eu-platforms-ai-health/Omnibus-proposal/Proposed-Data-Act-Art.-31(1b)`
+  - Who: Cloud and SaaS providers other than pure infrastructure
+  - Law: Digital Omnibus on data, COM(2025) 837 (2025/0360(COD)), Proposed Data Act Art. 31(1b) · [official text](http://publications.europa.eu/resource/cellar/ebf17714-c56e-11f0-8da2-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
+  - «A provider of a data processing service may include provisions on proportionate early termination penalties in a contract of fixed duration»
+  - Note: Commission proposal; Council and Parliament may change it.
 - Parliament adopted its position on 16 December 2026 and referred the file back for negotiations; the MDR is unchanged until adoption. **[proposal]** `acts/eu-platforms-ai-health/mdr-and-ivdr-simplification/Procedure-file`
   - Who: Medical device makers
   - Law: MDR and IVDR simplification proposal, COM(2025) 1023 (2025/0404(COD)), Procedure file · [official text](https://oeil.europarl.europa.eu/oeil/en/procedure-file/pdf?reference=2025%2F0404%28COD%29), read 2026-12-29
   - «Matter referred back to the committee responsible for interinstitutional negotiations»
   - Note: Would change Rule 11 classification of software, among other things.
-- Proposed: targeted NIS2 amendments to simplify jurisdiction rules and collect ransomware data. **[proposal]** `acts/eu-platforms-ai-health/proposal-amending-nis2-com-2026/Commission-page`
+- Proposed: medical software that brings a clinical benefit would start in class I, and rise to IIa, IIb or III with the seriousness of the situation. Today software that informs diagnosis or treatment starts at IIa. **[proposal]** `acts/eu-platforms-ai-health/mdr-and-ivdr-simplification/Annex-new-Rule-11`
+  - Who: Makers of medical device software
+  - Law: MDR and IVDR simplification proposal, COM(2025) 1023 (2025/0404(COD)), Annex, new Rule 11 · [official text](http://publications.europa.eu/resource/cellar/aeac54e6-dbdd-11f0-8da2-01aa75ed71a1.0001.02/DOC_2), read 2026-12-29
+  - «condition is classified as class I, unless the output is intended for a disease or condition»
+  - Note: Commission text; Parliament and Council may change it.
+- Proposed: large Annex I companies up to the «small mid-cap» ceilings would become «important» instead of «essential». Authorities could ask whether a ransom was paid. Representative rules would be clearer. **[proposal]** `acts/eu-platforms-ai-health/proposal-amending-nis2-com-2026/1(2)(a)`
   - Who: Entities subject to NIS2
-  - Law: Proposal amending NIS2, COM(2026) 13, Commission page · [**secondary source, law not read**](https://digital-strategy.ec.europa.eu/en/library/proposal-directive-regards-simplification-measures-and-alignment-cybersecurity-act), read 2026-12-29
-  - «aim to increase legal clarity by simplifying jurisdictional rules, streamlining the collection of data on ransomware attacks»
-  - Note: Commission page; proposal of 20 January 2026.
+  - Law: Proposal amending NIS2, COM(2026) 13, Art. 1(2)(a) · [official text](http://publications.europa.eu/resource/cellar/9b9c0d74-f6e3-11f0-b9bc-01aa75ed71a1.0001.02/DOC_1), read 2026-12-29
+  - «entities of a type referred to in Annex I which exceed the ceilings for small mid-cap enterprises»
+  - Note: Proposal of 20 January 2026; not law, text may change.

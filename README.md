@@ -6,6 +6,8 @@ An agent skill about privacy, consumer and AI law in the **27 EU countries, Icel
 It finds the rules that apply, says what the software must do, writes the documents and checks the result strictly. It works with
 Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and any agent that reads [`SKILL.md`](https://agentskills.io) folders.
 
+**You pick the countries you operate in.** The agent asks for them first and reads only those, with the EU acts for Europe and the federal law for the United States. A gym with members in Italy and Spain never opens the other 79 pages.
+
 **This is not legal advice.** No lawyer wrote it or reviewed it. It prepares the work of a lawyer, and always tells you to ask one.
 
 ## What to look at
@@ -22,7 +24,7 @@ Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and any agent that reads 
 | [Artificial intelligence](skills/privacy-consumer-law/references/guides/ai.md) | what the AI Act asks of an ordinary company, today and later |
 | [Software](skills/privacy-consumer-law/references/software.md) | what the software must do, how to build it, when it is done |
 | [Documents](skills/privacy-consumer-law/references/documents.md) | how it writes a notice, terms or an AI policy, and the checker that reads them |
-| [The DPO](skills/privacy-consumer-law/references/dpo.md) | a strict auditor: scans the code and the site, asks 94 questions, blocks what is wrong |
+| [The DPO](skills/privacy-consumer-law/references/dpo.md) | a strict auditor: scans the code and the site, asks up to 99 questions, blocks what is wrong |
 | [Real cases](skills/privacy-consumer-law/references/cases.md) | who asked the authority first, who was fined and why, who did it right |
 | [What is coming](skills/privacy-consumer-law/references/coming.md) | what changes, by date |
 
@@ -36,14 +38,14 @@ A second reader then plays the opposing lawyer and tries to prove the rule wrong
 | EU privacy acts | yes | done |
 | AI Act | yes | done; the start date of a few articles is unclear, and the page says so |
 | EU consumer acts | yes | done |
-| Platforms, health, other EU acts | yes | in progress |
-| US federal law | yes | in progress |
+| Platforms, health, other EU acts | yes | done |
+| US federal law | yes | done |
 | Consent forms, codes and signatures | yes | in progress |
-| 30 European countries | yes | Austria, Germany, Ireland, Italy, Netherlands, Portugal, Spain done; France, Belgium, Luxembourg, Poland, Czechia, Slovakia, Hungary, Denmark, Sweden, Finland in progress; others not started |
-| 50 US states and DC | 50 of 51; Nebraska missing | Virginia, Maryland, Oregon, Nevada, Utah, California, Washington, Colorado, Illinois, Texas, Florida, New York, New Jersey, Connecticut, Pennsylvania, Massachusetts, Georgia, Michigan, North Carolina, Ohio, Tennessee, Indiana, Kentucky, Louisiana, South Carolina, Alabama, Mississippi, Arkansas in progress; others not started |
-| Software duties, documents, guides | yes | in progress |
+| 30 European countries | yes | Austria, Czechia, Denmark, Finland, Germany, Hungary, Ireland, Italy, Netherlands, Poland, Portugal, Slovakia, Spain, Sweden done; France, Belgium, Luxembourg, Bulgaria, Romania, Croatia, Slovenia, Greece in progress; Cyprus, Malta, Estonia, Latvia, Lithuania, Iceland, Liechtenstein, Norway not started |
+| 50 US states and DC | 50 of 51; Nebraska missing | California, Colorado, Washington done; Alabama, Arizona, Arkansas, Connecticut, Delaware, District of Columbia, Florida, Georgia, Idaho, Illinois, Indiana, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Mississippi, Montana, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oregon, Pennsylvania, Rhode Island, South Carolina, Tennessee, Texas, Utah, Vermont, Virginia, Wyoming in progress; others not started |
+| Software duties, documents, guides | yes | done, except the guides on consent and on each thing |
 | DPO, document checker | yes, with tests | |
-| Real cases: answers of authorities, fines, good examples | 479 cases | all in progress except the United States and southern Europe, not started |
+| Real cases: answers of authorities, fines, good examples | 479 cases | European Union, western, northern and eastern Europe done; United States and southern Europe in progress |
 
 Not covered: the United Kingdom, Switzerland, the rest of the world, tax, employment and company law.
 

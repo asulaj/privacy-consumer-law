@@ -103,7 +103,8 @@
    "source": "official",
    "url": "https://data.riksdagen.se/dokument/sfs-1949-381.text",
    "quote": "Underårig äge själv råda över vad han genom eget arbete förvärvat efter det han fyllt sexton år.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "The guardian may take over the property with the chief guardian's consent if the child's upbringing or welfare requires it. Payment from own earnings does not by itself allow taking on debt."
   },
   {
    "topic": "contract-capacity",
@@ -140,7 +141,7 @@
    "url": "https://www.regeringen.se/contentassets/d1b21d5210774bfba9797e08883c9633/sou-2026_35_pdf-a_webb.pdf",
    "quote": "Lagen föreslås träda i kraft den 1 januari 2028.",
    "read": "2026-12-29",
-   "note": "No government bill found on 2026-12-29."
+   "note": "No government bill found on 2026-12-29. The inquiry's final report was due 31 December 2026."
   },
   {
    "topic": "minors-online",
@@ -240,6 +241,19 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "special-data",
+   "rule": "IMY's guidance: biometrics to identify staff are prohibited as a starting point; employee consent usually cannot be relied on, strong reasons are needed, and attendance control is as a rule not allowed.",
+   "applies_to": "Employers, including gyms with staff fingerprint or face entry.",
+   "law": "IMY, vägledning Biometriska uppgifter i arbetslivet",
+   "article": "Biometri i arbetslivet",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.imy.se/vagledningar/arbetsliv/biometri/",
+   "quote": "Arbetsgivare kan i regel inte stödja behandlingen på samtycken från de anställda.",
+   "read": "2026-12-29",
+   "note": "Staff only. No IMY statement on biometric entry for customers was found; do not infer that consent is enough."
+  },
+  {
    "topic": "dpia-list",
    "rule": "IMY requires a DPIA when processing meets at least two of nine criteria (scoring, automated decisions, monitoring, sensitive or location data, large scale, combining, vulnerable people including children, new technology, blocking access).",
    "applies_to": "All controllers.",
@@ -312,6 +326,19 @@
    "url": "https://data.riksdagen.se/dokument/sfs-2018-218.text",
    "quote": "nödvändig för att den personuppgiftsansvarige ska kunna fullgöra en rättslig förpliktelse som följer av lag eller annan författning, av kollektivavtal",
    "read": "2026-12-29"
+  },
+  {
+   "topic": "employees",
+   "rule": "Camera surveillance must be announced by clear signs or another effective way, with a separate notice if sound can be heard or recorded.",
+   "applies_to": "Anyone using cameras, including at workplaces and gyms.",
+   "law": "Kamerabevakningslag (2018:1200)",
+   "article": "15 §",
+   "status": "in force",
+   "source": "official",
+   "url": "https://data.riksdagen.se/dokument/sfs-2018-1200.text",
+   "quote": "Upplysning om kamerabevakning som omfattas av denna lag ska lämnas genom tydlig skyltning eller på något annat verksamt sätt.",
+   "read": "2026-12-29",
+   "note": "Some security sites are exempt (16 §)."
   },
   {
    "topic": "privacy-sanctions",
@@ -507,6 +534,18 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "precontract",
+   "rule": "When the contract is made on a website, the consumer's attention must be specifically drawn to the main features, total price, cost per period, delivery costs, term, minimum commitment and termination terms.",
+   "applies_to": "Online sales.",
+   "law": "Lagen (2005:59) om distansavtal och avtal utanför affärslokaler",
+   "article": "2 kap. 3 §",
+   "status": "in force",
+   "source": "official",
+   "url": "https://data.riksdagen.se/dokument/sfs-2005-59.text",
+   "quote": "ska konsumenten särskilt uppmärksammas på innehållet i den information som ges enligt 2 § första stycket 2-5 och 16-18",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "withdrawal",
    "rule": "Consumers have 14 days to withdraw from distance and off-premises contracts; web notices must be acknowledged without delay.",
    "applies_to": "Consumer sales; off-premises contracts under SEK 400 are excluded.",
@@ -553,7 +592,8 @@
    "source": "official",
    "url": "https://data.riksdagen.se/dokument/sfs-2005-59.text",
    "quote": "avser kulturevenemang, idrottsevenemang eller någon annan liknande fritidsaktivitet, servering, catering eller någon annan liknande tjänst, inkvartering, varutransport eller biluthyrning, om näringsidkaren ska tillhandahålla tjänsten på en bestämd dag",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "An open-ended membership with no fixed day or period is not clearly covered."
   },
   {
    "topic": "withdrawal",
@@ -589,6 +629,30 @@
    "source": "official",
    "url": "https://data.riksdagen.se/dokument/sfs-2005-59.text",
    "quote": "Återbetalning ska göras utan onödigt dröjsmål och senast inom 14 dagar från den dag då näringsidkaren tog emot konsumentens meddelande om att avtalet frånträtts.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "A service fully performed loses the withdrawal right if it was paid and the consumer expressly consented to the start and accepted losing the right, or if it was given only in exchange for personal data.",
+   "applies_to": "Gyms, courses, SaaS and free-with-data services.",
+   "law": "Lagen (2005:59) om distansavtal och avtal utanför affärslokaler",
+   "article": "2 kap. 11 § 1",
+   "status": "in force",
+   "source": "official",
+   "url": "https://data.riksdagen.se/dokument/sfs-2005-59.text",
+   "quote": "avser en tjänst som har fullgjorts - mot betalning om konsumenten uttryckligen har samtyckt till att tjänsten börjar utföras",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "A consumer who withdraws from a partly performed service pays a proportional share only if they expressly asked for it to start within the withdrawal period (on paper or durable medium off-premises) and were informed.",
+   "applies_to": "Service providers starting at once.",
+   "law": "Lagen (2005:59) om distansavtal och avtal utanför affärslokaler",
+   "article": "2 kap. 15 § 3",
+   "status": "in force",
+   "source": "official",
+   "url": "https://data.riksdagen.se/dokument/sfs-2005-59.text",
+   "quote": "en proportionell andel av det avtalade priset, i den mån priset är skäligt, för en tjänst som delvis utförts innan konsumenten utövade ångerrätten",
    "read": "2026-12-29"
   },
   {
@@ -686,7 +750,8 @@
    "source": "official",
    "url": "https://data.riksdagen.se/dokument/sfs-2004-347.text",
    "quote": "Det tidigare pris som ska anges ska vara det lägsta pris som näringsidkaren har tillämpat för produkten under de senaste 30 dagarna före prissänkningen.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Government bill 2026/27:14 (5 November 2026) would limit this rule to goods from 1 March 2027; not adopted when read, so services are still covered."
   },
   {
    "topic": "price-reduction",
@@ -698,6 +763,18 @@
    "source": "official",
    "url": "https://data.riksdagen.se/dokument/sfs-2008-486.text",
    "quote": "försäljningen sker under en begränsad tid, och 3. priserna är väsentligt lägre än näringsidkarens normala priser för motsvarande produkter.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "price-reduction",
+   "rule": "Proposal: from 1 March 2027 the 30-day previous-price rule would apply only to goods, no longer to services and other non-goods. Until it is passed and in force, services are covered.",
+   "applies_to": "Sellers of services, subscriptions and digital services.",
+   "law": "Proposition 2026/27:14 Ändring i reglerna om information vid prissänkningar",
+   "article": "Huvudsakliga innehåll",
+   "status": "proposal",
+   "source": "official",
+   "url": "https://www.regeringen.se/contentassets/3e174b01175b4d6c93b1c97b30ef56ad/andring-i-reglerna-om-information-vid-prissankningar-prop.-20262714.pdf",
+   "quote": "bestämmelserna om information vid prissänkningar endast ska gälla för varor och inte för tjänster",
    "read": "2026-12-29"
   },
   {
@@ -915,7 +992,8 @@
    "source": "official",
    "url": "https://data.riksdagen.se/dokument/sfs-2023-254.text",
    "quote": "Denna lag träder i kraft den 28 juni 2025.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Transition: a service may keep using products it lawfully used before 28 June 2025, and service contracts made before that date may run unchanged, at latest until 27 June 2030; self-service terminals lawfully in use may stay up to 20 years from first use."
   },
   {
    "topic": "accessibility",
@@ -952,7 +1030,7 @@
    "url": "https://www.arn.se/globalassets/extern/pdfer/referat-2019/arendereferat---2018-10746.pdf",
    "quote": "Ett avtalsvillkor om treårig bindningstid för ett gym avtal ansågs oskäligt enligt 36 § avtals lagen",
    "read": "2026-12-29",
-   "note": "No statute regulates gym contracts. The decision records a Patent and Market Court judgment (PMT 5750-17) banning lock-ins over 12 months; that judgment was not read."
+   "note": "No statute regulates gym contracts. The decision records a Patent and Market Court judgment (PMT 5750-17) banning lock-ins over 12 months; that judgment was not read. The board also cites NJA 2012 s. 776 (Supreme Court) on unfair renewal of a gym contract."
   },
   {
    "topic": "memberships",
@@ -965,6 +1043,19 @@
    "url": "https://data.riksdagen.se/dokument/sfs-1985-716.text",
    "quote": "Denna lag gäller avtal om tjänster som näringsidkare utför åt konsumenter i fall då tjänsten avser 1. arbete på lösa saker",
    "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "The Patent and Market Court (PMT 5750-17) banned a gym from offering memberships with a lock-in over 12 months, holding that as a starting point a longer lock-in creates an unfair imbalance, judged on price and all circumstances.",
+   "applies_to": "Gym and training memberships.",
+   "law": "Patent- och marknadsdomstolen PMT 5750-17, as reported in ARN 2018-10746",
+   "article": "36 § avtalslagen; AVLK 3 §",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.arn.se/globalassets/extern/pdfer/referat-2019/arendereferat---2018-10746.pdf",
+   "quote": "en bindningstid om mer än 12 månader skapar en snedbelastning",
+   "read": "2026-12-29",
+   "note": "The judgment itself was not read, nor whether it was appealed. It binds the company it was given against; others should expect the same test."
   },
   {
    "topic": "sector-duties",
@@ -1017,10 +1108,10 @@
   },
   {
    "topic": "consumer-sanctions",
-   "rule": "Market disruption fee for breaching the marketing act or the UCPD blacklist: SEK 10,000 up to 4% of turnover (up to EUR 2 million equivalent when turnover is unknown).",
+   "rule": "A trader that intentionally or negligently breaks the marketing act or the UCPD blacklist may pay a market disruption fee of SEK 10,000 up to 4% of turnover (up to EUR 2 million equivalent if turnover is unknown). For the general good-practice rule (5 §), only after a final ban or order.",
    "applies_to": "Traders.",
    "law": "Marknadsföringslagen (2008:486)",
-   "article": "31 §",
+   "article": "29 and 31 §§",
    "status": "in force",
    "source": "official",
    "url": "https://data.riksdagen.se/dokument/sfs-2008-486.text",

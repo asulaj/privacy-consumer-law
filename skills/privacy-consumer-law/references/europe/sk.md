@@ -9,7 +9,7 @@ Authorities: [Úrad na ochranu osobných údajov Slovenskej republiky](https://d
 - A new data protection act (339/2026) replaces 18/2018 on 1 January 2027: cookies move to it, and it sets no national age of digital consent (18/2018 sets 16 until then).
 - Direct-marketing calls must use dedicated number codes and respect a national do-not-call list; e-mail and SMS need prior consent, with a similar-products exception limited to one year after the contract ends.
 - The online withdrawal button is in force since 19 June 2026.
-- An under-16 social media ban is only proposed; it was taken out of the law passed in November 2026.
+- An under-16 social media ban is only proposed; it was taken out of a bill in November 2026 while the Commission examined it.
 - A new Civil Code (260/2026) applies from 1 July 2027.
 
 ## authorities
@@ -56,11 +56,11 @@ Authorities: [Úrad na ochranu osobných údajov Slovenskej republiky](https://d
 
 ## minors-online
 
-- Proposed, not law: ban on creating or using social network accounts under 16, with age checks by platforms. It was removed from the law passed on 25 November 2026; the Commission asked for a 12-month delay. **[proposal]** `europe/sk/government-proposal-ministry-of/proposal`
+- Proposed, not law: no social network accounts under 16, with age checks by platforms. It was taken out of the deradicalisation bill while the Commission examined it; the Commission asked Slovakia to wait 12 months. The minister has not yet said what comes next. **[proposal]** `europe/sk/government-proposal-ministry-of/proposal`
   - Who: social networks
   - Law: Government proposal (Ministry of Education), August 2026, proposal · [official text](https://www.minedu.sk/t-drucker-ucet-na-socialnej-sieti-az-od-sestnastich-rokov/), read 2026-12-29
   - «zákaz vytvorenia a používania účtu na sociálnej sieti pre deti mladšie ako 16 rokov»
-  - Note: Removal: pravda.sk (TASR) 25 November 2026; Commission standstill request: spravy.stvr.sk December 2026.
+  - Note: Status after removal: https://spravy.stvr.sk/2026/11/prezident-nesuhlasi-s-bruselom-ktory-chce-aby-slovensko-pockalo-s-regulaciou-socialnych-sieti-pre-deti/ and https://spravy.stvr.sk/2026/12/europska-komisia-vyzvala-slovensko-aby-pockalo-so-zakazom-socialnych-sieti-minister-skolstva-to-kritizuje/ (public broadcaster).
 - A direct exhortation to children in advertising to buy, or to persuade parents or other adults to buy, is always an aggressive practice. `europe/sk/zakon-c-108-2024-z-z-o-ochrane/Príloha-č.-1-agresívne-obchodné-praktiky-bod-5`
   - Who: all advertisers, apps for children
   - Law: Zákon č. 108/2024 Z. z. o ochrane spotrebiteľa, Príloha č. 1, agresívne obchodné praktiky bod 5 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2024/108/20260927.html), read 2026-12-29
@@ -93,10 +93,15 @@ Authorities: [Úrad na ochranu osobných údajov Slovenskej republiky](https://d
   - Law: Zákon č. 339/2026 Z. z. o ochrane osobných údajov, § 4 ods. 3 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2026/339/20270101.html), read 2026-12-29
   - «Zverejňovať všeobecne použiteľný identifikátor sa zakazuje»
   - Note: Same rule in 18/2018 § 78(4) until 31 December 2026.
+- Until 31 December 2026, data about a person may be taken from another private individual into a filing system only with the person's prior written consent, with exceptions such as protecting one's own rights. **[in force, changes 2027-01-01]** `europe/sk/zakon-c-18-2018-z-z-o-ochrane/§-78-ods.-6`
+  - Who: apps with referrals or third-party entry, coaches, clubs
+  - Law: Zákon č. 18/2018 Z. z. o ochrane osobných údajov, § 78 ods. 6 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2018/18/20260818.html), read 2026-12-29
+  - «Osobné údaje o dotknutej osobe možno získať od inej fyzickej osoby a spracúvať v informačnom systéme len s predchádzajúcim písomným súhlasom dotknutej osoby»
+  - Note: Act 339/2026, which replaces 18/2018, does not contain this clause.
 
 ## dpia-list
 
-- **Not read.** The Office's page shows only an introduction; the list items are not in the page or a linked file. Decree 158/2018 is a procedure decree, repealed from 2027.
+- **Not read.** The Office's page shows only an introduction; no list items or file are linked, and the EDPB opinion link it gives returns 404. Decree 158/2018 is a procedure decree, repealed from 2027.
 
 ## employees
 
@@ -113,6 +118,10 @@ Authorities: [Úrad na ochranu osobných údajov Slovenskej republiky](https://d
   - Who: employers
   - Law: Zákonník práce (zákon č. 311/2001 Z. z.), § 41 ods. 6 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2001/311/20261202.html), read 2026-12-29
   - «Zamestnávateľ nesmie vyžadovať od fyzickej osoby informácie a) o tehotenstve, b) o rodinných pomeroch»
+- An employer may collect about staff only data on qualifications and professional experience and data relevant to the work they do, will do or did. `europe/sk/zakonnik-prace-zakon-c-311-2001/čl.-11`
+  - Who: employers
+  - Law: Zákonník práce (zákon č. 311/2001 Z. z.), čl. 11 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2001/311/20261202.html), read 2026-12-29
+  - «Zamestnávateľ môže o zamestnancovi zhromažďovať len osobné údaje súvisiace s kvalifikáciou a profesionálnymi skúsenosťami zamestnanca»
 
 ## deceased
 
@@ -124,6 +133,7 @@ Authorities: [Úrad na ochranu osobných údajov Slovenskej republiky](https://d
   - Who: families, platforms
   - Law: Občiansky zákonník (zákon č. 40/1964 Zb.), § 15 · [official text](https://static.slov-lex.sk/static/SK/ZZ/1964/40/20260731.html), read 2026-12-29
   - «Po smrti fyzickej osoby patrí uplatňovať právo na ochranu jej osobnosti manželovi a deťom»
+  - Note: From 1 July 2027 § 210 of the new Civil Code (260/2026) adds siblings, if there is no spouse, child or parent.
 
 ## privacy-sanctions
 
@@ -167,6 +177,7 @@ Authorities: [Úrad na ochranu osobných údajov Slovenskej republiky](https://d
   - Who: all marketers
   - Law: Zákon č. 452/2021 Z. z. o elektronických komunikáciách, § 116 ods. 3 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2021/452/20260818.html), read 2026-12-29
   - «služby MMS voči účastníkovi alebo užívateľovi len s jeho predchádzajúcim preukázateľným súhlasom»
+  - Note: Live voice calls are not in this list: they follow the do-not-call rules of ods. 8 and 14.
 - No consent is needed for e-mail, SMS or MMS about the sender's own similar goods or services to contacts obtained in a sale, or to published contacts of sole traders and companies; free, easy opt-out at collection and in every message. `europe/sk/zakon-c-452-2021-z-z-o/§-116-ods.-15`
   - Who: shops, gyms, subscriptions, B2B
   - Law: Zákon č. 452/2021 Z. z. o elektronických komunikáciách, § 116 ods. 15 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2021/452/20260818.html), read 2026-12-29
@@ -179,11 +190,11 @@ Authorities: [Úrad na ochranu osobných údajov Slovenskej republiky](https://d
   - Who: all marketers
   - Law: Zákon č. 452/2021 Z. z. o elektronických komunikáciách, § 116 ods. 5 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2021/452/20260818.html), read 2026-12-29
   - «po dobu najmenej štyroch rokov od odvolania súhlasu účastníkom alebo užívateľom»
-- Marketing calls are banned to numbers on the national do-not-call list or whose user objected, unless consent was given after the latest listing. `europe/sk/zakon-c-452-2021-z-z-o/§-116-ods.-8`
+- Marketing calls are banned to numbers on the national do-not-call list or whose user objected, unless consent was given later. The list does not apply to own similar goods or services offered to one's customers, or to calls the person requested (ods. 14). `europe/sk/zakon-c-452-2021-z-z-o/§-116-ods.-8`
   - Who: telemarketers
   - Law: Zákon č. 452/2021 Z. z. o elektronických komunikáciách, § 116 ods. 8 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2021/452/20260818.html), read 2026-12-29
   - «je zakázané akékoľvek volanie, ak účastník alebo užívateľ uviedol telefónne číslo v zozname»
-- Direct marketing by calls, automated systems, fax, SMS or MMS must use numbers with the dedicated national destination code, except calls to published contacts of businesses. `europe/sk/zakon-c-452-2021-z-z-o/§-116-ods.-12`
+- Calls, automated systems, fax, SMS and MMS for direct marketing must use numbers with the dedicated code. Exceptions: own similar goods or services to one's customers, communication requested in advance, and published contacts of businesses. `europe/sk/zakon-c-452-2021-z-z-o/§-116-ods.-12`
   - Who: telemarketers
   - Law: Zákon č. 452/2021 Z. z. o elektronických komunikáciách, § 116 ods. 12 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2021/452/20260818.html), read 2026-12-29
   - «je povinná používať na účely priameho marketingu len čísla identifikované národným cieľovým kódom»
@@ -191,10 +202,19 @@ Authorities: [Úrad na ochranu osobných údajov Slovenskej republiky](https://d
   - Who: online service providers
   - Law: Zákon č. 22/2004 Z. z. o elektronickom obchode, § 4 ods. 6 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2004/22/20250628.html), read 2026-12-29
   - «Poskytovateľ služieb nesmie doručovať informácie komerčnej komunikácie elektronickou poštou, ak si ich príjemca služby vopred nevyžiadal.»
+  - Note: The same-product exception of § 116 ods. 15 of Act 452/2021 (the later, specific law) allows e-mail to existing customers without prior request.
 - Breaching the marketing consent rules is fined from EUR 200 up to 5% of turnover of the previous accounting period. `europe/sk/zakon-c-452-2021-z-z-o/§-124`
   - Who: all marketers
   - Law: Zákon č. 452/2021 Z. z. o elektronických komunikáciách, § 124 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2021/452/20260818.html), read 2026-12-29
   - «§ 116 ods. 3 až 6 , 8 , 12 , 14 až 16 , § 117 ods. 18 pokutu od 200 eur do 5 % z obratu»
+- You may not call, e-mail or text someone just to ask for marketing consent. `europe/sk/zakon-c-452-2021-z-z-o/§-116-ods.-4`
+  - Who: all marketers
+  - Law: Zákon č. 452/2021 Z. z. o elektronických komunikáciách, § 116 ods. 4 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2021/452/20260818.html), read 2026-12-29
+  - «Na účely získania predchádzajúceho súhlasu je zakázané volanie, používanie automatických volacích a komunikačných systémov»
+- When someone withdraws consent or objects to calls, confirm it to them provably within 30 days, and keep that confirmation at least four years. `europe/sk/zakon-c-452-2021-z-z-o/§-116-ods.-6`
+  - Who: all marketers
+  - Law: Zákon č. 452/2021 Z. z. o elektronických komunikáciách, § 116 ods. 6 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2021/452/20260818.html), read 2026-12-29
+  - «povinná účastníkovi alebo užívateľovi preukázateľne potvrdiť odvolanie takéhoto súhlasu alebo prijatie námietky volania najneskôr do 30 dní»
 
 ## consumer-definition
 
@@ -221,6 +241,22 @@ Authorities: [Úrad na ochranu osobných údajov Slovenskej republiky](https://d
   - Who: telephone selling
   - Law: Zákon č. 108/2024 Z. z. o ochrane spotrebiteľa, § 17 ods. 1 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2024/108/20260927.html), read 2026-12-29
   - «vznikne doručením súhlasu spotrebiteľa s obsahom ponuky obchodníkovi na trvanlivom médiu»
+- No pre-ticked options that add a cost and must be unticked. An extra payment is owed only if the consumer expressly agreed before ordering. `europe/sk/zakon-c-108-2024-z-z-o-ochrane/§-5-ods.-2`
+  - Who: shops, apps, subscriptions
+  - Law: Zákon č. 108/2024 Z. z. o ochrane spotrebiteľa, § 5 ods. 2 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2024/108/20260927.html), read 2026-12-29
+  - «ponúkať spotrebiteľovi predvolené možnosti, pri ktorých sa vyžaduje úkon spotrebiteľa smerujúci k ich odmietnutiu»
+- Surcharges for a means of payment may not exceed the trader's real cost, and the phone number for contract matters may not be a premium-rate one. `europe/sk/zakon-c-108-2024-z-z-o-ochrane/§-4-ods.-2-písm.-f)-g)`
+  - Who: all traders
+  - Law: Zákon č. 108/2024 Z. z. o ochrane spotrebiteľa, § 4 ods. 2 písm. f), g) · [official text](https://static.slov-lex.sk/static/SK/ZZ/2024/108/20260927.html), read 2026-12-29
+  - «používať telefónne číslo služby so zvýšenou tarifou ako telefónne číslo, na ktorom môže spotrebiteľ kontaktovať obchodníka»
+- Before the contract, show the legal liability for defects, in the harmonised EU notice form, plus any free lifetime durability guarantee over two years with the harmonised label. `europe/sk/zakon-c-108-2024-z-z-o-ochrane/§-5-ods.-1-písm.-f)-g)`
+  - Who: shops selling goods
+  - Law: Zákon č. 108/2024 Z. z. o ochrane spotrebiteľa, § 5 ods. 1 písm. f), g) · [official text](https://static.slov-lex.sk/static/SK/ZZ/2024/108/20260927.html), read 2026-12-29
+  - «a to zreteľným spôsobom aspoň v podobe a v rozsahu podľa osobitného predpisu 22a ) upravujúceho harmonizované oznámenie»
+- Send confirmation of a distance contract on a durable medium at the latest on delivery or when the service starts, including the consumer's consent and acknowledgement on early performance. `europe/sk/zakon-c-108-2024-z-z-o-ochrane/§-17-ods.-12`
+  - Who: all distance sellers
+  - Law: Zákon č. 108/2024 Z. z. o ochrane spotrebiteľa, § 17 ods. 12 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2024/108/20260927.html), read 2026-12-29
+  - «Obchodník je povinný najneskôr pri dodaní produktu alebo pri začatí poskytovania služby doručiť spotrebiteľovi potvrdenie o uzavretí zmluvy na diaľku na trvanlivom médiu.»
 
 ## withdrawal
 
@@ -228,7 +264,7 @@ Authorities: [Úrad na ochranu osobných údajov Slovenskej republiky](https://d
   - Who: online shops, door-to-door
   - Law: Zákon č. 108/2024 Z. z. o ochrane spotrebiteľa, § 20 ods. 1 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2024/108/20260927.html), read 2026-12-29
   - «30 dní odo dňa, kedy nastala skutočnosť podľa písmena a) prvého bodu až štvrtého bodu, ak bola zmluva uzavretá pri nevyžiadanej návšteve»
-- If the trader failed to inform about withdrawal and never cures it, the consumer can withdraw for 12 months after the normal period. `europe/sk/zakon-c-108-2024-z-z-o-ochrane/§-20-ods.-3`
+- If the trader did not give the withdrawal information, the period runs 12 months longer. If the trader gives it within 12 months, the consumer has 14 days from then (30 after an unsolicited visit or sales event). `europe/sk/zakon-c-108-2024-z-z-o-ochrane/§-20-ods.-3`
   - Who: all traders
   - Law: Zákon č. 108/2024 Z. z. o ochrane spotrebiteľa, § 20 ods. 3 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2024/108/20260927.html), read 2026-12-29
   - «do 12 mesiacov od uplynutia lehoty podľa odseku 1»
@@ -236,18 +272,30 @@ Authorities: [Úrad na ochranu osobných údajov Slovenskej republiky](https://d
   - Who: gyms with booked dates, events, classes
   - Law: Zákon č. 108/2024 Z. z. o ochrane spotrebiteľa, § 19 ods. 1 písm. l) · [official text](https://static.slov-lex.sk/static/SK/ZZ/2024/108/20260927.html), read 2026-12-29
   - «poskytnutie služieb súvisiacich s činnosťami v rámci voľného času, ak podľa zmluvy má obchodník poskytnúť tieto služby v presne dohodnutom čase»
-- Online-interface contracts need a withdrawal function labelled 'odstúpiť od zmluvy tu' or equivalent, continuously available in the withdrawal period, with a confirmation step 'potvrdiť odstúpenie od zmluvy'. Applies to contracts concluded after 18 June 2026. `europe/sk/zakon-c-108-2024-z-z-o-ochrane/§-20a-ods.-1-4-a-§-53b`
+- Online-interface contracts need a withdrawal function labelled 'odstúpiť od zmluvy tu' or equivalent, available throughout the withdrawal period, taking name, contract and e-mail, then a button 'potvrdiť odstúpenie od zmluvy'. Applies to contracts concluded after 18 June 2026. `europe/sk/zakon-c-108-2024-z-z-o-ochrane/§-20a-ods.-1-4-a-§-53b`
   - Who: online shops, apps, subscriptions
   - Law: Zákon č. 108/2024 Z. z. o ochrane spotrebiteľa, § 20a ods. 1-4 a § 53b · [official text](https://static.slov-lex.sk/static/SK/ZZ/2024/108/20260927.html), read 2026-12-29
   - «spojením „odstúpiť od zmluvy tu“ alebo obdobnou formuláciou»
-- After using the function the trader must promptly confirm receipt on a durable medium, with the date and time sent. `europe/sk/zakon-c-108-2024-z-z-o-ochrane/§-20a-ods.-5`
+- After the consumer confirms through the function, the trader must promptly send, on a durable medium, a receipt containing the withdrawal notice and the date and time it was sent. `europe/sk/zakon-c-108-2024-z-z-o-ochrane/§-20a-ods.-5`
   - Who: online shops, apps
   - Law: Zákon č. 108/2024 Z. z. o ochrane spotrebiteľa, § 20a ods. 5 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2024/108/20260927.html), read 2026-12-29
   - «potvrdenie o doručení oznámenia o odstúpení od zmluvy na trvanlivom médiu»
-- The trader refunds all payments including delivery within 14 days of receiving the withdrawal notice. `europe/sk/zakon-c-108-2024-z-z-o-ochrane/§-22-ods.-1`
+- The trader refunds all payments, including standard delivery, within 14 days of the notice, by the same means of payment. For goods, it may wait until they arrive or the consumer proves they were sent. `europe/sk/zakon-c-108-2024-z-z-o-ochrane/§-22-ods.-1`
   - Who: all distance sellers
   - Law: Zákon č. 108/2024 Z. z. o ochrane spotrebiteľa, § 22 ods. 1 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2024/108/20260927.html), read 2026-12-29
   - «Obchodník je povinný do 14 dní odo dňa doručenia oznámenia o odstúpení od zmluvy vrátiť spotrebiteľovi všetky platby»
+- A paid service starts during the withdrawal period only with express consent and an acknowledgement that the right is lost once the service is fully performed. Otherwise the right stays. `europe/sk/zakon-c-108-2024-z-z-o-ochrane/§-19-ods.-1-písm.-a)-§-17-ods.-10`
+  - Who: services, gyms, online courses
+  - Law: Zákon č. 108/2024 Z. z. o ochrane spotrebiteľa, § 19 ods. 1 písm. a), § 17 ods. 10 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2024/108/20260927.html), read 2026-12-29
+  - «stráca po úplnom poskytnutí služby právo na odstúpenie od zmluvy»
+- If the consumer asked for the service to start and then withdraws, they pay only the proportional part already supplied. Without the information or express consent, they pay nothing. `europe/sk/zakon-c-108-2024-z-z-o-ochrane/§-21-ods.-5-§-22-ods.-4`
+  - Who: services, gyms, subscriptions
+  - Law: Zákon č. 108/2024 Z. z. o ochrane spotrebiteľa, § 21 ods. 5, § 22 ods. 4 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2024/108/20260927.html), read 2026-12-29
+  - «Cena za skutočne poskytnuté plnenie sa vypočíta pomerne na základe celkovej ceny dohodnutej v zmluve.»
+- Paid digital content without a physical medium loses the withdrawal right only if supply began with express consent, the consumer acknowledged the loss, and the trader sent confirmation. `europe/sk/zakon-c-108-2024-z-z-o-ochrane/§-19-ods.-1-písm.-m)`
+  - Who: apps, downloads, streaming
+  - Law: Zákon č. 108/2024 Z. z. o ochrane spotrebiteľa, § 19 ods. 1 písm. m) · [official text](https://static.slov-lex.sk/static/SK/ZZ/2024/108/20260927.html), read 2026-12-29
+  - «spotrebiteľ udelil výslovný súhlas so začatím dodávania digitálneho obsahu pred uplynutím lehoty na odstúpenie od zmluvy, vyhlásil, že bol riadne poučený»
 
 ## renewal
 
@@ -282,14 +330,14 @@ Authorities: [Úrad na ochranu osobných údajov Slovenskej republiky](https://d
   - Who: subscriptions, apps
   - Law: Občiansky zákonník (zákon č. 40/1964 Zb.), § 53 ods. 4 písm. i) · [official text](https://static.slov-lex.sk/static/SK/ZZ/1964/40/20260731.html), read 2026-12-29
   - «umožňujú obchodníkovi jednostranne zmeniť zmluvné podmienky bez dôvodu dohodnutého v zmluve»
-- Digital performance supplied over time may be changed beyond conformity only for agreed justified reasons, without extra cost; if it harms use non-negligibly the consumer may withdraw within 30 days. **[in force, changes 2027-07-01]** `europe/sk/obciansky-zakonnik-zakon-c-40/§-852c-ods.-1-2`
+- Digital content or services supplied over time may be changed beyond conformity only for agreed reasons, without extra cost and with notice. If the change harms use non-negligibly, the consumer may withdraw within 30 days, unless allowed to keep the old version. **[in force, changes 2027-07-01]** `europe/sk/obciansky-zakonnik-zakon-c-40/§-852c-ods.-1-2`
   - Who: apps, digital services
   - Law: Občiansky zákonník (zákon č. 40/1964 Zb.), § 852c ods. 1-2 · [official text](https://static.slov-lex.sk/static/SK/ZZ/1964/40/20260731.html), read 2026-12-29
   - «Ak spotrebiteľ od zmluvy neodstúpi do 30 dní odo dňa doručenia oznámenia»
 
 ## price-reduction
 
-- Any price reduction must show the previous price: the lowest price in the 30 days before the reduction (or since sales started). For progressive reductions, the price before the first one may be kept. `europe/sk/zakon-c-108-2024-z-z-o-ochrane/§-7-ods.-1-3`
+- Announcing a price reduction on goods (not services) requires showing the previous price: the lowest in the 30 days before (or since sales began). For successive reductions, the price before the first may be kept. `europe/sk/zakon-c-108-2024-z-z-o-ochrane/§-7-ods.-1-3`
   - Who: shops
   - Law: Zákon č. 108/2024 Z. z. o ochrane spotrebiteľa, § 7 ods. 1-3 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2024/108/20260927.html), read 2026-12-29
   - «Predchádzajúca cena tovaru je najnižšia cena, za ktorú obchodník predával alebo poskytoval tovar»
@@ -300,7 +348,7 @@ Authorities: [Úrad na ochranu osobných údajov Slovenskej republiky](https://d
 
 ## unfair-terms
 
-- Consumer contracts may not contain terms causing a significant imbalance against the consumer; § 53(4) gives a non-exhaustive list. Traders bear the burden of showing individual negotiation. **[in force, changes 2027-07-01]** `europe/sk/obciansky-zakonnik-zakon-c-40/§-53-ods.-1-a-3`
+- Consumer contracts may not contain terms causing a significant imbalance against the consumer; § 53(4) lists examples. Clear terms on the main subject and price are not tested. The trader must prove a term was individually negotiated. **[in force, changes 2027-07-01]** `europe/sk/obciansky-zakonnik-zakon-c-40/§-53-ods.-1-a-3`
   - Who: all traders
   - Law: Občiansky zákonník (zákon č. 40/1964 Zb.), § 53 ods. 1 a 3 · [official text](https://static.slov-lex.sk/static/SK/ZZ/1964/40/20260731.html), read 2026-12-29
   - «Ak obchodník nepreukáže opak, zmluvné ustanovenia dohodnuté medzi obchodníkom a spotrebiteľom sa nepovažujú za individuálne dojednané.»
@@ -358,6 +406,14 @@ Authorities: [Úrad na ochranu osobných údajov Slovenskej republiky](https://d
   - Who: sales-event organisers
   - Law: Zákon č. 108/2024 Z. z. o ochrane spotrebiteľa, § 18 ods. 2 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2024/108/20260927.html), read 2026-12-29
   - «Organizátor predajnej akcie je povinný najneskôr 14 dní pred konaním predajnej akcie oznámiť údaje»
+- Since 27 September 2026 generic green claims without proven excellent performance, own-made sustainability labels and 'climate neutral' claims based on offsets are always unfair. `europe/sk/zakon-c-108-2024-z-z-o-ochrane/Príloha-č.-1-body-3-6-8`
+  - Who: all traders
+  - Law: Zákon č. 108/2024 Z. z. o ochrane spotrebiteľa, Príloha č. 1 body 3, 6, 8 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2024/108/20260927.html), read 2026-12-29
+  - «Tvrdenie založené na kompenzácii emisií skleníkových plynov, že produkt má neutrálny, znížený alebo pozitívny vplyv na životné prostredie»
+- It is always unfair to hide that a software or feature update will worsen the device, digital content or service, or to present a feature-only update as needed for conformity. `europe/sk/zakon-c-108-2024-z-z-o-ochrane/Príloha-č.-1-body-33-34`
+  - Who: apps, connected devices
+  - Law: Zákon č. 108/2024 Z. z. o ochrane spotrebiteľa, Príloha č. 1 body 33, 34 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2024/108/20260927.html), read 2026-12-29
+  - «budú mať negatívny vplyv na fungovanie veci s digitálnymi prvkami alebo na používanie digitálneho obsahu alebo digitálnej služby»
 
 ## complaints
 
@@ -365,7 +421,7 @@ Authorities: [Úrad na ochranu osobných údajov Slovenskej republiky](https://d
   - Who: all traders
   - Law: Zákon č. 391/2015 Z. z. o alternatívnom riešení spotrebiteľských sporov, § 11 ods. 2 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2015/391/20260101.html), read 2026-12-29
   - «Obchodník informuje spotrebiteľa na trvanlivom médiu o príslušných subjektoch alternatívneho riešenia sporov, ak obchodník odpovedal zamietavo»
-- The consumer can start ADR if the trader refused or did not answer within 30 days; SOI handles disputes not reserved to other bodies. `europe/sk/zakon-c-391-2015-z-z/§-11-ods.-3-§-3-ods.-2`
+- The consumer can start ADR if the trader refused or did not answer within 30 days; SOI handles disputes not reserved to other bodies, except financial services. `europe/sk/zakon-c-391-2015-z-z/§-11-ods.-3-§-3-ods.-2`
   - Who: all traders
   - Law: Zákon č. 391/2015 Z. z., § 11 ods. 3, § 3 ods. 2 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2015/391/20260101.html), read 2026-12-29
   - «ak obchodník na žiadosť podľa odseku 1 odpovedal zamietavo alebo na ňu neodpovedal do 30 dní»
@@ -391,7 +447,7 @@ Authorities: [Úrad na ochranu osobných údajov Slovenskej republiky](https://d
   - Who: all websites and apps offering services
   - Law: Zákon č. 22/2004 Z. z. o elektronickom obchode, § 4 ods. 1 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2004/22/20250628.html), read 2026-12-29
   - «označenie registra, ktorý ho zapísal, a číslo zápisu»
-- Regulated professionals also show their professional body, title, the state that awarded it and the professional rules. `europe/sk/zakon-c-22-2004-z-z/§-4-ods.-2`
+- In commercial communications, regulated professionals also give their professional body, academic title and the state that awarded it, and the professional rules. `europe/sk/zakon-c-22-2004-z-z/§-4-ods.-2`
   - Who: regulated professions
   - Law: Zákon č. 22/2004 Z. z., § 4 ods. 2 · [official text](https://static.slov-lex.sk/static/SK/ZZ/2004/22/20250628.html), read 2026-12-29
   - «názov a sídlo príslušnej samosprávnej stavovskej organizácie»

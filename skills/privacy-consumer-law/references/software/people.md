@@ -161,7 +161,7 @@ The DPO asks: CONS-8, CONS-9. National law: cookies.
 - When consent is the basis of an online service offered to a child, below the national age (between 13 and 16) a parent says yes. [GDPR 8(1)](../acts/eu-privacy.md#gdpr-8-1), [GDPR 8(1) second subparagraph](../acts/eu-privacy.md#gdpr-8-1-second-subparagraph)
 - Make a reasonable effort to check that it is the parent, in proportion to the risk. [GDPR 8(2)](../acts/eu-privacy.md#gdpr-8-2), [EDPB-05-2020 para 137, footnote 68](../acts/forms-signatures.md#edpb-05-2020-para-137-footnote-68)
 - The age for data consent says nothing about who can sign a contract. That is national law: read the national page. [GDPR 8(3)](../acts/eu-privacy.md#gdpr-8-3)
-- Online platforms, unless micro or small, show no adverts based on profiling to somebody who is minor with reasonable certainty. [DSA 28(2)](../acts/eu-platforms-ai-health.md#dsa-28-2), [DSA 19(1)](../acts/eu-platforms-ai-health.md#dsa-19-1)
+- Online platforms, unless micro or small, show no adverts based on profiling to people they know, with reasonable certainty, to be minors. [DSA 28(2)](../acts/eu-platforms-ai-health.md#dsa-28-2), [DSA 19(1)](../acts/eu-platforms-ai-health.md#dsa-19-1)
 
 **How we would build it**
 
@@ -192,6 +192,7 @@ The DPO asks: CONS-7, KIDS-1, KIDS-3, KIDS-4. National law: consent-age, contrac
 - It is forbidden unless one of the listed exceptions applies: for an app nearly always explicit consent. One of the ordinary legal bases is needed as well. [GDPR 9(1)](../acts/eu-privacy.md#gdpr-9-1), [GDPR 9(2)(a)](../acts/eu-privacy.md#gdpr-9-2-a), [C-667-21 operative part 3](../acts/eu-privacy.md#c-667-21-operative-part-3)
 - «Needed for the contract» is not one of the exceptions. [EDPB-05-2020 para 99](../acts/forms-signatures.md#edpb-05-2020-para-99)
 - Data that reveals health indirectly counts too: an order, a note, a pattern. [C-21-23 operative part 2](../acts/eu-privacy.md#c-21-23-operative-part-2), [GDPR 4(15)](../acts/eu-privacy.md#gdpr-4-15)
+- A face or a fingerprint that opens a door is special data. With consent there is always another way in, at no extra cost. Some authorities do not accept even that: read the national page before you buy the reader. [GDPR 9(1)](../acts/eu-privacy.md#gdpr-9-1), [EDPB-3-2019 para 86](../acts/eu-privacy.md#edpb-3-2019-para-86), [aepd-guia-sobre-control-de (AEPD guide, November 2023, conclusions)](../europe/es.md#aepd-guia-sobre-control-de-aepd-guide-november-2023-conclusions), [garante-decision-of-29-march 3.2](../europe/it.md#garante-decision-of-29-march-3-2)
 - On a large scale it needs an impact assessment and, when it is at the heart of what you do, a data protection officer. [GDPR 35(3)](../acts/eu-privacy.md#gdpr-35-3), [GDPR 37(1)(c)](../acts/eu-privacy.md#gdpr-37-1-c)
 - Software meant to diagnose, treat or monitor a disease may be a medical device. What decides is what you say it is for. [MDR 2(1)](../acts/eu-platforms-ai-health.md#mdr-2-1), [MDR 2(12)](../acts/eu-platforms-ai-health.md#mdr-2-12)
 
@@ -424,6 +425,7 @@ The DPO asks: INFO-4, VEND-1, VEND-2, VEND-3, VEND-4.
 - A score is already a decision when whoever receives it relies strongly on it. The Court said it of a credit score. [C-634-21 operative part](../acts/eu-privacy.md#c-634-21-operative-part)
 - When the person asks, explain in plain words the procedure and the criteria really applied to them. [C-203-22 operative part 1](../acts/eu-privacy.md#c-203-22-operative-part-1)
 - Health and other special data only with explicit consent or a law for a substantial public interest. [GDPR 22(4)](../acts/eu-privacy.md#gdpr-22-4)
+- Germany, since 20 November 2026: a score on how somebody will behave or pay may not use age, gender, name, address, health, social networks or bank movements, and never concerns minors. [bundesdatenschutzgesetz-bdsg 37a(1)-(2)](../europe/de.md#bundesdatenschutzgesetz-bdsg-37a-1-2), [bundesdatenschutzgesetz-bdsg 37a(4)-(5)](../europe/de.md#bundesdatenschutzgesetz-bdsg-37a-4-5)
 - The authorities' reading: as a rule, no such decisions about children. [GDPR-recitals recital 71](../acts/eu-privacy.md#gdpr-recitals-recital-71), [WP251 section V](../acts/eu-privacy.md#wp251-section-v)
 
 **How we would build it**

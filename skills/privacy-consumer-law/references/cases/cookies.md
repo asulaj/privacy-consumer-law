@@ -37,9 +37,9 @@ Generated from the data files: do not edit.
 ## Punished
 
 - not named by the authority (online advertising, DE, 2026-12-17) [unknown] `cases/north/1`
-  - What: A user sued a company that provides third-party cookies on other firms' websites. The court held it can be liable under conditions when its cookies are stored without consent, and sent the case back.
-  - Why: Responsibility does not stop at the site operator who embeds the service.
-  - Do: If your SDK or tag sets cookies on customers' sites, check that consent reaches you before you store anything; do not rely only on the contract with the site owner.
+  - What: A user sued a company that places cookies through other firms' websites. The Federal Court held that such a third party is bound by the consent rule, but set aside the judgment against it and sent the case back to establish who did what and whether it could reasonably have obtained consent.
+  - Why: The rule addresses third-party providers too, not only the site operator. Whether this company is liable was still open.
+  - Do: If your SDK or tag sets cookies on customers' sites, do not assume consent is only the site's problem: arrange how consent is obtained and passed to you before anything is stored.
   - Bundesgerichtshof, I ZR 5/26 · § 25 TDDDG · [source](https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026256.html), read 2026-12-29
   - «ein Unternehmen, das als Drittanbieter auf von anderen Unternehmen betriebenen Webseiten Cookies bereitstellt, unter bestimmten Voraussetzungen haftet»
 - VIZIERO S.R.L (website owner, RO, 2026-06-26), **RON 5000** [unknown] `cases/east/45`
@@ -48,7 +48,7 @@ Generated from the data files: do not edit.
   - Do: Load analytics and advertising scripts only after the visitor accepts.
   - ANSPDCP · Law 506/2004 art. 4(5) · [source](https://www.dataprotection.ro/?page=Comunicat_Presa_26.06.2026&lang=ro), read 2026-12-29
   - «utiliza module cookie care nu erau necesare din punct de vedere tehnic»
-- SIA DP Concept (furniture e-commerce, LV, 2026-03-30), **EUR 800** [unknown] `cases/east/71`
+- SIA DP Concept (furniture e-commerce, LV, 2026-03-30), **EUR 800** [unknown] `cases/east/70`
   - What: A cookie check found problems on a web shop; the company then ignored the authority's letters and was fined.
   - Why: It did not cooperate, filed no explanation and left the request unanswered.
   - Do: Answer a regulator's cookie letter and fix the banner; silence turns a warning into a fine.
@@ -63,7 +63,7 @@ Generated from the data files: do not edit.
 - not named by the authority (sports and leisure centres, FR, 2025-10-16), **EUR 20 000** [unknown] `cases/west/15`
   - What: A company running sports and leisure centres was fined in the simplified procedure for security failures, missing information and cookie consent; an injunction was added.
   - Why: The published list gives only these three grounds.
-  - Do: A small centre's website and member system need the same basics: a privacy notice, working consent and secured accounts.
+  - Do: A sports centre's website and member system need the same basics: a privacy notice, working consent and secured accounts.
   - CNIL · GDPR and art. 82 loi Informatique et Libertés · [source](https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil), read 2026-12-29
   - «SOCIETE EXERCANT UNE ACTIVITE DE GESTION DE CENTRES DE SPORTS ET DE LOISIRS (procédure simplifiée) Défaut de sécurité des données Information des personnes Consentement des personnes (cookies)»
 - INFINITE STYLES SERVICES CO. LIMITED (online fashion shop (SHEIN), FR, 2025-09-01), **EUR 150 000 000** [unknown] `cases/west/12`

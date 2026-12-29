@@ -10,7 +10,8 @@
   python3 rules.py --cases cookies --in it,fr        real cases: who asked, who was punished, who did it right
   python3 rules.py --topics                          the list of topics
 
-Places: it, de, fr … for Europe; us-ca, us-ny … for the states; acts for EU acts and US federal law. Standard library only, Python 3.8+.
+Places: it, de, fr … for Europe; us-ca, us-ny … for the states; acts for EU acts and US federal law. Name only the places where the company
+operates: the rest is left out, European law included when every place is in the United States. Standard library only, Python 3.8+.
 """
 import argparse
 import functools
@@ -80,16 +81,25 @@ def show(file, wanted, short=False):
     print()
 
 
+def sides(places):
+    """Which of the two bodies of law the places need. No place named: both."""
+    return {"us" if place.startswith("us-") else "eu" for place in places if place != "acts"} or {"eu", "us"}
+
+
 def cases(topics, places, most=None):
-    """Real cases on some topics, the places asked for first."""
+    """Real cases on some topics: from the places asked for and from the level above them, never from the other countries."""
+    wanted = {place.upper() for place in places} | {side.upper() for side in sides(places)}
     for topic in topics:
         file = PAGES / "cases" / f"{topic}.md"
         blocks = read(file) if file.is_file() else []
-        near = [one for one in blocks if any(f", {place.upper()}, " in one[1].split("\n")[0] for place in places)]
-        for kind in dict.fromkeys(kind for kind, _ in blocks):
-            found = [block for title, block in near + [one for one in blocks if one not in near] if title == kind]
+        near = [one for one in blocks if not places or any(f", {place}, " in one[1].split("\n")[0] for place in wanted)]
+        near.sort(key=lambda one: not any(f", {place.upper()}, " in one[1].split("\n")[0] for place in places))
+        for kind in dict.fromkeys(kind for kind, _ in near):
+            found = [block for title, block in near if title == kind]
             print(f"### {topic}. {kind}\n")
-            print("\n".join(found[:most]) + (f"\n\n{len(found) - most} more: rules.py --cases {topic}" if most and len(found) > most else "") + "\n")
+            print("\n".join(found[:most]) + (f"\n\n{len(found) - most} more: rules.py --cases {topic}{' --in ' + ','.join(places) if places else ''}" if most and len(found) > most else "") + "\n")
+        if len(near) < len(blocks):
+            print(f"{len(blocks) - len(near)} more on {topic} from other places: rules.py --cases {topic}\n")
 
 
 def main():
@@ -128,8 +138,14 @@ def main():
     for one in options.what:
         if one in CHECKS:
             check = CHECKS[one]
+            if check.get("region", "eu") not in sides(places):
+                print(f"# {one} is a question about {'the United States' if check['region'] == 'us' else 'Europe'}: it does not concern {', '.join(places)}\n")
+                continue
             print(f"# {one}. {check['ask']}\n\n- Normally: {check['severity']}\n- Proof: {check['proof']}\n- Broken when: {check['breach']}\n")
-            print("\n".join(by_name(name) for name in check["law"]) + "\n")
+            other = [name for name in check["law"] if places and re.match(r"us/", name) and "us-" + name.split("/")[1] not in places]
+            print("\n".join(by_name(name) for name in check["law"] if name not in other) + "\n")
+            if other:
+                print(f"Left out, law of other states: {', '.join(sorted({name.split('/')[1].upper() for name in other}))}\n")
             wanted, kind = check.get("topics", []), "us" if check["region"] == "us" else "europe"
             for file in pages(places) if wanted else []:
                 if file.parent.name == kind:

@@ -43,30 +43,30 @@ Generated from the data files: do not edit.
   - Do: Activate included benefits without friction; measure and fix activation failures.
   - AGCM, PS13028 · Codice del consumo arts 20(2), 24, 25(1)(d) · [source](https://www.agcm.it/dotcmsdoc/allegati-news/PS13028_scorr.+sanz_omi.pdf), read 2026-12-29
   - «di irrogare alla società Lime Technology S.r.l. una sanzione amministrativa pecuniaria di 1.400.000,00»
-- House of Tickets B.V. (online auction site, NL, 2026-05-22), **EUR 270 000** [settled] `cases/west/50`
+- House of Tickets B.V. (online auction site, NL, 2026-05-22), **EUR 270 000** [settled] `cases/west/49`
   - What: An algorithm raised the price of auction lots and consumers were misled about how the price came about.
   - Why: Misleading commercial practice; the company cooperated with a simplified settlement.
   - Do: Never add bids or raise prices with code that users believe are other buyers.
   - ACM · Unfair commercial practices law · [source](https://www.acm.nl/nl/publicaties/boete-house-tickets-voor-misleiding-bij-online-veilingen), read 2026-12-29
   - «werd de prijs van geveilde kavels met een algoritme onrechtmatig opgehoogd.»
-- not named by the authority (mobile operator, BG, 2026-03-11) [unknown] `cases/east/82`
+- not named by the authority (mobile operator, BG, 2026-03-11) [unknown] `cases/east/81`
   - What: A Black Friday campaign advertised devices with 'up to -70%' while some of those shown were not discounted at all. The commission found an unfair practice and will ban it; the fine amount was not yet set.
   - Why: A general discount headline made every item look reduced.
   - Do: In sale screens mark exactly which items are reduced, and from what price; do not let a banner cover full-price items.
   - Комисия за защита на потребителите (KZP) · Bulgarian Consumer Protection Act, unfair commercial practices · [source](https://kzp.bg/bg/novini/394), read 2026-12-29
   - «Комисията приема, че липсата на ясно разграничение между стоките с намаление и тези без отстъпка може да въведе потребителите в заблуждение»
-- Maskun Kalustetalo (furniture retail, FI, 2026), **EUR 300 000** [unknown] `cases/north/25`
-  - What: Ordered to pay a penalty for announcing discounts from prices it had not actually charged; sofas were discounted far more often than sold at the normal price.
-  - Why: The reference price was not real.
-  - Do: Compute reference prices from actual sales records and watch how long a product stays discounted.
-  - Market Court, KKV press release · Finnish Consumer Protection Act · [source](https://www.kkv.fi/en/current/press-releases/penalty-of-eur-300000-imposed-to-maskun-kalustetalo-for-misleading-discount-marketing/), read 2026-12-29
-  - «The Market Court has ordered Maskun Kalustetalo to pay a penalty payment of EUR 300,000 for misleading discount marketing.»
 - Apple (app store, EU, 2025-04-23), **EUR 500 000 000** [appeal pending] `cases/eu/72`
   - What: Apple restricted developers from telling users about cheaper offers outside the App Store and steering them there.
   - Why: Gatekeepers must let developers steer users free of charge; Apple did not show the limits were necessary.
   - Do: For developers: the DMA lets you point EU users to offers elsewhere; check the current store terms before you add the link.
   - European Commission (DMA), IP/25/1085 · Digital Markets Act Art. 5(4) · [source](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_25_1085/IP_25_1085_EN.pdf), read 2026-12-29
   - «the Commission has fined Apple and Meta with €500 million and €200 million respectively»
+- Maskun Kalustetalo (furniture retail, FI, 2023-08-30), **EUR 300 000** [confirmed on appeal] `cases/north/25`
+  - What: Ordered to pay a penalty for repeated campaign-style discounts, large in amount, on sofas, which were sold at a discount far more often than at the normal price.
+  - Why: The campaigns were likely to blur what the sofas normally cost, and so the real benefit of the discount.
+  - Do: Do not keep a product on repeated large discounts; track how long it is sold at the normal price.
+  - Market Court, KKV press release · Finnish Consumer Protection Act · [source](https://www.kkv.fi/en/current/press-releases/penalty-of-eur-300000-imposed-to-maskun-kalustetalo-for-misleading-discount-marketing/), read 2026-12-29
+  - «The Market Court has ordered Maskun Kalustetalo to pay a penalty payment of EUR 300,000 for misleading discount marketing.»
 - Manasa Health Center (psychiatric practice, US, 2023), **USD 30 000** [settled] `cases/us/69`
   - What: The practice answered bad online reviews by revealing patients' health information.
   - Why: Patient information may not be disclosed to defend a reputation.

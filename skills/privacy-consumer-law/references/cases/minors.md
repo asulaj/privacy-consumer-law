@@ -29,7 +29,7 @@ Generated from the data files: do not edit.
   - Asked: Is alcohol content behind an age filter marketing aimed at children?
   - What: An agency asked whether an influencer could show alcohol on YouTube behind the platform's age restriction. The Ombudsman assessed that an effective age filter means the post is not aimed at children.
   - Why: Children cannot see the post, and businesses may generally trust the age users state.
-  - Do: Put alcohol and other adult promotions behind the platform's age gate and do not ask viewers to share them outside it.
+  - Do: Put alcohol promotions only where an effective age filter hides them from under-18s and from logged-out visitors.
   - Forbrugerombudsmanden, 25/01516, Årsberetning 2025 · Markedsføringsloven § 11 · [source](https://forbrugerombudsmanden.dk/media/l3xbby3o/20260813-forbrugerombudsmandens-aarsberetning-2025.pdf), read 2026-12-29
   - «Et opslag er som udgangspunkt ikke ”rettet mod børn og unge” , hvis opslaget har et effektivt aldersfilter»
 - ESRB, Yoti and SuperAwesome (age estimation, US, 2024-03) [unknown] `cases/us/45`
@@ -73,19 +73,19 @@ Generated from the data files: do not edit.
   - «turned its super intelligence-powered Gemini chatbot and search services on by default without clearly notifying or obtaining the parents’ consent»
 - Sportadmin (sports club software, SE, 2026-01-28), **SEK 6 000 000** [unknown] `cases/north/17`
   - What: Fined after a cyberattack leaked data on over 2.1 million people, mainly children and young people, with their sport and club.
-  - Why: Security was not appropriate; there was no real-time detection of intrusions.
-  - Do: Data on children in clubs needs intrusion detection, tested inputs and limits on bulk reads.
+  - Why: Security was not appropriate to the data: known weaknesses were not dealt with enough, there were no routines to find flaws in the security measures and no real-time intrusion detection.
+  - Do: Fix known weaknesses, test your security measures regularly and detect intrusions in real time, above all with data on children.
   - IMY, Sportadmin decision · GDPR Art. 32 · [source](https://www.imy.se/en/news/administrative-fine-against-sportadmin/), read 2026-12-29
   - «Sportadmin did not have an appropriate level of security to protect the personal data the company processed»
-- Epic Games International (video game (Fortnite), NL, 2026-01-14), **EUR 1 125 000** [confirmed on appeal] `cases/west/49`
+- Epic Games International (video game (Fortnite), NL, 2026-01-14), **EUR 1 125 000** [confirmed on appeal] `cases/west/48`
   - What: It urged children to buy, used misleading countdown timers and designed the item shop around children's vulnerabilities.
   - Why: Unfair practices toward children; the court upheld the decision and Epic did not appeal further.
   - Do: No 'buy now' calls to children and no countdowns unless the offer really ends then.
   - ACM · Unfair commercial practices law · [source](https://www.acm.nl/nl/publicaties/uitspraak-rechtbank-beroep-epic-ongegrond), read 2026-12-29
   - «terecht boetes en een bindende aanwijzing opgelegd aan Epic International Games S.à.r.l.»
-- not named by the authority (childcare company, LU, 2025-12-16), **EUR 18 000** [unknown] `cases/west/69`
-  - What: About a hundred cameras continuously filmed play areas, children and educators.
-  - Why: Collecting evidence in case of liability is not necessity; legitimate interest was not met. The cameras were removed.
+- not named by the authority (childcare company, LU, 2025-12-16), **EUR 18 000** [unknown] `cases/west/68`
+  - What: At least 100 cameras ran permanently over play areas used by children and educators and recorded on movement.
+  - Why: The incidents and liability risk put forward did not show a real need for systematic filming, so legitimate interest failed. The cameras were removed.
   - Do: Do not offer continuous video of children's areas as a default feature; require a necessity test and record only where needed.
   - CNPD, 8FR/2025 · Art. 6(1) GDPR · [source](https://cnpd.public.lu/content/dam/cnpd/fr/decisions-fr/2025/dlibration-n8fr-2025.pdf), read 2026-12-29
   - «de prononcer à l’encontre de la Société A une amende administrative d’un montant de 18.000 (dix-huit mille) euros au regard du manquement à l’article 6 (1) du RGPD»
@@ -113,8 +113,8 @@ Generated from the data files: do not edit.
   - Do: Show prices in real money, publish real odds, and require parental consent for purchases by under-16s.
   - FTC · COPPA Rule; FTC Act §5 · [source](https://www.ftc.gov/news-events/news/press-releases/2025/01/genshin-impact-game-developer-will-be-banned-selling-lootboxes-teens-under-16-without-parental), read 2026-12-29
   - «the confusing virtual currency system that players had to navigate to open loot boxes»
-- not named by the authority (primary school, SK, 2025) [unknown] `cases/east/74`
-  - What: A school had cameras in classrooms and a toilet washroom area, filmed beyond its grounds, gave no notice and let a private TV station have the footage.
+- not named by the authority (primary school, SK, 2025) [unknown] `cases/east/73`
+  - What: A school had had cameras in three classrooms and in the hand-washing area of the toilets (removed by the time of the inspection), filmed beyond its grounds, gave no notice and let a private TV station have the footage.
   - Why: No valid legal basis, more was filmed than needed, keeping recordings over 72 hours was not justified and access was not controlled.
   - Do: For cameras around children: narrow views, short retention, a notice at the door and logged access to footage.
   - Úrad na ochranu osobných údajov SR · GDPR Art. 5(1)(a), (c), (e), 13, 32 · [source](https://dataprotection.gov.sk/files/annual-reports/uoou_sprava-stave-ochrany-osobnych-udajov_2025.pdf), read 2026-12-29

@@ -25,7 +25,7 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
 
 ## comprehensive-privacy
 
-- Covered if in the last calendar year it processed data of 35,000 or more consumers (payment-only data excluded), or it controls or processes sensitive data (other than only to complete a payment), or offers personal data for sale. Since 1 July 2026. `us/ct/connecticut-data-privacy-act/42-516-(as-amended-by-P.A.-25-113)`
+- <a id="connecticut-data-privacy-act-42-516-as-amended-by-p-a-25-113"></a>Covered if in the last calendar year it processed data of 35,000 or more consumers (payment-only data excluded), or it controls or processes sensitive data (other than only to complete a payment), or offers personal data for sale. Since 1 July 2026. `us/ct/connecticut-data-privacy-act/42-516-(as-amended-by-P.A.-25-113)`
   - Who: Persons doing business in Connecticut or targeting residents
   - Law: Connecticut Data Privacy Act, Conn. Gen. Stat. 42-515 to 42-526, 42-516 (as amended by P.A. 25-113) · [official text](https://www.cga.ct.gov/2026/sup/chap_743jj.htm), read 2026-12-29
   - «controlled or processed the personal data of not fewer than thirty-five thousand consumers, excluding personal data controlled or processed solely for the purpose of completing a payment transaction; (2) control or process consumers' sensitive data»
@@ -46,7 +46,7 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
 
 ## sensitive-data
 
-- Sensitive data may be processed only if reasonably necessary and with consent; a known child's data under COPPA. Selling sensitive data needs consent. `us/ct/connecticut-data-privacy-act/42-520(a)(1)(D)-(H)`
+- <a id="connecticut-data-privacy-act-42-520-a-1-d-h"></a>Sensitive data may be processed only if reasonably necessary and with consent; a known child's data under COPPA. Selling sensitive data needs consent. `us/ct/connecticut-data-privacy-act/42-520(a)(1)(D)-(H)`
   - Who: Controllers
   - Law: Connecticut Data Privacy Act, Conn. Gen. Stat. 42-515 to 42-526, 42-520(a)(1)(D), (H) · [official text](https://www.cga.ct.gov/2026/sup/chap_743jj.htm), read 2026-12-29
   - «not process sensitive data concerning a consumer unless such processing is reasonably necessary in relation to the purposes for which such sensitive data are processed and without obtaining the consumer's consent»
@@ -121,7 +121,7 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
 
 ## opt-out-signals
 
-- Honour browser or device opt-out preference signals for targeted advertising and sale (required since 1 January 2025), and give a clear opt-out web link. `us/ct/connecticut-data-privacy-act/42-520(c)(1)(A)(ii)`
+- <a id="connecticut-data-privacy-act-42-520-c-1-a-ii"></a>Honour browser or device opt-out preference signals for targeted advertising and sale (required since 1 January 2025), and give a clear opt-out web link. `us/ct/connecticut-data-privacy-act/42-520(c)(1)(A)(ii)`
   - Who: Controllers covered by the act
   - Law: Connecticut Data Privacy Act, Conn. Gen. Stat. 42-515 to 42-526, 42-520(c)(1)(A)(ii) · [official text](https://www.cga.ct.gov/2026/sup/chap_743jj.htm), read 2026-12-29
   - «Allowing a consumer to opt out of any processing of the consumer's personal data for the purposes of targeted advertising, or any sale of such personal data, through an opt-out preference signal»
@@ -186,7 +186,7 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
   - Who: Electronic or telephone offers with free, trial or promotional periods
   - Law: Conn. Gen. Stat. 42-158ff (automatic renewal and continuous services, as amended by P.A. 25-44), 42-158ff(b)(1)(F) · [official text](https://www.cga.ct.gov/2026/sup/chap_742d.htm), read 2026-12-29
   - «is at least thirty-two days in duration, at least twenty-one days after such period commences and not earlier than three days before such period expires»
-- Online sign-up must allow online cancellation by a prominent link or button or a reply email, plus a telephone number; retention offers by phone only if the consumer is told they can say "cancel" at any time. `us/ct/conn-gen-stat-42-158ff-automatic/42-158ff(e)`
+- <a id="conn-gen-stat-42-158ff-automatic-42-158ff-e"></a>Online sign-up must allow online cancellation by a prominent link or button or a reply email, plus a telephone number; retention offers by phone only if the consumer is told they can say "cancel" at any time. `us/ct/conn-gen-stat-42-158ff-automatic/42-158ff(e)`
   - Who: Businesses with online agreements
   - Law: Conn. Gen. Stat. 42-158ff (automatic renewal and continuous services, as amended by P.A. 25-44), 42-158ff(e) · [official text](https://www.cga.ct.gov/2026/sup/chap_742d.htm), read 2026-12-29
   - «allow the consumer to take any action necessary to prevent such automatic renewal or prevent or terminate such continuous consumer services online and without requiring such consumer to take any offline action»

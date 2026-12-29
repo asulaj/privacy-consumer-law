@@ -1074,6 +1074,18 @@
   },
   {
    "topic": "data-brokers",
+   "rule": "A business with its own customers is still a data broker for the data it sells about them that it got elsewhere, for example bought from others. Contact only to verify identity or to answer a privacy request is not a direct relationship.",
+   "applies_to": "Businesses that sell personal data",
+   "law": "Delete Act Regulations, 11 CCR 7600-7622",
+   "article": "11 CCR 7601(d)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://cppa.ca.gov/regulations/pdf/data_broker_drop_reg.pdf",
+   "quote": "A business is still a data broker and does not have a direct relationship with a consumer as to personal information it sells about the consumer that it collected outside of a “first party” interaction with the consumer",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "data-brokers",
    "rule": "Register with the privacy agency by 31 January after each year in which you were a broker, pay the fee and declare what you collect, including minors' data, location and reproductive health data. Not registering costs $200 a day.",
    "applies_to": "Data brokers",
    "law": "Delete Act",
@@ -1087,6 +1099,18 @@
   },
   {
    "topic": "data-brokers",
+   "rule": "From 1 January 2027 the yearly registration fee is $9,500 plus card costs ($6,000 in 2026). Who starts during the year first opens an account on the deletion platform, pays a share of the fee, and downloads the requests within 45 days of starting.",
+   "applies_to": "Data brokers",
+   "law": "Delete Act Regulations, 11 CCR 7600-7622",
+   "article": "11 CCR 7600, 7611",
+   "status": "adopted, applies 2027-01-01",
+   "source": "official",
+   "url": "https://cppa.ca.gov/regulations/pdf/data_broker_drop_reg_eff_20270101.pdf",
+   "quote": "The annual fee to register as a data broker is $9,500",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "data-brokers",
    "rule": "Since 1 August 2026, check the state deletion platform (DROP) at least every 45 days, delete matching data, tell your vendors, and never sell new data on those people. A request you cannot match is an opt-out of sale. Not deleting costs $200 per request per day.",
    "applies_to": "Data brokers",
    "law": "Delete Act",
@@ -1096,6 +1120,19 @@
    "url": "https://cppa.ca.gov/regulations/pdf/data_broker_reg_delete_act_statute_eff_20260101.pdf",
    "quote": "August 1, 2026, after a consumer has submitted a deletion request",
    "read": "2026-12-29"
+  },
+  {
+   "topic": "data-brokers",
+   "rule": "To match deletion requests, standardise names, emails and phones as prescribed, hash them and compare. On a match delete everything not received directly from the person, inferences included. If one identifier fits several people, opt them all out of sale. Report each result; never contact the person.",
+   "applies_to": "Data brokers",
+   "law": "Delete Act Regulations, 11 CCR 7600-7622",
+   "article": "11 CCR 7613, 7614, 7616",
+   "status": "in force",
+   "source": "official",
+   "url": "https://cppa.ca.gov/regulations/pdf/data_broker_drop_reg.pdf",
+   "quote": "A data broker shall not contact a consumer to verify their deletion requests submitted through the DROP.",
+   "read": "2026-12-29",
+   "note": "Copies in backups may wait until the backup is restored or used. The 2027 text of these rules still says every 45 days, but the statute says 30 from 1 January 2027: use 30."
   },
   {
    "topic": "data-brokers",
@@ -1890,6 +1927,34 @@
    "quote": "An employer shall not require or request an employee or applicant for employment to do any of the following: (1)Disclose a username or password for the purpose of accessing personal social media.",
    "read": "2026-12-29",
    "note": "Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov)."
+  },
+  {
+   "topic": "ai",
+   "rule": "From 1 January 2027, when AI or other automation is the whole or a substantial cause of a mass layoff, closure or relocation, the 60-day notice must say so at the top and give the jobs lost, the tasks automated and the type of technology.",
+   "applies_to": "Employers with a site of 75 or more workers in the last 12 months; a mass layoff is 50 or more in 30 days",
+   "law": "Cal-WARN Act as amended by SB 951 (2026)",
+   "article": "Labor Code 1400.5, 1401(d)",
+   "status": "adopted, applies 2027-01-01",
+   "source": "official",
+   "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1401.",
+   "quote": "The job functions performed by those replaced workers that will be automated by AI or other automated technology.",
+   "read": "2026-12-29",
+   "note": "Seasonal workers and some film, broadcast, construction and mining projects are excluded. Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.",
+   "manual_read": true
+  },
+  {
+   "topic": "ai",
+   "rule": "From 1 January 2027 makers and users of AI that supports diagnosis or treatment must look for foreseeable unfair effects on protected groups and reduce them. Makers give clinics documents on uses, training data, tests and risks; clinics monitor the tool regularly.",
+   "applies_to": "Developers of such AI; health facilities, clinics and doctors' offices using it. Booking, reminders, patient information and payment tools are excluded",
+   "law": "Clinical decision support AI (SB 503, 2026)",
+   "article": "B&P 22758",
+   "status": "adopted, applies 2027-01-01",
+   "source": "official",
+   "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22758.",
+   "quote": "Developers shall make reasonable efforts to mitigate the known or reasonably foreseeable risk of biased impacts resulting from the use of the clinical decision support systems",
+   "read": "2026-12-29",
+   "manual_read": true,
+   "note": "Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading."
   },
   {
    "topic": "marketing",
@@ -3007,13 +3072,6 @@
     "https://www.isaaccalvo.com/child-privacy-laws/california"
    ],
    "why": "The district court orders themselves (SB 976 of 31 December 2024 and August 2026, AB 56 of 21 December 2026) were not opened; their content comes from the Ninth Circuit opinion and a litigation tracker. The Attorney General's SB 976 rules were still proposed."
-  },
-  {
-   "topic": "data-brokers",
-   "tried": [
-    "https://cppa.ca.gov/regulations/pdf/data_broker_drop_reg_eff_20270101.pdf"
-   ],
-   "why": "Regulations on the deletion platform (DROP) in force from 1 January 2027: only the statute was read in full."
   }
  ]
 }

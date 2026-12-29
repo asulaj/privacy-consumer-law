@@ -331,7 +331,7 @@ Authorities: [Utah Division of Consumer Protection](https://dcp.utah.gov/) (cons
 
 ## ai
 
-- A supplier using generative AI with consumers must say it is AI when the consumer clearly asks. `us/ut/generative-ai-consumer/13-77-103(1)`
+- <a id="generative-ai-consumer-13-77-103-1"></a>A supplier using generative AI with consumers must say it is AI when the consumer clearly asks. `us/ut/generative-ai-consumer/13-77-103(1)`
   - Who: Suppliers in consumer transactions
   - Law: Generative AI consumer disclosures, 13-77, 13-77-103(1) · [official text](https://le.utah.gov/xcode/Title13/Chapter77/C13-77_2025050820250508.xml), read 2026-12-29
   - «shall disclose to the individual that the individual is interacting with generative artificial intelligence and not a human, if the individual asks»

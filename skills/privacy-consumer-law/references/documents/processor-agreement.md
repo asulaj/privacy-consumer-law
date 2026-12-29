@@ -18,9 +18,9 @@ Law: [GDPR 28(3)](../acts/eu-privacy.md#gdpr-28-3), [Commission-2021-915 1](../a
 
 `<!-- instructions -->`
 
-- Only on documented instructions, transfers included. No use for the vendor's own purposes, training of models included.
+- Only on documented instructions, transfers included. The vendor says so at once when an instruction seems unlawful. No use for the vendor's own purposes, training of models included.
 
-Law: [GDPR 28(3)(a)](../acts/eu-privacy.md#gdpr-28-3-a), [GDPR 28(10)](../acts/eu-privacy.md#gdpr-28-10)
+Law: [GDPR 28(3)(a)](../acts/eu-privacy.md#gdpr-28-3-a), [GDPR 28(10)](../acts/eu-privacy.md#gdpr-28-10), [GDPR 28(3)(g)-(h)](../acts/eu-privacy.md#gdpr-28-3-g-h)
 
 ## Secrecy and security
 
@@ -34,7 +34,7 @@ Law: [GDPR 28(3)(b)-(f)](../acts/eu-privacy.md#gdpr-28-3-b-f), [GDPR 32(1)](../a
 
 `<!-- subs -->`
 
-- The list, how changes are announced, how many days to object, the same duties down the chain.
+- The list, how changes are announced, how many days to object, the same duties down the chain. The vendor answers for its own vendors.
 
 Law: [GDPR 28(2)](../acts/eu-privacy.md#gdpr-28-2), [GDPR 28(4)](../acts/eu-privacy.md#gdpr-28-4)
 
@@ -42,15 +42,16 @@ Law: [GDPR 28(2)](../acts/eu-privacy.md#gdpr-28-2), [GDPR 28(4)](../acts/eu-priv
 
 `<!-- help -->`
 
-- Rights requests, breaches (in how many hours), impact assessments.
+- Rights requests, security, breaches (in how many hours), impact assessments and questions to the authority.
 
 Law: [GDPR 28(3)(b)-(f)](../acts/eu-privacy.md#gdpr-28-3-b-f), [GDPR 33(2)](../acts/eu-privacy.md#gdpr-33-2), [EDPB-9-2022 para 44](../acts/eu-privacy.md#edpb-9-2022-para-44)
 
-## At the end
+## At the end, and checks
 
 `<!-- end -->`
 
-- Deletion or return, when, backups included, with written confirmation. Audits and information.
+- Deletion or return, as the customer chooses, when, backups included. Written confirmation is good practice.
+- The information that proves all this, and audits, also by somebody the customer sends.
 
 Law: [GDPR 28(3)(g)-(h)](../acts/eu-privacy.md#gdpr-28-3-g-h)
 

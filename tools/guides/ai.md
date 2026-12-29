@@ -8,7 +8,7 @@ What the AI Act asks of an ordinary company that uses or sells something with AI
 - What almost everybody must do **today**: respect the bans, help staff understand the tools, say «this is AI», mark what the AI generates, label deep fakes.
 - What was postponed: the duties on high-risk systems. **2 December 2027** for the uses of Annex III, **2 August 2028** for AI inside regulated products. {{A|113(c)}}
 - **The GDPR applies on top.** The AI Act gives no permission to use personal data. {{A|2(7) and 2(9)}}
-- Your own words count: if your marketing or instructions present the product as fit for hiring, grading or credit, it can become high-risk. {{A|3(12)}}
+- Your own words count: if your marketing or instructions present the product as fit for hiring, grading or credit, it can become high-risk. {{A|3(12)}} {{A|6(2)}}
 
 ## 1. Is it AI?
 
@@ -20,10 +20,10 @@ It is an AI system when it infers from what it receives how to produce predictio
 |---|---|---|
 | sell or offer a product with AI under your name, also free, also when somebody else built it for you | **provider** of the system | {{A|3(3)}} |
 | call the model of another company inside your product | **provider** of your system, **not** of the model | {{A|3(68)}} |
-| put a chatbot on your own site under your own brand | its **provider** too | {{A|transparency obligations|section 2, paragraph 11}} |
+| build a chatbot, or have it built, and run it under your own brand | its **provider** too | {{A|transparency obligations|section 2, paragraph 11}} |
 | use somebody else's tool for your work | **deployer**: the company, not the employee | {{A|3(4)}} {{A|transparency obligations|section 2, paragraph 14}} |
 | build a tool that only your company uses | both | {{A|3(11), read with art 3(3) and 3(4)}} |
-| put your name on a high-risk system, change it deeply, or give a normal one a high-risk purpose | its **provider**, with every duty (from 2 December 2027) | {{A|25(1)(a)}} {{A|25(1)(b)}} {{A|25(1)(c)}} |
+| put your name on a high-risk system, change it deeply, or give a normal one a high-risk purpose | its **provider**, with all the duties (from 2 December 2027) | {{A|25(1)(a)}} {{A|25(1)(b)}} {{A|25(1)(c)}} |
 | retrain a general model with more than a third of its original computing power | provider of the **model**, for your change | {{A|general-purpose AI models|section 3.2, paragraph 60}} |
 
 Outside the EU? The act applies if you sell there, or if the result is used there. {{A|2(1)(a)}} {{A|2(1)(b) and (c)}}
@@ -34,13 +34,16 @@ These are banned now. The fine goes up to 35 million euros or 7 % of worldwide t
 
 | Banned | In a product, it looks like |
 |---|---|
-| Manipulating people so that they decide against their interest, with serious harm {{A|5(1)(a)}} | Not ordinary persuasion: clear recommendations based on choices the user controls are fine {{A|prohibited AI practices|5(1)(a) and 50; guidelines on prohibited practices, paragraph 128}} |
-| Exploiting age, disability, poverty {{A|5(1)(b)}} | A game that studies each child and builds addictive rewards {{A|prohibited AI practices|section 3, paragraph 105}} |
-| Reading the emotions of workers or students from face, voice, heartbeat {{A|5(1)(f)}} | Voice analysis of the staff in a call centre {{A|prohibited AI practices|section 7, paragraph 254}}; «stress monitoring» sold as wellbeing {{A|prohibited AI practices|section 7, paragraph 256 and following}} |
-| Scoring people for their behaviour, with unfair treatment elsewhere {{A|5(1)(c)}} | A «reliability» score taken from one service to another |
-| Guessing religion, politics, sex life or origin from the body {{A|5(1)(g)}} | A camera that sorts visitors |
+| Manipulating or deceiving people into a decision they would not have taken, with significant harm {{A|5(1)(a)}} | Not ordinary persuasion: clear recommendations based on choices the user controls are fine {{A|prohibited AI practices|5(1)(a) and 50; guidelines on prohibited practices, paragraph 128}} |
+| Exploiting age, disability or poverty, with significant harm {{A|5(1)(b)}} | A game that studies each child and builds addictive rewards {{A|prohibited AI practices|section 3, paragraph 105}} |
+| Reading the emotions of workers or students from face, voice, heartbeat, except for medical or safety reasons {{A|5(1)(f)}} | Voice analysis of the staff in a call centre {{A|prohibited AI practices|section 7, paragraph 254}}; «stress monitoring» sold as wellbeing {{A|prohibited AI practices|section 7, paragraph 256 and following}} |
+| Scoring people for their behaviour, and then treating them badly in another field, or out of proportion {{A|5(1)(c)}} | A «reliability» score taken from one service to another |
+| Guessing religion, politics, union, sex life or origin from the body {{A|5(1)(g)}} | A camera that sorts visitors |
+| Predicting who will commit a crime from a profile alone {{A|5(1)(d)}} | A «thief score» for customers, with no fact behind it |
 | Collecting faces from the internet or cameras to build a database {{A|5(1)(e)}} | «Find this person» trained on scraped photos |
 | Naked or sexual images of a real person without consent, and any of children {{A|5(1)(ba)}} {{A|5(1)(bb)}} | An image generator without filters: you answer for what it foreseeably produces {{A|5(1a)}} |
+
+One more ban concerns the police: live face recognition in public places, with narrow exceptions. {{A|5(1)(h)}}
 
 ## 4. High-risk: is your feature on the list?
 
@@ -48,8 +51,8 @@ These are banned now. The fine goes up to 35 million euros or 7 % of worldwide t
 |---|---|---|
 | Screening CVs, ranking candidates, targeted job ads | **Yes** | {{A|Annex III, point 4(a)}} |
 | Shifts or tasks given from behaviour or performance; watching and rating workers | **Yes**. Not when it uses only declared availability (draft guidelines) | {{A|Annex III, point 4(b)}} {{A|classification, Annex III|Annex III, point 4(b); draft guidelines, paragraph 272}} |
-| Marks, admissions, watching exams | **Yes**. Not a tutor that students choose and that only gives feedback (draft guidelines) | {{A|Annex III, point 3(b)}} {{A|classification, Annex III|Annex III, point 3(b); draft guidelines, paragraphs 224 and 225}} |
-| Credit score, price of a life or health insurance | **Yes** | {{A|Annex III, point 5(b)}} {{A|Annex III, point 5(c)}} |
+| Marks, admissions, watching exams | **Yes**. Not a tutor that students choose and that only gives feedback (draft guidelines) | {{A|Annex III, points 3(a) and 3(c)}} {{A|Annex III, point 3(b)}} {{A|Annex III, point 3(d)}} {{A|classification, Annex III|Annex III, point 3(b); draft guidelines, paragraphs 224 and 225}} |
+| Credit score, price of a life or health insurance | **Yes**. Not the search for financial fraud | {{A|Annex III, point 5(b)}} {{A|Annex III, point 5(c)}} |
 | Reading emotions, anywhere | **Yes** where it is not banned; draft guidelines include a watch that follows the mood of its owner | {{A|Annex III, point 1(c)}} {{A|examples on biometrics|5(1)(f), 50(3) and Annex III, point 1(c)}} |
 | A face that opens the door | Only when it identifies people at a distance. Somebody who steps up to a reader is different. The GDPR is strict in both cases | {{A|3(41), read with Annex III, point 1(a)}} |
 | Age estimated from a face | No (draft guidelines), but you must tell people | {{A|classification, Annex III|Annex III, point 1(b); draft guidelines, paragraph 170#2}} |
@@ -58,7 +61,7 @@ These are banned now. The fine goes up to 35 million euros or 7 % of worldwide t
 | Workout, diet or wellbeing adviser | Not on the list. Health data stay under the GDPR | {{A|MDCG 2019-11|medical device guidance, section 3.1, read with Annex III and art 50(1)}} |
 | Recommending products or content | No | {{A|prohibited AI practices|5(1)(a) and 50; guidelines on prohibited practices, paragraph 128}} |
 
-There is a way out for a system on the list that only does a small preparatory task. {{A|6(3)(a) to (d)}} It never works when the system **profiles** people. {{A|6(3), last subparagraph}} Whoever uses it must write down why and register. {{A|6(4)}} A person who presses «OK» at the end does not
+There is a way out for a system on the list that only does a small preparatory task. {{A|6(3)(a) to (d)}} It never works when the system **profiles** people. {{A|6(3), last subparagraph}} A provider who takes it writes down why before the release, and registers. {{A|6(4)}} All this starts on 2 December 2027. {{A|113(c)}} A person who presses «OK» at the end does not
 change the class: see the opinions under `role` in [the AI Act](../acts/eu-ai-act.md).
 
 ## 5. What to do today
@@ -75,34 +78,36 @@ change the class: see the opinions under `role` in [the AI Act](../acts/eu-ai-ac
 | Tell people that emotions or age are being read | A notice before it starts | {{A|50(3)}} |
 | **Help staff understand** the tools they use | They know the risks, such as invented answers. No certificate needed; keep a short record | {{A|4(1)}} {{A|questions and answers on AI literacy|question on documentation and certificates}} |
 
+For the notices, the mark and the labels the fine goes up to 15 million euros or 3 % of worldwide turnover. {{A|99(4) and 99(5)}}
+
 ## 6. Personal data in the prompt
 
 The AI Act does not decide this: the GDPR does.
 
 1. **A reason for each use.** Answering the user, improving your product and training a model are three purposes. {{P|5(1)}} {{P|6(1)}}
 2. **Health data need an exception**, usually explicit consent, also inside a chat. {{A|GDPR|9(1) and 9(2)}}
-3. **The model supplier is usually your processor**: you need the agreement, and you need to know whether it trains on your data and where it keeps them. {{P|28(3)}} *Practice: choose the option «no training», and write down where you read it.*
+3. **The model supplier that works on your instructions is your processor**: you need the agreement, and you need to know whether it trains on your data and where it keeps them. {{P|28(3)}} If it uses them for itself, it decides on its own and needs its own reason. {{P|28(10)}} *Practice: choose the option «no training», and write down where you read it.*
 4. **Tell people** in the notice who receives their text, in which country and for how long. {{P|13(1)}} {{P|13(2)}}
 5. **Send less.** *Practice: remove names, emails and ids before the prompt; never put a whole profile «to be safe»; give prompts and answers an expiry date.* {{P|5(1)}}
 6. **Decisions with serious effects** are not left to the machine alone: contract, law or explicit consent, and a real person to talk to. {{A|GDPR|22(1) to (3)}}
-7. **A score counts as a decision** when whoever receives it relies on it. {{P|C-634/21|operative part}}
+7. **A score counts as a decision** when whoever receives it relies strongly on it. {{P|C-634/21|operative part}}
 8. **A model trained on personal data is not anonymous by default.** {{A|Opinion 28/2024|executive summary and paragraph 34}} If you take a model from others, expect to be asked what you checked. {{A|Opinion 28/2024|executive summary and paragraph 129}}
 
 ## 7. Who can use it at work
 
-- A page that says which tools are allowed, which data never enter, who checks the results, who puts the label. No law asks for a document with this name: it shows that you did something. {{A|questions and answers on AI literacy|question on an AI officer and governance board}}
+- A page that says which tools are allowed, which data never enter, who checks the results, who puts the label. *Practice.* No law asks for a document with this name: it shows that you did something. {{A|questions and answers on AI literacy|question on an AI officer and governance board}}
 - From 2 December 2027, before a high-risk system enters the workplace, tell the workers and their representatives. {{A|26(7)}} National labour law can ask for it now, and for more. {{A|2(11)}}
 
 ## 8. If you are high-risk
 
-Provider, before the sale: risk management {{A|9}}, data checked for bias {{A|10(1)}}, technical file and logs {{A|11(1), 12(1) and 18(1)}}, instructions and human control {{A|13(1) and 14(1)}}, accuracy and security {{A|15(1)}}, quality system {{A|17(1)}}.
+From 2 December 2027. Provider, before the sale: risk management {{A|9}}, data checked for bias {{A|10(1)}}, technical file and logs {{A|11(1), 12(1) and 18(1)}}, instructions and human control {{A|13(1) and 14(1)}}, accuracy and security {{A|15(1)}}, quality system {{A|17(1)}}, conformity check, EU declaration, CE mark and registration {{A|16(f) to (i)}}.
 Deployer: follow the instructions and give the control to a competent person {{A|26(1) and 26(2)}}, keep the logs six months {{A|26(6)}}, tell the people it decides about {{A|26(11)}}, and for credit, insurance and public services assess the impact on rights first {{A|27(1) and 27(3)}}.
 
-**Nobody knows yet** whether registration, incident reports, conformity papers and the right to an explanation have already started: the act does not name them among the postponed articles, and we found no official answer. {{A|frequently asked questions|113(c) read with art 6, 49, 73 and 86}} That is a question for a lawyer.
+**Not clear yet**: the articles on incident reports and on the right to an explanation, and the details of registration and conformity papers, are not among the postponed ones. The duty of the provider to do the last two starts on 2 December 2027. We found no official answer for the rest. {{A|frequently asked questions|113(c) read with art 6, 49, 73 and 86}} That is a question for a lawyer.
 
 ## 9. Small companies
 
-The fine is the **lower** of the two figures, not the higher. {{A|99(6) and 99(6a)}} Papers can be simpler. {{A|11(1), second subparagraph; art 62(2) and 63(1)}} The bans and the transparency duties are the same for everybody. {{A|63(2)}}
+For small and medium companies and start-ups the highest fine is the **lower** of the two figures, not the higher. {{A|99(6) and 99(6a)}} Papers can be simpler. {{A|11(1), second subparagraph; art 62(2) and 63(1)}} The bans and the transparency duties are the same for everybody. {{A|63(2)}}
 
 ## Ask a lawyer
 

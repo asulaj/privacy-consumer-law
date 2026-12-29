@@ -695,7 +695,7 @@ Authorities: [Comissão Nacional de Proteção de Dados (CNPD)](https://www.cnpd
 
 ## price-reduction
 
-- Any announced discount must be measured against the lowest price at which the product was sold in the 30 days in a row before the reduction. The same law covers services and online sales, not only goods in shops. `europe/pt/decreto-lei-n-o-70-2007-vendas/2(a)-(c)-3(2)(a)-and-5(1)`
+- <a id="decreto-lei-n-o-70-2007-vendas-2-a-c-3-2-a-and-5-1"></a>Any announced discount must be measured against the lowest price at which the product was sold in the 30 days in a row before the reduction. The same law covers services and online sales, not only goods in shops. `europe/pt/decreto-lei-n-o-70-2007-vendas/2(a)-(c)-3(2)(a)-and-5(1)`
   - Who: Anyone selling goods or services to consumers at a reduced price, in a shop or online
   - Law: Decreto-Lei n.º 70/2007 (vendas com redução de preço), 2(a)-(c), 3(2)(a) and 5(1) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1069&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
   - «o preço mais baixo a que o produto foi vendido nos últimos 30 dias consecutivos anteriores à aplicação da redução do preço;»

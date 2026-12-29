@@ -31,9 +31,9 @@ Law: [ePrivacy 13(1)](../acts/eu-privacy.md#eprivacy-13-1), [EDPB-05-2020 para 6
 
 `<!-- health -->`
 
-- Which data, for what, who will see it. A sentence that begins with «I consent», and a yes that answers only that.
+- Which data, for what, everybody who will see it. A sentence that begins with «I consent», and a yes that answers only that.
 
-> I consent to [[Company]] using [[the injuries I write here]] to [[adapt my programme]]. Only [[my coach]] sees them. I can take this back in [[place]]. [No] [Yes, I consent]
+> I consent to [[Company]] using [[the injuries I write here]] to [[adapt my programme]]. They are seen by [[my coach]]. I can take this back in [[place]]. [No] [Yes, I consent]
 
 Law: [GDPR 9(2)(a)](../acts/eu-privacy.md#gdpr-9-2-a), [EDPB-05-2020 para 96, example 17](../acts/forms-signatures.md#edpb-05-2020-para-96-example-17)
 
@@ -55,12 +55,12 @@ Law: [EDPB-05-2020 para 45, example 7](../acts/forms-signatures.md#edpb-05-2020-
 
 > ☐ I ask to start now, before the 14 days end. If I change my mind I pay for the days used, and once the service has been fully provided I can no longer withdraw.
 
-Law: [CRD 8(8)](../acts/eu-consumer.md#crd-8-8), [Commission-2011-83 section 5.6.1](../acts/forms-signatures.md#commission-2011-83-section-5-6-1), [C-234-25 operative part](../acts/forms-signatures.md#c-234-25-operative-part), [CRD 16(m)](../acts/eu-consumer.md#crd-16-m)
+Law: [CRD 8(8)](../acts/eu-consumer.md#crd-8-8), [Commission-2011-83 section 5.6.1](../acts/forms-signatures.md#commission-2011-83-section-5-6-1), [C-234-25 operative part](../acts/forms-signatures.md#c-234-25-operative-part), [CRD 16(m)](../acts/eu-consumer.md#crd-16-m), [CRD 16(a)](../acts/eu-consumer.md#crd-16-a), [CRD 14(3)](../acts/eu-consumer.md#crd-14-3)
 
 ## Proof
 
 `<!-- proof -->`
 
-- What is stored for each yes: person, exact text and version, time, screen, withdrawal.
+- What is stored for each yes: person, exact text and version, time, screen, withdrawal. Nothing more than the proof needs, and deleted when nobody can ask for it any more.
 
-Law: [GDPR 7(1)](../acts/eu-privacy.md#gdpr-7-1), [EDPB-05-2020 para 108](../acts/forms-signatures.md#edpb-05-2020-para-108)
+Law: [GDPR 7(1)](../acts/eu-privacy.md#gdpr-7-1), [EDPB-05-2020 para 108](../acts/forms-signatures.md#edpb-05-2020-para-108), [EDPB-05-2020 para 106](../acts/forms-signatures.md#edpb-05-2020-para-106), [EDPB-05-2020 para 107](../acts/forms-signatures.md#edpb-05-2020-para-107)
