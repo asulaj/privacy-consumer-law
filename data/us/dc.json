@@ -49,7 +49,7 @@
   },
   {
    "topic": "consumer-act",
-   "rule": "Abusive: taking unreasonable advantage of the consumer's lack of understanding, inability to protect their interests, or reasonable reliance on the merchant.",
+   "rule": "Abusive: taking unreasonable advantage of the consumer's lack of understanding of material risks, costs or conditions, of their reliance on a merchant who purports to act in their interest, or (for consumer financial products) of their inability to protect themselves.",
    "applies_to": "All merchants",
    "law": "D.C. Consumer Protection Procedures Act, D.C. Code Title 28, ch. 39",
    "article": "28-3904(a)(30)",
@@ -170,7 +170,7 @@
   },
   {
    "topic": "memberships",
-   "rule": "The buyer may cancel for any reason within 15 days of the sale, and later for death, illness, injury or a change of residence.",
+   "rule": "The buyer may cancel for any reason within 15 days of the sale, and later if death, illness, injury or a change of residence stops them using the services (doctor's certificate for illness or injury).",
    "applies_to": "Sellers of exercise or therapy memberships over 30 days; not places mainly teaching a skill (dance, swimming) or mainly nonprofit",
    "law": "D.C. Code Title 28, ch. 38 (consumer protections)",
    "article": "28-3817(c)(1)",
@@ -267,7 +267,7 @@
   },
   {
    "topic": "breach",
-   "rule": "Notify residents promptly, in the most expedient time possible and without unreasonable delay.",
+   "rule": "Notify residents in the most expedient time possible and without unreasonable delay. No notice is needed if, after investigation and consultation with the Attorney General and federal law enforcement, harm is unlikely.",
    "applies_to": "Owners and licensors of electronic personal information",
    "law": "D.C. Code Title 28, ch. 38 (consumer protections)",
    "article": "28-3852(a)",
@@ -468,6 +468,30 @@
    "source": "official",
    "url": "https://code.dccouncil.gov/us/dc/council/code/titles/41/chapters/1A/index.full.html",
    "quote": "a gift card is presumed abandoned if it is unclaimed by the apparent owner 5 years after the later of the date of purchase or its most recent use.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "The notice to residents must describe the data types, give your contacts, the credit bureaus' numbers and free security freeze information, and the FTC and DC Attorney General contacts.",
+   "applies_to": "Anyone doing business in DC holding residents' data",
+   "law": "D.C. Code Title 28, ch. 38, subch. II",
+   "article": "28-3852(a-1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.dccouncil.gov/us/dc/council/code/titles/28/chapters/38/index.full.html",
+   "quote": "The notification required under subsection (a) of this section shall include: (1) To the extent possible, a description of the categories of information",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "A service provider holding data it does not own must tell the owner as fast as possible after discovering a breach.",
+   "applies_to": "Processors and other holders of others' data",
+   "law": "D.C. Code Title 28, ch. 38, subch. II",
+   "article": "28-3852(b)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.dccouncil.gov/us/dc/council/code/titles/28/chapters/38/index.full.html",
+   "quote": "that the person or entity does not own shall notify the owner or licensee of the information of any breach of the security of the system in the most expedient time possible following discovery.",
    "read": "2026-12-29"
   }
  ],

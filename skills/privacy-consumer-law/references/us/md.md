@@ -8,7 +8,7 @@ Authorities: [Maryland Attorney General](https://www.marylandattorneygeneral.gov
 
 - The Online Data Privacy Act bans selling sensitive data outright, and bans targeted ads and data sales for anyone the business knew or should have known is under 18.
 - Sensitive data may be collected or shared only if strictly necessary for the product requested; consent does not unlock it.
-- Gym contracts may not contain automatic renewal clauses the member has not accepted; health clubs must post bonds against prepaid money.
+- Gym agreements over 3 months paid in advance may not renew automatically; health clubs must register and bond prepaid money.
 - Recording a conversation needs every party's consent; violations carry civil damages.
 - A 2026 law restricts grocers' and delivery apps' use of personal data to raise food prices.
 
@@ -29,13 +29,13 @@ Authorities: [Maryland Attorney General](https://www.marylandattorneygeneral.gov
   - Who: Nonprofits, associations
   - Law: Maryland Online Data Privacy Act, Md. Com. Law §§ 14-4701 to 14-4714, 14-4703(a) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4703&enactments=false), read 2026-12-29
   - «A nonprofit controller that processes or shares personal data solely for the purposes of assisting»
-- Consumers may access, correct, delete, port, list third-party categories, and opt out of targeted advertising, sale and solely automated significant profiling. `us/md/maryland-online-data-privacy-act/14-4705(b)`
+- Consumers may access, correct, delete, port, get the categories of third parties that received data, and opt out of targeted advertising, sale and solely automated significant profiling. A parent may act for a child. `us/md/maryland-online-data-privacy-act/14-4705(b)`
   - Who: Controllers
   - Law: Maryland Online Data Privacy Act, Md. Com. Law §§ 14-4701 to 14-4714, 14-4705(b) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4705&enactments=false), read 2026-12-29
   - «Obtain a list of the categories of third parties to which the controller has disclosed the consumer’s personal data»
-- Answer requests within 45 days, extendable by 45 more with notice; appeals answered within 60 days. `us/md/maryland-online-data-privacy-act/14-4705(e)(2)`
+- Answer within 45 days (45 more with notice); free once in any 12 months; explain refusals; answer appeals within 60 days. Opt-outs need no identity verification. Do not force a new account. `us/md/maryland-online-data-privacy-act/14-4705(e)-(f)`
   - Who: Controllers
-  - Law: Maryland Online Data Privacy Act, Md. Com. Law §§ 14-4701 to 14-4714, 14-4705(e)(2) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4705&enactments=false), read 2026-12-29
+  - Law: Maryland Online Data Privacy Act, Md. Com. Law §§ 14-4701 to 14-4714, 14-4705(e)-(f) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4705&enactments=false), read 2026-12-29
   - «A controller may extend the completion period by an additional 45 days if:»
 - Collection of personal data is limited to what is reasonably necessary and proportionate for the product or service the consumer asked for. `us/md/maryland-online-data-privacy-act/14-4707(b)(1)(i)`
   - Who: Controllers
@@ -49,6 +49,15 @@ Authorities: [Maryland Attorney General](https://www.marylandattorneygeneral.gov
   - Who: Controllers and processors
   - Law: Maryland Online Data Privacy Act, Md. Com. Law §§ 14-4701 to 14-4714, 14-4714(a)-(c) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4714&enactments=false), read 2026-12-29
   - «This section applies to an enforcement action under § 14–4713 of this subtitle for an alleged violation that occurs on or before April 1, 2027.»
+- In force since October 1, 2025. The enacting law says one section (numbered 14-4612 there, the exceptions section) applies only to processing activities from April 1, 2026. `us/md/maryland-online-data-privacy-act/Ch.-455-of-2024-§§-2-and-4`
+  - Who: Controllers and processors
+  - Law: Maryland Online Data Privacy Act, Md. Com. Law §§ 14-4701 to 14-4714, Ch. 455 of 2024, §§ 2 and 4 · [official text](https://mgaleg.maryland.gov/2024RS/Chapters_noln/CH_455_sb0541e.pdf), read 2026-12-29
+  - «shall be construed to apply only prospectively and may not be applied or interpreted to have any effect on or application to any personal data processing activities before April 1,»
+  - Note: Secondary commentary often says the whole Act only reaches processing from April 1, 2026. The text names only that section. Both dates have passed.
+- Let consumers revoke consent as easily as they gave it, and stop processing within 30 days of revocation. Consent is not acceptance of general terms, hovering or closing content, or anything obtained by dark patterns. `us/md/maryland-online-data-privacy-act/14-4707(b)(1)(iii)-(b)(2)`
+  - Who: Controllers
+  - Law: Maryland Online Data Privacy Act, Md. Com. Law §§ 14-4701 to 14-4714, 14-4707(b)(1)(iii), (b)(2) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4707&enactments=false), read 2026-12-29
+  - «not later than 30 days after receiving the request»
 
 ## sensitive-data
 
@@ -64,6 +73,10 @@ Authorities: [Maryland Attorney General](https://www.marylandattorneygeneral.gov
   - Who: Anyone
   - Law: Maryland Online Data Privacy Act, Md. Com. Law §§ 14-4701 to 14-4714, 14-4704 · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4704&enactments=false), read 2026-12-29
   - «Use a geofence to establish a virtual boundary that is within 1,750 feet of any mental health facility or reproductive or sexual health facility»
+- Direct-to-consumer genetic testing companies need express consent for use, third-party disclosure, further uses, keeping samples and genetic-based marketing, and informed consent for research. `us/md/maryland-genetic-data-privacy-md/14-4404`
+  - Who: Direct-to-consumer genetic testing companies
+  - Law: Maryland genetic data privacy, Md. Com. Law §§ 14-4401 to 14-4408, 14-4404 · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4404&enactments=false), read 2026-12-29
+  - «shall obtain the following consents from a consumer before collecting, using, or disclosing the consumer’s genetic data»
 
 ## minors-privacy
 
@@ -71,15 +84,24 @@ Authorities: [Maryland Attorney General](https://www.marylandattorneygeneral.gov
   - Who: Controllers
   - Law: Maryland Online Data Privacy Act, Md. Com. Law §§ 14-4701 to 14-4714, 14-4707(a)(4)-(5) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4707&enactments=false), read 2026-12-29
   - «for the purposes of targeted advertising if the controller knew or should have known that the consumer is under the age of 18 years»
-- Covers for-profit entities doing business in Maryland with over $25,000,000 revenue, data of 50,000+ consumers, households or devices, or half their revenue from selling data; child means under 18. `us/md/maryland-age-appropriate-design/14-4801(e)-(h)`
+- Covers for-profit entities doing business in Maryland with over $25,000,000 revenue, or buying, receiving, selling or sharing data of 50,000+ consumers, households or devices a year, or at least 50% revenue from selling data. Child means under 18. `us/md/maryland-age-appropriate-design/14-4801(e)-(h)`
   - Who: For-profit online product providers
   - Law: Maryland Age-Appropriate Design Code Act (Kids Code), Md. Com. Law §§ 14-4801 to 14-4813, 14-4801(e), (h) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4801&enactments=false), read 2026-12-29
   - «Annually buys, receives, sells, or shares the personal data of 50,000 or more consumers, households, or devices»
-  - Note: NetChoice v. Brown, D. Md. No. 1:25-cv-00322, is pending; no order blocking the Act was found.
-- For children: no processing against best interests, no default profiling, no unneeded data, no default precise location, no dark patterns. `us/md/maryland-age-appropriate-design/14-4806(a)`
+  - Note: NetChoice v. Brown, D. Md. No. 1:25-cv-00322: motion to dismiss denied on 24 November 2025, case pending, the Act remains enforceable (as reported: https://www.jdsupra.com/legalnews/netchoice-challenge-of-maryland-kids-2789453/). No order blocking it was found. The Act also reaches any product where the business knows or should know a user is a child.
+- For children: nothing against their best interests, no default profiling, no unneeded data or reuse for another purpose, no default precise location, a visible location signal, no dark patterns, no extra data just to estimate age. `us/md/maryland-age-appropriate-design/14-4806(a)`
   - Who: Covered online product providers
   - Law: Maryland Age-Appropriate Design Code Act (Kids Code), Md. Com. Law §§ 14-4801 to 14-4813, 14-4806(a) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4806&enactments=false), read 2026-12-29
   - «Process any precise geolocation data of a child by default, unless:»
+- Configure children's default privacy settings to high privacy unless a compelling reason favours the child; write notices and terms for the children's age; offer easy tools to use rights and report concerns; review assessments within 90 days of material changes. `us/md/maryland-age-appropriate-design/14-4805`
+  - Who: Covered online product providers
+  - Law: Maryland Age-Appropriate Design Code Act (Kids Code), Md. Com. Law §§ 14-4801 to 14-4813, 14-4805 · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4805&enactments=false), read 2026-12-29
+  - «configure all default privacy settings provided to children by the online product to offer a high level of privacy»
+- Civil penalty up to $2,500 per affected child for each negligent violation and $7,500 for each intentional one; no private action. `us/md/maryland-age-appropriate-design/14-4808(b)-14-4810(1)`
+  - Who: Covered online product providers
+  - Law: Maryland Age-Appropriate Design Code Act (Kids Code), Md. Com. Law §§ 14-4801 to 14-4813, 14-4808(b), 14-4810(1) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4808&enactments=false), read 2026-12-29
+  - «$2,500 per affected child for each negligent violation»
+- **Not read.** Student data privacy rules for operators of school services (Md. Educ. § 4-131) were not read in this review; anyone building for schools should read them.
 
 ## minors-online
 
@@ -116,7 +138,7 @@ Authorities: [Maryland Attorney General](https://www.marylandattorneygeneral.gov
   - Who: Controllers
   - Law: Maryland Online Data Privacy Act, Md. Com. Law §§ 14-4701 to 14-4714, 14-4710(b), (h) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4710&enactments=false), read 2026-12-29
   - «A controller shall conduct and document, on a regular basis, a data protection assessment for each of the controller’s processing activities that present a heightened risk of harm»
-- Online products reasonably likely to be accessed by children need a data protection impact assessment (existing products by April 1, 2026). `us/md/maryland-age-appropriate-design/14-4804(a)`
+- Online products reasonably likely to be accessed by children need a data protection impact assessment: by April 1, 2026 for existing products continuing after July 1, 2026, and for every later new product. Give it to the Division within 7 business days of a request. `us/md/maryland-age-appropriate-design/14-4804(a)`
   - Who: Covered online product providers
   - Law: Maryland Age-Appropriate Design Code Act (Kids Code), Md. Com. Law §§ 14-4801 to 14-4813, 14-4804(a) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4804&enactments=false), read 2026-12-29
   - «On or before April 1, 2026, a covered entity shall prepare a data protection impact assessment for any online product that:»
@@ -133,11 +155,11 @@ Authorities: [Maryland Attorney General](https://www.marylandattorneygeneral.gov
   - «On or before October 1, 2025, allowing a consumer to opt out of any processing of the consumer’s personal data for the purposes of targeted advertising»
   - Note: Text is permissive on its face; see opinions.
 - *Opinion, not law.* Does MODPA require controllers to honour universal opt-out signals? David Stauss (Husch Blackwell, 2024-04-08): The statute makes recognising universal opt-out mechanisms optional, perhaps unintentionally, because it offers a link or a signal where other states require both. Against: Matthew G. White. [Maryland Legislature Passes Consumer Data Privacy Bill](https://www.bytebacklaw.com/2024/04/maryland-legislature-passes-consumer-data-privacy-bill/)
-- *Opinion, not law.* Does MODPA require controllers to honour universal opt-out signals? Matthew G. White (Baker Donelson, undated): Although some read 'may' as optional, Maryland should be treated as effectively requiring opt-out signals from October 1, 2025. Against: David Stauss. [Immediate Action Items to Prepare for Website Automatic Opt-Out Signal Mandates](https://www.bakerdonelson.com/immediate-action-items-to-prepare-for-website-automatic-opt-out-signal-mandates)
+- *Opinion, not law.* Does MODPA require controllers to honour universal opt-out signals? Matthew G. White (Baker Donelson, 2025-10-16): Although some read 'may' as optional, Maryland should be treated as effectively requiring opt-out signals from October 1, 2025. Against: David Stauss. [Immediate Action Items to Prepare for Website Automatic Opt-Out Signal Mandates](https://www.bakerdonelson.com/immediate-action-items-to-prepare-for-website-automatic-opt-out-signal-mandates)
 
 ## breach
 
-- Personal information includes name plus SSN or ID numbers, card data with code, health data, insurance numbers, biometrics, or genetic data; or email or username with password for an email account. `us/md/maryland-personal-information/14-3501(e)`
+- Personal information: name with SSN, taxpayer, passport or driver's ID numbers, account or card number with its code, health or insurance data, biometrics or genetic data; or an email or username with password or security answer for an email account. `us/md/maryland-personal-information/14-3501(e)`
   - Who: Any business
   - Law: Maryland Personal Information Protection Act, Md. Com. Law §§ 14-3501 to 14-3508, 14-3501(e) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-3501&enactments=false), read 2026-12-29
   - «A user name or e–mail address in combination with a password or security question and answer that permits access to an individual’s e–mail account»
@@ -156,7 +178,7 @@ Authorities: [Maryland Attorney General](https://www.marylandattorneygeneral.gov
 
 ## tracking-notice
 
-- Sale, targeted advertising or significant profiling must be disclosed prominently with how to opt out; the privacy notice must name third-party categories and give an online contact. `us/md/maryland-online-data-privacy-act/14-4707(d)-(e)`
+- The privacy notice lists data and sensitive data processed and shared, purposes, rights, how to revoke consent, third-party categories and an online contact. Sale, targeted advertising or significant profiling is disclosed prominently with the opt-out. `us/md/maryland-online-data-privacy-act/14-4707(d)-(e)`
   - Who: Controllers
   - Law: Maryland Online Data Privacy Act, Md. Com. Law §§ 14-4701 to 14-4714, 14-4707(d)-(e) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4707&enactments=false), read 2026-12-29
   - «the controller shall clearly and conspicuously disclose the sale or processing, as well as the manner in which a consumer may exercise the right to opt out»
@@ -175,49 +197,57 @@ Authorities: [Maryland Attorney General](https://www.marylandattorneygeneral.gov
 
 ## auto-renewal
 
-- Health club agreements may not contain automatic renewal; renewal must be an option the buyer accepts. `us/md/maryland-health-club-services/14-12B-06(a)`
+- A health club services agreement (over 3 months, more than 3 months prepaid) may not contain automatic renewal; renewal must be an option the buyer accepts. Shorter or monthly memberships fall under the general automatic renewal law. `us/md/maryland-health-club-services/14-12B-06(a)`
   - Who: Gyms
   - Law: Maryland Health Club Services Act, Md. Com. Law §§ 14-12B-01 to 14-12B-08, 14-12B-06(a) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-12B-06&enactments=false), read 2026-12-29
   - «A health club services agreement may not contain an automatic renewal clause, unless the agreement provides for a renewal option»
-- Since June 1, 2026: show renewal terms clearly near the consent request, with price after the trial or first term and how to cancel. `us/md/automatic-renewal-md-com-law-14/14-1329(b)(1)`
+- Since June 1, 2026: before fulfilling the subscription, show clearly near the consent request the later price or change, including after a free trial or gift, and how to cancel. `us/md/automatic-renewal-md-com-law-14/14-1329(b)(1)`
   - Who: Subscription sellers
   - Law: Automatic renewal, Md. Com. Law § 14-1329, 14-1329(b)(1) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-1329&enactments=false), read 2026-12-29
   - «Presents the consumer with the terms of the automatic renewal offer in a clear and conspicuous manner before the subscription or purchasing agreement is fulfilled»
-  - Note: The code page header says 'NOT IN EFFECT' but states it takes effect June 1, 2026 (Chapters 204 and 205 of 2025); that date has passed.
+  - Note: The code page header says 'NOT IN EFFECT' but states it takes effect June 1, 2026 (Chapters 204 and 205 of 2025); that date has passed. Whether it reaches subscriptions agreed before that date was not checked.
 - Cancelling must be at least as easy as signing up, in the same medium; online by a prominent button or ready email, without a required chat with a representative. `us/md/automatic-renewal-md-com-law-14/14-1329(b)(3)`
   - Who: Subscription sellers
   - Law: Automatic renewal, Md. Com. Law § 14-1329, 14-1329(b)(3) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-1329&enactments=false), read 2026-12-29
   - «Be at least as easy to use as the mechanism the consumer used to consent to the automatic renewal»
   - Note: The code page header says 'NOT IN EFFECT' but states it takes effect June 1, 2026 (Chapters 204 and 205 of 2025); that date has passed.
-- Notify before renewal: trials over 14 days 3-21 days ahead; initial terms of a year or more 15-45 days ahead. `us/md/automatic-renewal-md-com-law-14/14-1329(c)`
+- Before every automatic renewal, and before a trial over 14 days ends, send a notice with price, cancellation methods, link and contact. Trials over 14 days: 3 to 21 days ahead. Initial terms of a year or more: 15 to 45 days ahead. `us/md/automatic-renewal-md-com-law-14/14-1329(c)`
   - Who: Subscription sellers
   - Law: Automatic renewal, Md. Com. Law § 14-1329, 14-1329(c) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-1329&enactments=false), read 2026-12-29
   - «the notice required under paragraph (1) of this subsection shall be provided not less than 3 days and not more than 21 days before the date»
   - Note: The code page header says 'NOT IN EFFECT' but states it takes effect June 1, 2026 (Chapters 204 and 205 of 2025); that date has passed.
-- No private action; violations are enforced as unfair or deceptive practices. Regulated insurers, service-contract firms and utilities are excluded. `us/md/automatic-renewal-md-com-law-14/14-1329(f)-(h)`
+- No private action; violations are unfair or deceptive practices. Excluded: insurance-regulated firms, regulated service-contract firms, PSC, FCC or FERC services. Following your own regulator's renewal rules counts as compliance. `us/md/automatic-renewal-md-com-law-14/14-1329(f)-(h)`
   - Who: Subscription sellers
   - Law: Automatic renewal, Md. Com. Law § 14-1329, 14-1329(f)-(h) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-1329&enactments=false), read 2026-12-29
   - «Nothing in this section may be construed to authorize a private right of action under this section or any other law.»
   - Note: The code page header says 'NOT IN EFFECT' but states it takes effect June 1, 2026 (Chapters 204 and 205 of 2025); that date has passed.
+- Show how to cancel and let consumers end an automatic renewal without delay or obstruction. If accounts require login to cancel online, offer another method to anyone who cannot or will not log in. `us/md/automatic-renewal-md-com-law-14/14-1329(b)(1)(iii)-(b)(3)(iv)`
+  - Who: Subscription sellers
+  - Law: Automatic renewal, Md. Com. Law § 14-1329, 14-1329(b)(1)(iii), (b)(3)(iv) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-1329&enactments=false), read 2026-12-29
+  - «may not be precluded from authenticating the consumer’s account or terminating the automatic renewal»
 
 ## memberships
 
-- Covers agreements over 3 months with over 3 months collected in advance (gyms, spas, self-defence schools and similar); nonprofit schools, government and nonprofit community groups are excluded. `us/md/maryland-health-club-services/14-12B-01(d)`
+- A 'health club services agreement' runs over 3 months with over 3 months collected in advance, for personal use (gyms, spas, self-defence schools and similar). Nonprofit schools, government and nonprofit religious, ethnic, community or service organisations are excluded. `us/md/maryland-health-club-services/14-12B-01(d)`
   - Who: Gyms, studios
   - Law: Maryland Health Club Services Act, Md. Com. Law §§ 14-12B-01 to 14-12B-08, 14-12B-01(d) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-12B-01&enactments=false), read 2026-12-29
   - «The seller of a health club services agreement collects more than 3 months’ payment in advance»
-- Sellers must register and bond or post a letter of credit or cash for outstanding prepaid liabilities (up to $200,000 per facility), unless exempt. `us/md/maryland-health-club-services/14-12B-02(a)-(e)`
+- Everyone selling health club services registers with the Division. Sellers of agreements (over 3 months, prepaid) bond the outstanding refundable liabilities, or post a letter of credit or cash, up to $200,000 per facility. `us/md/maryland-health-club-services/14-12B-02(a)-(e)`
   - Who: Gyms
   - Law: Maryland Health Club Services Act, Md. Com. Law §§ 14-12B-01 to 14-12B-08, 14-12B-02(a), (e) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-12B-02&enactments=false), read 2026-12-29
   - «a person who sells health club services agreements shall purchase a surety bond in an amount not less than the aggregate value of outstanding liabilities to members»
+- Members on agreements over 3 months may extend for a physician-confirmed disability longer than 3 months. If the club closes over 1 month through no fault of the member: extension or pro rata refund. `us/md/maryland-health-club-services/14-12B-04`
+  - Who: Gym members
+  - Law: Maryland Health Club Services Act, Md. Com. Law §§ 14-12B-01 to 14-12B-08, 14-12B-04 · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-12B-04&enactments=false), read 2026-12-29
+  - «the buyer is entitled to extend the membership contract for a period equal to the duration of the disability»
 
 ## cooling-off
 
-- The buyer may cancel within 3 business days of receiving the agreement, in person or by certified mail, with a full refund. `us/md/maryland-health-club-services/14-12B-06(b)(1)-(2)`
+- For agreements over 3 months, the buyer may cancel within 3 business days of receiving the copy, in person or by certified mail, with a full refund including initiation fees. The contract needs a 'Notice of Consumer Rights' with registration and bond details. `us/md/maryland-health-club-services/14-12B-06(b)(1)-(2)`
   - Who: Gym members
   - Law: Maryland Health Club Services Act, Md. Com. Law §§ 14-12B-01 to 14-12B-08, 14-12B-06(b)(1)-(2) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-12B-06&enactments=false), read 2026-12-29
   - «may cancel a health club services agreement within 3 business days after receipt of a copy of the agreement by notifying the health club in writing»
-- If a gym not yet open misses its date or opens materially different, the buyer may cancel and get all payments back. `us/md/maryland-health-club-services/14-12B-05`
+- If the gym was not yet open at signing: cancel if it does not open on the stated date, or within 3 business days after opening (or notice of it) if facilities differ materially; refund everything. `us/md/maryland-health-club-services/14-12B-05`
   - Who: Gym members
   - Law: Maryland Health Club Services Act, Md. Com. Law §§ 14-12B-01 to 14-12B-08, 14-12B-05 · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-12B-05&enactments=false), read 2026-12-29
   - «The buyer may cancel the contract in the event the facility is not open for business on the date as provided by the agreement»
@@ -239,7 +269,7 @@ Authorities: [Maryland Attorney General](https://www.marylandattorneygeneral.gov
 
 ## gift-cards
 
-- No expiry or fee within 4 years of purchase; later terms must be printed in at least 10-point type. Unpaid loyalty or promotional cards are excluded. `us/md/gift-certificates-md-com-law-14/14-1319(b)-(c)`
+- Gift certificates, including store credit, may not expire or carry fees within 4 years of purchase; later terms in 10-point type. Excluded: free loyalty or promotional cards, multi-merchant network cards, phone and internet prepaid cards, coupons. `us/md/gift-certificates-md-com-law-14/14-1319(b)-(c)`
   - Who: Retailers, gyms, studios
   - Law: Gift certificates, Md. Com. Law § 14-1319, 14-1319(b)-(c) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-1319&enactments=false), read 2026-12-29
   - «A person may not sell or issue a gift certificate that, within 4 years after the date of purchase, is subject to expiration or a fee or charge of any kind.»
@@ -250,17 +280,18 @@ Authorities: [Maryland Attorney General](https://www.marylandattorneygeneral.gov
 
 ## marketing
 
-- Telephone solicitations using automated dialing or recorded messages need prior express written consent. `us/md/stop-the-spam-calls-act-md-com/14-4502(a)(3)`
+- Telephone solicitations using automated dialing or recorded messages need prior express written consent, which may not be a condition of buying. Some calls are excluded, for example answers to a customer's request. `us/md/stop-the-spam-calls-act-md-com/14-4502(a)(3)`
   - Who: Telephone solicitors
   - Law: Stop the Spam Calls Act, Md. Com. Law §§ 14-4501 to 14-4505, 14-4502(a)(3) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4502&enactments=false), read 2026-12-29
   - «Without the prior express written consent of the called party, a person may not make or cause to be made a telephone solicitation that involves»
+  - Note: Exclusions in § 14-4502(a)(1): isolated calls, some nonprofit, political or research calls, business-to-business by 3-year-old firms, maintenance contracts, and informational contact with existing customers that turns into a sale.
 - No solicitation calls between 8 p.m. and 8 a.m. local time or more than three in 24 hours on the same subject; no spoofed caller ID. `us/md/stop-the-spam-calls-act-md-com/14-4502(b)-(c)`
   - Who: Telephone solicitors
   - Law: Stop the Spam Calls Act, Md. Com. Law §§ 14-4501 to 14-4505, 14-4502(b)-(c) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4502&enactments=false), read 2026-12-29
   - «To a called party during the hours between 8 p.m. and 8 a.m. in the called party’s time zone»
-- A called party may sue to stop violations and recover $500 or actual damages, whichever is greater. `us/md/stop-the-spam-calls-act-md-com/14-4503(a)`
+- A called party may sue to stop violations and recover $500 or actual damages, whichever is greater, up to three times that if willful or knowing. `us/md/stop-the-spam-calls-act-md-com/14-4503(a)(2)`
   - Who: Called parties
-  - Law: Stop the Spam Calls Act, Md. Com. Law §§ 14-4501 to 14-4505, 14-4503(a) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4503&enactments=false), read 2026-12-29
+  - Law: Stop the Spam Calls Act, Md. Com. Law §§ 14-4501 to 14-4505, 14-4503(a)(2) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4503&enactments=false), read 2026-12-29
   - «to enjoin further violations and to recover damages up to $500 or actual damages, whichever is greater»
 - Violating the federal Telemarketing Sales Rule or the TCPA rules is also a violation of Maryland law. `us/md/md-com-law-14-3201/14-3201`
   - Who: Telemarketers
@@ -273,6 +304,7 @@ Authorities: [Maryland Attorney General](https://www.marylandattorneygeneral.gov
   - Who: Any business with consumer contracts
   - Law: Md. Com. Law § 14-1328 (consumer contracts), 14-1328(c) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-1328&enactments=false), read 2026-12-29
   - «A provision that sets a shorter time to bring an action under or on the consumer contract than required by State law»
+  - Note: Does not apply to self-storage, PSC, FCC or FERC-regulated services or licensed security system firms (§ 14-1328(b)). Arbitration clauses enforceable under federal law are not invalidated (§ 14-1328(e)).
 - Unfair, abusive or deceptive practices are banned in selling, offering, lending and collecting, including offers of courses and educational services. `us/md/maryland-consumer-protection-act/13-303`
   - Who: Any business
   - Law: Maryland Consumer Protection Act, Md. Com. Law Title 13, 13-303 · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=13-303&enactments=false), read 2026-12-29

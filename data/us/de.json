@@ -10,7 +10,7 @@
   }
  ],
  "summary": [
-  "From 1 January 2027 the privacy act applies from 10,000 Delaware consumers (was 35,000), covers buyers of personal data, and counts inferences as sensitive data.",
+  "From 1 January 2027 the privacy act applies from 10,000 Delaware consumers (was 35,000), reaches third parties that get data from a controller, and counts inferences as sensitive data.",
   "Privacy act has no private action; the 60-day guaranteed cure period ended on 31 December 2025.",
   "A spa or gym contract longer than 3 months needs registration with the state, a 3-business-day exit, an online cancel link and lasts at most 36 months.",
   "A telemarketed sale is final only 7 business days after the customer gets written notice.",
@@ -54,7 +54,7 @@
    "url": "https://delcode.delaware.gov/title6/c012d/index.html",
    "quote": "(1) Controlled or processed the personal data of not less than 10,000 consumers, excluding personal data controlled or processed solely for the purpose of completing a payment transaction.",
    "read": "2026-12-29",
-   "note": "Amended by 85 Del. Laws c. 463 (HB 380). The same law narrows the financial-institution and HIPAA-related exemptions."
+   "note": "Amended by 85 Del. Laws c. 463 (HB 380). From 2027 the entity exemption for GLBA financial institutions is replaced by a list (banks, credit unions, insurers, broker-dealers, advisers); GLBA-covered data stays exempt."
   },
   {
    "topic": "comprehensive-privacy",
@@ -311,7 +311,7 @@
   },
   {
    "topic": "tracking-notice",
-   "rule": "The policy must say how the operator answers Do Not Track signals, if it tracks across sites, and whether others can track users on its service.",
+   "rule": "The policy must give its effective date, how you announce changes, how you answer Do Not Track signals if you track across sites, and whether others can track users on your service.",
    "applies_to": "Same",
    "law": "Delaware Online Privacy and Protection Act, 6 Del. C. ch. 12C",
    "article": "1205C(b)(5)",
@@ -323,7 +323,7 @@
   },
   {
    "topic": "minors-online",
-   "rule": "A site or app directed to children (under 18) may not advertise alcohol, tobacco, firearms, lottery and gambling, tattoos, piercing, tanning, sexual material and other listed goods.",
+   "rule": "A site or app directed to children (under 18) may not advertise alcohol, tobacco, firearms, lottery and gambling, tattoos, piercing, tanning, sexual material and other listed goods on it.",
    "applies_to": "Operators of services predominantly aimed at under-18s",
    "law": "Delaware Online Privacy and Protection Act, 6 Del. C. ch. 12C",
    "article": "1204C(a)",
@@ -367,7 +367,8 @@
    "source": "official",
    "url": "https://delcode.delaware.gov/title11/c024/sc01/index.html",
    "quote": "where the person is a party to the communication or where one of the parties to the communication has given prior consent to the interception",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Title 11 § 1335(a)(4) separately makes it a crime to intercept a private message without the consent of all parties, \"except as authorized by law\". Courts are reported to apply the one-party rule of 2402 (not checked here): to be safe ask everyone before recording."
   },
   {
    "topic": "tracking-notice",
@@ -396,7 +397,7 @@
   },
   {
    "topic": "memberships",
-   "rule": "A spa must be registered before offering or signing any contract; each location registers separately.",
+   "rule": "A spa must register before offering or signing any contract, renew yearly and pay an annual fee of $1,000 to $8,000; each location registers separately unless members can use another within 15 miles.",
    "applies_to": "Health spas (exercise, fitness, weight control) selling contracts over 3 months; not member-owned clubs, self-defence schools, qualifying nonprofits, public bodies or schools",
    "law": "Delaware Health Spa Regulation, 6 Del. C. ch. 42",
    "article": "4203(a)",
@@ -641,7 +642,7 @@
   },
   {
    "topic": "consumer-act",
-   "rule": "Deception, false promise, unfair practice or omission of a material fact in selling, leasing or advertising anything is unlawful, whether or not anyone was misled.",
+   "rule": "Deception, false promise, unfair practice, or omitting a material fact so that others rely on it, in selling, leasing or advertising anything, is unlawful, even if nobody was misled.",
    "applies_to": "All businesses",
    "law": "Delaware Consumer Fraud Act, 6 Del. C. ch. 25, subch. II",
    "article": "2513(a)",
@@ -649,7 +650,8 @@
    "source": "official",
    "url": "https://delcode.delaware.gov/title6/c025/sc02/index.html",
    "quote": "whether or not any person has in fact been misled, deceived, or damaged thereby, is an unlawful practice.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Does not reach advertising that is subject to and complies with FTC rules (2513(b)(2)), or matters under the Public Service or Insurance Commission."
   },
   {
    "topic": "consumer-act",
@@ -689,7 +691,7 @@
   },
   {
    "topic": "consumer-act",
-   "rule": "Damages awarded under common law or another statute for this conduct are trebled.",
+   "rule": "For a deceptive trade practice under section 2532, damages awarded under common law or another statute are trebled; injunctions are available without proof of loss or intent.",
    "applies_to": "Private claimants",
    "law": "Delaware Uniform Deceptive Trade Practices Act, 6 Del. C. ch. 25, subch. III",
    "article": "2533(c)",
@@ -701,8 +703,8 @@
   },
   {
    "topic": "gift-cards",
-   "rule": "A seller of open-loop gift cards (usable at third parties) must post a scam warning where the cards are displayed or sold. No Delaware rule on expiry or fees was found in Title 6.",
-   "applies_to": "Sellers of gift cards honoured at third-party locations",
+   "rule": "A seller of physical open-loop gift cards (usable at third parties) must post a scam warning where the cards are displayed or sold. No Delaware rule on expiry or fees was found in Title 6.",
+   "applies_to": "Sellers of physical (tangible) gift cards honoured at third-party locations",
    "law": "6 Del. C. ch. 25L, Gift Card Fraud",
    "article": "2501L(b)",
    "status": "in force",
@@ -733,6 +735,117 @@
    "source": "official",
    "url": "https://delcode.delaware.gov/title6/c012d/index.html",
    "quote": "Not process sensitive data concerning a consumer without obtaining the consumer’s consent",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "Publish a clear privacy notice: data categories, purposes, how to use rights and appeal, categories shared, categories of third parties, and an online contact.",
+   "applies_to": "Controllers and processors above the thresholds",
+   "law": "6 Del. C. ch. 12D (Delaware Personal Data Privacy Act)",
+   "article": "6 Del.C. 12D-106(c)",
+   "status": "in force, changes 2027-01-01",
+   "source": "official",
+   "url": "https://delcode.delaware.gov/title6/c012d/index.html",
+   "quote": "A controller shall provide consumers with a reasonably accessible, clear, and meaningful privacy notice that includes all of the following",
+   "read": "2026-12-29",
+   "note": "The notice duty itself is already in force; the product-specific wording and rights description start in 2027."
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "From 2027 the privacy notice must also be specific to the product or service, identify the controller and describe the consumer rights.",
+   "applies_to": "Controllers and processors above the thresholds",
+   "law": "6 Del. C. ch. 12D (Delaware Personal Data Privacy Act)",
+   "article": "12D-106(c)",
+   "status": "adopted, applies 2027-01-01",
+   "source": "official",
+   "url": "https://delcode.delaware.gov/title6/c012d/index.html",
+   "quote": "A controller shall provide consumers with a reasonably accessible, clear, and meaningful privacy notice reasonably particular to the product or service offered to the consumer",
+   "read": "2026-12-29",
+   "note": "The notice duty itself is already in force; the product-specific wording and rights description start in 2027."
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Give a way to withdraw consent at least as easy as giving it, and stop processing as soon as practicable, at most 15 days after the request.",
+   "applies_to": "Controllers and processors above the thresholds",
+   "law": "6 Del. C. ch. 12D (Delaware Personal Data Privacy Act)",
+   "article": "12D-106(a)(6)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://delcode.delaware.gov/title6/c012d/index.html",
+   "quote": "Provide an effective mechanism for a consumer to revoke the consumer’s consent under this section that is at least as easy as the mechanism by which the consumer provided the consumer’s consent",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "From 2027 the opt-out of profiling covers any automated decision with legal or similarly significant effects, not only solely automated ones.",
+   "applies_to": "Controllers and processors above the thresholds",
+   "law": "6 Del. C. ch. 12D (Delaware Personal Data Privacy Act)",
+   "article": "12D-104(a)(6)c. (from 1 Jan 2027)",
+   "status": "adopted, applies 2027-01-01",
+   "source": "official",
+   "url": "https://delcode.delaware.gov/title6/c012d/index.html",
+   "quote": "Profiling in furtherance of automated decisions that produce legal or similarly significant effects concerning the consumer.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "From 2027, if you give a third party a report used for a significant decision, contract it to give adverse-action notices and human review where feasible, and answer a resident's request for the data, sources and recipients within 30 days.",
+   "applies_to": "Controllers disclosing such reports; FCRA consumer reports excluded",
+   "law": "6 Del. C. ch. 12D (Delaware Personal Data Privacy Act)",
+   "article": "12D-106(f) (from 1 Jan 2027)",
+   "status": "adopted, applies 2027-01-01",
+   "source": "official",
+   "url": "https://delcode.delaware.gov/title6/c012d/index.html",
+   "quote": "A controller disclosing to any third party a report for use in connection with any decision that produces legal or similarly significant effects concerning a resident must",
+   "read": "2026-12-29",
+   "note": "For this duty employee data is not exempt (12D-103(c)(11)a.)."
+  },
+  {
+   "topic": "minors-privacy",
+   "rule": "If you actually know a user is a child (under 18), do not target ads for the listed goods (alcohol, tobacco, gambling, tanning and others) at them using their own profile, activity or location.",
+   "applies_to": "Operators of any site or app that knows a user is under 18",
+   "law": "6 Del. C. ch. 12C (Online Privacy and Protection Act)",
+   "article": "1204C(b)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://delcode.delaware.gov/title6/c012c/index.html",
+   "quote": "may not market or advertise a product or service described in subsection (f) of this section to that child, if the marketing or advertising is directed to the child based upon information specific to that child",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "An employer may not ask an employee or applicant for personal social media passwords, make them log in in its presence, add contacts or change privacy settings; investigations of misconduct are a limited exception.",
+   "applies_to": "Employers in Delaware",
+   "law": "19 Del. C. 709A",
+   "article": "709A(b)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://delcode.delaware.gov/title19/c007/sc01/index.html",
+   "quote": "An employer shall not require or request an employee or applicant to do any of the following: (1) Disclose a username or password for the purpose of enabling the employer to access personal social media.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Since July 2026 the fraud act also reaches unfair or deceptive conduct after the sale, such as in billing or collection, not only in the offer.",
+   "applies_to": "All businesses",
+   "law": "6 Del. C. ch. 25 (Consumer Fraud Act), as amended by 85 Del. Laws c. 362 (SB 297)",
+   "article": "2513(c)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://delcode.delaware.gov/title6/c025/sc02/index.html",
+   "quote": "“in connection with” includes any unfair or deceptive conduct, as enumerated in subsection (a) of this section, that occurs before, during, or after the sale",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "A contract a health spa got with false or misleading information or advertising is void.",
+   "applies_to": "Health spas",
+   "law": "6 Del. C. ch. 42 (Health Spa Regulation)",
+   "article": "4211",
+   "status": "in force",
+   "source": "official",
+   "url": "https://delcode.delaware.gov/title6/c042/index.html",
+   "quote": "Any health spa contract entered into by the buyer upon any false or misleading information, representation, notice or advertisement of the health spa or the health spa’s agents shall be void and unenforceable.",
    "read": "2026-12-29"
   }
  ],
@@ -773,6 +886,11 @@
     "https://delcode.delaware.gov/title6/c012d/index.html"
    ],
    "note": "No AI or chatbot chapter in Title 6. HB 306 (2026, chatbot disclosure) passed only one house according to secondary trackers; not verified on the legislature site. Automated-decision duties sit in ch. 12D (see comprehensive-privacy)."
+  },
+  {
+   "topic": "pricing",
+   "looked_in": "legis.delaware.gov bill page and text of House Substitute 1 for HB 453 (153rd General Assembly), read 29 December 2026",
+   "note": "No surveillance pricing law was enacted: the substitute stayed 'Out of Committee 6/18/26' and the General Assembly has ended, so it lapsed. It would have banned individualised pricing from surveillance data from 2027."
   }
  ],
  "not_read": []

@@ -43,8 +43,8 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Missouri](../us/mo.md) | no national rule found | | |
 | [Montana](../us/mt.md) | no national rule found | | |
 | [Nebraska](../us/ne.md) | no national rule found | | |
-| [Nevada](../us/nv.md) | **not read** | | |
-| [New Hampshire](../us/nh.md) | **not read** | | |
+| [Nevada](../us/nv.md) | Data brokers (main business: buying data on Nevadans they have no relationship with, and selling it) need a request address and must stop selling on request; answer within 60 days (30-day extension). No registry. | Data brokers | NRS 603A.323, 603A.346 |
+| [New Hampshire](../us/nh.md) | no national rule found | | |
 | [New Jersey](../us/nj.md) | Annual registration with the Division, fees $5,000 to $1,500,000 by number of consumers; registration duties apply from 27 March 2027. **[adopted, applies 2027-03-27]** | Data brokers and data collectors (businesses selling their own customers' data to brokers) | registration |
 | [New Jersey](../us/nj.md) | Would set a flat lower fee regime, let collectors sell sensitive data with consent, drop the ban for other controllers and cut the penalty to $500 per record. Awaits the Governor. **[proposal]** | Data brokers, collectors and sellers of sensitive data | passed 17 December 2026 |
 | [New Mexico](../us/nm.md) | no national rule found | | |
@@ -55,8 +55,9 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Oklahoma](../us/ok.md) | no national rule found | | |
 | [Oregon](../us/or.md) | Data brokers register with the state before collecting, selling or licensing brokered data; first-party relationships are excluded. | Data brokers | ORS 646A.593(2) |
 | [Oregon](../us/or.md) | Penalty up to $500 per violation or per day, capped at $10,000 a year. | Data brokers | ORS 646A.593(7) |
+| [Oregon](../us/or.md) | From 5 June 2026 a public body may not give a data broker personal information unless the broker attests in writing it will not go to anyone using it to enforce federal immigration law. Legally required or public disclosures are excepted. | Data brokers obtaining data from Oregon public bodies | Oregon Laws 2026, chapter 96 |
 | [Pennsylvania](../us/pa.md) | no national rule found | | |
-| [Rhode Island](../us/ri.md) | **not read** | | |
+| [Rhode Island](../us/ri.md) | no national rule found | | |
 | [South Carolina](../us/sc.md) | no national rule found | | |
 | [South Dakota](../us/sd.md) | no national rule found | | |
 | [Tennessee](../us/tn.md) | **not read** | | |

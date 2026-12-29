@@ -24,7 +24,8 @@
   "Under 16: no sale of data, targeted ads or significant profiling. No one may sell precise location data.",
   "AI companion law starts 1 January 2027 with a private right of action.",
   "Health spa contracts: at most three years, three business days to cancel. Online prices must include mandatory fees.",
-  "Breach notice within 45 days; data brokers register."
+  "Breach notice within 45 days; data brokers register.",
+  "Since 2026 the privacy act gives no right to cure before the Attorney General sues."
  ],
  "entries": [
   {
@@ -38,7 +39,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.589",
    "quote": "The Attorney General has exclusive authority to enforce the provisions of",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "enforcer",
@@ -51,12 +52,25 @@
    "url": "https://oregon.public.law/statutes/ors_646a.589",
    "quote": "bring an action to seek a civil penalty of not more than $7,500 for each violation",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
+  },
+  {
+   "topic": "enforcer",
+   "rule": "No right to cure: the Attorney General may sue without a 30-day notice. Since 1 January 2026 the notice survived only for certain noncommercial broadcasters, and that section was repealed on 1 July 2026.",
+   "applies_to": "Controllers",
+   "law": "Oregon Consumer Privacy Act, ORS 646A.570-646A.589",
+   "article": "ORS 646A.589 (note: 2025 c.417 §§4-6)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261224135356id_/https://www.oregonlegislature.gov/bills_laws/ors/ors646a.html",
+   "quote": "Section 5 of this 2025 Act is repealed on July 1, 2026.",
+   "read": "2026-12-29",
+   "note": "Official 2025 Edition read at the Internet Archive (copy of 24 December 2026); oregonlegislature.gov did not respond."
   },
   {
    "topic": "comprehensive-privacy",
-   "rule": "Applies to businesses serving Oregon residents that process 100,000+ consumers (excluding payment-only data), or 25,000+ with 25% of gross revenue from data sales.",
-   "applies_to": "Any person doing business in Oregon; exemptions listed",
+   "rule": "Applies to businesses serving Oregon residents that process 100,000+ consumers' data (not counting payment-only data), or 25,000+ with 25% of gross revenue from selling it. Motor vehicle makers are covered at any size for vehicle-use data.",
+   "applies_to": "Persons doing business in Oregon; exempt data and bodies include public bodies, protected health information, employment data, insurers, banks and GLBA data. Nonprofits are not exempt as such",
    "law": "Oregon Consumer Privacy Act, ORS 646A.570-646A.589",
    "article": "ORS 646A.572(1)",
    "status": "in force",
@@ -64,11 +78,11 @@
    "url": "https://oregon.public.law/statutes/ors_646a.572",
    "quote": "The personal data of 100,000 or more consumers, other than personal data controlled or processed solely for the purpose of completing a payment transaction",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "comprehensive-privacy",
-   "rule": "Consumers may access, correct, delete, port, obtain a list of third parties and opt out of targeted ads, sale and significant profiling.",
+   "rule": "Consumers may confirm and access data, see the categories and a list of specific third parties (the controller's choice: theirs or all), get a copy of all their data, correct, delete (derived data too), and opt out of targeted ads, sale and significant profiling.",
    "applies_to": "Controllers over thresholds",
    "law": "Oregon Consumer Privacy Act, ORS 646A.570-646A.589",
    "article": "ORS 646A.574(1)",
@@ -77,11 +91,11 @@
    "url": "https://oregon.public.law/statutes/ors_646a.574",
    "quote": "At the controller’s option, a list of specific third parties, other than natural persons, to which the controller has disclosed",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "comprehensive-privacy",
-   "rule": "Respond within 45 days (one 45-day extension), with an appeal decided within 45 days; no new account required.",
+   "rule": "Answer within 45 days (one 45-day extension); free once in 12 months. Appeals are decided within 45 days, with a way to reach the Attorney General. No new account may be required.",
    "applies_to": "Controllers",
    "law": "Oregon Consumer Privacy Act, ORS 646A.570-646A.589",
    "article": "ORS 646A.576(5)-(6)",
@@ -90,7 +104,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.576",
    "quote": "Require the controller to approve or deny the appeal within 45 days after the date on which the controller received the appeal",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "comprehensive-privacy",
@@ -103,7 +117,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.578",
    "quote": "A controller shall provide to consumers a reasonably accessible, clear and meaningful privacy notice that",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "comprehensive-privacy",
@@ -116,7 +130,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.578",
    "quote": "The means must be at least as easy as the means by which the consumer provided consent.",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "comprehensive-privacy",
@@ -129,7 +143,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.578",
    "quote": "Accurately identifies within a radius of 1,750 feet a consumer’s present or past location",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "comprehensive-privacy",
@@ -142,7 +156,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.570",
    "quote": "The consumer’s inaction does not constitute consent.",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "comprehensive-privacy",
@@ -155,7 +169,20 @@
    "url": "https://oregon.public.law/statutes/ors_646a.581",
    "quote": "The processor shall enter into a contract with the controller that governs how the processor processes personal data",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "No use beyond purposes compatible with those in the notice without consent, and no denying goods, raising prices or lowering quality for exercising privacy rights; bona fide loyalty programmes may differ.",
+   "applies_to": "Controllers over thresholds",
+   "law": "Oregon Consumer Privacy Act, ORS 646A.570-646A.589",
+   "article": "ORS 646A.578(2)(a), (e), (3)(b)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261224135356id_/https://www.oregonlegislature.gov/bills_laws/ors/ors646a.html",
+   "quote": "Discriminate against a consumer that exercises a right provided to the consumer",
+   "read": "2026-12-29",
+   "note": "Official 2025 Edition read at the Internet Archive (copy of 24 December 2026); oregonlegislature.gov did not respond."
   },
   {
    "topic": "sensitive-data",
@@ -168,7 +195,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.570",
    "quote": "status as transgender or nonbinary, status as a victim of crime or citizenship or immigration status",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "minors-privacy",
@@ -181,11 +208,11 @@
    "url": "https://oregon.public.law/statutes/ors_646a.578",
    "quote": "if the controller has actual knowledge that, or willfully disregards whether, the consumer is under 16 years of age",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "minors-privacy",
-   "rule": "Data of a known child (under 13) is processed as COPPA requires.",
+   "rule": "Sensitive data of a known child (under 13) is processed only as COPPA requires.",
    "applies_to": "Controllers",
    "law": "Oregon Consumer Privacy Act, ORS 646A.570-646A.589",
    "article": "ORS 646A.578(2)(b)",
@@ -194,7 +221,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.578",
    "quote": "if the controller knows the consumer is a child, without processing the sensitive data in accordance with the Children’s Online Privacy Protection Act",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "minors-privacy",
@@ -207,7 +234,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.576",
    "quote": "A parent or legal guardian may exercise the rights",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "minors-privacy",
@@ -220,38 +247,38 @@
    "url": "https://oregon.public.law/statutes/ors_336.184",
    "quote": "This section shall be known and may be cited as the Oregon Student Information Protection Act.",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "minors-online",
-   "rule": "From 1 January 2027 AI companion operators who know or have reason to believe a user is under 18: no sexual content, break prompts at least every three hours, no reward loops or emotional manipulation.",
-   "applies_to": "AI companion operators; customer service and similar bots excluded",
+   "rule": "From 1 January 2027, if the operator knows or has reason to believe a user is a minor: no claims to be human, simulated dependence or romance; AI disclosure and break reminder at least every three hours; no sexual imagery, engagement rewards, guilt messages or misrepresentation.",
+   "applies_to": "Operators of AI companions: systems that remember the user, ask unprompted emotional questions and sustain personal dialogue. Customer service, education, productivity and similar software, some game features and voice assistants are excluded",
    "law": "SB 1546 (2026), AI companions",
    "article": "SB 1546",
    "status": "adopted, applies 2027-01-01",
-   "source": "secondary",
-   "url": "https://techlaw.osbar.org/blog/oregons-new-ai-companion-law-what-you-need-to-know/",
-   "quote": "A “take a break” prompt at least every three hours.",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261217173140id_/https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2026orLaw0085.pdf",
+   "quote": "Provide a clear and conspicuous re-minder at a minimum of every three hours of interaction",
    "read": "2026-12-29",
-   "note": "Lawyer's summary; the official text on oregonlegislature.gov could not be reached."
+   "note": "Oregon Laws 2026, chapter 85, read at the Internet Archive (copy of 17 December 2026); oregonlegislature.gov did not respond. The Act does not define 'minor'."
   },
   {
    "topic": "contract-capacity",
-   "rule": "Age of majority is 18; marriage also confers it.",
+   "rule": "Age of majority is 18; a married person is also treated as of age.",
    "applies_to": "Contracts with individuals",
    "law": "Age of majority",
-   "article": "ORS 109.510, 109.520",
+   "article": "ORS 109.621, 109.625",
    "status": "in force",
-   "source": "secondary",
-   "url": "https://youthlaw.org/sites/default/files/2024-10/NCYLMinorConsentCompendium2024-Oregon.pdf",
-   "quote": "109.510 provides that the age of majority is 18.",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/2026id_/https://www.oregonlegislature.gov/bills_laws/ors/ors109.html",
+   "quote": "in this state any person shall be deemed to have arrived at majority at the age of 18 years",
    "read": "2026-12-29",
-   "note": "National Center for Youth Law compendium (2024); the section text could not be opened."
+   "note": "Official 2025 Edition read at the Internet Archive; the sections were renumbered in 2025 from ORS 109.510 and 109.520."
   },
   {
    "topic": "contract-capacity",
    "rule": "A court may emancipate a minor of 16 or older, who then counts as an adult for contracting.",
-   "applies_to": "Emancipated minors",
+   "applies_to": "Minors aged 16 or older with a court judgment of emancipation",
    "law": "Emancipation of minors",
    "article": "ORS 419B.552(1)(a)",
    "status": "in force",
@@ -259,7 +286,7 @@
    "url": "https://oregon.public.law/statutes/ors_419b.552",
    "quote": "Recognize the minor as an adult for the purposes of contracting and conveying",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "biometrics",
@@ -272,7 +299,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.570",
    "quote": "Data from a photograph or from an audio or video recording, unless the data were generated for the purpose of identifying a specific consumer",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "assessments-officer",
@@ -285,7 +312,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.586",
    "quote": "A controller shall retain for at least five years all data protection assessments",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "assessments-officer",
@@ -298,7 +325,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.622",
    "quote": "Designating one or more employees to coordinate the security program",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "opt-out-signals",
@@ -311,7 +338,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.578",
    "quote": "Does not use a default setting but instead requires the consumer or authorized agent to make an affirmative, voluntary and unambiguous choice to opt out",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "opt-out-signals",
@@ -324,7 +351,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.576",
    "quote": "A controller may deny a request to opt out if the controller has a good-faith, reasonable and documented belief that the request is fraudulent",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "breach",
@@ -337,7 +364,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.604",
    "quote": "but not later than 45 days after discovering or receiving notification of the breach of security",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "breach",
@@ -350,7 +377,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.604",
    "quote": "if the number of consumers to whom the covered entity must send the notice",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "breach",
@@ -363,7 +390,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.604",
    "quote": "not later than 10 days after discovering the breach of security",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "breach",
@@ -376,12 +403,12 @@
    "url": "https://oregon.public.law/statutes/ors_646a.602",
    "quote": "Any information about a consumer’s medical history or mental or physical condition",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "tracking-notice",
    "rule": "Recording a conversation needs all participants to be informed; a telecommunication needs one participant's consent.",
-   "applies_to": "Anyone; statutory exceptions",
+   "applies_to": "Anyone; exceptions include calls recorded by a subscriber or family at home, some recordings of police and of felonies endangering life, and others in subsections (2)-(8)",
    "law": "Obtaining contents of communications",
    "article": "ORS 165.540(1)",
    "status": "in force",
@@ -389,7 +416,7 @@
    "url": "https://oregon.public.law/statutes/ors_165.540",
    "quote": "if not all participants in the conversation are specifically informed that their conversation is being obtained",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached. A Ninth Circuit challenge to paragraph (1)(c) was noted on the page; later decisions were not read."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026). The Ninth Circuit, sitting en banc, rejected the challenge to paragraph (1)(c) on 7 January 2025 (Project Veritas v. Schmidt, No. 22-35271)."
   },
   {
    "topic": "tracking-notice",
@@ -402,7 +429,7 @@
    "url": "https://oregon.public.law/statutes/ors_646.607",
    "quote": "in a manner that is materially inconsistent with the person’s statement or representation",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "tracking-notice",
@@ -415,7 +442,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.813",
    "quote": "A manufacturer shall equip a connected device with reasonable security features.",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "data-brokers",
@@ -428,7 +455,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.593",
    "quote": "may not collect, sell or license brokered personal data within this state unless the data broker first registers",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "data-brokers",
@@ -441,7 +468,20 @@
    "url": "https://oregon.public.law/statutes/ors_646a.593",
    "quote": "may not exceed $10,000 during any calendar year",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
+  },
+  {
+   "topic": "data-brokers",
+   "rule": "From 5 June 2026 a public body may not give a data broker personal information unless the broker attests in writing it will not go to anyone using it to enforce federal immigration law. Legally required or public disclosures are excepted.",
+   "applies_to": "Data brokers obtaining data from Oregon public bodies",
+   "law": "SB 1587 (2026), data brokers",
+   "article": "Oregon Laws 2026, chapter 96",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260926172154id_/https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2026orLaw0096.pdf",
+   "quote": "written attestation to the public body that the information will not be sold",
+   "read": "2026-12-29",
+   "note": "Read at the Internet Archive; oregonlegislature.gov did not respond."
   },
   {
    "topic": "auto-renewal",
@@ -454,7 +494,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.295",
    "quote": "without first obtaining the consumer’s affirmative consent to the agreement containing the automatic renewal offer terms",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "auto-renewal",
@@ -467,7 +507,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.295",
    "quote": "allow the consumer to cancel before the consumer pays for the goods or services",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "auto-renewal",
@@ -480,7 +520,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.295",
    "quote": "or another cost-effective, timely and easy-to-use mechanism for cancellation",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "auto-renewal",
@@ -493,7 +533,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.295",
    "quote": "must be fulfilled prior to implementation of the material change",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "auto-renewal",
@@ -506,7 +546,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.295",
    "quote": "be deemed an unconditional gift to the consumer",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "memberships",
@@ -519,7 +559,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.032",
    "quote": "A health spa may not sell any form or plan of health spa services not included in the list.",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "memberships",
@@ -532,7 +572,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.034",
    "quote": "The duration shall not exceed three years from the date of the contract.",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "memberships",
@@ -545,7 +585,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.034",
    "quote": "If the health spa materially changes the health spa services promised as a part of the initial contract.",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "memberships",
@@ -558,11 +598,11 @@
    "url": "https://oregon.public.law/statutes/ors_646a.038",
    "quote": "shall promptly be deposited by the health spa in a trust account",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "cooling-off",
-   "rule": "Health spa buyers may cancel before midnight of the third business day after signing; refund within 15 days.",
+   "rule": "Health spa buyers may cancel before midnight of the third business day after signing (Sundays and holidays do not count); refund within 15 days.",
    "applies_to": "Health spa contracts",
    "law": "Health spas, ORS 646A.030-646A.042",
    "article": "ORS 646A.034(7)",
@@ -571,12 +611,12 @@
    "url": "https://oregon.public.law/statutes/ors_646a.034",
    "quote": "must be delivered or mailed before midnight of the third business day after you sign this contract",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "cooling-off",
    "rule": "Sales agreed away from the seller's place of business can be cancelled until midnight of the third business day.",
-   "applies_to": "Home solicitation sales of goods or services",
+   "applies_to": "Home solicitation sales. Excluded: under $25, insurance, motor vehicles, sales following negotiations at a fixed shop, and others; emergency waiver possible",
    "law": "Home solicitation sales, ORS 83.710-83.750",
    "article": "ORS 83.720(1)",
    "status": "in force",
@@ -584,7 +624,7 @@
    "url": "https://oregon.public.law/statutes/ors_83.720",
    "quote": "has the right to cancel a home solicitation sale until 12 midnight of the third business day",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "pricing",
@@ -597,7 +637,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.087",
    "quote": "may not advertise, display or offer a price for the goods or services that does not include all fees or charges",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "pricing",
@@ -610,7 +650,20 @@
    "url": "https://oregon.public.law/statutes/ors_646.608",
    "quote": "Makes false or misleading representations of fact concerning the reasons for, existence of, or amounts of price reductions.",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
+  },
+  {
+   "topic": "pricing",
+   "rule": "In-person cash rounding to five cents is optional; if adopted, apply it consistently, round 1, 2, 6, 7 cents down and 3, 4, 8, 9 up, and post signs. Never for internet, phone-only or mail sales.",
+   "applies_to": "Places of public accommodation selling in person, including point-of-sale software",
+   "law": "HB 4178 (2026), rounding",
+   "article": "Oregon Laws 2026, chapter 126, §1",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261026001452id_/https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2026orLaw0126.pdf",
+   "quote": "shall post signs in sufficient number to give notice",
+   "read": "2026-12-29",
+   "note": "Read at the Internet Archive; oregonlegislature.gov did not respond."
   },
   {
    "topic": "gift-cards",
@@ -623,7 +676,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.276",
    "quote": "That has a face value that declines as a result of the passage of time or the lack of use of the card",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "gift-cards",
@@ -636,7 +689,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.278",
    "quote": "The gift card does not expire until at least 30 days after the date of sale.",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "marketing",
@@ -649,7 +702,7 @@
    "url": "https://oregon.public.law/statutes/ors_646.563",
    "quote": "initiates a solicitation more than three separate times to a party within a 24-hour period",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "marketing",
@@ -662,7 +715,7 @@
    "url": "https://oregon.public.law/statutes/ors_646.563",
    "quote": "the called or texted party states a desire not to be called or texted again",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "marketing",
@@ -675,7 +728,7 @@
    "url": "https://oregon.public.law/statutes/ors_646.569",
    "quote": "A person may not engage in the telephone solicitation of a party at a telephone number included on the then current list",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "marketing",
@@ -688,7 +741,7 @@
    "url": "https://oregon.public.law/statutes/ors_646a.372",
    "quote": "may use the device to call a subscriber only between the hours of 8 a.m. and 8 p.m.",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "consumer-act",
@@ -701,11 +754,11 @@
    "url": "https://oregon.public.law/statutes/ors_646.607",
    "quote": "Employs any unconscionable tactic in connection with selling",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "consumer-act",
-   "rule": "A person with ascertainable loss from a wilful unlawful practice recovers actual or $200 statutory damages, punitive damages and fees; sue within one year of discovery.",
+   "rule": "For a wilful practice listed in ORS 646.608 causing ascertainable loss: actual or $200 statutory damages, possible punitive damages and fees. Sue within one year of discovery. Class statutory damages need reckless or knowing conduct. ORS 646.607 breaches alone give no private action here.",
    "applies_to": "Consumers; class actions allowed",
    "law": "Unlawful Trade Practices Act",
    "article": "ORS 646.638(1), (6)",
@@ -714,7 +767,7 @@
    "url": "https://oregon.public.law/statutes/ors_646.638",
    "quote": "to recover actual damages or statutory damages of $200, whichever is greater",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "consumer-act",
@@ -727,7 +780,7 @@
    "url": "https://oregon.public.law/statutes/ors_646.642",
    "quote": "a civil penalty to be set by the court of not exceeding $25,000 per violation",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "consumer-act",
@@ -740,33 +793,59 @@
    "url": "https://oregon.public.law/statutes/ors_646a.115",
    "quote": "A person may not willfully sell or use software",
    "read": "2026-12-29",
-   "note": "Private consolidated copy of ORS 2025 Edition; oregonlegislature.gov could not be reached."
+   "note": "Private consolidated copy of ORS 2025 Edition; quote also found in the Legislature's 2025 Edition (Internet Archive, December 2026)."
   },
   {
    "topic": "ai",
-   "rule": "From 1 January 2027 AI companions disclose they are AI when a reasonable person might think them human, and follow suicide and self-harm protocols with crisis referrals.",
-   "applies_to": "AI companion operators; several single-purpose bots excluded",
+   "rule": "From 1 January 2027: say it is AI if a reasonable person could think it human. No access without a suicide and self-harm protocol, published on the website, with 9-8-8 referral (youthline option for users identified as under 25).",
+   "applies_to": "Operators of AI companions: systems that remember the user, ask unprompted emotional questions and sustain personal dialogue. Customer service, education, productivity and similar software, some game features and voice assistants are excluded",
    "law": "SB 1546 (2026), AI companions",
    "article": "SB 1546",
    "status": "adopted, applies 2027-01-01",
-   "source": "secondary",
-   "url": "https://techlaw.osbar.org/blog/oregons-new-ai-companion-law-what-you-need-to-know/",
-   "quote": "The statute requires operators to clearly notify users that they are interacting with AI whenever a reasonable person might believe they are speaking with a human.",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261217173140id_/https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2026orLaw0085.pdf",
+   "quote": "has a protocol for using evidence-based methods for detecting in-put from the user that consists of suicidal ideation",
    "read": "2026-12-29",
-   "note": "Lawyer's summary; official text not reachable."
+   "note": "Oregon Laws 2026, chapter 85, read at the Internet Archive (copy of 17 December 2026); oregonlegislature.gov did not respond."
   },
   {
    "topic": "ai",
-   "rule": "Users harmed by a violation can sue for actual or $1,000 statutory damages per violation, injunction and fees; no Attorney General enforcement.",
+   "rule": "Anyone with ascertainable loss or other injury in fact from a violation may sue for the greater of actual damages or $1,000 per violation, an injunction and, at the court's discretion, fees.",
    "applies_to": "AI companion operators",
-   "law": "SB 1546 (2026)",
+   "law": "SB 1546 (2026), AI companions",
    "article": "SB 1546",
    "status": "adopted, applies 2027-01-01",
-   "source": "secondary",
-   "url": "https://techlaw.osbar.org/blog/oregons-new-ai-companion-law-what-you-need-to-know/",
-   "quote": "can bring a civil action for damages (actual or statutory damages of $1,000 per violation)",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261217173140id_/https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2026orLaw0085.pdf",
+   "quote": "The greater of the individual’s actual damages or statutory damages of $1,000 for each violation",
    "read": "2026-12-29",
-   "note": "Lawyer's summary; official text not reachable."
+   "note": "Oregon Laws 2026, chapter 85, read at the Internet Archive (copy of 17 December 2026); oregonlegislature.gov did not respond."
+  },
+  {
+   "topic": "ai",
+   "rule": "From 1 January 2027: by 31 December each year, post a public report with the number of crisis referrals in the preceding calendar year and the protocol details, without personal information.",
+   "applies_to": "Operators of AI companions: systems that remember the user, ask unprompted emotional questions and sustain personal dialogue. Customer service, education, productivity and similar software, some game features and voice assistants are excluded",
+   "law": "SB 1546 (2026), AI companions",
+   "article": "SB 1546 §1(5)",
+   "status": "adopted, applies 2027-01-01",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261217173140id_/https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2026orLaw0085.pdf",
+   "quote": "The number of times during the calendar",
+   "read": "2026-12-29",
+   "note": "Oregon Laws 2026, chapter 85, read at the Internet Archive (copy of 17 December 2026); oregonlegislature.gov did not respond."
+  },
+  {
+   "topic": "ai",
+   "rule": "A non-human entity, AI agents included, may not use nursing titles such as RN, LPN, NP, CRNA, CNS, APRN, CNA or CMA.",
+   "applies_to": "Anyone deploying software or AI that presents itself to people",
+   "law": "Nursing titles, ORS 678.027 (HB 2748, 2025)",
+   "article": "ORS 678.027",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/2026id_/https://www.oregonlegislature.gov/bills_laws/ors/ors678.html",
+   "quote": "including but not limited to an agent powered by artificial",
+   "read": "2026-12-29",
+   "note": "Official 2025 Edition read at the Internet Archive; enacted as Oregon Laws 2025, chapter 378."
   }
  ],
  "opinions": [
@@ -785,20 +864,12 @@
  "none_found": [],
  "not_read": [
   {
-   "topic": "ai",
-   "tried": [
-    "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2026orlaw0085.pdf",
-    "https://legiscan.com/OR/bill/SB1546/2026"
-   ],
-   "why": "Official text of SB 1546 did not load (no connection; legiscan refused). HB 2748 (2025, AI posing as a nurse) was only seen in a secondary summary."
-  },
-  {
    "topic": "consumer-act",
    "tried": [
     "https://www.oregonlegislature.gov/bills_laws/ors/ors646.html",
-    "https://olis.oregonlegislature.gov/liz/2026R1/Downloads/MeasureDocument/SB1587"
+    "Internet Archive copies of 2026 Oregon Laws chapters"
    ],
-   "why": "Official site did not respond, so 2026 session laws amending these chapters were not checked, including SB 1587 (data brokers and public bodies). Attorney General rules (OAR) not read."
+   "why": "Attorney General rules (OAR) were not read. Of 2026 session laws, 57 chapters with an Internet Archive copy were searched, not the rest, so a 2026 amendment may be missing."
   }
  ]
 }

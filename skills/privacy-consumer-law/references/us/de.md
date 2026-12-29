@@ -6,7 +6,7 @@ Authorities: [Delaware Department of Justice, Consumer Protection Unit](https://
 
 **What surprises here**
 
-- From 1 January 2027 the privacy act applies from 10,000 Delaware consumers (was 35,000), covers buyers of personal data, and counts inferences as sensitive data.
+- From 1 January 2027 the privacy act applies from 10,000 Delaware consumers (was 35,000), reaches third parties that get data from a controller, and counts inferences as sensitive data.
 - Privacy act has no private action; the 60-day guaranteed cure period ended on 31 December 2025.
 - A spa or gym contract longer than 3 months needs registration with the state, a 3-business-day exit, an online cancel link and lasts at most 36 months.
 - A telemarketed sale is final only 7 business days after the customer gets written notice.
@@ -31,7 +31,7 @@ Authorities: [Delaware Department of Justice, Consumer Protection Unit](https://
   - Who: Businesses targeting Delaware and buyers of personal data
   - Law: Delaware Personal Data Privacy Act, 6 Del. C. ch. 12D, 12D-103(a) (from 1 Jan 2027) · [official text](https://delcode.delaware.gov/title6/c012d/index.html), read 2026-12-29
   - «(1) Controlled or processed the personal data of not less than 10,000 consumers, excluding personal data controlled or processed solely for the purpose of completing a payment transaction.»
-  - Note: Amended by 85 Del. Laws c. 463 (HB 380). The same law narrows the financial-institution and HIPAA-related exemptions.
+  - Note: Amended by 85 Del. Laws c. 463 (HB 380). From 2027 the entity exemption for GLBA financial institutions is replaced by a list (banks, credit unions, insurers, broker-dealers, advisers); GLBA-covered data stays exempt.
 - Answer a rights request within 45 days; one 45-day extension with notice and reason. `us/de/delaware-personal-data-privacy/12D-104(c)(1)`
   - Who: Controllers and processors above the thresholds
   - Law: Delaware Personal Data Privacy Act, 6 Del. C. ch. 12D, 12D-104(c)(1) · [official text](https://delcode.delaware.gov/title6/c012d/index.html), read 2026-12-29
@@ -60,6 +60,25 @@ Authorities: [Delaware Department of Justice, Consumer Protection Unit](https://
   - Who: Controllers and processors above the thresholds
   - Law: Delaware Personal Data Privacy Act, 6 Del. C. ch. 12D, 12D-106(a)(10)-(11) (from 1 Jan 2027) · [official text](https://delcode.delaware.gov/title6/c012d/index.html), read 2026-12-29
   - «Reasonable due diligence involves, at a minimum, assessing the third party through the use of questionnaires and review of relevant documents»
+- Publish a clear privacy notice: data categories, purposes, how to use rights and appeal, categories shared, categories of third parties, and an online contact. **[in force, changes 2027-01-01]** `us/de/6-del-c-ch-12d-delaware-personal/6-Del.C.-12D-106(c)`
+  - Who: Controllers and processors above the thresholds
+  - Law: 6 Del. C. ch. 12D (Delaware Personal Data Privacy Act), 6 Del.C. 12D-106(c) · [official text](https://delcode.delaware.gov/title6/c012d/index.html), read 2026-12-29
+  - «A controller shall provide consumers with a reasonably accessible, clear, and meaningful privacy notice that includes all of the following»
+  - Note: The notice duty itself is already in force; the product-specific wording and rights description start in 2027.
+- From 2027 the privacy notice must also be specific to the product or service, identify the controller and describe the consumer rights. **[adopted, applies 2027-01-01]** `us/de/6-del-c-ch-12d-delaware-personal/12D-106(c)`
+  - Who: Controllers and processors above the thresholds
+  - Law: 6 Del. C. ch. 12D (Delaware Personal Data Privacy Act), 12D-106(c) · [official text](https://delcode.delaware.gov/title6/c012d/index.html), read 2026-12-29
+  - «A controller shall provide consumers with a reasonably accessible, clear, and meaningful privacy notice reasonably particular to the product or service offered to the consumer»
+  - Note: The notice duty itself is already in force; the product-specific wording and rights description start in 2027.
+- From 2027 the opt-out of profiling covers any automated decision with legal or similarly significant effects, not only solely automated ones. **[adopted, applies 2027-01-01]** `us/de/6-del-c-ch-12d-delaware-personal/12D-104(a)(6)c.-(from-1-Jan-2027)`
+  - Who: Controllers and processors above the thresholds
+  - Law: 6 Del. C. ch. 12D (Delaware Personal Data Privacy Act), 12D-104(a)(6)c. (from 1 Jan 2027) · [official text](https://delcode.delaware.gov/title6/c012d/index.html), read 2026-12-29
+  - «Profiling in furtherance of automated decisions that produce legal or similarly significant effects concerning the consumer.»
+- From 2027, if you give a third party a report used for a significant decision, contract it to give adverse-action notices and human review where feasible, and answer a resident's request for the data, sources and recipients within 30 days. **[adopted, applies 2027-01-01]** `us/de/6-del-c-ch-12d-delaware-personal/12D-106(f)-(from-1-Jan-2027)`
+  - Who: Controllers disclosing such reports; FCRA consumer reports excluded
+  - Law: 6 Del. C. ch. 12D (Delaware Personal Data Privacy Act), 12D-106(f) (from 1 Jan 2027) · [official text](https://delcode.delaware.gov/title6/c012d/index.html), read 2026-12-29
+  - «A controller disclosing to any third party a report for use in connection with any decision that produces legal or similarly significant effects concerning a resident must»
+  - Note: For this duty employee data is not exempt (12D-103(c)(11)a.).
 - *Opinion, not law.* After HB 380, which duties bind a third party that buys personal data but is below the volume thresholds? Alan Friel (Squire Patton Boggs, 2026-09-16): Only the third-party duties of 12D-107A; controller duties apply only if the thresholds are met, though the act should have said so plainly. They also flag as unclear whether notices must be product-specific. [Amendments to Delaware’s Consumer Privacy Law Deepen the Morass of State Privacy Regulation](https://www.privacyworld.blog/2026/09/amendments-to-delawares-consumer-privacy-law-deepen-the-morass-of-state-privacy-regulation/)
 
 ## sensitive-data
@@ -81,6 +100,10 @@ Authorities: [Delaware Department of Justice, Consumer Protection Unit](https://
   - Who: Controllers and processors above the thresholds
   - Law: Delaware Personal Data Privacy Act, 6 Del. C. ch. 12D, 12D-106(a)(4) (until 31 Dec 2026) · [official text](https://delcode.delaware.gov/title6/c012d/index.html), read 2026-12-29
   - «Not process sensitive data concerning a consumer without obtaining the consumer’s consent»
+- Give a way to withdraw consent at least as easy as giving it, and stop processing as soon as practicable, at most 15 days after the request. `us/de/6-del-c-ch-12d-delaware-personal/12D-106(a)(6)`
+  - Who: Controllers and processors above the thresholds
+  - Law: 6 Del. C. ch. 12D (Delaware Personal Data Privacy Act), 12D-106(a)(6) · [official text](https://delcode.delaware.gov/title6/c012d/index.html), read 2026-12-29
+  - «Provide an effective mechanism for a consumer to revoke the consumer’s consent under this section that is at least as easy as the mechanism by which the consumer provided the consumer’s consent»
 
 ## minors-privacy
 
@@ -100,10 +123,14 @@ Authorities: [Delaware Department of Justice, Consumer Protection Unit](https://
   - Who: Controllers and processors above the thresholds
   - Law: Delaware Personal Data Privacy Act, 6 Del. C. ch. 12D, 12D-106(a)(7) (until 31 Dec 2026) · [official text](https://delcode.delaware.gov/title6/c012d/index.html), read 2026-12-29
   - «Not process the personal data of a consumer for purposes of targeted advertising, or sell the consumer’s personal data without the consumer’s consent, under circumstances where a controller has actual knowledge or wilfully disregards that the consumer is at least 13 years of age but younger than 18»
+- If you actually know a user is a child (under 18), do not target ads for the listed goods (alcohol, tobacco, gambling, tanning and others) at them using their own profile, activity or location. `us/de/6-del-c-ch-12c-online-privacy/1204C(b)`
+  - Who: Operators of any site or app that knows a user is under 18
+  - Law: 6 Del. C. ch. 12C (Online Privacy and Protection Act), 1204C(b) · [official text](https://delcode.delaware.gov/title6/c012c/index.html), read 2026-12-29
+  - «may not market or advertise a product or service described in subsection (f) of this section to that child, if the marketing or advertising is directed to the child based upon information specific to that child»
 
 ## minors-online
 
-- A site or app directed to children (under 18) may not advertise alcohol, tobacco, firearms, lottery and gambling, tattoos, piercing, tanning, sexual material and other listed goods. `us/de/delaware-online-privacy-and/1204C(a)`
+- A site or app directed to children (under 18) may not advertise alcohol, tobacco, firearms, lottery and gambling, tattoos, piercing, tanning, sexual material and other listed goods on it. `us/de/delaware-online-privacy-and/1204C(a)`
   - Who: Operators of services predominantly aimed at under-18s
   - Law: Delaware Online Privacy and Protection Act, 6 Del. C. ch. 12C, 1204C(a) · [official text](https://delcode.delaware.gov/title6/c012c/index.html), read 2026-12-29
   - «An operator of an internet website, online or cloud computing service, online application, or mobile application directed to children may not market or advertise a product or service described in subsection (f)»
@@ -167,7 +194,7 @@ Authorities: [Delaware Department of Justice, Consumer Protection Unit](https://
   - Who: Operators of commercial sites and apps, any size
   - Law: Delaware Online Privacy and Protection Act, 6 Del. C. ch. 12C, 1205C(a) · [official text](https://delcode.delaware.gov/title6/c012c/index.html), read 2026-12-29
   - «An operator shall be in violation of this subsection only if the operator fails to make its privacy policy conspicuously available within 30 days after being notified of noncompliance.»
-- The policy must say how the operator answers Do Not Track signals, if it tracks across sites, and whether others can track users on its service. `us/de/delaware-online-privacy-and/1205C(b)(5)`
+- The policy must give its effective date, how you announce changes, how you answer Do Not Track signals if you track across sites, and whether others can track users on your service. `us/de/delaware-online-privacy-and/1205C(b)(5)`
   - Who: Same
   - Law: Delaware Online Privacy and Protection Act, 6 Del. C. ch. 12C, 1205C(b)(5) · [official text](https://delcode.delaware.gov/title6/c012c/index.html), read 2026-12-29
   - «Disclose how the operator responds to web browser “do not track” signals»
@@ -179,10 +206,15 @@ Authorities: [Delaware Department of Justice, Consumer Protection Unit](https://
   - Who: Anyone recording or intercepting communications
   - Law: Delaware wiretap law, 11 Del. C. ch. 24, 2402(c)(4) · [official text](https://delcode.delaware.gov/title11/c024/sc01/index.html), read 2026-12-29
   - «where the person is a party to the communication or where one of the parties to the communication has given prior consent to the interception»
+  - Note: Title 11 § 1335(a)(4) separately makes it a crime to intercept a private message without the consent of all parties, "except as authorized by law". Courts are reported to apply the one-party rule of 2402 (not checked here): to be safe ask everyone before recording.
 - A person unlawfully intercepted may sue for actual damages, at least $100 a day or $1,000, plus punitive damages and fees. `us/de/delaware-wiretap-law-11-del-c-ch/2409(a)`
   - Who: Private claimants
   - Law: Delaware wiretap law, 11 Del. C. ch. 24, 2409(a) · [official text](https://delcode.delaware.gov/title11/c024/sc01/index.html), read 2026-12-29
   - «Actual damages, but not less than liquidated damages computed at the rate of $100 a day for each day of violation or $1,000, whichever is higher»
+- An employer may not ask an employee or applicant for personal social media passwords, make them log in in its presence, add contacts or change privacy settings; investigations of misconduct are a limited exception. `us/de/19-del-c-709a/709A(b)`
+  - Who: Employers in Delaware
+  - Law: 19 Del. C. 709A, 709A(b) · [official text](https://delcode.delaware.gov/title19/c007/sc01/index.html), read 2026-12-29
+  - «An employer shall not require or request an employee or applicant to do any of the following: (1) Disclose a username or password for the purpose of enabling the employer to access personal social media.»
 
 ## data-brokers
 
@@ -210,7 +242,7 @@ Authorities: [Delaware Department of Justice, Consumer Protection Unit](https://
 
 ## memberships
 
-- A spa must be registered before offering or signing any contract; each location registers separately. `us/de/delaware-health-spa-regulation-6/4203(a)`
+- A spa must register before offering or signing any contract, renew yearly and pay an annual fee of $1,000 to $8,000; each location registers separately unless members can use another within 15 miles. `us/de/delaware-health-spa-regulation-6/4203(a)`
   - Who: Health spas (exercise, fitness, weight control) selling contracts over 3 months; not member-owned clubs, self-defence schools, qualifying nonprofits, public bodies or schools
   - Law: Delaware Health Spa Regulation, 6 Del. C. ch. 42, 4203(a) · [official text](https://delcode.delaware.gov/title6/c042/index.html), read 2026-12-29
   - «It shall be unlawful for any health spa to offer, advertise, or execute or cause to be executed by the buyer any health spa contract in this State unless»
@@ -243,6 +275,10 @@ Authorities: [Delaware Department of Justice, Consumer Protection Unit](https://
   - Law: Delaware Health Spa Regulation, 6 Del. C. ch. 42, 4212, 4219 · [official text](https://delcode.delaware.gov/title6/c042/index.html), read 2026-12-29
   - «If damages are awarded to the aggrieved party, such damages shall be triple the amount of the actual damages proved plus reasonable attorney fees.»
   - Note: 4212 makes a non-complying contract voidable; 4206 prescribes a 10-point bold cancellation notice.
+- A contract a health spa got with false or misleading information or advertising is void. `us/de/6-del-c-ch-42-health-spa/4211`
+  - Who: Health spas
+  - Law: 6 Del. C. ch. 42 (Health Spa Regulation), 4211 · [official text](https://delcode.delaware.gov/title6/c042/index.html), read 2026-12-29
+  - «Any health spa contract entered into by the buyer upon any false or misleading information, representation, notice or advertisement of the health spa or the health spa’s agents shall be void and unenforceable.»
 
 ## cooling-off
 
@@ -267,11 +303,12 @@ Authorities: [Delaware Department of Justice, Consumer Protection Unit](https://
   - Who: All businesses
   - Law: Delaware Uniform Deceptive Trade Practices Act, 6 Del. C. ch. 25, subch. III, 2532(a)(11) · [official text](https://delcode.delaware.gov/title6/c025/sc03/index.html), read 2026-12-29
   - «Makes false or misleading statements of fact concerning the reasons for, existence of, or amounts of, price reductions»
+- No national rule found. No surveillance pricing law was enacted: the substitute stayed 'Out of Committee 6/18/26' and the General Assembly has ended, so it lapsed. It would have banned individualised pricing from surveillance data from 2027. Looked in: [1](l), [2](e), [3](g), [4](i), [5](s), [6](.), [7](d), [8](e), [9](l), [10](a), [11](w), [12](a), [13](r), [14](e), [15](.), [16](g), [17](o), [18](v), [19]( ), [20](b), [21](i), [22](l), [23](l), [24]( ), [25](p), [26](a), [27](g), [28](e), [29]( ), [30](a), [31](n), [32](d), [33]( ), [34](t), [35](e), [36](x), [37](t), [38]( ), [39](o), [40](f), [41]( ), [42](H), [43](o), [44](u), [45](s), [46](e), [47]( ), [48](S), [49](u), [50](b), [51](s), [52](t), [53](i), [54](t), [55](u), [56](t), [57](e), [58]( ), [59](1), [60]( ), [61](f), [62](o), [63](r), [64]( ), [65](H), [66](B), [67]( ), [68](4), [69](5), [70](3), [71]( ), [72]((), [73](1), [74](5), [75](3), [76](r), [77](d), [78]( ), [79](G), [80](e), [81](n), [82](e), [83](r), [84](a), [85](l), [86]( ), [87](A), [88](s), [89](s), [90](e), [91](m), [92](b), [93](l), [94](y), [95]()), [96](,), [97]( ), [98](r), [99](e), [100](a), [101](d), [102]( ), [103](2), [104](9), [105]( ), [106](D), [107](e), [108](c), [109](e), [110](m), [111](b), [112](e), [113](r), [114]( ), [115](2), [116](0), [117](2), [118](6)
 
 ## gift-cards
 
-- A seller of open-loop gift cards (usable at third parties) must post a scam warning where the cards are displayed or sold. No Delaware rule on expiry or fees was found in Title 6. `us/de/6-del-c-ch-25l-gift-card-fraud/2501L(b)`
-  - Who: Sellers of gift cards honoured at third-party locations
+- A seller of physical open-loop gift cards (usable at third parties) must post a scam warning where the cards are displayed or sold. No Delaware rule on expiry or fees was found in Title 6. `us/de/6-del-c-ch-25l-gift-card-fraud/2501L(b)`
+  - Who: Sellers of physical (tangible) gift cards honoured at third-party locations
   - Law: 6 Del. C. ch. 25L, Gift Card Fraud, 2501L(b) · [official text](https://delcode.delaware.gov/title6/c025l/index.html), read 2026-12-29
   - «unless the seller displays a conspicuous notice at or near where the gift card is physically displayed»
 
@@ -301,10 +338,11 @@ Authorities: [Delaware Department of Justice, Consumer Protection Unit](https://
 
 ## consumer-act
 
-- Deception, false promise, unfair practice or omission of a material fact in selling, leasing or advertising anything is unlawful, whether or not anyone was misled. `us/de/delaware-consumer-fraud-act-6/2513(a)`
+- Deception, false promise, unfair practice, or omitting a material fact so that others rely on it, in selling, leasing or advertising anything, is unlawful, even if nobody was misled. `us/de/delaware-consumer-fraud-act-6/2513(a)`
   - Who: All businesses
   - Law: Delaware Consumer Fraud Act, 6 Del. C. ch. 25, subch. II, 2513(a) · [official text](https://delcode.delaware.gov/title6/c025/sc02/index.html), read 2026-12-29
   - «whether or not any person has in fact been misled, deceived, or damaged thereby, is an unlawful practice.»
+  - Note: Does not reach advertising that is subject to and complies with FTC rules (2513(b)(2)), or matters under the Public Service or Insurance Commission.
 - Civil penalty up to $10,000 per wilful violation, recovered by the Attorney General. `us/de/delaware-consumer-fraud-act-6/2522(b)`
   - Who: All businesses
   - Law: Delaware Consumer Fraud Act, 6 Del. C. ch. 25, subch. II, 2522(b) · [official text](https://delcode.delaware.gov/title6/c025/sc02/index.html), read 2026-12-29
@@ -313,10 +351,14 @@ Authorities: [Delaware Department of Justice, Consumer Protection Unit](https://
   - Who: Private claimants
   - Law: Delaware Consumer Fraud Act, 6 Del. C. ch. 25, subch. II, 2525(a) · [official text](https://delcode.delaware.gov/title6/c025/sc02/index.html), read 2026-12-29
   - «A private cause of action shall be available to any victim of a violation of this subchapter.»
-- Damages awarded under common law or another statute for this conduct are trebled. `us/de/delaware-uniform-deceptive-trade/2533(c)`
+- For a deceptive trade practice under section 2532, damages awarded under common law or another statute are trebled; injunctions are available without proof of loss or intent. `us/de/delaware-uniform-deceptive-trade/2533(c)`
   - Who: Private claimants
   - Law: Delaware Uniform Deceptive Trade Practices Act, 6 Del. C. ch. 25, subch. III, 2533(c) · [official text](https://delcode.delaware.gov/title6/c025/sc03/index.html), read 2026-12-29
   - «such damages awarded shall be treble the amount of the actual damages proved.»
+- Since July 2026 the fraud act also reaches unfair or deceptive conduct after the sale, such as in billing or collection, not only in the offer. `us/de/6-del-c-ch-25-consumer-fraud-act/2513(c)`
+  - Who: All businesses
+  - Law: 6 Del. C. ch. 25 (Consumer Fraud Act), as amended by 85 Del. Laws c. 362 (SB 297), 2513(c) · [official text](https://delcode.delaware.gov/title6/c025/sc02/index.html), read 2026-12-29
+  - «“in connection with” includes any unfair or deceptive conduct, as enumerated in subsection (a) of this section, that occurs before, during, or after the sale»
 
 ## ai
 

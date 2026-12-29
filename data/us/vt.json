@@ -53,7 +53,7 @@
   },
   {
    "topic": "comprehensive-privacy",
-   "rule": "Consumers may access, correct, delete, port, opt out of ads, sale and certain profiling and get a list of buyers; answer within 45 days, extendable by 45, with an appeal.",
+   "rule": "Consumers may access, correct, delete, port, opt out of ads, sale and certain profiling, and get a list of third parties their data was sold to; answer within 45 days, extendable by 45, with an appeal.",
    "applies_to": "Controllers",
    "law": "Vermont Data Privacy and Online Surveillance Act (Act 145 of 2026)",
    "article": "9 V.S.A. 2415d",
@@ -89,7 +89,7 @@
   },
   {
    "topic": "sensitive-data",
-   "rule": "No one may sell consumer health data without consent, geofence within 1,850 feet of health facilities, or give access without confidentiality duties; no size threshold applies.",
+   "rule": "Consumer health data: no sale without consent, no geofence within 1,850 feet of health facilities to identify, track or message people about it, no access without confidentiality duties. No size threshold.",
    "applies_to": "Every business handling consumer health data",
    "law": "Vermont Data Privacy and Online Surveillance Act (Act 145 of 2026)",
    "article": "9 V.S.A. 2415k",
@@ -197,7 +197,7 @@
   },
   {
    "topic": "auto-renewal",
-   "rule": "A contract of one year or more renewing for over a month needs bold clear terms, a separate affirmative opt-in to renewal, and notice 30 to 60 days before renewal or cancellation deadline.",
+   "rule": "A contract of one year or more renewing for over a month needs bold clear terms, a separate affirmative opt-in to renewal, and notice 30 to 60 days before renewal or cancellation deadline; banks, credit unions and insurance are excluded.",
    "applies_to": "Consumer contracts except financial institutions and insurance",
    "law": "Vermont Consumer Protection Act",
    "article": "9 V.S.A. 2454a(a)",
@@ -205,7 +205,8 @@
    "source": "official",
    "url": "https://legislature.vermont.gov/statutes/fullchapter/09/063",
    "quote": "in addition to accepting the contract, the consumer takes an affirmative action to opt in to the automatic renewal provision",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Does not apply to financial institutions, credit unions or insurance contracts (2454a(d), seen in a FindLaw copy current as of 1 January 2024 through a fetch tool)."
   },
   {
    "topic": "auto-renewal",
@@ -268,6 +269,18 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "memberships",
+   "rule": "A buyer may cancel a third-party discount membership until midnight of the 30th day after consenting to be charged; refund in full within 10 days.",
+   "applies_to": "Third-party discount membership sellers",
+   "law": "Vermont Consumer Protection Act",
+   "article": "9 V.S.A. 2470ee(a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.vermont.gov/statutes/fullchapter/09/063",
+   "quote": "a consumer may cancel the purchase of a third-party discount membership program until midnight on the 30th day after the date the consumer has given express informed consent",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "pricing",
    "rule": "During a Governor-declared market emergency (and 7 days before), selling petroleum or heating fuel at an unconscionably high price is unfair and deceptive.",
    "applies_to": "Fuel businesses",
@@ -281,7 +294,7 @@
   },
   {
    "topic": "marketing",
-   "rule": "Telemarketers must register before soliciting Vermont numbers; calls breaking the federal Do Not Call rules are barred.",
+   "rule": "Telemarketers must register first (businesses already registered with the Secretary of State, certain regulators or financial institutions are not telemarketers); nobody may call in breach of federal Do Not Call rules.",
    "applies_to": "Telephone solicitors",
    "law": "Vermont Consumer Protection Act",
    "article": "9 V.S.A. 2464a(b)",
@@ -317,7 +330,7 @@
   },
   {
    "topic": "gift-cards",
-   "rule": "Paid value is valid at least 5 years from issue or last load; show dates, or the certificate never expires; after expiry, unused paid value is returned on request.",
+   "rule": "Paid value is valid at least 5 years from issue or last load; show dates, or the card never expires; after expiry, unused paid value is returned on request. Free promotional cards follow separate disclosure rules.",
    "applies_to": "Gift certificate issuers",
    "law": "Vermont Gift Certificate Law",
    "article": "8 V.S.A. 2702",
@@ -325,7 +338,8 @@
    "source": "official",
    "url": "https://legislature.vermont.gov/statutes/fullchapter/08/081",
    "quote": "The paid value of a gift certificate sold or offered to be sold shall be valid for not less than five years after its date of issuance",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Exceptions (2701, 2702a and the section listing excluded cards): free loyalty or promotional cards with the required disclosures, prepaid calling cards, season passes, payroll cards, some donated certificates."
   },
   {
    "topic": "gift-cards",
@@ -337,7 +351,8 @@
    "source": "official",
    "url": "https://legislature.vermont.gov/statutes/fullchapter/08/081",
    "quote": "Dormancy fees, latency fees, issuance fees, redemption fees, or any other administrative fees or service charges in connection with a gift certificate are prohibited.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Free loyalty or promotional cards that meet 8 V.S.A. 2702a are treated separately."
   },
   {
    "topic": "gift-cards",
@@ -365,7 +380,7 @@
   },
   {
    "topic": "breach",
-   "rule": "Give the Attorney General (or Financial Regulation for its licensees) a preliminary notice within 14 business days, or when consumers are told if sooner.",
+   "rule": "Give the Attorney General (or Financial Regulation for its licensees) a preliminary notice within 14 business days, or when consumers are told if sooner; firms that pre-swore their security procedures notify before telling consumers.",
    "applies_to": "Data collectors",
    "law": "Vermont Security Breach Notice Act",
    "article": "9 V.S.A. 2435(b)(3)",
@@ -446,7 +461,7 @@
    "url": "https://legislature.vermont.gov/statutes/fullchapter/09/062",
    "quote": "that generates a majority of its annual revenue from online services",
    "read": "2026-12-29",
-   "note": "NetChoice sued the Attorney General in federal court in November 2026 and moved to enjoin the Act; no ruling found (press reports, docket not read)."
+   "note": "NetChoice v. Clark (D. Vt. 2:26-cv-00444): filed 24 November 2026, preliminary injunction sought 15 December; no ruling found on 29 December (press reports, docket not read)."
   },
   {
    "topic": "minors-online",
@@ -459,7 +474,7 @@
    "url": "https://legislature.vermont.gov/statutes/fullchapter/09/062",
    "quote": "A covered business that processes a covered minor’s data in any capacity owes a minimum duty of care to the covered minor.",
    "read": "2026-12-29",
-   "note": "NetChoice sued the Attorney General in federal court in November 2026 and moved to enjoin the Act; no ruling found (press reports, docket not read)."
+   "note": "NetChoice v. Clark (D. Vt. 2:26-cv-00444): filed 24 November 2026, preliminary injunction sought 15 December; no ruling found on 29 December (press reports, docket not read)."
   },
   {
    "topic": "minors-online",
@@ -472,7 +487,7 @@
    "url": "https://legislature.vermont.gov/statutes/fullchapter/09/062",
    "quote": "A covered business shall configure all default privacy settings provided to a covered minor",
    "read": "2026-12-29",
-   "note": "NetChoice sued the Attorney General in federal court in November 2026 and moved to enjoin the Act; no ruling found (press reports, docket not read)."
+   "note": "NetChoice v. Clark (D. Vt. 2:26-cv-00444): filed 24 November 2026, preliminary injunction sought 15 December; no ruling found on 29 December (press reports, docket not read)."
   },
   {
    "topic": "minors-online",
@@ -485,7 +500,7 @@
    "url": "https://legislature.vermont.gov/statutes/fullchapter/09/062",
    "quote": "send push notifications to a covered minor between 12:00 midnight and 6:00 a.m.",
    "read": "2026-12-29",
-   "note": "NetChoice sued the Attorney General in federal court in November 2026 and moved to enjoin the Act; no ruling found (press reports, docket not read)."
+   "note": "NetChoice v. Clark (D. Vt. 2:26-cv-00444): filed 24 November 2026, preliminary injunction sought 15 December; no ruling found on 29 December (press reports, docket not read)."
   },
   {
    "topic": "minors-online",
@@ -498,11 +513,11 @@
    "url": "https://legislature.vermont.gov/statutes/fullchapter/09/062",
    "quote": "immediately upon determining whether a user is a covered minor, delete any personal data collected of that user for age assurance",
    "read": "2026-12-29",
-   "note": "NetChoice sued the Attorney General in federal court in November 2026 and moved to enjoin the Act; no ruling found (press reports, docket not read)."
+   "note": "NetChoice v. Clark (D. Vt. 2:26-cv-00444): filed 24 November 2026, preliminary injunction sought 15 December; no ruling found on 29 December (press reports, docket not read)."
   },
   {
    "topic": "tracking-notice",
-   "rule": "Employers may not require social media credentials, unlocked devices, access in their presence, content or privacy setting changes; limited investigation exceptions.",
+   "rule": "Employers may not require or ask for social media credentials, unlocked devices, access in their presence, content or privacy setting changes, or require contacts to be added; employers may ask for specific content for legal duties or certain investigations.",
    "applies_to": "Employers and applicants",
    "law": "Vermont social media account privacy law",
    "article": "21 V.S.A. 495l(b)",
@@ -535,6 +550,19 @@
    "url": "https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT156/ACT156%20As%20Enacted.pdf",
    "quote": "shall not provide, advertise, or otherwise offer",
    "read": "2026-12-29"
+  },
+  {
+   "topic": "biometrics",
+   "rule": "Companies selling genetic testing direct to consumers need express consent to use genetic data and separate consent for uses beyond the test; consumers may sue after giving notice and a chance to cure. Separate from the 2028 privacy law.",
+   "applies_to": "Direct-to-consumer genetic testing companies and firms handling their data; HIPAA and research exemptions",
+   "law": "Vermont genetic information privacy act (Act 135, H.639)",
+   "article": "9 V.S.A. 2421a-2421d",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT135/ACT135%20As%20Enacted.pdf",
+   "quote": "the storage of a consumer’s biological sample after the initial testing requested by the consumer has been fulfilled",
+   "read": "2026-12-29",
+   "note": "Read in Act 135 as enacted (in force 1 July 2026). Consumers may sue after giving notice and 30 days to cure."
   }
  ],
  "opinions": [

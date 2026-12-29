@@ -7,7 +7,7 @@ Authorities: [Office of the Attorney General of Virginia, Consumer Protection Se
 **What surprises here**
 
 - Consumer Data Protection Act applies only from 100,000 consumers a year (or 25,000 with over half of revenue from sales); attorney general only, 30-day cure still in the text.
-- From 1 July 2026 precise geolocation may not be sold at all, even with consent.
+- Precise geolocation may not be sold at all, even with consent. Reproductive or sexual health information needs consent from any business, and consumers can sue.
 - A one-hour-a-day limit on social media for under-16s is in the code but blocked for NetChoice members by a federal court.
 - Automatic renewals: cancellation as easy as sign-up, no forced talk with an agent; small businesses count as consumers.
 - Health clubs: 3 business days to cancel, 36-month cap unless conditions, cancellation for 30 days of physical inability.
@@ -30,11 +30,11 @@ Authorities: [Office of the Attorney General of Virginia, Consumer Protection Se
   - Who: Entity and data exemptions
   - Law: Virginia Consumer Data Protection Act, Va. Code § 59.1-575 et seq., 59.1-576(B)-(C) · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter53/), read 2026-12-29
   - «(iv) nonprofit organization; or (v) institution of higher education.»
-- Rights to access, correct, delete, portability and opt-out of targeted advertising, sale and significant-effect profiling; parents act for children under 13. `us/va/virginia-consumer-data/59.1-577(A)`
+- Residents may ask to access, correct, delete and get a portable copy of their data, and opt out of targeted advertising, sale and significant-effect profiling. A parent acts for a child under 13. Waivers of these rights are void. `us/va/virginia-consumer-data/59.1-577(A)`
   - Who: Controllers
   - Law: Virginia Consumer Data Protection Act, Va. Code § 59.1-575 et seq., 59.1-577(A) · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter53/), read 2026-12-29
   - «To opt out of the processing of the personal data for purposes of (i) targeted advertising, (ii) the sale of personal data»
-- Answer within 45 days, extendable once by 45; offer an appeal and answer it within 60 days. `us/va/virginia-consumer-data/59.1-577(B)-(C)`
+- Answer within 45 days (one 45-day extension if needed, announced in time). Answers are free up to twice a year. Explain any refusal, offer an appeal, answer it within 60 days and say how to complain to the attorney general. `us/va/virginia-consumer-data/59.1-577(B)-(C)`
   - Who: Controllers
   - Law: Virginia Consumer Data Protection Act, Va. Code § 59.1-575 et seq., 59.1-577(B)-(C) · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter53/), read 2026-12-29
   - «within 45 days of receipt of the request submitted pursuant to the methods described in subsection A. The response period may be extended once by 45 additional days»
@@ -57,30 +57,39 @@ Authorities: [Office of the Attorney General of Virginia, Consumer Protection Se
   - Who: Genetic testing companies
   - Law: Genetic Data Privacy, Va. Code § 59.1-593 et seq., 59.1-596(B) · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter56/), read 2026-12-29
   - «Every direct-to-consumer genetic testing company shall obtain a consumer's express consent for the collection, use, and disclosure of the consumer's genetic data»
+- Do not obtain, disclose, sell or spread identifiable reproductive or sexual health information (including pregnancy, menstruation, contraception, sexual activity, related location or inferences) without the consumer's consent. Since 1 July 2025; consumers can sue. `us/va/virginia-consumer-protection-act/59.1-200(A)(85)-59.1-198`
+  - Who: Suppliers in consumer transactions, of any size; HIPAA data, health records and GLBA data excluded
+  - Law: Virginia Consumer Protection Act, § 59.1-196 et seq., 59.1-200(A)(85), 59.1-198 · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter17/), read 2026-12-29
+  - «Obtaining, disclosing, selling, or disseminating any personally identifiable reproductive or sexual health information without the consent of the consumer.»
+  - Note: Added by 2025 legislation (SB 754). It has no size threshold, unlike the Consumer Data Protection Act. Banks and other bodies listed in § 59.1-199 are outside the whole Consumer Protection Act. Private action: § 59.1-204 ($500 or actual damages).
+- Genetic testing companies must give access to and deletion of genetic data, honour revoked consent within 30 days, and never give genetic data to insurers or employers without express consent. Penalty up to $1,000 per violation, $1,000 to $10,000 if willful. `us/va/genetic-data-privacy-va-code-59/59.1-596(D)-59.1-597-59.1-599-59.1-601(D)`
+  - Who: Direct-to-consumer genetic testing companies
+  - Law: Genetic Data Privacy, Va. Code § 59.1-593 et seq., 59.1-596(D), 59.1-597, 59.1-599, 59.1-601(D) · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter56/), read 2026-12-29
+  - «honor such revocation of express consent as soon as is practicable but in all cases within 30 days of receipt of such revocation»
 
 ## minors-privacy
 
-- Known children under 13: no targeted ads, sale or significant profiling, only necessary processing and retention, and parental consent under COPPA for these. `us/va/virginia-consumer-data/59.1-578(F)`
+- Without verifiable parental consent (COPPA method), do not use a known under-13 child's data for targeted advertising, sale or significant profiling, for more than the service needs, for undisclosed incompatible purposes, or longer than needed. `us/va/virginia-consumer-data/59.1-578(F)(1)-(3)`
   - Who: Covered controllers
-  - Law: Virginia Consumer Data Protection Act, Va. Code § 59.1-575 et seq., 59.1-578(F) · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter53/), read 2026-12-29
+  - Law: Virginia Consumer Data Protection Act, Va. Code § 59.1-575 et seq., 59.1-578(F)(1), (3) · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter53/), read 2026-12-29
   - «For the purposes of (i) targeted advertising, (ii) the sale of such personal data, or (iii) profiling in furtherance of decisions that produce legal or similarly significant effects concerning a consumer»
-- Collect a child's precise location only if necessary, only as long as needed, with a signal visible throughout. `us/va/virginia-consumer-data/59.1-578(F)(2)`
+- Collect a known under-13 child's precise location only with verifiable parental consent, only if the service needs it, only as long as needed, and with a signal shown to the child throughout. `us/va/virginia-consumer-data/59.1-578(F)(2)-(3)`
   - Who: Covered controllers
-  - Law: Virginia Consumer Data Protection Act, Va. Code § 59.1-575 et seq., 59.1-578(F)(2) · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter53/), read 2026-12-29
+  - Law: Virginia Consumer Data Protection Act, Va. Code § 59.1-575 et seq., 59.1-578(F)(2)-(3) · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter53/), read 2026-12-29
   - «which signal shall be available to such known child for the entire duration of such collection»
 
 ## minors-online
 
-- Social media platforms must age-screen and limit under-16s to one hour a day per service unless a parent consents to change it. **[blocked by court]** `us/va/virginia-consumer-data/59.1-577.1(A)-(B)`
+- Social media platforms must age-screen and limit under-16s to one hour a day per service unless a parent consents to change it, and treat a user as a minor when the device signals it. A court bars enforcement against NetChoice members. **[blocked by court]** `us/va/virginia-consumer-data/59.1-577.1(A)-(C)`
   - Who: Controllers or processors operating a social media platform; blocked as to NetChoice members
-  - Law: Virginia Consumer Data Protection Act, Va. Code § 59.1-575 et seq., 59.1-577.1(A)-(B) · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter53/), read 2026-12-29
+  - Law: Virginia Consumer Data Protection Act, Va. Code § 59.1-575 et seq., 59.1-577.1(A)-(C) · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter53/), read 2026-12-29
   - «limit a minor's use of such social media platform to one hour per day, per service or application»
-  - Note: Preliminary injunction in NetChoice's favour (E.D. Va., NetChoice v. Jones), barring Virginia from enforcing the law against NetChoice members; appeal pending, No. 26-1252 (4th Cir.), as shown in NetChoice's brief filed 15 May 2026: https://netchoice.org/wp-content/uploads/2026/08/NetChoice-Opposition-Brief_CA4_VA.pdf. The order itself and any later order were not opened. The statute's text stands and the order protects members of the plaintiff only, so other platforms should not assume they are covered by it.
-- A commercial site with over 33⅓% material harmful to minors must verify users are 18; liable for damages and fees if a minor gets access. `us/va/va-code-8-01-40-5/8.01-40.5(B)-(C)`
+  - Note: Preliminary injunction for NetChoice, E.D. Va., 27 February 2026, NetChoice v. Jones, No. 1:25-cv-2067 (opinion: https://netchoice.org/wp-content/uploads/2026/02/Virginia-PI-Opinion_Granted.pdf). Appeal pending, 4th Cir. No. 26-1252: the state's requests to suspend the injunction were refused (April and August 2026) and argument was set for 28 October 2026 (https://en.wikipedia.org/wiki/NetChoice_v._Jones, not an official source). No appeal ruling found on 29 December 2026. The statute's text stands: platforms that are not NetChoice members should not assume the order covers them.
+- A commercial entity that knowingly publishes material harmful to minors on a website where it is over 33⅓% of the total must verify that users are 18, and is liable for damages and fees for a minor's access. `us/va/va-code-8-01-40-5/8.01-40.5(B)-(C)`
   - Who: Commercial websites
   - Law: Va. Code § 8.01-40.5, 8.01-40.5(B)-(C) · [official text](https://law.lis.virginia.gov/vacode/title8.01/chapter3/section8.01-40.5/), read 2026-12-29
   - «verify that any person attempting to access such material harmful to minors is 18 years of age or older»
-- *Opinion, not law.* Can a state cap under-16s' daily social media time by default unless a parent consents? Andrew Serwin (DLA Piper, 2026-03-03): The ruling shows default access limits face strict scrutiny when exemptions turn on content; future laws should rely on design, opt-in or parental-empowerment measures. The state's appeal is pending. [U.S.: Virginia’s Social Media Time‑Limit Law for Minors Blocked: Key Takeaways](https://privacymatters.dlapiper.com/2026/03/virginias-social-media-time%E2%80%91limit-law-for-minors-blocked-key-takeaways/)
+- *Opinion, not law.* Can a state cap under-16s' daily social media time by default unless a parent consents? Andrew Serwin (DLA Piper, 2026-03-03): Sees the ruling as showing that protecting children does not outweigh the First Amendment: states can still act, but with narrow measures such as design duties, opt-ins or parental controls rather than blunt time limits. [U.S.: Virginia’s Social Media Time‑Limit Law for Minors Blocked: Key Takeaways](https://privacymatters.dlapiper.com/2026/03/virginias-social-media-time%E2%80%91limit-law-for-minors-blocked-key-takeaways/)
 
 ## contract-capacity
 
@@ -126,11 +135,11 @@ Authorities: [Office of the Attorney General of Virginia, Consumer Protection Se
   - Who: Entities holding computerised data
   - Law: Va. Code § 18.2-186.6, 18.2-186.6(A) · [official text](https://law.lis.virginia.gov/vacode/title18.2/chapter6/section18.2-186.6/), read 2026-12-29
   - «4. Passport number; or 5. Military identification number.»
-- Notify the attorney general and affected residents without unreasonable delay where the breach causes or is believed likely to cause identity theft or fraud. `us/va/va-code-18-2-186-6/18.2-186.6(B)`
+- If unencrypted, unredacted data is taken and identity theft or fraud has occurred or is reasonably expected, notify the attorney general and affected residents without unreasonable delay. Also when the encryption key is involved. `us/va/va-code-18-2-186-6/18.2-186.6(B)`
   - Who: Owners or licensees of data
   - Law: Va. Code § 18.2-186.6, 18.2-186.6(B) · [official text](https://law.lis.virginia.gov/vacode/title18.2/chapter6/section18.2-186.6/), read 2026-12-29
   - «shall disclose any breach of the security of the system following discovery or notification of the breach of the security of the system to the Office of the Attorney General and any affected resident»
-- Over 1,000 persons: also notify nationwide consumer reporting agencies. Civil penalty up to $150,000 per breach; individuals may recover direct economic damages. `us/va/va-code-18-2-186-6/18.2-186.6(E)-(I)`
+- Over 1,000 persons notified at once: also tell the attorney general and nationwide consumer reporting agencies the timing and content. Civil penalty up to $150,000 per breach; individuals may recover direct economic damages. `us/va/va-code-18-2-186-6/18.2-186.6(E)-(I)`
   - Who: Same
   - Law: Va. Code § 18.2-186.6, 18.2-186.6(E), (I) · [official text](https://law.lis.virginia.gov/vacode/title18.2/chapter6/section18.2-186.6/), read 2026-12-29
   - «civil penalty not to exceed $150,000 per breach of the security of the system»
@@ -139,6 +148,14 @@ Authorities: [Office of the Attorney General of Virginia, Consumer Protection Se
   - Law: Va. Code § 32.1-127.1:05, 32.1-127.1:05(B) · [official text](https://law.lis.virginia.gov/vacode/title32.1/chapter5/section32.1-127.1:05/), read 2026-12-29
   - «to the Office of the Attorney General, the Commissioner of Health, the subject of the medical information, and any affected resident of the Commonwealth»
   - Note: Private businesses are outside this section.
+- A business that only holds data for its owner must notify the owner without unreasonable delay after discovering that personal information was accessed and acquired. `us/va/va-code-18-2-186-6/18.2-186.6(D)`
+  - Who: Processors and vendors
+  - Law: Va. Code § 18.2-186.6, 18.2-186.6(D) · [official text](https://law.lis.virginia.gov/vacode/title18.2/chapter6/section18.2-186.6/), read 2026-12-29
+  - «shall notify the owner or licensee of the information of any breach of the security of the system without unreasonable delay»
+- Employers and payroll providers must notify the attorney general when income-tax withholding data with taxpayer identification numbers is compromised and fraud is likely. `us/va/va-code-18-2-186-6/18.2-186.6(M)`
+  - Who: Employers and payroll service providers
+  - Law: Va. Code § 18.2-186.6, 18.2-186.6(M) · [official text](https://law.lis.virginia.gov/vacode/title18.2/chapter6/section18.2-186.6/), read 2026-12-29
+  - «any employer or payroll service provider that owns or licenses computerized data relating to income tax withheld»
 
 ## tracking-notice
 
@@ -198,6 +215,10 @@ Authorities: [Office of the Attorney General of Virginia, Consumer Protection Se
   - Who: Sellers
   - Law: Automatic Renewal Offers and Continuous Service Offers, Va. Code § 59.1-207.45 et seq., 59.1-207.48-.49 · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter17.8/), read 2026-12-29
   - «shall be subject to the enforcement provisions of the Virginia Consumer Protection Act»
+- Goods shipped to a Virginia consumer under a renewal or continuous service come with a shipping invoice stating the shipping charge, how to return them if returns are accepted, and how to cancel. `us/va/virginia-consumer-protection-act/59.1-200(A)(89)`
+  - Who: Suppliers shipping goods
+  - Law: Virginia Consumer Protection Act, § 59.1-196 et seq., 59.1-200(A)(89) · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter17/), read 2026-12-29
+  - «without including a shipping invoice stating (i) the amount the consumer was charged for shipping»
 
 ## memberships
 
@@ -209,30 +230,37 @@ Authorities: [Office of the Attorney General of Virginia, Consumer Protection Se
   - Who: Health clubs
   - Law: Virginia Health Club Act, Va. Code § 59.1-294 et seq., 59.1-296.1(A) · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter24/), read 2026-12-29
   - «unless each facility of the health club has been properly registered with the Commissioner at the time of the offer, advertisement, sale or execution of a health club contract»
-- Before taking more than the current month plus one, or an initiation fee over $125, file a bond or letter of credit ($10,000 to $100,000 by contract count). `us/va/virginia-health-club-act-va-code/59.1-306(A)`
+- Before taking more than the current month plus one, or an initiation fee over $125, a club files a bond or letter of credit per facility, $10,000 to $100,000 by number of contracts, capped at $300,000 overall. `us/va/virginia-health-club-act-va-code/59.1-306(A)`
   - Who: Health clubs
   - Law: Virginia Health Club Act, Va. Code § 59.1-294 et seq., 59.1-306(A) · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter24/), read 2026-12-29
   - «accepts any initiation fee in excess of $125, shall file and maintain with the Commissioner»
-- Cancel without penalty within three business days; also on relocation or closure without an alternative within five driving miles, death, or 30 days of physical inability. `us/va/virginia-health-club-act-va-code/59.1-297(A)`
+- Members cancel without penalty within three business days; also if the facility closes or moves with no comparable one within five driving miles, on death, or on 30 days of physical inability (doctor's or similar statement). `us/va/virginia-health-club-act-va-code/59.1-297(A)`
   - Who: Members
   - Law: Virginia Health Club Act, Va. Code § 59.1-294 et seq., 59.1-297(A) · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter24/), read 2026-12-29
   - «A buyer may cancel the contract without penalty within three business days of its making»
-- Refunds within 30 days of written notice, pro rata by days. `us/va/virginia-health-club-act-va-code/59.1-297.1(A)`
+  - Note: § 59.1-297(B): notice in writing by certified mail (return receipt) or personal delivery. If the contract also renews automatically, the automatic renewal law's easy cancellation duties apply as well.
+- Refund within 30 days of the written notice, pro rata by days. When a refund is due, spread any initiation fee over the longer of the contract or 12 months. `us/va/virginia-health-club-act-va-code/59.1-297.1(A)`
   - Who: Health clubs
   - Law: Virginia Health Club Act, Va. Code § 59.1-294 et seq., 59.1-297.1(A) · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter24/), read 2026-12-29
   - «All refunds for cancellation of membership shall be paid within 30 days of the health club's receipt of written notice of cancellation»
-- No contract over 36 months, unless fees are monthly, initiation at most 10 monthly fees, either side may cancel on 30 days after year one, and the fee never falls below 80% of the starting fee. `us/va/virginia-health-club-act-va-code/59.1-299`
+  - Note: Initiation fee rule: § 59.1-296.3.
+- No contract longer than 36 months including renewals, unless fees are collected monthly, the initiation fee is at most 10 monthly fees, either side may cancel on 30 days' notice after an initial term of 12 months at most, and the monthly fee never drops below 80% of the first one. `us/va/virginia-health-club-act-va-code/59.1-299`
   - Who: Health clubs
   - Law: Virginia Health Club Act, Va. Code § 59.1-294 et seq., 59.1-299 · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter24/), read 2026-12-29
   - «No health club contract shall have a duration for a period longer than thirty-six months, including any renewal period»
-- Written contract with name, address, dates, separate initiation fee and the 'Buyer's right to cancel' text; non-compliant contracts are voidable (59.1-301). `us/va/virginia-health-club-act-va-code/59.1-298`
+- Written, signed contract with copy at signing: name, address, dates, separate initiation fee, how to complain and that the Agriculture department regulates clubs, and the 'BUYER'S RIGHT TO CANCEL' text. Non-compliant contracts are voidable (59.1-301). `us/va/virginia-health-club-act-va-code/59.1-298`
   - Who: Health clubs
   - Law: Virginia Health Club Act, Va. Code § 59.1-294 et seq., 59.1-298 · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter24/), read 2026-12-29
   - «a conspicuous caption: "BUYER'S RIGHT TO CANCEL"»
+  - Note: § 59.1-304 also requires a 10-point bold notice preserving claims against any holder of the contract.
 - Every location needs a working automated external defibrillator. `us/va/virginia-health-club-act-va-code/59.1-296.2:2`
   - Who: Health clubs
   - Law: Virginia Health Club Act, Va. Code § 59.1-294 et seq., 59.1-296.2:2 · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter24/), read 2026-12-29
   - «Each health club location shall have a working automated external defibrillator.»
+- Before opening, money paid in advance stays in escrow until 30 days after opening (not required with a $100,000 bond). The contract states the opening date, at most 12 months after signing. Closing or moving needs 30 days' posted notice. `us/va/virginia-health-club-act-va-code/59.1-296.2-59.1-296.2:1(A)-(B)`
+  - Who: Health clubs
+  - Law: Virginia Health Club Act, Va. Code § 59.1-294 et seq., 59.1-296.2, 59.1-296.2:1(A)-(B) · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter24/), read 2026-12-29
+  - «shall deposit all funds received from such prepayment contracts in an account established in a financial institution»
 
 ## cooling-off
 
@@ -240,10 +268,11 @@ Authorities: [Office of the Attorney General of Virginia, Consumer Protection Se
   - Who: Sellers soliciting at homes
   - Law: Virginia Home Solicitation Sales Act, § 59.1-21.1 et seq., 59.1-21.2(A), 59.1-21.3 · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter2.1/), read 2026-12-29
   - «the buyer has the right to cancel a home solicitation sale until midnight of the third business day after the day on which the buyer signs»
+  - Note: Refunds within 10 days of cancellation (§ 59.1-21.5). No cancellation for requested emergency work once begun (§ 59.1-21.3(5)).
 
 ## pricing
 
-- Failing to disclose the total cost of a good or continuous service, with mandatory fees or charges, before agreement is a prohibited practice. `us/va/virginia-consumer-protection-act/59.1-200(A)(79)`
+- Disclose the total cost of a good or continuous service, including mandatory fees, before the consumer agrees. `us/va/virginia-consumer-protection-act/59.1-200(A)(79)`
   - Who: Suppliers
   - Law: Virginia Consumer Protection Act, § 59.1-196 et seq., 59.1-200(A)(79) · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter17/), read 2026-12-29
   - «Failing to disclose the total cost of a good or continuous service»
@@ -251,10 +280,11 @@ Authorities: [Office of the Attorney General of Virginia, Consumer Protection Se
   - Who: Suppliers in consumer transactions; special rules for some sectors
   - Law: Mandatory Fees or Surcharges, § 59.1-607 et seq., 59.1-608(A) · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter58/), read 2026-12-29
   - «without clearly and conspicuously displaying the total price, which shall include all mandatory fees or surcharges»
-- A former price may be advertised only if real (substantial sales or a reasonable recent offer), cost-plus based, or dated. `us/va/comparison-price-advertising-act/59.1-207.41`
+- Advertise a former price only if substantial sales or a real, reasonably long recent offer were made at it, it reflects the usual cost-plus markup, or you clearly state the date it applied. `us/va/comparison-price-advertising-act/59.1-207.41`
   - Who: Suppliers
   - Law: Comparison Price Advertising Act, § 59.1-207.40 et seq., 59.1-207.41 · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter17.7/), read 2026-12-29
   - «No supplier shall in any manner knowingly advertise a former price of any goods or services unless»
+  - Note: Comparing with another seller's price needs substantiation, a stated trade area and a clear statement that it is not your own price (§ 59.1-207.42).
 - No unconscionable prices for necessary goods and services during a declared disaster; no private action (59.1-529). `us/va/post-disaster-anti-price-gouging/59.1-527`
   - Who: Suppliers in the emergency area
   - Law: Post-Disaster Anti-Price Gouging Act, 59.1-527 · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter46/), read 2026-12-29
@@ -273,7 +303,7 @@ Authorities: [Office of the Attorney General of Virginia, Consumer Protection Se
 
 ## marketing
 
-- Calls and texts to Virginia numbers or residents may not go to numbers on the National Do Not Call Registry (exceptions: signed consent, established business or personal relationship). `us/va/virginia-telephone-privacy/59.1-510-59.1-514(B)`
+- Sales calls and texts to Virginia numbers or residents may not go to numbers on the National Do Not Call Registry, unless there is signed permission, a personal relationship, or a business relationship (purchase in the last 18 months or inquiry in the last 3). `us/va/virginia-telephone-privacy/59.1-510-59.1-514(B)`
   - Who: Telephone solicitors and sellers
   - Law: Virginia Telephone Privacy Protection Act, § 59.1-510 et seq., 59.1-510, 59.1-514(B) · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter44/), read 2026-12-29
   - «No telephone solicitor shall initiate, or cause to be initiated, a telephone solicitation to a telephone number on the National Do Not Call Registry»
@@ -285,6 +315,10 @@ Authorities: [Office of the Attorney General of Virginia, Consumer Protection Se
   - Who: Aggrieved persons
   - Law: Virginia Telephone Privacy Protection Act, § 59.1-510 et seq., 59.1-515(A)-(B) · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter44/), read 2026-12-29
   - «in the amount of $500 for a first violation, $1,000 for a second violation, and $5,000 for each subsequent violation»
+- Sales calls and texts only between 8 a.m. and 9 p.m. at the recipient's location unless they consented; callers give first and last name and who they call for, and transmit a working number. `us/va/virginia-telephone-privacy/59.1-511-to-59.1-513`
+  - Who: Telephone solicitors and the sellers they call for
+  - Law: Virginia Telephone Privacy Protection Act, § 59.1-510 et seq., 59.1-511 to 59.1-513 · [official text](https://law.lis.virginia.gov/vacodefull/title59.1/chapter44/), read 2026-12-29
+  - «at any time other than between 8:00 a.m. and 9:00 p.m. local time at the contacted person's location»
 
 ## consumer-act
 

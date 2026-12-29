@@ -52,12 +52,13 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Connecticut](../us/ct.md) | Unfair or deceptive acts and unfair competition are prohibited; courts follow FTC Act interpretations. | Any trade or commerce | 42-110b(a) |
 | [Connecticut](../us/ct.md) | Private and class actions for actual damages; the court may add punitive damages, attorney fees and injunctions. | Persons with ascertainable loss of money or property | 42-110g(a)-(d) |
 | [Connecticut](../us/ct.md) | In the Attorney General's action, civil penalty up to $5,000 for each wilful violation ($25,000 for breaking an injunction). | Wilful violators | 42-110o(b) |
-| [Delaware](../us/de.md) | Deception, false promise, unfair practice or omission of a material fact in selling, leasing or advertising anything is unlawful, whether or not anyone was misled. | All businesses | 2513(a) |
+| [Delaware](../us/de.md) | Deception, false promise, unfair practice, or omitting a material fact so that others rely on it, in selling, leasing or advertising anything, is unlawful, even if nobody was misled. | All businesses | 2513(a) |
 | [Delaware](../us/de.md) | Civil penalty up to $10,000 per wilful violation, recovered by the Attorney General. | All businesses | 2522(b) |
 | [Delaware](../us/de.md) | Any victim may sue privately, without waiting for the Attorney General. | Private claimants | 2525(a) |
-| [Delaware](../us/de.md) | Damages awarded under common law or another statute for this conduct are trebled. | Private claimants | 2533(c) |
+| [Delaware](../us/de.md) | For a deceptive trade practice under section 2532, damages awarded under common law or another statute are trebled; injunctions are available without proof of loss or intent. | Private claimants | 2533(c) |
+| [Delaware](../us/de.md) | Since July 2026 the fraud act also reaches unfair or deceptive conduct after the sale, such as in billing or collection, not only in the offer. | All businesses | 2513(c) |
 | [District of Columbia](../us/dc.md) | Merchants may not engage in unfair, deceptive or abusive practices, whether or not anyone was misled or damaged. | Merchants, including nonprofits that sell | 28-3904(a) |
-| [District of Columbia](../us/dc.md) | Abusive: taking unreasonable advantage of the consumer's lack of understanding, inability to protect their interests, or reasonable reliance on the merchant. | All merchants | 28-3904(a)(30) |
+| [District of Columbia](../us/dc.md) | Abusive: taking unreasonable advantage of the consumer's lack of understanding of material risks, costs or conditions, of their reliance on a merchant who purports to act in their interest, or (for consumer financial products) of their inability to protect themselves. | All merchants | 28-3904(a)(30) |
 | [District of Columbia](../us/dc.md) | Do not materially interfere with the consumer's ability to review or understand a contract term. | All merchants | 28-3904(a)(29) |
 | [District of Columbia](../us/dc.md) | No retaliation against a consumer who complains, sues or takes part in an investigation. | All merchants | 28-3904(a)(28) |
 | [District of Columbia](../us/dc.md) | Attorney General penalties: $500 to $5,000 per violation for a first violation, $1,000 to $10,000 for repeats, plus economic damages and fees. | Merchants | 28-3909(b) |
@@ -129,11 +130,11 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Montana](../us/mt.md) | The state may recover up to $10,000 per wilful violation. | Violators | 30-14-142(2) |
 | [Nebraska](../us/ne.md) | Unfair or deceptive acts in trade or commerce are unlawful. | every business | 59-1602 |
 | [Nebraska](../us/ne.md) | An injured person may sue for actual damages and attorney's fees; extra damages under 59-1602 are capped at $1,000. | every business | 59-1609 |
-| [Nevada](../us/nv.md) | Knowingly failing to disclose a material fact, breaking a law on the sale of goods or services, trading without licences or using coercion are deceptive practices. | Any business | NRS 598.0923 |
+| [Nevada](../us/nv.md) | Knowingly: failing to disclose a material fact, breaking a law on sale or lease of goods or services, unconscionable practices, coercion or trading without licences are deceptive practices. | Any business | NRS 598.0923 |
 | [Nevada](../us/nv.md) | An advertised scientific, clinical or quantifiable claim needs factual evidence held when made, produced within 6 working days on request. | Advertisers, including health and fitness claims | NRS 598.0925 |
 | [Nevada](../us/nv.md) | Victims of a deceptive trade practice may sue and, if they win, get damages, equitable relief, costs and attorney fees. | Any business | NRS 41.600 |
 | [New Hampshire](../us/nh.md) | Unfair methods of competition and unfair or deceptive acts in trade or commerce are unlawful. | businesses; some regulated sectors excluded (358-A:3) | 358-A:2 |
-| [New Hampshire](../us/nh.md) | Injured persons may sue for actual damages or $1,000, whichever is greater. | businesses; some regulated sectors excluded (358-A:3) | 358-A:10 |
+| [New Hampshire](../us/nh.md) | Injured persons may sue for actual damages or $1,000, whichever is greater; two to three times that if wilful or knowing, plus fees. Waivers are void. | businesses; some regulated sectors excluded (358-A:3) | 358-A:10 |
 | [New Jersey](../us/nj.md) | Unconscionable practices, deception, fraud, false promises and knowing omissions are unlawful, whether or not anyone was misled. | Sale and advertising of merchandise, including services | N.J.S.A. 56:8-2 |
 | [New Jersey](../us/nj.md) | A person with an ascertainable loss can sue; the court awards triple damages plus attorney fees and costs. | Private claimants | N.J.S.A. 56:8-19 |
 | [New Mexico](../us/nm.md) | Unfair, deceptive and unconscionable trade practices in any trade or commerce are unlawful. | Every business | 57-12-3 |
@@ -158,7 +159,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Oklahoma](../us/ok.md) | Consumers have a private right of action for actual damages, fees and costs; unconscionable acts add a civil penalty up to $2,000 per violation in individual actions. | any business | 15 O.S. § 761.1 |
 | [Oklahoma](../us/ok.md) | The Act does not apply to actions or transactions regulated by the Corporation Commission or required or authorised under laws administered by another state or federal regulator. | regulated businesses | 15 O.S. § 754(2)-(3) |
 | [Oregon](../us/or.md) | Unconscionable tactics and failure to deliver or refund are unlawful trade practices. | All businesses | ORS 646.607(1)-(2) |
-| [Oregon](../us/or.md) | A person with ascertainable loss from a wilful unlawful practice recovers actual or $200 statutory damages, punitive damages and fees; sue within one year of discovery. | Consumers; class actions allowed | ORS 646.638(1), (6) |
+| [Oregon](../us/or.md) | For a wilful practice listed in ORS 646.608 causing ascertainable loss: actual or $200 statutory damages, possible punitive damages and fees. Sue within one year of discovery. Class statutory damages need reckless or knowing conduct. ORS 646.607 breaches alone give no private action here. | Consumers; class actions allowed | ORS 646.638(1), (6) |
 | [Oregon](../us/or.md) | State civil penalty up to $25,000 per violation for wilful unlawful practices. | All businesses | ORS 646.642(3) |
 | [Oregon](../us/or.md) | Do not use or sell software that evades ticket purchase limits or queue controls. | Ticket buyers and resellers | ORS 646A.115(2) |
 | [Pennsylvania](../us/pa.md) | Unfair or deceptive acts listed in s.2(4) are unlawful. | Any trade or commerce | s.3(a) |

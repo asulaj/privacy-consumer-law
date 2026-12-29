@@ -134,8 +134,12 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - US-DE · From 2027 sign binding terms with every third party receiving personal data, including for targeted ads, and run due diligence with at least questionnaires and document review. `us/de/delaware-personal-data-privacy/12D-106(a)(10)-(11)-(from-1-Jan-2027)`
 - US-DE · From 2027 the assessment threshold is 50,000 consumers, and automated significant decisions also need an impact assessment. `us/de/delaware-personal-data-privacy/12D-108(a)-(from-1-Jan-2027)`
 - US-DE · From 2027 the consumer is entitled to a list of the actual third parties that received their data, not only categories, with limited exceptions. `us/de/delaware-personal-data-privacy/12D-104(a)(5)-(from-1-Jan-2027)`
+- US-DE · From 2027 the opt-out of profiling covers any automated decision with legal or similarly significant effects, not only solely automated ones. `us/de/6-del-c-ch-12d-delaware-personal/12D-104(a)(6)c.-(from-1-Jan-2027)`
+- US-DE · From 2027 the privacy notice must also be specific to the product or service, identify the controller and describe the consumer rights. `us/de/6-del-c-ch-12d-delaware-personal/12D-106(c)`
+- US-DE · From 2027, if you give a third party a report used for a significant decision, contract it to give adverse-action notices and human review where feasible, and answer a resident's request for the data, sources and recipients within 30 days. `us/de/6-del-c-ch-12d-delaware-personal/12D-106(f)-(from-1-Jan-2027)`
 - US-DE · From 2027, without consent, no targeted ads, sale or significant automated-decision profiling for a consumer known or wilfully disregarded to be at least 13 and under 18. `us/de/delaware-personal-data-privacy/12D-106(a)(8)-(from-1-Jan-2027)`
 - US-DE · No targeted ads or sale without consent for a consumer known or wilfully disregarded to be at least 13 and under 18. `us/de/delaware-personal-data-privacy/12D-106(a)(7)-(until-31-Dec-2026)` (a rule in force that changes)
+- US-DE · Publish a clear privacy notice: data categories, purposes, how to use rights and appeal, categories shared, categories of third parties, and an online contact. `us/de/6-del-c-ch-12d-delaware-personal/6-Del.C.-12D-106(c)` (a rule in force that changes)
 - US-DE · Sensitive data needs consent; for a known child, the parent's consent. `us/de/delaware-personal-data-privacy/12D-106(a)(4)-(until-31-Dec-2026)` (a rule in force that changes)
 - US-DE · Sensitive data: race, religion, health including pregnancy, sex life, sexual orientation, trans or nonbinary status, citizenship or immigration, genetic or biometric data, a known child's data, location within 1,750 feet. `us/de/delaware-personal-data-privacy/12D-102(30)-(until-31-Dec-2026)` (a rule in force that changes)
 - US-DE · Until 31 December 2026 the act applies to businesses targeting Delawareans that in the prior year processed data of at least 35,000 consumers, or 10,000 with over 20% of gross revenue from data sales. `us/de/delaware-personal-data-privacy/12D-103(a)-(until-31-Dec-2026)` (a rule in force that changes)
@@ -157,7 +161,7 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - US-LA · The act reaches a business in Louisiana with over $25 million gross revenue, or handling data of 75,000 or more consumers, households or devices a year, or earning 50% or more of revenue from selling data. `us/la/louisiana-data-privacy-act-r-s/51:1780.12`
 - US-LA · The attorney general alone enforces the privacy act, as an unfair trade practice without private action. `us/la/louisiana-data-privacy-act-r-s/51:1780.15(A)-(C)`
 - US-LA · Under the privacy act, data of a known child under 13 is sensitive and is processed under COPPA rules. `us/la/louisiana-data-privacy-act-r-s/51:1780.11-and-1780.14(A)(2)(d)`
-- US-NH · From 1 January 2027 a controller may not sell a child's personal data. `us/nh/rsa-507-h/507-H:6-I(e-1)`
+- US-NH · From 1 January 2027 a controller may not sell the personal data of a child (under 13), even with consent. `us/nh/rsa-507-h/507-H:6-I(e-1)`
 - US-NY · Age assurance before private messaging, profile viewing, tagging, location and similar features; by default unconnected adults cannot contact or view a minor. Under 13, a parent approves every connection. `us/ny/safe-by-design-act-ch-58-of-2026/GBS-art.-45-B-s-1540`
 - US-NY · For minors, parents get a way to set a monthly spending limit (or opt out of setting one) and to see the transaction history. `us/ny/safe-by-design-act/GBS-s-1540(9)`
 - US-NY · From 2027, platforms with algorithmic feeds, autoplay or infinite scroll must show every New York user a mental health warning: 10 seconds on first use each day, 30 seconds after three hours and then hourly, with no skip. `us/ny/general-business-law-art-45-a/ss-1521-1522`
@@ -184,13 +188,16 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - US-OK · Privacy notice must list data categories (including sensitive), purposes, how to exercise and appeal rights, and third-party sharing. `us/ok/sb-546-2026-oklahoma-data/§-307(A)`
 - US-OK · Sensitive data: racial or ethnic origin, religion, health diagnosis, sexual orientation, citizenship or immigration status, genetic or biometric data for identification, known child data, precise geolocation. `us/ok/sb-546-2026-oklahoma-data/§-300(29)`
 - US-OK · The Attorney General has exclusive authority to enforce the privacy act; there is no private right of action. `us/ok/sb-546-2026-oklahoma-data/§§-311-313(E)`
-- US-OR · From 1 January 2027 AI companion operators who know or have reason to believe a user is under 18: no sexual content, break prompts at least every three hours, no reward loops or emotional manipulation. `us/or/sb-1546-2026-ai-companions/SB-1546`
-- US-OR · From 1 January 2027 AI companions disclose they are AI when a reasonable person might think them human, and follow suicide and self-harm protocols with crisis referrals. `us/or/sb-1546-2026-ai-companions/SB-1546#2`
-- US-OR · Users harmed by a violation can sue for actual or $1,000 statutory damages per violation, injunction and fees; no Attorney General enforcement. `us/or/sb-1546-2026/SB-1546`
+- US-OR · Anyone with ascertainable loss or other injury in fact from a violation may sue for the greater of actual damages or $1,000 per violation, an injunction and, at the court's discretion, fees. `us/or/sb-1546-2026-ai-companions/SB-1546#3`
+- US-OR · From 1 January 2027, if the operator knows or has reason to believe a user is a minor: no claims to be human, simulated dependence or romance; AI disclosure and break reminder at least every three hours; no sexual imagery, engagement rewards, guilt messages or misrepresentation. `us/or/sb-1546-2026-ai-companions/SB-1546`
+- US-OR · From 1 January 2027: by 31 December each year, post a public report with the number of crisis referrals in the preceding calendar year and the protocol details, without personal information. `us/or/sb-1546-2026-ai-companions/SB-1546-§1(5)`
+- US-OR · From 1 January 2027: say it is AI if a reasonable person could think it human. No access without a suicide and self-harm protocol, published on the website, with 9-8-8 referral (youthline option for users identified as under 25). `us/or/sb-1546-2026-ai-companions/SB-1546#2`
 - US-SC · From 1 January 2027, a child or parent may sue; reckless or knowing violations carry the greater of $10,000 or actual damages. `us/sc/stop-harm-from-addictive-social/39-5-980`
 - US-SC · From 1 January 2027, a platform with $1 billion or more yearly advertising revenue needs verifiable parental consent before creating or keeping an account for a user under 16, after estimating age. `us/sc/stop-harm-from-addictive-social/39-5-930(A)`
 - US-SC · From 1 January 2027, covered platforms must not show under-16s addictive features or advertising based on their personal information. `us/sc/stop-harm-from-addictive-social/39-5-930(C)-(D)`
 - US-UT · From 1 January 2027 generative AI providers with over 1,000,000 monthly users embed latent provenance in images, video and audio; large platforms detect and show it. `us/ut/digital-content-provenance/13-72c-201-ff`
+- US-UT · From 1 January 2027 image generation services may not distribute a fake intimate image of an identifiable person without consent; depicted people may sue. A safe harbour covers services with a written prohibition policy and safeguards. `us/ut/digital-voyeurism-prevention-act/13-72b-201-to-13-72b-203`
+- US-UT · From 1 January 2027 platforms give notice-and-removal for fake intimate images, remove them within 48 hours of a valid notice and seek identical copies. Victims may sue; good-faith compliance is a safe harbour. `us/ut/digital-voyeurism-prevention-act/13-72b-301-to-13-72b-304`
 - US-VT · A holder of data it does not own must tell the owner immediately after discovery. `us/vt/vermont-security-breach-notice/9-V.S.A.-2435(b)(2)` (a rule in force that changes)
 - US-VT · A minimum duty of care: use of a known minor's data and design must not foreseeably cause emotional distress, compulsive use or discrimination. `us/vt/vermont-age-appropriate-design/9-V.S.A.-2449c`
 - US-VT · Age assurance data is minimal, deleted once age range is set, not reused or shared, with an appeal. `us/vt/vermont-age-appropriate-design/9-V.S.A.-2449g(a)`
@@ -199,7 +206,7 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - US-VT · Default minors' privacy to the highest level: hidden accounts and location, no adult messaging, no push notifications; delete or unpublish accounts within 15 days. `us/vt/vermont-age-appropriate-design/9-V.S.A.-2449d(a)`
 - US-VT · From 2027, brokers must vet users' identity and purpose before disclosing and refuse suspected unlawful use. `us/vt/vermont-data-broker-law-act-138/9-V.S.A.-2431(b)-(from-2027)`
 - US-VT · From 2027, register within 30 days of qualifying and by July 1 yearly, pay $900 and keep a $20,000 bond. `us/vt/vermont-data-broker-law-act-138/9-V.S.A.-2446(a)-(from-2027)`
-- US-VT · Give the Attorney General (or Financial Regulation for its licensees) a preliminary notice within 14 business days, or when consumers are told if sooner. `us/vt/vermont-security-breach-notice/9-V.S.A.-2435(b)(3)` (a rule in force that changes)
+- US-VT · Give the Attorney General (or Financial Regulation for its licensees) a preliminary notice within 14 business days, or when consumers are told if sooner; firms that pre-swore their security procedures notify before telling consumers. `us/vt/vermont-security-breach-notice/9-V.S.A.-2435(b)(3)` (a rule in force that changes)
 - US-VT · Notify consumers as fast as possible and no later than 45 days after discovery. `us/vt/vermont-security-breach-notice/9-V.S.A.-2435(b)(1)` (a rule in force that changes)
 - US-WA · From 2027, breaking the companion chatbot chapter is a Consumer Protection Act violation, so both the attorney general and people injured in business or property can sue. `us/wa/ai-companion-chatbots-rcw-19-440/19.440.060`
 - US-WA · From 2027, companion chatbot operators must disclose clearly that it is AI and not human at the start and at least every three hours, and stop it claiming to be human. `us/wa/ai-companion-chatbots-rcw-19-440/19.440.030`
@@ -304,10 +311,10 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 
 ## 2027-05-06
 
-- US-UT · From 6 May 2027 a developer may not enforce terms against a minor without verified parental consent, nor share age category data with anyone. `us/ut/app-store-accountability-act-13/13-76-202(4)`
+- US-UT · From 6 May 2027 a developer may not enforce terms against a minor without verified parental consent, knowingly misrepresent consent disclosures or share age category data; that data only serves age restrictions, legal compliance and safety features. `us/ut/app-store-accountability-act-13/13-76-202(4)`
 - US-UT · From 6 May 2027 app stores verify age at account creation, link minors to a parent account and get parental consent before each download, purchase or in-app purchase. `us/ut/app-store-accountability-act-13/13-76-201`
-- US-UT · From 6 May 2027 developers must check age category and parental consent through the store, tell stores of significant changes, and apply safety defaults by the lowest age category known. `us/ut/app-store-accountability-act-13/13-76-202`
-- US-UT · Only the harmed minor or parent may sue: the greater of actual damages or $1,000 per violation, plus fees. A developer relying in good faith on store signals has a safe harbour. `us/ut/app-store-accountability-act-13/13-76-301-13-76-302`
+- US-UT · From 6 May 2027 developers verify age category and parental consent through the store, at most once a year unless fraud is suspected or an account is new, tell stores of significant changes and apply safety defaults for the lowest age known. `us/ut/app-store-accountability-act-13/13-76-202`
+- US-UT · Only a harmed minor or parent may sue: a store over 13-76-201(2), a developer over 13-76-202(4). Award: greater of actual damages or $1,000 per violation, plus fees. A developer relying in good faith on store signals has a safe harbour. `us/ut/app-store-accountability-act-13/13-76-401-13-76-402`
 
 ## 2027-05-11
 
@@ -370,6 +377,7 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - US-NE · Tell minor users they are talking to AI, by a persistent disclaimer or at each session start and every three hours. `us/ne/conversational-artificial/sec.-14(1)`
 - US-NY · Show the total ticket cost with all fees in the listing before the ticket is selected. `us/ny/arts-and-cultural-affairs-law/s-25.07(4)` (a rule in force that changes)
 - US-SD · From 1 July 2027 a social media service with over 100 million monthly active users must give residents, on request, a portable copy of their personal data and offer an interoperability interface. No age-specific rule. `us/sd/sdcl-ch-53-12-as-amended-by-2026/53-12-(new-sections-SB-111-§§-3-4-9)`
+- US-UT · From 1 July 2027 the data, social graph included, must be delivered within five business days, and interoperability duties are expanded. `us/ut/utah-digital-choice-act-13-81/13-81-201-(version-of-1-July-2027)`
 
 ## 2027-07-19
 
@@ -538,13 +546,13 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - US-MA · Platforms must use reasonable methods to tell whether a user is under 18. Anyone who declines the check keeps the minor default settings and cannot change them. `us/ma/st-2026-s-3315-m-g-l-c-93m/c.-93M-s.-2(b)`
 - US-MA · The Attorney General writes age-check rules: at least one method without government ID or biometrics that keeps the user anonymous to the platform; age-check data deleted right after the decision. `us/ma/st-2026-s-3315-m-g-l-c-93m/c.-93M-s.-3`
 - US-VT · Applies to businesses in Vermont or targeting residents that in the prior year processed data of 35,000 consumers, sensitive data of 3,000, or offered 3,000 consumers' data for sale (payment-only data excluded). `us/vt/vermont-data-privacy-and-online/9-V.S.A.-2415b(a)`
-- US-VT · Consumers may access, correct, delete, port, opt out of ads, sale and certain profiling and get a list of buyers; answer within 45 days, extendable by 45, with an appeal. `us/vt/vermont-data-privacy-and-online/9-V.S.A.-2415d`
+- US-VT · Consumer health data: no sale without consent, no geofence within 1,850 feet of health facilities to identify, track or message people about it, no access without confidentiality duties. No size threshold. `us/vt/vermont-data-privacy-and-online/9-V.S.A.-2415k`
+- US-VT · Consumers may access, correct, delete, port, opt out of ads, sale and certain profiling, and get a list of third parties their data was sold to; answer within 45 days, extendable by 45, with an appeal. `us/vt/vermont-data-privacy-and-online/9-V.S.A.-2415d`
 - US-VT · Consumers may opt out of targeted advertising and sale through an opt-out preference signal, which controllers must honour even over loyalty settings. `us/vt/vermont-data-privacy-and-online/9-V.S.A.-2415e(d)`
 - US-VT · Data of job applicants, employees and contractors used in that role is outside the law. `us/vt/vermont-data-privacy-and-online/9-V.S.A.-2415c(a)(24)`
 - US-VT · Document a data protection assessment for targeted advertising, sale, risky profiling and sensitive data. `us/vt/vermont-data-privacy-and-online/9-V.S.A.-2415g(a)`
 - US-VT · From January 2028 to June 2029 the Attorney General must give 60 days to cure where possible; afterwards cure is discretionary. `us/vt/vermont-data-privacy-and-online/Act-145-Sec.-3`
 - US-VT · Genetic and biometric data, and information derived from them, are sensitive data needing consent. `us/vt/vermont-data-privacy-and-online/9-V.S.A.-2415a(b)(47)-2415e(a)(4)`
-- US-VT · No one may sell consumer health data without consent, geofence within 1,850 feet of health facilities, or give access without confidentiality duties; no size threshold applies. `us/vt/vermont-data-privacy-and-online/9-V.S.A.-2415k`
 - US-VT · Sensitive data needs consent and must be reasonably necessary to process; selling it needs consent; known children's data follows COPPA. `us/vt/vermont-data-privacy-and-online/9-V.S.A.-2415e(a)(4)`
 - US-VT · The privacy notice must list data categories, purposes, rights, sales and targeted ads, contact, whether data trains large language models, and last update date. `us/vt/vermont-data-privacy-and-online/9-V.S.A.-2415e(c)`
 - US-VT · Violations are Consumer Protection Act violations enforced by the Attorney General; no private right of action. `us/vt/vermont-data-privacy-and-online/9-V.S.A.-2415j(a)`
@@ -672,7 +680,7 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - US-TX · The Act requires a strategy, with filters and human review, to keep known minors from content promoting suicide, self-harm, eating disorders, substance abuse, bullying or exploitation, and algorithms that respect it (509.056(1)). A federal court has blocked the attorney general from enforcing both. `us/tx/securing-children-online-through/509.053`
 - US-TX · The Act requires age verification (18) on a covered service that knowingly publishes material of which more than one third is harmful or obscene. A federal court has blocked this section, but the similar duty in Civ. Prac. & Rem. Code ch. 129B is in force. `us/tx/securing-children-online-through/509.057`
 - US-UT · Social media companies must run age assurance at least 95% accurate, set maximum-privacy defaults and disable autoplay, endless scroll and engagement push notifications for minors. A federal court has enjoined the whole act. `us/ut/utah-minor-protection-in-social/13-71-201-13-71-202`
-- US-VA · Social media platforms must age-screen and limit under-16s to one hour a day per service unless a parent consents to change it. `us/va/virginia-consumer-data/59.1-577.1(A)-(B)`
+- US-VA · Social media platforms must age-screen and limit under-16s to one hour a day per service unless a parent consents to change it, and treat a user as a minor when the device signals it. A court bars enforcement against NetChoice members. `us/va/virginia-consumer-data/59.1-577.1(A)-(C)`
 
 ## Proposals: not law
 

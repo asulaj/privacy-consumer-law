@@ -2,8 +2,21 @@
  "id": "nh",
  "name": "New Hampshire",
  "checked": "2026-12-29",
- "authorities": [],
- "summary": [],
+ "authorities": [
+  {
+   "role": "attorney general (privacy and consumer protection)",
+   "name": "New Hampshire Department of Justice, Consumer Protection and Antitrust Bureau",
+   "url": "https://www.doj.nh.gov/"
+  }
+ ],
+ "summary": [
+  "Privacy act (RSA 507-H) reaches 35,000 consumers, or 10,000 with over 25% of revenue from data sales; only the Attorney General enforces; no guaranteed cure since 2026.",
+  "From 1 January 2027 no sale of data of children under 13.",
+  "Recording a call needs everyone's consent, and the person recorded can sue.",
+  "Health clubs: annual registration and bond, 3-business-day exit, a month-to-month option, no auto-renewal longer than a month.",
+  "Gift certificates of $250 or less cannot expire or carry fees.",
+  "Much of this file rests on private copies: the official statute site refuses automated access."
+ ],
  "entries": [
   {
    "topic": "enforcer",
@@ -16,7 +29,7 @@
    "url": "https://custom.statenet.com/public/resources.cgi?id=ID:bill:NH2023000S255&ciq=ncsl&client_md=e0ec47b1e3ade60e2c8d3681620e6a56&mode=current_text",
    "quote": "The attorney general shall have exclusive authority to enforce violations under this chapter.",
    "read": "2026-12-29",
-   "note": "Bill text as passed (2024, SB 255); later amended by 2024 ch. 229 (HB 1220) and apparently again, neither read. Check the current RSA."
+   "note": "Read in the bill as passed (2024 ch. 5). Later acts: 2024 ch. 229 (not read) and 2026 ch. 168 (sale of children data, seen only in secondary pages). Official RSA refused access."
   },
   {
    "topic": "enforcer",
@@ -29,12 +42,12 @@
    "url": "https://custom.statenet.com/public/resources.cgi?id=ID:bill:NH2023000S255&ciq=ncsl&client_md=e0ec47b1e3ade60e2c8d3681620e6a56&mode=current_text",
    "quote": "following said period the attorney general may, prior to initiating any action for a violation under this chapter, issue a notice of violation",
    "read": "2026-12-29",
-   "note": "Bill text as passed (2024, SB 255); later amended by 2024 ch. 229 (HB 1220) and apparently again, neither read. Check the current RSA."
+   "note": "Read in the bill as passed (2024 ch. 5). Later acts: 2024 ch. 229 (not read) and 2026 ch. 168 (sale of children data, seen only in secondary pages). Official RSA refused access."
   },
   {
    "topic": "comprehensive-privacy",
-   "rule": "The act applies, over one year, at 35,000 consumers (payment-only data excluded), or 10,000 consumers plus more than 25% of gross revenue from data sales.",
-   "applies_to": "controllers over the 507-H:2 thresholds",
+   "rule": "Applies to businesses in New Hampshire, or targeting its residents, that in one year processed data of 35,000 consumers (payment-only data excluded), or of 10,000 consumers and got over 25% of gross revenue from selling data.",
+   "applies_to": "persons doing business in the state or targeting residents",
    "law": "RSA 507-H (2024 N.H. Laws ch. 5)",
    "article": "507-H:2",
    "status": "in force",
@@ -42,11 +55,11 @@
    "url": "https://custom.statenet.com/public/resources.cgi?id=ID:bill:NH2023000S255&ciq=ncsl&client_md=e0ec47b1e3ade60e2c8d3681620e6a56&mode=current_text",
    "quote": "Controlled or processed the personal data of not less than 35,000 unique consumers, excluding personal data controlled or processed solely for the purpose of completing a payment transaction",
    "read": "2026-12-29",
-   "note": "Bill text as passed (2024, SB 255); later amended by 2024 ch. 229 (HB 1220) and apparently again, neither read. Check the current RSA."
+   "note": "Read in the bill as passed (2024 ch. 5). Later acts: 2024 ch. 229 (not read) and 2026 ch. 168 (sale of children data, seen only in secondary pages). Official RSA refused access."
   },
   {
    "topic": "comprehensive-privacy",
-   "rule": "Public bodies, nonprofits, higher education, GLBA financial institutions and HIPAA covered entities and business associates are exempt.",
+   "rule": "Exempt: state bodies, nonprofits, higher education, registered securities associations, GLBA financial institutions, HIPAA covered entities and business associates. Employee, job applicant and business-contact data are outside the act too.",
    "applies_to": "controllers over the 507-H:2 thresholds",
    "law": "RSA 507-H (2024 N.H. Laws ch. 5)",
    "article": "507-H:3 I",
@@ -55,11 +68,11 @@
    "url": "https://custom.statenet.com/public/resources.cgi?id=ID:bill:NH2023000S255&ciq=ncsl&client_md=e0ec47b1e3ade60e2c8d3681620e6a56&mode=current_text",
    "quote": "This chapter shall not apply to any: (a) Body, authority, board, bureau, commission, district or agency of this state or of any political subdivision of this state; (b) Nonprofit organization;",
    "read": "2026-12-29",
-   "note": "Bill text as passed (2024, SB 255); later amended by 2024 ch. 229 (HB 1220) and apparently again, neither read. Check the current RSA."
+   "note": "Read in the bill as passed (2024 ch. 5). Later acts: 2024 ch. 229 (not read) and 2026 ch. 168 (sale of children data, seen only in secondary pages). Official RSA refused access."
   },
   {
    "topic": "comprehensive-privacy",
-   "rule": "Consumers may access, correct, delete and port data, and opt out of targeted ads, sale and solely automated significant profiling.",
+   "rule": "Consumers may confirm and access, correct, delete and port their data, and opt out of targeted ads, sale and solely automated profiling with legal or similarly significant effects.",
    "applies_to": "controllers over the 507-H:2 thresholds",
    "law": "RSA 507-H (2024 N.H. Laws ch. 5)",
    "article": "507-H:4 I",
@@ -68,11 +81,11 @@
    "url": "https://custom.statenet.com/public/resources.cgi?id=ID:bill:NH2023000S255&ciq=ncsl&client_md=e0ec47b1e3ade60e2c8d3681620e6a56&mode=current_text",
    "quote": "Opt-out of the processing of the personal data for purposes of targeted advertising, the sale of personal data",
    "read": "2026-12-29",
-   "note": "Bill text as passed (2024, SB 255); later amended by 2024 ch. 229 (HB 1220) and apparently again, neither read. Check the current RSA."
+   "note": "Read in the bill as passed (2024 ch. 5). Later acts: 2024 ch. 229 (not read) and 2026 ch. 168 (sale of children data, seen only in secondary pages). Official RSA refused access."
   },
   {
    "topic": "comprehensive-privacy",
-   "rule": "Answer requests within 45 days; one 45-day extension when reasonably necessary.",
+   "rule": "Answer requests within 45 days; one more 45 days when reasonably necessary, told within the first period. A refusal needs reasons and how to appeal.",
    "applies_to": "controllers over the 507-H:2 thresholds",
    "law": "RSA 507-H (2024 N.H. Laws ch. 5)",
    "article": "507-H:4 III(a)",
@@ -81,7 +94,7 @@
    "url": "https://custom.statenet.com/public/resources.cgi?id=ID:bill:NH2023000S255&ciq=ncsl&client_md=e0ec47b1e3ade60e2c8d3681620e6a56&mode=current_text",
    "quote": "A controller shall respond to the consumer without undue delay, but not later than 45 days after receipt of the request.",
    "read": "2026-12-29",
-   "note": "Bill text as passed (2024, SB 255); later amended by 2024 ch. 229 (HB 1220) and apparently again, neither read. Check the current RSA."
+   "note": "Read in the bill as passed (2024 ch. 5). Later acts: 2024 ch. 229 (not read) and 2026 ch. 168 (sale of children data, seen only in secondary pages). Official RSA refused access."
   },
   {
    "topic": "comprehensive-privacy",
@@ -94,7 +107,7 @@
    "url": "https://custom.statenet.com/public/resources.cgi?id=ID:bill:NH2023000S255&ciq=ncsl&client_md=e0ec47b1e3ade60e2c8d3681620e6a56&mode=current_text",
    "quote": "A controller shall provide consumers with a reasonably accessible, clear and meaningful privacy notice meeting standards established by the secretary of state",
    "read": "2026-12-29",
-   "note": "Bill text as passed (2024, SB 255); later amended by 2024 ch. 229 (HB 1220) and apparently again, neither read. Check the current RSA."
+   "note": "Read in the bill as passed (2024 ch. 5). Later acts: 2024 ch. 229 (not read) and 2026 ch. 168 (sale of children data, seen only in secondary pages). Official RSA refused access."
   },
   {
    "topic": "comprehensive-privacy",
@@ -107,11 +120,11 @@
    "url": "https://custom.statenet.com/public/resources.cgi?id=ID:bill:NH2023000S255&ciq=ncsl&client_md=e0ec47b1e3ade60e2c8d3681620e6a56&mode=current_text",
    "quote": "A contract between a controller and a processor shall govern the processor’s data processing procedures with respect to processing performed on behalf of the controller.",
    "read": "2026-12-29",
-   "note": "Bill text as passed (2024, SB 255); later amended by 2024 ch. 229 (HB 1220) and apparently again, neither read. Check the current RSA."
+   "note": "Read in the bill as passed (2024 ch. 5). Later acts: 2024 ch. 229 (not read) and 2026 ch. 168 (sale of children data, seen only in secondary pages). Official RSA refused access."
   },
   {
    "topic": "sensitive-data",
-   "rule": "No sensitive data without consent; for a known child, follow COPPA.",
+   "rule": "No processing of sensitive data (race, religion, health, sex life, citizenship or immigration status, genetic or biometric ID data, precise location within 1,750 feet) without consent; for a known child, follow COPPA.",
    "applies_to": "controllers over the 507-H:2 thresholds",
    "law": "RSA 507-H (2024 N.H. Laws ch. 5)",
    "article": "507-H:6 I(d)",
@@ -120,11 +133,11 @@
    "url": "https://custom.statenet.com/public/resources.cgi?id=ID:bill:NH2023000S255&ciq=ncsl&client_md=e0ec47b1e3ade60e2c8d3681620e6a56&mode=current_text",
    "quote": "Not process sensitive data concerning a consumer without obtaining the consumer’s consent, or, in the case of the processing of sensitive data concerning a known child",
    "read": "2026-12-29",
-   "note": "Bill text as passed (2024, SB 255); later amended by 2024 ch. 229 (HB 1220) and apparently again, neither read. Check the current RSA."
+   "note": "Read in the bill as passed (2024 ch. 5). Later acts: 2024 ch. 229 (not read) and 2026 ch. 168 (sale of children data, seen only in secondary pages). Official RSA refused access."
   },
   {
    "topic": "sensitive-data",
-   "rule": "Withdrawing consent must be as easy as giving it; stop processing within 15 days.",
+   "rule": "Give a way to withdraw consent at least as easy as giving it, and stop processing as soon as practicable, at most 15 days after the request.",
    "applies_to": "controllers over the 507-H:2 thresholds",
    "law": "RSA 507-H (2024 N.H. Laws ch. 5)",
    "article": "507-H:6 I(f)",
@@ -133,11 +146,11 @@
    "url": "https://custom.statenet.com/public/resources.cgi?id=ID:bill:NH2023000S255&ciq=ncsl&client_md=e0ec47b1e3ade60e2c8d3681620e6a56&mode=current_text",
    "quote": "upon revocation of such consent, cease to process the data as soon as practicable, but not later than 15 days after the receipt of such request",
    "read": "2026-12-29",
-   "note": "Bill text as passed (2024, SB 255); later amended by 2024 ch. 229 (HB 1220) and apparently again, neither read. Check the current RSA."
+   "note": "Read in the bill as passed (2024 ch. 5). Later acts: 2024 ch. 229 (not read) and 2026 ch. 168 (sale of children data, seen only in secondary pages). Official RSA refused access."
   },
   {
    "topic": "minors-privacy",
-   "rule": "Ages 13 to 15: no targeted ads or sale without consent where the controller actually knows the age and wilfully disregards it.",
+   "rule": "No targeted ads or sale of data without consent where the controller actually knows, and wilfully disregards, that the consumer is 13 to 15.",
    "applies_to": "controllers over the 507-H:2 thresholds",
    "law": "RSA 507-H (2024 N.H. Laws ch. 5)",
    "article": "507-H:6 I(g)",
@@ -146,24 +159,24 @@
    "url": "https://custom.statenet.com/public/resources.cgi?id=ID:bill:NH2023000S255&ciq=ncsl&client_md=e0ec47b1e3ade60e2c8d3681620e6a56&mode=current_text",
    "quote": "under circumstances where a controller has actual knowledge, and wilfully disregards, that the consumer is at least 13 years of age but younger than 16 years of age",
    "read": "2026-12-29",
-   "note": "Bill text as passed (2024, SB 255); later amended by 2024 ch. 229 (HB 1220) and apparently again, neither read. Check the current RSA."
+   "note": "Read in the bill as passed (2024 ch. 5). Later acts: 2024 ch. 229 (not read) and 2026 ch. 168 (sale of children data, seen only in secondary pages). Official RSA refused access."
   },
   {
    "topic": "minors-privacy",
-   "rule": "From 1 January 2027 a controller may not sell a child's personal data.",
+   "rule": "From 1 January 2027 a controller may not sell the personal data of a child (under 13), even with consent.",
    "applies_to": "controllers over the 507-H:2 thresholds",
    "law": "RSA 507-H",
    "article": "507-H:6 I(e-1)",
    "status": "adopted, applies 2027-01-01",
    "source": "secondary",
-   "url": "https://www.recordinglaw.com/us-laws/data-privacy-laws/new-hampshire-data-privacy-laws/data-breach-notification/",
-   "quote": "A controller may not sell a child's personal data",
+   "url": "https://www.hunton.com/privacy-and-cybersecurity-law-blog/new-hampshire-amends-the-nhdpa-to-prohibit-the-sale-of-childrens-personal-data",
+   "quote": "On June 19, 2026, New Hampshire Governor Kelly Ayotte signed HB 1460 into law, amending the New Hampshire Data Privacy Act (“NHDPA”) to prohibit the sale of children’s personal data.",
    "read": "2026-12-29",
-   "note": "Secondary source. Law itself not read: official state sites refused access. The amending act was not identified."
+   "note": "2026 N.H. Laws ch. 168 (HB 1460). Secondary source; the act itself was not read (official site refused)."
   },
   {
    "topic": "opt-out-signals",
-   "rule": "Honour browser or device opt-out preference signals for targeted ads and sale, since 1 January 2025.",
+   "rule": "If you sell data or target ads: put a clear opt-out link on the website, and since 1 January 2025 honour browser or device opt-out preference signals.",
    "applies_to": "controllers over the 507-H:2 thresholds",
    "law": "RSA 507-H (2024 N.H. Laws ch. 5)",
    "article": "507-H:6 V(a)",
@@ -172,7 +185,7 @@
    "url": "https://custom.statenet.com/public/resources.cgi?id=ID:bill:NH2023000S255&ciq=ncsl&client_md=e0ec47b1e3ade60e2c8d3681620e6a56&mode=current_text",
    "quote": "Not later than January 1, 2025, allowing a consumer to opt-out of any processing of the consumer’s personal data for the purposes of targeted advertising",
    "read": "2026-12-29",
-   "note": "Bill text as passed (2024, SB 255); later amended by 2024 ch. 229 (HB 1220) and apparently again, neither read. Check the current RSA."
+   "note": "Read in the bill as passed (2024 ch. 5). Later acts: 2024 ch. 229 (not read) and 2026 ch. 168 (sale of children data, seen only in secondary pages). Official RSA refused access."
   },
   {
    "topic": "opt-out-signals",
@@ -185,11 +198,11 @@
    "url": "https://custom.statenet.com/public/resources.cgi?id=ID:bill:NH2023000S255&ciq=ncsl&client_md=e0ec47b1e3ade60e2c8d3681620e6a56&mode=current_text",
    "quote": "the controller shall comply with such consumer’s opt-out preference signal but may notify such consumer of such conflict",
    "read": "2026-12-29",
-   "note": "Bill text as passed (2024, SB 255); later amended by 2024 ch. 229 (HB 1220) and apparently again, neither read. Check the current RSA."
+   "note": "Read in the bill as passed (2024 ch. 5). Later acts: 2024 ch. 229 (not read) and 2026 ch. 168 (sale of children data, seen only in secondary pages). Official RSA refused access."
   },
   {
    "topic": "assessments-officer",
-   "rule": "Document a data protection assessment for targeted ads, sale, risky profiling and sensitive data.",
+   "rule": "Document a data protection assessment for each high-risk processing: targeted ads, sale, risky profiling, sensitive data.",
    "applies_to": "controllers over the 507-H:2 thresholds",
    "law": "RSA 507-H (2024 N.H. Laws ch. 5)",
    "article": "507-H:8 I",
@@ -198,46 +211,46 @@
    "url": "https://custom.statenet.com/public/resources.cgi?id=ID:bill:NH2023000S255&ciq=ncsl&client_md=e0ec47b1e3ade60e2c8d3681620e6a56&mode=current_text",
    "quote": "A controller shall conduct and document a data protection assessment for each of the controller’s processing activities that presents a heightened risk of harm to a consumer.",
    "read": "2026-12-29",
-   "note": "Bill text as passed (2024, SB 255); later amended by 2024 ch. 229 (HB 1220) and apparently again, neither read. Check the current RSA."
+   "note": "Read in the bill as passed (2024 ch. 5). Later acts: 2024 ch. 229 (not read) and 2026 ch. 168 (sale of children data, seen only in secondary pages). Official RSA refused access."
   },
   {
    "topic": "biometrics",
-   "rule": "Biometric data used to identify someone is sensitive data needing opt-in consent. No separate biometric statute covers private businesses; employee data is outside the act.",
-   "applies_to": "private businesses",
+   "rule": "Biometric data used to identify someone is sensitive data needing consent under the privacy act (only for businesses over its thresholds; employee data is outside). No separate biometric law for private businesses was found.",
+   "applies_to": "controllers over the 507-H:2 thresholds",
    "law": "RSA 507-H",
-   "article": "RSA 507-H:6 I(d)",
+   "article": "507-H:6 I(d)",
    "status": "in force",
-   "source": "secondary",
-   "url": "https://www.recordinglaw.com/us-laws/data-privacy-laws/new-hampshire-data-privacy-laws/biometric-privacy/",
-   "quote": "New Hampshire has no BIPA-style biometric privacy statute reaching private businesses.",
+   "source": "private-consolidated",
+   "url": "https://custom.statenet.com/public/resources.cgi?id=ID:bill:NH2023000S255&ciq=ncsl&client_md=e0ec47b1e3ade60e2c8d3681620e6a56&mode=current_text",
+   "quote": "the processing of genetic or biometric data for the purpose of uniquely identifying an individual",
    "read": "2026-12-29",
-   "note": "Secondary source. Law itself not read: official state sites refused access."
+   "note": "Definition at 507-H:1. Photos, audio and video are not biometric data unless data is generated from them to identify someone."
   },
   {
    "topic": "breach",
-   "rule": "After a breach, assess misuse promptly; notify residents as quickly as possible if misuse has occurred, is reasonably likely, or cannot be ruled out. No fixed day count.",
+   "rule": "On learning of a breach, promptly assess misuse; notify residents as soon as possible if misuse happened, is reasonably likely, or cannot be ruled out. No fixed day count.",
    "applies_to": "persons doing business in New Hampshire",
    "law": "RSA 359-C",
    "article": "359-C:20 I(a)",
    "status": "in force",
-   "source": "secondary",
-   "url": "https://www.recordinglaw.com/us-laws/data-privacy-laws/new-hampshire-data-privacy-laws/data-breach-notification/",
-   "quote": "to notify affected residents as quickly as possible under RSA 359-C:20 if misuse has occurred or is reasonably likely to occur, or if a determination cannot be made.",
+   "source": "private-consolidated",
+   "url": "https://www.amp.legal/pdf/New_Hampshire_Breach_Law.pdf",
+   "quote": "If the determination is that misuse of the information has occurred or is reasonably likely to occur, or if a determination cannot be made, the person shall notify the affected individuals as soon as possible",
    "read": "2026-12-29",
-   "note": "Secondary source. Law itself not read: official state sites refused access."
+   "note": "2017 printout of the official RSA pages, published by a private site; official page refused access on 2026-12-29. Later amendments not ruled out. Data covered: name plus SSN, driver licence or government ID number, or account or card number with its code."
   },
   {
    "topic": "breach",
-   "rule": "Anyone injured may sue; willful or knowing violations get two to three times actual damages plus fees.",
+   "rule": "Anyone injured may sue for actual damages; willful or knowing violations get two to three times that, plus costs and attorney fees.",
    "applies_to": "persons doing business in New Hampshire",
    "law": "RSA 359-C",
    "article": "359-C:21",
    "status": "in force",
-   "source": "secondary",
-   "url": "https://www.recordinglaw.com/us-laws/data-privacy-laws/new-hampshire-data-privacy-laws/data-breach-notification/",
-   "quote": "If the violation was willful or knowing, the court must award between 2 and 3 times that amount as the total recovery",
+   "source": "private-consolidated",
+   "url": "https://www.amp.legal/pdf/New_Hampshire_Breach_Law.pdf",
+   "quote": "If the court finds that the act or practice was a willful or knowing violation of this chapter, it shall award as much as 3 times, but not less than 2 times, such amount.",
    "read": "2026-12-29",
-   "note": "Secondary source. Law itself not read: official state sites refused access."
+   "note": "2017 printout of the official RSA pages, published by a private site; official page refused access on 2026-12-29. Later amendments not ruled out."
   },
   {
    "topic": "tracking-notice",
@@ -259,15 +272,15 @@
    "law": "RSA 570-A",
    "article": "570-A:11",
    "status": "in force",
-   "source": "secondary",
-   "url": "https://www.rcfp.org/reporters-recording-guide/new-hampshire/",
-   "quote": "can bring a civil suit to recover the greater of actual damages, $100 a day for each day of the violation or $1,000",
+   "source": "private-consolidated",
+   "url": "http://www.laws9.com/statutes/new-hampshire/TITLELVIII/CHAPTER570-A/570-A-11",
+   "quote": "actual damages but not less than liquidated damages computed at the rate of $100 a day for each day of violation or $1,000, whichever is higher",
    "read": "2026-12-29",
-   "note": "Secondary source. Law itself not read: official state sites refused access."
+   "note": "Old private copy (laws9, pages marked 2012-2022); official statutes refused access. Good-faith reliance on a court order or an Attorney General representation is a defence."
   },
   {
    "topic": "tracking-notice",
-   "rule": "No electronic tracking device on a person or their property, to obtain location, without consent.",
+   "rule": "No placing an electronic device on a person or their property to get its location without consent; parents of minors, guardians and court-ordered monitoring are excepted.",
    "applies_to": "everyone",
    "law": "RSA 644-A",
    "article": "644-A:4",
@@ -276,7 +289,7 @@
    "url": "https://www.recordinglaw.com/us-laws/gps-tracking-laws/new-hampshire-gps-tracking-laws",
    "quote": "The statute says no individual or person shall, without consent, place, locate, or install an electronic device on the person or property of another",
    "read": "2026-12-29",
-   "note": "Secondary source. Law itself not read: official state sites refused access."
+   "note": "Secondary source; law itself not read (official site refused, Justia refused)."
   },
   {
    "topic": "consumer-act",
@@ -285,28 +298,28 @@
    "law": "RSA 358-A",
    "article": "358-A:2",
    "status": "in force",
-   "source": "secondary",
-   "url": "https://www.recordinglaw.com/us-laws/scams-and-fraud/new-hampshire-scam-and-fraud-laws/",
+   "source": "private-consolidated",
+   "url": "https://www.cliclaw.com/library/new-hampshire-regulation-business-practices-consumer-protection/",
    "quote": "It shall be unlawful for any person to use any unfair method of competition or any unfair or deceptive act or practice in the conduct of any trade or commerce within this state.",
    "read": "2026-12-29",
-   "note": "Secondary source. Law itself not read: official state sites refused access."
+   "note": "Private copy whose latest listed amendment took effect in 2022; official statutes refused access. Exemptions in 358-A:3: trade regulated by banking, securities, insurance or utility regulators, publishers without knowledge, conduct over 3 years old when discovered."
   },
   {
    "topic": "consumer-act",
-   "rule": "Injured persons may sue for actual damages or $1,000, whichever is greater.",
+   "rule": "Injured persons may sue for actual damages or $1,000, whichever is greater; two to three times that if wilful or knowing, plus fees. Waivers are void.",
    "applies_to": "businesses; some regulated sectors excluded (358-A:3)",
    "law": "RSA 358-A",
    "article": "358-A:10",
    "status": "in force",
-   "source": "secondary",
-   "url": "https://www.recordinglaw.com/us-laws/scams-and-fraud/new-hampshire-scam-and-fraud-laws/",
-   "quote": "can sue for actual damages or $1,000, whichever is greater",
+   "source": "private-consolidated",
+   "url": "https://www.cliclaw.com/library/new-hampshire-regulation-business-practices-consumer-protection/",
+   "quote": "recovery shall be in the amount of actual damages or $1,000, whichever is greater",
    "read": "2026-12-29",
-   "note": "Secondary source. Law itself not read: official state sites refused access."
+   "note": "Private copy whose latest listed amendment took effect in 2022; official statutes refused access."
   },
   {
    "topic": "ai",
-   "rule": "Creating or distributing a deepfake of an identifiable person to embarrass, harass, defame, extort or cause financial or reputational harm is a class B felony.",
+   "rule": "Creating or distributing a deepfake of an identifiable person to embarrass, harass, defame, extort or cause financial or reputational harm is a class B felony. Exceptions include satire, parody and qualifying news reports.",
    "applies_to": "everyone",
    "law": "RSA 638:26-a",
    "article": "638:26-a",
@@ -315,7 +328,7 @@
    "url": "https://www.recordinglaw.com/us-laws/deepfake-laws/new-hampshire-deepfake-laws",
    "quote": "RSA 638:26-a makes it a class B felony to knowingly create, distribute or present a deepfake of an identifiable individual",
    "read": "2026-12-29",
-   "note": "Secondary source. Law itself not read: official state sites refused access."
+   "note": "Secondary source; HB 1432 (2024, ch.243) on gc.nh.gov and FindLaw did not open."
   },
   {
    "topic": "ai",
@@ -328,110 +341,228 @@
    "url": "https://www.recordinglaw.com/us-laws/deepfake-laws/new-hampshire-deepfake-laws",
    "quote": "RSA 507:8-j lets a person sue someone who knowingly uses that person's likeness to create a deepfake",
    "read": "2026-12-29",
-   "note": "Secondary source. Law itself not read: official state sites refused access."
-  }
- ],
- "opinions": [],
- "none_found": [],
- "not_read": [
-  {
-   "topic": "minors-online",
-   "tried": [
-    "gc.nh.gov / gencourt RSA pages (403)",
-    "law.justia.com (403)",
-    "codes.findlaw.com (503)",
-    "nh.elaws.us (page empty)",
-    "recordinglaw.com law library (429)"
-   ],
-   "why": "Official and consolidated RSA text refused or unavailable. Look for: social media, age verification or design-code laws for users under 18"
+   "note": "Secondary source; HB 1432 (2024, ch.243) on gc.nh.gov and FindLaw did not open."
   },
   {
-   "topic": "contract-capacity",
-   "tried": [
-    "gc.nh.gov / gencourt RSA pages (403)",
-    "law.justia.com (403)",
-    "codes.findlaw.com (503)",
-    "nh.elaws.us (page empty)",
-    "recordinglaw.com law library (429)"
-   ],
-   "why": "Official and consolidated RSA text refused or unavailable. Look for: age of majority (RSA 21:44, 21-B) and minors' contracts"
+   "topic": "breach",
+   "rule": "Also tell the Attorney General (or your primary regulator, for regulated sectors), with the planned notice date and number of residents affected.",
+   "applies_to": "persons doing business in New Hampshire",
+   "law": "RSA 359-C",
+   "article": "359-C:20 I(b)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://www.amp.legal/pdf/New_Hampshire_Breach_Law.pdf",
+   "quote": "All other persons shall notify the New Hampshire attorney general's ofﬁce. The notice shall include the anticipated date of the notice to the individuals and the approximate number of individuals in this state who will be notiﬁed.",
+   "read": "2026-12-29",
+   "note": "2017 printout of the official RSA pages, published by a private site; official page refused access on 2026-12-29. Later amendments not ruled out."
   },
   {
-   "topic": "data-brokers",
-   "tried": [
-    "gc.nh.gov / gencourt RSA pages (403)",
-    "law.justia.com (403)",
-    "codes.findlaw.com (503)",
-    "nh.elaws.us (page empty)",
-    "recordinglaw.com law library (429)"
-   ],
-   "why": "Official and consolidated RSA text refused or unavailable. Look for: any broker registry; 507-H only reaches sale of data"
-  },
-  {
-   "topic": "auto-renewal",
-   "tried": [
-    "gc.nh.gov / gencourt RSA pages (403)",
-    "law.justia.com (403)",
-    "codes.findlaw.com (503)",
-    "nh.elaws.us (page empty)",
-    "recordinglaw.com law library (429)"
-   ],
-   "why": "Official and consolidated RSA text refused or unavailable. Look for: automatic renewal and online cancellation rules, RSA 358-A"
+   "topic": "breach",
+   "rule": "If more than 1,000 consumers must be notified, also tell the nationwide consumer reporting agencies without unreasonable delay.",
+   "applies_to": "persons doing business in New Hampshire, except GLBA institutions",
+   "law": "RSA 359-C",
+   "article": "359-C:20 VI",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://www.amp.legal/pdf/New_Hampshire_Breach_Law.pdf",
+   "quote": "If a person is required to notify more than 1,000 consumers of a breach of security pursuant to this section, the person shall also notify, without unreasonable delay, all consumer reporting agencies",
+   "read": "2026-12-29",
+   "note": "2017 printout of the official RSA pages, published by a private site; official page refused access on 2026-12-29. Later amendments not ruled out. The notice must describe the incident, breach date, data types and a telephone contact (IV)."
   },
   {
    "topic": "memberships",
-   "tried": [
-    "gc.nh.gov / gencourt RSA pages (403)",
-    "law.justia.com (403)",
-    "codes.findlaw.com (503)",
-    "nh.elaws.us (page empty)",
-    "recordinglaw.com law library (429)"
-   ],
-   "why": "Official and consolidated RSA text refused or unavailable. Look for: health club contracts, RSA 358-I"
+   "rule": "A health club must file a registration with the Attorney General every year ($100) and post a $50,000 bond, unless it takes monthly fees only or shows refund liability of $5,000 or less.",
+   "applies_to": "health clubs, spas, exercise studios; schools, government and nonprofit groups excluded",
+   "law": "RSA 358-I",
+   "article": "358-I:2",
+   "status": "in force",
+   "source": "official",
+   "url": "https://mm.nh.gov/files/uploads/doj/remote-docs/chapter-358-i.pdf",
+   "quote": "each health club registering pursuant to this chapter shall post a surety bond in the amount of $50,000, or the equivalent in cash, marketable securities, letters of credit, or escrow accounts, with the attorney general.",
+   "read": "2026-12-29",
+   "note": "Copy published by the NH Department of Justice, printed in 2016; the official RSA page refused access, so later amendments are not ruled out. Fees taken before opening go into escrow."
+  },
+  {
+   "topic": "memberships",
+   "rule": "A buyer of a prepaid membership may cancel in writing until midnight of the third business day after buying, with a full refund; the contract must say so in 10 point bold.",
+   "applies_to": "health clubs",
+   "law": "RSA 358-I",
+   "article": "358-I:3 III",
+   "status": "in force",
+   "source": "official",
+   "url": "https://mm.nh.gov/files/uploads/doj/remote-docs/chapter-358-i.pdf",
+   "quote": "Every purchaser of a prepaid membership shall be entitled to cancel his or her contract within 3 business days by notifying the health club in writing by midnight of the third business day following the date of purchase",
+   "read": "2026-12-29",
+   "note": "Copy published by the NH Department of Justice, printed in 2016; the official RSA page refused access, so later amendments are not ruled out."
+  },
+  {
+   "topic": "auto-renewal",
+   "rule": "A health club term contract may not exceed one year or auto-renew for more than one month; a longer renewal needs the buyer's written acceptance. No general automatic renewal law was found.",
+   "applies_to": "health clubs",
+   "law": "RSA 358-I",
+   "article": "358-I:5 I",
+   "status": "in force",
+   "source": "official",
+   "url": "https://mm.nh.gov/files/uploads/doj/remote-docs/chapter-358-i.pdf",
+   "quote": "No term contract for health club services shall be for a term of more than one year, nor shall any health club term contract contain an automatic renewal clause for a period greater than one month.",
+   "read": "2026-12-29",
+   "note": "Copy published by the NH Department of Justice, printed in 2016; the official RSA page refused access, so later amendments are not ruled out."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Every club must offer a month-to-month option, cancellable with 30 days written notice, whose yearly price is at most 25% above any term contract; tell buyers orally and in writing before selling a term contract.",
+   "applies_to": "health clubs",
+   "law": "RSA 358-I",
+   "article": "358-I:5 II-III",
+   "status": "in force",
+   "source": "official",
+   "url": "https://mm.nh.gov/files/uploads/doj/remote-docs/chapter-358-i.pdf",
+   "quote": "Every seller shall offer a month-to-month membership option in addition to any other term contract the seller elects to offer.",
+   "read": "2026-12-29",
+   "note": "Copy published by the NH Department of Justice, printed in 2016; the official RSA page refused access, so later amendments are not ruled out."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Prepaid contracts: pro rata refund within 15 days on death, disability, a move over 8 miles, materially worse service or club closure; if the contracts total over $1,000, on any request (fee at most 25%, capped at $250, if the contract says so).",
+   "applies_to": "health clubs",
+   "law": "RSA 358-I",
+   "article": "358-I:6",
+   "status": "in force",
+   "source": "official",
+   "url": "https://mm.nh.gov/files/uploads/doj/remote-docs/chapter-358-i.pdf",
+   "quote": "Refund to the buyer the pro rata cost of any unused services under all contracts between the parties, within 15 days after request therefor, if the aggregate price of all contracts in force between the parties exceeds $1,000.",
+   "read": "2026-12-29",
+   "note": "Copy published by the NH Department of Justice, printed in 2016; the official RSA page refused access, so later amendments are not ruled out. The initiation fee may not exceed one year of monthly fees (358-I:2 VI)."
   },
   {
    "topic": "cooling-off",
-   "tried": [
-    "gc.nh.gov / gencourt RSA pages (403)",
-    "law.justia.com (403)",
-    "codes.findlaw.com (503)",
-    "nh.elaws.us (page empty)",
-    "recordinglaw.com law library (429)"
-   ],
-   "why": "Official and consolidated RSA text refused or unavailable. Look for: home solicitation sales, RSA 361-B"
+   "rule": "A sale of $25 or more solicited and made away from the seller's permanent place of business can be cancelled until midnight of the third business day; print that notice in 10 point bold.",
+   "applies_to": "home and off-premises sellers",
+   "law": "RSA 361-B",
+   "article": "361-B:2 I",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "http://www.laws9.com/statutes/new-hampshire/TITLEXXXIII-A/CHAPTER361-B/361-B-2",
+   "quote": "ANY BUYER MAY CANCEL THIS TRANSACTION ANY TIME PRIOR TO MIDNIGHT OF THE THIRD BUSINESS DAY AFTER THE DATE OF THIS TRANSACTION.",
+   "read": "2026-12-29",
+   "note": "Old private copy (undated, about 2022 or earlier). Official RSA pages refused access on 2026-12-29: check for later amendments. The $25 threshold is in 361-B:1. FTC door-to-door forms also satisfy it."
   },
   {
-   "topic": "pricing",
-   "tried": [
-    "gc.nh.gov / gencourt RSA pages (403)",
-    "law.justia.com (403)",
-    "codes.findlaw.com (503)",
-    "nh.elaws.us (page empty)",
-    "recordinglaw.com law library (429)"
-   ],
-   "why": "Official and consolidated RSA text refused or unavailable. Look for: price display, surcharge and junk-fee rules, RSA 358-A:2"
-  },
-  {
-   "topic": "gift-cards",
-   "tried": [
-    "gc.nh.gov / gencourt RSA pages (403)",
-    "law.justia.com (403)",
-    "codes.findlaw.com (503)",
-    "nh.elaws.us (page empty)",
-    "recordinglaw.com law library (429)"
-   ],
-   "why": "Official and consolidated RSA text refused or unavailable. Look for: expiry and fee rules, RSA 358-A:2 and unclaimed property"
+   "topic": "contract-capacity",
+   "rule": "Age of majority is 18 for all purposes, unless the constitutions say otherwise. A minor's power to cancel a contract was not found in statute.",
+   "applies_to": "everyone",
+   "law": "RSA 21-B",
+   "article": "21-B:1",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "http://www.laws9.com/statutes/new-hampshire/TITLEI/CHAPTER21-B/21-B-1",
+   "quote": "A person who has reached his eighteenth birthday is hereby declared to be of majority for all purposes",
+   "read": "2026-12-29",
+   "note": "Old private copy (undated, about 2022 or earlier). Official RSA pages refused access on 2026-12-29: check for later amendments."
   },
   {
    "topic": "marketing",
-   "tried": [
-    "gc.nh.gov / gencourt RSA pages (403)",
-    "law.justia.com (403)",
-    "codes.findlaw.com (503)",
-    "nh.elaws.us (page empty)",
-    "recordinglaw.com law library (429)"
-   ],
-   "why": "Official and consolidated RSA text refused or unavailable. Look for: telemarketing, text and email rules, RSA 359-E"
+   "rule": "Telemarketers must not call numbers on the national do-not-call list, must get the list every quarter and follow the FTC Telemarketing Sales Rule for calls inside the state.",
+   "applies_to": "telemarketers calling New Hampshire residents (more than 5 calls a month)",
+   "law": "RSA 359-E",
+   "article": "359-E:8",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "http://www.laws9.com/statutes/new-hampshire/TITLEXXXI/CHAPTER359-E/359-E-8",
+   "quote": "Telemarketers are prohibited from conducting telemarketing sales calls to any customer who has registered his or her name or telephone number with the do-not-call registry",
+   "read": "2026-12-29",
+   "note": "Old private copy (undated, about 2022 or earlier). Official RSA pages refused access on 2026-12-29: check for later amendments. No state rule on marketing text messages or email was read."
+  },
+  {
+   "topic": "marketing",
+   "rule": "A telemarketing violation costs $5,000 each in civil penalty; an injured person may sue for actual damages or $1,000, whichever is greater, two to three times if willful, plus fees.",
+   "applies_to": "telemarketers",
+   "law": "RSA 359-E",
+   "article": "359-E:11",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "http://www.laws9.com/statutes/new-hampshire/TITLEXXXI/CHAPTER359-E/359-E-11",
+   "quote": "the department shall impose a civil penalty of $5,000 for each violation. II. Any person injured by another's violation of this subdivision may bring an action",
+   "read": "2026-12-29",
+   "note": "Old private copy (undated, about 2022 or earlier). Official RSA pages refused access on 2026-12-29: check for later amendments."
+  },
+  {
+   "topic": "gift-cards",
+   "rule": "No expiry date on gift certificates of $250 or less; above $250 they expire only when they go to the state as unclaimed property. No dormancy or service fees that reduce the balance. Season passes are excluded.",
+   "applies_to": "sellers of gift certificates and cards",
+   "law": "RSA 358-A",
+   "article": "358-A:2 XIII",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://www.cliclaw.com/library/new-hampshire-regulation-business-practices-consumer-protection/",
+   "quote": "Selling gift certificates having a face value of $250 or less to purchasers which contain expiration dates.",
+   "read": "2026-12-29",
+   "note": "Private copy showing amendments effective 2018; older copies say $100. Official page refused access."
+  },
+  {
+   "topic": "ai",
+   "rule": "Since 1 January 2026, an open-ended AI chat service must not send a child (under 18) messages meant to push them to imminent sexual conduct, drugs or alcohol, self-harm, suicide or violence: a crime for the owner or operator, plus civil liability of at least $1,000 per violation.",
+   "applies_to": "owners and operators of AI chat services; AI built into games or streaming excluded",
+   "law": "RSA 639:3 and RSA 507:8-k (2025 HB 143, ch. 270)",
+   "article": "639:3, III-a",
+   "status": "in force",
+   "source": "secondary",
+   "url": "https://chatbotlaws.com/laws/new-hampshire/hb-143/",
+   "quote": "encouragement, offer, solicitation, or recommendation of certain acts or actions through a responsive generative communication to a child",
+   "read": "2026-12-29",
+   "note": "Secondary source; official text refused access. Sources disagree whether a parent may sue or only the Attorney General (the tracker says only the AG, after a 90-day cure notice)."
+  },
+  {
+   "topic": "pricing",
+   "rule": "False or misleading statements about the reasons for, existence of or amount of price reductions are unlawful, as is advertising goods or services with no intent to sell them as advertised.",
+   "applies_to": "businesses; some regulated sectors excluded (358-A:3)",
+   "law": "RSA 358-A",
+   "article": "358-A:2 IX, XI",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://www.cliclaw.com/library/new-hampshire-regulation-business-practices-consumer-protection/",
+   "quote": "Making false or misleading statements of fact concerning the reasons for, existence of, or amounts of price reductions",
+   "read": "2026-12-29",
+   "note": "Private copy whose latest listed amendment took effect in 2022; official statutes refused access. No separate junk fee or card surcharge statute was found."
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "A private person who tracks without consent can be sued; the class B misdemeanor reaches only those acting for a government agency. Covert trackers may also count as stalking.",
+   "applies_to": "everyone",
+   "law": "RSA 644-A",
+   "article": "644-A:6",
+   "status": "in force",
+   "source": "secondary",
+   "url": "https://www.recordinglaw.com/us-laws/gps-tracking-laws/new-hampshire-gps-tracking-laws",
+   "quote": "A private individual who violates the ban faces a civil lawsuit under the same section, not that criminal charge.",
+   "read": "2026-12-29",
+   "note": "Secondary source; law itself not read."
   }
- ]
+ ],
+ "opinions": [
+  {
+   "topic": "comprehensive-privacy",
+   "question": "Does data handled only to take a payment count towards the 35,000 threshold?",
+   "view": "A checkout order appears to be excluded, but payment data that is kept and used for other purposes, such as marketing, would count.",
+   "author": "Douglas G. Verge",
+   "firm": "Sheehan Phinney",
+   "title": "New Hampshire's New Comprehensive Privacy Law",
+   "url": "https://www.sheehan.com/news/new-hampshires-new-comprehensive-privacy-law",
+   "date": "2024-06-12",
+   "read": "2026-12-29"
+  }
+ ],
+ "none_found": [
+  {
+   "topic": "minors-online",
+   "looked_in": "gc.nh.gov RSA and bill pages (refused); searches of 2026 bills; NCSL tracker results; HB 1658, HB 1650, SB 648 histories",
+   "note": "No social media, app store, design code or adult-site age check law: HB 1658, HB 1650 and SB 648 failed in 2026. Secondary sources; see the AI chatbot and child-data entries."
+  },
+  {
+   "topic": "data-brokers",
+   "looked_in": "gc.nh.gov RSA and bill pages (refused); LegiScan and VitalLaw results on HB 1694",
+   "note": "No data broker registry: HB 1694 was voted inexpedient to legislate on 5 February 2026. Secondary sources."
+  }
+ ],
+ "not_read": []
 }

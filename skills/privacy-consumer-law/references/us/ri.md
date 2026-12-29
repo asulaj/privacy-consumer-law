@@ -8,9 +8,9 @@ Authorities: [Rhode Island Office of the Attorney General](https://riag.ri.gov/)
 
 - The official legislature site did not answer, so statutes come from private copies and are not checked against the official text.
 - Data Transparency and Privacy Protection Act in force since 2026: thresholds 35,000 customers, or 10,000 plus over 20% revenue from data sales; Attorney General only.
-- Website controllers must post a data notice duty with no size threshold.
+- Commercial websites that sell personal information must post a data notice, with no size threshold.
 - Health club contracts can be cancelled until the tenth business day; gift certificates cannot expire.
-- Three AI laws signed in June 2026 (seen only in a secondary report).
+- AI: therapy and health-visit documentation rules in force since June 2026; an AI companion law from 2027 was not read.
 
 ## enforcer
 
@@ -57,6 +57,26 @@ Authorities: [Rhode Island Office of the Attorney General](https://riag.ri.gov/)
   - Law: R.I. Data Transparency and Privacy Protection Act, R.I.G.L. 6-48.1-6 · [private copy of the text](https://www.cliclaw.com/library/rhode-island-data-transparency-and-privacy-protection-act-dtppa-ri/), read 2026-12-29
   - «Not later than sixty (60) days after receipt of an appeal, a controller shall inform the customer in writing»
   - Note: Private consolidated copy; official site unreachable; later amendments not checked.
+- Answer rights requests within 45 days, extendable once by 45; free once a year per customer. `us/ri/rhode-island-data-transparency/R.I.G.L.-6-48.1-6(b)`
+  - Who: Entities over the 6-48.1 thresholds
+  - Law: Rhode Island Data Transparency and Privacy Protection Act, R.I.G.L. 6-48.1-6(b) · [private copy of the text](https://www.cliclaw.com/library/rhode-island-data-transparency-and-privacy-protection-act-dtppa-ri/), read 2026-12-29
+  - «not later than forty-five (45) days after receipt of the request»
+  - Note: Private consolidated copy; official site unreachable; later amendments not checked.
+- No retaliation for using rights; no worse price or service for opting out, except where the service needs the data. Voluntary loyalty and club programs may differ in price. `us/ri/rhode-island-data-transparency/R.I.G.L.-6-48.1-5(b)-(d)`
+  - Who: Entities over the 6-48.1 thresholds
+  - Law: Rhode Island Data Transparency and Privacy Protection Act, R.I.G.L. 6-48.1-5(b)-(d) · [private copy of the text](https://www.cliclaw.com/library/rhode-island-data-transparency-and-privacy-protection-act-dtppa-ri/), read 2026-12-29
+  - «Controllers may provide different prices and levels for goods and services if it is for a bona fide loyalty, rewards, premium features»
+  - Note: Private consolidated copy; official site unreachable; later amendments not checked.
+- Keep reasonable administrative, technical and physical security for personal data. `us/ri/rhode-island-data-transparency/R.I.G.L.-6-48.1-4(b)`
+  - Who: Entities over the 6-48.1 thresholds
+  - Law: Rhode Island Data Transparency and Privacy Protection Act, R.I.G.L. 6-48.1-4(b) · [private copy of the text](https://www.cliclaw.com/library/rhode-island-data-transparency-and-privacy-protection-act-dtppa-ri/), read 2026-12-29
+  - «establish, implement, and maintain reasonable administrative, technical, and physical data security practices»
+  - Note: Private consolidated copy; official site unreachable; later amendments not checked.
+- A binding contract with each processor must set instructions, data types and duration, confidentiality, deletion or return, subcontractor terms and assessments. `us/ri/rhode-island-data-transparency/R.I.G.L.-6-48.1-7(c)`
+  - Who: Entities over the 6-48.1 thresholds
+  - Law: Rhode Island Data Transparency and Privacy Protection Act, R.I.G.L. 6-48.1-7(c) · [private copy of the text](https://www.cliclaw.com/library/rhode-island-data-transparency-and-privacy-protection-act-dtppa-ri/), read 2026-12-29
+  - «A contract between a controller and a processor shall govern the processor’s data processing procedures»
+  - Note: Private consolidated copy; official site unreachable; later amendments not checked.
 - *Opinion, not law.* Which website operators must post the RI notice, and what is personally identifiable information? Julia B. Jacobson (Squire Patton Boggs, 2024-07-10): The sell-and-disclose duty in 6-48.1-3(a) has no size threshold and turns on 'personally identifiable information', a term the act does not define. [Rhode Island Makes it an Even 20](https://natlawreview.com/article/rhode-island-makes-it-even-20)
 
 ## sensitive-data
@@ -82,7 +102,7 @@ Authorities: [Rhode Island Office of the Attorney General](https://riag.ri.gov/)
 
 ## minors-online
 
-- **Not read.** No source opened on social media, age verification or app store laws; check 2026 public laws.
+- No national rule found. The 2026 social media age bills died in committee; no app store or age verification law found. Secondary sources; official site unreachable. Looked in: [1](A), [2](C), [3](L), [4](U), [5]( ), [6](o), [7](f), [8]( ), [9](R), [10](h), [11](o), [12](d), [13](e), [14]( ), [15](I), [16](s), [17](l), [18](a), [19](n), [20](d), [21]( ), [22](p), [23](a), [24](g), [25](e), [26]( ), [27](o), [28](n), [29]( ), [30](S), [31]( ), [32](2), [33](9), [34](6), [35](8), [36](,), [37]( ), [38](H), [39]( ), [40](7), [41](7), [42](4), [43](6), [44]( ), [45](a), [46](n), [47](d), [48]( ), [49](H), [50]( ), [51](7), [52](9), [53](5), [54](3), [55](;), [56]( ), [57](w), [58](e), [59](b), [60]( ), [61](s), [62](e), [63](a), [64](r), [65](c), [66](h), [67]( ), [68](f), [69](o), [70](r), [71]( ), [72](a), [73](p), [74](p), [75]( ), [76](s), [77](t), [78](o), [79](r), [80](e), [81]( ), [82](a), [83](n), [84](d), [85]( ), [86](a), [87](g), [88](e), [89]( ), [90](v), [91](e), [92](r), [93](i), [94](f), [95](i), [96](c), [97](a), [98](t), [99](i), [100](o), [101](n), [102]( ), [103](a), [104](c), [105](t), [106](s), [107]( ), [108](o), [109](f), [110]( ), [111](2), [112](0), [113](2), [114](6)
 
 ## contract-capacity
 
@@ -115,10 +135,10 @@ Authorities: [Rhode Island Office of the Attorney General](https://riag.ri.gov/)
 
 ## breach
 
-- Private entities notify residents within 45 calendar days of confirming a breach. `us/ri/r-i-identity-theft-protection-act/R.I.G.L.-11-49.3-4`
+- Notify residents within 45 days of confirming a breach that poses a significant risk of identity theft; law enforcement may delay notice. Public bodies have 30 days. `us/ri/r-i-identity-theft-protection-act/R.I.G.L.-11-49.3-4`
   - Who: Holders of personal information
   - Law: R.I. Identity Theft Protection Act, R.I.G.L. 11-49.3-4 · [private copy of the text](https://codes.findlaw.com/ri/title-11-criminal-offenses/ri-gen-laws-sect-11-49-3-4/), read 2026-12-29
-  - «no later than forty-five (45) calendar days after confirmation of the breach»
+  - «poses a significant risk of identity theft»
   - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
   - Note: Private copy (FindLaw, current as of 1 Jan 2026) opened with a fetch tool; the checker cannot re-fetch it; official site unreachable.
 - Over 500 residents: also tell the Attorney General and major credit bureaus. `us/ri/r-i-identity-theft-protection-act/R.I.G.L.-11-49.3-4#2`
@@ -136,25 +156,31 @@ Authorities: [Rhode Island Office of the Attorney General](https://riag.ri.gov/)
 
 ## tracking-notice
 
-- Employers may not require or request employees' or applicants' social media passwords. `us/ri/r-i-social-media-password-law/R.I.G.L.-28-56-2`
+- Employers may not require or ask for personal social media passwords or login, access in their presence, or disclosure of account information, except information reasonably relevant to a misconduct or legal-violation investigation. `us/ri/r-i-social-media-password-law/R.I.G.L.-28-56-2`
   - Who: Employers
   - Law: R.I. social media password law, R.I.G.L. 28-56-2 · [private copy of the text](https://codes.findlaw.com/ri/title-28-labor-and-labor-relations/ri-gen-laws-sect-28-56-2/), read 2026-12-29
   - «Require, coerce, or request an employee or applicant to disclose the password»
   - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
   - Note: Private copy (FindLaw, current as of 1 Jan 2026) opened with a fetch tool; the checker cannot re-fetch it; official site unreachable.
-- One party's consent is enough to record a telephone call or private conversation. `us/ri/r-i-interception-law/R.I.G.L.-11-35-21`
+- One party's consent is enough to record a call or private conversation, unless done to commit a crime, tort or other injurious act. `us/ri/r-i-interception-law/R.I.G.L.-11-35-21`
   - Who: Anyone recording
-  - Law: R.I. interception law, R.I.G.L. 11-35-21 · [**secondary source, law not read**](https://www.rcfp.org/reporters-recording-guide/rhode-island/), read 2026-12-29
-  - «The consent of at least one party to any telephone call is required to record it.»
-  - Note: Law itself not read.
+  - Law: R.I. interception law, R.I.G.L. 11-35-21 · [private copy of the text](https://codes.findlaw.com/ri/title-11-criminal-offenses/ri-gen-laws-sect-11-35-21/), read 2026-12-29
+  - «one of the parties to the communication has given prior consent to the interception»
+  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - Note: Private copy (FindLaw) opened with a fetch tool; official site unreachable.
 
 ## data-brokers
 
-- **Not read.** No source opened on any data broker law.
+- No national rule found. S 2766 was held for further study and not enacted; no data broker registry found. Secondary sources; official site unreachable. Looked in: [1](W), [2](e), [3](b), [4]( ), [5](s), [6](e), [7](a), [8](r), [9](c), [10](h), [11]( ), [12](o), [13](f), [14]( ), [15](2), [16](0), [17](2), [18](6), [19]( ), [20](b), [21](i), [22](l), [23](l), [24](s), [25]( ), [26]((), [27](S), [28]( ), [29](2), [30](7), [31](6), [32](6), [33](,), [34]( ), [35](R), [36](h), [37](o), [38](d), [39](e), [40]( ), [41](I), [42](s), [43](l), [44](a), [45](n), [46](d), [47]( ), [48](D), [49](e), [50](l), [51](e), [52](t), [53](e), [54]( ), [55](A), [56](c), [57](t), [58]()), [59]( ), [60](o), [61](n), [62]( ), [63](b), [64](i), [65](l), [66](l), [67]( ), [68](t), [69](r), [70](a), [71](c), [72](k), [73](e), [74](r), [75](s)
 
 ## auto-renewal
 
-- **Not read.** Check title 6 (chapter 6-13) for automatic renewal or subscription rules.
+- Written personal property leases of a year or more that auto-renew need a written notice 45 to 90 days before expiry, or the renewal is voidable. Leases over $100,000 of value are excluded. `us/ri/r-i-automatic-lease-renewal-law/R.I.G.L.-6-13-14`
+  - Who: Lessors of personal property (equipment leases); no general subscription law found
+  - Law: R.I. automatic lease renewal law, R.I.G.L. 6-13-14 · [private copy of the text](https://codes.findlaw.com/ri/title-6-commercial-law-general-regulatory-provisions/ri-gen-laws-sect-6-13-14/), read 2026-12-29
+  - «not more than ninety (90) nor less than forty-five (45) days prior to the expiration»
+  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - Note: Private copy (FindLaw) opened with a fetch tool; official site unreachable.
 
 ## memberships
 
@@ -176,10 +202,16 @@ Authorities: [Rhode Island Office of the Attorney General](https://riag.ri.gov/)
   - «A health club contract that does not comply with the provisions of this chapter is voidable at the option of the buyer.»
   - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
   - Note: Private copy (FindLaw, current as of 1 Jan 2026) opened with a fetch tool; the checker cannot re-fetch it; official site unreachable.
+- After the cancellation period, the contract must release the buyer, with a refund, for moving over 15 miles, the club moving or closing, disability over three months, death, or sale of the club. `us/ri/rhode-island-health-club-law/R.I.G.L.-5-50-4`
+  - Who: Health clubs selling contracts in Rhode Island
+  - Law: Rhode Island health club law, R.I.G.L. 5-50-4 · [private copy of the text](https://codes.findlaw.com/ri/title-5-businesses-and-professions/ri-gen-laws-sect-5-50-4/), read 2026-12-29
+  - «A buyer relocates further than fifteen (15) miles from a comparable health club facility operated by the seller;»
+  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - Note: Private copy (FindLaw, current as of 1 Jan 2026) opened with a fetch tool; official site unreachable.
 
 ## cooling-off
 
-- Door-to-door agreements not signed at the seller's office may be cancelled within three business days; the agreement must say so. `us/ri/r-i-door-to-door-sales-law/R.I.G.L.-6-28-4`
+- A sale not signed at the seller's office may be cancelled by registered or certified mail within three days (the statutory form says business days); the agreement must say so. `us/ri/r-i-door-to-door-sales-law/R.I.G.L.-6-28-4`
   - Who: Door-to-door sellers
   - Law: R.I. door-to-door sales law, R.I.G.L. 6-28-4 · [private copy of the text](https://codes.findlaw.com/ri/title-6-commercial-law-general-regulatory-provisions/ri-gen-laws-sect-6-28-4/), read 2026-12-29
   - «You may cancel this transaction, without any penalty or obligation, within three (3) business days»
@@ -188,16 +220,27 @@ Authorities: [Rhode Island Office of the Attorney General](https://riag.ri.gov/)
 
 ## pricing
 
-- **Not read.** Check title 6 for mandatory fee, surcharge and price gouging rules.
+- In a declared emergency, no selling essential goods or services at an unconscionably high price compared with the prior 30 days, unless explained by costs; fines up to $1,000 per violation. `us/ri/r-i-price-gouging-law/R.I.G.L.-6-13-21`
+  - Who: Sellers in the emergency area
+  - Law: R.I. price gouging law, R.I.G.L. 6-13-21 · [private copy of the text](https://codes.findlaw.com/ri/title-6-commercial-law-general-regulatory-provisions/ri-gen-laws-sect-6-13-21/), read 2026-12-29
+  - «to sell, or offer to sell, at an unconscionably high price, any essential commodity»
+  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - Note: Private copy (FindLaw) opened with a fetch tool; official site unreachable.
+- Retail businesses must accept cash and may not require credit; online sales are excluded. `us/ri/r-i-cash-acceptance-law/R.I.G.L.-6-13.1-30`
+  - Who: Retail establishments selling in person
+  - Law: R.I. cash acceptance law, R.I.G.L. 6-13.1-30 · [private copy of the text](https://codes.findlaw.com/ri/title-6-commercial-law-general-regulatory-provisions/ri-gen-laws-sect-6-13-1-30/), read 2026-12-29
+  - «discriminate against a prospective customer by requiring the use of credit for purchase of goods or services»
+  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - Note: Private copy (FindLaw) opened with a fetch tool; official site unreachable.
 
 ## gift-cards
 
-- No surcharge or monthly or annual fees on gift certificates, and no expiry date; balances under $1 are paid in cash on redemption. `us/ri/r-i-gift-certificate-law/R.I.G.L.-6-13-12`
+- No surcharge, service fee or expiry on gift certificates; balances under $1 are paid in cash. Excluded: free promotional or loyalty cards with written restrictions, prepaid phone cards, certain bank or multi-merchant cards. `us/ri/r-i-gift-certificate-law/R.I.G.L.-6-13-12`
   - Who: Gift certificate sellers
   - Law: R.I. gift certificate law, R.I.G.L. 6-13-12 · [private copy of the text](https://codes.findlaw.com/ri/title-6-commercial-law-general-regulatory-provisions/ri-gen-laws-sect-6-13-12/), read 2026-12-29
   - «charge any surcharge or additional monthly or annual service or maintenance fees»
   - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
-  - Note: Private copy (FindLaw, current as of 1 Jan 2026) opened with a fetch tool; the checker cannot re-fetch it; official site unreachable.
+  - Note: Private copy (FindLaw, current as of 1 Jan 2026) opened with a fetch tool; the checker cannot re-fetch it; official site unreachable. Exceptions read in the same section.
 
 ## marketing
 
@@ -219,18 +262,14 @@ Authorities: [Rhode Island Office of the Attorney General](https://riag.ri.gov/)
 
 ## ai
 
-- Chatbot operators need self-harm and harm-to-others protocols with crisis referrals; annual reports to the Attorney General from July 2027; up to $15,000 per day. `us/ri/r-i-chatbot-safety-act-2026/S-2195-/-H-7350`
-  - Who: Chatbot operators
-  - Law: R.I. chatbot safety act (2026), S 2195 / H 7350 · [**secondary source, law not read**](https://www.transparencycoalition.ai/news/rhode-island-enacts-four-new-ai-laws-including-a-therapy-chatbot-ban), read 2026-12-29
-  - «requires a chatbot operator to include protocols for addressing possible suicidal ideation or self-harm expressed by a user.»
-  - Note: Law itself not read; start date not stated in the source. Signed 22 June 2026.
-- Therapy may only be offered by licensed professionals; AI companions barred for mental health support by providers. `us/ri/r-i-ai-in-mental-health-care-act/S-2197-/-H-7349`
+- Therapy, including over the internet with AI, may be offered only by licensed professionals; they may not let AI make independent therapeutic decisions, and supplementary emotional-support AI needs the patient's prior written consent. `us/ri/r-i-ai-in-mental-health-care-act/S-2197-/-H-7349`
   - Who: Providers, health and wellbeing apps
-  - Law: R.I. AI in mental health care act (2026), S 2197 / H 7349 · [**secondary source, law not read**](https://www.transparencycoalition.ai/news/rhode-island-enacts-four-new-ai-laws-including-a-therapy-chatbot-ban), read 2026-12-29
-  - «prohibits any individual or business from providing, advertising, or otherwise offering therapy or psychotherapy services in Rhode Island unless»
-  - Note: Law itself not read; start date not stated in the source. Signed 22 June 2026.
+  - Law: R.I. AI in mental health care act (2026), S 2197 / H 7349 · [**secondary source, law not read**](https://www.nixonpeabody.com/insights/alerts/2026/07/20/rhode-island-joins-the-wave-of-states-regulating-ai-in-healthcare-and-ai-companion-tools), read 2026-12-29
+  - «therapy or psychotherapy services, including through the use of internet-based AI may not be offered to the public unless the services are conducted by a licensed healthcare professional»
+  - Note: Law firm alert; the public law was not read. In effect 22 June 2026.
 - Health providers using AI to document visits must tell patients and check the output. `us/ri/r-i-ai-notification-act-2026/H-7538`
   - Who: Healthcare providers
-  - Law: R.I. AI notification act (2026), H 7538 · [**secondary source, law not read**](https://www.transparencycoalition.ai/news/rhode-island-enacts-four-new-ai-laws-including-a-therapy-chatbot-ban), read 2026-12-29
-  - «requires all healthcare providers and healthcare facilities that employ artificial intelligence to document in-person or telehealth visits to notify patients»
-  - Note: Law itself not read; start date not stated in the source. Signed 22 June 2026.
+  - Law: R.I. AI notification act (2026), H 7538 · [**secondary source, law not read**](https://www.nixonpeabody.com/insights/alerts/2026/07/20/rhode-island-joins-the-wave-of-states-regulating-ai-in-healthcare-and-ai-companion-tools), read 2026-12-29
+  - «must notify patients of AI technology being used for the purpose of documenting in-person or telehealth visits»
+  - Note: Law firm alert; the public law was not read. In effect 22 June 2026.
+- **Not read.** AI companion chatbot law (S 2195 / H 7350, signed June 2026, chapters 375 and 376). A law firm alert says it starts 1 January 2027 with crisis protocols and a not-human notice every three hours; the act itself was not read.

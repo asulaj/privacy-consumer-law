@@ -63,8 +63,8 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Nebraska](../us/ne.md) | Only the Attorney General enforces the Data Privacy Act; it creates no private right of action. | any business under the Act | 87-1125 |
 | [Nebraska](../us/ne.md) | The Attorney General must give 30 days' written notice and may not sue if the business cures and gives a written statement. The text sets no end date for this cure period. | controllers and processors | 87-1122 |
 | [Nebraska](../us/ne.md) | After the cure period, or on breaking the written cure statement, the civil penalty is up to $7,500 per violation. | controllers and processors | 87-1124 |
-| [Nevada](../us/nv.md) | The Attorney General enforces the online privacy notice and sale opt-out rules; courts may impose up to $5,000 per violation or an injunction. | Website and online service operators | NRS 603A.360 |
-| [Nevada](../us/nv.md) | Wilful deceptive trade practices cost up to $5,000 per violation; breaking a court order under the act costs up to $10,000 per violation. | Any business | NRS 598.0999 |
+| [Nevada](../us/nv.md) | The Attorney General enforces the notice, sale opt-out and data broker rules; courts may impose up to $5,000 per violation or an injunction. A first failure can be cured within 30 days. | Operators and data brokers | NRS 603A.347-603A.360 |
+| [Nevada](../us/nv.md) | Wilful deceptive trade practices cost up to $15,000 per violation; breaking a court order under the act costs up to $10,000 per violation. | Any business | NRS 598.0999 |
 | [Nevada](../us/nv.md) | A breach of the health-data rules is a deceptive trade practice; the law creates no private right of action. | Regulated entities | NRS 603A.550 |
 | [New Hampshire](../us/nh.md) | Only the Attorney General enforces the privacy act. | controllers over the 507-H:2 thresholds | 507-H:11 I |
 | [New Hampshire](../us/nh.md) | Since 1 January 2026 the Attorney General may, but need not, offer a cure period before suing; during 2025 a 60-day cure was mandatory. | controllers over the 507-H:2 thresholds | 507-H:11 II |
@@ -81,6 +81,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Oklahoma](../us/ok.md) | Civil penalty up to $7,500 per violation after the cure period, plus injunction and fees. **[adopted, applies 2027-01-01]** | controllers and processors over the thresholds | § 313 |
 | [Oregon](../us/or.md) | Only the Attorney General enforces the privacy act; there is no private right of action. | Controllers and processors | ORS 646A.589(7) |
 | [Oregon](../us/or.md) | Civil penalty up to $7,500 per violation, plus injunction; action within five years. | Controllers | ORS 646A.589(4)-(5) |
+| [Oregon](../us/or.md) | No right to cure: the Attorney General may sue without a 30-day notice. Since 1 January 2026 the notice survived only for certain noncommercial broadcasters, and that section was repealed on 1 July 2026. | Controllers | ORS 646A.589 (note: 2025 c.417 §§4-6) |
 | [Pennsylvania](../us/pa.md) | Only the Attorney General may bring an action for a violation of the breach act, under the consumer protection law. | Entities that breach the notification duties | s.8 |
 | [Pennsylvania](../us/pa.md) | The Attorney General or a district attorney may recover civil penalties up to $1,000 per wilful violation, $3,000 if the victim is 60 or older. | Wilful violators | s.8(b) |
 | [Rhode Island](../us/ri.md) | Only the Attorney General enforces; no private right of action. | Controllers and processors | R.I.G.L. 6-48.1-8(b)-(c) |
@@ -91,7 +92,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Tennessee](../us/tn.md) | Only the Attorney General and Reporter enforces the privacy act. | Controllers and processors | 47-18-3212(a) |
 | [Texas](../us/tx.md) | The attorney general alone enforces the privacy act; there is no private right of action (541.156). | All | 541.151 |
 | [Utah](../us/ut.md) | Only the attorney general enforces the privacy act, on referral from the Division of Consumer Protection, after 30 days' notice to cure. | Controllers and processors | 13-61-402 |
-| [Utah](../us/ut.md) | The Division may order a supplier to stop and fine up to $2,500 per violation of the consumer sales act, and may sue. | Suppliers | 13-11-17.1 and 13-11-17 |
+| [Utah](../us/ut.md) | The Division may order a supplier to stop and fine up to $2,500 per violation of the consumer sales act, and may sue for restitution, disgorgement and fines. | Suppliers | 13-11-17 and 13-2-107 |
 | [Vermont](../us/vt.md) | Violations are Consumer Protection Act violations enforced by the Attorney General; no private right of action. **[adopted, applies 2028-01-01]** | Controllers and processors | 9 V.S.A. 2415j(a) |
 | [Vermont](../us/vt.md) | From January 2028 to June 2029 the Attorney General must give 60 days to cure where possible; afterwards cure is discretionary. **[adopted, applies 2028-01-01]** | Controllers and processors | Act 145, Sec. 3 |
 | [Virginia](../us/va.md) | Only the attorney general enforces the privacy act; no private right of action. | All | 59.1-584(A), (E) |

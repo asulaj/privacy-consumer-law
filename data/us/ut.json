@@ -19,7 +19,8 @@
   "From 6 May 2027 app developers must use app store age signals and parental consent; only harmed minors or parents can sue.",
   "The social media minors act is blocked by a federal court (appeal pending).",
   "Gyms register and may need a bond; 36-month maximum, 3 business days to rescind, renewal notice 30 to 60 days ahead. Yoga, Pilates and martial arts studios are outside.",
-  "Direct solicitations over $25, including by email, carry a 3-business-day cancellation right."
+  "Direct solicitations over $25, including by email, carry a 3-business-day cancellation right.",
+  "Social media services owe data portability and interoperability since July 2026 (Digital Choice Act)."
  ],
  "entries": [
   {
@@ -36,10 +37,10 @@
   },
   {
    "topic": "enforcer",
-   "rule": "The Division may order a supplier to stop and fine up to $2,500 per violation of the consumer sales act, and may sue.",
+   "rule": "The Division may order a supplier to stop and fine up to $2,500 per violation of the consumer sales act, and may sue for restitution, disgorgement and fines.",
    "applies_to": "Suppliers",
    "law": "Utah Consumer Sales Practices Act, 13-11",
-   "article": "13-11-17.1 and 13-11-17",
+   "article": "13-11-17 and 13-2-107",
    "status": "in force",
    "source": "official",
    "url": "https://le.utah.gov/xcode/Title13/Chapter11/C13-11_1800010118000101.xml",
@@ -82,7 +83,7 @@
    "url": "https://le.utah.gov/xcode/Title13/Chapter61/C13-61_2022050420231231.xml",
    "quote": "A consumer has the right to opt out of the processing of the consumer's personal data for purposes of: targeted advertising; or the sale of personal data.",
    "read": "2026-12-29",
-   "note": "Correction right added by 2025 c 468."
+   "note": "Correction right added by 2025 chapter 468, in force 1 July 2026."
   },
   {
    "topic": "comprehensive-privacy",
@@ -118,6 +119,56 @@
    "source": "official",
    "url": "https://le.utah.gov/xcode/Title13/Chapter61/C13-61_2022050420231231.xml",
    "quote": "A violation of this chapter does not provide a basis for, nor is a violation of this chapter subject to, a private right of action under this chapter or any other law.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "No denying goods, charging more or lowering quality because a consumer used a privacy right; loyalty programmes and opt-out-linked offers may differ.",
+   "applies_to": "Controllers within the privacy act",
+   "law": "Utah Consumer Privacy Act, Utah Code 13-61",
+   "article": "13-61-302(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://le.utah.gov/xcode/Title13/Chapter61/C13-61_2022050420231231.xml",
+   "quote": "A controller may not discriminate against a consumer for exercising a right",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "A social media service answering a data request must include the user's social graph in a portable, readily usable format (to the extent feasible).",
+   "applies_to": "Social media services; users in Utah",
+   "law": "Utah Digital Choice Act, 13-81",
+   "article": "13-81-201",
+   "status": "in force",
+   "source": "official",
+   "url": "https://le.utah.gov/xcode/Title13/Chapter81/C13-81-S201_2026070120250507.xml",
+   "quote": "shall provide the personal data, including the user's social graph",
+   "read": "2026-12-29",
+   "note": "Version in force until 30 June 2027."
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "Social media companies must run a third-party interoperability interface using an open protocol, sharing only with user consent. Division fines up to $2,500 per violation.",
+   "applies_to": "Social media companies; religious tax-exempt entities excluded",
+   "law": "Utah Digital Choice Act, 13-81",
+   "article": "13-81-202, 13-81-302",
+   "status": "in force",
+   "source": "official",
+   "url": "https://le.utah.gov/xcode/Title13/Chapter81/C13-81-S202_2026070120250507.xml",
+   "quote": "implement a transparent, third-party-accessible interoperability interface",
+   "read": "2026-12-29",
+   "note": "Version in force until 30 June 2027. No court case against this act was found on 29 December 2026."
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "From 1 July 2027 the data, social graph included, must be delivered within five business days, and interoperability duties are expanded.",
+   "applies_to": "Social media services",
+   "law": "Utah Digital Choice Act, 13-81",
+   "article": "13-81-201 (version of 1 July 2027)",
+   "status": "adopted, applies 2027-07-01",
+   "source": "official",
+   "url": "https://le.utah.gov/xcode/Title13/Chapter81/C13-81-S201_2026050620270701.xml",
+   "quote": "shall within five business days provide the personal data",
    "read": "2026-12-29"
   },
   {
@@ -203,7 +254,7 @@
    "url": "https://le.utah.gov/xcode/Title13/Chapter71/C13-71_2024100120240501.xml",
    "quote": "disable the following features that prolong user engagement: autoplay functions that continuously play content without user interaction",
    "read": "2026-12-29",
-   "note": "Preliminary injunction of 10 September 2024; see the next entry. Appeal No. 24-4100 pending in the 10th Circuit as far as found."
+   "note": "Preliminary injunction of 10 September 2024; see the next entry. Appeal No. 24-4100 (now NetChoice v. Brown) in the 10th Circuit: no decision found on 29 December 2026 (one search)."
   },
   {
    "topic": "minors-online",
@@ -233,7 +284,7 @@
   },
   {
    "topic": "minors-online",
-   "rule": "A website with a substantial portion of material harmful to minors must verify visitors are 18 and keep no identifying data afterwards.",
+   "rule": "A website with more than one third material harmful to minors must verify visitors are 18, keep no identifying data and not help users evade checks by VPN or proxy; individuals may sue.",
    "applies_to": "Commercial entities; over 33 1/3 % harmful material",
    "law": "Liability for publishers of material harmful to minors, 78B-3-1001 ff",
    "article": "78B-3-1002",
@@ -242,7 +293,7 @@
    "url": "https://le.utah.gov/xcode/Title78B/Chapter3/C78B-3_2025050720250507.xml",
    "quote": "A commercial entity or third party that performs the required age verification shall not retain any identifying information of the individual after access has been granted to the material.",
    "read": "2026-12-29",
-   "note": "Court status of this provision was not checked."
+   "note": "Amended in 2026 (chapters 220 and 291). Court status of this provision was not checked."
   },
   {
    "topic": "minors-online",
@@ -258,7 +309,7 @@
   },
   {
    "topic": "minors-online",
-   "rule": "From 6 May 2027 developers must check age category and parental consent through the store, tell stores of significant changes, and apply safety defaults by the lowest age category known.",
+   "rule": "From 6 May 2027 developers verify age category and parental consent through the store, at most once a year unless fraud is suspected or an account is new, tell stores of significant changes and apply safety defaults for the lowest age known.",
    "applies_to": "App store providers and developers; users located in Utah; age bands under 13, 13 to 15, 16 to 17, adult",
    "law": "App Store Accountability Act, 13-76",
    "article": "13-76-202",
@@ -270,7 +321,7 @@
   },
   {
    "topic": "minors-online",
-   "rule": "From 6 May 2027 a developer may not enforce terms against a minor without verified parental consent, nor share age category data with anyone.",
+   "rule": "From 6 May 2027 a developer may not enforce terms against a minor without verified parental consent, knowingly misrepresent consent disclosures or share age category data; that data only serves age restrictions, legal compliance and safety features.",
    "applies_to": "App store providers and developers; users located in Utah; age bands under 13, 13 to 15, 16 to 17, adult",
    "law": "App Store Accountability Act, 13-76",
    "article": "13-76-202(4)",
@@ -282,10 +333,10 @@
   },
   {
    "topic": "minors-online",
-   "rule": "Only the harmed minor or parent may sue: the greater of actual damages or $1,000 per violation, plus fees. A developer relying in good faith on store signals has a safe harbour.",
+   "rule": "Only a harmed minor or parent may sue: a store over 13-76-201(2), a developer over 13-76-202(4). Award: greater of actual damages or $1,000 per violation, plus fees. A developer relying in good faith on store signals has a safe harbour.",
    "applies_to": "App store providers and developers; users located in Utah; age bands under 13, 13 to 15, 16 to 17, adult",
    "law": "App Store Accountability Act, 13-76",
-   "article": "13-76-301, 13-76-302",
+   "article": "13-76-401, 13-76-402",
    "status": "adopted, applies 2027-05-06",
    "source": "official",
    "url": "https://le.utah.gov/xcode/Title13/Chapter76/C13-76_2025050720250507.xml",
@@ -439,6 +490,18 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "tracking-notice",
+   "rule": "A business with a Utah office that wants to sell customers' nonpublic data must give the statutory notice first. An individual may sue for $500 per missed notice, within one year, no class action.",
+   "applies_to": "Commercial entities with a physical office in Utah",
+   "law": "Notice of Intent to Sell Nonpublic Personal Information Act, 13-37",
+   "article": "13-37-201 to 13-37-203",
+   "status": "in force",
+   "source": "official",
+   "url": "https://le.utah.gov/xcode/Title13/Chapter37/C13-37_1800010118000101.xml",
+   "quote": "$500 for each time the commercial entity fails to provide the notice",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "auto-renewal",
    "rule": "Where a paid term renews for a further term longer than 45 days, send notice 30 to 60 days before renewal with the date, total cost and how to cancel.",
    "applies_to": "Persons providing products or services to individuals; insurers, GLBA institutions, utilities, FCC-regulated firms, leases excluded",
@@ -476,8 +539,8 @@
   },
   {
    "topic": "auto-renewal",
-   "rule": "Service contracts for service, maintenance or repair that renew beyond six months need written notice of the renewal clause, delivered 30 to 90 days before the last day to cancel.",
-   "applies_to": "Sellers under service contracts, including to business consumers",
+   "rule": "Contracts for service, maintenance or repair of real property that renew beyond six months need written notice of the renewal clause, delivered 30 to 90 days before the last day to cancel.",
+   "applies_to": "Sellers of real-property service contracts, including to business customers. Not a general software or subscription rule (see 13-70)",
    "law": "Service Contracts Act, 15-10",
    "article": "15-10-201",
    "status": "in force",
@@ -489,7 +552,7 @@
   {
    "topic": "auto-renewal",
    "rule": "Without that notice the renewal clause is void and the service contract continues month to month.",
-   "applies_to": "Same",
+   "applies_to": "Sellers of real-property service contracts, including to business customers. Not a general software or subscription rule (see 13-70)",
    "law": "Service Contracts Act, 15-10",
    "article": "15-10-202",
    "status": "in force",
@@ -693,7 +756,7 @@
   },
   {
    "topic": "marketing",
-   "rule": "Without prior express consent, no telephone solicitation from 9 p.m. to 8 a.m., on Sundays or legal holidays.",
+   "rule": "No telephone solicitation from 9 p.m. to 8 a.m., on Sundays or holidays without prior express consent. Callers identify themselves, the business and the purpose, stop on a negative response and may not hide caller ID.",
    "applies_to": "Telephone solicitors",
    "law": "Telephone and Facsimile Solicitation Act, 13-25a",
    "article": "13-25a-103",
@@ -717,7 +780,7 @@
   },
   {
    "topic": "marketing",
-   "rule": "A recipient may sue for the greater of $500 or loss, plus fees.",
+   "rule": "Recipients may sue for the greater of $500 or loss plus fees, after two calls following an objection, or one breaching listed duties; knowing and wilful violations can be trebled.",
    "applies_to": "Recipients of unlawful solicitations",
    "law": "Telephone and Facsimile Solicitation Act, 13-25a",
    "article": "13-25a-107",
@@ -744,7 +807,7 @@
    "rule": "Recipients of unlawful unsolicited email recover actual damages and $1,000 per email, reduced to $100 where due diligence procedures exist.",
    "applies_to": "Recipients and email providers",
    "law": "Utah Commercial Email Act, 13-65",
-   "article": "13-65-301",
+   "article": "13-65-202",
    "status": "in force",
    "source": "official",
    "url": "https://le.utah.gov/xcode/Title13/Chapter65/C13-65_2023050320230503.xml",
@@ -834,6 +897,54 @@
    "url": "https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c_2026050620270101.xml",
    "quote": "A covered provider shall include a latent disclosure in image, video, or audio content",
    "read": "2026-12-29"
+  },
+  {
+   "topic": "ai",
+   "rule": "Mental health chatbot violations: administrative fine up to $2,500 each; the Division may also sue.",
+   "applies_to": "Mental health chatbot suppliers",
+   "law": "AI applications relating to mental health, 13-72a",
+   "article": "13-72a-204",
+   "status": "in force",
+   "source": "official",
+   "url": "https://le.utah.gov/xcode/Title13/Chapter72a/C13-72a_2025050720250507.xml",
+   "quote": "may impose an administrative fine of up to $2,500 for each violation of this chapter",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "ai",
+   "rule": "No enforcement over the AI disclosure duty if the AI itself says clearly, at the start and throughout, that it is AI. Violations: fines up to $2,500 each.",
+   "applies_to": "Suppliers and regulated occupations",
+   "law": "Generative AI consumer disclosures, 13-77",
+   "article": "13-77-104, 13-77-105",
+   "status": "in force",
+   "source": "official",
+   "url": "https://le.utah.gov/xcode/Title13/Chapter77/C13-77_2025050820250508.xml",
+   "quote": "A person is not subject to an enforcement action for violating Section",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "ai",
+   "rule": "From 1 January 2027 image generation services may not distribute a fake intimate image of an identifiable person without consent; depicted people may sue. A safe harbour covers services with a written prohibition policy and safeguards.",
+   "applies_to": "Generation services that distribute images",
+   "law": "Digital Voyeurism Prevention Act, 13-72b",
+   "article": "13-72b-201 to 13-72b-203",
+   "status": "adopted, applies 2027-01-01",
+   "source": "official",
+   "url": "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b_2026050620270101.xml",
+   "quote": "A generation service may not distribute a counterfeit intimate image without first obtaining consent",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "ai",
+   "rule": "From 1 January 2027 platforms give notice-and-removal for fake intimate images, remove them within 48 hours of a valid notice and seek identical copies. Victims may sue; good-faith compliance is a safe harbour.",
+   "applies_to": "Covered platforms",
+   "law": "Digital Voyeurism Prevention Act, 13-72b",
+   "article": "13-72b-301 to 13-72b-304",
+   "status": "adopted, applies 2027-01-01",
+   "source": "official",
+   "url": "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b_2026050620270101.xml",
+   "quote": "removing the reported counterfeit intimate image within 48 hours after receiving the notice",
+   "read": "2026-12-29"
   }
  ],
  "opinions": [
@@ -865,5 +976,14 @@
    "note": "No data broker registration chapter in the Title 13 chapter list on 2026-12-29."
   }
  ],
- "not_read": []
+ "not_read": [
+  {
+   "topic": "minors-online",
+   "tried": [
+    "https://www.courtlistener.com/api/rest/v4/search/",
+    "WebSearch"
+   ],
+   "why": "Court status of 78B-3 (algorithmic harm, adult-content age checks) and of the Digital Choice Act was not checked; the CourtListener search refused (401)."
+  }
+ ]
 }

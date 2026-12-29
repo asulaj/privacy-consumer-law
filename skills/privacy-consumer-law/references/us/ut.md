@@ -11,6 +11,7 @@ Authorities: [Utah Division of Consumer Protection](https://dcp.utah.gov/) (cons
 - The social media minors act is blocked by a federal court (appeal pending).
 - Gyms register and may need a bond; 36-month maximum, 3 business days to rescind, renewal notice 30 to 60 days ahead. Yoga, Pilates and martial arts studios are outside.
 - Direct solicitations over $25, including by email, carry a 3-business-day cancellation right.
+- Social media services owe data portability and interoperability since July 2026 (Digital Choice Act).
 
 ## enforcer
 
@@ -18,9 +19,9 @@ Authorities: [Utah Division of Consumer Protection](https://dcp.utah.gov/) (cons
   - Who: Controllers and processors
   - Law: Utah Consumer Privacy Act, Utah Code 13-61, 13-61-402 · [official text](https://le.utah.gov/xcode/Title13/Chapter61/C13-61_2022050420231231.xml), read 2026-12-29
   - «The attorney general has the exclusive authority to enforce this chapter. Upon referral from the division, the attorney general may initiate an enforcement action»
-- The Division may order a supplier to stop and fine up to $2,500 per violation of the consumer sales act, and may sue. `us/ut/utah-consumer-sales-practices/13-11-17.1-and-13-11-17`
+- The Division may order a supplier to stop and fine up to $2,500 per violation of the consumer sales act, and may sue for restitution, disgorgement and fines. `us/ut/utah-consumer-sales-practices/13-11-17-and-13-2-107`
   - Who: Suppliers
-  - Law: Utah Consumer Sales Practices Act, 13-11, 13-11-17.1 and 13-11-17 · [official text](https://le.utah.gov/xcode/Title13/Chapter11/C13-11_1800010118000101.xml), read 2026-12-29
+  - Law: Utah Consumer Sales Practices Act, 13-11, 13-11-17 and 13-2-107 · [official text](https://le.utah.gov/xcode/Title13/Chapter11/C13-11_1800010118000101.xml), read 2026-12-29
   - «the division director may issue a cease and desist order and impose an administrative fine of up to $2,500 for each violation of this chapter»
 
 ## comprehensive-privacy
@@ -38,7 +39,7 @@ Authorities: [Utah Division of Consumer Protection](https://dcp.utah.gov/) (cons
   - Who: Residents acting individually
   - Law: Utah Consumer Privacy Act, Utah Code 13-61, 13-61-201 · [official text](https://le.utah.gov/xcode/Title13/Chapter61/C13-61_2022050420231231.xml), read 2026-12-29
   - «A consumer has the right to opt out of the processing of the consumer's personal data for purposes of: targeted advertising; or the sale of personal data.»
-  - Note: Correction right added by 2025 c 468.
+  - Note: Correction right added by 2025 chapter 468, in force 1 July 2026.
 - Answer a request within 45 days, extendable once by 45 days with notice; free for the first request in 12 months. `us/ut/utah-consumer-privacy-act-utah/13-61-203`
   - Who: Controllers
   - Law: Utah Consumer Privacy Act, Utah Code 13-61, 13-61-203 · [official text](https://le.utah.gov/xcode/Title13/Chapter61/C13-61_2022050420231231.xml), read 2026-12-29
@@ -51,6 +52,24 @@ Authorities: [Utah Division of Consumer Protection](https://dcp.utah.gov/) (cons
   - Who: Consumers
   - Law: Utah Consumer Privacy Act, Utah Code 13-61, 13-61-305 · [official text](https://le.utah.gov/xcode/Title13/Chapter61/C13-61_2022050420231231.xml), read 2026-12-29
   - «A violation of this chapter does not provide a basis for, nor is a violation of this chapter subject to, a private right of action under this chapter or any other law.»
+- No denying goods, charging more or lowering quality because a consumer used a privacy right; loyalty programmes and opt-out-linked offers may differ. `us/ut/utah-consumer-privacy-act-utah/13-61-302(4)`
+  - Who: Controllers within the privacy act
+  - Law: Utah Consumer Privacy Act, Utah Code 13-61, 13-61-302(4) · [official text](https://le.utah.gov/xcode/Title13/Chapter61/C13-61_2022050420231231.xml), read 2026-12-29
+  - «A controller may not discriminate against a consumer for exercising a right»
+- A social media service answering a data request must include the user's social graph in a portable, readily usable format (to the extent feasible). `us/ut/utah-digital-choice-act-13-81/13-81-201`
+  - Who: Social media services; users in Utah
+  - Law: Utah Digital Choice Act, 13-81, 13-81-201 · [official text](https://le.utah.gov/xcode/Title13/Chapter81/C13-81-S201_2026070120250507.xml), read 2026-12-29
+  - «shall provide the personal data, including the user's social graph»
+  - Note: Version in force until 30 June 2027.
+- Social media companies must run a third-party interoperability interface using an open protocol, sharing only with user consent. Division fines up to $2,500 per violation. `us/ut/utah-digital-choice-act-13-81/13-81-202-13-81-302`
+  - Who: Social media companies; religious tax-exempt entities excluded
+  - Law: Utah Digital Choice Act, 13-81, 13-81-202, 13-81-302 · [official text](https://le.utah.gov/xcode/Title13/Chapter81/C13-81-S202_2026070120250507.xml), read 2026-12-29
+  - «implement a transparent, third-party-accessible interoperability interface»
+  - Note: Version in force until 30 June 2027. No court case against this act was found on 29 December 2026.
+- From 1 July 2027 the data, social graph included, must be delivered within five business days, and interoperability duties are expanded. **[adopted, applies 2027-07-01]** `us/ut/utah-digital-choice-act-13-81/13-81-201-(version-of-1-July-2027)`
+  - Who: Social media services
+  - Law: Utah Digital Choice Act, 13-81, 13-81-201 (version of 1 July 2027) · [official text](https://le.utah.gov/xcode/Title13/Chapter81/C13-81-S201_2026050620270701.xml), read 2026-12-29
+  - «shall within five business days provide the personal data»
 
 ## sensitive-data
 
@@ -88,7 +107,7 @@ Authorities: [Utah Division of Consumer Protection](https://dcp.utah.gov/) (cons
   - Who: Social media services; Utah users under 18
   - Law: Utah Minor Protection in Social Media Act, 13-71, 13-71-201, 13-71-202 · [official text](https://le.utah.gov/xcode/Title13/Chapter71/C13-71_2024100120240501.xml), read 2026-12-29
   - «disable the following features that prolong user engagement: autoplay functions that continuously play content without user interaction»
-  - Note: Preliminary injunction of 10 September 2024; see the next entry. Appeal No. 24-4100 pending in the 10th Circuit as far as found.
+  - Note: Preliminary injunction of 10 September 2024; see the next entry. Appeal No. 24-4100 (now NetChoice v. Brown) in the 10th Circuit: no decision found on 29 December 2026 (one search).
 - The federal district court preliminarily enjoined state officials from enforcing any part of 13-71-101 to 401 while the case proceeds. `us/ut/netchoice-v-reyes-d-utah-order/Conclusion`
   - Who: State enforcement of 13-71
   - Law: NetChoice v. Reyes, D. Utah, order of 10 September 2024, Conclusion · [court](https://www.courthousenews.com/wp-content/uploads/2025/11/netchoice-reyes-injunction-decision.pdf), read 2026-12-29
@@ -99,28 +118,29 @@ Authorities: [Utah Division of Consumer Protection](https://dcp.utah.gov/) (cons
   - Law: Harm to Minors by Algorithmically Curated Social Media Service, 78B-3 (2024 c 224), 78B-3, algorithmic social media part · [official text](https://le.utah.gov/xcode/Title78B/Chapter3/C78B-3_2025050720250507.xml), read 2026-12-29
   - «that the Utah minor account holder has been diagnosed by a licensed mental health care provider with an adverse mental health outcome»
   - Note: Whether any litigation affects this part was not checked.
-- A website with a substantial portion of material harmful to minors must verify visitors are 18 and keep no identifying data afterwards. `us/ut/liability-for-publishers-of/78B-3-1002`
+- A website with more than one third material harmful to minors must verify visitors are 18, keep no identifying data and not help users evade checks by VPN or proxy; individuals may sue. `us/ut/liability-for-publishers-of/78B-3-1002`
   - Who: Commercial entities; over 33 1/3 % harmful material
   - Law: Liability for publishers of material harmful to minors, 78B-3-1001 ff, 78B-3-1002 · [official text](https://le.utah.gov/xcode/Title78B/Chapter3/C78B-3_2025050720250507.xml), read 2026-12-29
   - «A commercial entity or third party that performs the required age verification shall not retain any identifying information of the individual after access has been granted to the material.»
-  - Note: Court status of this provision was not checked.
+  - Note: Amended in 2026 (chapters 220 and 291). Court status of this provision was not checked.
 - From 6 May 2027 app stores verify age at account creation, link minors to a parent account and get parental consent before each download, purchase or in-app purchase. **[adopted, applies 2027-05-06]** `us/ut/app-store-accountability-act-13/13-76-201`
   - Who: App store providers and developers; users located in Utah; age bands under 13, 13 to 15, 16 to 17, adult
   - Law: App Store Accountability Act, 13-76, 13-76-201 · [official text](https://le.utah.gov/xcode/Title13/Chapter76/C13-76_2025050720250507.xml), read 2026-12-29
   - «Beginning May 6, 2027, an app store provider shall: at the time an individual who is located in the state creates an account»
-- From 6 May 2027 developers must check age category and parental consent through the store, tell stores of significant changes, and apply safety defaults by the lowest age category known. **[adopted, applies 2027-05-06]** `us/ut/app-store-accountability-act-13/13-76-202`
+- From 6 May 2027 developers verify age category and parental consent through the store, at most once a year unless fraud is suspected or an account is new, tell stores of significant changes and apply safety defaults for the lowest age known. **[adopted, applies 2027-05-06]** `us/ut/app-store-accountability-act-13/13-76-202`
   - Who: App store providers and developers; users located in Utah; age bands under 13, 13 to 15, 16 to 17, adult
   - Law: App Store Accountability Act, 13-76, 13-76-202 · [official text](https://le.utah.gov/xcode/Title13/Chapter76/C13-76_2025050720250507.xml), read 2026-12-29
   - «Beginning May 6, 2027, a developer shall: verify through the app store's data sharing methods: the age category data of account holders located in the state»
-- From 6 May 2027 a developer may not enforce terms against a minor without verified parental consent, nor share age category data with anyone. **[adopted, applies 2027-05-06]** `us/ut/app-store-accountability-act-13/13-76-202(4)`
+- From 6 May 2027 a developer may not enforce terms against a minor without verified parental consent, knowingly misrepresent consent disclosures or share age category data; that data only serves age restrictions, legal compliance and safety features. **[adopted, applies 2027-05-06]** `us/ut/app-store-accountability-act-13/13-76-202(4)`
   - Who: App store providers and developers; users located in Utah; age bands under 13, 13 to 15, 16 to 17, adult
   - Law: App Store Accountability Act, 13-76, 13-76-202(4) · [official text](https://le.utah.gov/xcode/Title13/Chapter76/C13-76_2025050720250507.xml), read 2026-12-29
   - «a developer may not: enforce a contract or terms of service against a minor unless the developer has verified through the app store's data sharing methods that verifiable parental consent has been obtained»
-- Only the harmed minor or parent may sue: the greater of actual damages or $1,000 per violation, plus fees. A developer relying in good faith on store signals has a safe harbour. **[adopted, applies 2027-05-06]** `us/ut/app-store-accountability-act-13/13-76-301-13-76-302`
+- Only a harmed minor or parent may sue: a store over 13-76-201(2), a developer over 13-76-202(4). Award: greater of actual damages or $1,000 per violation, plus fees. A developer relying in good faith on store signals has a safe harbour. **[adopted, applies 2027-05-06]** `us/ut/app-store-accountability-act-13/13-76-401-13-76-402`
   - Who: App store providers and developers; users located in Utah; age bands under 13, 13 to 15, 16 to 17, adult
-  - Law: App Store Accountability Act, 13-76, 13-76-301, 13-76-302 · [official text](https://le.utah.gov/xcode/Title13/Chapter76/C13-76_2025050720250507.xml), read 2026-12-29
+  - Law: App Store Accountability Act, 13-76, 13-76-401, 13-76-402 · [official text](https://le.utah.gov/xcode/Title13/Chapter76/C13-76_2025050720250507.xml), read 2026-12-29
   - «the court shall award a prevailing parent: the greater of: actual damages; or $1,000 for each violation»
   - Note: 2026 c 157 removed attorney general enforcement and moved the date from 2026 to 2027.
+- **Not read.** Court status of 78B-3 (algorithmic harm, adult-content age checks) and of the Digital Choice Act was not checked; the CourtListener search refused (401).
 - *Opinion, not law.* With attorney general enforcement removed, does the App Store Accountability Act still matter to developers? Maki DePalo (Alston & Bird, 2026-04-27): Yes: the constitutional suit was dropped as moot, the start moved to May 2027, and the private right of action remains a significant exposure for app stores and developers. [Challenge to Utah's App Store Accountability Act Voluntarily Dismissed Following Statutory Amendments](https://www.alstonprivacy.com/challenge-to-utahs-app-store-accountability-act-voluntarily-dismissed-following-statutory-amendments/)
 
 ## contract-capacity
@@ -190,6 +210,10 @@ Authorities: [Utah Division of Consumer Protection](https://dcp.utah.gov/) (cons
   - Who: Persons not acting under color of law
   - Law: Interception of Communications Act, 77-23a, 77-23a-4(7)(b) · [official text](https://le.utah.gov/xcode/Title77/Chapter23a/C77-23a_1800010118000101.xml), read 2026-12-29
   - «may intercept a wire, electronic, or oral communication if that person is a party to the communication or one of the parties to the communication has given prior consent»
+- A business with a Utah office that wants to sell customers' nonpublic data must give the statutory notice first. An individual may sue for $500 per missed notice, within one year, no class action. `us/ut/notice-of-intent-to-sell/13-37-201-to-13-37-203`
+  - Who: Commercial entities with a physical office in Utah
+  - Law: Notice of Intent to Sell Nonpublic Personal Information Act, 13-37, 13-37-201 to 13-37-203 · [official text](https://le.utah.gov/xcode/Title13/Chapter37/C13-37_1800010118000101.xml), read 2026-12-29
+  - «$500 for each time the commercial entity fails to provide the notice»
 
 ## data-brokers
 
@@ -209,12 +233,12 @@ Authorities: [Utah Division of Consumer Protection](https://dcp.utah.gov/) (cons
   - Who: Same
   - Law: Automatic Renewal Contracts Act, 13-70, 13-70-201, 13-70-301 · [official text](https://le.utah.gov/xcode/Title13/Chapter70/C13-70_2025010120240501.xml), read 2026-12-29
   - «An automatic renewal provision that violates this section is void.»
-- Service contracts for service, maintenance or repair that renew beyond six months need written notice of the renewal clause, delivered 30 to 90 days before the last day to cancel. `us/ut/service-contracts-act-15-10/15-10-201`
-  - Who: Sellers under service contracts, including to business consumers
+- Contracts for service, maintenance or repair of real property that renew beyond six months need written notice of the renewal clause, delivered 30 to 90 days before the last day to cancel. `us/ut/service-contracts-act-15-10/15-10-201`
+  - Who: Sellers of real-property service contracts, including to business customers. Not a general software or subscription rule (see 13-70)
   - Law: Service Contracts Act, 15-10, 15-10-201 · [official text](https://le.utah.gov/xcode/Title15/Chapter10/C15-10_1800010118000101.xml), read 2026-12-29
   - «no later than 30 calendar days before the last day on which the consumer may give notice of the consumer's intention to terminate the service contract»
 - Without that notice the renewal clause is void and the service contract continues month to month. `us/ut/service-contracts-act-15-10/15-10-202`
-  - Who: Same
+  - Who: Sellers of real-property service contracts, including to business customers. Not a general software or subscription rule (see 13-70)
   - Law: Service Contracts Act, 15-10, 15-10-202 · [official text](https://le.utah.gov/xcode/Title15/Chapter10/C15-10_1800010118000101.xml), read 2026-12-29
   - «the automatic renewal provision is void and unconscionable as a matter of public policy; and the service contract shall automatically renew on a month-to-month basis»
 
@@ -297,7 +321,7 @@ Authorities: [Utah Division of Consumer Protection](https://dcp.utah.gov/) (cons
   - Who: Callers
   - Law: Telephone and Facsimile Solicitation Act, 13-25a, 13-25a-103 · [official text](https://le.utah.gov/xcode/Title13/Chapter25a/C13-25a_1800010118000101.xml), read 2026-12-29
   - «A person may operate an automated telephone dialing system if a call is made: with the prior express consent of the person who is called»
-- Without prior express consent, no telephone solicitation from 9 p.m. to 8 a.m., on Sundays or legal holidays. `us/ut/telephone-and-facsimile/13-25a-103#2`
+- No telephone solicitation from 9 p.m. to 8 a.m., on Sundays or holidays without prior express consent. Callers identify themselves, the business and the purpose, stop on a negative response and may not hide caller ID. `us/ut/telephone-and-facsimile/13-25a-103#2`
   - Who: Telephone solicitors
   - Law: Telephone and Facsimile Solicitation Act, 13-25a, 13-25a-103 · [official text](https://le.utah.gov/xcode/Title13/Chapter25a/C13-25a_1800010118000101.xml), read 2026-12-29
   - «A person may not make a telephone solicitation to a residential telephone or cellular telephone without prior express consent during any of the following times»
@@ -305,7 +329,7 @@ Authorities: [Utah Division of Consumer Protection](https://dcp.utah.gov/) (cons
   - Who: Telephone solicitors
   - Law: Telephone and Facsimile Solicitation Act, 13-25a, 13-25a-108 · [official text](https://le.utah.gov/xcode/Title13/Chapter25a/C13-25a_1800010118000101.xml), read 2026-12-29
   - «A person may not make or cause to be made an unsolicited telephone call to a person: located in the state; and at a Utah telephone number contained in the national "do-not-call" registry»
-- A recipient may sue for the greater of $500 or loss, plus fees. `us/ut/telephone-and-facsimile/13-25a-107`
+- Recipients may sue for the greater of $500 or loss plus fees, after two calls following an objection, or one breaching listed duties; knowing and wilful violations can be trebled. `us/ut/telephone-and-facsimile/13-25a-107`
   - Who: Recipients of unlawful solicitations
   - Law: Telephone and Facsimile Solicitation Act, 13-25a, 13-25a-107 · [official text](https://le.utah.gov/xcode/Title13/Chapter25a/C13-25a_1800010118000101.xml), read 2026-12-29
   - «recover the greater of $500 or the amount of the pecuniary loss, if any; recover court costs and reasonable attorneys' fees»
@@ -313,9 +337,9 @@ Authorities: [Utah Division of Consumer Protection](https://dcp.utah.gov/) (cons
   - Who: Advertisers and initiators
   - Law: Utah Commercial Email Act, 13-65, 13-65-201 · [official text](https://le.utah.gov/xcode/Title13/Chapter65/C13-65_2023050320230503.xml), read 2026-12-29
   - «the commercial email has a subject line that is likely to mislead a recipient, acting reasonably under the circumstances»
-- Recipients of unlawful unsolicited email recover actual damages and $1,000 per email, reduced to $100 where due diligence procedures exist. `us/ut/utah-commercial-email-act-13-65/13-65-301`
+- Recipients of unlawful unsolicited email recover actual damages and $1,000 per email, reduced to $100 where due diligence procedures exist. `us/ut/utah-commercial-email-act-13-65/13-65-202`
   - Who: Recipients and email providers
-  - Law: Utah Commercial Email Act, 13-65, 13-65-301 · [official text](https://le.utah.gov/xcode/Title13/Chapter65/C13-65_2023050320230503.xml), read 2026-12-29
+  - Law: Utah Commercial Email Act, 13-65, 13-65-202 · [official text](https://le.utah.gov/xcode/Title13/Chapter65/C13-65_2023050320230503.xml), read 2026-12-29
   - «liquidated damages of $1,000 for each unsolicited commercial email transmitted in violation of Section 13-65-201»
 
 ## consumer-act
@@ -351,3 +375,19 @@ Authorities: [Utah Division of Consumer Protection](https://dcp.utah.gov/) (cons
   - Who: Covered providers; platforms over 2,000,000 monthly users
   - Law: Digital Content Provenance Standards Act, 13-72c, 13-72c-201 ff · [official text](https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c_2026050620270101.xml), read 2026-12-29
   - «A covered provider shall include a latent disclosure in image, video, or audio content»
+- Mental health chatbot violations: administrative fine up to $2,500 each; the Division may also sue. `us/ut/ai-applications-relating-to/13-72a-204`
+  - Who: Mental health chatbot suppliers
+  - Law: AI applications relating to mental health, 13-72a, 13-72a-204 · [official text](https://le.utah.gov/xcode/Title13/Chapter72a/C13-72a_2025050720250507.xml), read 2026-12-29
+  - «may impose an administrative fine of up to $2,500 for each violation of this chapter»
+- No enforcement over the AI disclosure duty if the AI itself says clearly, at the start and throughout, that it is AI. Violations: fines up to $2,500 each. `us/ut/generative-ai-consumer/13-77-104-13-77-105`
+  - Who: Suppliers and regulated occupations
+  - Law: Generative AI consumer disclosures, 13-77, 13-77-104, 13-77-105 · [official text](https://le.utah.gov/xcode/Title13/Chapter77/C13-77_2025050820250508.xml), read 2026-12-29
+  - «A person is not subject to an enforcement action for violating Section»
+- From 1 January 2027 image generation services may not distribute a fake intimate image of an identifiable person without consent; depicted people may sue. A safe harbour covers services with a written prohibition policy and safeguards. **[adopted, applies 2027-01-01]** `us/ut/digital-voyeurism-prevention-act/13-72b-201-to-13-72b-203`
+  - Who: Generation services that distribute images
+  - Law: Digital Voyeurism Prevention Act, 13-72b, 13-72b-201 to 13-72b-203 · [official text](https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b_2026050620270101.xml), read 2026-12-29
+  - «A generation service may not distribute a counterfeit intimate image without first obtaining consent»
+- From 1 January 2027 platforms give notice-and-removal for fake intimate images, remove them within 48 hours of a valid notice and seek identical copies. Victims may sue; good-faith compliance is a safe harbour. **[adopted, applies 2027-01-01]** `us/ut/digital-voyeurism-prevention-act/13-72b-301-to-13-72b-304`
+  - Who: Covered platforms
+  - Law: Digital Voyeurism Prevention Act, 13-72b, 13-72b-301 to 13-72b-304 · [official text](https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b_2026050620270101.xml), read 2026-12-29
+  - «removing the reported counterfeit intimate image within 48 hours after receiving the notice»

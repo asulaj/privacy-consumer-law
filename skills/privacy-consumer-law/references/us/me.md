@@ -21,7 +21,7 @@ Authorities: [Office of the Maine Attorney General](https://www.maine.gov/ag/) (
 
 ## comprehensive-privacy
 
-- No national rule found. LD 1822, the Maine Online Data Privacy Act, failed passage and was placed in legislative files (April 2026). Broadband provider privacy (35-A) not read. Looked in: [1](T), [2](i), [3](t), [4](l), [5](e), [6]( ), [7](1), [8](0), [9]( ), [10](c), [11](h), [12](a), [13](p), [14](t), [15](e), [16](r), [17]( ), [18](l), [19](i), [20](s), [21](t), [22](;), [23]( ), [24](L), [25](D), [26]( ), [27](1), [28](8), [29](2), [30](2), [31]( ), [32](s), [33](t), [34](a), [35](t), [36](u), [37](s), [38]( ), [39](p), [40](a), [41](g), [42](e), [43]( ), [44]((), [45](l), [46](e), [47](g), [48](i), [49](s), [50](l), [51](a), [52](t), [53](u), [54](r), [55](e), [56](.), [57](m), [58](a), [59](i), [60](n), [61](e), [62](.), [63](g), [64](o), [65](v), [66](/), [67](L), [68](a), [69](w), [70](M), [71](a), [72](k), [73](e), [74](r), [75](W), [76](e), [77](b), [78]())
+- No national rule found. LD 1822, the Maine Online Data Privacy Act, failed passage (April 2026). Only broadband providers have a data privacy statute (35-A M.R.S. 9301). Looked in: [1](T), [2](i), [3](t), [4](l), [5](e), [6]( ), [7](1), [8](0), [9]( ), [10](c), [11](h), [12](a), [13](p), [14](t), [15](e), [16](r), [17]( ), [18](l), [19](i), [20](s), [21](t), [22](;), [23]( ), [24](L), [25](D), [26]( ), [27](1), [28](8), [29](2), [30](2), [31]( ), [32](s), [33](t), [34](a), [35](t), [36](u), [37](s), [38]( ), [39](p), [40](a), [41](g), [42](e), [43]( ), [44]((), [45](l), [46](e), [47](g), [48](i), [49](s), [50](l), [51](a), [52](t), [53](u), [54](r), [55](e), [56](.), [57](m), [58](a), [59](i), [60](n), [61](e), [62](.), [63](g), [64](o), [65](v), [66](/), [67](L), [68](a), [69](w), [70](M), [71](a), [72](k), [73](e), [74](r), [75](W), [76](e), [77](b), [78]())
 
 ## sensitive-data
 
@@ -43,7 +43,7 @@ Authorities: [Office of the Maine Attorney General](https://www.maine.gov/ag/) (
 
 ## minors-online
 
-- No national rule found. No age verification, app store, social media or design code law found. Trackers are secondary; LD 2162 (chatbots and minors) reportedly did not pass, not checked on the legislature site. Looked in: [1](T), [2](i), [3](t), [4](l), [5](e), [6]( ), [7](1), [8](0), [9]( ), [10](c), [11](h), [12](a), [13](p), [14](t), [15](e), [16](r), [17]( ), [18](l), [19](i), [20](s), [21](t), [22]( ), [23]((), [24](c), [25](h), [26](.), [27]( ), [28](1), [29](0), [30](5), [31](5), [32]( ), [33](m), [34](i), [35](n), [36](o), [37](r), [38](s), [39]( ), [40](m), [41](a), [42](r), [43](k), [44](e), [45](t), [46](i), [47](n), [48](g), [49]( ), [50](r), [51](e), [52](p), [53](e), [54](a), [55](l), [56](e), [57](d), [58]()), [59](;), [60]( ), [61](w), [62](e), [63](b), [64]( ), [65](s), [66](e), [67](a), [68](r), [69](c), [70](h), [71]( ), [72](o), [73](f), [74]( ), [75](2), [76](0), [77](2), [78](6), [79]( ), [80](a), [81](c), [82](t), [83](s)
+- No national rule found. No age verification, app store, social media or design code law found. LD 2162 (minors and AI chatbots) died at adjournment in April 2026 according to bill trackers (secondary), not checked on the legislature site. Looked in: [1](T), [2](i), [3](t), [4](l), [5](e), [6]( ), [7](1), [8](0), [9]( ), [10](c), [11](h), [12](a), [13](p), [14](t), [15](e), [16](r), [17]( ), [18](l), [19](i), [20](s), [21](t), [22]( ), [23]((), [24](c), [25](h), [26](.), [27]( ), [28](1), [29](0), [30](5), [31](5), [32]( ), [33](m), [34](i), [35](n), [36](o), [37](r), [38](s), [39]( ), [40](m), [41](a), [42](r), [43](k), [44](e), [45](t), [46](i), [47](n), [48](g), [49]( ), [50](r), [51](e), [52](p), [53](e), [54](a), [55](l), [56](e), [57](d), [58]()), [59](;), [60]( ), [61](w), [62](e), [63](b), [64]( ), [65](s), [66](e), [67](a), [68](r), [69](c), [70](h), [71]( ), [72](o), [73](f), [74]( ), [75](2), [76](0), [77](2), [78](6), [79]( ), [80](a), [81](c), [82](t), [83](s)
 
 ## contract-capacity
 
@@ -66,7 +66,7 @@ Authorities: [Office of the Maine Attorney General](https://www.maine.gov/ag/) (
 
 ## breach
 
-- Investigate promptly; notify residents if misuse occurred or is reasonably possible (information brokers: whenever data was acquired), within 30 days of awareness and scope, absent law enforcement delay. `us/me/maine-notice-of-risk-to-personal/10-M.R.S.-1348(1)`
+- Investigate promptly; notify residents if misuse happened or is reasonably possible (information brokers: after any acquisition), within 30 days of awareness and scope; after a law enforcement delay, within 7 business days of clearance. `us/me/maine-notice-of-risk-to-personal/10-M.R.S.-1348(1)`
   - Who: Any person holding computerized personal information
   - Law: Maine Notice of Risk to Personal Data Act, 10 M.R.S. 1348(1) · [official text](https://legislature.maine.gov/statutes/10/title10sec1348.html), read 2026-12-29
   - «the notices must be made no more than 30 days after the person identified in paragraph A or B becomes aware of a breach of security and identifies its scope.»
@@ -97,14 +97,21 @@ Authorities: [Office of the Maine Attorney General](https://www.maine.gov/ag/) (
   - Who: All employers
   - Law: Maine employer surveillance law (P.L. 2025, c. 524), 26 M.R.S. 620-A(2), (5) · [official text](https://legislature.maine.gov/statutes/26/title26sec620-A.html), read 2026-12-29
   - «An employer may not use employer surveillance unless the employer notifies the employee before beginning the use of employer surveillance.»
+  - Note: Fine of $100 to $500 per violation (26 M.R.S. 620-A(7)). Not applied to monitoring installed in personal care service settings.
 - No audiovisual monitoring in an employee's home, vehicle or property unless job duties require it; employees may refuse monitoring apps on personal devices. `us/me/maine-employer-surveillance-law/26-M.R.S.-620-A(3)-(4)`
   - Who: All employers
   - Law: Maine employer surveillance law (P.L. 2025, c. 524), 26 M.R.S. 620-A(3)-(4) · [official text](https://legislature.maine.gov/statutes/26/title26sec620-A.html), read 2026-12-29
   - «An employee may decline a request by an employer to install data collection or transmission applications on the employee's personal electronic devices»
-- Employers may not ask for personal social media passwords or access, require contact adds or settings changes, or penalise refusal. `us/me/maine-employee-social-media/26-M.R.S.-616`
+- Employers may not ask for personal social media passwords or access, require contacts or setting changes, or penalise refusal; public information, financial-regulation supervision and misconduct investigations are excepted. `us/me/maine-employee-social-media/26-M.R.S.-616`
   - Who: Employers and applicants
   - Law: Maine employee social media privacy law, 26 M.R.S. 616 · [official text](https://legislature.maine.gov/statutes/26/title26sec616.html), read 2026-12-29
   - «Require or coerce an employee or applicant to disclose, or request that an employee or applicant disclose, the password or any other means for accessing a personal social media account»
+  - Note: Exceptions read in 26 M.R.S. 617.
+- Broadband internet providers may not use, disclose or sell customer data, including browsing and app history, without express consent (listed exceptions), and may not refuse service or price it on consent. `us/me/maine-broadband-privacy-law/35-A-M.R.S.-9301(2)-(4)`
+  - Who: Broadband internet access providers only, not websites or apps
+  - Law: Maine broadband privacy law, 35-A M.R.S. 9301(2)-(4) · [official text](https://legislature.maine.gov/statutes/35-A/title35-Ach94-3.pdf), read 2026-12-29
+  - «A provider may not use, disclose, sell or permit access to customer personal information, except as provided in subsections 3 and 4»
+  - Note: Court challenge ACA Connects v. Frey (D. Me. 1:20-cv-00055): judgment on the pleadings denied in 2020; how the case ended was not verified. The statute is still published.
 - *Opinion, not law.* When does Maine's workplace surveillance law start and what must an employer do first? Anne-Marie Storey (Bernstein Shur, 2026-07-14): It takes effect July 29, 2026. Employers must notify before monitoring begins, tell applicants during interviews and give annual written notice. [Maine Enacts Law to Protect Workers from Employer Surveillance: What Employers Need to Know](https://www.bernsteinshur.com/insights-events/maine-enacts-law-to-protect-workers-from-employer-surveillance-what-employers-need-to-know/)
 
 ## data-brokers
@@ -114,9 +121,10 @@ Authorities: [Office of the Maine Attorney General](https://www.maine.gov/ag/) (
 ## auto-renewal
 
 - Before offering auto-renewal, clearly disclose all material terms and cancellation methods and get express consent by checkbox, e-signature or other affirmative act. `us/me/maine-automatic-subscription-and/10-M.R.S.-1210-C(2)`
-  - Who: Sellers of online periodicals, media players, mobile apps, social networks, internet games, online software and health club memberships
+  - Who: Sellers of auto-renewing online magazines, media players, mobile apps, social networking, internet games, online software, or health club memberships
   - Law: Maine automatic subscription and health club renewal law, 10 M.R.S. 1210-C(2) · [official text](https://legislature.maine.gov/statutes/10/title10sec1210-C.html), read 2026-12-29
   - «A seller shall obtain the express consent of a consumer to automatic subscription or health club membership renewal prior to enrollment through a check box, electronic signature requirement or other affirmative action»
+  - Note: Amended by P.L. 2025 c. 376 (health clubs added); the application clause of that act (section 13) was not read.
 - Consumers must be able to cancel by the same method and manner they joined; any cancellation phone number must be toll-free and prominent. The disclosure covers charges, frequency and refund policy. `us/me/maine-automatic-subscription-and/10-M.R.S.-1210-C(2)#2`
   - Who: Same sellers
   - Law: Maine automatic subscription and health club renewal law, 10 M.R.S. 1210-C(2) · [official text](https://legislature.maine.gov/statutes/10/title10sec1210-C.html), read 2026-12-29
@@ -228,6 +236,14 @@ Authorities: [Office of the Maine Attorney General](https://www.maine.gov/ag/) (
   - Who: Fax senders
   - Law: Maine fax law, 10 M.R.S. 1496(2)-(3) · [official text](https://legislature.maine.gov/statutes/10/title10sec1496.html), read 2026-12-29
   - «Promoting real property, goods or services for purchase or rent by the recipient of such a message.»
+- Once a recipient says to stop, a sender of unsolicited commercial email may not send more; this extends to their other addresses they name. `us/me/maine-unsolicited-email-law/10-M.R.S.-1497(4)`
+  - Who: Senders of commercial email to Maine recipients with no business relationship
+  - Law: Maine unsolicited email law, 10 M.R.S. 1497(4) · [official text](https://legislature.maine.gov/statutes/10/title10sec1497.html), read 2026-12-29
+  - «shall cease to send unsolicited commercial e-mails to that recipient»
+- Autodialed solicitation calls, where allowed at all, only weekdays 9am to 5pm, one call per number in 8 hours, hang up within 5 seconds, and name the organisation in the first minute. `us/me/maine-automated-telephone/10-M.R.S.-1498(3)-(4)`
+  - Who: Users of automated dialling devices for solicitation
+  - Law: Maine automated telephone solicitation law, 10 M.R.S. 1498(3)-(4) · [official text](https://legislature.maine.gov/statutes/10/title10sec1498.html), read 2026-12-29
+  - «may not use an automated telephone calling device to make solicitation calls to any telephone number in the State except weekdays between 9 a.m. and 5 p.m.»
 
 ## consumer-act
 

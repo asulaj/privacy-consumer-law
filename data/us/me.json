@@ -109,14 +109,15 @@
   {
    "topic": "auto-renewal",
    "rule": "Before offering auto-renewal, clearly disclose all material terms and cancellation methods and get express consent by checkbox, e-signature or other affirmative act.",
-   "applies_to": "Sellers of online periodicals, media players, mobile apps, social networks, internet games, online software and health club memberships",
+   "applies_to": "Sellers of auto-renewing online magazines, media players, mobile apps, social networking, internet games, online software, or health club memberships",
    "law": "Maine automatic subscription and health club renewal law",
    "article": "10 M.R.S. 1210-C(2)",
    "status": "in force",
    "source": "official",
    "url": "https://legislature.maine.gov/statutes/10/title10sec1210-C.html",
    "quote": "A seller shall obtain the express consent of a consumer to automatic subscription or health club membership renewal prior to enrollment through a check box, electronic signature requirement or other affirmative action",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Amended by P.L. 2025 c. 376 (health clubs added); the application clause of that act (section 13) was not read."
   },
   {
    "topic": "auto-renewal",
@@ -392,7 +393,8 @@
    "source": "official",
    "url": "https://legislature.maine.gov/statutes/26/title26sec620-A.html",
    "quote": "An employer may not use employer surveillance unless the employer notifies the employee before beginning the use of employer surveillance.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Fine of $100 to $500 per violation (26 M.R.S. 620-A(7)). Not applied to monitoring installed in personal care service settings."
   },
   {
    "topic": "tracking-notice",
@@ -408,7 +410,7 @@
   },
   {
    "topic": "tracking-notice",
-   "rule": "Employers may not ask for personal social media passwords or access, require contact adds or settings changes, or penalise refusal.",
+   "rule": "Employers may not ask for personal social media passwords or access, require contacts or setting changes, or penalise refusal; public information, financial-regulation supervision and misconduct investigations are excepted.",
    "applies_to": "Employers and applicants",
    "law": "Maine employee social media privacy law",
    "article": "26 M.R.S. 616",
@@ -416,11 +418,12 @@
    "source": "official",
    "url": "https://legislature.maine.gov/statutes/26/title26sec616.html",
    "quote": "Require or coerce an employee or applicant to disclose, or request that an employee or applicant disclose, the password or any other means for accessing a personal social media account",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Exceptions read in 26 M.R.S. 617."
   },
   {
    "topic": "breach",
-   "rule": "Investigate promptly; notify residents if misuse occurred or is reasonably possible (information brokers: whenever data was acquired), within 30 days of awareness and scope, absent law enforcement delay.",
+   "rule": "Investigate promptly; notify residents if misuse happened or is reasonably possible (information brokers: after any acquisition), within 30 days of awareness and scope; after a law enforcement delay, within 7 business days of clearance.",
    "applies_to": "Any person holding computerized personal information",
    "law": "Maine Notice of Risk to Personal Data Act",
    "article": "10 M.R.S. 1348(1)",
@@ -537,6 +540,43 @@
    "url": "https://legislature.maine.gov/statutes/10/title10sec1500-EE-2.html",
    "quote": "A person may not provide, advertise or otherwise offer therapy or psychotherapy services, including through the use of Internet-based artificial intelligence, to the public unless the therapy or psychotherapy services are provided by a licensed professional.",
    "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Once a recipient says to stop, a sender of unsolicited commercial email may not send more; this extends to their other addresses they name.",
+   "applies_to": "Senders of commercial email to Maine recipients with no business relationship",
+   "law": "Maine unsolicited email law",
+   "article": "10 M.R.S. 1497(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/10/title10sec1497.html",
+   "quote": "shall cease to send unsolicited commercial e-mails to that recipient",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Autodialed solicitation calls, where allowed at all, only weekdays 9am to 5pm, one call per number in 8 hours, hang up within 5 seconds, and name the organisation in the first minute.",
+   "applies_to": "Users of automated dialling devices for solicitation",
+   "law": "Maine automated telephone solicitation law",
+   "article": "10 M.R.S. 1498(3)-(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/10/title10sec1498.html",
+   "quote": "may not use an automated telephone calling device to make solicitation calls to any telephone number in the State except weekdays between 9 a.m. and 5 p.m.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "Broadband internet providers may not use, disclose or sell customer data, including browsing and app history, without express consent (listed exceptions), and may not refuse service or price it on consent.",
+   "applies_to": "Broadband internet access providers only, not websites or apps",
+   "law": "Maine broadband privacy law",
+   "article": "35-A M.R.S. 9301(2)-(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/35-A/title35-Ach94-3.pdf",
+   "quote": "A provider may not use, disclose, sell or permit access to customer personal information, except as provided in subsections 3 and 4",
+   "read": "2026-12-29",
+   "note": "Court challenge ACA Connects v. Frey (D. Me. 1:20-cv-00055): judgment on the pleadings denied in 2020; how the case ended was not verified. The statute is still published."
   }
  ],
  "opinions": [
@@ -556,7 +596,7 @@
   {
    "topic": "comprehensive-privacy",
    "looked_in": "Title 10 chapter list; LD 1822 status page (legislature.maine.gov/LawMakerWeb)",
-   "note": "LD 1822, the Maine Online Data Privacy Act, failed passage and was placed in legislative files (April 2026). Broadband provider privacy (35-A) not read."
+   "note": "LD 1822, the Maine Online Data Privacy Act, failed passage (April 2026). Only broadband providers have a data privacy statute (35-A M.R.S. 9301)."
   },
   {
    "topic": "biometrics",
@@ -581,7 +621,7 @@
   {
    "topic": "minors-online",
    "looked_in": "Title 10 chapter list (ch. 1055 minors marketing repealed); web search of 2026 acts",
-   "note": "No age verification, app store, social media or design code law found. Trackers are secondary; LD 2162 (chatbots and minors) reportedly did not pass, not checked on the legislature site."
+   "note": "No age verification, app store, social media or design code law found. LD 2162 (minors and AI chatbots) died at adjournment in April 2026 according to bill trackers (secondary), not checked on the legislature site."
   }
  ],
  "not_read": []

@@ -59,7 +59,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Nebraska](../us/ne.md) | The age of majority is 19; anyone under 19 is a minor unless married. | every business contracting with 13-18 year olds | 43-2101(1) |
 | [Nebraska](../us/ne.md) | An 18-year-old who is not a state ward may sign binding contracts and leases. The section gives no such power below 18. | memberships, subscriptions, purchases by 18 year olds | 43-2101(2)(a) |
 | [Nevada](../us/nv.md) | People aged 18 without legal disability, and minors declared emancipated, can contract as adults. | Anyone contracting with young people | NRS 129.010 |
-| [New Hampshire](../us/nh.md) | **not read** | | |
+| [New Hampshire](../us/nh.md) | Age of majority is 18 for all purposes, unless the constitutions say otherwise. A minor's power to cancel a contract was not found in statute. | everyone | 21-B:1 |
 | [New Jersey](../us/nj.md) | At 18 a person has full legal capacity, including to contract, unless a statute sets another age. | Everyone | N.J.S.A. 9:17B-1 |
 | [New Mexico](../us/nm.md) | Majority is reached at the eighteenth birthday, for all purposes unless a law says otherwise. | All persons | 28-6-1(A) |
 | [New York](../us/ny.md) | Infant or minor means a person under 18. | Everyone | s 1-202 |
@@ -71,8 +71,8 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Oklahoma](../us/ok.md) | Minors are persons under 18. | everyone | 15 O.S. § 13 |
 | [Oklahoma](../us/ok.md) | A minor may disaffirm a contract before majority or within one year after. Motor vehicle repair or equipment paid for by a 16-17 year old requires restoring the consideration. | contracts with minors | 15 O.S. § 19 |
 | [Oklahoma](../us/ok.md) | A minor cannot disaffirm a contract to pay the reasonable value of necessaries when not under the care of a parent or guardian able to provide them. | contracts with minors | 15 O.S. § 20 |
-| [Oregon](../us/or.md) | Age of majority is 18; marriage also confers it. | Contracts with individuals | ORS 109.510, 109.520 |
-| [Oregon](../us/or.md) | A court may emancipate a minor of 16 or older, who then counts as an adult for contracting. | Emancipated minors | ORS 419B.552(1)(a) |
+| [Oregon](../us/or.md) | Age of majority is 18; a married person is also treated as of age. | Contracts with individuals | ORS 109.621, 109.625 |
+| [Oregon](../us/or.md) | A court may emancipate a minor of 16 or older, who then counts as an adult for contracting. | Minors aged 16 or older with a court judgment of emancipation | ORS 419B.552(1)(a) |
 | [Pennsylvania](../us/pa.md) | At 18 a person may make binding contracts and cannot use minority as a defence. | Individuals 18 and older | 5101(a) |
 | [Pennsylvania](../us/pa.md) | In statutes, the word "adult" is defined as 21 or over unless the context shows otherwise: check how each law defines age. | Reading Pennsylvania statutes | 1991 |
 | [Rhode Island](../us/ri.md) | Persons 18 or older are of full legal age. | All ages | R.I.G.L. 15-12-1 |
