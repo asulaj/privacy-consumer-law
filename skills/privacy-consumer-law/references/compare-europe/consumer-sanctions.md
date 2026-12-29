@@ -81,12 +81,19 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Liechtenstein](../europe/li.md) | Intentional unfair competition under listed articles is punished on request of an entitled claimant with a fine up to CHF 100,000; negligence halves the maximum. | All businesses | Art. 22(1) |
 | [Lithuania](../europe/lt.md) | Unfair practices: fine up to 3% of annual income, max EUR 100,000; repeat within a year up to 6%, max EUR 200,000. | all traders | 13 str. 1 d. |
 | [Lithuania](../europe/lt.md) | Listed distance-selling, price and guarantee breaches: fine EUR 500 to 5,000; website information and complaint duties EUR 250 to 2,500. | all traders | 40 str. 1 d. |
-| [Luxembourg](../europe/lu.md) | Unfair or aggressive practices are criminally fined EUR 251 to 120,000. | all traders | art. L.122-8(1) |
+| [Luxembourg](../europe/lu.md) | Breaking the price display rules, price reductions included (art. L.112-1 to L.112-8), costs 25 to 1 000 €, and 50 to 2 000 € if repeated within three years. | all traders | art. L.112-9 |
+| [Luxembourg](../europe/lu.md) | Misleading or aggressive practices, false urgency, fake reviews and unwanted calls included (art. L.122-1 to L.122-5 and L.122-7), are criminal offences: 251 to 120 000 €. | all traders | art. L.122-8(1) |
 | [Luxembourg](../europe/lu.md) | In coordinated EU cases the maximum is 4% of annual turnover in the Member States concerned, or EUR 2 million if unknown. | traders in cross-border infringements | art. L.122-10 |
 | [Luxembourg](../europe/lu.md) | Breaching pre-contract information duties on premises is fined EUR 251 to 15,000. | all traders | art. L.113-1(7) |
 | [Luxembourg](../europe/lu.md) | Breaching the rules on exercising and effects of withdrawal is fined EUR 500 to 50,000. | distance and off-premises traders | art. L.222-11(9) |
 | [Luxembourg](../europe/lu.md) | Demanding payment or return for unsolicited goods or services is fined EUR 251 to 120,000. | all traders | art. L.213-7(2) |
 | [Luxembourg](../europe/lu.md) | Qualified entities can bring collective actions for cessation and redress. | all traders | art. L.511-3 |
+| [Luxembourg](../europe/lu.md) | Breaking the Digital Services Act costs up to 6 % of worldwide yearly turnover. The competition authority is in charge. | Hosting services, platforms, marketplaces | art. 15(2) |
+| [Luxembourg](../europe/lu.md) | Missing distance information, contract confirmation or withdrawal form costs 251 to 15 000 €. | Online and distance sellers | art. L.222-11(4)-(6) |
+| [Luxembourg](../europe/lu.md) | Not giving a copy of the contract or the withdrawal form for a sale away from the premises costs 500 to 75 000 €. | Sales away from the premises | art. L.222-11(7)-(8) |
+| [Luxembourg](../europe/lu.md) | The minister can first ask for explanations (at least 15 days), then order you to comply, and go to court if you do not. | Every business selling to consumers | art. L.122-9 |
+| [Luxembourg](../europe/lu.md) | Approved associations, sector regulators and EU qualified entities can sue for a group of consumers harmed by the same breach. Single consumers cannot start it. | Every business selling to consumers | art. L.511-2 and L.511-4 |
+| [Luxembourg](../europe/lu.md) | Misusing « soldes », or misleading or unlawful comparative advertising, costs 251 to 120 000 €. | Shops, advertisers | art. 9 |
 | [Malta](../europe/mt.md) | Breaches of the digital content rules carry civil court penalties of EUR 500 to EUR 47,000. | Digital content and services providers | 21(1) |
 | [Malta](../europe/mt.md) | Civil Court penalties for Consumer Affairs Act infringements: EUR 470 to 47,000 each, plus daily EUR 120-230 for ignoring a compliance order. | Traders dealing with consumers | 106A(2) |
 | [Malta](../europe/mt.md) | Offences against the Act or its regulations without their own penalty: fine EUR 470 to 47,000 on conviction. | Traders dealing with consumers | 106 |

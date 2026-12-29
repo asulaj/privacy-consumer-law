@@ -80,6 +80,8 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Luxembourg](../europe/lu.md) | A clause letting the trader end an open-ended contract without reasonable notice, absent serious cause, is abusive. | open-ended contracts | art. L.211-3, point 26 |
 | [Luxembourg](../europe/lu.md) | A clause letting the trader keep sums when the consumer pulls out, without the same penalty on the trader, is abusive. | deposits and prepayments | art. L.211-3, point 22 |
 | [Luxembourg](../europe/lu.md) | A disproportionately high indemnity on a defaulting consumer is an abusive clause. | all traders | art. L.211-3, point 25 |
+| [Luxembourg](../europe/lu.md) | A clause stopping the consumer from ending the contract when you do not deliver in time is always void. | Every business selling to consumers | art. L.211-3, point 5 |
+| [Luxembourg](../europe/lu.md) | A judge can lower a contract penalty that is clearly excessive, whatever the contract says. | Late fees and early-exit penalties | art. 1152 |
 | [Malta](../europe/mt.md) | A trader may not end an open-ended contract without reasonable notice unless there are serious grounds. | Subscriptions and memberships | 44(2)(aa) |
 | [Malta](../europe/mt.md) | Terms stopping a consumer from cancelling when the trader fails to perform are prohibited. | Traders dealing with consumers | 44(2)(k) |
 | [Netherlands](../europe/nl.md) | Terms excluding or limiting cancellation in the same way the contract was concluded (oral, written, electronic) are blacklisted. | Subscriptions, memberships | Art. 236(o) |

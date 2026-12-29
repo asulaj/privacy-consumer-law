@@ -40,10 +40,10 @@ A second reader then plays the opposing lawyer and tries to prove the rule wrong
 | EU consumer acts | yes | done |
 | Platforms, health, other EU acts | yes | done |
 | US federal law | yes | done |
-| Consent forms, codes and signatures | yes | in progress |
+| Consent forms, codes and signatures | yes | done |
 | 30 European countries | yes | Austria, Belgium, Czechia, Denmark, Finland, France, Germany, Hungary, Ireland, Italy, Luxembourg, Netherlands, Poland, Portugal, Slovakia, Spain, Sweden done; Bulgaria, Romania, Croatia, Slovenia, Greece, Cyprus, Malta, Estonia, Latvia, Lithuania, Iceland, Liechtenstein, Norway in progress |
 | 50 US states and DC | 50 of 51; Nebraska missing | California, Colorado, Washington done; Alabama, Arizona, Arkansas, Connecticut, Delaware, District of Columbia, Florida, Georgia, Idaho, Illinois, Indiana, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Mississippi, Montana, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oregon, Pennsylvania, Rhode Island, South Carolina, Tennessee, Texas, Utah, Vermont, Virginia, Wyoming in progress; others not started |
-| Software duties, documents, guides | yes | done, except the guides on consent and on each thing |
+| Software duties, documents, guides | yes | done |
 | DPO, document checker | yes, with tests | |
 | Real cases: answers of authorities, fines, good examples | 479 cases | done |
 

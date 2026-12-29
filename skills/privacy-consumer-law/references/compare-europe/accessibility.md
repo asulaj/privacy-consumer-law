@@ -84,10 +84,16 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Lithuania](../europe/lt.md) | Service contracts concluded before 28 June 2025 stand until they expire, at latest 28 June 2030. | service providers | 30 str. 3 d. |
 | [Luxembourg](../europe/lu.md) | The law applies from 28 June 2025. | covered products and services | art. 36 |
 | [Luxembourg](../europe/lu.md) | Microenterprises providing services are exempt from the service accessibility requirements. | service microenterprises | art. 6(4) |
-| [Luxembourg](../europe/lu.md) | Service providers must publish, in written and oral and accessible form, how the service meets the requirements. | providers of covered services | art. 15(2) |
-| [Luxembourg](../europe/lu.md) | Non-compliance is a crime fined EUR 251 to 500,000; repeat offences EUR 500 to 1,000,000. | covered economic operators | art. 33 |
-| [Luxembourg](../europe/lu.md) | A disproportionate-burden assessment by a service provider must be renewed at least every five years. | service providers invoking the exception | art. 16(5) |
+| [Luxembourg](../europe/lu.md) | Publish, in writing and orally and in an accessible form, how your service meets the accessibility requirements, with the details of annex II. Keep it as long as the service is offered. | providers of covered services | art. 15(2) |
+| [Luxembourg](../europe/lu.md) | Breaking the accessibility duties is a crime: 251 to 500 000 €, up to 1 000 000 € if repeated. Not for exempt microenterprises or where the disproportionate-burden exception validly applies. | covered economic operators | art. 33 |
+| [Luxembourg](../europe/lu.md) | If you rely on the disproportionate-burden exception, redo the assessment when the service changes, when OSAPS asks, and at least every five years. | service providers invoking the exception | art. 16(5) |
 | [Luxembourg](../europe/lu.md) | Transition until 28 June 2030 for products already lawfully used to provide services. | service providers | art. 34(2) |
+| [Luxembourg](../europe/lu.md) | Online shops, booking apps and sites where consumers can conclude a contract are covered by the accessibility law. | Sites and apps selling to consumers | art. 1(2)6° and 2, 31° |
+| [Luxembourg](../europe/lu.md) | Microenterprise: fewer than 10 people and turnover or balance sheet of at most 2 million €. | Small businesses | art. 2, 14° |
+| [Luxembourg](../europe/lu.md) | If your service does not meet the requirements, fix it and tell OSAPS immediately. | Providers of covered services | art. 15(4) |
+| [Luxembourg](../europe/lu.md) | To rely on the disproportionate-burden or fundamental-change exception, keep the assessment for five years and notify the authority. Microenterprises need not notify. | Businesses relying on an exception | art. 16(3) and (7) |
+| [Luxembourg](../europe/lu.md) | Refusing documents to OSAPS or obstructing it costs 250 to 15 000 €. | Covered businesses | art. 32(1) |
+| [Luxembourg](../europe/lu.md) | Service contracts from before 28 June 2025 may run unchanged for at most five years. Self-service terminals already in use may stay until worn out, at most 20 years. | Service providers | art. 34(2)-(3) |
 | [Malta](../europe/mt.md) | Accessibility rules apply from 28 June 2025; older service contracts and products in use have transition periods up to 2030. | Online shops, banking, e-books, transport and other covered services | 1(3) |
 | [Malta](../europe/mt.md) | Microenterprises providing services are exempt from the accessibility requirements. | Services with under 10 staff and up to EUR 2m | 4(5) |
 | [Netherlands](../europe/nl.md) | E-commerce services to consumers must be designed and provided to the European Accessibility Act requirements. | E-commerce | Art. 230fb(1) |

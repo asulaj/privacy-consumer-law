@@ -105,10 +105,17 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Lithuania](../europe/lt.md) | Consumers cannot waive Code rights; terms removing or limiting them are void. | all consumer contracts | 6.2282 str. 1 d. |
 | [Lithuania](../europe/lt.md) | Terms not individually negotiated that upset the balance against the consumer contrary to good faith are unfair. | all consumer contracts | 6.2284 str. 2 d. |
 | [Lithuania](../europe/lt.md) | Keeping a term already held unfair: fine up to 3% of annual income, max EUR 100,000 (6%, EUR 200,000 if repeated). | all traders | 40 str. 2 d. |
-| [Luxembourg](../europe/lu.md) | Any clause creating an imbalance against the consumer is abusive and deemed unwritten; the judge sets it aside on own motion. | all B2C contracts | art. L.211-2(1) |
+| [Luxembourg](../europe/lu.md) | Any clause creating an imbalance against the consumer is abusive and treated as not written. The judge sets it aside on own initiative, after hearing the parties. | all B2C contracts | art. L.211-2(1) |
 | [Luxembourg](../europe/lu.md) | Clauses excluding liability for death or injury are irrebuttably abusive. | all traders, incl. sports venues | art. L.211-3, point 21 |
 | [Luxembourg](../europe/lu.md) | Invoking against a consumer a clause a final judgment already held abusive against you costs EUR 300 to 10,000. | traders with a final judgment | art. L.211-4(1) |
 | [Luxembourg](../europe/lu.md) | Pre-drafted general terms bind only if the other party could know them at signature and is deemed to have accepted them. | all contracts with standard terms | art. 1135-1 |
+| [Luxembourg](../europe/lu.md) | A clause taking away the consumer's right to go to the ordinary courts is always void. | Every business selling to consumers | art. L.211-3, point 13 |
+| [Luxembourg](../europe/lu.md) | You may not reserve the right to supply something different from what was promised, unless the contract says exactly what and the consumer expressly accepted. | Courses, classes, travel, shops | art. L.211-3, point 14 |
+| [Luxembourg](../europe/lu.md) | « I have read and accept the terms » is worthless if the consumer had no real chance to read them before the contract. | Every business selling to consumers; terms tick boxes | art. L.211-3, point 23 |
+| [Luxembourg](../europe/lu.md) | A clause excluding or limiting the legal guarantee is always void. | Every business selling to consumers | art. L.211-3, point 1 |
+| [Luxembourg](../europe/lu.md) | A clause making the consumer prove what you should prove is always void. | Every business selling to consumers | art. L.211-3, point 15 |
+| [Luxembourg](../europe/lu.md) | Consumers cannot sign away the protection of the consumer code: such a clause is void. | Every business selling to consumers | art. L.211-6 |
+| [Luxembourg](../europe/lu.md) | If a clause can be read in two ways, the reading better for the consumer wins. | Every business selling to consumers | art. L.211-2(2) |
 | [Malta](../europe/mt.md) | Listed unfair terms are unlawful in consumer contracts and are deemed never to have been inserted. | Traders dealing with consumers | 44(1) |
 | [Malta](../europe/mt.md) | A term setting an unreasonably short deadline to report defects is prohibited. | Traders dealing with consumers | 44(2)(b) |
 | [Malta](../europe/mt.md) | Terms blocking legal action or forcing uncovered arbitration are prohibited. | Traders dealing with consumers | 44(2)(cc) |

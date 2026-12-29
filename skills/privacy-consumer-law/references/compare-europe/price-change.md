@@ -63,6 +63,8 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Luxembourg](../europe/lu.md) | A price-increase clause without a matching right to terminate when the price becomes excessive is abusive. | all traders | art. L.211-3, point 10 |
 | [Luxembourg](../europe/lu.md) | Unilateral change or termination without a specific, valid reason written in the contract is abusive. | all traders | art. L.211-3, point 4 |
 | [Luxembourg](../europe/lu.md) | No trader may ask more than the displayed price or tariff unless a law says otherwise. | all traders | art. L.112-2(2) |
+| [Luxembourg](../europe/lu.md) | You may change a running digital service only if the contract allows it for a valid reason, at no extra cost, and you tell the user clearly. | Sellers of digital content and services, apps, subscriptions | art. L.212-26(1) |
+| [Luxembourg](../europe/lu.md) | If the change makes the digital service worse in more than a minor way, warn in advance on a durable medium. The user may leave free of charge within 30 days, unless you let them keep the old version. | Sellers of digital content and services, apps, subscriptions | art. L.212-26(2) |
 | [Malta](../europe/mt.md) | A price increase clause without a matching right to cancel when the final price is too high is prohibited. | Subscriptions, memberships, sales | 44(2)(p) |
 | [Malta](../europe/mt.md) | A price that varies by factors depending only on the trader's will is prohibited. | Traders dealing with consumers | 44(2)(q) |
 | [Malta](../europe/mt.md) | Unilateral changes of terms without a valid reason stated in the contract are prohibited. | Traders dealing with consumers | 44(2)(n) |

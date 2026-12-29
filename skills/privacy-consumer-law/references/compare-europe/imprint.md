@@ -55,8 +55,10 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Lithuania](../europe/lt.md) | A provider must show easily and permanently name, address, contact data including e-mail, register and number, supervisory body and VAT number. | every website or app | 6 str. 1 d. |
 | [Lithuania](../europe/lt.md) | Prices must be clear and state whether taxes and delivery are included. | online services | 6 str. 3 d. |
 | [Luxembourg](../europe/lu.md) | Give easy, direct, permanent access to name, geographic address and quick contact details including email. | all online service providers | art. 5(1)(a)-(c) |
-| [Luxembourg](../europe/lu.md) | Also give, where applicable, professional title and order, trade register number, VAT number, authorisation and authority. | regulated and registered businesses | art. 5(1)(d) |
+| [Luxembourg](../europe/lu.md) | Also give, where they exist, trade register number, VAT number, business permit and the authority that granted it. Regulated professions add title, country that granted it, professional body and rules. | regulated and registered businesses | art. 5(1)(d) |
 | [Luxembourg](../europe/lu.md) | Prices shown online must be precise and say whether all taxes and extra fees are included. | online sellers | art. 5(2) |
+| [Luxembourg](../europe/lu.md) | Print the number of your business permit, or its QR code, on letters, emails, websites, quotes, invoices and shop fronts. | Businesses established in Luxembourg | art. 34(1) |
+| [Luxembourg](../europe/lu.md) | Show the QR code of the business permit on your website and in every shop. | Businesses established in Luxembourg | art. 28(1) |
 | [Malta](../europe/mt.md) | An online service provider must make its name, geographic address, contact details including email and register details easily, directly and permanently accessible. | Websites and apps | 8C(1) |
 | [Malta](../europe/mt.md) | Prices shown must be clear and unambiguous and say whether they include taxes and delivery costs. | Websites and apps | 8C(2) |
 | [Netherlands](../europe/nl.md) | Online service providers must permanently show identity, address, e-mail, register and number, VAT number, supervisory authority where licensed, and professional details. | Websites and apps | Art. 15d(1) |

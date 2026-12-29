@@ -34,7 +34,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Latvia](../europe/lv.md) | DVI: the GDPR does not apply to data of deceased persons (recital 27); the Latvian data act adds no rule. | all controllers | biežāk uzdotie jautājumi |
 | [Liechtenstein](../europe/li.md) | Liechtenstein made no rules on data of deceased persons; data protection ends at death. Personality rights may still protect the deceased and relatives. | All controllers | Recital 27 GDPR; no DSG rule |
 | [Lithuania](../europe/lt.md) | After death, consent for using a person image is given by spouse, parents or children. | anyone publishing images | 2.22 str. 1 d. |
-| [Luxembourg](../europe/lu.md) | no national rule found | | |
+| [Luxembourg](../europe/lu.md) | After a patient's death, spouse, partner, adult children, heirs, trusted person and those living with them may see and copy the health file, unless the patient refused in writing. | Health professionals and care providers only | art. 19(1) |
 | [Malta](../europe/mt.md) | no national rule found | | |
 | [Netherlands](../europe/nl.md) | The UAVG has no rule on the deceased's data. Care providers must give file access after death only to listed persons, such as someone consented to or with a weighty, plausibly harmed interest. | Care providers | Art. 458a(1) |
 | [Norway](../europe/no.md) | no national rule found | | |

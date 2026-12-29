@@ -2,16 +2,16 @@
 
 Checked on 2026-12-29. Generated from the data files: do not edit.
 
-Authorities: [Commission nationale pour la protection des données (CNPD)](https://cnpd.public.lu) (data protection) · [Ministre ayant la Protection des consommateurs dans ses attributions](https://guichet.public.lu) (consumer protection) · [Service national du Médiateur de la consommation](https://www.mediateurconsommation.lu) (out-of-court consumer disputes) · [Office de la surveillance de l'accessibilité des produits et services (OSAPS)](https://osaps.gouvernement.lu) (accessibility)
+Authorities: [Commission nationale pour la protection des données (CNPD)](https://cnpd.public.lu) (data protection, cookies and electronic marketing (law of 1 August 2018, art. 3-4; law of 30 May 2005, art. 12)) · [Ministre ayant la Protection des consommateurs dans ses attributions](https://guichet.public.lu) (consumer protection (Code de la consommation, art. L.311-4)) · [Service national du Médiateur de la consommation](https://www.mediateurconsommation.lu) (out-of-court consumer disputes (Code de la consommation, art. L.421-1)) · [Office de la surveillance de l'accessibilité des produits et services (OSAPS)](https://osaps.gouvernement.lu) (accessibility (law of 8 March 2023)) · [Autorité de concurrence](https://concurrence.public.lu) (online platforms, Digital Services Act coordinator (law of 4 April 2025, art. 2)) · [Inspection du travail et des mines (ITM)](https://itm.public.lu) (work, right to disconnect (Code du travail, art. L.312-10)) · [Autorité luxembourgeoise indépendante de l'audiovisuel (ALIA)](https://www.alia.lu) (audiovisual media, protection of minors, media advertising (law of 27 July 1991)) · [Commission de surveillance du secteur financier (CSSF)](https://www.cssf.lu) (financial services and consumer credit (Code de la consommation, art. L.311-5))
 
 **What surprises here**
 
-- No national digital-consent age: GDPR default of 16 applies. Bill 8690 on children and social media is pending.
-- Workplace monitoring has its own Labour Code article (L.261-1) with prior information and suspensive CNPD opinion.
-- Most consumer rules sit in one Code de la consommation; many breaches are criminal fines.
-- Phone, email and automated-call marketing to consumers needs prior consent.
-- Withdrawal-button transposition (bill 8758) was not yet in the Code on 20 November 2026.
-- Microenterprises providing services are exempt from the accessibility law.
+- Children consent alone to online services only from 16. Contracts need 18, and a ticked « I am 18 » does not protect the business. A bill would ban social networks under 13; it is not voted.
+- Consumer rules sit in one code and most breaches are criminal fines. A renewal clause of more than one year is always void; no law on gym contracts was found.
+- Since 20 November 2026: defects are presumed for two years, repair adds a year of guarantee, and pay-later offers fall under credit law. Green claims and software updates are policed since 27 September 2026.
+- The withdrawal button (bill 8758) is not voted yet, although the EU date of 19 June 2026 has passed.
+- Email, phone and automated marketing to private persons needs prior consent; breaking it is a crime.
+- Most businesses need a permit and show its number on website, emails and invoices. Staff monitoring needs prior information of the staff delegation, and rules on the right to disconnect are compulsory.
 
 ## authorities
 
@@ -31,7 +31,7 @@ Authorities: [Commission nationale pour la protection des données (CNPD)](https
   - Who: online services relying on consent
   - Law: Proposition de loi 8690, exposé des motifs (describing current law), GDPR art. 8; no national derogation · [official text](https://wdocs-pub.chd.lu/docs/compilation/docpa/pdf/8690_Dossier_Complet.pdf), read 2026-12-29
   - «de services de la société de l’information. Le Luxembourg a fixé cet âge à seize ans.»
-  - Note: Statement from a parliamentary document; the parts of the 2018 law read set no other age.
+  - Note: The quote is a statement in a parliamentary document. The whole data protection law of 1 August 2018 (consolidated 26 December 2025) was read: it sets no other age, so the 16 of GDPR art. 8 applies.
 
 ## contract-capacity
 
@@ -55,46 +55,115 @@ Authorities: [Commission nationale pour la protection des données (CNPD)](https
   - Law: Code civil (version consolidée au 1 décembre 2026), art. 1125 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20261201/fr/pdf/eli-etat-leg-code-civil-20261201-fr-pdf.pdf), read 2026-12-29
   - «Les personnes capables de s'engager ne peuvent opposer l'incapacité de ceux avec qui elles ont contracté.»
   - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Parents, as legal administrators, act for the child in all civil matters. Alone, a minor may do only what the law or custom allows, such as small everyday purchases. `europe/lu/code-civil-version-consolidee-au/389-3`
+  - Who: Businesses whose customers may be under 18
+  - Law: Code civil (version consolidée au 1 décembre 2026), art. 389-3 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20261201/fr/pdf/eli-etat-leg-code-civil-20261201-fr-pdf.pdf), read 2026-12-29
+  - «L’administrateur légal représentera le mineur dans tous les actes civils, sauf les cas dans lesquels la loi ou l’usage autorise les mineurs à agir eux-mêmes.»
+  - Note: « Small everyday purchases » is our example, not the text. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- One parent alone is enough for everyday acts concerning the child: if you act in good faith you may assume the other parent agrees. `europe/lu/code-civil-version-consolidee-au/375-1`
+  - Who: Services that contract with parents for a child
+  - Law: Code civil (version consolidée au 1 décembre 2026), art. 375-1 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20261201/fr/pdf/eli-etat-leg-code-civil-20261201-fr-pdf.pdf), read 2026-12-29
+  - «chacun des parents est réputé agir avec l’accord de l’autre quand il fait seul un acte usuel de l’autorité parentale relativement à la personne de l’enfant»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Parents cannot borrow in the child's name or give up a right of the child without the court's permission. `europe/lu/code-civil-version-consolidee-au/389-5`
+  - Who: Waivers and credit for minors
+  - Law: Code civil (version consolidée au 1 décembre 2026), art. 389-5 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20261201/fr/pdf/eli-etat-leg-code-civil-20261201-fr-pdf.pdf), read 2026-12-29
+  - «ni contracter d’emprunt en son nom, ni renoncer pour lui à un droit, sans l’autorisation du tribunal»
+  - Note: A liability waiver signed by a parent for a child is therefore weak; this is our reading, no judgment was found. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- A minor may undo any contract that harms them financially, even if they were able to sign it. `europe/lu/code-civil-version-consolidee-au/1305`
+  - Who: Businesses whose customers may be under 18
+  - Law: Code civil (version consolidée au 1 décembre 2026), art. 1305 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20261201/fr/pdf/eli-etat-leg-code-civil-20261201-fr-pdf.pdf), read 2026-12-29
+  - «La simple lésion donne lieu à la rescision en faveur du mineur non émancipé contre toutes sortes de conventions.»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- A minor's false « I am 18 » does not protect you: they can still undo the contract. `europe/lu/code-civil-version-consolidee-au/1307`
+  - Who: Businesses whose customers may be under 18; age tick boxes
+  - Law: Code civil (version consolidée au 1 décembre 2026), art. 1307 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20261201/fr/pdf/eli-etat-leg-code-civil-20261201-fr-pdf.pdf), read 2026-12-29
+  - «La simple déclaration de majorité, faite par le mineur, ne fait point obstacle à sa restitution.»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- When a minor's contract is undone you can ask them to give back what they received only if you prove it benefited them. `europe/lu/code-civil-version-consolidee-au/1312`
+  - Who: Businesses whose customers may be under 18
+  - Law: Code civil (version consolidée au 1 décembre 2026), art. 1312 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20261201/fr/pdf/eli-etat-leg-code-civil-20261201-fr-pdf.pdf), read 2026-12-29
+  - «ne peut en être exigée à moins qu'il ne soit prouvé que ce qui a été payé a tourné à leur profit»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Once 18, a person who confirms a contract signed as a minor can no longer undo it. `europe/lu/code-civil-version-consolidee-au/1311`
+  - Who: Businesses whose customers may be under 18
+  - Law: Code civil (version consolidée au 1 décembre 2026), art. 1311 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20261201/fr/pdf/eli-etat-leg-code-civil-20261201-fr-pdf.pdf), read 2026-12-29
+  - «Il n'est plus recevable à revenir contre l'engagement qu'il avait souscrit en minorité, lorsqu'il l'a ratifié en majorité»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- An emancipated minor signs contracts like an adult, but may not run a business. `europe/lu/code-civil-version-consolidee-au/481`
+  - Who: Businesses whose customers may be under 18
+  - Law: Code civil (version consolidée au 1 décembre 2026), art. 481 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20261201/fr/pdf/eli-etat-leg-code-civil-20261201-fr-pdf.pdf), read 2026-12-29
+  - «Le mineur émancipé est capable, comme un majeur, de tous les actes de la vie civile.»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
 
 ## minors-online
 
-- Pending bill: no social network access for under-13s. **[proposal]** `europe/lu/proposition-de-loi-8690-filed-21/exposé-des-motifs`
+- Pending bill: no social network may be offered to children under 13. Networks would have to check age; the media authority ALIA could fine 250 to 250 000 €. **[proposal]** `europe/lu/proposition-de-loi-8690-filed-21/draft-art.-3(1)`
   - Who: social network providers
-  - Law: Proposition de loi 8690 (filed 21 January 2026), exposé des motifs · [official text](https://wdocs-pub.chd.lu/docs/compilation/docpa/pdf/8690_Dossier_Complet.pdf), read 2026-12-29
-  - «interdire l’accès aux services de réseaux sociaux en ligne pour les mineurs de moins de treize ans»
-  - Note: Deputies' bill, not adopted.
-- Pending bill: ages 13 to 15 would need verifiable consent of the holder of parental authority to use social networks. **[proposal]** `europe/lu/proposition-de-loi-8690-filed-21/exposé-des-motifs#2`
+  - Law: Proposition de loi 8690 (filed 21 January 2026), draft art. 3(1) · [official text](https://wdocs-pub.chd.lu/docs/compilation/docpa/pdf/8690_Dossier_Complet.pdf), read 2026-12-29
+  - «Il est interdit à tout fournisseur de service de réseau social en ligne de fournir»
+  - Note: Deputies' bill, not adopted: opinions received up to 31 July 2026, no Conseil d'État opinion in the parliamentary file dated 16 December 2026.
+- Pending bill: for ages 13 to 15 a social network would need the prior, verifiable consent of the person with parental authority. **[proposal]** `europe/lu/proposition-de-loi-8690-filed-21/draft-art.-3(2)`
   - Who: social network providers
-  - Law: Proposition de loi 8690 (filed 21 January 2026), exposé des motifs · [official text](https://wdocs-pub.chd.lu/docs/compilation/docpa/pdf/8690_Dossier_Complet.pdf), read 2026-12-29
-  - «soumettre l’accès des mineurs âgés de treize à quinze ans au consentement vérifiable du titulaire de»
-  - Note: Deputies' bill, not adopted.
+  - Law: Proposition de loi 8690 (filed 21 January 2026), draft art. 3(2) · [official text](https://wdocs-pub.chd.lu/docs/compilation/docpa/pdf/8690_Dossier_Complet.pdf), read 2026-12-29
+  - «L’offre d’un service de réseau social en ligne à un enfant de treize à quinze ans est subordonnée à l’obtention préalable d’un consentement vérifiable du titulaire de l’autorité parentale»
+  - Note: Deputies' bill, not adopted: opinions received up to 31 July 2026, no Conseil d'État opinion in the parliamentary file dated 16 December 2026.
 - Advertising that directly urges children to buy, or to get adults to buy for them, is always an unfair practice. `europe/lu/code-de-la-consommation-version/L.122-7-point-5`
   - Who: all traders advertising to children
   - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.122-7, point 5 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
   - «Inciter dans une publicité directement les enfants à acheter ou à persuader leurs parents ou d’autres»
   - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Video-sharing platforms may not use for marketing, profiling or behavioural advertising the children's data collected for age checks and parental controls. `europe/lu/loi-modifiee-du-27-juillet-1991/28septies(3)`
+  - Who: Video-sharing platforms
+  - Law: Loi modifiée du 27 juillet 1991 sur les médias électroniques, art. 28septies(3) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/1991/07/27/n1/consolide/20251125/fr/html/eli-etat-leg-loi-1991-07-27-n1-consolide-20251125-fr-html.html), read 2026-12-29
+  - «ne sont pas traitées à des fins commerciales, telles que le démarchage, le profilage et la publicité basée sur le ciblage comportemental»
+  - Note: Art. 27ter(4) says the same for audiovisual media services. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Audiovisual advertising must not push minors to buy or to persuade their parents, nor exploit their inexperience or trust. `europe/lu/loi-modifiee-du-27-juillet-1991/27bis(5)`
+  - Who: Audiovisual media services; video platforms for the advertising they sell or promote
+  - Law: Loi modifiée du 27 juillet 1991 sur les médias électroniques, art. 27bis(5) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/1991/07/27/n1/consolide/20251125/fr/html/eli-etat-leg-loi-1991-07-27-n1-consolide-20251125-fr-html.html), read 2026-12-29
+  - «elles ne doivent pas inciter directement les mineurs à l’achat ou à la location d’un produit ou d’un service en exploitant leur inexpérience ou leur crédulité»
+  - Note: ALIA can fine 250 to 25 000 € (art. 35sexies). Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Photos of minors need the legal representatives' consent, and from about 13 the CNPD recommends the child's own consent too. Publishing needs a separate consent; silence means no. `europe/lu/cnpd-guidance-on-photos-and/section-2.1`
+  - Who: Clubs, gyms, schools, apps that publish photos
+  - Law: CNPD guidance on photos and image rights (consent), section 2.1 · [authority](https://cnpd.public.lu/fr/dossiers-thematiques/droit-image/consentement.html), read 2026-12-29
+  - «Pour les mineurs, il faut recueillir le consentement auprès des représentants légaux.»
+  - Note: CNPD guidance: how the authority reads the GDPR, not a law.
 
 ## dpo
 
-- Research or statistics processing must add safeguards, including a designated DPO; leaving a safeguard out must be documented and justified per project. `europe/lu/loi-du-1er-aout-2018-cnpd-and/65`
+- Processing for research or statistics needs twelve safeguards, among them a DPO, an impact assessment, anonymisation or pseudonymisation, encryption, access limits, logs, audits and a data plan. Leaving one out must be documented and justified for each project. `europe/lu/loi-du-1er-aout-2018-cnpd-and/65`
   - Who: controllers processing for scientific, historical research or statistics
-  - Law: Loi du 1er août 2018 (CNPD and general data protection framework), art. 65 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2018/08/01/a686/jo/fr/html/eli-etat-leg-loi-2018-08-01-a686-jo-fr-html.html), read 2026-12-29
+  - Law: Loi du 1er août 2018 (CNPD and general data protection framework), consolidated 26 December 2025, art. 65 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2018/08/01/a686/consolide/20251226/fr/html/eli-etat-leg-loi-2018-08-01-a686-consolide-20251226-fr-html.html), read 2026-12-29
   - «le responsable d’un traitement mis en œuvre à des fins de recherche scientifique ou historique, ou à des fins statistiques, doit mettre en œuvre les mesures appropriées additionnelles suivantes»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
 
 ## special-data
 
 - Using genetic data to exercise the controller's own rights in employment or insurance is banned. `europe/lu/loi-du-1er-aout-2018-cnpd-and/66`
   - Who: employers and insurers
-  - Law: Loi du 1er août 2018 (CNPD and general data protection framework), art. 66 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2018/08/01/a686/jo/fr/html/eli-etat-leg-loi-2018-08-01-a686-jo-fr-html.html), read 2026-12-29
+  - Law: Loi du 1er août 2018 (CNPD and general data protection framework), consolidated 26 December 2025, art. 66 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2018/08/01/a686/consolide/20251226/fr/html/eli-etat-leg-loi-2018-08-01-a686-consolide-20251226-fr-html.html), read 2026-12-29
   - «Le traitement de données génétiques aux fins de l’exercice des droits propres au responsable du traitement en matière de droit du travail et d’assurance est interdit.»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
 - Special categories may be processed for research or statistics only if the art. 65 safeguards are met. `europe/lu/loi-du-1er-aout-2018-cnpd-and/64`
   - Who: research and statistics controllers
-  - Law: Loi du 1er août 2018 (CNPD and general data protection framework), art. 64 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2018/08/01/a686/jo/fr/html/eli-etat-leg-loi-2018-08-01-a686-jo-fr-html.html), read 2026-12-29
+  - Law: Loi du 1er août 2018 (CNPD and general data protection framework), consolidated 26 December 2025, art. 64 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2018/08/01/a686/consolide/20251226/fr/html/eli-etat-leg-loi-2018-08-01-a686-consolide-20251226-fr-html.html), read 2026-12-29
   - «peut être mis en œuvre pour les finalités prévues à l’article 9, paragraphe 2, point j) de ce même règlement, si le responsable de traitement remplit les conditions de l’article 65.»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
 - Journalistic, academic, artistic or literary processing escapes the art. 9 ban for data the person made manifestly public or tied to their public life. `europe/lu/loi-du-1er-aout-2018-cnpd-and/62`
   - Who: media and authors
-  - Law: Loi du 1er août 2018 (CNPD and general data protection framework), art. 62 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2018/08/01/a686/jo/fr/html/eli-etat-leg-loi-2018-08-01-a686-jo-fr-html.html), read 2026-12-29
+  - Law: Loi du 1er août 2018 (CNPD and general data protection framework), consolidated 26 December 2025, art. 62 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2018/08/01/a686/consolide/20251226/fr/html/eli-etat-leg-loi-2018-08-01-a686-consolide-20251226-fr-html.html), read 2026-12-29
   - «lorsque le traitement se rapporte à des données rendues manifestement publiques par la personne concernée ou à des données qui sont en rapport direct avec la vie publique de la personne concernée»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- For research or statistics you may limit access, correction, restriction and objection rights if they would make the work impossible, provided the safeguards of art. 65 are in place. `europe/lu/loi-du-1er-aout-2018-cnpd-and/63`
+  - Who: Controllers processing for research or statistics
+  - Law: Loi du 1er août 2018 (CNPD and general data protection framework), consolidated 26 December 2025, art. 63 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2018/08/01/a686/consolide/20251226/fr/html/eli-etat-leg-loi-2018-08-01-a686-consolide-20251226-fr-html.html), read 2026-12-29
+  - «le responsable du traitement peut déroger aux droits de la personne concernée prévus aux articles 15, 16, 18 et 21 du règlement (UE) 2016/679 dans la mesure où ces droits risquent de rendre impossible ou d’entraver sérieusement la réalisation des finalités spécifiques»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Secretly recording private conversations, or filming or photographing someone in a place not open to the public without consent, is a crime: 8 days to 1 year in prison, a fine, or both. So is opening someone's closed messages. `europe/lu/loi-du-11-aout-1982-concernant/2`
+  - Who: Everyone, including businesses with cameras or recorders
+  - Law: Loi du 11 août 1982 concernant la protection de la vie privée, art. 2 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/1982/08/11/n6/jo/fr/html/eli-etat-leg-loi-1982-08-11-n6-jo-fr-html.html), read 2026-12-29
+  - «une personne se trouvant dans un lieu non accessible au public, sans le consentement de celle-ci, en fixant ou en faisant fixer»
+  - Note: Consent is presumed for what is done openly at a meeting. Official text of 1982; Legilux marks it as in force and lists no consolidated version. The fines are in francs in the text.
 
 ## dpia-list
 
@@ -102,27 +171,42 @@ Authorities: [Commission nationale pour la protection des données (CNPD)](https
   - Who: all controllers
   - Law: CNPD Délibération 34/2019 du 6 mars 2019 (list under GDPR art. 35.4), annex, point 1 · [authority](https://cnpd.public.lu/dam-assets/fr/actualites/national/2019/Delib-34-2019-du-6-mars-2019.pdf), read 2026-12-29
   - «Les opérations de traitement portant sur des données génétiques telles que définies à»
-  - Note: List is non-exhaustive. PDF text is scanned; check amendments.
+  - Note: The list is not exhaustive. The CNPD's own page of the list (updated 31 August 2023) shows the same eight points.
 - A DPIA is required for biometric identification combined with another EDPB criterion. `europe/lu/cnpd-deliberation-34-2019-du-6/annex-point-2`
   - Who: gyms, clubs, employers and others using biometrics
   - Law: CNPD Délibération 34/2019 du 6 mars 2019 (list under GDPR art. 35.4), annex, point 2 · [authority](https://cnpd.public.lu/dam-assets/fr/actualites/national/2019/Delib-34-2019-du-6-mars-2019.pdf), read 2026-12-29
   - «aux fins d'identification des personnes concernées en combinaison avec au moins un autre critère des lignes directrices du CEPD»
-  - Note: List is non-exhaustive. PDF text is scanned; check amendments.
+  - Note: The list is not exhaustive. The CNPD's own page of the list (updated 31 August 2023) shows the same eight points.
 - A DPIA is required for matching data collected for different purposes where it has legal or similarly significant effects. `europe/lu/cnpd-deliberation-34-2019-du-6/annex-point-3`
   - Who: all controllers
   - Law: CNPD Délibération 34/2019 du 6 mars 2019 (list under GDPR art. 35.4), annex, point 3 · [authority](https://cnpd.public.lu/dam-assets/fr/actualites/national/2019/Delib-34-2019-du-6-mars-2019.pdf), read 2026-12-29
   - «Les opérations de traitement impliquant la combinaison, la correspondance ou la comparaison de données à caractère personnel»
-  - Note: List is non-exhaustive. PDF text is scanned; check amendments.
+  - Note: The list is not exhaustive. The CNPD's own page of the list (updated 31 August 2023) shows the same eight points.
 - A DPIA is required for regular and systematic monitoring of employees that can significantly affect them. `europe/lu/cnpd-deliberation-34-2019-du-6/annex-point-4`
   - Who: employers
   - Law: CNPD Délibération 34/2019 du 6 mars 2019 (list under GDPR art. 35.4), annex, point 4 · [authority](https://cnpd.public.lu/dam-assets/fr/actualites/national/2019/Delib-34-2019-du-6-mars-2019.pdf), read 2026-12-29
   - «contrôle régulier et systématique des activités des employés - à condition qu'elles puissent produire des effets»
-  - Note: List is non-exhaustive. PDF text is scanned; check amendments.
+  - Note: The list is not exhaustive. The CNPD's own page of the list (updated 31 August 2023) shows the same eight points.
 - A DPIA is required for systematic tracking of people's location. `europe/lu/cnpd-deliberation-34-2019-du-6/annex-point-7`
   - Who: apps, fleets, employers
   - Law: CNPD Délibération 34/2019 du 6 mars 2019 (list under GDPR art. 35.4), annex, point 7 · [authority](https://cnpd.public.lu/dam-assets/fr/actualites/national/2019/Delib-34-2019-du-6-mars-2019.pdf), read 2026-12-29
   - «Les opérations de traitement qui consistent en un suivi systématique de la localisation de»
-  - Note: List is non-exhaustive. PDF text is scanned; check amendments.
+  - Note: The list is not exhaustive. The CNPD's own page of the list (updated 31 August 2023) shows the same eight points.
+- A DPIA is required for files likely to hold data of the whole national population, unless one was done when the law behind them was adopted. `europe/lu/cnpd-deliberation-34-2019-du-6/annex-point-5`
+  - Who: Public or national databases
+  - Law: CNPD Délibération 34/2019 du 6 mars 2019 (list under GDPR art. 35(4)), annex, point 5 · [authority](https://cnpd.public.lu/dam-assets/fr/actualites/national/2019/Delib-34-2019-du-6-mars-2019.pdf), read 2026-12-29
+  - «Les opérations de traitement de fichiers susceptibles de contenir des données à caractère personnel de l'ensemble de la population nationale»
+  - Note: The list is not exhaustive. The CNPD's own page of the list (updated 31 August 2023) shows the same eight points.
+- A DPIA is required for scientific or historical research and statistics. `europe/lu/cnpd-deliberation-34-2019-du-6/annex-point-6`
+  - Who: Controllers processing for research or statistics
+  - Law: CNPD Délibération 34/2019 du 6 mars 2019 (list under GDPR art. 35(4)), annex, point 6 · [authority](https://cnpd.public.lu/dam-assets/fr/actualites/national/2019/Delib-34-2019-du-6-mars-2019.pdf), read 2026-12-29
+  - «Les opérations de traitement à des fins de recherche scientifique ou historique ou à des fins statistiques au sens des articles 63 à 65 de la loi du 1er août 2018»
+  - Note: The list is not exhaustive. The CNPD's own page of the list (updated 31 August 2023) shows the same eight points.
+- A DPIA is required when data come from someone other than the person, informing the person is not possible, and one more high-risk criterion applies. `europe/lu/cnpd-deliberation-34-2019-du-6/annex-point-8`
+  - Who: All controllers
+  - Law: CNPD Délibération 34/2019 du 6 mars 2019 (list under GDPR art. 35(4)), annex, point 8 · [authority](https://cnpd.public.lu/dam-assets/fr/actualites/national/2019/Delib-34-2019-du-6-mars-2019.pdf), read 2026-12-29
+  - «Les opérations de traitement reposant sur la collecte indirecte de données à caractère personnel en conjonction avec au moins un autre critère»
+  - Note: The list is not exhaustive. The CNPD's own page of the list (updated 31 August 2023) shows the same eight points.
 
 ## employees
 
@@ -155,87 +239,188 @@ Authorities: [Commission nationale pour la protection des données (CNPD)](https
   - Who: employers
   - Law: Code du travail (version consolidée au 19 décembre 2026), art. L.261-2 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/travail/20261219/fr/pdf/eli-etat-leg-code-travail-20261219-fr-pdf.pdf), read 2026-12-29
   - «est puni d’une peine d’emprisonnement de huit jours à un an et d’une amende de 251 à 125.000 euros ou d’une de ces peines seulement.»
+  - Note: The text says « L. 251-1 »; the official footnote says to read L. 261-1. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Monitoring for safety, to work out exact pay or to run flexitime also goes through the staff-delegation rules (joint decision from 150 employees), unless a law obliges you to do it. `europe/lu/code-du-travail-version/L.261-1(3)`
+  - Who: Employers
+  - Law: Code du travail (version consolidée au 19 décembre 2026), art. L.261-1(3) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/travail/20261219/fr/pdf/eli-etat-leg-code-travail-20261219-fr-pdf.pdf), read 2026-12-29
+  - «les dispositions prévues aux articles L.211-8, L.414-9 et L.423-1 s’appliquent, sauf lorsque le traitement répond à une obligation légale ou réglementaire»
   - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- From 150 employees, criteria for hiring, promotion and appraisal, telework rules and right-to-disconnect rules need the agreement of the staff delegation. This covers criteria built into HR software. `europe/lu/code-du-travail-version/L.414-9-points-3-5-8-and-9`
+  - Who: Employers with 150 or more staff
+  - Law: Code du travail (version consolidée au 19 décembre 2026), art. L.414-9, points 3, 5, 8 and 9 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/travail/20261219/fr/pdf/eli-etat-leg-code-travail-20261219-fr-pdf.pdf), read 2026-12-29
+  - «l’établissement ou la modification des critères généraux concernant la sélection personnelle en cas d’embauchage, de promotion, de mutation, de licenciement»
+  - Note: « HR software » is our example, not the text. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- If staff use digital tools for work, define how they can disconnect outside working hours: by collective agreement or, failing that, in the company, after consulting the staff delegation if there is one. `europe/lu/code-du-travail-version/L.312-9`
+  - Who: Employers
+  - Law: Code du travail (version consolidée au 19 décembre 2026), art. L.312-9 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/travail/20261219/fr/pdf/eli-etat-leg-code-travail-20261219-fr-pdf.pdf), read 2026-12-29
+  - «Lorsque les salariés utilisent des outils numériques à des fins professionnelles, un régime assurant le respect du droit à la déconnexion en dehors du temps de travail»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- No right-to-disconnect rules in the company: administrative fine of 251 to 25 000 €, since 4 July 2026. `europe/lu/code-du-travail-version/L.312-10`
+  - Who: Employers
+  - Law: Code du travail (version consolidée au 19 décembre 2026), art. L.312-10 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/travail/20261219/fr/pdf/eli-etat-leg-code-travail-20261219-fr-pdf.pdf), read 2026-12-29
+  - «il est passible d’une amende administrative de 251 à 25.000 euros prononcée par le directeur de l’Inspection du travail et des mines»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Camera images: 8 days as a rule, 30 days only with reasons written in the record of processing. Longer is generally excessive, except for an incident handed to the authorities. `europe/lu/cnpd-guidance-on-video/retention`
+  - Who: Everyone using cameras, gyms and shops included
+  - Law: CNPD guidance on video surveillance (retention), retention · [authority](https://cnpd.public.lu/fr/dossiers-thematiques/surveillance/videosurveillance/limitation-conservation.html), read 2026-12-29
+  - «la CNPD estime que les images peuvent être conservées en principe jusqu’à 8 jours»
+  - Note: CNPD guidance: how the authority reads the GDPR, not a law.
+- Do not film staff continuously, nor customers where they eat, relax or change. Outside cameras must not capture the street or neighbours. `europe/lu/cnpd-guidance-on-video/monitoring-of-staff-and-customers`
+  - Who: Everyone using cameras, gyms and shops included
+  - Law: CNPD guidance on video surveillance (necessity and proportionality), monitoring of staff and customers · [authority](https://cnpd.public.lu/fr/dossiers-thematiques/surveillance/videosurveillance/necessite-proportionnalite.html), read 2026-12-29
+  - «les salariés ont en principe le droit de ne pas être soumis à une surveillance continue et permanente»
+  - Note: CNPD guidance: how the authority reads the GDPR, not a law.
+- Put camera signs at the entrances, visible before people walk in, with the key facts and where to read the rest. Staff must also be informed individually. `europe/lu/cnpd-guidance-on-video/signs`
+  - Who: Everyone using cameras, gyms and shops included
+  - Law: CNPD guidance on video surveillance (transparency), signs · [authority](https://cnpd.public.lu/fr/dossiers-thematiques/surveillance/videosurveillance/transparence.html), read 2026-12-29
+  - «Ces panneaux d’information doivent être affichés visiblement»
+  - Note: CNPD guidance: how the authority reads the GDPR, not a law.
+- Vehicle or phone tracking may never follow staff outside working hours. If private use is allowed, they must be able to switch it off. `europe/lu/cnpd-guidance-on-vehicle/working-hours`
+  - Who: Employers
+  - Law: CNPD guidance on vehicle geolocation, working hours · [authority](https://cnpd.public.lu/fr/dossiers-thematiques/surveillance/geolocalisation-vehicules/necessite-proportionnalite.html), read 2026-12-29
+  - «l’employeur n’a pas le droit de surveiller le salarié en dehors de ses heures de travail»
+  - Note: The page is about vehicles; phones are our extension. CNPD guidance: how the authority reads the GDPR, not a law.
+- Even if private use is banned, do not monitor internet or email use continuously. Start with anonymous spot checks, go further only on real suspicion, and never open messages marked private. `europe/lu/cnpd-guidance-on-monitoring-it/monitoring-of-IT-tools`
+  - Who: Employers
+  - Law: CNPD guidance on monitoring IT tools at work, monitoring of IT tools · [authority](https://cnpd.public.lu/fr/dossiers-thematiques/surveillance/cybersurveillance-lieu-travail.html), read 2026-12-29
+  - «Même en cas d'interdiction totale de l'utilisation des outils informatiques à titre privé, l'employeur n'a pas le droit de contrôler l'usage de manière continue, sauf exception légale.»
+  - Note: CNPD guidance: how the authority reads the GDPR, not a law.
+- Companies with 50 or more workers must run an internal reporting channel for breaches of law. `europe/lu/loi-du-16-mai-2023-whistleblower/6`
+  - Who: Private companies with 50 or more workers
+  - Law: Loi du 16 mai 2023 (whistleblower protection), art. 6 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2023/05/16/a232/jo/fr/html/eli-etat-leg-loi-2023-05-16-a232-jo-fr-html.html), read 2026-12-29
+  - «Sont visées par le paragraphe 1 er les entités juridiques de droit privé qui comptent 50 travailleurs ou plus»
+- Confirm a whistleblower's report within 7 days, keep their identity confidential, and give feedback within 3 months. `europe/lu/loi-du-16-mai-2023-whistleblower/7(1)`
+  - Who: Private companies with 50 or more workers
+  - Law: Loi du 16 mai 2023 (whistleblower protection), art. 7(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2023/05/16/a232/jo/fr/html/eli-etat-leg-loi-2023-05-16-a232-jo-fr-html.html), read 2026-12-29
+  - «un accusé de réception adressé à l’auteur de signalement dans un délai de sept jours à compter de la réception du signalement»
+- Any retaliation against a whistleblower is banned, threats and attempts included. This applies to companies of every size. `europe/lu/loi-du-16-mai-2023-whistleblower/25`
+  - Who: Employers
+  - Law: Loi du 16 mai 2023 (whistleblower protection), art. 25 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2023/05/16/a232/jo/fr/html/eli-etat-leg-loi-2023-05-16-a232-jo-fr-html.html), read 2026-12-29
+  - «Toutes formes de représailles, y compris les menaces et tentatives de représailles, sont interdites»
 - *Opinion, not law.* Can consent justify employee monitoring under the 2018 art. L.261-1? Vincent Wellens (NautaDutilh Avocats Luxembourg, 15 Oct 2018): Given the imbalance between employer and employee and that consent can be withdrawn, another legal basis should preferably be used. [Monitoring at the workplace: a new legal framework in Luxembourg](https://www.lexgo.lu/en/news-and-articles/5496-monitoring-at-the-workplace-a-new-legal-framework-in-luxembourg)
 
 ## deceased
 
-- No national rule found. No rule on data of deceased persons seen in the articles of the 2018 data protection law read. Looked in: [1](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2018/08/01/a686/jo/fr/html/eli-etat-leg-loi-2018-08-01-a686-jo-fr-html.html)
+- After a patient's death, spouse, partner, adult children, heirs, trusted person and those living with them may see and copy the health file, unless the patient refused in writing. `europe/lu/loi-modifiee-du-24-juillet-2014/19(1)`
+  - Who: Health professionals and care providers only
+  - Law: Loi modifiée du 24 juillet 2014 relative aux droits et obligations du patient, art. 19(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2014/07/24/n2/consolide/20210307/fr/html/eli-etat-leg-loi-2014-07-24-n2-consolide-20210307-fr-html.html), read 2026-12-29
+  - «Sauf volonté contraire exprimée par écrit de son vivant par le patient disposant de la capacité nécessaire, … ont, après son décès, accès au dossier patient du défunt et aux données relatives à sa santé»
+  - Note: No general rule on other data of deceased persons, such as accounts or messages, was found: the whole law of 1 August 2018 was read. Legilux consolidated text; Legilux states consolidations have documentary value only.
 
 ## privacy-sanctions
 
 - GDPR art. 83 fines apply to everyone except the State and communes. `europe/lu/loi-du-1er-aout-2018-cnpd-and/48`
   - Who: all controllers; public bodies exempt
-  - Law: Loi du 1er août 2018 (CNPD and general data protection framework), art. 48 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2018/08/01/a686/jo/fr/html/eli-etat-leg-loi-2018-08-01-a686-jo-fr-html.html), read 2026-12-29
+  - Law: Loi du 1er août 2018 (CNPD and general data protection framework), consolidated 26 December 2025, art. 48 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2018/08/01/a686/consolide/20251226/fr/html/eli-etat-leg-loi-2018-08-01-a686-consolide-20251226-fr-html.html), read 2026-12-29
   - «, sauf à l’encontre de l’État ou des communes.»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
 - The CNPD may impose periodic penalty payments of up to 5% of average daily turnover per day of delay. `europe/lu/loi-du-1er-aout-2018-cnpd-and/49`
   - Who: all controllers except State and communes
-  - Law: Loi du 1er août 2018 (CNPD and general data protection framework), art. 49 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2018/08/01/a686/jo/fr/html/eli-etat-leg-loi-2018-08-01-a686-jo-fr-html.html), read 2026-12-29
+  - Law: Loi du 1er août 2018 (CNPD and general data protection framework), consolidated 26 December 2025, art. 49 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2018/08/01/a686/consolide/20251226/fr/html/eli-etat-leg-loi-2018-08-01-a686-consolide-20251226-fr-html.html), read 2026-12-29
   - «des astreintes jusqu’à concurrence de 5 pour cent du chiffre d’affaires journalier moyen»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
 - Knowingly obstructing the CNPD is a crime: 8 days to 1 year and EUR 251 to 125,000, or one of them. `europe/lu/loi-du-1er-aout-2018-cnpd-and/51`
   - Who: anyone
-  - Law: Loi du 1er août 2018 (CNPD and general data protection framework), art. 51 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2018/08/01/a686/jo/fr/html/eli-etat-leg-loi-2018-08-01-a686-jo-fr-html.html), read 2026-12-29
+  - Law: Loi du 1er août 2018 (CNPD and general data protection framework), consolidated 26 December 2025, art. 51 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2018/08/01/a686/consolide/20251226/fr/html/eli-etat-leg-loi-2018-08-01-a686-consolide-20251226-fr-html.html), read 2026-12-29
   - «Quiconque empêche ou entrave sciemment, de quelque manière que ce soit, l’accomplissement des missions incombant à la CNPD»
-- CNPD fining and corrective powers are time-barred five years after the infringement ends. `europe/lu/loi-du-1er-aout-2018-cnpd-and/53`
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- The CNPD can act for five years after the breach ends. Each act of the CNPD restarts the five years; after ten years without a fine it is over, not counting time in court. `europe/lu/loi-du-1er-aout-2018-cnpd-and/53`
   - Who: all controllers
-  - Law: Loi du 1er août 2018 (CNPD and general data protection framework), art. 53 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2018/08/01/a686/jo/fr/html/eli-etat-leg-loi-2018-08-01-a686-jo-fr-html.html), read 2026-12-29
+  - Law: Loi du 1er août 2018 (CNPD and general data protection framework), consolidated 26 December 2025, art. 53 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2018/08/01/a686/consolide/20251226/fr/html/eli-etat-leg-loi-2018-08-01-a686-consolide-20251226-fr-html.html), read 2026-12-29
   - «sont soumis au délai de prescription de cinq ans.»
-- Breaking the confidentiality or cookie rule is a crime: 8 days to 1 year and EUR 251 to 125,000. `europe/lu/loi-modifiee-du-30-mai-2005/4(4)`
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Breaking the confidentiality or cookie rule is a crime: 8 days to 1 year in prison and a fine of 251 to 125 000 €, or only one of them. The court can also order it to stop. `europe/lu/loi-modifiee-du-30-mai-2005/4(4)`
   - Who: site and app operators, anyone
-  - Law: Loi modifiée du 30 mai 2005 (electronic communications privacy), coordinated text of 2011, art. 4(4) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/tc/2011/08/10/n1/jo/fr/html/eli-etat-leg-tc-2011-08-10-n1-jo-fr-html.html), read 2026-12-29
+  - Law: Loi modifiée du 30 mai 2005 (privacy in electronic communications), consolidated 25 December 2020, art. 4(4) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2005/05/30/n4/consolide/20201225/fr/html/eli-etat-leg-loi-2005-05-30-n4-consolide-20201225-fr-html.html), read 2026-12-29
   - «Quiconque contrevient aux dispositions du présent article est puni d’un emprisonnement de huit jours à un an et d’une amende de 251 à 125.000 euros»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Before fining, the CNPD must show the company acted on purpose or carelessly, and weigh milder measures. The fine of 15 July 2021 was cancelled and the case sent back to the CNPD. `europe/lu/cour-administrative-12-march/grounds-on-the-fine`
+  - Who: All controllers
+  - Law: Cour administrative, 12 March 2026, no. 52757C (Amazon v CNPD), grounds on the fine · [court](https://ja.public.lu/50001-55000/52757C.pdf), read 2026-12-29
+  - «l’examen d’un comportement fautif - intentionnel ou pour le moins négligent - est un préalable requis à l’imposition d’une amende administrative»
+- The CNPD can ask the court for an urgent order stopping cookies, tracking or marketing that break this law. `europe/lu/loi-modifiee-du-30-mai-2005/12bis`
+  - Who: Websites, apps, telecom providers, senders of marketing
+  - Law: Loi modifiée du 30 mai 2005 (privacy in electronic communications), consolidated 25 December 2020, art. 12bis · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2005/05/30/n4/consolide/20201225/fr/html/eli-etat-leg-loi-2005-05-30-n4-consolide-20201225-fr-html.html), read 2026-12-29
+  - «à la requête de la Commission nationale pour la protection des données, peut ordonner toute mesure destinée à suspendre provisoirement ou à faire cesser tout traitement contraire aux dispositions de la présente loi»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
 - *Opinion, not law.* After the Amazon judgment of 12 March 2026, what must the CNPD show before fining? Anne-Namalie L'HÔTE (ANL Avocat, 24 mars 2026): An authority cannot fine without first showing the controller acted intentionally or negligently, and must justify the amount and consider milder measures. [Amazon vs. CNPD : Un arrêt marquant du 12 mars 2026](https://www.anl-avocat.com/post/amazon-vs-cnpd-analyse-de-l-arr%C3%AAt-du-12-mars-2026)
 
 ## cookies
 
 - Storing or reading data on a user's device needs consent after clear, complete information, including the purposes. `europe/lu/loi-modifiee-du-30-mai-2005/4(3)(e)`
   - Who: websites and apps
-  - Law: Loi modifiée du 30 mai 2005 (electronic communications privacy), coordinated text of 2011, art. 4(3)(e) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/tc/2011/08/10/n1/jo/fr/html/eli-etat-leg-tc-2011-08-10-n1-jo-fr-html.html), read 2026-12-29
+  - Law: Loi modifiée du 30 mai 2005 (privacy in electronic communications), consolidated 25 December 2020, art. 4(3)(e) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2005/05/30/n4/consolide/20201225/fr/html/eli-etat-leg-loi-2005-05-30-n4-consolide-20201225-fr-html.html), read 2026-12-29
   - «à condition que l’abonné ou l’utilisateur ait donné son accord, après avoir reçu une information claire et complète, entre autres sur les finalités du traitement»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
 - No consent is needed for transmission-only or strictly necessary storage for a service the user expressly asked for. `europe/lu/loi-modifiee-du-30-mai-2005/4(3)(e)#2`
   - Who: websites and apps
-  - Law: Loi modifiée du 30 mai 2005 (electronic communications privacy), coordinated text of 2011, art. 4(3)(e) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/tc/2011/08/10/n1/jo/fr/html/eli-etat-leg-tc-2011-08-10-n1-jo-fr-html.html), read 2026-12-29
+  - Law: Loi modifiée du 30 mai 2005 (privacy in electronic communications), consolidated 25 December 2020, art. 4(3)(e) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2005/05/30/n4/consolide/20201225/fr/html/eli-etat-leg-loi-2005-05-30-n4-consolide-20201225-fr-html.html), read 2026-12-29
   - «ou strictement nécessaires au fournisseur pour la fourniture d’un service de la société de l’information expressément demandé par l’abonné ou l’utilisateur.»
-- Audience-measurement cookies generally need consent, even first-party ones. `europe/lu/cnpd-guidance-on-cookies-and/section-3.1-(analytics)`
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Audience-measurement cookies need consent, first-party ones too. Exempt only if needed to run the service, such as server capacity or navigation problems, used for this site alone, anonymous statistics only, no sharing or cross-matching. `europe/lu/cnpd-guidance-on-cookies-and/section-3.1-(analytics)`
   - Who: websites and apps
   - Law: CNPD guidance on cookies and other trackers, section 3.1 (analytics) · [authority](https://cnpd.public.lu/fr/dossiers-thematiques/cookies0/cookies/principes-applicables.html), read 2026-12-29
   - «il est néanmoins nécessaire que l’exploitant du site obtienne le consentement de l'utilisateur avant de placer ce type de cookies.»
+  - Note: CNPD guidance: how the authority reads the GDPR, not a law.
 - A cookie wall on non-essential cookies does not collect valid consent. `europe/lu/cnpd-guidance-on-cookies-and/section-3.2.4`
   - Who: websites and apps
   - Law: CNPD guidance on cookies and other trackers, section 3.2.4 · [authority](https://cnpd.public.lu/fr/dossiers-thematiques/cookies0/cookies/principes-applicables.html), read 2026-12-29
   - «ce « cookie wall » ne permet pas le recueil d’un consentement valide.»
-- Refusing must take no more steps than accepting; an "accept all" on the first layer should come with a "refuse all". `europe/lu/cnpd-guidance-on-cookies-and/section-3.2.7-(recommendation)`
+  - Note: CNPD guidance: how the authority reads the GDPR, not a law.
+- The CNPD strongly recommends making refusal as easy as acceptance: no more clicks, and a « refuse all » button next to « accept all » on the first layer. `europe/lu/cnpd-guidance-on-cookies-and/section-3.2.7`
   - Who: websites and apps
-  - Law: CNPD guidance on cookies and other trackers, section 3.2.7 (recommendation) · [authority](https://cnpd.public.lu/fr/dossiers-thematiques/cookies0/cookies/principes-applicables.html), read 2026-12-29
-  - «il ne faut pas un nombre d’opérations supérieur pour la refuser.»
+  - Law: CNPD guidance on cookies and other trackers, section 3.2.7 · [authority](https://cnpd.public.lu/fr/dossiers-thematiques/cookies0/cookies/principes-applicables.html), read 2026-12-29
+  - «la CNPD recommande fortement d’offrir les mêmes possibilités pour donner son consentement que pour le refuser»
+  - Note: A recommendation. CNPD guidance: how the authority reads the GDPR, not a law.
 - CNPD recommends asking for consent again after at most 12 months. `europe/lu/cnpd-guidance-on-cookies-and/section-3.2.8`
   - Who: websites and apps
   - Law: CNPD guidance on cookies and other trackers, section 3.2.8 · [authority](https://cnpd.public.lu/fr/dossiers-thematiques/cookies0/cookies/principes-applicables.html), read 2026-12-29
   - «la CNPD recommande que cette durée ne dépasse pas une durée maximale de 12 mois»
+  - Note: A recommendation. CNPD guidance: how the authority reads the GDPR, not a law.
+- Let the user accept or refuse each purpose separately. « Accept all » and « refuse all » buttons may be added. `europe/lu/cnpd-guidance-on-cookies-and/section-3.2.6`
+  - Who: Websites and apps
+  - Law: CNPD guidance on cookies and other trackers, section 3.2.6 · [authority](https://cnpd.public.lu/fr/dossiers-thematiques/cookies0/cookies/principes-applicables.html), read 2026-12-29
+  - «l’utilisateur doit avoir la possibilité de donner ou de refuser son consentement, de façon distincte pour chaque finalité»
+  - Note: CNPD guidance: how the authority reads the GDPR, not a law.
+- Scrolling, continuing to browse, a browser that accepts cookies, or a pre-ticked box is not consent. `europe/lu/cnpd-guidance-on-cookies-and/section-3.2.5`
+  - Who: Websites and apps
+  - Law: CNPD guidance on cookies and other trackers, section 3.2.5 · [authority](https://cnpd.public.lu/fr/dossiers-thematiques/cookies0/cookies/principes-applicables.html), read 2026-12-29
+  - «le fait de continuer de naviguer sur le site internet ou d’utiliser une application»
+  - Note: CNPD guidance: how the authority reads the GDPR, not a law.
+- Keep proof that each user consented and of what they were shown. `europe/lu/cnpd-guidance-on-cookies-and/section-3.2.9`
+  - Who: Websites and apps
+  - Law: CNPD guidance on cookies and other trackers, section 3.2.9 · [authority](https://cnpd.public.lu/fr/dossiers-thematiques/cookies0/cookies/principes-applicables.html), read 2026-12-29
+  - «les responsables du traitement ont l’obligation d’être en mesure de fournir la preuve du fait qu’ils ont valablement recueilli le consentement des utilisateurs»
+  - Note: CNPD guidance: how the authority reads the GDPR, not a law.
 
 ## marketing
 
-- Automated calls, fax and email for direct marketing need the subscriber's or user's prior consent. `europe/lu/loi-modifiee-du-30-mai-2005/11(1)`
+- Automated calls, fax and email for direct marketing need prior consent when the subscriber is a natural person. `europe/lu/loi-modifiee-du-30-mai-2005/11(1)`
   - Who: all senders
-  - Law: Loi modifiée du 30 mai 2005 (electronic communications privacy), coordinated text of 2011, art. 11(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/tc/2011/08/10/n1/jo/fr/html/eli-etat-leg-tc-2011-08-10-n1-jo-fr-html.html), read 2026-12-29
+  - Law: Loi modifiée du 30 mai 2005 (privacy in electronic communications), consolidated 25 December 2020, art. 11(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2005/05/30/n4/consolide/20201225/fr/html/eli-etat-leg-loi-2005-05-30-n4-consolide-20201225-fr-html.html), read 2026-12-29
   - «n’est possible que si elle vise l’abonné ou l’utilisateur ayant donné son consentement préalable.»
+  - Note: Art. 11(5): paragraphs 1 and 3 protect subscribers who are natural persons. Legilux consolidated text; Legilux states consolidations have documentary value only.
 - Soft opt-in: email your own customers about your similar products if they can object free and easily at collection and in every message. `europe/lu/loi-modifiee-du-30-mai-2005/11(2)`
   - Who: traders emailing existing customers
-  - Law: Loi modifiée du 30 mai 2005 (electronic communications privacy), coordinated text of 2011, art. 11(2) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/tc/2011/08/10/n1/jo/fr/html/eli-etat-leg-tc-2011-08-10-n1-jo-fr-html.html), read 2026-12-29
+  - Law: Loi modifiée du 30 mai 2005 (privacy in electronic communications), consolidated 25 December 2020, art. 11(2) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2005/05/30/n4/consolide/20201225/fr/html/eli-etat-leg-loi-2005-05-30-n4-consolide-20201225-fr-html.html), read 2026-12-29
   - «peut exploiter ces coordonnées électroniques à des fins de prospection directe pour des produits ou services analogues que lui-même fournit»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
 - Direct marketing by any other means needs prior consent (protection applies to natural-person subscribers). `europe/lu/loi-modifiee-du-30-mai-2005/11(3)`
   - Who: all senders
-  - Law: Loi modifiée du 30 mai 2005 (electronic communications privacy), coordinated text of 2011, art. 11(3) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/tc/2011/08/10/n1/jo/fr/html/eli-etat-leg-tc-2011-08-10-n1-jo-fr-html.html), read 2026-12-29
+  - Law: Loi modifiée du 30 mai 2005 (privacy in electronic communications), consolidated 25 December 2020, art. 11(3) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2005/05/30/n4/consolide/20201225/fr/html/eli-etat-leg-loi-2005-05-30-n4-consolide-20201225-fr-html.html), read 2026-12-29
   - «L’envoi de communications non sollicitées à des fins de prospection directe par d’autres moyens que ceux visés aux paragraphes (1) et (2) n’est possible que si l’abonné»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
 - Never hide the sender, and always give a valid address for stopping the messages. `europe/lu/loi-modifiee-du-30-mai-2005/11(4)`
   - Who: all senders
-  - Law: Loi modifiée du 30 mai 2005 (electronic communications privacy), coordinated text of 2011, art. 11(4) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/tc/2011/08/10/n1/jo/fr/html/eli-etat-leg-tc-2011-08-10-n1-jo-fr-html.html), read 2026-12-29
+  - Law: Loi modifiée du 30 mai 2005 (privacy in electronic communications), consolidated 25 December 2020, art. 11(4) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2005/05/30/n4/consolide/20201225/fr/html/eli-etat-leg-loi-2005-05-30-n4-consolide-20201225-fr-html.html), read 2026-12-29
   - «Il est interdit d’émettre des messages électroniques à des fins de prospection directe en déguisant, dissimulant ou en dénaturant l’identité de l’émetteur»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
 - Unlawful direct marketing is a crime: 8 days to 1 year and EUR 251 to 125,000, or one of them. `europe/lu/loi-modifiee-du-30-mai-2005/11(6)`
   - Who: all senders
-  - Law: Loi modifiée du 30 mai 2005 (electronic communications privacy), coordinated text of 2011, art. 11(6) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/tc/2011/08/10/n1/jo/fr/html/eli-etat-leg-tc-2011-08-10-n1-jo-fr-html.html), read 2026-12-29
-  - «La juridiction saisie peut prononcer la cessation du traitement contraire aux dispositions du présent article sous peine d’astreinte»
-- Towards consumers, automated calls, fax, telephone and email need prior consent. `europe/lu/code-de-la-consommation-version/L.222-11(1)`
+  - Law: Loi modifiée du 30 mai 2005 (privacy in electronic communications), consolidated 25 December 2020, art. 11(6) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2005/05/30/n4/consolide/20201225/fr/html/eli-etat-leg-loi-2005-05-30-n4-consolide-20201225-fr-html.html), read 2026-12-29
+  - «est puni d’un emprisonnement de huit jours à un an et d’une amende de 251 à 125.000 euros ou d’une de ces peines seulement»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Automated calls, fax, telephone and email to consumers need prior consent. Other individual messages, such as post or direct messages, are allowed only if the consumer has not clearly objected. `europe/lu/code-de-la-consommation-version/L.222-11(1)`
   - Who: traders contacting consumers
   - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-11(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
   - «nécessite le consentement préalable du consommateur: a) système automatisé d’appel sans intervention humaine (automate d’appel); b) télécopie; c) téléphone; d) courrier électronique.»
@@ -245,11 +430,36 @@ Authorities: [Commission nationale pour la protection des données (CNPD)](https
   - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-8 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
   - «Ceux qui ne respectent pas le refus du consommateur d’être démarché et/ou sollicité tel que prévu au»
   - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
-- Unsolicited email advertising must be identifiable as such, clearly, on receipt. `europe/lu/loi-du-14-aout-2000-sur-le/48(1)`
+- Unsolicited commercial email must be recognisable as advertising, clearly, the moment it arrives. `europe/lu/loi-modifiee-du-14-aout-2000-sur/48(1)`
   - Who: information society service providers
-  - Law: Loi du 14 août 2000 sur le commerce électronique, art. 48(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2000/08/14/n8/jo/fr/html/eli-etat-leg-loi-2000-08-14-n8-jo-fr-html.html), read 2026-12-29
+  - Law: Loi modifiée du 14 août 2000 sur le commerce électronique, consolidated 10 May 2026, art. 48(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2000/08/14/n8/consolide/20260510/fr/html/eli-etat-leg-loi-2000-08-14-n8-consolide-20260510-fr-html.html), read 2026-12-29
   - «La communication commerciale non sollicitée par courrier électronique doit être identifiée en tant que telle, d’une manière claire et non équivoque»
-  - Note: Original text; art. 48(2) opt-out wording is superseded in practice by the later opt-in rule of the 2005 law art. 11. Amending acts since 2003 found no change to art. 48(1).
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Commercial email to a private person needs prior consent. Exception: your own customers, for similar products, with a free and easy way to refuse at sign-up and in every email. Breach is a crime: up to 1 year in prison, 125 000 €, or one of them. `europe/lu/loi-modifiee-du-14-aout-2000-sur/48(2)-(4)`
+  - Who: Online businesses
+  - Law: Loi modifiée du 14 août 2000 sur le commerce électronique, consolidated 10 May 2026, art. 48(2)-(4) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2000/08/14/n8/consolide/20260510/fr/html/eli-etat-leg-loi-2000-08-14-n8-consolide-20260510-fr-html.html), read 2026-12-29
+  - «L'envoi de communications commerciales non sollicitées par courrier électronique par un prestataire de services de la société de l'information à une personne physique n'est autorisé qu'en cas de consentement préalable de celle-ci.»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Online advertising must be recognisable as such and say on whose behalf it is made. Contests, offers and games must be recognisable too, with terms easy to find, precise and clear. `europe/lu/loi-modifiee-du-14-aout-2000-sur/47`
+  - Who: Online businesses, influencers included
+  - Law: Loi modifiée du 14 août 2000 sur le commerce électronique, consolidated 10 May 2026, art. 47 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2000/08/14/n8/consolide/20260510/fr/html/eli-etat-leg-loi-2000-08-14-n8-consolide-20260510-fr-html.html), read 2026-12-29
+  - «la communication commerciale doit être clairement identifiable en tant que telle»
+  - Note: Influencers are our example, not the text. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- You may record calls to prove a sale only if you say so beforehand, with the reason and how long you keep them. Delete when no longer needed, at the latest when the time to sue is over. `europe/lu/loi-modifiee-du-30-mai-2005/4(3)(d)`
+  - Who: Call centres, phone sales, support lines
+  - Law: Loi modifiée du 30 mai 2005 (privacy in electronic communications), consolidated 25 December 2020, art. 4(3)(d) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2005/05/30/n4/consolide/20201225/fr/html/eli-etat-leg-loi-2005-05-30-n4-consolide-20201225-fr-html.html), read 2026-12-29
+  - «Les parties aux transactions ou à toutes autres communications commerciales sont informées au préalable de ce que des enregistrements sont susceptibles d’être effectués»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Legitimate interest did not justify large-scale interest-based advertising: a consent system is less intrusive and the volume of data was not shown to be strictly necessary. `europe/lu/cour-administrative-12-march/grounds-on-legitimate-interest`
+  - Who: Online advertising and personalised ads
+  - Law: Cour administrative, 12 March 2026, no. 52757C (Amazon v CNPD), grounds on legitimate interest · [court](https://ja.public.lu/50001-55000/52757C.pdf), read 2026-12-29
+  - «La conclusion s’impose dès lors que la condition de la nécessité du traitement n’est pas vérifiée en l’espèce.»
+  - Note: Judged on the facts of one very large company.
+- A club may not pass members' data to a shop for advertising without the members' prior consent. `europe/lu/cnpd-guide-for-associations/purpose-limitation`
+  - Who: Clubs and associations
+  - Law: CNPD guide for associations (legal basis), purpose limitation · [authority](https://cnpd.public.lu/fr/dossiers-thematiques/associations/guide-monde-associatif/legitimite-traitement.html), read 2026-12-29
+  - «une association ne peut transmettre les données de ses membres à un magasin de vêtements afin que ce dernier leur envoie de la publicité, sauf à avoir le consentement préalable des membres»
+  - Note: CNPD guidance: how the authority reads the GDPR, not a law.
 
 ## consumer-definition
 
@@ -271,9 +481,9 @@ Authorities: [Commission nationale pour la protection des données (CNPD)](https
   - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.111-1(2) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
   - «sont réputées faire partie intégrante du contrat»
   - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
-- Before an on-premises contract, state characteristics, identity, address, phone, total price with taxes, duration and termination terms. `europe/lu/code-de-la-consommation-version/L.113-1(1)`
+- Before a contract on your premises state the main features, who you are, address, phone, total price with taxes, payment and delivery terms, guarantees, duration and how to end it. Not for health care, passenger transport or everyday transactions carried out at once. `europe/lu/code-de-la-consommation-version/L.113-1(1)-and-(3)`
   - Who: sales on premises, incl. gyms and shops
-  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.113-1(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.113-1(1) and (3) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
   - «doit fournir, de façon claire et compréhensible, au consommateur les informations suivantes»
   - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
 - Missing essential information may make the contract void, at the consumer's request only. `europe/lu/code-de-la-consommation-version/L.113-1(6)`
@@ -281,7 +491,7 @@ Authorities: [Commission nationale pour la protection des données (CNPD)](https
   - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.113-1(6) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
   - «Le non-respect d’une ou plusieurs obligations d’informations essentielles peut entraîner la nullité du contrat.»
   - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
-- Online orders must use a button saying "order with obligation to pay" or equivalent; otherwise the contract is void. `europe/lu/code-de-la-consommation-version/L.222-4(2)`
+- Directly before an online order show main features, total price, duration and minimum commitment. The button says only « commande avec obligation de payer » or equally clear words. Otherwise the contract is void, and only the consumer can say so. `europe/lu/code-de-la-consommation-version/L.222-4(2)`
   - Who: online sellers
   - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-4(2) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
   - «Tout contrat conclu en violation du présent alinéa est nul de plein droit.»
@@ -295,6 +505,141 @@ Authorities: [Commission nationale pour la protection des données (CNPD)](https
   - Who: telephone sales
   - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-4(6) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
   - «Le consommateur n’est lié par l’offre qu’après l’avoir signée ou l’avoir acceptée par écrit.»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Before any contract the consumer must be able to know the essential features of what they buy, clearly. `europe/lu/code-de-la-consommation-version/L.111-1(1)`
+  - Who: Every business selling to consumers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.111-1(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Avant la conclusion de tout contrat, le professionnel doit mettre, de façon claire et compréhensible, le consommateur en mesure de connaître les caractéristiques essentielles des biens ou services»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Show prices clearly, easy to find and read, in euro. `europe/lu/code-de-la-consommation-version/L.112-2(1)`
+  - Who: Every business selling to consumers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.112-2(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Les prix et les tarifs … sont obligatoirement indiqués en euro.»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- An advert that mentions a price must follow the price display rules. If no exact price can be given, say how it is calculated. `europe/lu/code-de-la-consommation-version/L.112-2(4)`
+  - Who: Every business selling to consumers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.112-2(4) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «il est fait référence au prix de vente d’un produit ou au tarif»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Service businesses display their most common rates, taxes included. With premises open to the public, the rates must be visible from outside and inside; a catalogue or quote may replace the display when there are too many. `europe/lu/code-de-la-consommation-version/L.112-8(1)-(2)`
+  - Who: Gyms, studios and other services; not liberal professions
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.112-8(1)-(2) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «ses tarifs doivent être affichés et être visibles tant de l’extérieur que de l’intérieur»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Before a distance contract give the full list: main features, address, phone, email, total price, delivery, withdrawal right and form, guarantees, duration, how to end it, minimum commitment, deposits, technical functions and complaints body. `europe/lu/code-de-la-consommation-version/L.222-3(1)`
+  - Who: Online and distance sellers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-3(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «le professionnel doit fournir au consommateur, avant que ce dernier ne soit lié par le contrat ou par une offre du même type, sous une forme claire et compréhensible, les informations suivantes qui engagent contractuellement le professionnel»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- For subscriptions the total price means the total per billing period, and also per month if the rate is fixed. `europe/lu/code-de-la-consommation-version/L.222-3(1)(d)`
+  - Who: Subscriptions sold online
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-3(1)(d) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Dans le cas d’un contrat à durée indéterminée ou d’un contrat assorti d’un abonnement, le prix total inclut le total des frais par période de facturation.»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- If you do not mention extra costs or return costs before the order, the consumer does not pay them. `europe/lu/code-de-la-consommation-version/L.222-3(6)`
+  - Who: Online and distance sellers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-3(6) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «le consommateur ne supporte pas ces frais»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Tell the consumer if the price was personalised by an automated decision. `europe/lu/code-de-la-consommation-version/L.222-3(1)(t)`
+  - Who: Online and distance sellers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-3(1)(t) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «l’application d’un prix personnalisé sur la base d’une prise de décision automatisée»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Remind buyers of goods of the legal guarantee with the official EU notice, clearly visible, in shops and online. `europe/lu/code-de-la-consommation-version/L.113-1(1)(e)-and-L.222-3(1)(k)`
+  - Who: Sellers of goods
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.113-1(1)(e) and L.222-3(1)(k) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «de manière bien visible, au moyen de la notice harmonisée visée par le règlement d’exécution (UE) 2025/1960»
+  - Note: Added by the law of 9 June 2026, in force since 27 September 2026. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Say until when free software updates are guaranteed, if the maker gives you that information. `europe/lu/code-de-la-consommation-version/L.113-1(1)(i)-and-L.222-3(1)(u)`
+  - Who: Sellers of digital goods, content and services
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.113-1(1)(i) and L.222-3(1)(u) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «la durée minimale, exprimée par référence à une durée ou à une date, pendant laquelle le producteur ou le fournisseur fournit les mises à jour logicielles gratuites»
+  - Note: Law of 9 June 2026, in force since 27 September 2026. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Marketplaces must say whether each seller is a business or a private person, and who is responsible for what. `europe/lu/code-de-la-consommation-version/L.222-3(9)`
+  - Who: Online marketplaces
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-3(9) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «si le tiers proposant les biens, les services ou les contenus numériques est un professionnel ou non»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- At the start of checkout at the latest, show delivery restrictions and accepted means of payment. `europe/lu/code-de-la-consommation-version/L.222-4(3)`
+  - Who: Online shops
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-4(3) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Les sites de commerce en ligne indiquent clairement et lisiblement, au plus tard lors du début du processus de commande, si des restrictions de livraison s’appliquent et quels moyens de paiement sont acceptés.»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- On a sales call say at once who you are, for whom you call and that it is a commercial call. `europe/lu/code-de-la-consommation-version/L.222-4(5)`
+  - Who: Phone sellers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-4(5) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «le professionnel indique explicitement au début de toute conversation avec le consommateur son identité»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- You must be able to prove that you gave the information. `europe/lu/code-de-la-consommation-version/L.222-4(9)`
+  - Who: Online and distance sellers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-4(9) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «La charge de la preuve concernant le respect des exigences conformément au présent article incombe au professionnel.»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Send the contract confirmation with all the information on a durable medium such as email, at the latest at delivery or before the service starts. `europe/lu/code-de-la-consommation-version/L.222-5(1)`
+  - Who: Online and distance sellers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-5(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «dans un délai raisonnable après la conclusion du contrat à distance et au plus tard lors de la livraison du bien ou avant le début de l’exécution de la prestation de service»
+  - Note: « Email » is our example of a durable medium. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- A contract signed in your shop right after you approached the person in the street counts as signed away from your premises, with 14 days to withdraw. `europe/lu/code-de-la-consommation-version/L.222-1-point-2`
+  - Who: Gyms and shops that recruit in the street, fairs, doorstep sellers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-1, point 2 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «immédiatement après que le consommateur a été sollicité personnellement et individuellement dans un lieu qui n’est pas l’établissement commercial du professionnel»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- The off-premises rules do not apply to contracts of up to 50 €, except doorstep sales covered by art. L.222-8. `europe/lu/code-de-la-consommation-version/L.222-2(1)`
+  - Who: Sales away from the premises
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-2(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «La présente section ne s’applique pas aux contrats conclus hors établissement pour lesquels le paiement à charge du consommateur ne dépasse pas 50 euros»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Away from your premises give the information and a copy of the signed contract on paper, or on another durable medium only if the consumer agrees. `europe/lu/code-de-la-consommation-version/L.222-7(1)-(2)`
+  - Who: Sales away from the premises
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-7(1)-(2) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Le professionnel fournit au consommateur une copie du contrat signé ou la confirmation du contrat sur papier ou, moyennant accord du consommateur, sur un autre support durable»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Before an online order explain the steps, whether the contract is stored and accessible, how to correct mistakes and which languages are offered. `europe/lu/loi-modifiee-du-14-aout-2000-sur/51(1)`
+  - Who: Sites and apps that take orders
+  - Law: Loi modifiée du 14 août 2000 sur le commerce électronique, consolidated 10 May 2026, art. 51(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2000/08/14/n8/consolide/20260510/fr/html/eli-etat-leg-loi-2000-08-14-n8-consolide-20260510-fr-html.html), read 2026-12-29
+  - «les langues proposées pour la conclusion du contrat»
+  - Note: Not for contracts made only by exchange of emails. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Give the terms and conditions in a form the customer can save and print. `europe/lu/loi-modifiee-du-14-aout-2000-sur/51(2)`
+  - Who: Sites and apps that take orders
+  - Law: Loi modifiée du 14 août 2000 sur le commerce électronique, consolidated 10 May 2026, art. 51(2) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2000/08/14/n8/consolide/20260510/fr/html/eli-etat-leg-loi-2000-08-14-n8-consolide-20260510-fr-html.html), read 2026-12-29
+  - «Les clauses contractuelles et les conditions générales doivent être fournies au destinataire du service de manière à lui permettre de les conserver et de les reproduire.»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Let the customer check and correct the order before sending it, and confirm receipt electronically without delay. `europe/lu/loi-modifiee-du-14-aout-2000-sur/52(1)`
+  - Who: Sites and apps that take orders
+  - Law: Loi modifiée du 14 août 2000 sur le commerce électronique, consolidated 10 May 2026, art. 52(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2000/08/14/n8/consolide/20260510/fr/html/eli-etat-leg-loi-2000-08-14-n8-consolide-20260510-fr-html.html), read 2026-12-29
+  - «accuser réception de la commande du destinataire sans délai injustifié et par voie électronique»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Service providers must make available name, legal form, address, contact details, register and VAT numbers, terms, applicable law, price if fixed, main features and compulsory insurance. `europe/lu/loi-modifiee-du-24-mai-2011/19(1)`
+  - Who: Service businesses
+  - Law: Loi modifiée du 24 mai 2011 relative aux services dans le marché intérieur, art. 19(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2011/05/24/n1/consolide/20251125/fr/html/eli-etat-leg-loi-2011-05-24-n1-consolide-20251125-fr-html.html), read 2026-12-29
+  - «Les prestataires mettent à la disposition des destinataires les informations suivantes»
+  - Note: At the place of the service, online or in the documents, as you choose. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- An electronic signature is worth a handwritten one if it is linked to the document and protects it from changes. `europe/lu/code-civil-version-consolidee-au/1322-1`
+  - Who: Contracts signed in an app or online
+  - Law: Code civil (version consolidée au 1 décembre 2026), art. 1322-1 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20261201/fr/pdf/eli-etat-leg-code-civil-20261201-fr-pdf.pdf), read 2026-12-29
+  - «Elle peut être manuscrite ou électronique.»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Deliver within 30 days of the contract unless another date is agreed. If you miss a second reasonable deadline the consumer can cancel. `europe/lu/code-de-la-consommation-version/L.213-2(1)`
+  - Who: Sellers of goods
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.213-2(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «au plus tard dans un délai de trente jours après la conclusion du contrat»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Do not charge more for a means of payment than it costs you. `europe/lu/code-de-la-consommation-version/L.213-3`
+  - Who: Every business selling to consumers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.213-3 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «le professionnel ne peut pas facturer au consommateur des frais supérieurs aux coûts qu’il supporte lui-même pour l’utilisation de ces mêmes moyens de paiement»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Loss or damage during shipping is your risk until the consumer has the goods, unless they chose a carrier you did not offer. `europe/lu/code-de-la-consommation-version/L.213-4`
+  - Who: Sellers of goods
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.213-4 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «le risque de perte ou d’endommagement des biens est transféré au consommateur lorsque ce dernier»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- A phone line for existing customers must not cost more than the basic rate. `europe/lu/code-de-la-consommation-version/L.213-5`
+  - Who: Every business selling to consumers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.213-5 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «ne doit pas être tenu de payer plus que le tarif de base»
   - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
 
 ## withdrawal
@@ -324,11 +669,61 @@ Authorities: [Commission nationale pour la protection des données (CNPD)](https
   - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-10(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
   - «La somme due est de plein droit majorée du taux de l’intérêt légal»
   - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
-- Bill 8758 would require a withdrawal button on online interfaces ("renonce au contrat ici") plus a confirmation step, for all distance contracts. **[proposal]** `europe/lu/projet-de-loi-8758-filed-3-june/withdrawal-function`
+- Pending bill: online contracts would need a withdrawal function labelled « renoncer au contrat ici » or equally clear, easy to see during the whole withdrawal period, then a confirmation step and an acknowledgement on a durable medium. **[proposal]** `europe/lu/projet-de-loi-8758-filed-3-june/draft-art.-L.222-10-2-Code-de-la-consommation`
   - Who: online sellers
-  - Law: Projet de loi 8758 (filed 3 June 2026), as described by the Union luxembourgeoise des consommateurs, withdrawal function · [**secondary source, law not read**](https://www.ulc.lu/fr/themes/nos-dernieres-publications-par-theme/gestion-des-articles/projet-de-loi-n-8758-transposition-de-la-directive-ue-20232673-relative-aux-contrats-de-services-financiers-conclus-%C3%A0-distance/), read 2026-12-29
-  - «Cette nouvelle fonction s’appliquera à tous les contrats conclus à distance, au moyen d’une interface en ligne»
-  - Note: Bill text itself not read. Not in the Code of 20 November 2026; Directive 2023/2673 applies from 19 June 2026.
+  - Law: Projet de loi 8758 (filed 3 June 2026), coordinated text, draft art. L.222-10-2 Code de la consommation · [official text](https://wdocs-pub.chd.lu/docs/compilation/docpa/pdf/8758_Dossier_Complet.pdf), read 2026-12-29
+  - «Pour les contrats à distance conclus au moyen d’une interface en ligne, le professionnel veille à ce que le consommateur puisse également se rétracter du contrat en utilisant une fonction de rétractation.»
+  - Note: Not voted in the parliamentary file of 21 December 2026 (Conseil d'État opinions of 29 September and 1 December 2026). The planned retroactive start of 19 June 2026 was dropped and there is no transition period. Directive (EU) 2023/2673 has applied since 19 June 2026.
+- If you inform the consumer late, within the extra twelve months, the 14 days run from the day they get the information. `europe/lu/code-de-la-consommation-version/L.222-9(4)`
+  - Who: Online and distance sellers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-9(4) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «le délai de rétractation expire au terme d’une période de quatorze jours à compter du jour de la réception de ces informations par le consommateur»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Any clear statement is enough to withdraw; no form is compulsory. If you offer an online form, confirm receipt at once on a durable medium. `europe/lu/code-de-la-consommation-version/L.222-9(5)`
+  - Who: Online and distance sellers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-9(5) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «le professionnel est tenu de communiquer sans délai au consommateur un accusé de réception de la rétractation sur un support durable»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- If the last day of the period is not a working day, it moves to the next working day. `europe/lu/code-de-la-consommation-version/L.221-3(1)`
+  - Who: Online and distance sellers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.221-3(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Si le dernier jour du délai n’est pas un jour ouvrable, le délai est prorogé jusqu’au premier jour ouvrable suivant.»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Digital content: the right ends once supply starts with the consumer's express prior consent. For paid content they must also accept losing the right, and you must confirm it on a durable medium. `europe/lu/code-de-la-consommation-version/L.222-9(7)(m)`
+  - Who: Sellers of digital content and services, apps, subscriptions
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-9(7)(m) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «de fourniture d’un contenu numérique non fourni sur un support matériel si l’exécution a commencé avec l’accord préalable exprès du consommateur»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- No withdrawal for goods made to the customer's specification, or sealed health and hygiene goods once opened. `europe/lu/code-de-la-consommation-version/L.222-9(7)(c)-and-(e)`
+  - Who: Sellers of goods
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-9(7)(c) and (e) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «de fourniture de biens confectionnés selon les spécifications du consommateur ou nettement personnalisés»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- To start a service within the 14 days, get the consumer's express request and their acknowledgement that the right ends once it is fully performed. `europe/lu/code-de-la-consommation-version/L.222-4(7)-and-L.222-7(3)`
+  - Who: Services sold online or away from the premises, gyms included
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-4(7) and L.222-7(3) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «le professionnel exige du consommateur qu’il en fasse la demande expresse»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- If the consumer withdraws after asking you to start, they pay only for what was supplied until then, in proportion to the total price. `europe/lu/code-de-la-consommation-version/L.222-10(6)`
+  - Who: Services sold online or away from the premises
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-10(6) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «il paie au professionnel un montant qui est proportionnel à ce qui a été fourni»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- The consumer owes nothing for what was supplied in the withdrawal period if you did not inform them of the right or they did not expressly ask you to start. `europe/lu/code-de-la-consommation-version/L.222-10(7)`
+  - Who: Services sold online or away from the premises
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-10(7) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «lorsque le consommateur n’a pas expressément demandé que l’exécution commence pendant le délai de rétractation»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Refund by the same means of payment, standard delivery included. For goods you may wait until they are back or proof of dispatch arrives. `europe/lu/code-de-la-consommation-version/L.222-10(1)-and-(3)`
+  - Who: Online and distance sellers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-10(1) and (3) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «en utilisant le même moyen de paiement que celui utilisé par le consommateur pour la transaction initiale»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- After withdrawal, give back on request the photos, texts and other content the consumer created, free, within a reasonable time, in a common machine-readable format. `europe/lu/code-de-la-consommation-version/L.222-10-1`
+  - Who: Sellers of digital content and services, apps, subscriptions
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-10-1 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Le consommateur a le droit de récupérer ce contenu numérique sans frais, sans que le professionnel y fasse obstacle, dans un délai raisonnable et dans un format couramment utilisé et lisible par machine.»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
 
 ## renewal
 
@@ -342,6 +737,11 @@ Authorities: [Commission nationale pour la protection des données (CNPD)](https
   - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.113-1(1)(f) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
   - «la durée du contrat, s’il y a lieu, ou, s’il s’agit d’un contrat à durée indéterminée ou à reconduction»
   - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Online, before the order, say how long the contract lasts or how to end it if it is open-ended or renews by itself, and the minimum commitment. `europe/lu/code-de-la-consommation-version/L.222-3(1)(n)-(o)`
+  - Who: Subscriptions and memberships sold online
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-3(1)(n)-(o) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «s’il s’agit d’un contrat à durée indéterminée ou à reconduction automatique, les conditions de résiliation du contrat»
+  - Note: No duty to send a reminder before renewal was found in the code. Legilux consolidated text; Legilux states consolidations have documentary value only.
 
 ## cancellation
 
@@ -365,6 +765,16 @@ Authorities: [Commission nationale pour la protection des données (CNPD)](https
   - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.211-3, point 25 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
   - «Les clauses imposant au consommateur qui n’exécute pas ses obligations une»
   - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- A clause stopping the consumer from ending the contract when you do not deliver in time is always void. `europe/lu/code-de-la-consommation-version/L.211-3-point-5`
+  - Who: Every business selling to consumers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.211-3, point 5 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Les clauses excluant le droit pour le consommateur de demander la résiliation du contrat, lorsque la fourniture ou la prestation n’est pas effectuée dans le délai promis»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- A judge can lower a contract penalty that is clearly excessive, whatever the contract says. `europe/lu/code-civil-version-consolidee-au/1152`
+  - Who: Late fees and early-exit penalties
+  - Law: Code civil (version consolidée au 1 décembre 2026), art. 1152 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20261201/fr/pdf/eli-etat-leg-code-civil-20261201-fr-pdf.pdf), read 2026-12-29
+  - «le juge peut modérer ou augmenter la peine qui avait été convenue, si elle est manifestement excessive ou dérisoire»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
 
 ## price-change
 
@@ -382,6 +792,16 @@ Authorities: [Commission nationale pour la protection des données (CNPD)](https
   - Who: all traders
   - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.112-2(2) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
   - «il ne peut être exigé de prix ou de tarifs»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- You may change a running digital service only if the contract allows it for a valid reason, at no extra cost, and you tell the user clearly. `europe/lu/code-de-la-consommation-version/L.212-26(1)`
+  - Who: Sellers of digital content and services, apps, subscriptions
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.212-26(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «le contrat autorise une telle modification et en fournit une raison valable»
+  - Note: Changes needed only to keep the service working as promised need none of this. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- If the change makes the digital service worse in more than a minor way, warn in advance on a durable medium. The user may leave free of charge within 30 days, unless you let them keep the old version. `europe/lu/code-de-la-consommation-version/L.212-26(2)`
+  - Who: Sellers of digital content and services, apps, subscriptions
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.212-26(2) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «le consommateur a droit à la résolution du contrat sans frais dans un délai de trente jours»
   - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
 
 ## price-reduction
@@ -401,15 +821,15 @@ Authorities: [Commission nationale pour la protection des données (CNPD)](https
   - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.112-2-1(2) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
   - «Si le bien est commercialisé depuis moins de trente jours»
   - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
-- Breaking price-indication rules (art. L.112-1 to L.112-8) is fined EUR 25 to 1,000; EUR 50 to 2,000 on repeat within three years. `europe/lu/code-de-la-consommation-version/L.112-9`
-  - Who: all traders
-  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.112-9 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
-  - «sont punies d’une amende de 25 à 1.000 euros.»
-  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- The word « solde(s) » is reserved for shops selling on their own premises, twice a year for at most a month, on dates set by regulation. Online sellers may not use it for a sale. `europe/lu/loi-modifiee-du-23-decembre-2016/1`
+  - Who: Shops and online sellers
+  - Law: Loi modifiée du 23 décembre 2016 (soldes, ventes sur trottoir, publicité trompeuse et comparative), art. 1 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2016/12/23/n1/consolide/20251125/fr/html/eli-etat-leg-loi-2016-12-23-n1-consolide-20251125-fr-html.html), read 2026-12-29
+  - «Il est interdit d’annoncer ou de procéder à une vente en utilisant le terme «solde(s)» soit isolément, soit avec d’autres mots»
+  - Note: Ordinary price reductions with another name stay allowed under the 30-day rule. That online sellers are excluded follows from art. 1(1) and (3): only physical points of sale. Legilux consolidated text; Legilux states consolidations have documentary value only.
 
 ## unfair-terms
 
-- Any clause creating an imbalance against the consumer is abusive and deemed unwritten; the judge sets it aside on own motion. `europe/lu/code-de-la-consommation-version/L.211-2(1)`
+- Any clause creating an imbalance against the consumer is abusive and treated as not written. The judge sets it aside on own initiative, after hearing the parties. `europe/lu/code-de-la-consommation-version/L.211-2(1)`
   - Who: all B2C contracts
   - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.211-2(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
   - «toute clause ou toute combinaison de clauses qui entraîne dans le contrat un déséquilibre des droits et obligations au préjudice»
@@ -429,6 +849,41 @@ Authorities: [Commission nationale pour la protection des données (CNPD)](https
   - Law: Code civil (version consolidée au 1 décembre 2026), art. 1135-1 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20261201/fr/pdf/eli-etat-leg-code-civil-20261201-fr-pdf.pdf), read 2026-12-29
   - «Les conditions générales d'un contrat préétablies par l'une des parties ne s'imposent à l'autre partie que si celle-ci a été en mesure de les connaître»
   - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- A clause taking away the consumer's right to go to the ordinary courts is always void. `europe/lu/code-de-la-consommation-version/L.211-3-point-13`
+  - Who: Every business selling to consumers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.211-3, point 13 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Les clauses excluant pour le consommateur le droit de recourir aux tribunaux de droit commun.»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- You may not reserve the right to supply something different from what was promised, unless the contract says exactly what and the consumer expressly accepted. `europe/lu/code-de-la-consommation-version/L.211-3-point-14`
+  - Who: Courses, classes, travel, shops
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.211-3, point 14 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Les clauses permettant au professionnel de substituer à la fourniture ou à la prestation promise une fourniture ou une prestation différente»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- « I have read and accept the terms » is worthless if the consumer had no real chance to read them before the contract. `europe/lu/code-de-la-consommation-version/L.211-3-point-23`
+  - Who: Every business selling to consumers; terms tick boxes
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.211-3, point 23 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «à des clauses dont il n’a pas eu, effectivement, l’occasion de prendre connaissance avant la conclusion du contrat»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- A clause excluding or limiting the legal guarantee is always void. `europe/lu/code-de-la-consommation-version/L.211-3-point-1`
+  - Who: Every business selling to consumers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.211-3, point 1 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Les clauses excluant ou limitant la garantie légale en cas de vice caché ou de défaut de conformité.»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- A clause making the consumer prove what you should prove is always void. `europe/lu/code-de-la-consommation-version/L.211-3-point-15`
+  - Who: Every business selling to consumers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.211-3, point 15 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Les clauses imposant au consommateur la charge de la preuve incombant normalement au professionnel.»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Consumers cannot sign away the protection of the consumer code: such a clause is void. `europe/lu/code-de-la-consommation-version/L.211-6`
+  - Who: Every business selling to consumers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.211-6 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Le consommateur ne peut renoncer à la protection effective dont il bénéfice en vertu du présent livre.»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- If a clause can be read in two ways, the reading better for the consumer wins. `europe/lu/code-de-la-consommation-version/L.211-2(2)`
+  - Who: Every business selling to consumers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.211-2(2) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «En cas de doute sur le sens d’une clause, l’interprétation la plus favorable pour le consommateur prévaut.»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
 
 ## guarantee
 
@@ -437,17 +892,17 @@ Authorities: [Commission nationale pour la protection des données (CNPD)](https
   - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.212-5(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
   - «qui apparaît dans un délai de deux ans à compter de ce moment.»
   - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
-- Second-hand goods: parties may shorten the period, never below one year. `europe/lu/code-de-la-consommation-version/L.212-5(3)`
+- Second-hand goods: seller and consumer may agree a shorter guarantee, never under one year. For cars, only if first registered more than a year ago. `europe/lu/code-de-la-consommation-version/L.212-5(3)`
   - Who: second-hand sellers
   - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.212-5(3) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
   - «sans que cette durée puisse être inférieure à un an.»
   - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
-- A defect appearing within one year of delivery is presumed to have existed at delivery. `europe/lu/code-de-la-consommation-version/L.212-5(4)`
+- A defect appearing within two years of delivery is presumed to have been there at delivery, unless the seller proves otherwise or it does not fit the goods or the defect. `europe/lu/code-de-la-consommation-version/L.212-5(4)`
   - Who: sellers of goods
   - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.212-5(4) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
-  - «est présumé avoir existé au moment de la livraison des biens»
-  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
-- For sales concluded once the 18 November 2026 repair law is in force, choosing repair extends the liability period once by twelve months. `europe/lu/code-de-la-consommation-version/L.212-5(2bis)`
+  - «Tout défaut de conformité qui apparaît dans un délai de deux ans à compter du moment où les biens ont été livrés est présumé avoir existé au moment de la livraison des biens»
+  - Note: Two years since the law of 18 November 2026; the text before gave one year. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- If the consumer chooses repair, the two-year liability is extended once by twelve months. For contracts concluded from 20 November 2026. `europe/lu/code-de-la-consommation-version/L.212-5(2bis)`
   - Who: sellers of goods
   - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.212-5(2bis) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
   - «le délai de responsabilité visé au paragraphe»
@@ -462,6 +917,41 @@ Authorities: [Commission nationale pour la protection des données (CNPD)](https
   - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.212-12(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
   - «La présente sous-section s’applique également lorsque le professionnel fournit ou s’engage à fournir un»
   - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Tell users about the updates, security ones included, needed to keep the digital product working as promised, and supply them for the whole contract, or as long as can reasonably be expected for a one-off purchase. `europe/lu/code-de-la-consommation-version/L.212-16(2)`
+  - Who: Sellers of digital content and services, apps, subscriptions
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.212-16(2) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Le professionnel veille à ce que le consommateur soit informé des mises à jour, y compris des mises à jour de sécurité, qui sont nécessaires au maintien de la conformité du contenu numérique ou du service numérique, et les reçoive»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Digital content supplied once: you answer for defects appearing within two years of supply. `europe/lu/code-de-la-consommation-version/L.212-18(2)`
+  - Who: Sellers of digital content and services, apps, subscriptions
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.212-18(2) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «le professionnel répond de tout défaut de conformité … qui existe au moment de la fourniture et qui apparaît dans un délai de deux ans à compter de ce moment»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- You must prove the digital product was right: for one year after a one-off supply, and during the whole contract for a continuous service. `europe/lu/code-de-la-consommation-version/L.212-19(2)-(3)`
+  - Who: Sellers of digital content and services, apps, subscriptions
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.212-19(2)-(3) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «dans le cas d’un défaut de conformité qui apparaît au cours d’une période d’un an à partir de la date de fourniture du contenu numérique ou du service numérique»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Faulty digital content or service: fix it free within a reasonable time; if that fails, reduce the price or end the contract. `europe/lu/code-de-la-consommation-version/L.212-21`
+  - Who: Sellers of digital content and services, apps, subscriptions
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.212-21 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «le consommateur a droit à la mise en conformité du contenu numérique ou du service numérique, à une réduction proportionnelle du prix, ou à la résolution du contrat»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Makers must repair the products listed by EU law when the consumer asks, free or at a reasonable price, and may not refuse because someone else repaired them before. `europe/lu/code-de-la-consommation-version/L.214-5(1)`
+  - Who: Manufacturers; importers and distributors if the maker is outside the EU
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.214-5(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «À la demande du consommateur, le fabricant répare un bien»
+  - Note: In force since 20 November 2026 (law of 18 November 2026). The list is in annex II of Directive (EU) 2024/1799. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Makers may not block repair with contract clauses, hardware or software without a legitimate reason. `europe/lu/code-de-la-consommation-version/L.214-6(2)`
+  - Who: Manufacturers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.214-6(2) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «le fabricant n’utilise ni une clause contractuelle ni une technique matérielle ou logicielle qui entrave la réparation de biens»
+  - Note: In force since 20 November 2026. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Repairers who give the European repair form are bound by its terms for at least 30 days. The form is optional and free. `europe/lu/code-de-la-consommation-version/L.214-2(3)`
+  - Who: Repair businesses
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.214-2(3) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «ne modifie pas les conditions de réparation y précisées pendant une période d’au moins trente jours»
+  - Note: In force since 20 November 2026. Fine 251 to 15 000 € (art. L.214-3(4)). Legilux consolidated text; Legilux states consolidations have documentary value only.
 
 ## unfair-practices
 
@@ -485,6 +975,91 @@ Authorities: [Commission nationale pour la protection des données (CNPD)](https
   - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.122-8(4) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
   - «le consommateur victime d’une pratique commerciale déloyale visée au chapitre»
   - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Never claim falsely that an offer is about to end or run out. `europe/lu/code-de-la-consommation-version/L.122-4-point-7`
+  - Who: Every business selling to consumers; countdown timers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.122-4, point 7 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Déclarer faussement qu’un produit ne sera disponible que pendant une période très limitée»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Paid editorial content must say clearly that it is paid. `europe/lu/code-de-la-consommation-version/L.122-4-point-11`
+  - Who: Media, blogs, influencers, advertisers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.122-4, point 11 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Utiliser un contenu rédactionnel dans les médias pour faire la promotion d’un produit, alors que le professionnel a financé celle-ci lui-même, sans l’indiquer clairement»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Do not call something free if the consumer must pay anything beyond unavoidable reply or delivery costs. `europe/lu/code-de-la-consommation-version/L.122-4-point-20`
+  - Who: Every business selling to consumers; free trials
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.122-4, point 20 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Décrire un produit comme étant «gratuit», «à titre gracieux», «sans frais» ou autres termes similaires si le consommateur doit payer quoi que ce soit d’autre que les coûts inévitables»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Do not call reviews verified without reasonable checks, and never write, buy or distort reviews. `europe/lu/code-de-la-consommation-version/L.122-4-point-25-and-26`
+  - Who: Sites and apps showing reviews
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.122-4, point 25 and 26 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Envoyer ou charger une autre personne morale ou physique d’envoyer de faux avis ou de fausses recommandations de consommateurs»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- If you show reviews, say whether and how you check that they come from real customers. `europe/lu/code-de-la-consommation-version/L.122-3(7)`
+  - Who: Sites and apps showing reviews
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.122-3(7) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «les informations permettant d’établir si et comment le professionnel garantit que les avis publiés émanent de consommateurs ayant effectivement utilisé ou acheté le produit»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- In search results say clearly which places are paid for. `europe/lu/code-de-la-consommation-version/L.122-4-point-27`
+  - Who: Marketplaces, comparison sites, booking apps
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.122-4, point 27 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «sans l’informer clairement de toute publicité payante ou tout paiement effectué spécifiquement pour obtenir un meilleur classement des produits dans les résultats de recherche»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Where users search offers of several sellers, explain near the results the main ranking criteria and their weight. `europe/lu/code-de-la-consommation-version/L.122-3(6)`
+  - Who: Marketplaces, comparison sites, booking apps
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.122-3(6) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «concernant les principaux paramètres qui déterminent le classement des produits présentés au consommateur en réponse à sa requête de recherche»
+  - Note: Not for general search engines. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- No green labels without a certification scheme or public authority behind them, and no general claims such as « eco-friendly » without recognised excellent performance. `europe/lu/code-de-la-consommation-version/L.122-4-point-28-and-29`
+  - Who: Every business selling to consumers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.122-4, point 28 and 29 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Présenter une allégation environnementale générique au sujet de laquelle le professionnel n’est pas en mesure de démontrer l’excellente performance environnementale reconnue»
+  - Note: « Eco-friendly » is our example. Law of 9 June 2026, in force since 27 September 2026. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Never say a product is climate neutral because emissions are offset. `europe/lu/code-de-la-consommation-version/L.122-4-point-31`
+  - Who: Every business selling to consumers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.122-4, point 31 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Affirmer, sur la base de la compensation des émissions de gaz à effet de serre, qu’un produit a un impact neutre, réduit ou positif sur l’environnement»
+  - Note: Law of 9 June 2026, in force since 27 September 2026. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- A claim about future environmental performance needs a public, detailed plan with measurable, dated targets, checked regularly by an independent expert. `europe/lu/code-de-la-consommation-version/L.122-2(2)(d)`
+  - Who: Every business selling to consumers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.122-2(2)(d) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «une allégation environnementale relative aux performances environnementales futures sans engagements clairs, objectifs, accessibles au public et vérifiables»
+  - Note: Law of 9 June 2026, in force since 27 September 2026. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Do not hide that an update makes a device, app or service worse, and do not call an update necessary if it only improves features. `europe/lu/code-de-la-consommation-version/L.122-4-point-33-and-34`
+  - Who: Software, app and device makers and sellers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.122-4, point 33 and 34 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Dissimuler au consommateur le fait qu’une mise à jour logicielle a une incidence négative sur le fonctionnement de biens comportant des éléments numériques»
+  - Note: Law of 9 June 2026, in force since 27 September 2026. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- If your message makes a consumer believe they won a prize, you must give it. `europe/lu/code-de-la-consommation-version/L.122-8(3)`
+  - Who: Contests, giveaways, marketing messages
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.122-8(3) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «l’impression que le consommateur a gagné un lot, doit fournir ce lot au consommateur»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Unwanted contact by phone, email or other distance means is always an aggressive practice, except where the law allows it to enforce a contract. `europe/lu/code-de-la-consommation-version/L.122-7-point-3`
+  - Who: Direct marketing
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.122-7, point 3 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Se livrer à des sollicitations non souhaitées par téléphone, télécopieur, courrier électronique ou tout autre outil de communication à distance»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Goods and services offered to the public may not discriminate, directly or indirectly, by religion, belief, disability, age, sexual orientation, nationality, race or ethnic origin. `europe/lu/loi-modifiee-du-28-novembre-2006/1(1)-and-2(1)(h)`
+  - Who: Every business open to the public, gyms and apps included
+  - Law: Loi modifiée du 28 novembre 2006 (égalité de traitement), art. 1(1) and 2(1)(h) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2006/11/28/n1/consolide/20180101/fr/html/eli-etat-leg-loi-2006-11-28-n1-consolide-20180101-fr-html.html), read 2026-12-29
+  - «Toute discrimination directe ou indirecte fondée sur la religion ou les convictions, l’handicap, l’âge, l’orientation sexuelle»
+  - Note: An indirect difference needs a legitimate aim and proportionate means (art. 1(2)). Contract clauses or house rules against it are void (art. 6). Sex discrimination: see the law of 21 December 2007. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Goods and services open to the public may not treat women and men differently, prices included. Women-only or men-only offers are allowed only for a legitimate aim and with proportionate means. `europe/lu/loi-modifiee-du-21-decembre-2007/2-and-4`
+  - Who: Every business open to the public, gyms included
+  - Law: Loi modifiée du 21 décembre 2007 (equal treatment of women and men in goods and services), art. 2 and 4 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2007/12/21/n1/consolide/20150420/fr/html/eli-etat-leg-loi-2007-12-21-n1-consolide-20150420-fr-html.html), read 2026-12-29
+  - «si l’accès à des biens et services ou la fourniture de biens et services destinés exclusivement ou essentiellement aux membres d’un sexe est justifié par un but légitime et que les moyens de parvenir à ce but sont appropriés et nécessaires»
+  - Note: « Prices included » is our reading of art. 2: any less favourable treatment because of sex. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Your general terms may not treat customers worse because of nationality or country of residence, unless objective reasons directly justify it. `europe/lu/loi-modifiee-du-24-mai-2011/18(2)`
+  - Who: Service businesses
+  - Law: Loi modifiée du 24 mai 2011 relative aux services dans le marché intérieur, art. 18(2) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2011/05/24/n1/consolide/20251125/fr/html/eli-etat-leg-loi-2011-05-24-n1-consolide-20251125-fr-html.html), read 2026-12-29
+  - «ne contiennent pas de conditions discriminatoires en raison de la nationalité ou du lieu de résidence du destinataire»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Blocking or redirecting customers from other EU countries against the EU geo-blocking rules can be stopped by the court; ignoring the order costs 251 to 120 000 €. `europe/lu/Geoblocking/2`
+  - Who: Online and distance sellers
+  - Law: Loi modifiée du 26 juin 2019 (geo-blocking, Regulation (EU) 2018/302), art. 2 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2019/06/26/a445/consolide/20251125/fr/html/eli-etat-leg-loi-2019-06-26-a445-consolide-20251125-fr-html.html), read 2026-12-29
+  - «ordonner la cessation des actes contraires aux dispositions de l’article 3, paragraphes 1 er et 2, article 4, paragraphes 1 er et 2 et de l’article 5, paragraphes 1 er et 2 du règlement (UE) 2018/302»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
 
 ## complaints
 
@@ -503,88 +1078,262 @@ Authorities: [Commission nationale pour la protection des données (CNPD)](https
   - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.422-7 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
   - «Le recours au Médiateur de la consommation est gratuit.»
   - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Give customers contact details for complaints and answer as quickly as possible. `europe/lu/loi-modifiee-du-24-mai-2011/24(1)`
+  - Who: Service businesses
+  - Law: Loi modifiée du 24 mai 2011 relative aux services dans le marché intérieur, art. 24(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2011/05/24/n1/consolide/20251125/fr/html/eli-etat-leg-loi-2011-05-24-n1-consolide-20251125-fr-html.html), read 2026-12-29
+  - «Les prestataires répondent aux réclamations visées au premier alinéa dans les plus brefs délais.»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- A clause agreed before a dispute that sends the consumer to a dispute body and shuts them out of court does not bind them. `europe/lu/code-de-la-consommation-version/L.411-3`
+  - Who: Every business selling to consumers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.411-3 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «n’est pas contraignant pour le consommateur si cet accord a été conclu avant la survenance du litige»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Any person with an interest, approved associations, regulators and ministers can ask the court to stop a practice that breaks consumer law, even without damage or fault. `europe/lu/code-de-la-consommation-version/L.321-2-and-L.322-1`
+  - Who: Every business selling to consumers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.321-2 and L.322-1 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Les actions en cessation ou en interdiction prévues au présent titre peuvent être intentées par»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Users can complain about a platform to the competition authority, which confirms receipt within ten days. `europe/lu/loi-du-4-avril-2025-digital/5(1)`
+  - Who: Hosting services, platforms, marketplaces
+  - Law: Loi du 4 avril 2025 (Digital Services Act implementation), art. 5(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2025/04/04/a125/jo/fr/html/eli-etat-leg-loi-2025-04-04-a125-jo-fr-html.html), read 2026-12-29
+  - «il est accusé réception des plaintes adressées à l’Autorité dans un délai de dix jours»
 
 ## language
 
-- No national rule found. No general language duty for consumer information or contracts seen; only sector rules such as timeshare (Code de la consommation, book 2, chapter 3), and the clear and comprehensible standard. Looked in: [1](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), [2](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2000/08/14/n8/jo/fr/html/eli-etat-leg-loi-2000-08-14-n8-jo-fr-html.html)
+- A commercial guarantee must be written in plain French or German, as the consumer chooses, and given on a durable medium at delivery at the latest. `europe/lu/code-de-la-consommation-version/L.212-31(2)`
+  - Who: Sellers and makers offering a commercial guarantee
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.212-31(2) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Elle est rédigée en termes simples et intelligibles, en français ou en allemand, selon le choix du consommateur.»
+  - Note: No general language duty for private contracts was found: the whole consumer code was searched and the language law of 24 February 1984 read. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Timeshare, long-term holiday products and their resale: information and contract in German, French or the consumer's own EU language, as the consumer chooses. For buyers living in Luxembourg the contract must also exist in German or French. `europe/lu/code-de-la-consommation-version/L.223-4(3)-and-L.223-5(1)`
+  - Who: Sellers of timeshare and long-term holiday products
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.223-4(3) and L.223-5(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «doivent être rédigées, au choix du consommateur, soit en langue allemande, soit en langue française, soit dans la langue de l’Etat membre dont il a la nationalité, à condition qu’il s’agisse d’une langue officielle de l’Union européenne»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- If you dealt with the consumer before the sale in a language that is not official in your country and will give after-sales service only in another one, say so clearly before the sale. `europe/lu/code-de-la-consommation-version/L.122-4-point-8`
+  - Who: Every business selling to consumers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.122-4, point 8 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «S’engager à fournir un service après-vente aux consommateurs avec lesquels le professionnel a communiqué avant la transaction dans une langue qui n’est pas une langue officielle»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
 
 ## imprint
 
-- Give easy, direct, permanent access to name, geographic address and quick contact details including email. `europe/lu/loi-du-14-aout-2000-sur-le/5(1)(a)-(c)`
+- Give easy, direct, permanent access to name, geographic address and quick contact details including email. `europe/lu/loi-modifiee-du-14-aout-2000-sur/5(1)(a)-(c)`
   - Who: all online service providers
-  - Law: Loi du 14 août 2000 sur le commerce électronique, art. 5(1)(a)-(c) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2000/08/14/n8/jo/fr/html/eli-etat-leg-loi-2000-08-14-n8-jo-fr-html.html), read 2026-12-29
+  - Law: Loi modifiée du 14 août 2000 sur le commerce électronique, consolidated 10 May 2026, art. 5(1)(a)-(c) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2000/08/14/n8/consolide/20260510/fr/html/eli-etat-leg-loi-2000-08-14-n8-consolide-20260510-fr-html.html), read 2026-12-29
   - «les coordonnées permettant de le contacter rapidement et de communiquer directement et effectivement avec lui, y compris son adresse de courrier électronique»
-  - Note: Original Journal officiel text; amending acts checked showed no change to art. 5.
-- Also give, where applicable, professional title and order, trade register number, VAT number, authorisation and authority. `europe/lu/loi-du-14-aout-2000-sur-le/5(1)(d)`
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Also give, where they exist, trade register number, VAT number, business permit and the authority that granted it. Regulated professions add title, country that granted it, professional body and rules. `europe/lu/loi-modifiee-du-14-aout-2000-sur/5(1)(d)`
   - Who: regulated and registered businesses
-  - Law: Loi du 14 août 2000 sur le commerce électronique, art. 5(1)(d) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2000/08/14/n8/jo/fr/html/eli-etat-leg-loi-2000-08-14-n8-jo-fr-html.html), read 2026-12-29
-  - «son numéro d’immatriculation au registre du commerce, son numéro d’identification à la TVA et l’autorisation dont il bénéficie»
-  - Note: Original Journal officiel text; amending acts checked showed no change to art. 5.
-- Prices shown online must be precise and say whether all taxes and extra fees are included. `europe/lu/loi-du-14-aout-2000-sur-le/5(2)`
+  - Law: Loi modifiée du 14 août 2000 sur le commerce électronique, consolidated 10 May 2026, art. 5(1)(d) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2000/08/14/n8/consolide/20260510/fr/html/eli-etat-leg-loi-2000-08-14-n8-consolide-20260510-fr-html.html), read 2026-12-29
+  - «son numéro d'immatriculation au registre de commerce, son numéro d'identification à la TVA et l'autorisation dont il bénéficie pour exercer son activité ainsi que les coordonnées de l'autorité ayant donné cette autorisation»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Prices shown online must be precise and say whether all taxes and extra fees are included. `europe/lu/loi-modifiee-du-14-aout-2000-sur/5(2)`
   - Who: online sellers
-  - Law: Loi du 14 août 2000 sur le commerce électronique, art. 5(2) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2000/08/14/n8/jo/fr/html/eli-etat-leg-loi-2000-08-14-n8-jo-fr-html.html), read 2026-12-29
+  - Law: Loi modifiée du 14 août 2000 sur le commerce électronique, consolidated 10 May 2026, art. 5(2) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2000/08/14/n8/consolide/20260510/fr/html/eli-etat-leg-loi-2000-08-14-n8-consolide-20260510-fr-html.html), read 2026-12-29
   - «Il doit aussi être indiqué si toutes les taxes et frais additionnels sont compris dans le prix.»
-  - Note: Original Journal officiel text; amending acts checked showed no change to art. 5.
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Print the number of your business permit, or its QR code, on letters, emails, websites, quotes, invoices and shop fronts. `europe/lu/loi-modifiee-du-2-septembre-2011/34(1)`
+  - Who: Businesses established in Luxembourg
+  - Law: Loi modifiée du 2 septembre 2011 (accès aux professions, autorisation d'établissement), art. 34(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2011/09/02/n1/consolide/20261120/fr/html/eli-etat-leg-loi-2011-09-02-n1-consolide-20261120-fr-html.html), read 2026-12-29
+  - «sur les lettres, courriers électroniques, sites internet, devis, factures et devantures»
+  - Note: Not on electronic invoices for public contracts. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Show the QR code of the business permit on your website and in every shop. `europe/lu/loi-modifiee-du-2-septembre-2011/28(1)`
+  - Who: Businesses established in Luxembourg
+  - Law: Loi modifiée du 2 septembre 2011 (accès aux professions, autorisation d'établissement), art. 28(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2011/09/02/n1/consolide/20261120/fr/html/eli-etat-leg-loi-2011-09-02-n1-consolide-20261120-fr-html.html), read 2026-12-29
+  - «Le code-barres en deux dimensions doit être affiché sur le site de l’entreprise et dans chaque point de vente.»
+  - Note: Fine of 25 to 250 € (art. 39(3bis)). Legilux consolidated text; Legilux states consolidations have documentary value only.
 
 ## accessibility
 
 - The law applies from 28 June 2025. `europe/lu/loi-du-8-mars-2023-accessibility/36`
   - Who: covered products and services
-  - Law: Loi du 8 mars 2023 (accessibility of products and services), art. 36 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2023/03/08/a133/jo/fr/html/eli-etat-leg-loi-2023-03-08-a133-jo-fr-html.html), read 2026-12-29
+  - Law: Loi du 8 mars 2023 (accessibility of products and services), consolidated 28 June 2025, art. 36 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2023/03/08/a133/consolide/20250628/fr/html/eli-etat-leg-loi-2023-03-08-a133-consolide-20250628-fr-html.html), read 2026-12-29
   - «La présente loi entre en vigueur le 28 juin 2025.»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
 - Microenterprises providing services are exempt from the service accessibility requirements. `europe/lu/loi-du-8-mars-2023-accessibility/6(4)`
   - Who: service microenterprises
-  - Law: Loi du 8 mars 2023 (accessibility of products and services), art. 6(4) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2023/03/08/a133/jo/fr/html/eli-etat-leg-loi-2023-03-08-a133-jo-fr-html.html), read 2026-12-29
+  - Law: Loi du 8 mars 2023 (accessibility of products and services), consolidated 28 June 2025, art. 6(4) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2023/03/08/a133/consolide/20250628/fr/html/eli-etat-leg-loi-2023-03-08-a133-consolide-20250628-fr-html.html), read 2026-12-29
   - «Les microentreprises qui proposent des services sont exonérées de l’obligation de se conformer aux exigences en matière d’accessibilité»
-- Service providers must publish, in written and oral and accessible form, how the service meets the requirements. `europe/lu/loi-du-8-mars-2023-accessibility/15(2)`
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Publish, in writing and orally and in an accessible form, how your service meets the accessibility requirements, with the details of annex II. Keep it as long as the service is offered. `europe/lu/loi-du-8-mars-2023-accessibility/15(2)`
   - Who: providers of covered services
-  - Law: Loi du 8 mars 2023 (accessibility of products and services), art. 15(2) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2023/03/08/a133/jo/fr/html/eli-etat-leg-loi-2023-03-08-a133-jo-fr-html.html), read 2026-12-29
+  - Law: Loi du 8 mars 2023 (accessibility of products and services), consolidated 28 June 2025, art. 15(2) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2023/03/08/a133/consolide/20250628/fr/html/eli-etat-leg-loi-2023-03-08-a133-consolide-20250628-fr-html.html), read 2026-12-29
   - «expliquent comment les services satisfont aux exigences applicables en matière d’accessibilité»
-- Non-compliance is a crime fined EUR 251 to 500,000; repeat offences EUR 500 to 1,000,000. `europe/lu/loi-du-8-mars-2023-accessibility/33`
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Breaking the accessibility duties is a crime: 251 to 500 000 €, up to 1 000 000 € if repeated. Not for exempt microenterprises or where the disproportionate-burden exception validly applies. `europe/lu/loi-du-8-mars-2023-accessibility/33`
   - Who: covered economic operators
-  - Law: Loi du 8 mars 2023 (accessibility of products and services), art. 33 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2023/03/08/a133/jo/fr/html/eli-etat-leg-loi-2023-03-08-a133-jo-fr-html.html), read 2026-12-29
+  - Law: Loi du 8 mars 2023 (accessibility of products and services), consolidated 28 June 2025, art. 33 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2023/03/08/a133/consolide/20250628/fr/html/eli-etat-leg-loi-2023-03-08-a133-consolide-20250628-fr-html.html), read 2026-12-29
   - «est puni d’une amende de 251 euros à 500 000 euros tout opérateur économique»
-- A disproportionate-burden assessment by a service provider must be renewed at least every five years. `europe/lu/loi-du-8-mars-2023-accessibility/16(5)`
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- If you rely on the disproportionate-burden exception, redo the assessment when the service changes, when OSAPS asks, and at least every five years. `europe/lu/loi-du-8-mars-2023-accessibility/16(5)`
   - Who: service providers invoking the exception
-  - Law: Loi du 8 mars 2023 (accessibility of products and services), art. 16(5) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2023/03/08/a133/jo/fr/html/eli-etat-leg-loi-2023-03-08-a133-jo-fr-html.html), read 2026-12-29
+  - Law: Loi du 8 mars 2023 (accessibility of products and services), consolidated 28 June 2025, art. 16(5) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2023/03/08/a133/consolide/20250628/fr/html/eli-etat-leg-loi-2023-03-08-a133-consolide-20250628-fr-html.html), read 2026-12-29
   - «en tout état de cause, au moins tous les cinq ans.»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
 - Transition until 28 June 2030 for products already lawfully used to provide services. `europe/lu/loi-du-8-mars-2023-accessibility/34(2)`
   - Who: service providers
-  - Law: Loi du 8 mars 2023 (accessibility of products and services), art. 34(2) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2023/03/08/a133/jo/fr/html/eli-etat-leg-loi-2023-03-08-a133-jo-fr-html.html), read 2026-12-29
+  - Law: Loi du 8 mars 2023 (accessibility of products and services), consolidated 28 June 2025, art. 34(2) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2023/03/08/a133/consolide/20250628/fr/html/eli-etat-leg-loi-2023-03-08-a133-consolide-20250628-fr-html.html), read 2026-12-29
   - «pendant une période transitoire s’achevant le 28 juin 2030»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Online shops, booking apps and sites where consumers can conclude a contract are covered by the accessibility law. `europe/lu/loi-du-8-mars-2023-accessibility/1(2)6°-and-2-31°`
+  - Who: Sites and apps selling to consumers
+  - Law: Loi du 8 mars 2023 (accessibility of products and services), consolidated 28 June 2025, art. 1(2)6° and 2, 31° · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2023/03/08/a133/consolide/20250628/fr/html/eli-etat-leg-loi-2023-03-08-a133-consolide-20250628-fr-html.html), read 2026-12-29
+  - «des services fournis à distance, via des sites internet, des services intégrés sur des appareils mobiles, par voie électronique et à la demande individuelle d’un consommateur, en vue de conclure un contrat de consommation»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Microenterprise: fewer than 10 people and turnover or balance sheet of at most 2 million €. `europe/lu/loi-du-8-mars-2023-accessibility/2-14°`
+  - Who: Small businesses
+  - Law: Loi du 8 mars 2023 (accessibility of products and services), consolidated 28 June 2025, art. 2, 14° · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2023/03/08/a133/consolide/20250628/fr/html/eli-etat-leg-loi-2023-03-08-a133-consolide-20250628-fr-html.html), read 2026-12-29
+  - «une entreprise qui emploie moins de dix personnes et dont le chiffre d’affaires annuel n’excède pas 2 000 000 euros ou dont le total du bilan annuel n’excède pas 2 000 000 euros»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- If your service does not meet the requirements, fix it and tell OSAPS immediately. `europe/lu/loi-du-8-mars-2023-accessibility/15(4)`
+  - Who: Providers of covered services
+  - Law: Loi du 8 mars 2023 (accessibility of products and services), consolidated 28 June 2025, art. 15(4) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2023/03/08/a133/consolide/20250628/fr/html/eli-etat-leg-loi-2023-03-08-a133-consolide-20250628-fr-html.html), read 2026-12-29
+  - «les prestataires de services en informent immédiatement l’OSAPS»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- To rely on the disproportionate-burden or fundamental-change exception, keep the assessment for five years and notify the authority. Microenterprises need not notify. `europe/lu/loi-du-8-mars-2023-accessibility/16(3)-and-(7)`
+  - Who: Businesses relying on an exception
+  - Law: Loi du 8 mars 2023 (accessibility of products and services), consolidated 28 June 2025, art. 16(3) and (7) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2023/03/08/a133/consolide/20250628/fr/html/eli-etat-leg-loi-2023-03-08-a133-consolide-20250628-fr-html.html), read 2026-12-29
+  - «Les opérateurs économiques conservent tous les résultats pertinents pendant une période de cinq ans»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Refusing documents to OSAPS or obstructing it costs 250 to 15 000 €. `europe/lu/loi-du-8-mars-2023-accessibility/32(1)`
+  - Who: Covered businesses
+  - Law: Loi du 8 mars 2023 (accessibility of products and services), consolidated 28 June 2025, art. 32(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2023/03/08/a133/consolide/20250628/fr/html/eli-etat-leg-loi-2023-03-08-a133-consolide-20250628-fr-html.html), read 2026-12-29
+  - «L’OSAPS peut infliger une amende de 250 euros à 15 000 euros à tout opérateur économique»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Service contracts from before 28 June 2025 may run unchanged for at most five years. Self-service terminals already in use may stay until worn out, at most 20 years. `europe/lu/loi-du-8-mars-2023-accessibility/34(2)-(3)`
+  - Who: Service providers
+  - Law: Loi du 8 mars 2023 (accessibility of products and services), consolidated 28 June 2025, art. 34(2)-(3) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2023/03/08/a133/consolide/20250628/fr/html/eli-etat-leg-loi-2023-03-08-a133-consolide-20250628-fr-html.html), read 2026-12-29
+  - «peuvent courir sans modification jusqu’à expiration, mais pas plus que cinq ans à compter de ladite date»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
 
 ## memberships
 
-- No fitness-specific statute was found; general rules apply, e.g. a tacit extension beyond one year is abusive. `europe/lu/code-de-la-consommation-version/L.211-3-point-9#2`
+- Memberships: a clause that extends the contract by more than one year if the member does not cancel by a set date is always void. `europe/lu/code-de-la-consommation-version/L.211-3-point-9#2`
   - Who: gyms and clubs
   - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.211-3, point 9 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
   - «le contrat est prorogé pour une durée supérieure à un an si le»
+  - Note: No law on gym or club contracts was found: the consumer code, the sport law of 2005 and the business permit law of 2011 do not mention gyms. The general consumer rules apply. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Leisure sport offered to the public needs qualified coaches and proper safety and hygiene. `europe/lu/loi-modifiee-du-3-aout-2005/5`
+  - Who: Gyms, studios, clubs, sports apps with on-site activities
+  - Law: Loi modifiée du 3 août 2005 concernant le sport, art. 5 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2005/08/03/n2/consolide/20240101/fr/html/eli-etat-leg-loi-2005-08-03-n2-consolide-20240101-fr-html.html), read 2026-12-29
+  - «Toute offre d’activités sportives de loisir comporte un encadrement technique qualifié et répond à des conditions de sécurité et d’hygiène appropriées.»
+  - Note: The law names no diploma and no fine for this article. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Sports federations issue an active-member licence only against a medical fitness certificate from the State sports-medical service, at the State's cost. A regulation may exempt some sports. `europe/lu/loi-modifiee-du-3-aout-2005/11`
+  - Who: Sports federations and clubs
+  - Law: Loi modifiée du 3 août 2005 concernant le sport, art. 11 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2005/08/03/n2/consolide/20240101/fr/html/eli-etat-leg-loi-2005-08-03-n2-consolide-20240101-fr-html.html), read 2026-12-29
+  - «Les fédérations subordonnent la délivrance d’une licence de membre actif à la production d’un certificat médical d’aptitude au sport délivré par le service médico-sportif.»
+  - Note: No medical certificate for gym members was found in this law. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- The State insures sports bodies, licensed athletes and occasional volunteers for liability and accidents during sport. The article does not name commercial gyms or their members. `europe/lu/loi-modifiee-du-3-aout-2005/12`
+  - Who: Federations, affiliated clubs, licensed athletes
+  - Law: Loi modifiée du 3 août 2005 concernant le sport, art. 12 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2005/08/03/n2/consolide/20240101/fr/html/eli-etat-leg-loi-2005-08-03-n2-consolide-20240101-fr-html.html), read 2026-12-29
+  - «l’Etat souscrit un ou plusieurs contrats d’assurance auprès d’une ou de plusieurs entreprises d’assurance agréées»
+  - Note: No duty for a gym to insure its members was found in this law. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Selling or giving away doping substances in sport, even free, is a crime: 8 days to 3 years in prison and a fine of 1 250 to 50 000 €, or one of them. `europe/lu/loi-modifiee-du-3-aout-2005/16`
+  - Who: Gyms, studios, clubs, sports apps with on-site activities
+  - Law: Loi modifiée du 3 août 2005 concernant le sport, art. 16 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2005/08/03/n2/consolide/20240101/fr/html/eli-etat-leg-loi-2005-08-03-n2-consolide-20240101-fr-html.html), read 2026-12-29
+  - «ceux qui auront importé, exporté, fabriqué, vendu, offert en vente ou délivré, même gratuitement, des substances dopantes»
   - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Coaches and athletes of a federation or affiliated club are not employees if it is not their main regular activity and they earn at most twelve qualified minimum monthly wages a year. Commercial gyms are not covered. `europe/lu/loi-modifiee-du-3-aout-2005/19`
+  - Who: Federations and affiliated clubs
+  - Law: Loi modifiée du 3 août 2005 concernant le sport, art. 19 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2005/08/03/n2/consolide/20240101/fr/html/eli-etat-leg-loi-2005-08-03-n2-consolide-20240101-fr-html.html), read 2026-12-29
+  - «l’indemnité versée en exécution du contrat ne dépasse pas par an le montant correspondant à douze fois le salaire social minimum mensuel pour travailleurs qualifiés»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- For minors in a club, the legal representatives consent; from about 12 to 14 the CNPD recommends asking the child too. `europe/lu/cnpd-guide-for-associations/consent-of-minors`
+  - Who: Clubs and associations
+  - Law: CNPD guide for associations (legal basis), consent of minors · [authority](https://cnpd.public.lu/fr/dossiers-thematiques/associations/guide-monde-associatif/legitimite-traitement.html), read 2026-12-29
+  - «Pour les mineurs, le consentement des représentants légaux est requis»
+  - Note: CNPD guidance: how the authority reads the GDPR, not a law.
 
 ## sector-duties
 
-- Doorstep contracts over a refusal sign are void; goods and vehicles used may be confiscated. `europe/lu/code-de-la-consommation-version/L.222-8(2)`
+- Doorstep sales against a clear refusal are void. Goods and vehicles used may be confiscated, and must be if it happens again within a year. `europe/lu/code-de-la-consommation-version/L.222-8(2)`
   - Who: doorstep sellers
   - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-8(2) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
   - «La confiscation des biens faisant l’objet du démarchage»
   - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
-- From the 18 November 2026 repair law, sellers must tell the consumer of the repair-or-replace choice and the extended liability before fixing. `europe/lu/code-de-la-consommation-version/L.212-6(2bis)`
+- Before fixing a faulty product, tell the consumer they may choose repair or replacement, and that repair extends the guarantee by twelve months. For contracts concluded from 20 November 2026. `europe/lu/code-de-la-consommation-version/L.212-6(2bis)`
   - Who: sellers of goods
   - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.212-6(2bis) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
   - «le vendeur informe le consommateur de son droit de choisir entre la réparation et le remplacement, ainsi que de la»
   - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Running a commercial, craft or industrial business, or a liberal profession listed in the law, as a habit and for profit, even part-time, needs a business permit first. `europe/lu/loi-modifiee-du-2-septembre-2011/1`
+  - Who: Businesses established in Luxembourg
+  - Law: Loi modifiée du 2 septembre 2011 (accès aux professions, autorisation d'établissement), art. 1 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2011/09/02/n1/consolide/20261120/fr/html/eli-etat-leg-loi-2011-09-02-n1-consolide-20261120-fr-html.html), read 2026-12-29
+  - «sans être titulaire d’une autorisation d’établissement»
+  - Note: Penalties: 8 days to 3 years and 251 to 125 000 €, or one of them; companies 500 to 250 000 €; closure (art. 39). Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Letting consumers pay later is credit law unless you give the delay yourself, no third party, no interest or fees, at most 50 days after supply. Large online sellers: at most 14 days. `europe/lu/code-de-la-consommation-version/L.224-3(1)(m)`
+  - Who: Sellers and apps offering pay later or instalments
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.224-3(1)(m) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «le paiement doit être entièrement exécuté dans un délai de cinquante jours à compter de la fourniture des biens ou la prestation des services»
+  - Note: In force since 20 November 2026 (law of 18 November 2026). Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Paying a service in instalments while it is being supplied, such as a monthly membership, is not consumer credit. `europe/lu/code-de-la-consommation-version/L.224-2(b)`
+  - Who: Subscriptions, memberships, courses
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.224-2(b) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «à l’exception des contrats conclus en vue de la prestation continue de services ou de la livraison de biens de même nature»
+  - Note: « Monthly membership » is our example, not the text. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- A shop or service business that itself lends to its customers needs a business permit covering the lending too, and may finance only its own sales. `europe/lu/loi-modifiee-du-2-septembre-2011/8octies`
+  - Who: Businesses giving credit to customers
+  - Law: Loi modifiée du 2 septembre 2011 (accès aux professions, autorisation d'établissement), art. 8octies · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2011/09/02/n1/consolide/20261120/fr/html/eli-etat-leg-loi-2011-09-02-n1-consolide-20261120-fr-html.html), read 2026-12-29
+  - «doit solliciter et obtenir une autorisation d’établissement pour son activité principale et pour son activité de prêt à titre accessoire»
+  - Note: In force since 20 November 2026. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Every credit advert carries a clear warning: « Attention ! Emprunter de l’argent coûte de l’argent », or equivalent words. `europe/lu/code-de-la-consommation-version/L.224-4(4)`
+  - Who: Lenders, brokers, shops advertising credit
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.224-4(4) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Toute publicité concernant les contrats de crédit comporte un avertissement clair et proéminent»
+  - Note: In force since 20 November 2026. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Check carefully whether the consumer can repay before giving credit. Do not use health or other sensitive data, nor social networks as a source. `europe/lu/code-de-la-consommation-version/L.224-10`
+  - Who: Lenders, pay later included
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.224-10 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Avant de conclure le contrat de crédit, le prêteur procède à une évaluation minutieuse de la solvabilité du consommateur.»
+  - Note: In force since 20 November 2026. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Lending to consumers without the permit is a crime: 8 days to 5 years in prison and 500 to 50 000 €, or one of them. `europe/lu/code-de-la-consommation-version/L.224-25(1)`
+  - Who: Lenders
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.224-25(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Sera puni d’un emprisonnement de huit jours à cinq ans et d’une amende de 500 euros à 50.000 euros ou d’une de ces peines seulement le prêteur»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Patients may see their file and get a copy within 15 working days, paying at most the cost of copying and sending. `europe/lu/loi-modifiee-du-24-juillet-2014/16(1)-(3)-and-(4)`
+  - Who: Health professionals and care providers
+  - Law: Loi modifiée du 24 juillet 2014 relative aux droits et obligations du patient, art. 16(1), (3) and (4) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2014/07/24/n2/consolide/20210307/fr/html/eli-etat-leg-loi-2014-07-24-n2-consolide-20210307-fr-html.html), read 2026-12-29
+  - «il est donné suite à ces demandes dans un délai maximal de 15 jours ouvrables»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Parents exercise a minor patient's rights, but a minor with enough judgement may be allowed by the doctor to decide alone. `europe/lu/loi-modifiee-du-24-juillet-2014/13`
+  - Who: Health professionals and care providers
+  - Law: Loi modifiée du 24 juillet 2014 relative aux droits et obligations du patient, art. 13 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2014/07/24/n2/consolide/20210307/fr/html/eli-etat-leg-loi-2014-07-24-n2-consolide-20210307-fr-html.html), read 2026-12-29
+  - «il peut être admis par le médecin traitant ou tout autre prestataire de soins de santé responsable de la prise en charge à exercer les droits relatifs à sa santé de manière autonome»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Keep the patient file for at least ten years after care ends. `europe/lu/loi-modifiee-du-24-juillet-2014/15(4)`
+  - Who: Health professionals and care providers
+  - Law: Loi modifiée du 24 juillet 2014 relative aux droits et obligations du patient, art. 15(4) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2014/07/24/n2/consolide/20210307/fr/html/eli-etat-leg-loi-2014-07-24-n2-consolide-20210307-fr-html.html), read 2026-12-29
+  - «Le dépositaire d’un dossier patient est tenu d’en assurer la garde pendant dix ans au moins à partir de la date de la fin de la prise en charge.»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Medium and larger companies in listed sectors, online marketplaces and social networks included, warn the authority of a serious cyber incident within 24 hours, then send a full notice within 72 hours and a final report within a month. `europe/lu/loi-du-5-mai-2026-nis-2/1-and-14`
+  - Who: Medium and large entities of annexes I and II
+  - Law: Loi du 5 mai 2026 (NIS 2, cybersecurity), art. 1 and 14 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2026/05/05/a225/jo/fr/html/eli-etat-leg-loi-2026-05-05-a225-jo-fr-html.html), read 2026-12-29
+  - «vingt-quatre heures après avoir eu connaissance de l’incident important»
+  - Note: The law also asks for risk-management measures (art. 12). Fines up to 10 million € or 2 % for essential entities, 7 million € or 1.4 % for important ones (art. 26).
 
 ## ai
 
-- Draft: the CNPD would be the default horizontal market surveillance authority under the AI Act. **[proposal]** `europe/lu/projet-de-loi-8476-ai-act/exposé-des-motifs`
+- Pending bill: the CNPD would be the main AI Act authority, with ALIA for deepfakes and AI-made content and other regulators in their sectors. Fines up to 35 million € or 7 % of turnover; for small companies the lower of the two. **[proposal]** `europe/lu/projet-de-loi-8476-ai-act/draft-art.-7(1)`
   - Who: AI providers and deployers
-  - Law: Projet de loi 8476 (AI Act implementation), filed text, exposé des motifs · [official text](https://wdocs-pub.chd.lu/docs/Dossiers_parlementaires/8476/20250515_Dep%C3%B4t.pdf), read 2026-12-29
-  - «La CNPD est désignée comme autorité de surveillance du marché horizontale par défaut.»
-  - Note: Filed version of December 2024; government amendments may have changed it.
+  - Law: Projet de loi 8476 (AI Act implementation), coordinated text, draft art. 7(1) · [official text](https://wdocs-pub.chd.lu/docs/compilation/docpa/pdf/8476_Dossier_Complet.pdf), read 2026-12-29
+  - «est désignée autorité de surveillance du marché»
+  - Note: Not adopted: the last document in the parliamentary file read is the Conseil d'État opinion of 10 July 2026, with formal objections. The AI Act itself applies directly.
+- Knowingly publishing a montage of a person's voice or images without their consent is a crime, unless it is obvious or clearly stated that it is a montage. `europe/lu/loi-du-11-aout-1982-concernant/5`
+  - Who: Apps and users that create or publish edited images, video or voice
+  - Law: Loi du 11 août 1982 concernant la protection de la vie privée, art. 5 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/1982/08/11/n6/jo/fr/html/eli-etat-leg-loi-1982-08-11-n6-jo-fr-html.html), read 2026-12-29
+  - «celui qui a sciemment publié ou fait publier, par quelque voie que ce soit, le montage réalisé avec les paroles ou les images d'une personne sans le consentement de celle-ci»
+  - Note: Written in 1982; that it covers AI-made deepfakes is our reading. Prosecuted only if the person complains (art. 10). Official text of 1982; Legilux marks it as in force and lists no consolidated version. The fines are in francs in the text.
 
 ## consumer-sanctions
 
-- Unfair or aggressive practices are criminally fined EUR 251 to 120,000. `europe/lu/code-de-la-consommation-version/L.122-8(1)`
+- Breaking the price display rules, price reductions included (art. L.112-1 to L.112-8), costs 25 to 1 000 €, and 50 to 2 000 € if repeated within three years. `europe/lu/code-de-la-consommation-version/L.112-9`
+  - Who: all traders
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.112-9 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «sont punies d’une amende de 25 à 1.000 euros.»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Misleading or aggressive practices, false urgency, fake reviews and unwanted calls included (art. L.122-1 to L.122-5 and L.122-7), are criminal offences: 251 to 120 000 €. `europe/lu/code-de-la-consommation-version/L.122-8(1)`
   - Who: all traders
   - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.122-8(1) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
   - «Sont punis d’une amende de 251 à 120.000 euros ceux qui contreviennent aux dispositions»
@@ -613,4 +1362,34 @@ Authorities: [Commission nationale pour la protection des données (CNPD)](https
   - Who: all traders
   - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.511-3 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
   - «Le recours collectif peut être exercé en vue soit de la cessation ou de l’interdiction du manquement»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Breaking the Digital Services Act costs up to 6 % of worldwide yearly turnover. The competition authority is in charge. `europe/lu/loi-du-4-avril-2025-digital/15(2)`
+  - Who: Hosting services, platforms, marketplaces
+  - Law: Loi du 4 avril 2025 (Digital Services Act implementation), art. 15(2) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2025/04/04/a125/jo/fr/html/eli-etat-leg-loi-2025-04-04-a125-jo-fr-html.html), read 2026-12-29
+  - «Le montant maximum de l’amende prononcée sur base du présent article est de 6 pour cent du chiffre d’affaires mondial réalisé au cours du dernier exercice social clos»
+  - Note: Up to 1 % for wrong or missing information (art. 15(3)).
+- Missing distance information, contract confirmation or withdrawal form costs 251 to 15 000 €. `europe/lu/code-de-la-consommation-version/L.222-11(4)-(6)`
+  - Who: Online and distance sellers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-11(4)-(6) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Sera puni d’une amende de 251 à 15.000 euros celui qui n’aura pas respecté les obligations d’information des articles L. 221-2»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Not giving a copy of the contract or the withdrawal form for a sale away from the premises costs 500 to 75 000 €. `europe/lu/code-de-la-consommation-version/L.222-11(7)-(8)`
+  - Who: Sales away from the premises
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.222-11(7)-(8) · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Sera puni d’une amende de 500 à 75.000 euros celui qui ne fournit pas au consommateur une copie du contrat conclu hors établissement»
+  - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.
+- The minister can first ask for explanations (at least 15 days), then order you to comply, and go to court if you do not. `europe/lu/code-de-la-consommation-version/L.122-9`
+  - Who: Every business selling to consumers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.122-9 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «il peut inviter le professionnel à fournir des explications endéans un délai qui ne saurait être inférieur à quinze jours calendriers»
+  - Note: The same procedure exists for contract information, unfair terms and withdrawal. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Approved associations, sector regulators and EU qualified entities can sue for a group of consumers harmed by the same breach. Single consumers cannot start it. `europe/lu/code-de-la-consommation-version/L.511-2-and-L.511-4`
+  - Who: Every business selling to consumers
+  - Law: Code de la consommation (version consolidée au 20 novembre 2026), art. L.511-2 and L.511-4 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/consommation/20261120/fr/pdf/eli-etat-leg-code-consommation-20261120-fr-pdf.pdf), read 2026-12-29
+  - «Le recours collectif peut être exercé en justice lorsqu’il y a atteinte aux intérêts individuels de plusieurs consommateurs placés dans une situation similaire ou identique»
+  - Note: Law of 20 November 2025. Legilux consolidated text; Legilux states consolidations have documentary value only.
+- Misusing « soldes », or misleading or unlawful comparative advertising, costs 251 to 120 000 €. `europe/lu/loi-modifiee-du-23-decembre-2016/9`
+  - Who: Shops, advertisers
+  - Law: Loi modifiée du 23 décembre 2016 (soldes, ventes sur trottoir, publicité trompeuse et comparative), art. 9 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2016/12/23/n1/consolide/20251125/fr/html/eli-etat-leg-loi-2016-12-23-n1-consolide-20251125-fr-html.html), read 2026-12-29
+  - «est puni d’une amende de 251 euros à 120.000 euros»
   - Note: Legilux consolidated text; Legilux states consolidations have documentary value only.

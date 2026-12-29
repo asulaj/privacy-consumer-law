@@ -66,6 +66,10 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Luxembourg](../europe/lu.md) | A trader bound or committed to use an ADR body must name it and its website before contracting, on the site and in terms. | traders in ADR schemes | art. L.412-1(1) |
 | [Luxembourg](../europe/lu.md) | After an unresolved complaint, every Luxembourg trader must name the competent ADR body on durable medium and say whether it will use it. | all traders established in Luxembourg | art. L.412-1(2) |
 | [Luxembourg](../europe/lu.md) | Using the Consumer Mediator is free. | consumers | art. L.422-7 |
+| [Luxembourg](../europe/lu.md) | Give customers contact details for complaints and answer as quickly as possible. | Service businesses | art. 24(1) |
+| [Luxembourg](../europe/lu.md) | A clause agreed before a dispute that sends the consumer to a dispute body and shuts them out of court does not bind them. | Every business selling to consumers | art. L.411-3 |
+| [Luxembourg](../europe/lu.md) | Any person with an interest, approved associations, regulators and ministers can ask the court to stop a practice that breaks consumer law, even without damage or fault. | Every business selling to consumers | art. L.321-2 and L.322-1 |
+| [Luxembourg](../europe/lu.md) | Users can complain about a platform to the competition authority, which confirms receipt within ten days. | Hosting services, platforms, marketplaces | art. 5(1) |
 | [Malta](../europe/mt.md) | Consumers have a right to ADR for disputes with traders, with a residual ADR body if none is competent. | Traders dealing with consumers | 43B |
 | [Malta](../europe/mt.md) | The Consumer Claims Tribunal hears consumer claims up to EUR 10,000; going there is at the consumer's option. | Traders dealing with consumers | 20(1) |
 | [Malta](../europe/mt.md) | The Tribunal may award EUR 35 to 500 in moral damages for distress and inconvenience. | Traders dealing with consumers | 21 |

@@ -15,11 +15,11 @@ How to collect 47 things: which control, what can share it, what must stay apart
 
 Contract.
 
-- **How:** **The button itself**, with a sentence that names it («By tapping Create account you accept the Terms»), or **one checkbox**. EU law names neither {{F|Directive 2000/31/EC on electronic commerce|9(1)}}. Show the terms before the button {{F|Council Directive 93/13/EEC on unfair terms in consumer contracts|annex 1(i)}}. A box is stronger proof: practice, not law {{F|Council Directive 93/13/EEC on unfair terms in consumer contracts|6(1)}}
+- **How:** **The button itself**, with a sentence that names it («By tapping Create account you accept the Terms»), or **one checkbox**. EU law names neither {{F|Directive 2000/31/EC on electronic commerce|9(1)}}. Show the terms before the button {{F|Council Directive 93/13/EEC on unfair terms in consumer contracts|annex 1(i)}}. A box is stronger proof: practice, not law. An unfair clause stays unfair even with a tick {{F|Council Directive 93/13/EEC on unfair terms in consumer contracts|6(1)}}
 - **Together with:** Creating the account
 - **Never with:** Any consent to data use {{F|EDPB Guidelines 05/2020 on consent|para 81}}. The request to start now {{F|Commission Guidance on Directive 2011/83/EU|section 5.6.1}}
 - **Keep:** Standard contract log
-- **Countries:** Germany: point the terms out expressly, make them readable, get agreement {{F|Bürgerliches Gesetzbuch|305(2)}}. France: made known and accepted {{F|Code civil|1119}}. Italy: known or knowable with ordinary care {{F|Codice civile|1341(1)}}
+- **Countries:** Germany: point the terms out expressly, make them readable, get agreement {{F|Bürgerliches Gesetzbuch|305(2)}}. France: made known and accepted {{F|Code civil|1119}}. Italy: known or knowable with ordinary care {{F|Codice civile|1341(1)}}. Luxembourg: they could be known at signature and count as accepted {{F|Code civil (Luxembourg|1135-1}}
 - **US:** Notice easy to see plus a clear act {{F|Berman v. Freedom Financial Network|two-part test}}. One button may do both {{F|Meyer v. Uber Technologies|discussion, manifestation of assent}}, with the notice right above or below it {{F|Oberstein v. Live Nation Entertainment|constructive notice}}. The sentence must name the button {{F|Chabolla v. ClassPass|discussion, screens 2 and 3}}. A box ticked by the user is the safest form {{F|Chabolla v. ClassPass|discussion, types of agreement}}; a box ticked in advance failed {{F|Godun v. JustAnswer|discussion}}
 
 ### Terms between businesses, no harsh clauses
@@ -37,7 +37,7 @@ Contract.
 
 Information inside the terms.
 
-- **How:** **Nothing but information**: state content limits and moderation in clear words {{F|Digital Services Act|14(1)-(2)}}. No separate acceptance is named
+- **How:** **Nothing but information**: state content limits and moderation in clear words {{F|Digital Services Act|14(1)-(2)}}. No separate acceptance is named. If the service is mainly for children, use words that they understand (same article, paragraph 3)
 - **Together with:** Account terms
 - **Never with:** Data consents {{F|EDPB Guidelines 05/2020 on consent|para 81}}
 - **Keep:** Version and date (practice, not law)
@@ -48,7 +48,7 @@ Information inside the terms.
 
 Change of contract.
 
-- **How:** Consumers: a clause that lets you change terms with no valid reason written in the contract is suspect {{F|Council Directive 93/13/EEC on unfair terms in consumer contracts|annex 1(j), 1(l)}}. Platform users: **information** of significant changes {{F|Digital Services Act|14(1)-(2)}}. Business users of a platform: notice on a durable medium, 15 days at least; they can waive it by **a clear action** {{F|Regulation|3(2)}}
+- **How:** Consumers: a clause to change the terms needs a valid reason written in the contract {{F|Council Directive 93/13/EEC on unfair terms in consumer contracts|annex 1(j), 1(l)}}; in a contract with no end date, fair notice and the freedom to leave are enough {{C|93/13|Annex point 2(b)}}. A change that makes an app or online service worse in more than a small way: notice on a durable medium and a way out free of charge {{C|2019/770|Art. 19(2)}}. Platform users: **information** of significant changes {{F|Digital Services Act|14(1)-(2)}}. Business users of a platform: notice on a durable medium, 15 days at least, more if they must adapt their systems; they can leave, or waive the wait by **a clear action** {{F|Regulation|3(2)}}
 - **Together with:** Other notices on the contract
 - **Never with:** New data consents: ask them apart {{F|EDPB Guidelines 05/2020 on consent|para 81}}
 - **Keep:** Notice sent, date, old and new version
@@ -62,7 +62,7 @@ Information.
 - **How:** **Nothing but information**. Give it when the data is collected; the article asks nothing of the person {{F|GDPR|13(1)}}. No tick, no signature
 - **Together with:** Shown beside any form
 - **Never with:** «I accept the privacy policy». It turns a notice into something that looks like consent
-- **Keep:** Version online and dates. Two German authorities advise against asking a signature {{F|Hessian data protection commissioner|section III}}
+- **Keep:** Version online and dates. The authority of Hesse in Germany advises against asking a signature {{F|Hessian data protection commissioner|section III}}
 - **Countries:** Italian lawyers disagree on an acknowledgement («presa visione»): see the opinions. A signature can be proof, never a duty found in the text
 - **US:** A policy is not an agreement either; if you want it to bind, treat it as terms (practice, not law)
 
@@ -76,7 +76,7 @@ Consent, or own-customer exception.
 - **Together with:** One purpose, several own channels may share one yes if the text names them {{F|GDPR|recital 32#2}}
 - **Never with:** Terms {{F|EDPB Guidelines 05/2020 on consent|para 81}}; partners' marketing {{F|EDPB Guidelines 05/2020 on consent|para 45, example 7}}; the order button {{F|Court of Justice of the EU|para 58-59}}
 - **Keep:** Standard consent log. A confirmation e-mail is good proof, not a duty {{F|EDPB Guidelines 05/2020 on consent|para 98}}
-- **Countries:** A free account with a newsletter can count as a sale {{F|Court of Justice of the EU|operative part 1-2}}; check the national text
+- **Countries:** A free account can count as a sale when it leads to a paid offer {{F|Court of Justice of the EU|operative part 1-2}}; check the national text
 - **US:** Federal e-mail law works by opt-out: see `us-federal.json`
 
 ### Partners' marketing
@@ -99,25 +99,25 @@ Consent.
 - **Never with:** The number asked for login codes, used later for adverts: another purpose, another yes {{F|EDPB Guidelines 05/2020 on consent|para 60}}
 - **Keep:** Standard consent log plus the number
 - **Countries:** we did not compare them
-- **US:** Automated texts: signed written agreement with the number, electronic signature fine, never a condition of purchase {{F|FCC rules on the Telephone Consumer Protection Act|64.1200(f)(9)}}. Fifth Circuit: oral is enough {{F|Bradford v. Sovereign Pest Control|opinion}}. STOP honoured in ten business days {{F|FCC rules on the Telephone Consumer Protection Act|64.1200(a)(10)}}
+- **US:** Texts sent by an autodialler: signed written agreement with the number, electronic signature fine, never a condition of purchase {{F|FCC rules on the Telephone Consumer Protection Act|64.1200(f)(9)}}. Fifth Circuit: oral is enough {{F|Bradford v. Sovereign Pest Control|opinion}}. STOP honoured in ten business days {{F|FCC rules on the Telephone Consumer Protection Act|64.1200(a)(10)}}
 
 ### Push notifications
 
-Service messages: part of the service. Marketing: open point.
+Service messages: part of the service. Marketing: consent, in Denmark by the authority's decision, elsewhere the safe choice.
 
-- **How:** The phone's window is a technical permission. For marketing, **its own switch** in the app, off by default: practice, not law
+- **How:** For marketing, **its own switch** in the app, off by default. The phone's window is a technical permission; the Danish authority says it is not consent to marketing {{F|Danish Consumer Ombudsman, case 18/05121|decision}}. For the other countries the switch is practice, not law
 - **Together with:** Other choices on the same settings page, each with its switch
 - **Never with:** Service alerts: do not make adverts the price of useful alerts (practice, not law)
 - **Keep:** Switch state, date, text
-- **Countries:** If push is not e-mail, each country chooses consent or refusal
+- **Countries:** Denmark: push messages and messages inside the app are electronic mail, so marketing in them needs consent {{F|Danish Consumer Ombudsman, guide|section 5.1}}. No other authority was found that says yes or no
 - **US:** No federal text read on push
-- **Note:** Definition of e-mail in ePrivacy is disputed for push: see the opinion by an academic in the data
+- **Note:** The EU Court reads the marketing rule broadly, and its list of channels is open {{F|C-102/20|para 38-39}}, but it has not decided on push. One academic says push is not e-mail: see the opinions in the data
 
 ### Profiling and personalised adverts
 
 Consent.
 
-- **How:** **Its own checkbox**, not bundled with service improvement or measurement {{F|EDPB Opinion 08/2024 on consent or pay by large online platforms|conclusions, para 182}}. People must be able to refuse and still use the service {{F|Court of Justice of the EU|para 150}}
+- **How:** **Its own checkbox**, not bundled with service improvement or measurement {{F|EDPB Opinion 08/2024 on consent or pay by large online platforms|conclusions, para 182}}: written for large platforms, sensible for all. People must be able to refuse and still use the service {{F|Court of Justice of the EU|para 150}}
 - **Together with:** Nothing
 - **Never with:** Terms {{F|EDPB Guidelines 05/2020 on consent|para 81}}; audience measurement {{F|EDPB Opinion 08/2024 on consent or pay by large online platforms|conclusions, para 182}}
 - **Keep:** Standard consent log
@@ -128,7 +128,7 @@ Consent.
 
 Contract necessity, a law, or explicit consent.
 
-- **How:** If consent: **its own checkbox** with an express sentence {{F|GDPR|22(2)(c), 22(3)}} {{F|EDPB Guidelines 05/2020 on consent|para 96, example 17}}. Add a human contact and a way to contest {{F|GDPR|22(2)(c), 22(3)}}
+- **How:** If consent: **its own checkbox** with an express sentence {{F|GDPR|22(2)(c), 22(3)}} {{F|EDPB Guidelines 05/2020 on consent|para 96, example 17}}. With contract or consent, add a human contact and a way to contest {{F|GDPR|22(2)(c), 22(3)}}. Health and other special data: only with explicit consent or a special law {{F|GDPR|22(4)}}
 - **Together with:** Nothing
 - **Never with:** Terms {{F|EDPB Guidelines 05/2020 on consent|para 81}}
 - **Keep:** Standard consent log plus each request for review
@@ -161,7 +161,7 @@ Explicit consent, unless another exception fits {{F|GDPR|9(2)(a)}}. «Needed for
 
 ### Medical certificate upload
 
-Health data. If a national law demands it, the basis is that law, not consent.
+Health data. If a national law demands it, the basis is normally that law, not consent.
 
 - **How:** Explicit consent as in «Health data (injuries, heart rate, weight for coaching)» {{F|GDPR|9(2)(a)}}, or **nothing but information** where a law demands the document {{F|GDPR|13(1)}}
 - **Together with:** Nothing
@@ -205,13 +205,13 @@ Device access plus data use.
 
 ### Biometric entry (face, finger)
 
-Special data: explicit consent {{F|GDPR|9(2)(a)}}.
+Special data. Prefer a card, a code or an app.
 
-- **How:** **Its own checkbox** with an express sentence, and always another way in, badge or key, at no extra cost {{F|EDPB Guidelines 3/2019 on processing of personal data through video devices|section 5.1}}
+- **How:** First ask if the scan is really necessary: if a card, a code or an app does the job, use that. If you still use it, the minimum is **its own checkbox** with an express sentence {{F|GDPR|9(2)(a)}} and always another way in, at no extra cost {{F|EDPB Guidelines 3/2019 on processing of personal data through video devices|section 5.1}}. Some authorities say that even this is normally not enough
 - **Together with:** Nothing
 - **Never with:** Membership sign-up: one signature for many uses is not consent {{F|Garante per la protezione dei dati personali|reasons 3.2}}
-- **Keep:** Standard consent log plus deletion date of the template
-- **Countries:** Italy: the authority banned it at a gym for lack of need too {{F|Garante per la protezione dei dati personali|reasons 3.2}}
+- **Keep:** Standard consent log, the written reasons why nothing simpler works, deletion date of the template
+- **Countries:** [Spain](../europe/es.md): for customers the contract never allows it and consent normally does not either {{F|AEPD|conclusions, access outside work}}; for staff who clock in, consent is never valid {{F|AEPD|conclusions, access at work}}. Italy: the authority banned it at a gym because nothing made it necessary {{F|Garante per la protezione dei dati personali|reasons 3.2}}. Elsewhere read the country file first
 - **US:** Illinois: written notice and written release; an electronic signature counts {{F|Biometric Information Privacy Act|14/15(b)(3), 14/10}}
 
 ## Artificial intelligence
@@ -244,12 +244,12 @@ Legitimate interest after a three-step test, or consent.
 
 Parental consent for data; the contract follows national law {{F|GDPR|8(3)}}.
 
-- **How:** Under 16, or the national age down to 13, for online services based on consent: the parent gives or authorises it {{F|GDPR|8(1)}}. Low risk: an **e-mail to the parent** may do; high risk: more proof, such as a tiny bank transfer {{F|EDPB Guidelines 05/2020 on consent|para 137, footnote 68}}
+- **How:** Under 16, or the national age down to 13, for online services based on consent: the parent gives or authorises it {{F|GDPR|8(1)}}, and you make a reasonable effort to check that it is the parent {{F|GDPR|8(2)}}. Low risk: an **e-mail to the parent** may do; high risk: more proof, such as a tiny bank transfer {{F|EDPB Guidelines 05/2020 on consent|para 137, footnote 68}}
 - **Together with:** The parent's acceptance of the contract, on the same page but as another act (practice, not law)
 - **Never with:** A box where the child says «my parent agrees» as the only check at high risk (practice, not law)
 - **Keep:** Parent's contact, method, date, standard consent log
 - **Countries:** National digital ages: see the country files
-- **US:** Under 13: methods listed by the rule, signed form, card with notice, call, ID {{F|COPPA Rule|312.5(b)(2)}}. Separate yes for third parties {{F|COPPA Rule|312.5(a)(2)}}
+- **US:** Under 13: the rule lists methods, such as signed form, card with notice, call, ID; another reliable one can work {{F|COPPA Rule|312.5(b)(2)}}. Separate yes for third parties {{F|COPPA Rule|312.5(a)(2)}}
 
 ### Age
 
@@ -277,22 +277,23 @@ Contract with a duty to pay.
 
 ### Start now: a service inside the 14 days
 
-Express request plus acknowledgement.
+Express request to start, plus the acknowledgement that the right to withdraw ends once the whole service is done. For memberships, courses with a teacher, coaching and online services that keep changing.
 
-- **How:** **Its own checkbox**: one unticked box with one sentence for both is enough {{F|Commission Guidance on Directive 2011/83/EU|section 5.6.1}} {{F|Directive 2011/83/EU on consumer rights|8(8)}}. Without it, a customer who withdraws pays nothing {{F|Directive 2011/83/EU on consumer rights|14(4)(a)}}
+- **How:** **Its own checkbox**: one unticked box with one sentence for both is enough {{F|Commission Guidance on Directive 2011/83/EU|section 5.6.1}} {{F|Directive 2011/83/EU on consumer rights|8(8)}}. Say too that there is a right to withdraw and that the days used are paid: without the box or without this information, a customer who withdraws pays nothing {{F|Directive 2011/83/EU on consumer rights|14(4)(a)}}
 - **Together with:** Request and acknowledgement in one sentence {{F|Commission Guidance on Directive 2011/83/EU|section 5.6.1}}
 - **Never with:** Terms; a pre-ticked box {{F|Commission Guidance on Directive 2011/83/EU|section 5.6.1}}; the order button alone
 - **Keep:** Standard contract log plus the sentence
 - **Countries:** Same rule in all countries
 - **US:** No general federal equivalent read here
+- **Note:** The box does not end the right. It ends only when the whole service is finished {{C|2011/83|16(a)}}: for a yearly membership, long after the 14 days. Who withdraws pays a part in proportion {{C|2011/83|14(3)}}. A membership signed at the desk of the business has no EU right to withdraw. A leisure activity booked for a set date is out too {{C|2011/83|16(l)}}
 
 ### Start now: a file, film or e-book
 
-Consent, acknowledgement and confirmation that end the right to withdraw.
+Consent, acknowledgement and confirmation that end the right to withdraw. For fixed content: a download, a single film, an item in a game.
 
-- **How:** **Its own checkbox** before the order, then a confirmation on a durable medium: all three are needed {{F|Directive 2011/83/EU on consumer rights|16(m)}}
-- **Together with:** Consent and acknowledgement in one sentence (practice; same reasoning as for «Start now: a service inside the 14 days»)
-- **Never with:** Terms or a pre-ticked box
+- **How:** **Its own checkbox** before the download starts, then a confirmation on a durable medium that repeats both: all three are needed {{F|Directive 2011/83/EU on consumer rights|16(m)}}
+- **Together with:** Consent and acknowledgement in one sentence {{F|Commission Guidance on Directive 2011/83/EU|section 5.7}}
+- **Never with:** Terms or a pre-ticked box {{F|Commission Guidance on Directive 2011/83/EU|section 5.7}}
 - **Keep:** Sentence, time, and the confirmation sent
 - **Countries:** German lawyers differ on how strict in-app purchases must be: see the opinions
 - **US:** as for «Start now: a service inside the 14 days»
@@ -301,18 +302,19 @@ Consent, acknowledgement and confirmation that end the right to withdraw.
 
 A digital service, not digital content {{F|Court of Justice of the EU, C-234/25 Sky Österreich, 9 July 2026|operative part}}.
 
-- **How:** Use «Start now: a service inside the 14 days», not «Start now: a file, film or e-book». The box does not end the right at the start; it lets you ask pay for the days used {{F|Court of Justice of the EU, C-234/25 Sky Österreich, 9 July 2026|operative part}} {{F|Directive 2011/83/EU on consumer rights|14(4)(a)}}
+- **How:** Use «Start now: a service inside the 14 days», not «Start now: a file, film or e-book». The box does not end the right at the start; it lets you ask pay for what was used {{F|Court of Justice of the EU, C-234/25 Sky Österreich, 9 July 2026|operative part}} {{F|Directive 2011/83/EU on consumer rights|14(4)(a)}}
 - **Together with:** as for «Start now: a service inside the 14 days»
 - **Never with:** «I lose my right of withdrawal» as a statement of fact: it is wrong here {{F|Court of Justice of the EU, C-234/25 Sky Österreich, 9 July 2026|operative part}}
-- **Keep:** as for «Start now: a service inside the 14 days»
-- **Countries:** The line for less dynamic products is open
+- **Keep:** as for «Start now: a service inside the 14 days», and what was watched or used: its value can count in what you ask, not only the days {{F|Court of Justice of the EU, C-234/25 Sky Österreich, 9 July 2026|para 50-52}}
+- **Countries:** Same rule in all countries
 - **US:** See «Automatic renewal»
+- **Note:** What decides is whether the offer moves: it adapts to the person, recommends, changes. Streaming or download, one day or one year, does not decide {{F|Court of Justice of the EU, C-234/25 Sky Österreich, 9 July 2026|para 38-39}}. An online course with a fixed set of recorded lessons is open: it looks like content. With a tutor, live lessons, updates or advice based on progress it is a service. If in doubt, treat it as a service: the exception is read strictly, and the wrong box costs you the whole price (practice, not law)
 
 ### Automatic renewal
 
 Information before the order; part of the contract.
 
-- **How:** **Nothing but information**, clear, before the button: duration, renewal, how to end {{F|Directive 2011/83/EU on consumer rights|6(1)(o)}}. Its own box is practice, not law
+- **How:** **Nothing but information**, clear, before the button: duration, renewal, how to end {{F|Directive 2011/83/EU on consumer rights|6(1)(o)}}. Its own box is practice, not law. A last day to say no that comes too early is on the unfair list {{C|93/13|Annex point 1(h)}}
 - **Together with:** The order
 - **Never with:** A hidden line in the terms only {{F|Directive 2011/83/EU on consumer rights|6(1)(o)}}
 - **Keep:** Standard contract log plus the summary shown
@@ -327,14 +329,14 @@ Contract with later payment.
 - **Together with:** The order
 - **Never with:** Small print. If the later payment was not clear, a new right to withdraw starts {{F|Court of Justice of the EU, C-565/22 Sofatutor, 5 October 2023|operative part}}
 - **Keep:** Screen with date and price
-- **Countries:** A reminder before payment is only a proposal at EU level (practice, not law)
+- **Countries:** A reminder before the trial ends is only a proposal at EU level {{C|Digital Fairness Act|Art. 20(1)}}
 - **US:** {{F|Restore Online Shoppers’ Confidence Act|8403(1)-(3)}} {{F|California Business and Professions Code|17602(a)(4), (a)(6)}}
 
 ### Price increase
 
 Change of contract.
 
-- **How:** Valid reason written in the contract, notice, and a way to leave if the rise is too high {{F|Council Directive 93/13/EEC on unfair terms in consumer contracts|annex 1(j), 1(l)}}. Prudent: ask a clear yes with **the button itself**; practice, not law
+- **How:** A valid reason written in the contract, or, with no end date, fair notice and the freedom to leave; and a way to leave if the rise is too high {{F|Council Directive 93/13/EEC on unfair terms in consumer contracts|annex 1(j), 1(l)}} {{C|93/13|Annex point 2(b)}}. Prudent: ask a clear yes with **the button itself**; practice, not law
 - **Together with:** Notice of other contract changes
 - **Never with:** New services or longer terms sold in the same tap (practice, not law)
 - **Keep:** Notice, date, answer
@@ -360,7 +362,7 @@ Distance contract.
 - **Together with:** Nothing
 - **Never with:** Consent to future calls (practice, not law)
 - **Keep:** Offer sent, answer, date
-- **Countries:** Italy: the consumer is bound only after signing or accepting in writing; an **electronic signature** works {{F|Codice del consumo|51(6)}}
+- **Countries:** Italy: the consumer is bound only after confirming that all the terms arrived and then signing or accepting in writing; an **electronic signature** works {{F|Codice del consumo|51(6)}}
 - **US:** Telemarketing: complete consent record for five years {{F|Telemarketing Sales Rule|310.5(a)(8)}}
 
 ## Paying later: direct debit, card, credit, guarantee
@@ -369,7 +371,7 @@ Distance contract.
 
 Authorisation to payee and bank {{F|Regulation|5(3)(a)(ii)}}.
 
-- **How:** An electronic mandate must be signed with a legally binding method {{F|SEPA Direct Debit Core Scheme Rulebook 2025 v1.1|section 4.1}}; which one is for national law {{F|EPC Clarification Paper on the SDD rulebooks|section 4}}. **Typed name, tick plus OTP or stronger**: practice, not law. No strong bank authentication when only the merchant takes it {{F|EBA Q&A 2019_4664|final answer}}
+- **How:** An electronic mandate must be signed with a legally binding method {{F|SEPA Direct Debit Core Scheme Rulebook 2025 v1.1|section 4.1}}; which one is for national law {{F|EPC Clarification Paper on the SDD rulebooks|section 4}}. **Typed name, tick plus OTP or stronger**: practice, not law. No strong bank authentication when only the merchant takes it {{F|EBA Q&A 2019_4664|final answer}}. Announce each debit 14 days before, unless you agreed another time {{F|SEPA Direct Debit Core Scheme Rulebook 2025 v1.1|section 4.3}}
 - **Together with:** The order, with the mandate text shown in full (practice, not law)
 - **Never with:** A «save my IBAN» field with no mandate text
 - **Keep:** Mandate text, reference, date, signature data. Keep it while alive and then for the refund period; it lapses after 36 months unused {{F|SEPA Direct Debit Core Scheme Rulebook 2025 v1.1|section 4.1#2}}
@@ -395,7 +397,7 @@ Regulated contract.
 - **Together with:** Information sheet
 - **Never with:** Insurance or extras by default {{F|Directive|15(1)-(2)}}
 - **Keep:** Signed contract, copy sent, checks made
-- **Countries:** Germany: text form is now enough {{F|Bürgerliches Gesetzbuch|492(1), 492(1a)}}. Italy: written form and separate consents in separate documents {{F|Testo unico bancario|125-bis(3)}}. Sweden: taking goods back needs a hand or advanced signature {{F|Konsumentkreditlag|43}}. Norway {{F|Finansavtaleloven|3-9(2), 3-9(3)}}
+- **Countries:** Germany: text form is now enough {{F|Bürgerliches Gesetzbuch|492(1), 492(1a)}}. Italy: written form and separate consents in separate documents {{F|Testo unico bancario|125-bis(3)}}. Sweden: an express yes to the credit {{F|Konsumentkreditlag|4 kap. 1 §, 2 §}}; taking goods back needs a hand or advanced signature {{F|Konsumentkreditlag|7 kap. 6 §}}. Norway {{F|Finansavtaleloven|3-9(2), 3-9(3)}}
 - **US:** Default notices on a home stay outside E-SIGN {{F|E-SIGN Act|7003(b)}}; other credit law not read here
 
 ### Guarantee by a private person
@@ -416,7 +418,7 @@ One of the few acts with strict form.
 
 Specific approval in writing in Italy {{F|Codice civile|1341(2)}} and Romania {{F|Codul civil|1203}}.
 
-- **How:** Italy: a second tick is not enough. A separate step lists the clauses and is signed, usually with an **OTP** {{F|Corte di Cassazione|principle 2}}. Some lawyers ask an **advanced** signature: see the opinions. An OTP is advanced only in a full system {{F|DPCM 22 February 2013|56(1)}} with ID check and papers kept 20 years {{F|DPCM 22 February 2013|57(1), 57(2)}}
+- **How:** Italy: a second tick is not enough. A separate step lists the clauses and is signed. A simple electronic signature is enough, as a rule with an **OTP** {{F|Corte di Cassazione|principle 2}}. Some lawyers advise an **advanced** signature: see the opinions. An OTP is advanced only in a full system {{F|DPCM 22 February 2013|56(1)}} with ID check and papers kept 20 years {{F|DPCM 22 February 2013|57(1), 57(2)}}, and only between you and that person {{F|DPCM 22 February 2013|60}}
 - **Together with:** The harsh clauses together, listed by number and subject
 - **Never with:** The general acceptance of the terms {{F|Corte di Cassazione|principle 2}}
 - **Keep:** Clauses shown, code sent and used, time, file hash (practice, not law)
@@ -439,7 +441,7 @@ Judged for fairness.
 
 Contract term, rarely valid.
 
-- **How:** Whatever the form, a term that excludes liability for death or injury to a consumer is on the unfair list {{F|Council Directive 93/13/EEC on unfair terms in consumer contracts|annex 1(a)}}. Use **information** on risks instead; an acknowledgement is proof only {{F|Council Directive 93/13/EEC on unfair terms in consumer contracts|6(1)}}
+- **How:** Whatever the form, a term that excludes your liability for a consumer's death or injury that you caused is on the unfair list {{F|Council Directive 93/13/EEC on unfair terms in consumer contracts|annex 1(a)}}. Use **information** on risks instead; an acknowledgement is proof only {{F|Council Directive 93/13/EEC on unfair terms in consumer contracts|6(1)}}
 - **Together with:** Safety rules
 - **Never with:** The health data consent {{F|EDPB Guidelines 05/2020 on consent|para 81}}
 - **Keep:** What was explained and when
@@ -531,10 +533,10 @@ Notice that ends the contract.
 
 Data right.
 
-- **How:** **As easy as giving it** {{F|GDPR|7(3)}}, in the same app or site {{F|EDPB Guidelines 05/2020 on consent|para 114-115}}
+- **How:** **As easy as giving it** {{F|GDPR|7(3)}}, in the same app or site, free, with no worse service {{F|EDPB Guidelines 05/2020 on consent|para 114-115}}. Then stop that use, and delete the data if nothing else justifies keeping it {{F|EDPB Guidelines 05/2020 on consent|para 117}}, without waiting for a request {{F|EDPB Guidelines 05/2020 on consent|para 119}}
 - **Together with:** A page with all switches
-- **Never with:** A call, a letter or a form harder than the first yes {{F|EDPB Guidelines 05/2020 on consent|para 114-115}}
-- **Keep:** Date, which consent, what stopped
+- **Never with:** A call, a letter or a form harder than the first yes {{F|EDPB Guidelines 05/2020 on consent|para 114-115}}. The same use under another legal basis, without a word {{F|EDPB Guidelines 05/2020 on consent|para 120, 123}}
+- **Keep:** Date, which consent, what stopped, what stays for the contract and why {{F|EDPB Guidelines 05/2020 on consent|para 118}}
 - **Countries:** we did not compare them
 - **US:** Calls and texts: STOP and similar words, ten business days {{F|FCC rules on the Telephone Consumer Protection Act|64.1200(a)(10)}}
 
@@ -559,30 +561,30 @@ EU law sets the levels and says a qualified signature equals a handwritten one e
 | Belgium | Online contracts: any legible lasting text and a simple electronic signature {{F|Code de droit économique|XII.15}} |
 | Bulgaria | Electronic document counts; simple or advanced signature equals hand signature only if agreed {{F|Закон за електронния документ и електронните удостоверителни услуги|3(2), 13(4)}} |
 | Croatia | Any means fixing content and person with certainty {{F|Zakon o obveznim odnosima|292(4), 105}} |
-| Cyprus | Qualified equals handwritten; others weighed by the court {{F|Law 55(I)/2018|9(2), 9(3)}} |
-| Czechia | Content recorded and person identifiable, plus a signature under the special law {{F|Občanský zákoník|561(1), 562(1)}} |
-| Denmark | No general rule found; private guarantee of a bank loan on a durable medium {{F|Lov om finansiel virksomhed|48(3)}} |
+| Cyprus | Qualified equals handwritten; the others are evidence that the court weighs {{F|Law 55(I)/2018|9(2), 9(3)}} |
+| Czechia | Content recorded and person identifiable {{F|Občanský zákoník|561(1), 562(1)}}, plus a signature: between private parties any electronic one, the simple one too {{F|297/2016|7}} |
+| Denmark | No form for ordinary contracts {{F|Aftaleloven|1}}; private guarantee of a bank loan on a durable medium {{F|Lov om finansiel virksomhed|48(3)}} |
 | Estonia | Electronic form equals written form if signed in a way that links person, content and time {{F|Tsiviilseadustiku üldosa seadus|80(1)–(3)}} |
 | Finland | Electronic contract that one side cannot change and both can keep {{F|Laki sähköisen viestinnän palveluista 917/2014|181}} |
 | France | Reliable identification and integrity {{F|Code civil|1366, 1367}} |
 | Germany | Handwritten or qualified only {{F|Bürgerliches Gesetzbuch|126, 126a(1)}} |
 | Greece | Qualified only {{F|Law 4727/2020|16(1), 16(2)}} |
-| Hungary | Unchanged recall of content, identity and time {{F|Polgári Törvénykönyv|6:7(3)}} |
+| Hungary | Signed, or unchanged recall of content, identity and time {{F|Polgári Törvénykönyv|6:7(3)}} |
 | Iceland | Electronic contract both sides can reach and keep {{F|Lög nr. 30/2002 um rafræn viðskipti|8}} |
 | Ireland | Electronic signature if the receiver agrees; wills, trusts and land excluded {{F|Electronic Commerce Act 2000|13(1), 13(2)(b), 10}} |
 | Italy | Qualified, digital or advanced meet it by law {{F|Codice dell’amministrazione digitale|20(1-bis)}}; anything less is weighed by the judge {{F|Codice dell’amministrazione digitale|20(1-bis)}}; real estate needs qualified or digital {{F|Codice dell’amministrazione digitale|21(2-bis)}} |
 | Latvia | Qualified; a simple one only if agreed in writing {{F|Elektronisko dokumentu likums|3(1), 3(2)}} |
 | Liechtenstein | Qualified signature {{F|Signatur- und Vertrauensdienstegesetz|3(1), 3(2)}} |
 | Lithuania | Qualified; others only if agreed beforehand {{F|Law No XIII-1120 on electronic identification and trust services|5(1)}} |
-| Luxembourg | Electronic signature that identifies, shows consent and keeps the document intact {{F|Code civil|1322-1, 1326}} |
+| Luxembourg | Electronic signature that identifies, shows consent and keeps the document intact {{F|Code civil (Luxembourg|1322-1, 1326}} |
 | Malta | Electronic contracts valid except a listed few {{F|Electronic Commerce Act|9(1)}} |
 | Netherlands | Simple or advanced if reliable enough for the purpose {{F|Burgerlijk Wetboek|15a}} |
 | Norway | Financial contracts: written, secure authentication, signed {{F|Finansavtaleloven|3-9(2), 3-9(3)}} |
 | Poland | Hand or qualified for «written»; «documentary form» needs only a text and a known author {{F|Kodeks cywilny|77², 78, 78¹}} |
 | Portugal | Electronic document counts; only qualified equals handwritten {{F|Decreto-Lei n.º 12/2021|3(1), 3(2)}} |
-| Romania | Qualified, or advanced under conditions {{F|Legea nr. 214/2024|4(3), 4(5)}} |
+| Romania | Qualified, or advanced under conditions {{F|Legea nr. 214/2024|4(3), 4(5)}}; a simple one for small sums, if recognised, or if two professionals agreed {{F|Legea nr. 214/2024|4(9)}} |
 | Slovakia | Any means recording content and person; always met by a qualified signature {{F|Občiansky zákonník|40(4)}} |
-| Slovenia | Data accessible and fit for later use; some acts excluded {{F|Zakon o elektronskem poslovanju in elektronskem podpisu|13}} |
+| Slovenia | Data accessible and fit for later use; real estate, wills, marriage property, gifts on death and a few more excluded {{F|Zakon o elektronskem poslovanju in elektronskem podpisu|13}} |
 | Spain | Electronic medium counts as written {{F|Ley 34/2002|23(1), 23(3)}} |
-| Sweden | No general rule found; a hand or advanced signature to take back goods sold on credit {{F|Konsumentkreditlag|43}} |
+| Sweden | No general rule found; an express yes for consumer credit {{F|Konsumentkreditlag|4 kap. 1 §, 2 §}}, a hand or advanced signature to take back goods sold on credit {{F|Konsumentkreditlag|7 kap. 6 §}} |
 | United States | An electronic signature with intent is enough {{F|E-SIGN Act|7006(5)}} {{F|Uniform Electronic Transactions Act|1.80.060(4)}}; New York has its own act {{F|New York State Technology Law|304(2)}}; some notices stay outside {{F|E-SIGN Act|7003(b)}}. If a law wants a consumer document in writing, first get the special consent to electronic records {{F|E-SIGN Act|7001(c)(1)(C)(ii)}} |

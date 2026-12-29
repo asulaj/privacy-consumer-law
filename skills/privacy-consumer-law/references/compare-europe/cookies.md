@@ -93,10 +93,13 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Lithuania](../europe/lt.md) | Storing or reading information on a user device needs consent after GDPR information; exceptions only for transmission and, where necessary, services the user requested. | websites and apps | 73 str. 4 d. |
 | [Luxembourg](../europe/lu.md) | Storing or reading data on a user's device needs consent after clear, complete information, including the purposes. | websites and apps | art. 4(3)(e) |
 | [Luxembourg](../europe/lu.md) | No consent is needed for transmission-only or strictly necessary storage for a service the user expressly asked for. | websites and apps | art. 4(3)(e) |
-| [Luxembourg](../europe/lu.md) | Audience-measurement cookies generally need consent, even first-party ones. | websites and apps | section 3.1 (analytics) |
+| [Luxembourg](../europe/lu.md) | Audience-measurement cookies need consent, first-party ones too. Exempt only if needed to run the service, such as server capacity or navigation problems, used for this site alone, anonymous statistics only, no sharing or cross-matching. | websites and apps | section 3.1 (analytics) |
 | [Luxembourg](../europe/lu.md) | A cookie wall on non-essential cookies does not collect valid consent. | websites and apps | section 3.2.4 |
-| [Luxembourg](../europe/lu.md) | Refusing must take no more steps than accepting; an "accept all" on the first layer should come with a "refuse all". | websites and apps | section 3.2.7 (recommendation) |
+| [Luxembourg](../europe/lu.md) | The CNPD strongly recommends making refusal as easy as acceptance: no more clicks, and a « refuse all » button next to « accept all » on the first layer. | websites and apps | section 3.2.7 |
 | [Luxembourg](../europe/lu.md) | CNPD recommends asking for consent again after at most 12 months. | websites and apps | section 3.2.8 |
+| [Luxembourg](../europe/lu.md) | Let the user accept or refuse each purpose separately. « Accept all » and « refuse all » buttons may be added. | Websites and apps | section 3.2.6 |
+| [Luxembourg](../europe/lu.md) | Scrolling, continuing to browse, a browser that accepts cookies, or a pre-ticked box is not consent. | Websites and apps | section 3.2.5 |
+| [Luxembourg](../europe/lu.md) | Keep proof that each user consented and of what they were shown. | Websites and apps | section 3.2.9 |
 | [Malta](../europe/mt.md) | Storing or reading information on a user's device needs consent after clear and comprehensive information. | Websites and apps | 5(1) |
 | [Malta](../europe/mt.md) | No consent needed for access solely to transmit a communication or strictly necessary for a service the user explicitly asked for. | Websites and apps | 5(2) |
 | [Malta](../europe/mt.md) | Per Ganado Advocates, the IDPC treats cookie walls, pre-ticked boxes and implied consent such as scrolling as generally non-compliant. | Websites and apps | Q22 |

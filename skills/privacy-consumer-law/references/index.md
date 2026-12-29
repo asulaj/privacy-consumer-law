@@ -8,7 +8,7 @@ Generated from the data files: do not edit.
 - [EU consumer law for businesses selling online (and in person)](acts/eu-consumer.md): 544 rules, 11 opinions, 3 not read. Checked 2026-12-29
 - [EU privacy law (GDPR, ePrivacy, EDPB guidance, case law)](acts/eu-privacy.md): 345 rules, 8 opinions, 8 not read. Checked 2026-12-29
 - [EU: platforms, app stores, minors, devices, data and health](acts/eu-platforms-ai-health.md): 446 rules, 6 opinions, 8 not read. Checked 2026-12-29
-- [Forms, consents and signatures: how each thing must be collected](acts/forms-signatures.md): 160 rules, 16 opinions, 11 not read. Checked 2026-12-29
+- [Forms, consents and signatures: how each thing must be collected](acts/forms-signatures.md): 186 rules, 16 opinions, 8 not read. Checked 2026-12-29
 - [United States (federal)](acts/us-federal.md): 324 rules, 9 opinions, 8 not read. Checked 2026-12-29
 
 ## EU and EEA countries
@@ -32,7 +32,7 @@ Generated from the data files: do not edit.
 - [Latvia](europe/lv.md): 75 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Liechtenstein](europe/li.md): 73 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Lithuania](europe/lt.md): 67 rules, 1 opinions, 0 not read. Checked 2026-12-29
-- [Luxembourg](europe/lu.md): 107 rules, 2 opinions, 0 not read. Checked 2026-12-29
+- [Luxembourg](europe/lu.md): 259 rules, 2 opinions, 0 not read. Checked 2026-12-29
 - [Malta](europe/mt.md): 77 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Netherlands](europe/nl.md): 112 rules, 1 opinions, 1 not read. Checked 2026-12-29
 - [Norway](europe/no.md): 94 rules, 2 opinions, 0 not read. Checked 2026-12-29

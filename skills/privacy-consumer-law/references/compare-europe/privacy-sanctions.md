@@ -106,8 +106,10 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Luxembourg](../europe/lu.md) | GDPR art. 83 fines apply to everyone except the State and communes. | all controllers; public bodies exempt | art. 48 |
 | [Luxembourg](../europe/lu.md) | The CNPD may impose periodic penalty payments of up to 5% of average daily turnover per day of delay. | all controllers except State and communes | art. 49 |
 | [Luxembourg](../europe/lu.md) | Knowingly obstructing the CNPD is a crime: 8 days to 1 year and EUR 251 to 125,000, or one of them. | anyone | art. 51 |
-| [Luxembourg](../europe/lu.md) | CNPD fining and corrective powers are time-barred five years after the infringement ends. | all controllers | art. 53 |
-| [Luxembourg](../europe/lu.md) | Breaking the confidentiality or cookie rule is a crime: 8 days to 1 year and EUR 251 to 125,000. | site and app operators, anyone | art. 4(4) |
+| [Luxembourg](../europe/lu.md) | The CNPD can act for five years after the breach ends. Each act of the CNPD restarts the five years; after ten years without a fine it is over, not counting time in court. | all controllers | art. 53 |
+| [Luxembourg](../europe/lu.md) | Breaking the confidentiality or cookie rule is a crime: 8 days to 1 year in prison and a fine of 251 to 125 000 €, or only one of them. The court can also order it to stop. | site and app operators, anyone | art. 4(4) |
+| [Luxembourg](../europe/lu.md) | Before fining, the CNPD must show the company acted on purpose or carelessly, and weigh milder measures. The fine of 15 July 2021 was cancelled and the case sent back to the CNPD. | All controllers | grounds on the fine |
+| [Luxembourg](../europe/lu.md) | The CNPD can ask the court for an urgent order stopping cookies, tracking or marketing that break this law. | Websites, apps, telecom providers, senders of marketing | art. 12bis |
 | [Malta](../europe/mt.md) | Fines on public authorities are capped, e.g. up to EUR 25,000 per Art. 83(4) violation plus EUR 25 per day. | Public authorities and bodies | 21(1) |
 | [Malta](../europe/mt.md) | Giving the Commissioner false information knowingly, or ignoring a lawful investigation request, is a crime: fine EUR 1,250 to 50,000, up to 6 months, or both. | Anyone processing personal data | 22 |
 | [Malta](../europe/mt.md) | Court actions under art. 30 (including damages) must be brought within 12 months of actual or constructive awareness of the breach. | Data subjects and anyone who may be sued | 30(4) |

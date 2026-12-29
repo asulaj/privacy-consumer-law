@@ -53,7 +53,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Luxembourg](../europe/lu.md) | A price reduction on goods must show the prior price: the lowest applied in at least the previous 30 days. | sellers of goods | art. L.112-2-1(2) |
 | [Luxembourg](../europe/lu.md) | For progressively increasing reductions, the prior price is the price before the first reduction. | sellers of goods | art. L.112-2-1(3) |
 | [Luxembourg](../europe/lu.md) | Goods sold for under 30 days: the prior price is the lowest since launch. | sellers of goods | art. L.112-2-1(2) |
-| [Luxembourg](../europe/lu.md) | Breaking price-indication rules (art. L.112-1 to L.112-8) is fined EUR 25 to 1,000; EUR 50 to 2,000 on repeat within three years. | all traders | art. L.112-9 |
+| [Luxembourg](../europe/lu.md) | The word « solde(s) » is reserved for shops selling on their own premises, twice a year for at most a month, on dates set by regulation. Online sellers may not use it for a sale. | Shops and online sellers | art. 1 |
 | [Malta](../europe/mt.md) | A price reduction must show the prior price: the lowest charged in at least the 30 days before; special rules for perishables, new goods and progressive reductions. | Shops selling goods | 5A |
 | [Netherlands](../europe/nl.md) | A price reduction announcement must state the lowest price applied in at least the 30 days before it. Exceptions: designated perishable goods, and goods on the market for under 30 days. | Sellers of goods | Art. 5a(1) |
 | [Netherlands](../europe/nl.md) | With progressively increasing reductions, the pre-first-reduction lowest price may be shown for up to three calendar months. | Sellers of goods | Art. 5a(3) |

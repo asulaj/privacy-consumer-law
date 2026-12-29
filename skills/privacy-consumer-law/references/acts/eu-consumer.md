@@ -1166,7 +1166,7 @@ Authorities: [European Commission](https://commission.europa.eu) (Commission, co
   - Who: Commission guidance, not law; applies to unfair commercial practices
   - Law: Commission Guidance on Directive 2005/29/EC (OJ C 526, 29.12.2021), Section 2.9.6 · [authority](http://publications.europa.eu/resource/cellar/c608fff7-687a-11ec-9136-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «If a trader does not make it clear to consumers that they may enter into subscriptions by signing up to a free trial»
-- Proposed: before a free trial ends, remind the user on a durable medium of the end date, price and how to leave, and get express agreement to go on paid. Without the reminder or the agreement, the user is not bound (Art. 20(2)). **[proposal]** `acts/eu-consumer/DFA-proposal/20(1)`
+- <a id="dfa-proposal-20-1"></a>Proposed: before a free trial ends, remind the user on a durable medium of the end date, price and how to leave, and get express agreement to go on paid. Without the reminder or the agreement, the user is not bound (Art. 20(2)). **[proposal]** `acts/eu-consumer/DFA-proposal/20(1)`
   - Who: Proposed, not law; would replace Directive 2005/29/EC
   - Law: Proposal for a Digital Fairness Act, COM(2026) 1100 final, 2026/0356 (COD), Art. 20(1) · [official text](http://publications.europa.eu/resource/cellar/ce41d25c-de86-11f1-ba80-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «the consumer shall not be bound by the contract»

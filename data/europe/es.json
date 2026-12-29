@@ -401,8 +401,8 @@
   },
   {
    "topic": "special-data",
-   "rule": "Fingerprint or face access to a gym or club: the membership contract never justifies it, and consent normally does not either, because the processing is high risk and must first pass a strict necessity test. If a card, code or app does the job, use that.",
-   "applies_to": "Gyms, clubs and buildings using fingerprint or face access for customers",
+   "rule": "Fingerprint or face access for customers or users, outside work: the contract with them never justifies it, and consent normally does not either, because the processing is high risk and must first pass a strict necessity test. If a card, code or app does the job, use that.",
+   "applies_to": "Whoever uses fingerprints or faces to let customers or users in, a gym included",
    "law": "AEPD, Guía sobre control de presencia mediante sistemas biométricos (November 2023)",
    "article": "(AEPD guide, November 2023, conclusions)",
    "status": "in force",
@@ -410,7 +410,7 @@
    "url": "https://www.aepd.es/guias/guia-control-presencia-biometrico.pdf",
    "quote": "Para el caso del control de acceso fuera del ámbito laboral, la ejecución de un contrato no es una circunstancia que levanta la prohibición según el art.9.2 del RGPD. El consentimiento tampoco lo podrá ser, al resultar un tratamiento de alto riesgo",
    "read": "2026-12-29",
-   "note": "The guide covers both identification (1:N) and verification (1:1). The copy on the AEPD site is watermarked «EN REVISIÓN» (under review), so check for a newer version. It is the authority's reading, not a statute."
+   "note": "The guide speaks of customers and users and does not name gyms: that is our reading. It covers both identification (1:N) and verification (1:1). The copy on the AEPD site is watermarked «EN REVISIÓN» (under review), so check for a newer version. It is the authority's reading, not a statute."
   },
   {
    "topic": "special-data",

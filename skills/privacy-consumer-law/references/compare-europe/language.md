@@ -43,7 +43,9 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Lithuania](../europe/lt.md) | All transactions of natural and legal persons are made in Lithuanian; translations may be attached. | all contracts | 9 str. |
 | [Lithuania](../europe/lt.md) | Sellers and service providers must serve residents directly in Lithuanian. | sellers and service providers | 71 str. |
 | [Lithuania](../europe/lt.md) | Public signs and names at sales and service premises must be in Lithuanian. | shops and premises | 5 str. 2 d. |
-| [Luxembourg](../europe/lu.md) | no national rule found | | |
+| [Luxembourg](../europe/lu.md) | A commercial guarantee must be written in plain French or German, as the consumer chooses, and given on a durable medium at delivery at the latest. | Sellers and makers offering a commercial guarantee | art. L.212-31(2) |
+| [Luxembourg](../europe/lu.md) | Timeshare, long-term holiday products and their resale: information and contract in German, French or the consumer's own EU language, as the consumer chooses. For buyers living in Luxembourg the contract must also exist in German or French. | Sellers of timeshare and long-term holiday products | art. L.223-4(3) and L.223-5(1) |
+| [Luxembourg](../europe/lu.md) | If you dealt with the consumer before the sale in a language that is not official in your country and will give after-sales service only in another one, say so clearly before the sale. | Every business selling to consumers | art. L.122-4, point 8 |
 | [Malta](../europe/mt.md) | Mandatory distance and off-premises information must be given in at least one official language of Malta. | Traders selling at a distance or off-premises | 5(1) |
 | [Malta](../europe/mt.md) | A commercial guarantee statement must be in at least one official language of Malta. | Sellers and producers giving guarantees | 83(2)(a) |
 | [Netherlands](../europe/nl.md) | Distance information must be in clear and understandable language. No rule read requires Dutch. | Online sales | Art. 230v(1) |

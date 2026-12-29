@@ -42,10 +42,10 @@
  "summary": [
   "Information is not consent: the privacy notice, the price and the renewal terms are shown, not accepted. No text was found that asks for a tick on a privacy notice.",
   "Terms can be accepted with the button if the sentence names that button. A box is stronger proof, not a duty. An unfair clause stays unfair even with a tick.",
-  "Each consent has its own unticked choice: marketing, partners, profiling, health data, cookies. Never inside «I accept the terms», never as a condition.",
-  "The order button itself is the acknowledgement of payment. The request to start now is a separate positive act, and it does not remove withdrawal from an app or streaming subscription.",
+  "Each consent has its own unticked choice: marketing, partners, profiling, health data, cookies. Never inside «I accept the terms», never as a condition. When it is taken back, stop, and delete what nothing else justifies.",
+  "The order button itself is the acknowledgement of payment. The request to start now is a separate positive act, and it does not remove withdrawal from a membership or from an app or streaming subscription that keeps changing.",
   "A signature is needed only where a law says so. An SMS code is a simple signature at least and an advanced one only if the whole process qualifies; written form often needs a qualified signature.",
-  "Italy is stricter on harsh clauses: since a 2026 Supreme Court order a tick is not enough and a separate step with an electronic signature is needed. Lawyers disagree on the level."
+  "Italy is stricter on harsh clauses: a 2026 Supreme Court order between businesses says a tick is not enough; it takes a separate step with an electronic signature, and a simple one, such as a code by SMS, will do. Some lawyers advise a stronger one."
  ],
  "entries": [
   {
@@ -88,7 +88,7 @@
   },
   {
    "topic": "consent-general",
-   "rule": "Pressing the button for something else (join, order, take part) is not consent to processing. The yes must relate to that processing and cannot be inferred from another act.",
+   "rule": "Pressing the button for something else (join, order, take part) is not consent to cookies or to another use of data. The yes must be about that use and cannot be read into another act.",
    "applies_to": "Websites and apps",
    "law": "Court of Justice of the EU, C-673/17 Planet49, 1 October 2019",
    "article": "para 58-59",
@@ -100,7 +100,7 @@
   },
   {
    "topic": "consent-general",
-   "rule": "A signature under a contract that contains an already ticked consent clause does not prove consent: the person must have ticked it, understood it and been free to refuse.",
+   "rule": "A signed contract with a clause that the customer agrees proves no consent if staff ticked the box, if the text let people think they had to agree to get the contract, or if refusing meant filling in an extra form.",
    "applies_to": "Contracts on paper or screen",
    "law": "Court of Justice of the EU, C-61/19 Orange Romania, 11 November 2020",
    "article": "operative part",
@@ -108,8 +108,7 @@
    "source": "court",
    "url": "http://publications.europa.eu/resource/cellar/e0efd353-2402-11eb-b57e-01aa75ed71a1.0010.05/DOC_1",
    "quote": "the box referring to that clause has been ticked by the data controller before the contract was signed",
-   "read": "2026-12-29",
-   "note": "Operative part also lists terms that mislead about the possibility of concluding the contract without consenting."
+   "read": "2026-12-29"
   },
   {
    "topic": "terms-acceptance",
@@ -182,7 +181,8 @@
    "source": "official",
    "url": "http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0006.03/DOC_1",
    "quote": "Consent should cover all processing activities carried out for the same purpose or purposes. When the processing has multiple purposes, consent should be given for all of them.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "The other side of the rule is recital 43: consent is presumed not free if separate purposes or operations deserve a separate yes and people are not offered one."
   },
   {
    "topic": "third-party-sharing",
@@ -249,7 +249,7 @@
   },
   {
    "topic": "profiling-consent",
-   "rule": "A decision made only by a machine that has legal or similarly serious effects needs contract necessity, a law, or explicit consent, plus a human contact, a say and a way to contest.",
+   "rule": "A decision made only by a machine, with legal or similarly serious effects, is allowed only if the contract needs it, a law authorises it, or the person gave explicit consent. With contract or consent, also offer a human, a chance to explain and a way to contest.",
    "applies_to": "Controllers using solely automated decisions",
    "law": "GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04)",
    "article": "22(2)(c), 22(3)",
@@ -258,7 +258,7 @@
    "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
    "quote": "at least the right to obtain human intervention on the part of the controller, to express his or her point of view and to contest the decision",
    "read": "2026-12-29",
-   "note": "Ordinary profiling without such effects does not need explicit consent under Article 22; it still needs an Article 6 basis and, for device tracking, ePrivacy consent."
+   "note": "When a law authorises it, the safeguards are in that law (22(2)(b)). Health and other special data: see 22(4). Ordinary profiling without such effects does not need explicit consent under Article 22; it still needs an Article 6 basis and, for device tracking, ePrivacy consent."
   },
   {
    "topic": "health-consent",
@@ -270,7 +270,8 @@
    "source": "official",
    "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
    "quote": "the data subject has given explicit consent to the processing of those personal data for one or more specified purposes",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "One other exception is care given by, or under, a professional bound by secrecy (9(2)(h) and 9(3)); ordinary coaching is not named there. A basis of Article 6 is needed as well (recital 51)."
   },
   {
    "topic": "health-consent",
@@ -309,7 +310,7 @@
    "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
    "quote": "such processing shall be lawful only if and to the extent that consent is given or authorised by the holder of parental responsibility over the child",
    "read": "2026-12-29",
-   "note": "National ages are in the country files. Article 8 applies only when consent is the basis."
+   "note": "National ages are in the country files. Article 8 applies only when consent is the basis. When the child reaches that age, the parent’s yes stays valid, but from then on the young person can change or withdraw it, and has to be told (EDPB Guidelines 05/2020, paras 147-149)."
   },
   {
    "topic": "parental-consent",
@@ -486,7 +487,7 @@
   },
   {
    "topic": "pay-button",
-   "rule": "Only the words on the button count. Text around it, or a checkbox above it, does not rescue «complete booking», «continue» or «register».",
+   "rule": "Only the words on the button count. The summary or the text around it does not rescue unclear words. Whether «complete booking» is clear enough was left to the national court: do people in that language always understand a duty to pay?",
    "applies_to": "Traders selling to consumers in the EU or EEA online",
    "law": "Court of Justice of the EU, C-249/21 Fuhrmann-2, 7 April 2022",
    "article": "operative part",
@@ -519,7 +520,7 @@
    "url": "http://publications.europa.eu/resource/cellar/a5f87ef3-6849-11ec-9136-01aa75ed71a1.0006.03/DOC_1",
    "quote": "terms such as ‘buy now’, ‘pay now’ or ‘confirm purchase’ would convey the message required by this provision",
    "read": "2026-12-29",
-   "note": "Guidance, not law. National courts may be stricter: judge the exact wording in the language of the customer."
+   "note": "Guidance, not law. National courts may be stricter: judge the exact wording in the language of the customer. The guidance of 2021 also accepts a label right next to the button; in 2022 the Court counted only the words on the button (C-249/21), so put them there."
   },
   {
    "topic": "immediate-performance",
@@ -536,7 +537,7 @@
   },
   {
    "topic": "immediate-performance",
-   "rule": "Request and acknowledgement can be given together: one unticked box with one sentence covering both is enough, says the Commission.",
+   "rule": "Request to start and acknowledgement can be given together: one box the consumer ticks, with one sentence for both, is enough, says the Commission. A pre-ticked box or a clause in the terms is not. It must come before the service starts.",
    "applies_to": "Traders selling to consumers in the EU or EEA of services at a distance",
    "law": "Commission Guidance on Directive 2011/83/EU (OJ C 525, 29.12.2021)",
    "article": "section 5.6.1",
@@ -544,11 +545,12 @@
    "source": "regulator",
    "url": "http://publications.europa.eu/resource/cellar/a5f87ef3-6849-11ec-9136-01aa75ed71a1.0006.03/DOC_1",
    "quote": "The consumer’s request and acknowledgement can be expressed in one go.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Guidance, not law. Its example: «I hereby request immediate performance of the service contract and acknowledge that I will lose my right of withdrawal from the contract once the service contract is fully performed.» For a subscription that point comes only at the end, so within the 14 days the right normally stays."
   },
   {
    "topic": "immediate-performance",
-   "rule": "For paid digital content (a film, a file, an e-book) the right is lost when delivery starts only with prior express consent, acknowledgement of the loss, and a confirmation by the trader on a durable medium.",
+   "rule": "For paid digital content (a film, a file, an e-book) the right is lost when delivery starts, but only with three things: express consent beforehand, the consumer’s acknowledgement of the loss, and the trader’s confirmation of both on a durable medium.",
    "applies_to": "Traders selling to consumers in the EU or EEA of digital content",
    "law": "Directive 2011/83/EU on consumer rights (consolidated 27 September 2026)",
    "article": "16(m)",
@@ -557,11 +559,11 @@
    "url": "http://publications.europa.eu/resource/cellar/82067e60-3e52-11f1-814f-01aa75ed71a1.0006.03/DOC_1",
    "quote": "the consumer has provided prior express consent to begin the performance during the right of withdrawal period",
    "read": "2026-12-29",
-   "note": "All three are needed: without the confirmation of Article 8(7) the right survives and the content is free of charge (Article 14(4)(b))."
+   "note": "If one of the three is missing the right survives, and a consumer who withdraws pays nothing for the content (Article 14(4)(b))."
   },
   {
    "topic": "immediate-performance",
-   "rule": "A streaming or app subscription that adapts, recommends or keeps changing its offer is a digital service, not digital content: the «start now and lose withdrawal» box does not remove the right at the start.",
+   "rule": "A streaming or app subscription whose offer is dynamic, more than a stable supply of fixed content, is a digital service, not digital content. The consumer keeps the 14 days even after starting, and no box can take them away at the start.",
    "applies_to": "Traders selling to consumers in the EU or EEA of app, streaming and content subscriptions",
    "law": "Court of Justice of the EU, C-234/25 Sky Österreich, 9 July 2026",
    "article": "operative part",
@@ -570,11 +572,11 @@
    "url": "http://publications.europa.eu/resource/cellar/25fff179-7b70-11f1-bf5e-01aa75ed71a1.0005.01/DOC_1",
    "quote": "does not constitute the supply of ‘digital content’, within the meaning of those provisions, but rather the supply of a ‘digital service’",
    "read": "2026-12-29",
-   "note": "Then Article 8(8) and 16(a) apply: withdrawal stays possible for 14 days, against a proportionate payment if the consumer expressly asked to start."
+   "note": "Articles 8(8), 14(3) and 16(a) apply instead: if the consumer expressly asked to start, they pay for what was provided until they withdraw. See paras 38-40 for where the line is."
   },
   {
    "topic": "immediate-performance",
-   "rule": "Without the express request, the consumer who withdraws pays nothing for the service already received.",
+   "rule": "A consumer who withdraws from a service already started pays nothing if the trader did not get the express request to start, or did not inform about the right of withdrawal or about the duty to pay for the part used.",
    "applies_to": "Traders selling to consumers in the EU or EEA of services",
    "law": "Directive 2011/83/EU on consumer rights (consolidated 27 September 2026)",
    "article": "14(4)(a)",
@@ -582,7 +584,8 @@
    "source": "official",
    "url": "http://publications.europa.eu/resource/cellar/82067e60-3e52-11f1-814f-01aa75ed71a1.0006.03/DOC_1",
    "quote": "the consumer has not expressly requested performance to begin during the withdrawal period in accordance with Article 7(3) and Article 8(8)",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "The information duties are Article 6(1)(h) and (j). So the box alone is not enough: both notices must be there too."
   },
   {
    "topic": "extra-payments",
@@ -598,7 +601,7 @@
   },
   {
    "topic": "renewal-consent",
-   "rule": "A free trial that turns into a paid subscription needs a clear and explicit warning of the later payment when the contract is made; then withdrawal exists only once, at the start.",
+   "rule": "A free trial that turns into a paid subscription needs a clear and explicit warning of the later payment when the contract is made. Then the right to withdraw exists once, at the start; without the warning a new one starts when the paid period begins.",
    "applies_to": "Traders selling to consumers in the EU or EEA of subscriptions",
    "law": "Court of Justice of the EU, C-565/22 Sofatutor, 5 October 2023",
    "article": "operative part",
@@ -619,7 +622,7 @@
    "url": "http://publications.europa.eu/resource/cellar/82067e60-3e52-11f1-814f-01aa75ed71a1.0006.03/DOC_1",
    "quote": "if the contract is of indeterminate duration or is to be extended automatically, the conditions for terminating the contract",
    "read": "2026-12-29",
-   "note": "Practice, not law: put price after the trial, date of the first charge and renewal next to the pay button."
+   "note": "Practice, not law: put price after the trial, date of the first charge and renewal next to the pay button. The same information must stand directly before the button of an online order with a duty to pay (Article 8(2))."
   },
   {
    "topic": "withdrawal-of-consent",
@@ -632,7 +635,7 @@
    "url": "http://publications.europa.eu/resource/cellar/82067e60-3e52-11f1-814f-01aa75ed71a1.0006.03/DOC_1",
    "quote": "That confirmation function shall be labelled in an easily legible manner, and only with the words ‘confirm withdrawal’ or with an unambiguous corresponding formulation.",
    "read": "2026-12-29",
-   "note": "This is withdrawal from a contract, different from withdrawal of a GDPR consent. The trader then sends an acknowledgement with date and time on a durable medium (11a(4))."
+   "note": "The form collects the name, the contract and where to send the acknowledgement (11a(2)); the function must be easy to find for the whole withdrawal period (11a(1)). The trader then sends an acknowledgement with date and time on a durable medium (11a(4)). This is not the withdrawal of a GDPR consent."
   },
   {
    "topic": "terms-acceptance",
@@ -708,7 +711,7 @@
    "url": "http://publications.europa.eu/resource/cellar/6def8269-d337-4373-83c1-8c57678fc93f.0006.03/DOC_3",
    "quote": "for the purposes of direct marketing may be allowed only in respect of subscribers or users who have given their prior consent",
    "read": "2026-12-29",
-   "note": "«Electronic mail» in Article 2(h) covers any text, voice, sound or image message stored until collected. The separate box follows from GDPR Articles 4(11) and 7(2)."
+   "note": "«Electronic mail» in Article 2(h) covers any text, voice, sound or image message stored until collected. The separate box follows from GDPR Articles 4(11) and 7(2). It protects natural persons (13(5)); for companies each country decides. For app push messages see the Danish authority’s entries under the same topic."
   },
   {
    "topic": "marketing-consent",
@@ -721,11 +724,11 @@
    "url": "http://publications.europa.eu/resource/cellar/6def8269-d337-4373-83c1-8c57678fc93f.0006.03/DOC_3",
    "quote": "customers clearly and distinctly are given the opportunity to object, free of charge and in an easy manner, to such use of electronic contact details at the time of their collection and on the occasion of each message",
    "read": "2026-12-29",
-   "note": "A box to say «no» (opt-out) belongs at collection. Some countries limit this to email or add conditions: see the country files."
+   "note": "A box to say «no» (opt-out) belongs at collection. Some countries limit this to email or add conditions: see the country files. SMS counts as electronic mail (recital 40)."
   },
   {
    "topic": "marketing-consent",
-   "rule": "A free account with a newsletter can count as a sale for the own-customer rule, and then no separate GDPR legal basis is needed.",
+   "rule": "A free account that leads to a paid offer, as on a news site, can count as a sale for the own-customer rule. If all the conditions of Article 13(2) are met, no separate GDPR legal basis is needed.",
    "applies_to": "Publishers and freemium services",
    "law": "Court of Justice of the EU, C-654/23 Inteligo Media, 13 November 2025",
    "article": "operative part 1-2",
@@ -770,7 +773,8 @@
    "source": "regulator",
    "url": "https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_202005_consent_en.pdf",
    "quote": "access to services and functionalities must not be made conditional on the consent of a user to the storing of information",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "An equivalent service from the same company, without that consent, makes the choice real (para 37). Pointing to another company’s service does not (para 38)."
   },
   {
    "topic": "granularity",
@@ -831,7 +835,8 @@
    "source": "official",
    "url": "http://publications.europa.eu/resource/cellar/6a1e14d9-907e-11ef-a130-01aa75ed71a1.0007.02/DOC_2",
    "quote": "A qualified electronic signature shall have the equivalent legal effect of a handwritten signature.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "One based on a qualified certificate issued in one Member State is recognised in all the others (24a(1))."
   },
   {
    "topic": "signature-levels",
@@ -1008,7 +1013,7 @@
    "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2018_4031",
    "quote": "the setting up of such a mandate is subject to strong customer authentication",
    "read": "2026-12-29",
-   "note": "Q&A answer, not binding law. It says how the payer is authenticated; what the customer agrees to (amount, frequency, end) still has to be shown."
+   "note": "Q&A answer, not binding law. It says how the payer is authenticated; what the customer agrees to (amount, frequency, end) still has to be shown. The answer was prepared by the European Commission."
   },
   {
    "topic": "sepa-mandate",
@@ -1021,7 +1026,7 @@
    "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2019_4664",
    "quote": "without the direct involvement of the payer’s PSP are not subject to SCA",
    "read": "2026-12-29",
-   "note": "Q&A answer, not binding law. Check the answer again when the new Payment Services Regulation applies."
+   "note": "Q&A answer, not binding law. Check the answer again when the new Payment Services Regulation applies. The answer was prepared by the European Commission."
   },
   {
    "topic": "national-signature",
@@ -1038,7 +1043,7 @@
   },
   {
    "topic": "national-signature",
-   "rule": "Italy: contracts of Article 1350(1)–(12) Civil Code (real estate and similar) need a qualified or digital signature, or are void. Other acts for which law requires writing accept an advanced signature.",
+   "rule": "Italy: contracts of Article 1350(1)–(12) Civil Code (real estate and similar) need a qualified or digital signature, or are void. Other acts for which a law requires writing also accept an advanced signature, or a process with prior online identification that follows the AgID rules.",
    "applies_to": "Anyone contracting under Italian law",
    "law": "Codice dell’amministrazione digitale, D.Lgs. 82/2005 (Italy)",
    "article": "21(2-bis)",
@@ -1050,7 +1055,7 @@
   },
   {
    "topic": "onerous-clauses",
-   "rule": "Italy: in standard terms, harsh clauses (liability limits, unilateral withdrawal, forum, arbitration, tacit renewal, forfeitures) have no effect unless specifically approved in writing.",
+   "rule": "Italy: in standard terms, harsh clauses (limits on liability, withdrawal from or suspension of the contract, forfeitures, limits on objections or on dealing with others, tacit renewal, arbitration, forum) have no effect unless specifically approved in writing.",
    "applies_to": "Whoever writes standard terms under Italian law, also towards businesses",
    "law": "Codice civile (Italy), R.D. 262/1942",
    "article": "1341(2)",
@@ -1063,16 +1068,16 @@
   },
   {
    "topic": "onerous-clauses",
-   "rule": "Italy, business contracts online: a tick, even a second dedicated tick, does not approve a harsh clause. It needs its own step signed electronically; the Court names an OTP by SMS or email as the usual way.",
+   "rule": "Italy, standard terms between businesses online: a tick, even one beside the clause, does not approve a harsh clause. It takes a form of its own on the way to the contract, signed electronically. A simple electronic signature is enough, as a rule with a code sent by SMS or email.",
    "applies_to": "Online contracts between professionals under Italian law",
    "law": "Corte di Cassazione, sez. III, ord. 20945 of 20 June 2026",
    "article": "principle 2",
    "status": "in force",
-   "source": "secondary",
-   "url": "https://www.studiocarcaterra.it/2026/08/contratti-online-la-semplice-spunta-non-basta-per-approvare-le-clausole-vessatorie-cass-20945-2026/",
+   "source": "court",
+   "url": "https://www.italgiure.giustizia.it/xway/application/nif/clean/hc.dll?verbo=attach&db=snciv&id=./20260620/snciv@s30@a2026@n20945@tO.clean.pdf",
    "quote": "non essendo di per sé sufficiente la mera “spunta” (o “flaggatura”) della casella corrispondente alla clausola stessa",
    "read": "2026-12-29",
-   "note": "Full text of the order reproduced on a law firm site; the Court’s own database was not opened. Valid for contracts without a form required under penalty of nullity. The clauses may be grouped if specifically listed."
+   "note": "Read on the Court’s own site. No advanced or qualified signature is asked, unless a law wants the contract itself in writing or it is void. Harsh clauses may be grouped if each is recalled. One order of one section: earlier lower courts accepted the tick. Consumer rules were not in play."
   },
   {
    "topic": "terms-acceptance",
@@ -1110,11 +1115,11 @@
    "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=5&art.flagTipoArticolo=0&art.codiceRedazionale=13A04284&art.idArticolo=57&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2013-05-21&art.progressivo=0",
    "quote": "identificare in modo certo l'utente tramite un valido documento di riconoscimento",
    "read": "2026-12-29",
-   "note": "Since 2020 identity may also be checked with SPID at two factors, with notified eID, or with the bank’s own strong credentials (Article 27 D.L. 76/2020)."
+   "note": "Since 2020 identity may also be checked with SPID at two factors, with notified eID, or with the bank’s own strong credentials (Article 27 D.L. 76/2020). Public bodies need no insurance (57(4)); health staff may take the acceptance by word of mouth (57(5))."
   },
   {
    "topic": "national-signature",
-   "rule": "Italy: a contract sold by phone binds the consumer only after signing the offer or accepting it in writing; electronically, with an electronic signature.",
+   "rule": "Italy: after a sales call the trader confirms the offer in writing. The consumer is bound only after signing it or accepting in writing (an electronic signature works), and only if they first confirmed that they received the document with all the terms.",
    "applies_to": "Traders calling consumers in Italy",
    "law": "Codice del consumo, D.Lgs. 206/2005 (Italy)",
    "article": "51(6)",
@@ -1122,11 +1127,12 @@
    "source": "official",
    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art51!vig=2026-12-29",
    "quote": "il quale è vincolato solo dopo aver firmato l'offerta o dopo averla accettata per iscritto",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "The confirmations may be on a durable medium, such as email, if the consumer agrees."
   },
   {
    "topic": "national-signature",
-   "rule": "Italy: consumer credit contracts are on paper or durable medium meeting written form; when several contracts are offered, consent is taken separately for each, in separate documents.",
+   "rule": "Italy: consumer credit contracts are on paper or a durable medium that meets written form. When several contracts that need writing are offered together, consent is taken separately for each, in separate documents.",
    "applies_to": "Lenders and credit brokers in Italy",
    "law": "Testo unico bancario, D.Lgs. 385/1993 (Italy)",
    "article": "125-bis(3)",
@@ -1134,7 +1140,8 @@
    "source": "official",
    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art125bis!vig=2026-12-29",
    "quote": "il consenso del consumatore va acquisito distintamente per ciascun contratto attraverso documenti separati",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Linked contracts, such as the purchase that the credit pays for (Article 121(1)(d)), are left out of the separate-document rule."
   },
   {
    "topic": "national-signature",
@@ -1184,11 +1191,12 @@
    "source": "official",
    "url": "https://www.gesetze-im-internet.de/bgb/__305.html",
    "quote": "wenn die andere Vertragspartei mit ihrer Geltung einverstanden ist",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Where pointing them out in person is disproportionately hard, a clearly visible notice at the place where the contract is made is enough."
   },
   {
    "topic": "renewal-consent",
-   "rule": "Germany: a cancellation button «cancel contracts here» leads to a confirmation page with a button «cancel now», always reachable. Nothing more than the listed details may be asked.",
+   "rule": "Germany: online subscriptions for consumers need a button «cancel contracts here», always reachable, that opens a page asking for the details listed in the law, with a button «cancel now».",
    "applies_to": "Traders with online subscriptions for consumers in Germany",
    "law": "Bürgerliches Gesetzbuch (Germany)",
    "article": "312k(2)",
@@ -1197,7 +1205,7 @@
    "url": "https://www.gesetze-im-internet.de/bgb/__312k.html",
    "quote": "Die Kündigungsschaltfläche muss gut lesbar mit nichts anderem als den Wörtern „Verträge hier kündigen“ oder mit einer entsprechenden eindeutigen Formulierung beschriftet sein",
    "read": "2026-12-29",
-   "note": "Without the buttons the consumer may end the contract at any time without notice (§ 312k(6)). This is ending a contract, not the 14-day withdrawal."
+   "note": "Without the buttons the consumer may end the contract at any time without notice (§ 312k(6)). Financial services and contracts whose cancellation needs a stricter form are out (§ 312k(1)). This is ending a contract, not the 14-day withdrawal."
   },
   {
    "topic": "national-signature",
@@ -1286,7 +1294,7 @@
    "url": "https://www.homepagejuridica.pt/legislacao/destaques-do-diario-da-republica/8647-decreto-lei-n-12-2021-de-9-de-fevereiro",
    "quote": "A aposição de uma assinatura eletrónica qualificada a um documento eletrónico equivale à assinatura autógrafa dos documentos com forma escrita sobre suporte de papel",
    "read": "2026-12-29",
-   "note": "Copy of the official journal text on a legal site; the official PDF is encrypted and could not be read by the checker. Later amendments not checked."
+   "note": "Copy of the official journal text on a legal site; the official PDF is encrypted and could not be read by the checker. Later amendments not checked. The consolidated copy of the Lisbon public prosecutor’s office was searched and this act was not found there."
   },
   {
    "topic": "national-signature",
@@ -1299,7 +1307,7 @@
    "url": "https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel",
    "quote": "que l'exigence d'une mention écrite de la main de celui qui s'oblige peut être satisfaite par tout procédé garantissant que la mention émane de ce dernier",
    "read": "2026-12-29",
-   "note": "Court cases are open on what a disputed simple signature proves; the article itself refers to Article 3(10) and 3(12) of eIDAS."
+   "note": "If there are practical obstacles, courts may set the rule aside for real estate, family and inheritance, guarantees by private persons, and contracts that need a court or public authority (Article XII.16). The article itself refers to Article 3(10) and 3(12) of eIDAS."
   },
   {
    "topic": "national-signature",
@@ -1322,10 +1330,10 @@
    "article": "1322-1, 1326",
    "status": "in force",
    "source": "official",
-   "url": "https://legilux.public.lu/filestore/eli/etat/leg/code/civil/20240801/fr/pdf/eli-etat-leg-code-civil-20240801-fr-pdf.pdf",
+   "url": "https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20261201/fr/pdf/eli-etat-leg-code-civil-20261201-fr-pdf.pdf",
    "quote": "Cette mention doit être écrite de sa main ou être revêtue spécifiquement d’une signature électronique",
    "read": "2026-12-29",
-   "note": "Official consolidated text at 1 August 2024, the latest that could be opened. Useful where a member signs an IOU or a debt acknowledgement."
+   "note": "Official consolidated text at 1 December 2026. Useful where a member signs an IOU or a debt acknowledgement."
   },
   {
    "topic": "national-signature",
@@ -1353,16 +1361,16 @@
   },
   {
    "topic": "national-signature",
-   "rule": "Cyprus: a qualified electronic signature equals a handwritten one; simple and advanced ones are admissible evidence, weighed by the court. No Cypriot case was known to the authors.",
+   "rule": "Cyprus: a qualified electronic signature equals a handwritten one. Simple and advanced ones are admissible as evidence before courts (9(1)) and public bodies (9(2)); the judge weighs them.",
    "applies_to": "Anyone contracting under the law of Cyprus",
    "law": "Law 55(I)/2018 (Cyprus)",
    "article": "9(2), 9(3)",
    "status": "in force",
-   "source": "secondary",
-   "url": "https://ldlaw.com.cy/wp-content/uploads/2020/04/Has-covid-19-highlighted-the-need-to-introduce-electronic-signatures-in-everyday-business-final.pdf",
-   "quote": "electronic signature has the equivalent legal effect of a handwritten signature",
+   "source": "official",
+   "url": "https://dec.dmrid.gov.cy/dmrid/dec/ws_dec.nsf/365A7C3A1CB40C33C22584F500402C4A/$file/55%CE%99_2018-%CE%9D%CF%8C%CE%BC%CE%BF%CF%82_2018.pdf",
+   "quote": "Εγκεκριμένη ηλεκτρονική υπογραφή έχει ισοδύναμη νομική ισχύ με την ιδιόχειρη υπογραφή",
    "read": "2026-12-29",
-   "note": "Law firm summary; the official text site refused the request."
+   "note": "Text as published in the Official Gazette of 13 June 2018; later amendments not checked."
   },
   {
    "topic": "national-signature",
@@ -1416,7 +1424,7 @@
   },
   {
    "topic": "national-signature",
-   "rule": "Hungary: a statement counts as written if its form allows unchanged recall of the content and identifies the person and the time. A signed electronic private document always counts.",
+   "rule": "Hungary: a written statement is valid when signed (6:7(2)). It also counts as written if its form allows unchanged recall of the content and identifies the person and the time.",
    "applies_to": "Anyone contracting under the law of Hungary",
    "law": "Polgári Törvénykönyv, Act V of 2013 (Hungary)",
    "article": "6:7(3)",
@@ -1429,7 +1437,7 @@
   },
   {
    "topic": "national-signature",
-   "rule": "Slovenia: electronic form equals written form if the data stay accessible and fit for later use. Real estate, wills, marriage property and notarial acts are excluded.",
+   "rule": "Slovenia: electronic form equals written form if the data stay accessible and fit for later use. Out: real estate, wills, marriage property, gifts on death, maintenance contracts, sales with retention of title, notarial acts.",
    "applies_to": "Anyone contracting under the law of Slovenia",
    "law": "Zakon o elektronskem poslovanju in elektronskem podpisu (Slovenia)",
    "article": "13",
@@ -1463,11 +1471,12 @@
    "source": "official",
    "url": "https://legislatie.just.ro/Public/DetaliiDocument/285178",
    "quote": "documentul electronic îndeplinește această cerință dacă a fost semnat cu o semnătură electronică calificată sau cu o semnătură electronică avansată",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "The separate document is signed by hand or with a qualified signature; between professionals an advanced one is enough."
   },
   {
    "topic": "onerous-clauses",
-   "rule": "Romania: harsh standard clauses (liability limits, tacit renewal, unilateral exit, forum, arbitration) have effect only if accepted expressly and in writing.",
+   "rule": "Romania: harsh standard clauses (limits on liability, one-sided exit or suspension, forfeitures, limits on objections or on dealing with others, tacit renewal, applicable law, arbitration, forum) have effect only if accepted expressly and in writing.",
    "applies_to": "Whoever writes standard terms under Romanian law, also between businesses",
    "law": "Codul civil (Romania)",
    "article": "1203",
@@ -1544,15 +1553,16 @@
   },
   {
    "topic": "national-signature",
-   "rule": "Sweden: no form for ordinary contracts was found; but to take back goods sold on credit the contract must carry the buyer’s handwritten or advanced electronic signature.",
+   "rule": "Sweden: no form for ordinary contracts was found. To ask the enforcement authority to take back goods sold on credit, the seller needs a document with the buyer’s handwritten or advanced electronic signature.",
    "applies_to": "Lenders and sellers on credit to consumers in Sweden",
-   "law": "Konsumentkreditlag (2010:1846) (Sweden)",
-   "article": "43",
+   "law": "Konsumentkreditlag (2026:1011) (Sweden)",
+   "article": "7 kap. 6 §",
    "status": "in force",
    "source": "official",
-   "url": "https://data.riksdagen.se/dokument/sfs-2010-1846.text",
-   "quote": "skrivits under av denne med en sådan avancerad elektronisk underskrift som avses i artikel 3",
-   "read": "2026-12-29"
+   "url": "https://data.riksdagen.se/dokument/sfs-2026-1011.text",
+   "quote": "Dokumentet ska ha undertecknats av köparen eller skrivits under av denne med en sådan avancerad elektronisk underskrift som avses i artikel 3",
+   "read": "2026-12-29",
+   "note": "In force since 20 November 2026. It replaced the act of 2010 (2010:1846, section 43), which still governs credit contracts made before that day."
   },
   {
    "topic": "national-signature",
@@ -1564,7 +1574,8 @@
    "source": "official",
    "url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2014/917/fin@20260527",
    "quote": "vaatimuksen täyttää myös sellainen sähköinen sopimus, jonka sisältöä ei voida yksipuolisesti muuttaa ja joka säilyy osapuolten saatavilla",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "If the law also asks for a signature, the rules on electronic signatures decide that part."
   },
   {
    "topic": "national-signature",
@@ -1589,7 +1600,8 @@
    "source": "official",
    "url": "https://lovdata.no/dokument/NL/lov/2020-12-18-146",
    "quote": "at det benyttes en betryggende autentiseringsmetode for å bekrefte inngåelse av en avtale med kunden",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Exceptions in 3-9(3): a customer may waive the requirements, and a provider may prove agreement in another way, but not for unsigned consumer credit or guarantees."
   },
   {
    "topic": "us-clickwrap",
@@ -1654,7 +1666,7 @@
   },
   {
    "topic": "us-clickwrap",
-   "rule": "There is no official checklist of design rules. A box that is ticked in advance beside «I agree» did not create an agreement.",
+   "rule": "There is no official checklist of design rules. A box already ticked beside «I understand and agree» did not bind the user: nothing on the screen said which action meant yes.",
    "applies_to": "US websites and apps (9th Circuit, applying California law)",
    "law": "Godun v. JustAnswer, No. 24-2095 (9th Cir. 15 April 2025)",
    "article": "discussion",
@@ -1663,7 +1675,7 @@
    "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2025/04/15/24-2095.pdf",
    "quote": "But we have not created a checklist for website designers.",
    "read": "2026-12-29",
-   "note": "The court adds that a box the user had to tick might have led to a different result."
+   "note": "A box or button that the user is asked to press as a sign of agreement would have led to a different analysis (footnote 6)."
   },
   {
    "topic": "us-esign",
@@ -1724,10 +1736,10 @@
    "article": "304(2)",
    "status": "in force",
    "source": "secondary",
-   "url": "https://helpx.adobe.com/legal/esignatures/regulations/united-states.html",
-   "quote": "UETA has since been adopted by 49 states, the District of Columbia, Puerto Rico, and the U.S. Virgin Islands. However, one state—New York—has not adopted UETA",
+   "url": "https://www.nycbar.org/reports/modernizing-new-york-electronic-signatures-esra-ueta/",
+   "quote": "New York is the only state that has not adopted the Uniform Electronic Transactions Act (UETA)",
    "read": "2026-12-29",
-   "note": "A vendor’s legal guide. The official text of section 304 and the official adoption list could not be opened by the checker."
+   "note": "Report of the New York City Bar Association, January 2026. The official text of section 304 refused the request, so the law itself was not read."
   },
   {
    "topic": "us-negative-option",
@@ -1765,11 +1777,11 @@
    "url": "https://california.public.law/codes/ca_bus_and_prof_code_section_17602",
    "quote": "Fail to maintain verification of the consumer’s affirmative consent for at least three years, or one year after the contract is terminated, whichever period is longer.",
    "read": "2026-12-29",
-   "note": "The official site refused the request (403)."
+   "note": "The renewal terms must also stand close to the request for consent (17602(a)(1)), and nothing in the contract may contradict or weaken that consent (17602(a)(5)). The official site refused the request (403): private copy."
   },
   {
    "topic": "us-sms-consent",
-   "rule": "Marketing calls or texts sent with automated dialling need a signed written agreement (an electronic signature is fine) with the number, a clear disclosure, and the statement that it is not a condition of purchase.",
+   "rule": "Marketing texts and calls sent with an autodialler, and calls with an artificial or recorded voice, need a signed written agreement (an electronic signature is fine) with the number, a clear disclosure, and the statement that it is not a condition of purchase.",
    "applies_to": "Senders of automated marketing texts and calls to US numbers",
    "law": "FCC rules on the Telephone Consumer Protection Act, 47 CFR 64.1200",
    "article": "64.1200(f)(9)",
@@ -1827,7 +1839,7 @@
    "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312",
    "quote": "Providing a consent form to be signed by the parent and returned to the operator by postal mail, facsimile, or electronic scan",
    "read": "2026-12-29",
-   "note": "Email plus and text plus work only if the data is not disclosed. A box where the child says «my parent agrees» is not on the list."
+   "note": "The list is not closed: any method reasonably designed to make sure that it is the parent works (312.5(b)(1)). Email plus and text plus work only if the data is not disclosed. A box where the child says «my parent agrees» is not on the list."
   },
   {
    "topic": "us-biometric-release",
@@ -1891,7 +1903,7 @@
    "url": "https://datenschutz.hessen.de/datenschutz/gesundheitswesen/die-haeufigsten-fehler-bei-der-anwendung-des-art-13-ds-gvo-im-gesundheitsbereich",
    "quote": "eine Annahmepflicht besteht für den Betroffenen nicht",
    "read": "2026-12-29",
-   "note": "Thuringia’s authority says the same for public bodies: no signature and no «I have received the notice» line on forms (tlfdi.de, notes on information duties, section 8). «I accept the privacy policy» is wrong twice: nothing is accepted, and it looks like a consent."
+   "note": "«I accept the privacy policy» is wrong twice: nothing is accepted, and it looks like a consent."
   },
   {
    "topic": "cookies-banner",
@@ -1904,7 +1916,7 @@
    "url": "https://www.cnil.fr/sites/cnil/files/2025-05/recommendation-mobiles-app.pdf",
    "quote": "the request for permission does not necessarily lead to a valid consent under the GDPR or Article 82 of the French Data Protection Act",
    "read": "2026-12-29",
-   "note": "The document says nothing on push notifications."
+   "note": "On push notifications the document only advises to keep personal details out of the text shown; it does not say whether marketing by push needs consent."
   },
   {
    "topic": "explicit-consent",
@@ -1916,7 +1928,8 @@
    "source": "regulator",
    "url": "https://www.edpb.europa.eu/sites/default/files/files/file1/edpb_guidelines_201903_video_devices_en_0.pdf",
    "quote": "the controller must always offer an alternative way to access the building, without biometric processing, such as badges or keys",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "This is the minimum, not a green light. The scan must also be necessary: at a gym, authorities in Italy (decision 127 of 2012) and Spain (guide of November 2023) found that a badge, a code or an app does the job."
   },
   {
    "topic": "granularity",
@@ -1984,7 +1997,7 @@
   },
   {
    "topic": "renewal-consent",
-   "rule": "A price rise needs a valid reason written in the contract and, for services, a right to leave if it is too high. A new tick does not repair a clause that gives a free hand.",
+   "rule": "A clause to raise the price or change the terms is suspect, unless it gives a valid reason, or the contract has no end date and the consumer gets reasonable notice and can leave. If the new price is too high they must be able to leave. A new tick repairs nothing.",
    "applies_to": "Businesses with consumer subscriptions in the EU",
    "law": "Council Directive 93/13/EEC on unfair terms in consumer contracts",
    "article": "annex 1(j), 1(l)",
@@ -1993,7 +2006,7 @@
    "url": "http://publications.europa.eu/resource/cellar/ca4536e5-e274-11ec-a534-01aa75ed71a1.0007.02/DOC_1",
    "quote": "enabling the seller or supplier to alter the terms of the contract unilaterally without a valid reason which is specified in the contract",
    "read": "2026-12-29",
-   "note": "Whether silence can count as agreement to the new price is for national law. Practice, not law: ask for a clear yes, and otherwise keep the old price or end the contract."
+   "note": "Indicative list. Price indexation is fine if the method is described openly (annex 2(b), 2(d)). Whether silence can count as agreement to the new price is for national law. Practice, not law: ask for a clear yes, and otherwise keep the old price or end the contract."
   },
   {
    "topic": "terms-acceptance",
@@ -2003,21 +2016,23 @@
    "article": "14(1)-(2)",
    "status": "in force",
    "source": "official",
-   "url": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng",
+   "url": "http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1",
    "quote": "shall inform the recipients of the service of any significant change to the terms and conditions",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "A service aimed mainly at children, or used mostly by them, explains the terms in words that children understand (14(3))."
   },
   {
    "topic": "b2b-terms",
-   "rule": "Platforms must tell their business users of changes to the terms on a durable medium at least 15 days before. The business user can waive the wait by a written statement or a clear action.",
+   "rule": "Platforms tell their business users of changes to the terms on a durable medium at least 15 days before, longer if they must adapt their systems. The business user may leave, or waive the wait by a written statement or a clear action.",
    "applies_to": "Online marketplaces, booking platforms and app stores with business users in the EU",
    "law": "Regulation (EU) 2019/1150, platform to business",
    "article": "3(2)",
    "status": "in force",
    "source": "official",
-   "url": "https://eur-lex.europa.eu/eli/reg/2019/1150/oj/eng",
+   "url": "http://publications.europa.eu/resource/cellar/6c6c2c06-a3b4-11e9-9d01-01aa75ed71a1.0006.03/DOC_1",
    "quote": "either by means of a written statement or a clear affirmative action, waive the notice period",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Changes made without this notice are void (3(3)). Offering new goods or services during the wait counts as a waiver, except where the change forces significant technical work. Exceptions: a legal duty, or fraud and similar dangers (3(4))."
   },
   {
    "topic": "consent-general",
@@ -2047,7 +2062,7 @@
   },
   {
    "topic": "withdrawal-of-consent",
-   "rule": "When a person withdraws consent, or the data is no longer needed, erase it without undue delay unless another legal ground covers it. The article names no form, no signature and no reason to give.",
+   "rule": "When a person withdraws consent and nothing else justifies the use, or the data is no longer needed, erase it without undue delay. The article names no form, no signature and no reason to give.",
    "applies_to": "Controllers processing personal data of people in the EEA",
    "law": "GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04)",
    "article": "17(1)",
@@ -2056,7 +2071,335 @@
    "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
    "quote": "the data subject withdraws consent on which the processing is based according to point (a) of Article 6(1), or point (a) of Article 9(2), and where there is no other legal ground for the processing",
    "read": "2026-12-29",
-   "note": "Keep what a law requires (invoices) and what claims need. Practice, not law: a «delete account» button in the app, with one confirmation."
+   "note": "Exceptions: a legal duty to keep (invoices), legal claims and a few more (17(3)). Data collected from a child for an online service: 17(1)(f). Practice, not law: a «delete account» button in the app, with one confirmation."
+  },
+  {
+   "topic": "withdrawal-of-consent",
+   "rule": "When a person takes a consent back, stop that use of the data. What was done before stays lawful. If no other legal basis covers keeping the data, delete it.",
+   "applies_to": "Anyone relying on consent in the EU or EEA",
+   "law": "EDPB Guidelines 05/2020 on consent, v1.1",
+   "article": "para 117",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_202005_consent_en.pdf",
+   "quote": "the controller must stop the processing actions concerned. If there is no other lawful basis justifying the processing (e.g. further storage) of the data, they should be deleted by the controller",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "withdrawal-of-consent",
+   "rule": "Taking back a consent does not touch data you use for the contract. Decide from the start which data serves which purpose, and on which basis, so that you know what to stop and what to keep.",
+   "applies_to": "Anyone relying on consent in the EU or EEA",
+   "law": "EDPB Guidelines 05/2020 on consent, v1.1",
+   "article": "para 118",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_202005_consent_en.pdf",
+   "quote": "a withdrawal of consent does not mean a controller must erase data that are processed for a purpose that is based on the performance of the contract with the data subject",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "withdrawal-of-consent",
+   "rule": "Do not wait for a deletion request: after a consent is taken back, check on your own whether the data can still be kept, and delete it if no other purpose justifies it.",
+   "applies_to": "Anyone relying on consent in the EU or EEA",
+   "law": "EDPB Guidelines 05/2020 on consent, v1.1",
+   "article": "para 119",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_202005_consent_en.pdf",
+   "quote": "Controllers are obliged to assess whether continued processing of the data in question is appropriate, even in the absence of an erasure request by the data subject",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "withdrawal-of-consent",
+   "rule": "After a consent is taken back, do not go on with the same use under another name. Another legal basis cannot be swapped in quietly; a new basis has to be told to the person.",
+   "applies_to": "Anyone relying on consent in the EU or EEA",
+   "law": "EDPB Guidelines 05/2020 on consent, v1.1",
+   "article": "para 120, 123",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_202005_consent_en.pdf",
+   "quote": "they cannot silently migrate from consent (which is withdrawn) to this other lawful basis … the controller cannot swap from consent to other lawful bases",
+   "read": "2026-12-29",
+   "note": "Paragraph 122 calls it fundamentally unfair to ask for consent while really relying on something else."
+  },
+  {
+   "topic": "consent-general",
+   "rule": "Scrolling or swiping through a page is never consent, whatever the banner says. It cannot be told apart from ordinary reading, and it cannot be taken back as easily.",
+   "applies_to": "Websites and apps",
+   "law": "EDPB Guidelines 05/2020 on consent, v1.1",
+   "article": "para 86, example 16",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_202005_consent_en.pdf",
+   "quote": "actions such as scrolling or swiping through a webpage or similar user activity will not under any circumstances satisfy the requirement of a clear and affirmative action",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "parental-consent",
+   "rule": "Where a parent must agree, make reasonable efforts to check that the yes really comes from the parent, with the technology available.",
+   "applies_to": "Online services offered to children",
+   "law": "GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04)",
+   "article": "8(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "The controller shall make reasonable efforts to verify in such cases that consent is given or authorised by the holder of parental responsibility over the child, taking into consideration available technology",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "profiling-consent",
+   "rule": "Decisions made only by a machine may not use health, biometric or other special data, unless the person gave explicit consent or a law allows it for a substantial public interest, with safeguards.",
+   "applies_to": "Controllers using solely automated decisions",
+   "law": "GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04)",
+   "article": "22(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "shall not be based on special categories of personal data referred to in Article 9(1), unless point (a) or (g) of Article 9(2) applies",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "immediate-performance",
+   "rule": "Where the line is: a digital service has an offer that moves, for example it adapts to what the person watches or recommends content. A stable supply of fixed content is digital content, even if it lasts for months. Streaming or download, and the duration, do not decide.",
+   "applies_to": "Sellers of apps, streaming, online courses and downloads to consumers in the EU or EEA",
+   "law": "Court of Justice of the EU, C-234/25 Sky Österreich, 9 July 2026",
+   "article": "para 38-39",
+   "status": "in force",
+   "source": "court",
+   "url": "http://publications.europa.eu/resource/cellar/25fff179-7b70-11f1-bf5e-01aa75ed71a1.0005.01/DOC_1",
+   "quote": "the supply of a ‘digital service’ is necessarily defined by the dynamic nature of the offering proposed by the trader concerned, which goes beyond the mere stable and, as the case may be, continuous provision of specific content",
+   "read": "2026-12-29",
+   "note": "The exception for digital content is read strictly (para 40). Our reading, not the Court’s words: a fixed set of recorded lessons looks like content; with a tutor, live classes, updates or recommendations it is a service. If in doubt, treat it as a service."
+  },
+  {
+   "topic": "immediate-performance",
+   "rule": "A consumer who withdraws from a streaming subscription after asking to start pays a fair part of the price. It need not follow the days alone: the value of what was made available and watched can count.",
+   "applies_to": "Sellers of streaming and content subscriptions to consumers in the EU or EEA",
+   "law": "Court of Justice of the EU, C-234/25 Sky Österreich, 9 July 2026",
+   "article": "para 50-52",
+   "status": "in force",
+   "source": "court",
+   "url": "http://publications.europa.eu/resource/cellar/25fff179-7b70-11f1-bf5e-01aa75ed71a1.0005.01/DOC_1",
+   "quote": "The trader concerned may therefore also determine the amount of compensation on the basis, inter alia, of the economic value of the content which, in the context of that consumer’s subscription, was made available to and viewed by that consumer during that period",
+   "read": "2026-12-29",
+   "note": "By the days is still the normal way (para 50). The amount must be in proportion to the whole contract, and follows the market value where the price is excessive (Article 14(3))."
+  },
+  {
+   "topic": "immediate-performance",
+   "rule": "For a download, a film or an e-book, one box ticked by the consumer with one sentence can cover the consent to start and the loss of the right. A pre-ticked box or accepting the terms is not enough. The confirmation of the contract must repeat it.",
+   "applies_to": "Traders selling digital content to consumers in the EU or EEA",
+   "law": "Commission Guidance on Directive 2011/83/EU (OJ C 525, 29.12.2021)",
+   "article": "section 5.7",
+   "status": "in force",
+   "source": "regulator",
+   "url": "http://publications.europa.eu/resource/cellar/a5f87ef3-6849-11ec-9136-01aa75ed71a1.0006.03/DOC_1",
+   "quote": "I hereby consent to immediate performance of the contract and acknowledge that I will lose my right of withdrawal from the contract once the download or streaming of the digital content has begun",
+   "read": "2026-12-29",
+   "note": "Guidance, not law. The right is lost only when the download or stream really starts. The word «streaming» here is for single films or files: a changing subscription is a service (C-234/25)."
+  },
+  {
+   "topic": "extra-payments",
+   "rule": "If an app, a file or an online service will lack something a buyer can normally expect (updates, compatibility, a function), tell the consumer exactly what, and get a separate, express yes to that point. A line in the terms does not do it.",
+   "applies_to": "Sellers of digital content and services to consumers in the EU or EEA",
+   "law": "Directive (EU) 2019/770 on digital content and digital services",
+   "article": "8(5)",
+   "status": "in force",
+   "source": "official",
+   "url": "http://publications.europa.eu/resource/cellar/c426ed23-7c64-11e9-9f05-01aa75ed71a1.0006.03/DOC_1",
+   "quote": "the consumer was specifically informed that a particular characteristic of the digital content or digital service was deviating from the objective requirements for conformity laid down in paragraph 1 or 2 and the consumer expressly and separately accepted that deviation when concluding the contract",
+   "read": "2026-12-29",
+   "note": "In practice a box of its own (practice, not law). The last sentence of the rule follows from «separately»."
+  },
+  {
+   "topic": "extra-payments",
+   "rule": "Goods sold with a known flaw or without a normal quality (a display item, a used treadmill with worn parts): name the point and get a separate, express yes from the consumer when they buy.",
+   "applies_to": "Sellers of goods to consumers in the EU or EEA",
+   "law": "Directive (EU) 2019/771 on the sale of goods (consolidated 31 July 2026)",
+   "article": "7(5)",
+   "status": "in force",
+   "source": "official",
+   "url": "http://publications.europa.eu/resource/cellar/9fb0f204-640a-11f1-9b18-01aa75ed71a1.0007.02/DOC_1",
+   "quote": "the consumer was specifically informed that a particular characteristic of the goods was deviating from the objective requirements for conformity laid down in paragraph 1 or 3 and the consumer expressly and separately accepted that deviation when concluding the sales contract",
+   "read": "2026-12-29",
+   "note": "The examples are ours."
+  },
+  {
+   "topic": "marketing-consent",
+   "rule": "Denmark’s consumer authority: a marketing push message from an app is «electronic mail», so it needs consent beforehand. The phone’s general permission for push messages is not that consent. With a free app the own-customer exception did not apply either: nothing had been sold.",
+   "applies_to": "Apps that send marketing push messages to people in Denmark",
+   "law": "Danish Consumer Ombudsman, case 18/05121, push messages, 12 September 2018",
+   "article": "decision",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://forbrugerombudsmanden.dk/find-sager/sager/markedsfoeringsloven/sager-efter-markedsfoeringsloven/spam/push-beskeder-er-omfattet-af-markedsfoeringslovens-spam-forbud",
+   "quote": "En generisk tilladelse til at modtage push-beskeder i telefonens indstillinger opfylder ikke kravet til et sådan samtykke.",
+   "read": "2026-12-29",
+   "note": "The Danish law applies the definition of the ePrivacy Directive. In 2025 the EU Court accepted that a free account can count as a sale when it leads to a paid offer (C-654/23). For another view see the opinion of an academic under this topic."
+  },
+  {
+   "topic": "marketing-consent",
+   "rule": "Denmark, guide of December 2026: push messages, private messages and notifications inside an app are electronic mail, so marketing in them needs consent. A plain dot or number on a menu is not a message.",
+   "applies_to": "Apps with users in Denmark",
+   "law": "Danish Consumer Ombudsman, guide on spam (December 2026)",
+   "article": "section 5.1",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://forbrugerombudsmanden.dk/media/1czlccaz/spamvejledningen-2026.pdf",
+   "quote": "Push-beskeder fra apps er også elektronisk post, da sådanne beskeder gemmes, indtil de bliver åbnet",
+   "read": "2026-12-29",
+   "note": "The only authority found that names push. No text of the EDPB or of the authorities of France, Italy, Spain, Germany, the Netherlands, Sweden or Norway was found that says yes or no."
+  },
+  {
+   "topic": "marketing-consent",
+   "rule": "The EU Court reads the ban on unwanted electronic marketing broadly and as technology evolves: the list of channels in Article 13(1) is not closed. Adverts dressed as emails in a free mailbox needed consent.",
+   "applies_to": "Anyone sending marketing to people in the EU or EEA",
+   "law": "Court of Justice of the EU, C-102/20 StWL, 25 November 2021",
+   "article": "para 38-39",
+   "status": "in force",
+   "source": "court",
+   "url": "http://publications.europa.eu/resource/cellar/28a7836c-4dec-11ec-91ac-01aa75ed71a1.0006.05/DOC_1",
+   "quote": "it is necessary to adopt an interpretation that is broad, and evolving from a technological perspective, of the types of communication covered by that directive",
+   "read": "2026-12-29",
+   "note": "The judgment is about a mailbox, not about push messages. It supports the Danish reading; it does not settle it."
+  },
+  {
+   "topic": "explicit-consent",
+   "rule": "Spain’s authority: customers’ entry by fingerprint or face is never justified by the contract, and normally not by consent either. The processing is high risk and must first be strictly necessary, which it is not if a card, a code or an app does the job.",
+   "applies_to": "Gyms, clubs and buildings with biometric entry for customers in Spain",
+   "law": "AEPD, Guía sobre control de presencia mediante sistemas biométricos (November 2023)",
+   "article": "conclusions, access outside work",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.aepd.es/guias/guia-control-presencia-biometrico.pdf",
+   "quote": "la ejecución de un contrato no es una circunstancia que levanta la prohibición según el art.9.2 del RGPD. El consentimiento tampoco lo podrá ser, al resultar un tratamiento de alto riesgo",
+   "read": "2026-12-29",
+   "note": "The guide speaks of customers and users in general; it does not name gyms. The copy on the site is marked «EN REVISIÓN» (under review). It is the authority’s reading, not a statute."
+  },
+  {
+   "topic": "explicit-consent",
+   "rule": "Spain’s authority: staff consent never makes fingerprint or face clock-in lawful, and no Spanish statute was found that allows it. Use a card, a code or an app.",
+   "applies_to": "Employers in Spain",
+   "law": "AEPD, Guía sobre control de presencia mediante sistemas biométricos (November 2023)",
+   "article": "conclusions, access at work",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.aepd.es/guias/guia-control-presencia-biometrico.pdf",
+   "quote": "En el caso de registro de jornada o control de acceso en el ámbito laboral, el consentimiento no puede levantar la prohibición del tratamiento",
+   "read": "2026-12-29",
+   "note": "The copy on the site is marked «EN REVISIÓN» (under review)."
+  },
+  {
+   "topic": "sepa-mandate",
+   "rule": "Tell the debtor the amount and date before each direct debit: at least 14 calendar days before, unless you agreed another time with them. Put the shorter time in the mandate text or the contract.",
+   "applies_to": "Creditors collecting SEPA Core direct debits",
+   "law": "SEPA Direct Debit Core Scheme Rulebook 2025 v1.1 (European Payments Council, EPC016-06)",
+   "article": "section 4.3",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2025-10/EPC016-06%202025%20SDD%20Core%20Rulebook%20version%201.1.pdf",
+   "quote": "must be sent by the Creditor at the latest 14 Calendar Days before the Due Date unless another time-line is agreed between the Debtor and the Creditor",
+   "read": "2026-12-29",
+   "note": "Scheme rulebook: a contract rule, not a statute. Where to write the shorter time is practice."
+  },
+  {
+   "topic": "otp",
+   "rule": "Italy: an advanced signature set up by a business works only between that business and the person who signs. It cannot be reused to sign with somebody else.",
+   "applies_to": "Private businesses offering advanced signatures in Italy",
+   "law": "DPCM 22 February 2013, technical rules on advanced signatures (Italy)",
+   "article": "60",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=5&art.flagTipoArticolo=0&art.codiceRedazionale=13A04284&art.idArticolo=60&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2013-05-21&art.progressivo=0",
+   "quote": "e' utilizzabile limitatamente ai rapporti giuridici intercorrenti tra il sottoscrittore e il soggetto di cui all'art. 55, comma 2, lettera a)",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "national-signature",
+   "rule": "Czechia: private persons and businesses may sign with any type of electronic signature, the simple one included. Only public bodies and those acting for them must use more.",
+   "applies_to": "Anyone contracting under the law of Czechia",
+   "law": "Zákon č. 297/2016 Sb. on trust services (Czechia)",
+   "article": "7",
+   "status": "in force",
+   "source": "official",
+   "url": "https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2016%2F297%2F2026-01-01/fragmenty?cisloStranky=0",
+   "quote": "K podepisování elektronickým podpisem lze použít zaručený elektronický podpis, uznávaný elektronický podpis , případně jiný typ elektronického podpisu",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "national-signature",
+   "rule": "Sweden: a consumer is bound by a credit agreement only after an express yes to that agreement. The trader must also record it in a lasting form that the consumer can reach.",
+   "applies_to": "Lenders and sellers on credit to consumers in Sweden",
+   "law": "Konsumentkreditlag (2026:1011) (Sweden)",
+   "article": "4 kap. 1 §, 2 §",
+   "status": "in force",
+   "source": "official",
+   "url": "https://data.riksdagen.se/dokument/sfs-2026-1011.text",
+   "quote": "En konsument är bunden av ett kreditavtal eller ett avtal om en kompletterande tjänst till kreditavtalet endast om konsumenten uttryckligen samtyckt till att ingå avtalet",
+   "read": "2026-12-29",
+   "note": "In force since 20 November 2026. No signature is asked for the contract to bind."
+  },
+  {
+   "topic": "national-signature",
+   "rule": "Romania: a simple electronic signature equals a handwritten one if the act is worth less than half the gross minimum monthly wage, if the other side recognises it, for example by performing, or if two professionals agreed so.",
+   "applies_to": "Anyone contracting under the law of Romania",
+   "law": "Legea nr. 214/2024 (Romania)",
+   "article": "4(9)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/285178",
+   "quote": "Documentul electronic semnat cu semnătură electronică simplă produce aceleași efecte juridice ca un înscris semnat cu o semnătură olografă, în oricare dintre următoarele cazuri",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "national-signature",
+   "rule": "Denmark: an offer and its acceptance bind whoever gives them. The act names no form, so a click, an email or a word is enough unless a special law asks for more.",
+   "applies_to": "Anyone contracting under the law of Denmark",
+   "law": "Aftaleloven, LBK nr 193 af 02/03/2016 (Denmark)",
+   "article": "1",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.retsinformation.dk/eli/lta/2016/193/xml",
+   "quote": "Tilbud og svar på tilbud er bindende for afgiveren.",
+   "read": "2026-12-29",
+   "note": "That silence on form means freedom of form is our reading."
+  },
+  {
+   "topic": "terms-acceptance",
+   "rule": "Luxembourg: standard terms bind the other side only if they could know them when signing and if, in the circumstances, they must be taken to have accepted them.",
+   "applies_to": "Whoever writes standard terms under the law of Luxembourg",
+   "law": "Code civil (Luxembourg)",
+   "article": "1135-1",
+   "status": "in force",
+   "source": "official",
+   "url": "https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20261201/fr/pdf/eli-etat-leg-code-civil-20261201-fr-pdf.pdf",
+   "quote": "Les conditions générales d'un contrat préétablies par l'une des parties ne s'imposent à l'autre partie que si celle-ci a été en mesure de les connaître lors de la signature du contrat",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "signature-levels",
+   "rule": "The European Digital Identity Wallet must let every person sign with a qualified signature, free of charge. States may limit the free use to private purposes. Where a pen was needed, this is the tool to watch.",
+   "applies_to": "Anyone who needs qualified signatures from consumers in the EU",
+   "law": "Regulation (EU) No 910/2014, eIDAS (consolidated 18 October 2024)",
+   "article": "5a(5)(g)",
+   "status": "in force",
+   "source": "official",
+   "url": "http://publications.europa.eu/resource/cellar/6a1e14d9-907e-11ef-a130-01aa75ed71a1.0007.02/DOC_2",
+   "quote": "offer all natural persons the ability to sign by means of qualified electronic signatures by default and free of charge",
+   "read": "2026-12-29",
+   "note": "We did not check which countries already offer a wallet. Larger private services that must use strong login have to accept it 36 months after the implementing acts (5f(2))."
+  },
+  {
+   "topic": "us-esign",
+   "rule": "The Uniform Electronic Transactions Act counts 51 enactments, says the body that writes it. A New York lawyers’ report says that every other state and the District of Columbia have it.",
+   "applies_to": "Anyone signing electronically in the United States",
+   "law": "Uniform Law Commission, 2026 Guide to Uniform and Model Acts",
+   "article": "page 17",
+   "status": "in force",
+   "source": "secondary",
+   "url": "https://www.uniformlaws.org/HigherLogic/System/DownloadDocumentFile.ashx?DocumentFileKey=5f9eaef3-f7a5-d9a6-d8dd-cab9c54f32b6&forceDialog=0",
+   "quote": "UNIFORM ELECTRONIC TRANSACTIONS ACT (1999) Enactments .......51",
+   "read": "2026-12-29",
+   "note": "The guide gives the number and not the list, and the state laws themselves were not read. The text read as a model is the Washington one (RCW 1.80)."
   }
  ],
  "opinions": [
@@ -2100,8 +2443,8 @@
    "topic": "signature-levels",
    "question": "Can a click or a tick be an electronic signature at all?",
    "view": "The Court says no, but the eIDAS definition is deliberately neutral and broad. Whether the act can be traced to the person may depend on the whole process, such as earlier registration and identification, not only on the click.",
-   "author": "Giusella Finocchiaro",
-   "firm": "NT+ Diritto, Il Sole 24 Ore",
+   "author": "Giusella Finocchiaro, Laura Greco",
+   "firm": "Studio Legale Finocchiaro, in NT+ Diritto",
    "title": "Contratto telematico e approvazione delle clausole vessatorie, sul Point&click la Cassazione frena",
    "url": "https://ntplusdiritto.ilsole24ore.com/art/contratto-telematico-e-approvazione-clausole-vessatorie-pointclick-cassazione-frena-AI3YvQwD",
    "date": "30 giugno 2026",
@@ -2243,7 +2586,8 @@
    "title": "Push Notifications under E-Privacy Law: A Review and Outlook on the Interplay between Data Protection Law, E-Privacy Law and other Legal Acts",
    "url": "https://www.jipitec.eu/jipitec/article/download/423/426/2178",
    "date": "2025",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "disagrees_with": "Danish Consumer Ombudsman (case 18/05121)"
   }
  ],
  "none_found": [
@@ -2263,7 +2607,7 @@
    "looked_in": [
     "GDPR arts 12-14",
     "WP260 rev.01 transparency guidelines",
-    "Hessian and Thuringian authorities"
+    "Hessian authority"
    ],
    "note": "No text was found that demands a tick, a signature or an «I accept» for the privacy notice."
   },
@@ -2312,10 +2656,12 @@
    "topic": "marketing-consent",
    "looked_in": [
     "ePrivacy Directive arts 2(h), 13",
-    "CNIL mobile applications recommendation (English)",
-    "web search"
+    "EU Court case law on Article 13",
+    "EDPB guidelines",
+    "CNIL mobile applications recommendation",
+    "Garante, AEPD, DSK, ACM, Swedish and Norwegian authorities"
    ],
-   "note": "No EU court or authority was found that says whether a marketing push notification is «electronic mail». Open point. Practice, not law: a switch of its own in the app, off by default, on top of the phone’s permission."
+   "note": "Outside Denmark no authority was found that says whether a marketing push message is «electronic mail», and no EU court has decided it. Practice, not law: ask for consent with a switch of its own in the app, off by default, on top of the phone’s permission."
   }
  ],
  "not_read": [
@@ -2326,28 +2672,13 @@
   },
   {
    "topic": "national-signature",
-   "tried": "cylaw.org, Law 55(I)/2018 (Cyprus)",
-   "why": "The site refused the request (403). Cyprus rests on a law firm’s summary."
-  },
-  {
-   "topic": "national-signature",
    "tried": "Diário da República PDF of Decreto-Lei 12/2021 (Portugal)",
-   "why": "The official PDF is encrypted; a private consolidated copy was read."
-  },
-  {
-   "topic": "national-signature",
-   "tried": "Luxembourg Civil Code in versions after 1 August 2024",
-   "why": "The official links tried returned 404; check for later changes."
-  },
-  {
-   "topic": "onerous-clauses",
-   "tried": "Corte di Cassazione, official database, order 20945/2026",
-   "why": "The full text was read as reproduced by a law firm, not on the Court’s own site."
+   "why": "The official PDF is encrypted and the public prosecutor’s consolidated collection did not show this act; a private copy was read. Later amendments not checked."
   },
   {
    "topic": "sepa-mandate",
    "tried": "SEPA Direct Debit Core rulebook 2025, version 1.2 of 30 September 2026",
-   "why": "Not opened; an earlier version of the rulebook was read."
+   "why": "The page refused the request (403); version 1.1 was read. Check the mandate and pre-notification rules in the newer one."
   },
   {
    "topic": "card-on-file",
@@ -2360,11 +2691,6 @@
    "why": "All refused the request (403)."
   },
   {
-   "topic": "us-esign",
-   "tried": "uniformlaws.org adoption table for the Uniform Electronic Transactions Act",
-   "why": "The page showed no list to the reader; the count of 49 states comes from a vendor guide."
-  },
-  {
    "topic": "us-clickwrap",
    "tried": "blog.ericgoldman.org on Chabolla and Meyer",
    "why": "The page came back empty; other named lawyers were used."
@@ -2373,6 +2699,11 @@
    "topic": "us-negative-option",
    "tried": "leginfo.legislature.ca.gov, section 17602",
    "why": "The official site refused the request (403); a private consolidated copy was read. Other states’ renewal laws were not read here."
+  },
+  {
+   "topic": "national-signature",
+   "tried": "Amendments after publication: Cyprus Law 55(I)/2018, Greece Law 4727/2020, Iceland act 30/2002",
+   "why": "The first two were read as published. The Icelandic parliament’s site refused the request (403)."
   }
  ]
 }

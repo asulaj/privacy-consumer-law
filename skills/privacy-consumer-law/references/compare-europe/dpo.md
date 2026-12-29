@@ -41,7 +41,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Liechtenstein](../europe/li.md) | Public bodies must appoint a DPO, including public bodies acting in a private-law capacity. | Public bodies | Art. 6(1) |
 | [Liechtenstein](../europe/li.md) | Where a private body must appoint a DPO, the DPO may be removed only for important cause that would justify summary dismissal (§ 1173a Art. 53 ABGB). | Private bodies with a mandatory DPO | Art. 38(1) |
 | [Lithuania](../europe/lt.md) | no national rule found | | |
-| [Luxembourg](../europe/lu.md) | Research or statistics processing must add safeguards, including a designated DPO; leaving a safeguard out must be documented and justified per project. | controllers processing for scientific, historical research or statistics | art. 65 |
+| [Luxembourg](../europe/lu.md) | Processing for research or statistics needs twelve safeguards, among them a DPO, an impact assessment, anonymisation or pseudonymisation, encryption, access limits, logs, audits and a data plan. Leaving one out must be documented and justified for each project. | controllers processing for scientific, historical research or statistics | art. 65 |
 | [Malta](../europe/mt.md) | no national rule found | | |
 | [Netherlands](../europe/nl.md) | No Dutch law read adds cases beyond Article 37 GDPR. Public bodies always need a DPO; private organisations only for large-scale monitoring or large-scale special-category data as core activity. | All organisations | DPO page |
 | [Netherlands](../europe/nl.md) | The DPO must keep secret what became known through a data subject's complaint or request, unless the data subject agrees. | Organisations with a DPO | Art. 39 |

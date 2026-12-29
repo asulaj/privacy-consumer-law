@@ -102,6 +102,14 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Luxembourg](../europe/lu.md) | Full legal capacity starts at 18. | all civil acts | art. 488 |
 | [Luxembourg](../europe/lu.md) | Unemancipated minors lack capacity to contract, to the extent the law defines. | sales and subscriptions to under-18s | art. 1124 |
 | [Luxembourg](../europe/lu.md) | The capable party cannot rely on the minor's incapacity to escape the contract. | traders contracting with minors | art. 1125 |
+| [Luxembourg](../europe/lu.md) | Parents, as legal administrators, act for the child in all civil matters. Alone, a minor may do only what the law or custom allows, such as small everyday purchases. | Businesses whose customers may be under 18 | art. 389-3 |
+| [Luxembourg](../europe/lu.md) | One parent alone is enough for everyday acts concerning the child: if you act in good faith you may assume the other parent agrees. | Services that contract with parents for a child | art. 375-1 |
+| [Luxembourg](../europe/lu.md) | Parents cannot borrow in the child's name or give up a right of the child without the court's permission. | Waivers and credit for minors | art. 389-5 |
+| [Luxembourg](../europe/lu.md) | A minor may undo any contract that harms them financially, even if they were able to sign it. | Businesses whose customers may be under 18 | art. 1305 |
+| [Luxembourg](../europe/lu.md) | A minor's false « I am 18 » does not protect you: they can still undo the contract. | Businesses whose customers may be under 18; age tick boxes | art. 1307 |
+| [Luxembourg](../europe/lu.md) | When a minor's contract is undone you can ask them to give back what they received only if you prove it benefited them. | Businesses whose customers may be under 18 | art. 1312 |
+| [Luxembourg](../europe/lu.md) | Once 18, a person who confirms a contract signed as a minor can no longer undo it. | Businesses whose customers may be under 18 | art. 1311 |
+| [Luxembourg](../europe/lu.md) | An emancipated minor signs contracts like an adult, but may not run a business. | Businesses whose customers may be under 18 | art. 481 |
 | [Malta](../europe/mt.md) | A minor is anyone under 18. | Anyone contracting with young people | 157 |
 | [Malta](../europe/mt.md) | Obligations entered into by a child under 14 are null; from age 9, what others undertake in the child's favour stays valid. | Anyone contracting with children | 969 |
 | [Malta](../europe/mt.md) | The same nullity applies to minors aged 14 to 17 who are under parental authority or a curator, so their own contractual obligations are generally unenforceable. | Shops, subscriptions, apps, gyms, courses with users aged 14-17 | 970 |

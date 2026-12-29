@@ -98,6 +98,9 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Luxembourg](../europe/lu.md) | A DPIA is required for matching data collected for different purposes where it has legal or similarly significant effects. | all controllers | annex, point 3 |
 | [Luxembourg](../europe/lu.md) | A DPIA is required for regular and systematic monitoring of employees that can significantly affect them. | employers | annex, point 4 |
 | [Luxembourg](../europe/lu.md) | A DPIA is required for systematic tracking of people's location. | apps, fleets, employers | annex, point 7 |
+| [Luxembourg](../europe/lu.md) | A DPIA is required for files likely to hold data of the whole national population, unless one was done when the law behind them was adopted. | Public or national databases | annex, point 5 |
+| [Luxembourg](../europe/lu.md) | A DPIA is required for scientific or historical research and statistics. | Controllers processing for research or statistics | annex, point 6 |
+| [Luxembourg](../europe/lu.md) | A DPIA is required when data come from someone other than the person, informing the person is not possible, and one more high-risk criterion applies. | All controllers | annex, point 8 |
 | [Malta](../europe/mt.md) | DPIA required for special-category data or vulnerable people's data processed with new technologies or methods. | Health apps, apps for children | item 3 |
 | [Malta](../europe/mt.md) | DPIA required for biometric identification of minors, employees, patients or others needing high protection. | Schools, employers, gyms using biometrics | item 5(c) |
 | [Malta](../europe/mt.md) | Processing data of vulnerable people, in particular children, employees and social-assistance recipients, is on the DPIA list. | Anyone processing personal data | item 7 |
