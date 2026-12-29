@@ -96,6 +96,12 @@ Generated from the data files: do not edit.
   - Do: Make your access-request process able to find and export call recordings and video by time and person before retention deletes them.
   - ANSPDCP · Art. 15(1) and (3) GDPR · [source](https://www.dataprotection.ro/?page=Comunicat_Presa_07.10.2026&lang=ro), read 2026-12-29
   - «a solicitat o copie a unei conversații telefonice purtate cu un angajat al Spitalului, precum și înregistrările video din incinta»
+- TELEPERFORMANCE GREECE (outsourced contact centre, GR, 2026-10-05), **EUR 100 000** [unknown] `cases/east/94`
+  - What: A former employee got an incomplete copy of their data, and data were erased before the employment ended although legal claims were pending.
+  - Why: Early deletion, unexplained deadline extension, no information on retention and no proper request procedure.
+  - Do: Block automatic deletion for records under a claim or an open access request.
+  - Hellenic Data Protection Authority · GDPR Art. 5, 12(3), 13, 15, 17(3)(e), 32 · [source](https://www.edpb.europa.eu/news/hellenic-dpa-fines-teleperformance-greece-eur-100-000-for-gdpr-breaches_en), read 2026-12-29
+  - «unlawfully erased those data before the termination of his employment, despite pending legal claims»
 - La Patria S.p.A. (security services, IT, 2026-08-06), **EUR 39 000** [unknown] `cases/south/58`
   - What: A former worker was refused his company-car GPS data without reasons and had no notice of the tracking.
   - Why: Access right and information duty breached.

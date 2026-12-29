@@ -66,6 +66,12 @@ Generated from the data files: do not edit.
   - Do: Check the source and accuracy of contact data and audit the vendors who use it.
   - Garante per la protezione dei dati personali, Newsletter n. 549 · GDPR arts 5, 28 · [source](https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10272004), read 2026-12-29
   - «30mila euro alla società incaricata del recupero del credito»
+- DPD Poland Ltd. (courier, PL, 2026-02-05), **EUR 2 728 232** [unknown] `cases/east/93`
+  - What: Outside carriers handled parcel data without processing agreements, and authorisations were generated automatically after a knowledge test. Two fines totalling EUR 2 728 232.
+  - Why: Processors need a contract, and an automatic certificate is not an authorisation from the controller.
+  - Do: Sign processing terms with every subcontractor that sees customer data and grant access deliberately, by role.
+  - Urząd Ochrony Danych Osobowych · GDPR Art. 28(3), 29, 32 · [source](https://www.edpb.europa.eu/news/polish-dpa-fines-courier-company-eur-2-728-232-for-gdpr-breach_en), read 2026-12-29
+  - «Automatically generated authorisations, issued upon completion of a data protection knowledge test, could not be considered valid authorisations»
 - Apitor (robot toy and companion app, US, 2025-09), **USD 500 000** [unknown] `cases/us/13`
   - What: A children's toy app included a third-party SDK that collected precise location on Android and could use it for advertising.
   - Why: The app maker is responsible for what the SDK collects: no notice to parents and no consent. The 500 000 dollar penalty was suspended for inability to pay.

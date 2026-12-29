@@ -2,7 +2,7 @@
 
 Each case links to the page of the authority or court. A fine can still be under appeal: the state is written. Generated from the data files: do not edit.
 
-- [access](cases/access.md): 8 answer, 2 good, 16 fine
+- [access](cases/access.md): 8 answer, 2 good, 17 fine
 - [accessibility](cases/accessibility.md): 1 fine
 - [ai](cases/ai.md): 11 answer, 5 good, 6 fine
 - [biometrics](cases/biometrics.md): 8 answer, 4 good, 12 fine
@@ -18,7 +18,7 @@ Each case links to the page of the authority or court. A fine can still be under
 - [marketing](cases/marketing.md): 8 answer, 5 good, 14 fine
 - [marketplace](cases/marketplace.md): 1 answer, 2 good, 3 fine
 - [memberships](cases/memberships.md): 1 answer, 2 good, 3 fine
-- [minimisation](cases/minimisation.md): 7 answer, 4 good, 8 fine
+- [minimisation](cases/minimisation.md): 7 answer, 4 good, 9 fine
 - [minors](cases/minors.md): 7 answer, 1 good, 13 fine
 - [moderation](cases/moderation.md): 1 good, 1 fine
 - [notice](cases/notice.md): 1 answer, 9 fine
@@ -37,5 +37,5 @@ Each case links to the page of the authority or court. A fine can still be under
 - [transfers](cases/transfers.md): 4 answer, 1 good, 7 fine
 - [unfair-practices](cases/unfair-practices.md): 3 good, 8 fine
 - [unfair-terms](cases/unfair-terms.md): 5 answer, 3 good, 5 fine
-- [vendors](cases/vendors.md): 2 answer, 4 good, 9 fine
+- [vendors](cases/vendors.md): 2 answer, 4 good, 10 fine
 - [withdrawal](cases/withdrawal.md): 1 answer, 1 good

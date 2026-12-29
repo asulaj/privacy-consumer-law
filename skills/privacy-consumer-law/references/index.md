@@ -5,7 +5,7 @@ Generated from the data files: do not edit.
 ## EU acts and US federal law
 
 - [EU AI Act (Regulation (EU) 2024/1689, as amended in July 2026)](acts/eu-ai-act.md): 189 rules, 12 opinions, 9 not read. Checked 2026-12-29
-- [EU consumer law for businesses selling online (and in person)](acts/eu-consumer.md): 282 rules, 9 opinions, 4 not read. Checked 2026-12-29
+- [EU consumer law for businesses selling online (and in person)](acts/eu-consumer.md): 544 rules, 11 opinions, 3 not read. Checked 2026-12-29
 - [EU privacy law (GDPR, ePrivacy, EDPB guidance, case law)](acts/eu-privacy.md): 345 rules, 8 opinions, 8 not read. Checked 2026-12-29
 - [EU: platforms, app stores, minors, devices, data and health](acts/eu-platforms-ai-health.md): 294 rules, 6 opinions, 7 not read. Checked 2026-12-29
 - [Forms, consents and signatures: how each thing must be collected](acts/forms-signatures.md): 160 rules, 16 opinions, 11 not read. Checked 2026-12-29

@@ -500,9 +500,11 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 
 ## 2028-09-20
 
-- acts eu-consumer · From 20 September 2028, ADR information must be on your website, clear, prominent and easy to reach. `acts/eu-consumer/ADR-2025/1-amending-Art.-13`
-- acts eu-consumer · From 20 September 2028, a trader contacted by an ADR body must say within at most 20 working days (30 in complex cases) whether it will participate; silence may be treated as refusal. `acts/eu-consumer/ADR-2025/1-amending-Art.-5`
-- acts eu-consumer · From 20 September 2028, when a trader fails to reply in time the ADR body may presume refusal and close the case, telling the consumer. `acts/eu-consumer/ADR-2025/1-amending-Art.-5#2`
+- acts eu-consumer · From 20 September 2028 these dispute rules also cover digital content and services paid for with personal data, disputes about the pre-contract stage, and traders outside the EU who target EU consumers, if they agree. `acts/eu-consumer/ADR-2025/1-amending-Art.-2`
+- acts eu-consumer · From 20 September 2028, a trader contacted by an out-of-court dispute body must say within 20 working days whether it takes part; the body may extend to 30 in complex cases. No such duty if taking part is mandatory or already promised in the contract. `acts/eu-consumer/ADR-2025/1-amending-Art.-5`
+- acts eu-consumer · From 20 September 2028, if the trader does not reply in time, the body may presume a refusal and close the case, telling the consumer. National law sets the other consequences of silence. `acts/eu-consumer/ADR-2025/1-amending-Art.-5#2`
+- acts eu-consumer · From 20 September 2028, information on your out-of-court dispute body must be on your website, clear, prominent and easy to reach, and also in your general terms. `acts/eu-consumer/ADR-2025/1-amending-Art.-13`
+- acts eu-consumer · Member States must adopt these changes by 20 March 2028 and apply them from 20 September 2028. Until then the rules of Directive 2013/11/EU stay as they are. `acts/eu-consumer/ADR-2025/5(1)`
 
 ## 2029-01-01
 
@@ -522,6 +524,12 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - acts eu-platforms-ai-health · Register a labelled wellness app or EHR system in the EU database before placing it on the market. `acts/eu-platforms-ai-health/EHDS/49(2)`
 - acts eu-platforms-ai-health · Suppliers ship the label with each unit free; distributors make it available electronically at the point of sale. `acts/eu-platforms-ai-health/EHDS/47(8)-(9)`
 - acts eu-platforms-ai-health · The label is valid for at most three years. `acts/eu-platforms-ai-health/EHDS/47(5)`
+
+## 2029-03-29
+
+- acts eu-consumer · A package organiser needs protection against its own insolvency, so that travellers get their money back. `acts/eu-consumer/directive-eu-2015-2302-on/17(1)` (a rule in force that changes)
+- acts eu-consumer · Selling accommodation together with another tourist service, such as a yoga or training retreat, can make you a package travel organiser, if that service is a significant part of the value or an essential feature. Recital 18 takes 25 % as significant. `acts/eu-consumer/directive-eu-2015-2302-on/3(2)` (a rule in force that changes)
+- acts eu-consumer · Travellers can leave a package before it starts, paying a fair and justifiable fee, instead of using the 14-day withdrawal. No fee is due if extraordinary events hit the destination (Art. 12(2)). `acts/eu-consumer/directive-eu-2015-2302-on/12(1)` (a rule in force that changes)
 
 ## Adopted, no date yet
 
@@ -625,20 +633,46 @@ Rules already adopted that start later, proposals and laws stopped by a court, a
 - acts eu-ai-act · The act asks image generators for reasonable safety measures against intimate images (article 5(1a)). DRAFT guidelines: a switch that lets users turn off the safety filter counts as a trivial change, so the provider stays responsible for intimate images made with the filter off. `acts/eu-ai-act/DRAFT-images/paragraph-17`
 - acts eu-ai-act · The act excepts a task that only prepares an assessment (article 6(3)(d)). DRAFT guidelines: a tool that gives a specific recommendation or evaluation of the case plays a decisive role, so it is not merely preparatory, even if a person signs the decision. `acts/eu-ai-act/DRAFT-high-risk/article-6(3)(d)-section`
 - acts eu-ai-act · The act looks at the purpose the provider specifies (article 3(12)). DRAFT guidelines: if your material presents a multi-purpose system as usable for anything and does not consistently exclude high-risk uses, those uses count as intended. One line in the terms excluding them is not enough when the rest promotes them. `acts/eu-ai-act/DRAFT-high-risk/section-2-paragraph-12`
+- acts eu-consumer · Proposed blacklist for dropshipping: pretending you hold the stock, or telling consumers they have no rights against you because a third party ships. `acts/eu-consumer/DFA-proposal/Annex-I-points-33–34`
+- acts eu-consumer · Proposed blacklist: a crossed-out price or percentage would be allowed only against a current price of a clearly identified competitor. How this fits the prior-price rule for goods is disputed. `acts/eu-consumer/DFA-proposal/Annex-I-point-11`
+- acts eu-consumer · Proposed blacklist: a first price that leaves out foreseeable, unavoidable fees, taxes or charges (drip pricing). `acts/eu-consumer/DFA-proposal/Annex-I-point-12`
+- acts eu-consumer · Proposed blacklist: false claims about stock or popularity, and showing “only 2 left” or “20 people are looking” throughout the order to create scarcity, even when true. `acts/eu-consumer/DFA-proposal/Annex-I-points-53–54`
+- acts eu-consumer · Proposed blacklist: pre-selected paid extras, presenting “no” as the wrong choice, hiding the other options, asking again after a choice was made, and confusing language or double negatives. `acts/eu-consumer/DFA-proposal/Annex-I-points-55–59`
+- acts eu-consumer · Proposed blacklist: price, duration or automatic renewal shown less prominently than other key facts; fake notifications; and more steps than needed to refuse, withdraw or change a choice. `acts/eu-consumer/DFA-proposal/Annex-I-points-60–62`
+- acts eu-consumer · Proposed blacklist: saying an offer is for a limited time without saying until when. `acts/eu-consumer/DFA-proposal/Annex-I-point-14`
+- acts eu-consumer · Proposed: a consumer who withdraws from an audio or video streaming subscription in the first month would pay the average price of one month, worked out on the whole contract. `acts/eu-consumer/proposal-for-a-directive/1(10)`
 - acts eu-consumer · Proposed: a human contact in customer service on request where other means fail. `acts/eu-consumer/DFA-proposal/25`
-- acts eu-consumer · Proposed: addictive-design features (autoplay, unrelated notifications, streak-like pressure, simulated relationships) must be switchable off. `acts/eu-consumer/DFA-proposal/17(1)`
-- acts eu-consumer · Proposed: an online “terminate the contract here” function wherever contracts can be concluded online. `acts/eu-consumer/DFA-proposal/23(2)`
-- acts eu-consumer · Proposed: ban dark patterns on online interfaces, with an Annex I list (the annex list was not in the file opened). `acts/eu-consumer/DFA-proposal/10(1)-(2)`
-- acts eu-consumer · Proposed: before a free trial ends, send a durable-medium reminder and obtain express agreement to continue paid. `acts/eu-consumer/DFA-proposal/20(1)`
-- acts eu-consumer · Proposed: fines of at least 4 % of turnover in the Member States concerned for coordinated cross-border breaches, or EUR 2 million where unknown. `acts/eu-consumer/DFA-proposal/35(3)`
-- acts eu-consumer · Proposed: influencer posts must say “advertisement” or “commercial collaboration”. `acts/eu-consumer/DFA-proposal/11(1)`
-- acts eu-consumer · Proposed: no paid random-reward systems for minors where the product targets them or is known to be used by them. `acts/eu-consumer/DFA-proposal/15(3)`
+- acts eu-consumer · Proposed: a video or music streaming subscription started at once could be cancelled within one month, instead of 14 days. The service would run to the end of that month. `acts/eu-consumer/proposal-for-a-directive/1(7)-and-(9)`
+- acts eu-consumer · Proposed: an AI agent that buys for consumers must let them choose on first use whether to confirm all, some or no contracts, change that later, and disclose payments or conflicts of interest behind a proposal. `acts/eu-consumer/DFA-proposal/26`
+- acts eu-consumer · Proposed: ban on online interfaces that deceive, manipulate or materially distort consumers’ choices, with a list of ten dark patterns banned in all cases (Annex I, points 53–62). `acts/eu-consumer/DFA-proposal/10(1)-(2)`
+- acts eu-consumer · Proposed: before a free trial ends, remind the user on a durable medium of the end date, price and how to leave, and get express agreement to go on paid. Without the reminder or the agreement, the user is not bound (Art. 20(2)). `acts/eu-consumer/DFA-proposal/20(1)`
+- acts eu-consumer · Proposed: consent before marketing by email, SMS or automated calls, with an exception for your own similar products to existing customers who can object at any time. `acts/eu-consumer/DFA-proposal/28`
+- acts eu-consumer · Proposed: consumers harmed by an unfair practice keep the right to compensation and, where relevant, a price reduction or the end of the contract. `acts/eu-consumer/DFA-proposal/32(1)`
+- acts eu-consumer · Proposed: every influencer post that promotes a product must carry the words “advertisement” or “commercial collaboration”. `acts/eu-consumer/DFA-proposal/11(1)`
+- acts eu-consumer · Proposed: for all users, show the types of items and the probability of each in paid random rewards, and offer a tool to switch them off. `acts/eu-consumer/DFA-proposal/15(1)-(2)`
+- acts eu-consumer · Proposed: for contracts of six months or more that renew automatically, send a reminder between one month and 14 days before renewal. Without it, the consumer may leave at any time and owes nothing for the time since renewal. `acts/eu-consumer/DFA-proposal/21`
+- acts eu-consumer · Proposed: for coordinated cross-border breaches, national maximum fines of at least 4 % of turnover in the Member States concerned, or EUR 2 million if unknown. In the largest cases the Commission itself could fine up to 6 % of worldwide turnover (Art. 35(6)). `acts/eu-consumer/DFA-proposal/35(3)`
+- acts eu-consumer · Proposed: for event tickets whose price can rise, show how many are available at the advertised price and the maximum price. Resellers must show the original price and seat. `acts/eu-consumer/DFA-proposal/18`
+- acts eu-consumer · Proposed: for in-app purchases of digital content up to EUR 50 inside an existing service, only the main characteristics and the price would have to be given before the purchase. `acts/eu-consumer/proposal-for-a-directive/1(1)-and-(4)`
+- acts eu-consumer · Proposed: for shorter contracts, such as monthly plans, one reminder at least a week before the renewal that brings the total to six months, or before the tenth renewal if that comes first. `acts/eu-consumer/DFA-proposal/22`
+- acts eu-consumer · Proposed: if your digital product is meant to, or can foreseeably, encourage excessive use, users must be able to switch off autoplay and endless content, unrelated notifications, streaks and penalties, and simulated relationships. `acts/eu-consumer/DFA-proposal/17(1)`
+- acts eu-consumer · Proposed: in a virtual queue, show the current price in real time, whether it can change while waiting, and the maximum. `acts/eu-consumer/DFA-proposal/19`
+- acts eu-consumer · Proposed: in cases affecting most of the EU, the Commission itself could investigate a trader and fine it up to 6 % of worldwide turnover, among others for geo-blocking and Digital Fairness Act breaches. `acts/eu-consumer/proposal-for-a-regulation-on/43(1)`
+- acts eu-consumer · Proposed: influencers may not urge minors to buy, hide the commercial purpose or promote banned or dangerous products. Brands must bind their influencers to these rules by contract. `acts/eu-consumer/DFA-proposal/11(2)-(6)`
+- acts eu-consumer · Proposed: no paid random rewards (loot boxes) for minors in products aimed at them or that you know they use. Social networks, video platforms and AI companions would follow the separate EU KIDS Act proposal. `acts/eu-consumer/DFA-proposal/15(3)`
 - acts eu-consumer · Proposed: no pay-to-progress or pay-to-win for minors in products directed at or known to be used by them. `acts/eu-consumer/DFA-proposal/16`
-- acts eu-consumer · Proposed: no profiled ads using data of known minors, or using special categories of data. `acts/eu-consumer/DFA-proposal/12`
-- acts eu-consumer · Proposed: no profiling-based price personalisation likely to harm known minors or vulnerable consumers. `acts/eu-consumer/DFA-proposal/13`
-- acts eu-consumer · Proposed: paid virtual currencies must show the money value of items; where minors are targeted or known to use the product they are disabled by default. `acts/eu-consumer/DFA-proposal/14`
+- acts eu-consumer · Proposed: no price based on profiling that is reasonably likely to harm consumers you know, with reasonable certainty, to be minors or vulnerable. `acts/eu-consumer/DFA-proposal/13`
+- acts eu-consumer · Proposed: no profiled ads using the data of consumers you know with reasonable certainty are minors, or using special categories of data such as health. Online platforms already covered by Chapter III, Section 3 of the Digital Services Act are excluded. `acts/eu-consumer/DFA-proposal/12`
+- acts eu-consumer · Proposed: once a contract of six months or more has renewed for an open-ended period, the consumer may leave at any time with at most one month’s notice, free of charge. `acts/eu-consumer/DFA-proposal/21(4)`
+- acts eu-consumer · Proposed: the changes to the Consumer Rights Directive would apply 12 months after entry into force. Until then the present 14 days and rules stay. `acts/eu-consumer/proposal-for-a-directive/3(1)`
 - acts eu-consumer · Proposed: the regulation would apply 12 months after entry into force. `acts/eu-consumer/DFA-proposal/40(2)`
+- acts eu-consumer · Proposed: the termination function asks only for name, contract and contact, then one confirmation button. You acknowledge on a durable medium within a week, with the date the contract ends. `acts/eu-consumer/DFA-proposal/23(3)-(5)`
+- acts eu-consumer · Proposed: the withdrawal function now in Article 11a of Directive 2011/83/EU would move into this regulation, with almost the same content. `acts/eu-consumer/DFA-proposal/24`
+- acts eu-consumer · Proposed: these Commission powers would not touch micro, small and medium-sized enterprises, which stay under national authorities. `acts/eu-consumer/proposal-for-a-regulation-on/31`
+- acts eu-consumer · Proposed: where users buy virtual coins, show the money value of what the coins buy. If the product is aimed at minors or you know they use it, coins are off by default for them and only a parent can switch them on. `acts/eu-consumer/DFA-proposal/14`
+- acts eu-consumer · Proposed: wherever you let consumers conclude contracts online, an online “terminate the contract here” function, for all contracts, however they were concluded. `acts/eu-consumer/DFA-proposal/23(2)`
 - acts eu-consumer · Proposed: “minor” means anyone under 18. `acts/eu-consumer/DFA-proposal/3(16)`
+- acts eu-consumer · The separate Green Claims Directive proposal (COM(2023) 166) is on the Commission’s list of proposals it intends to withdraw. The rules that count are the ones in Directive 2005/29/EC since 27 September 2026. `acts/eu-consumer/commission-work-programme-2027/Annex-III-point-4`
 - acts eu-platforms-ai-health · Adopted payment services regulation: it will apply 21 months after entry into force, replacing much of PSD2. `acts/eu-platforms-ai-health/PSR/124`
 - acts eu-platforms-ai-health · Parliament adopted its position on 16 December 2026 and referred the file back for negotiations; the MDR is unchanged until adoption. `acts/eu-platforms-ai-health/mdr-and-ivdr-simplification/Procedure-file`
 - acts eu-platforms-ai-health · Proposed: a general ban on dark patterns that deceive, manipulate or materially distort consumers' economic behaviour. `acts/eu-platforms-ai-health/DFA-proposal/10(1)`

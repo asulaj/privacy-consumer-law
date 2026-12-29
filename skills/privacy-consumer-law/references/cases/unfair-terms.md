@@ -69,7 +69,7 @@ Generated from the data files: do not edit.
   - Do: Do not build billing logic that removes a discount when a payment is late.
   - UOKiK (President of the Office of Competition and Consumer Protection) · Polish Civil Code Art. 481(1), 483(1) · [source](https://uokik.gov.pl/en/discount-lost-consumers-will-receive-a-refund-binding-decision-against-t-mobile), read 2026-12-29
   - «Withdrawing discounts and increasing subscription fees is therefore unlawful»
-- P4 (telecom (Play), PL, 2025-12-12), **PLN 108 000 000** [appeal pending] `cases/east/87`
+- P4 (telecom (Play), PL, 2025-12-12), **PLN 108 573 207** [appeal pending] `cases/east/87`
   - What: The same late-payment mechanism, discount lost and higher next bill, led to a fine of over PLN 108 million and an order to refund customers.
   - Why: It was an unlawful contractual penalty for late payment of money.
   - Do: A conditional discount tied to on-time payment is a penalty in disguise; price the discount on e-invoicing alone.

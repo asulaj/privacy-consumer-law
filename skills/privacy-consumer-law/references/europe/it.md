@@ -503,7 +503,7 @@ Authorities: [Garante per la protezione dei dati personali](https://www.garantep
   - Who: Loyalty cards, shops
   - Law: Garante decision on loyalty cards, 24 February 2005, section 8 · [authority](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/1103045), read 2026-12-29
   - «possono essere conservati per finalità di profilazione o di marketing per un periodo non superiore, rispettivamente, a dodici e a ventiquattro mesi dalla loro registrazione»
-  - Note: Before the GDPR; still cited by the Garante as its reference. A longer time needs a documented reason.
+  - Note: Decision made before the GDPR. A longer time needs a documented reason.
 - Marketing calls by a human operator, and paper mail, to numbers and addresses of public directories are allowed unless the person is in the opt-out register. Other numbers need another valid GDPR reason; the safe one is consent. `europe/it/codice-in-materia-di-protezione/130(3)-(3-bis)`
   - Who: Telemarketers
   - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 130(3)-(3-bis) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art130!vig=2026-12-29), read 2026-12-29
@@ -610,7 +610,7 @@ Authorities: [Garante per la protezione dei dati personali](https://www.garantep
   - Who: Traders selling to consumers
   - Law: Codice del consumo, D.Lgs. 206/2005, 59(1)(n) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art59!vig=2026-12-29), read 2026-12-29
   - «i servizi riguardanti le attività del tempo libero qualora il contratto preveda una data o un periodo di esecuzione specifici;»
-  - Note: Whether a fixed-period membership is a «specific period» is disputed; the safe reading is that the right exists.
+  - Note: No decision on whether a fixed-period membership is a «specific period» was read here; the safe reading is that the right exists.
 - If a service started during the withdrawal period, the consumer who withdraws pays only the part already supplied, and only if they had expressly asked for the early start and had been told about the right and this cost. Otherwise they pay nothing. `europe/it/codice-del-consumo/57(3)-(4)`
   - Who: Traders selling to consumers of services
   - Law: Codice del consumo, D.Lgs. 206/2005, 57(3)-(4) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art57!vig=2026-12-29), read 2026-12-29

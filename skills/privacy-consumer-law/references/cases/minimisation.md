@@ -101,6 +101,12 @@ Generated from the data files: do not edit.
   - Do: Tie each dataset to one stated purpose and block any new use or sale until notice and consent are redone.
   - California Attorney General · CCPA; Unfair Competition Law · [source](https://oag.ca.gov/news/press-releases/when-it-comes-data-privacy-consumers-must-be-driver%E2%80%99s-seat-attorney-general), read 2026-12-29
   - «its illegal sale of hundreds of thousands of Californians’ location and driving data to two data brokers»
+- Restaurant Partner Polska Ltd. (food delivery app (Glovo), PL, 2026-02-19), **EUR 1 404 000** [unknown] `cases/east/92`
+  - What: On suspicion of fraud the app made users send a scan or photo of their identity document. The company was fined and ordered to comply.
+  - Why: Legitimate interest could not cover collecting whole identity documents, despite a DPIA and a balancing test.
+  - Do: Do not build an ID-upload step for fraud checks; verify with less data.
+  - Urząd Ochrony Danych Osobowych · GDPR Art. 5(1)(a), (c), 5(2), 6(1) · [source](https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en), read 2026-12-29
+  - «the company’s reliance on the ‘legitimate interest of the controller’ was insufficient in the light of the wide range of personal data»
 - not named by the authority (not named, MT, 2026) [unknown] `cases/east/54`
   - What: It demanded a selfie holding a proof of address in front of the home.
   - Why: That is more than needed to check an address.

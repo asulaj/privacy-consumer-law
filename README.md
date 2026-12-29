@@ -35,15 +35,15 @@ A second reader then plays the opposing lawyer and tries to prove the rule wrong
 |---|---|---|
 | EU privacy acts | yes | done |
 | AI Act | yes | done; the start date of a few articles is unclear, and the page says so |
-| EU consumer acts | yes | in progress |
+| EU consumer acts | yes | done |
 | Platforms, health, other EU acts | yes | in progress |
 | US federal law | yes | in progress |
 | Consent forms, codes and signatures | yes | in progress |
-| 30 European countries | yes | Austria, Ireland, Netherlands, Spain, Portugal done; Italy, Germany, France, Belgium, Luxembourg, Poland, Czechia, Slovakia, Hungary in progress; others not started |
+| 30 European countries | yes | Austria, Germany, Ireland, Italy, Netherlands, Portugal, Spain done; France, Belgium, Luxembourg, Poland, Czechia, Slovakia, Hungary, Denmark, Sweden, Finland in progress; others not started |
 | 50 US states and DC | 50 of 51; Nebraska missing | Virginia, Maryland, Oregon, Nevada, Utah, California, Washington, Colorado, Illinois, Texas, Florida, New York, New Jersey, Connecticut, Pennsylvania, Massachusetts, Georgia, Michigan, North Carolina, Ohio, Tennessee, Indiana, Kentucky, Louisiana, South Carolina, Alabama, Mississippi, Arkansas in progress; others not started |
 | Software duties, documents, guides | yes | in progress |
 | DPO, document checker | yes, with tests | |
-| Real cases: answers of authorities, fines, good examples | EU, United States, western, southern and northern Europe done; eastern Europe in progress | EU and western Europe in progress; others not started |
+| Real cases: answers of authorities, fines, good examples | 479 cases | all in progress except the United States and southern Europe, not started |
 
 Not covered: the United Kingdom, Switzerland, the rest of the world, tax, employment and company law.
 
