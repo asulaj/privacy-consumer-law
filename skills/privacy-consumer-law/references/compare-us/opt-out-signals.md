@@ -59,7 +59,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [South Carolina](../us/sc.md) | no national rule found | | |
 | [South Dakota](../us/sd.md) | no national rule found | | |
 | [Tennessee](../us/tn.md) | no national rule found | | |
-| [Texas](../us/tx.md) | A consumer's authorized agent may be a browser setting, extension or device signal to opt out of targeted advertising and sale; the controller must honour it if it can verify the consumer and already processes such requests for other states. | Controllers | 541.055(e) |
+| [Texas](../us/tx.md) | A consumer may use a browser setting, extension or device-wide signal to opt out of targeted advertising and sale. Honour it if it is clear, you can verify the consumer is a Texas resident, you can process it, and you already handle such signals for another state. | Controllers | 541.055(e) |
 | [Texas](../us/tx.md) | The authorized-agent and browser-signal subsection applies from 1 January 2025; the rest of the act from 1 July 2024. | Controllers | H.B. 4, effective date |
 | [Utah](../us/ut.md) | no national rule found | | |
 | [Vermont](../us/vt.md) | Consumers may opt out of targeted advertising and sale through an opt-out preference signal, which controllers must honour even over loyalty settings. **[adopted, applies 2028-01-01]** | Controllers over thresholds | 9 V.S.A. 2415e(d) |

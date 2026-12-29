@@ -16,16 +16,17 @@
  ],
  "summary": [
   "The Digital Bill of Rights reaches only businesses with over $1 billion revenue plus an ad, smart-speaker or app-store test; but any for-profit seller of sensitive data needs consent.",
-  "Social media accounts are barred under 14 and need parental consent at 14-15; the 11th Circuit vacated the injunction on 14 October 2026.",
-  "Recording calls needs every party's consent, with civil damages.",
-  "Health studio contracts carry a 3-day cancellation right, a 36-month cap and a $25,000 bond.",
-  "Telephone and text sales need written consent and can be sued on by the person called."
+  "Covered social platforms: no accounts under 14, parental consent at 14-15. It can be enforced: on 14 October 2026 the federal appeals court overturned the injunction.",
+  "Recording calls needs every party's consent; breaking this is a crime and gives the person recorded a right to damages.",
+  "Gyms: state registration, a $25,000 bond per location unless exempt, 3 days to cancel, 36 months at most. A personal trainer with a fixed place, or paid over 30 days ahead, counts as a gym.",
+  "Automated sales calls and texts need written consent, and the person called can sue. No sales calls before 8 a.m. or after 8 p.m., licensed or not.",
+  "Data breaches: tell people within 30 days, and the state too from 500 people; a vendor tells its client within 10 days."
  ],
  "entries": [
   {
    "topic": "comprehensive-privacy",
-   "rule": "A controller is a for-profit entity doing business in Florida with over $1 billion global gross revenue that also meets an online advertising (50%), smart-speaker or large app-store (250,000 apps) test.",
-   "applies_to": "Very large businesses only, plus entities controlling them",
+   "rule": "The Digital Bill of Rights covers only a for-profit business in Florida with more than $1 billion of yearly worldwide revenue that also earns at least half of it from online ads, runs a voice-assistant smart speaker, or runs an app store with at least 250,000 apps.",
+   "applies_to": "Very large businesses only, plus entities controlling or controlled by them",
    "law": "Florida Digital Bill of Rights, Fla. Stat. §§ 501.701-501.722",
    "article": "501.702(9)",
    "status": "in force",
@@ -36,8 +37,8 @@
   },
   {
    "topic": "comprehensive-privacy",
-   "rule": "Nonprofits, postsecondary institutions, government, GLBA financial institutions and HIPAA covered entities and business associates are outside the Digital Bill of Rights.",
-   "applies_to": "Nonprofits, associations exempt under listed 501(c) codes, colleges",
+   "rule": "Outside the Digital Bill of Rights: government bodies, nonprofits, postsecondary institutions, financial institutions under the Gramm-Leach-Bliley Act, and HIPAA covered entities and business associates. Data about employees and job applicants, and data used only to complete a payment, are also outside (501.704).",
+   "applies_to": "Entity-level and data-level exemptions",
    "law": "Florida Digital Bill of Rights, Fla. Stat. §§ 501.701-501.722",
    "article": "501.703(2)",
    "status": "in force",
@@ -48,7 +49,7 @@
   },
   {
    "topic": "comprehensive-privacy",
-   "rule": "Consumers may access, correct, delete and port data and opt out of targeted advertising, sale, significant profiling, sensitive data and voice or face recognition collection.",
+   "rule": "Consumers may access, correct, delete and get a copy of their data. They may opt out of targeted advertising, sale, important automated profiling, use of sensitive data, and data collected by voice or face recognition. Devices may not listen or watch when not in active use without authorization (501.705(3)).",
    "applies_to": "Controllers",
    "law": "Florida Digital Bill of Rights, Fla. Stat. §§ 501.701-501.722",
    "article": "501.705(2)",
@@ -60,7 +61,7 @@
   },
   {
    "topic": "comprehensive-privacy",
-   "rule": "A controller must answer a request within 45 days, extendable once by 15 days with notice and reason.",
+   "rule": "A controller must answer a request within 45 days. One extension of 15 days is allowed if it tells the consumer why within the first 45. Answers are free twice a year. Within 60 days of the request, confirm to the consumer that it was carried out.",
    "applies_to": "Controllers",
    "law": "Florida Digital Bill of Rights, Fla. Stat. §§ 501.701-501.722",
    "article": "501.706(2)",
@@ -96,7 +97,7 @@
   },
   {
    "topic": "comprehensive-privacy",
-   "rule": "Only the Department of Legal Affairs enforces; up to $50,000 per violation, tripled for known children, with a discretionary 45-day cure that does not apply to violations involving a known child.",
+   "rule": "Only the Department of Legal Affairs enforces; consumers cannot sue. Up to $50,000 per violation, tripled for known children, for ignoring a deletion or correction request, or for selling data after an opt-out. The Department may give 45 days to cure, never when a known child is involved.",
    "applies_to": "Controllers",
    "law": "Florida Digital Bill of Rights, Fla. Stat. §§ 501.701-501.722",
    "article": "501.72(1)-(2)",
@@ -108,7 +109,7 @@
   },
   {
    "topic": "sensitive-data",
-   "rule": "Processing sensitive data needs consent; for a known child aged 13-17 the child's affirmative authorization, and COPPA rules under 13.",
+   "rule": "Do not process sensitive data without consent. For a known child aged 13 to 17, get the child's own affirmative authorization; under 13, follow COPPA.",
    "applies_to": "Controllers",
    "law": "Florida Digital Bill of Rights, Fla. Stat. §§ 501.701-501.722",
    "article": "501.71(2)(d)",
@@ -120,7 +121,7 @@
   },
   {
    "topic": "sensitive-data",
-   "rule": "Selling sensitive data needs prior consent and a printed notice. This applies to any for-profit entity doing business in Florida that collects consumer data, not only billion-dollar controllers.",
+   "rule": "Whoever sells sensitive data needs the person's prior consent and must show «NOTICE: This website may sell your sensitive personal data.» This binds any for-profit business in Florida that collects consumer data, or has it collected on its behalf, whatever its size.",
    "applies_to": "Every for-profit business that sells sensitive data",
    "law": "Florida Digital Bill of Rights, Fla. Stat. §§ 501.701-501.722",
    "article": "501.715(1)-(3)",
@@ -128,11 +129,12 @@
    "source": "official",
    "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
    "quote": "A person who meets the requirements of s. 501.702 (9)(a)1.-3. for the definition of a controller may not engage in the sale of personal data that is sensitive data without receiving prior consent",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "The size and revenue tests do not apply here, but the exemptions of 501.703 do (nonprofits, HIPAA and financial entities). Penalty up to $50,000 per violation (501.72). A child aged 13 to 17 must authorize it personally."
   },
   {
    "topic": "assessments-officer",
-   "rule": "Controllers must document data protection assessments for targeted advertising, sale, risky profiling, sensitive data and heightened-risk processing. No privacy officer requirement was found in the part.",
+   "rule": "Document a data protection assessment for targeted advertising, sale, risky profiling, sensitive data and other heightened-risk processing. It covers processing done since 1 July 2023.",
    "applies_to": "Controllers",
    "law": "Florida Digital Bill of Rights, Fla. Stat. §§ 501.701-501.722",
    "article": "501.713(1)",
@@ -140,11 +142,51 @@
    "source": "official",
    "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
    "quote": "A controller shall conduct and document a data protection assessment of each of the following processing activities involving personal data",
+   "read": "2026-12-29",
+   "note": "The statute names no privacy officer, but Rule 2-3.002 requires a qualified person responsible for data security: see that entry."
+  },
+  {
+   "topic": "assessments-officer",
+   "law": "Florida Digital Bill of Rights rules, Fla. Admin. Code ch. 2-3",
+   "article": "2-3.002",
+   "rule": "Name a qualified person responsible for data security. Follow the NIST risk management framework or an equivalent, limit and log access, train staff, test regularly, and encrypt. Personal data may never sit unencrypted on mobile devices or removable media.",
+   "applies_to": "Controllers under the Digital Bill of Rights (over $1 billion revenue)",
+   "source": "private-consolidated",
+   "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-2-3-002",
+   "quote": "A controller shall designate a qualified individual responsible for overseeing and implementing the data security practices required under the Florida Digital Bill of Rights",
+   "note": "In force since 18 July 2024 (confirmed on the state rules site, https://flrules.org/gateway/ruleNo.asp?id=2-3.002). Text read at Cornell LII on 29 December 2026, because the official file is a Word document.",
+   "status": "in force",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-privacy",
+   "law": "Florida Digital Bill of Rights rules, Fla. Admin. Code ch. 2-3",
+   "article": "2-3.003(4)-(5)",
+   "rule": "If the facts at hand should make you wonder whether a user is a child and you do not run a reasonable age check, the state treats you as knowing. Checking the age of all users protects you. Verify that a parent really is the parent before acting on a request.",
+   "applies_to": "Controllers under the Digital Bill of Rights (over $1 billion revenue)",
+   "source": "private-consolidated",
+   "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-2-3-003",
+   "quote": "should reasonably have been aroused to question whether a consumer was a child and thereafter failed to perform reasonable age verification",
+   "note": "In force since 18 July 2024 (confirmed on the state rules site, https://flrules.org/gateway/ruleNo.asp?id=2-3.003). Text read at Cornell LII on 29 December 2026, because the official file is a Word document.",
+   "status": "in force",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "law": "Florida Digital Bill of Rights rules, Fla. Admin. Code ch. 2-3",
+   "article": "2-3.004",
+   "rule": "Check who is asking before you act on a privacy request, with a method that fits the risk. Use the existing login if there is one, charge nothing, ask for extra data only if needed, and delete that data right after.",
+   "applies_to": "Controllers under the Digital Bill of Rights (over $1 billion revenue)",
+   "source": "private-consolidated",
+   "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-2-3-004",
+   "quote": "A controller shall avoid requesting additional personal data from a consumer or authorized person for the purpose of authentication.",
+   "note": "In force since 18 July 2024 (confirmed on the state rules site, https://flrules.org/gateway/ruleNo.asp?id=2-3.004). Text read at Cornell LII on 29 December 2026, because the official file is a Word document.",
+   "status": "in force",
    "read": "2026-12-29"
   },
   {
    "topic": "tracking-notice",
-   "rule": "A privacy notice updated yearly must list data and purposes, and any sale or targeted advertising and how to opt out must be disclosed conspicuously.",
+   "rule": "Post a privacy notice, updated every year, with the data, the purposes, the sharing and how to use one's rights. If you sell data or use it for targeted ads, say so clearly and explain how to opt out. Selling biometric data needs its own printed notice.",
    "applies_to": "Controllers",
    "law": "Florida Digital Bill of Rights, Fla. Stat. §§ 501.701-501.722",
    "article": "501.711(1), (4)",
@@ -164,7 +206,8 @@
    "source": "official",
    "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
    "quote": "“Child” means an individual younger than 18 years of age.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "The Department reads «known child» widely: see the entry on Rule 2-3.003."
   },
   {
    "topic": "biometrics",
@@ -179,20 +222,45 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "comprehensive-privacy",
+   "law": "Florida Digital Bill of Rights, Fla. Stat. §§ 501.701-501.722",
+   "article": "501.71(1), (2)(a), (2)(c)",
+   "rule": "Collect only the data needed for the purposes you disclosed, keep reasonable security, ask consent for an incompatible new purpose, and do not punish people for using their rights. Paying people for their data needs clear prior consent they can withdraw.",
+   "applies_to": "Controllers",
+   "quote": "Limit the collection of personal data to data that is adequate, relevant, and reasonably necessary in relation to the purposes for which it is processed, as disclosed to the consumer",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "law": "Florida Digital Bill of Rights, Fla. Stat. §§ 501.701-501.722",
+   "article": "501.709",
+   "rule": "Offer at least two secure, easy to find ways to send a privacy request, one of them on the website. Do not require a new account.",
+   "applies_to": "Controllers",
+   "quote": "A controller shall establish two or more methods to enable consumers to submit a request to exercise their consumer rights under this part.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "biometrics",
-   "rule": "Collecting, analysing, disclosing or selling another person's DNA without express consent is a crime.",
-   "applies_to": "Anyone",
+   "rule": "Without express consent it is a crime to collect or keep another person's DNA sample for analysis, to analyse it, to disclose the results, or to sell the sample or the results.",
+   "applies_to": "Anyone, consumer DNA services included",
    "law": "Fla. Stat. § 817.5655",
    "article": "817.5655(2)-(5)",
    "status": "in force",
    "source": "official",
    "url": "https://www.flsenate.gov/Laws/Statutes/2026/0817.5655",
    "quote": "It is unlawful for a person to willfully, and without express consent, collect or retain another person’s DNA sample with the intent to perform DNA analysis",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Grades run from a misdemeanor (collecting) to a second-degree felony (selling). Exceptions: criminal investigations, court orders, medical diagnosis and treatment, newborn screening, paternity and regulated research."
   },
   {
    "topic": "minors-privacy",
-   "rule": "An online platform (social media, online game) likely predominantly accessed by under-18s may not process children's data in harmful ways, profile without safeguards, over-collect, or use dark patterns.",
+   "rule": "A social media or online game platform likely to be used mostly by under-18s may not process their data in ways it knows could seriously harm them, profile them without safeguards, collect or share more than needed, take precise location without need and a visible sign, or use dark patterns.",
    "applies_to": "Social media and online game platforms",
    "law": "Protection of children in online spaces, Fla. Stat. § 501.1735",
    "article": "501.1735(2)",
@@ -200,7 +268,8 @@
    "source": "official",
    "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
    "quote": "An online platform that provides an online service, product, game, or feature likely to be predominantly accessed by children may not",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "It is for the platform to show that an exception applies. A public-records detail of this section was changed in 2026 (ch. 2026-52); the duties are the same."
   },
   {
    "topic": "minors-privacy",
@@ -212,12 +281,13 @@
    "source": "official",
    "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
    "quote": "Civil penalties may be tripled for any violation involving a Florida child who the online platform has actual knowledge is under 18 years of age.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Consumers cannot sue under this section."
   },
   {
    "topic": "minors-online",
-   "rule": "Platforms with addictive features and heavy under-16 use may not let under-14s hold accounts and must terminate and delete them.",
-   "applies_to": "Social media platforms meeting the statutory tests",
+   "rule": "A covered social platform may not let anyone under 14 hold an account. It must close accounts it treats as likely belonging to an under-14, after 90 days to dispute, or within 5 business days of the child's request and 10 of the parent's, and delete the data for good.",
+   "applies_to": "Social platforms that pass all four tests of 501.1736(1)(e); services only for email or direct messages excluded",
    "law": "Social media use for minors (HB 3, 2024), Fla. Stat. § 501.1736",
    "article": "501.1736(2)",
    "status": "in force",
@@ -225,12 +295,12 @@
    "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
    "quote": "A social media platform shall prohibit a minor who is younger than 14 years of age from entering into a contract with a social media platform to become an account holder.",
    "read": "2026-12-29",
-   "note": "CCIA v. Uthmeier, 11th Cir. No. 25-11881: preliminary injunction vacated 14 October 2026 (facial and as-applied preliminary relief), case back in district court; https://www.courthousenews.com/wp-content/uploads/2026/10/11th-circuit-ruling-florida-minor-social-media-ban.pdf"
+   "note": "The four tests: users post or see others' content; at least 10% of daily users under 16 spend 2 hours or more a day; algorithms choose content; and there is infinite scroll, push alerts, reaction counts, autoplay or live video. Enforceable since the federal appeals court lifted the block on 25 November 2025. On 14 October 2026 the same court (No. 25-11881, https://media.ca11.uscourts.gov/opinions/pub/files/202511881.pdf) said the law is likely constitutional, reversed the injunction as applied to the associations' members and vacated the rest. The case goes on in the district court; no rehearing or Supreme Court request was found by 29 December 2026."
   },
   {
    "topic": "minors-online",
-   "rule": "14 and 15 year olds may hold such accounts only with parental consent.",
-   "applies_to": "Social media platforms meeting the statutory tests",
+   "rule": "14 and 15 year olds may hold such accounts only if a parent or guardian consents. Accounts without consent must be closed after 90 days to dispute. If a court ever blocks this consent rule, the law bans accounts for this age altogether (501.1736(4)).",
+   "applies_to": "Social platforms that pass all four tests of 501.1736(1)(e)",
    "law": "Social media use for minors (HB 3, 2024), Fla. Stat. § 501.1736",
    "article": "501.1736(3)",
    "status": "in force",
@@ -238,12 +308,12 @@
    "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
    "quote": "A social media platform shall prohibit a minor who is 14 or 15 years of age from entering into a contract with a social media platform to become an account holder, unless the minor’s parent or guardian provides consent",
    "read": "2026-12-29",
-   "note": "CCIA v. Uthmeier, 11th Cir. No. 25-11881: preliminary injunction vacated 14 October 2026 (facial and as-applied preliminary relief), case back in district court; https://www.courthousenews.com/wp-content/uploads/2026/10/11th-circuit-ruling-florida-minor-social-media-ban.pdf"
+   "note": "Enforceable since the federal appeals court lifted the block on 25 November 2025. On 14 October 2026 the same court (No. 25-11881, https://media.ca11.uscourts.gov/opinions/pub/files/202511881.pdf) said the law is likely constitutional, reversed the injunction as applied to the associations' members and vacated the rest. The case goes on in the district court; no rehearing or Supreme Court request was found by 29 December 2026."
   },
   {
    "topic": "minors-online",
-   "rule": "Knowing or reckless violations: Department action up to $50,000 per violation, and the minor account holder may sue for up to $10,000, within 1 year.",
-   "applies_to": "Social media platforms",
+   "rule": "For knowing or reckless violations the Department may ask up to $50,000 each, plus punitive damages for a consistent pattern. The minor account holder may sue for up to $10,000 within one year of learning of the violation.",
+   "applies_to": "Social platforms that pass all four tests of 501.1736(1)(e)",
    "law": "Social media use for minors (HB 3, 2024), Fla. Stat. § 501.1736",
    "article": "501.1736(5)-(6)",
    "status": "in force",
@@ -251,23 +321,24 @@
    "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
    "quote": "A social media platform that knowingly or recklessly violates subsection (2), subsection (3), or, if in effect, subsection (4) is liable to the minor account holder",
    "read": "2026-12-29",
-   "note": "CCIA v. Uthmeier, 11th Cir. No. 25-11881: preliminary injunction vacated 14 October 2026 (facial and as-applied preliminary relief), case back in district court; https://www.courthousenews.com/wp-content/uploads/2026/10/11th-circuit-ruling-florida-minor-social-media-ban.pdf"
+   "note": "Enforceable since the federal appeals court lifted the block on 25 November 2025. On 14 October 2026 the same court (No. 25-11881, https://media.ca11.uscourts.gov/opinions/pub/files/202511881.pdf) said the law is likely constitutional, reversed the injunction as applied to the associations' members and vacated the rest. The case goes on in the district court; no rehearing or Supreme Court request was found by 29 December 2026. Florida is already suing one large platform under this law; that case was sent back to state court (11th Cir. No. 25-12814, 14 October 2026)."
   },
   {
    "topic": "minors-online",
-   "rule": "Sites with over one third material harmful to minors must verify users are 18, offering both anonymous and standard methods.",
-   "applies_to": "Commercial adult-content sites",
+   "rule": "A site or app that knowingly publishes material of which more than one third is harmful to minors must verify that users are 18 or older. It must offer both an anonymous and a standard method, and the visitor chooses.",
+   "applies_to": "Commercial publishers of such material; news, internet, search and cloud providers excluded",
    "law": "Age verification, Fla. Stat. § 501.1737",
    "article": "501.1737(2)",
    "status": "in force",
    "source": "official",
    "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
    "quote": "must use either anonymous age verification or standard age verification to verify that the age of a person attempting to access the material is 18 years of age or older",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Penalty up to $50,000 per violation (Department); a minor who got access may sue for up to $10,000. The US Supreme Court upheld a similar Texas law in Free Speech Coalition v. Paxton, No. 23-1122 (2025)."
   },
   {
    "topic": "minors-online",
-   "rule": "An anonymous age verifier may not keep or reuse identifying data.",
+   "rule": "An anonymous age verifier must be an independent private company based in the United States and not foreign-owned. It may not keep identifying data once the age is checked, use it for anything else, or fail to protect it.",
    "applies_to": "Age-verification providers",
    "law": "Anonymous age verification, Fla. Stat. § 501.1738",
    "article": "501.1738(2)",
@@ -291,7 +362,7 @@
   },
   {
    "topic": "breach",
-   "rule": "Personal information includes name plus SSN, ID numbers, card data with access code, medical data, biometrics or geolocation; also username or email with password.",
+   "rule": "Personal information means a name plus an SSN, ID number, account or card number with its access code, medical or health insurance data, biometrics or location. It also means a username or email with its password. Encrypted data and public government records are excluded.",
    "applies_to": "Any business",
    "law": "Florida Information Protection Act, Fla. Stat. § 501.171",
    "article": "501.171(1)(g)",
@@ -315,7 +386,7 @@
   },
   {
    "topic": "breach",
-   "rule": "Individuals must be told without unreasonable delay and within 30 days of determining a breach.",
+   "rule": "Tell affected people in Florida without unreasonable delay and within 30 days after you determine, or have reason to believe, that a breach occurred. The Department may give 15 more days for good cause explained in writing. Law enforcement may ask for a delay.",
    "applies_to": "Any business",
    "law": "Florida Information Protection Act, Fla. Stat. § 501.171",
    "article": "501.171(4)(a)",
@@ -323,11 +394,12 @@
    "source": "official",
    "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
    "quote": "but no later than 30 days after the determination of a breach or reason to believe a breach occurred unless subject to a delay",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Following your federal regulator's breach rules counts as compliance if you give notice under them and copy the Department in time (501.171(4)(g))."
   },
   {
    "topic": "breach",
-   "rule": "The Department must be told within 30 days when 500 or more Floridians are affected.",
+   "rule": "Tell the Department of Legal Affairs within 30 days when a breach affects 500 or more people in Florida. On request, give it the incident or forensic report and your breach policies.",
    "applies_to": "Any business",
    "law": "Florida Information Protection Act, Fla. Stat. § 501.171",
    "article": "501.171(3)(a)",
@@ -350,6 +422,30 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "breach",
+   "law": "Florida Information Protection Act, Fla. Stat. § 501.171",
+   "article": "501.171(5)-(6)",
+   "rule": "If you must notify more than 1,000 people at once, also tell the nationwide credit reporting agencies. A vendor that suffers a breach must tell the business it works for within 10 days. If the vendor fails to notify properly, the business is responsible.",
+   "applies_to": "Any business and its vendors",
+   "quote": "such third-party agent shall notify the covered entity of the breach of security as expeditiously as practicable, but no later than 10 days following the determination",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "law": "Florida Information Protection Act, Fla. Stat. § 501.171",
+   "article": "501.171(8)-(10)",
+   "rule": "Shred, erase or make unreadable customer records you no longer keep. Late breach notices cost $1,000 a day for 30 days, then $50,000 for each further 30 days, up to $500,000 per breach. Consumers cannot sue under this section.",
+   "applies_to": "Any business and its vendors",
+   "quote": "In the amount of $1,000 for each day up to the first 30 days following any violation of subsection (3) or subsection (4) and, thereafter, $50,000 for each subsequent 30-day period",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "tracking-notice",
    "rule": "Florida is all-party consent: a private person may intercept a wire, oral or electronic communication only when all parties have consented beforehand. This matters for call recording and session replay.",
    "applies_to": "Anyone",
@@ -359,11 +455,12 @@
    "source": "official",
    "url": "https://www.flsenate.gov/Laws/Statutes/2026/0934.03",
    "quote": "It is lawful under this section and ss. 934.04 - 934.09 for a person to intercept a wire, oral, or electronic communication when all of the parties to the communication have given prior consent",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Recording without everyone's consent is a third-degree felony in most cases (934.03(4))."
   },
   {
    "topic": "tracking-notice",
-   "rule": "A person recorded unlawfully may sue: actual damages of at least $100 a day or $1,000, punitive damages and attorney fees.",
+   "rule": "A person recorded unlawfully may sue for actual damages (at least $100 a day or $1,000, whichever is higher), punitive damages and attorney fees, within two years of having a reasonable chance to discover it. Relying in good faith on a court order or on the law is a defence.",
    "applies_to": "Anyone",
    "law": "Security of Communications, Fla. Stat. ch. 934",
    "article": "934.10(1)",
@@ -375,8 +472,8 @@
   },
   {
    "topic": "memberships",
-   "rule": "A health studio is anyone selling exercise instruction or facility access; individual personal trainers are excluded.",
-   "applies_to": "Gyms, fitness studios",
+   "rule": "A health studio is anyone selling exercise instruction or access to exercise facilities. A personal trainer is outside only with no fixed place of business for exercise, equipment that is just incidental, and no payment taken more than 30 days ahead (501.0125(6)).",
+   "applies_to": "Gyms, fitness studios, and trainers who fail one of the three conditions",
    "law": "Health studios, Fla. Stat. §§ 501.012-501.019",
    "article": "501.0125(1)",
    "status": "in force",
@@ -387,7 +484,7 @@
   },
   {
    "topic": "memberships",
-   "rule": "Exemptions (by affidavit) include tax-exempt nonprofits, gymnastics schools, golf or tennis-only clubs, equipment-free dance or martial arts, and employer-only facilities.",
+   "rule": "Some businesses can be exempt, but only after filing an affidavit: tax-exempt nonprofits, gymnastics schools, golf, tennis or racquetball clubs with no exercise equipment, dance, aerobics or martial arts places with no exercise equipment, country clubs, and facilities only for employees.",
    "applies_to": "Studios, clubs",
    "law": "Health studios, Fla. Stat. §§ 501.012-501.019",
    "article": "501.013(1)",
@@ -395,23 +492,25 @@
    "source": "official",
    "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
    "quote": "A program or facility which is offered and used solely for the purpose of dance, aerobic exercise, or martial arts, and which utilizes no physical exercise equipment.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Since 1 July 2026 the Department may also exempt other kinds of business that did not exist before that date (501.013(2), ch. 2026-3). Before the affidavit is filed the gym rules apply."
   },
   {
    "topic": "cooling-off",
-   "rule": "A prepaid or instalment gym contract may be cancelled within 3 business days; the studio keeps only the pro rata share and refunds within 30 days.",
-   "applies_to": "Gym members",
+   "rule": "The contract must let the buyer cancel without penalty within 3 days, not counting weekends and holidays, by written notice. Refund within 30 days; the studio may keep only the price of the days or visits already used.",
+   "applies_to": "Gym contracts paid in advance or in instalments",
    "law": "Health studios, Fla. Stat. §§ 501.012-501.019",
    "article": "501.017(1)(a)",
    "status": "in force",
    "source": "official",
    "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
    "quote": "A provision for the penalty-free cancellation of the contract within 3 days, exclusive of holidays and weekends, of its making",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "The clause must stand next to the signature, in bold type of at least 10 points. The same holds for the other clauses of 501.017(1)."
   },
   {
    "topic": "memberships",
-   "rule": "The buyer may cancel and be refunded if the location closes or moves more than 5 driving miles without an equal facility.",
+   "rule": "The buyer may cancel and be refunded if the location closes, or moves more than 5 driving miles away, and the studio does not provide an equal facility within 5 miles and 30 days at no extra cost.",
    "applies_to": "Gyms",
    "law": "Health studios, Fla. Stat. §§ 501.012-501.019",
    "article": "501.017(1)(b)",
@@ -459,32 +558,59 @@
   },
   {
    "topic": "memberships",
-   "rule": "A studio selling contracts must keep a $25,000 bond (or letter of credit or secured guaranty) per location, unless exempt.",
-   "applies_to": "Gyms",
+   "rule": "A studio that sells contracts must keep a $25,000 bond, letter of credit or secured guaranty for each location. Exempt: contracts paid directly month by month with a service fee of at most 10%, studios with a clean five-year record, and a single contract of 30 days or less.",
+   "applies_to": "Gyms and studios",
    "law": "Health studios, Fla. Stat. §§ 501.012-501.019",
    "article": "501.016(1)",
    "status": "in force",
    "source": "official",
    "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
    "quote": "The principal sum of the bond must be $25,000, and the bond, when required, must be obtained before a business tax receipt may be issued",
+   "read": "2026-12-29",
+   "note": "The exemptions are in 501.016(5), (8) and (9). With less than $5,000 of open contracts the amount can fall to $10,000. Exempt studios must print the warning of 501.017(2) in their contracts."
+  },
+  {
+   "topic": "memberships",
+   "law": "Health studios, Fla. Stat. §§ 501.012-501.019",
+   "article": "501.015",
+   "rule": "Register every location with the Department of Agriculture and Consumer Services ($300 a year each). Show the certificate at the front desk, and print the registration number in printed ads, contracts and publications.",
+   "applies_to": "Gyms and studios that are not exempt",
+   "quote": "Include the registration number issued by the department in all printed advertisements, contracts, and publications utilized by the health studio for a business location.",
+   "note": "Convictions for breaking the health studio law are first-degree misdemeanors; the Department may also fine and stop the business (501.019). Some veterans and military families do not pay the first fee.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "law": "Health studios, Fla. Stat. §§ 501.012-501.019",
+   "article": "501.018",
+   "rule": "When a gym changes owner, tell every member under contract within 10 days what changes for them. Tell the Department by certified mail at least 30 days before a sale, a move or a closure, and post a notice at the entrance.",
+   "applies_to": "Gyms and studios",
+   "quote": "provide each buyer then under contract with the health studio with notice of the rights and obligations of the buyer and the health studio affected by such change",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
    "read": "2026-12-29"
   },
   {
    "topic": "auto-renewal",
-   "rule": "Sellers of service contracts with automatic renewal (renews over 1 month, and runs beyond 6 months) must disclose it clearly and conspicuously.",
-   "applies_to": "Service sellers, not health studios",
+   "rule": "This law covers written contracts for services, for a fixed period, that renew by themselves for more than one month and so last more than six months in all. State the automatic renewal clearly and conspicuously in the contract or offer.",
+   "applies_to": "Sellers of services to consumers; gyms excluded",
    "law": "Automatic renewal of service contracts, Fla. Stat. § 501.165",
    "article": "501.165(2)(a)",
    "status": "in force",
    "source": "official",
    "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
    "quote": "shall disclose the automatic renewal provision clearly and conspicuously in the contract or contract offer.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Month-to-month renewals and sales of goods fall outside this law, but the federal ROSCA and FTC Act still require clear terms, consent and an easy way to cancel."
   },
   {
    "topic": "auto-renewal",
-   "rule": "For terms of 12 months or more renewing for over 1 month, notify 30 to 60 days before the cancellation deadline.",
-   "applies_to": "Service sellers, not health studios",
+   "rule": "If the contract lasts 12 months or more and renews for more than one month, send a written or electronic notice 30 to 60 days before the cancellation deadline. Say that it will renew unless cancelled and how to find the details and cancel.",
+   "applies_to": "Sellers of services to consumers; gyms excluded",
    "law": "Automatic renewal of service contracts, Fla. Stat. § 501.165",
    "article": "501.165(2)(b)",
    "status": "in force",
@@ -495,8 +621,8 @@
   },
   {
    "topic": "auto-renewal",
-   "rule": "The consumer must be able to cancel in the same manner and by the same means used to accept.",
-   "applies_to": "Service sellers, not health studios",
+   "rule": "Let the consumer cancel in the same way and by the same means used to accept: a contract accepted online must be cancellable online.",
+   "applies_to": "Sellers of services to consumers; gyms excluded",
    "law": "Automatic renewal of service contracts, Fla. Stat. § 501.165",
    "article": "501.165(2)(d)",
    "status": "in force",
@@ -507,8 +633,8 @@
   },
   {
    "topic": "auto-renewal",
-   "rule": "Health studios, banks, insurers and electric utilities are excluded; a violation voids the renewal clause.",
-   "applies_to": "Service sellers",
+   "rule": "If you break these rules the renewal clause is void. An honest error is excused only if you have and follow written procedures and refund the unused part. Excluded: health studios, banks and their affiliates, insurers and similar licensees, electric utilities and some private utilities.",
+   "applies_to": "Sellers of services to consumers",
    "law": "Automatic renewal of service contracts, Fla. Stat. § 501.165",
    "article": "501.165(2)(e)-(f)",
    "status": "in force",
@@ -527,7 +653,8 @@
    "source": "official",
    "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
    "quote": "The seller or a person acting for him or her engages in a personal solicitation of the sale, lease, or rental at a place other than at the seller’s fixed location business establishment",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Also outside: insurance and farm machinery."
   },
   {
    "topic": "cooling-off",
@@ -539,7 +666,8 @@
    "source": "official",
    "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
    "quote": "the buyer has the right to cancel a home solicitation sale until midnight of the third business day after the day on which the buyer signs",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Saturday counts as a business day. The seller must return the money within 10 days after the cancellation (501.041)."
   },
   {
    "topic": "cooling-off",
@@ -554,9 +682,21 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "cooling-off",
+   "law": "Home solicitation sales, Fla. Stat. §§ 501.021-501.055",
+   "article": "501.022",
+   "rule": "A person who sells door to door needs a home solicitation permit from the clerk of the circuit court of the county. Exceptions include visits the resident invited, orders from a sample, catalog or brochure for later delivery, and charities.",
+   "applies_to": "Door-to-door sellers",
+   "quote": "without first obtaining a valid home solicitation sale permit as provided in this section",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "gift-cards",
-   "rule": "Purchased gift cards and credit memos may not expire or carry dormancy, service or cash-out fees; charity (3 years), employee incentive (1 year) and unpaid loyalty or promotional cards may expire.",
-   "applies_to": "Retailers, gyms, studios",
+   "rule": "A gift card sold, or a store credit issued, in Florida may not expire or lose value through any fee after the sale. Expiry is allowed for charity donations (3 years or more), employee rewards (1 year or more), free loyalty or promotional cards, and cards tied to a specific event.",
+   "applies_to": "Issuers of gift cards and store credit; bank and money-service cards usable at several unrelated merchants excluded",
    "law": "Gift certificates, Fla. Stat. § 501.95",
    "article": "501.95(2)(a)",
    "status": "in force",
@@ -567,19 +707,20 @@
   },
   {
    "topic": "consumer-act",
-   "rule": "A retail store with no refund or exchange must post a sign; otherwise it must refund unused goods on proof of purchase within 7 days of purchase.",
-   "applies_to": "Retail sellers of goods",
+   "rule": "A shop that gives no refund, credit or exchange must say so on a sign at the point of sale. Without the sign, it must refund unused goods, in their original carton if any, on request and with proof of purchase within 7 days of purchase.",
+   "applies_to": "Retail shops selling goods; food, perishable, custom-made and non-resalable goods excluded",
    "law": "Fla. Stat. § 501.142",
    "article": "501.142(1)",
    "status": "in force",
    "source": "official",
    "url": "https://www.flsenate.gov/Laws/Statutes/2026/0501.142",
    "quote": "Every retail sales establishment offering goods for sale to the general public that offers no cash refund, credit refund, or exchange of merchandise must post a sign so stating",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Fine up to $100 per violation. The text speaks of a sign at the point of sale and does not mention online shops."
   },
   {
    "topic": "pricing",
-   "rule": "In a declared state of emergency, renting or selling essential goods or housing at an unconscionable price is unlawful.",
+   "rule": "During a state of emergency declared by the Governor, do not rent or sell essential goods, homes or storage in the area at an unconscionable price. A gross jump over the average price of the 30 days before is evidence of it, unless your own costs or the market explain it.",
    "applies_to": "Sellers",
    "law": "Fla. Stat. § 501.160",
    "article": "501.160(2)",
@@ -587,7 +728,8 @@
    "source": "official",
    "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
    "quote": "to rent or sell or offer to rent or sell at an unconscionable price within the area for which the state of emergency is declared",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Lasts up to 60 days unless extended. Consumers cannot sue under this section; the state attorney or the Department enforces."
   },
   {
    "topic": "pricing",
@@ -604,7 +746,7 @@
   },
   {
    "topic": "pricing",
-   "rule": "Food service businesses must disclose automatic service charges, surcharges and delivery fees on menus, apps and bills, with separate receipt lines. No private action.",
+   "rule": "Restaurants that add an automatic service charge, surcharge or delivery fee must show it, with its amount or percentage and purpose, on the menu, contract, website or app and on the bill. The receipt must list it apart from tips and tax. Consumers cannot sue.",
    "applies_to": "Restaurants and cafes",
    "law": "Fla. Stat. § 509.214",
    "article": "509.214(2)-(4)",
@@ -612,11 +754,12 @@
    "source": "official",
    "url": "https://www.flsenate.gov/Laws/Statutes/2026/0509.214",
    "quote": "Every public food service establishment which charges an operations charge shall include a notice on the food menu, written contract, and website or mobile application",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Fixed-price meals whose full price is shown before purchase are outside (509.214(6))."
   },
   {
    "topic": "marketing",
-   "rule": "Unsolicited sales calls or texts using automated selection and dialing or recorded messages need the called party's prior express written consent.",
+   "rule": "Get prior express written consent before sending unsolicited sales calls or texts with an automated system that selects and dials numbers, or with a recorded message. A ticked box or an affirmative reply can be the signature. Consent may not be a condition of buying.",
    "applies_to": "Telephone solicitors and merchants",
    "law": "Telephone solicitation, Fla. Stat. § 501.059",
    "article": "501.059(8)(a)",
@@ -624,11 +767,12 @@
    "source": "official",
    "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
    "quote": "if such call involves an automated system for the selection and dialing of telephone numbers or the playing of a recorded message when a connection is completed to a number called without the prior express written consent",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Not «unsolicited»: a call the person expressly asked for, one about an unfinished contract or debt, or one to a person with a prior or existing business relationship. The consent must name the phone number and carry the disclosures of 501.059(1)(g)."
   },
   {
    "topic": "marketing",
-   "rule": "No unsolicited sales calls or texts to numbers on the state no-sales-solicitation list; calls to existing business relationships are not 'unsolicited'.",
+   "rule": "Do not make unsolicited sales calls or texts to numbers on the state no-sales-solicitation list, which includes Florida numbers on the national registry. Never call or text again anyone who told you to stop, customers included (501.059(5)).",
    "applies_to": "Telephone solicitors",
    "law": "Telephone solicitation, Fla. Stat. § 501.059",
    "article": "501.059(4)",
@@ -640,7 +784,7 @@
   },
   {
    "topic": "marketing",
-   "rule": "The person called may sue for actual damages or $500, trebled if willful; for texts they must first reply STOP and wait 15 days.",
+   "rule": "The person called may sue for actual damages or $500, whichever is greater, up to three times that if wilful or knowing. For texts they must first reply STOP, and may sue only if texts continue 15 days later. The losing side pays the winner's legal fees (501.059(11)).",
    "applies_to": "Telephone solicitors",
    "law": "Telephone solicitation, Fla. Stat. § 501.059",
    "article": "501.059(10)",
@@ -652,19 +796,46 @@
   },
   {
    "topic": "marketing",
-   "rule": "Licensed telemarketers may not call before 8 a.m. or after 8 p.m. local time, or more than three times in 24 hours on the same subject.",
-   "applies_to": "Commercial telephone sellers",
+   "law": "Telephone solicitation, Fla. Stat. § 501.059",
+   "article": "501.059(6), (8)(b)",
+   "rule": "A sale made by phone does not bind the consumer without a signed written contract that meets this section. Always send a real caller number that can be called back, and never hide it.",
+   "applies_to": "Telephone solicitors and the merchants who hire them",
+   "quote": "A contract made pursuant to a telephonic sales call is not valid and enforceable against a consumer unless made in compliance with this subsection.",
+   "note": "Exceptions in (6)(c), such as goods sent with an invoice and 7 days to return them without paying. A call to a Florida area code is presumed to reach a person in Florida (8)(d).",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Nobody selling by phone may call before 8 a.m. or after 8 p.m. in the called person's time zone, or more than three times in 24 hours on the same subject. Do not hide or fake the caller number (501.616(7)).",
+   "applies_to": "All commercial telephone sellers, those exempt from the licence included (501.604)",
    "law": "Florida Telemarketing Act, Fla. Stat. §§ 501.601-501.626",
    "article": "501.616(6)",
    "status": "in force",
    "source": "official",
    "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
    "quote": "A commercial telephone solicitation phone call before 8 a.m. or after 8 p.m. local time in the called person’s time zone.",
+   "read": "2026-12-29",
+   "note": "The text speaks of phone calls; whether these hours cover texts is not stated here, so keep to them for texts too."
+  },
+  {
+   "topic": "marketing",
+   "law": "Unauthorized commercial solicitation, Fla. Stat. § 501.062",
+   "article": "501.062(3)-(4)",
+   "rule": "Do not try to sell at a home that shows the statutory «no commercial solicitation» sign. The first violation is a fine; a second is a misdemeanor.",
+   "applies_to": "Anyone selling door to door for a business",
+   "quote": "A person may not engage in commercial solicitation on any dwelling that clearly and prominently displays a sign that is no less than 8.5 by 11 inches",
+   "note": "New in 2026 (ch. 2026-3). The sign must use words close to those in the section, in letters at least one inch high.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
    "read": "2026-12-29"
   },
   {
    "topic": "cooling-off",
-   "rule": "A telemarketed sale needs a signed written contract; the buyer may cancel within 3 business days of the confirmation.",
+   "rule": "A purchase after a sales call is not final without a signed written contract, and the card may not be charged before that. The buyer may cancel within 3 business days after receiving the confirmation. If the rules are broken or goods do not arrive in 30 days, refund everything within 14 days.",
    "applies_to": "Commercial telephone sellers",
    "law": "Florida Telemarketing Act, Fla. Stat. §§ 501.601-501.626",
    "article": "501.615(3)",
@@ -672,11 +843,25 @@
    "source": "official",
    "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
    "quote": "The purchaser may give notice of cancellation to the commercial telephone seller in writing within 3 business days after receipt of the confirmation.",
+   "read": "2026-12-29",
+   "note": "The contract rules do not apply if the buyer has 7 days to return unused goods or cancel services for a full refund (501.615(12)). An injured buyer may sue for actual and punitive damages and fees (501.625)."
+  },
+  {
+   "topic": "marketing",
+   "law": "Florida Telemarketing Act, Fla. Stat. §§ 501.601-501.626",
+   "article": "501.604(21)-(22); 501.608(1)(b)",
+   "rule": "Phone sellers need a state licence unless exempt. Two common exemptions: calling your own current or past customers under exactly the same business name, and a shop open for at least a year that does most of its business on site. Both require a notarized affidavit filed with the Department.",
+   "applies_to": "Businesses that sell by phone",
+   "quote": "must file with the department a notarized affidavit of exemption",
+   "note": "The licence is required by 501.616(4). 501.604 lists 28 exemptions.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
    "read": "2026-12-29"
   },
   {
    "topic": "consumer-act",
-   "rule": "Unfair methods of competition and unconscionable, unfair or deceptive acts in trade or commerce are unlawful, read in light of FTC interpretation.",
+   "rule": "Unfair methods of competition and unconscionable, unfair or deceptive acts in trade are unlawful. Courts give great weight to how the FTC and federal courts read the FTC Act, as of 1 July 2017.",
    "applies_to": "Every business",
    "law": "Florida Deceptive and Unfair Trade Practices Act, §§ 501.201-501.213",
    "article": "501.204(1)",
@@ -688,7 +873,7 @@
   },
   {
    "topic": "consumer-act",
-   "rule": "Anyone aggrieved may seek declaratory and injunctive relief, and a person who suffered a loss may recover actual damages and attorney fees.",
+   "rule": "Anyone harmed may ask a court to declare a practice unlawful and to stop it. A person who suffered a loss may recover actual damages, plus attorney fees and costs.",
    "applies_to": "Consumers and others harmed",
    "law": "Florida Deceptive and Unfair Trade Practices Act, §§ 501.201-501.213",
    "article": "501.211(1)-(2)",
@@ -696,7 +881,8 @@
    "source": "official",
    "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
    "quote": "In any action brought by a person who has suffered a loss as a result of a violation of this part, such person may recover actual damages, plus attorney’s fees and court costs",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Fees go to whoever wins, which can be the business (501.2105). Outside the Act: conduct that the law requires or permits, personal injury claims, and regulated banks and insurers (501.212)."
   },
   {
    "topic": "enforcer",
@@ -720,6 +906,46 @@
    "source": "official",
    "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
    "quote": "is liable for a civil penalty of not more than $10,000 for each such violation. Willful violations occur when the person knew or should have known",
+   "read": "2026-12-29",
+   "note": "Up to $15,000 when the victim is 60 or older, has a disability, or is a servicemember, spouse or dependent child (501.2077)."
+  },
+  {
+   "topic": "consumer-act",
+   "law": "Unlawful acts and practices by social media platforms (S.B. 7072, 2021), Fla. Stat. § 501.2041",
+   "article": "501.2041(2)(b)-(d), (f)-(h), (j)",
+   "rule": "The law tells very large platforms to moderate everyone consistently, change their rules at most every 30 days, explain each removal in detail, offer feeds without ranking, and not limit candidates or news outlets. A federal court has blocked these rules.",
+   "applies_to": "Platforms with over $100 million yearly revenue or 100 million monthly users worldwide",
+   "status": "blocked by court",
+   "quote": "A social media platform must apply censorship, deplatforming, and shadow banning standards in a consistent manner among its users on the platform.",
+   "note": "A federal court blocked the law on 30 June 2021 (N.D. Fla., No. 4:21-cv-00220) and it was still described as blocked in June 2026 (https://netchoice.org/another-blow-to-floridas-sb-7072-court-rejects-floridas-first-amendment-defense-sends-case-to-trial/). A settlement filed on 18 December 2026 awaited the judge's approval on 25 December (https://rocalaw.com/insights/netchoice-uthmeier-mediation-settlement-social-media/). It would bar enforcement for good, but only for 49 listed companies; the consistency rule, with up to $100,000 per claim, goes to trial in February 2027.",
+   "source": "official",
+   "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "law": "Unlawful acts and practices by social media platforms (S.B. 7072, 2021), Fla. Stat. § 501.2041",
+   "article": "501.2041(2)(a), (c), (e)",
+   "rule": "The law also tells very large platforms to publish their moderation standards, tell users about rule changes in advance, and say on request how many people saw a post. Blocked since 2021, but Florida would be free to enforce these three duties under the pending settlement.",
+   "applies_to": "Platforms with over $100 million yearly revenue or 100 million monthly users worldwide",
+   "status": "blocked by court",
+   "quote": "A social media platform must publish the standards, including detailed definitions, it uses or has used for determining how to censor, deplatform, and shadow ban.",
+   "note": "A federal court blocked the law on 30 June 2021 (N.D. Fla., No. 4:21-cv-00220) and it was still described as blocked in June 2026 (https://netchoice.org/another-blow-to-floridas-sb-7072-court-rejects-floridas-first-amendment-defense-sends-case-to-trial/). A settlement filed on 18 December 2026 awaited the judge's approval on 25 December (https://rocalaw.com/insights/netchoice-uthmeier-mediation-settlement-social-media/). Under it the challenge to these duties is dropped, so check the docket before relying on the block.",
+   "source": "official",
+   "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "pricing",
+   "law": "Florida Deceptive and Unfair Trade Practices Act, §§ 501.201-501.213",
+   "article": "501.212(8)",
+   "rule": "If the one-cent coin is no longer in production, rounding a cash sale to the nearest five cents is not an unfair or deceptive practice. Do not round card or other electronic payments.",
+   "applies_to": "Every business taking cash in person",
+   "quote": "Rounding a consumer sale to the nickel if the 1-cent piece is no longer in production.",
+   "note": "Added by ch. 2026-68, which also sets the rounding method in 212.12(10)(c): https://laws.flrules.org/2026/68.",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
    "read": "2026-12-29"
   }
  ],
@@ -727,7 +953,7 @@
   {
    "topic": "minors-online",
    "question": "Does Florida's under-16 social media law survive First Amendment scrutiny, and at what level?",
-   "view": "The split on the stay exposed unsettled questions, chiefly whether strict or intermediate scrutiny applies; the dissent would have found the law unconstitutional. Written before the October 2026 merits-stage ruling.",
+   "view": "Judges disagree on the basic test: if the law targets how platforms work, a lighter review applies and it likely stands; if it targets speech, strict review applies and it likely falls. He wrote before the October 2026 ruling, which chose the lighter review.",
    "author": "Clay Calvert",
    "firm": "American Enterprise Institute (professor emeritus, University of Florida)",
    "title": "Restricting Minors’ Access to Social Media: Divided Ruling over Florida Law Reveals First Amendment Rifts",
@@ -742,7 +968,7 @@
    "looked_in": [
     "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All"
    ],
-   "note": "Chapter 501 Part V (Digital Bill of Rights) read: two request methods are required but no duty to honour a browser or universal opt-out signal was found."
+   "note": "Digital Bill of Rights (501.701-501.722) and its rules (ch. 2-3) read: two request methods are required, but no duty to honour a browser or universal opt-out signal was found."
   },
   {
    "topic": "data-brokers",
@@ -755,9 +981,18 @@
    "topic": "ai",
    "looked_in": [
     "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
-    "https://www.flsenate.gov/Session/Bill/2026/482"
+    "https://www.flsenate.gov/Session/Bill/2026/482",
+    "https://www.leg.state.fl.us/Statutes/SecChangesTab26.pdf"
    ],
-   "note": "No consumer AI or chatbot statute found in chapter 501. The 2026 AI Bill of Rights (SB 482) passed the Senate and died in the House (secondary reports); SB 484 concerns large utility loads."
+   "note": "No consumer AI or chatbot statute found in chapter 501 or in the table of sections changed in 2026. The 2026 AI Bill of Rights (SB 482) passed the Senate and died in the House, and a new version in a special session (SB 2-D) also failed, according to secondary reports."
+  },
+  {
+   "topic": "minors-online",
+   "looked_in": [
+    "https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All",
+    "https://www.leg.state.fl.us/Statutes/SecChangesTab26.pdf"
+   ],
+   "note": "No Florida law on age checks by app stores was found in chapter 501 or among the sections changed in 2026."
   }
  ],
  "not_read": []

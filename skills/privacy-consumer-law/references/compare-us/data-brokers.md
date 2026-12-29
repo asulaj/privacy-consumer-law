@@ -59,8 +59,8 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [South Carolina](../us/sc.md) | no national rule found | | |
 | [South Dakota](../us/sd.md) | no national rule found | | |
 | [Tennessee](../us/tn.md) | **not read** | | |
-| [Texas](../us/tx.md) | Covers a broker that in 12 months earns more than 50% of revenue from data not collected from the individual, or earns revenue from such data of more than 50,000 individuals. | Data brokers | 510.003(a) |
-| [Texas](../us/tx.md) | Register with the secretary of state ($300, renewed yearly), and post a data-broker notice on website or app (510.004). | Covered data brokers | 510.005(a), (d) |
+| [Texas](../us/tx.md) | Covers a broker that in 12 months earns more than 50% of revenue from data not collected from the individual, or earns revenue from such data of more than 50,000 individuals. | Data brokers; service providers, credit reporting agencies, financial institutions and nonprofits for missing children excluded | 510.003(a) |
+| [Texas](../us/tx.md) | Register with the secretary of state ($300, renewed every year), and post a notice on the website or app saying that you are a data broker and how people can use their rights under the Texas privacy act (510.004). | Covered data brokers | 510.005(a), (d) |
 | [Texas](../us/tx.md) | Maintain a written comprehensive information security program with a designated responsible employee and yearly review. | Covered data brokers | 510.007(b) |
 | [Utah](../us/ut.md) | no national rule found | | |
 | [Vermont](../us/vt.md) | Data brokers register with the Secretary of State by January 31 each year and pay $100. | Data brokers | 9 V.S.A. 2446(a) (until 2027) |
