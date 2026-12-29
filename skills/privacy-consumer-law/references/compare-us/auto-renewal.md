@@ -167,11 +167,15 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [South Carolina](../us/sc.md) | A price may not change in an automatically renewed fitness contract without written notice 30 to 60 days before the change. | Physical fitness centres | 44-79-60(4) |
 | [South Dakota](../us/sd.md) | Telecom contracts of a year or more that renew for more than 60 days need a renewal notice 30 to 60 days before the action date; without it the renewal cannot be enforced. | telecommunications companies only | 49-31-116 |
 | [Tennessee](../us/tn.md) | Show renewal terms clearly next to the consent request before fulfilment; for free trials state the later price. | Businesses offering renewals to Tennessee consumers | 47-18-133(a)(1) |
-| [Tennessee](../us/tn.md) | Get affirmative consent to the renewal terms before charging. | Same | 47-18-133(a)(2) |
+| [Tennessee](../us/tn.md) | Get the consumer's affirmative consent (a clear, freely given, specific, informed, unambiguous act) to the renewal terms, including promotional-price terms, before charging. | Same | 47-18-133(a)(2)(A) |
 | [Tennessee](../us/tn.md) | Send a retainable acknowledgment with terms and cancellation method; with a free trial or gift allow cancellation before payment. | Same | 47-18-133(a)(3) |
 | [Tennessee](../us/tn.md) | Online sign-up must allow cancellation entirely online. | Online sellers | 47-18-133(c) |
 | [Tennessee](../us/tn.md) | Give clear notice of material changes with how to cancel. | Same | 47-18-133(d) |
-| [Tennessee](../us/tn.md) | Exempt: insured banks and credit unions, financial licensees, franchised or utility-commission services, FCC or FERC regulated businesses, insurance licensees. | Listed businesses | 47-18-133(e) (added by amendment HA0512) |
+| [Tennessee](../us/tn.md) | Exempt: insured banks and credit unions, financial-institution licensees, franchised or utility-commission services, FCC or FERC regulated businesses, insurance licensees and their affiliates, and service contract providers. | Listed businesses | 47-18-133(e) |
+| [Tennessee](../us/tn.md) | If the renewal charge falls more than 60 days after consent, the company with the direct billing relationship must give a clear notice of when it will charge. | The entity that bills the consumer | 47-18-133(a)(2)(B) |
+| [Tennessee](../us/tn.md) | Charge without that affirmative consent and you must refund it if the consumer asks within 7 days of the charge. | Businesses offering renewals | 47-18-133 (refund subsection added by Public Chapter 835) |
+| [Tennessee](../us/tn.md) | Offer an easy, timely, cost-effective way to cancel (toll-free number, email, postal address if you bill directly, or similar) and describe it in the acknowledgment. | Businesses offering renewals | 47-18-133(b) |
+| [Tennessee](../us/tn.md) | Breaking the renewal rules is an unfair or deceptive practice listed under the consumer protection act. | Businesses offering renewals | 47-18-104(b) (item added by Public Chapter 803) |
 | [Texas](../us/tx.md) | no national rule found | | |
 | [Utah](../us/ut.md) | Where a paid term renews for a further term longer than 45 days, send notice 30 to 60 days before renewal with the date, total cost and how to cancel. | Persons providing products or services to individuals; insurers, GLBA institutions, utilities, FCC-regulated firms, leases excluded | 13-70-201(1) |
 | [Utah](../us/ut.md) | For a free trial, notify at least three days before it ends: date, price afterwards and how to cancel. | Same | 13-70-201(2) |

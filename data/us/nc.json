@@ -13,6 +13,7 @@
   "No comprehensive privacy law found in the chapters read.",
   "Every breach notice to residents also goes to the attorney general.",
   "Auto-renewal violations void the renewal clause; renewals over 60 days need a 15 to 45 day reminder.",
+  "Gyms and studios selling ahead need a surety bond unless there is no joining fee and nothing is charged more than 31 days in advance.",
   "Dance, martial arts and health club contracts: 3-day cancellation and a 3-year maximum.",
   "Pages are Internet Archive copies because ncleg.gov answered 403."
  ],
@@ -93,7 +94,7 @@
    "url": "https://web.archive.org/web/20260706045520/http://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_75.html",
    "quote": "(1) Disclose the automatic renewal clause clearly and conspicuously in the contract or contract offer. (2) Disclose clearly and conspicuously how to cancel the contract",
    "read": "2026-12-29",
-   "note": "Internet Archive copy of the official legislature page, snapshot 2026-07-06; the live site answered 403 on 2026-12-29."
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-07-06; the live site answered 403 on 2026-12-29. 75-41(c): no violation if the seller has enforced written compliance procedures, the failure was an error, and everything billed since renewal is refunded or credited. 75-41(d), (d1) exempt listed industries."
   },
   {
    "topic": "auto-renewal",
@@ -132,7 +133,7 @@
    "url": "https://web.archive.org/web/20260706045520/http://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_75.html",
    "quote": "A violation of this section renders the automatic renewal clause void and unenforceable.",
    "read": "2026-12-29",
-   "note": "Internet Archive copy of the official legislature page, snapshot 2026-07-06; the live site answered 403 on 2026-12-29."
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-07-06; the live site answered 403 on 2026-12-29. See the error-and-refund defence in 75-41(c). HB 188 (online cancellation) is reported not to have become law (secondary reports; bill page not opened)."
   },
   {
    "topic": "auto-renewal",
@@ -157,7 +158,7 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20260706045520/http://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_75.html",
    "quote": "the listing shall clearly and conspicuously disclose the total price of the ticket, including all mandatory fees and the maximum order processing fee, if any.",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy of the official legislature page, snapshot 2026-07-06; the live site answered 403 on 2026-12-29."
   },
   {
@@ -292,7 +293,7 @@
   },
   {
    "topic": "marketing",
-   "rule": "Do not call or text numbers on the Do Not Call Registry, subject to limited exceptions.",
+   "rule": "Do not call or text numbers on the Do Not Call Registry, unless the person gave signed written permission or is an existing customer (purchase in 18 months, inquiry in 3), among other exceptions in G.S. 75-103.",
    "applies_to": "telephone solicitors",
    "law": "Telephone solicitation law",
    "article": "G.S. 75-102(a)",
@@ -300,7 +301,7 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20260706045520/http://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_75.html",
    "quote": "no telephone solicitor shall make a telephone solicitation to a telephone subscriber's telephone number if the telephone subscriber's telephone number appears in the latest edition of the \"Do Not Call\" Registry.",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy of the official legislature page, snapshot 2026-07-06; the live site answered 403 on 2026-12-29."
   },
   {
@@ -318,7 +319,7 @@
   },
   {
    "topic": "minors-privacy",
-   "rule": "Ask whether the person called is under 18 and end the call if so, unless minors were removed from or never targeted by the list.",
+   "rule": "On sales calls, ask whether the person is under 18 and end the call if so (not needed if minors were screened out). Does not apply to calls with permission, to existing customers, by nonprofits, very small firms or to arrange a meeting.",
    "applies_to": "telephone solicitors",
    "law": "Telephone solicitation law",
    "article": "G.S. 75-102(g)",
@@ -326,12 +327,12 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20260706045520/http://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_75.html",
    "quote": "A telephone solicitor shall inquire as to whether the telephone subscriber is under the age of 18. If the telephone subscriber purports to be less than 18 years of age, the telephone solicitor shall discontinue the call immediately.",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy of the official legislature page, snapshot 2026-07-06; the live site answered 403 on 2026-12-29."
   },
   {
    "topic": "marketing",
-   "rule": "No unsolicited robocalls except in listed cases, such as after a live operator gets approval.",
+   "rule": "No unsolicited robocalls except listed cases: a live operator first gets approval, or non-sales calls about an unfinished contract or debt or an appointment, among others (75-104(b)).",
    "applies_to": "anyone using autodialled recorded messages",
    "law": "Telephone solicitation law",
    "article": "G.S. 75-104(a)",
@@ -339,12 +340,12 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20260706045520/http://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_75.html",
    "quote": "no person may use an automatic dialing and recorded message player to make an unsolicited telephone call.",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy of the official legislature page, snapshot 2026-07-06; the live site answered 403 on 2026-12-29."
   },
   {
    "topic": "marketing",
-   "rule": "A subscriber may sue for $500, then $1,000, then $5,000 per violation within two years.",
+   "rule": "A subscriber may sue for $500 for the first violation, $1,000 for the second and $5,000 for each later one, counted within two years of the first. The deadline to sue is four years (G.S. 75-16.2).",
    "applies_to": "telephone solicitors",
    "law": "Telephone solicitation law",
    "article": "G.S. 75-105(b)(2)",
@@ -352,8 +353,8 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20260706045520/http://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_75.html",
    "quote": "An action to recover five hundred dollars ($500.00) for the first violation, one thousand dollars ($1,000) for the second violation, and five thousand dollars ($5,000) for the third",
-   "read": "2026-12-29",
-   "note": "Internet Archive copy of the official legislature page, snapshot 2026-07-06; the live site answered 403 on 2026-12-29."
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-07-06; the live site answered 403 on 2026-12-29. 75-105(c): no suit for a mistake where the caller used a 75-103(a)(1)-(5) exception or scrubbed against the registry under 75-102(d); (d): fees if wilful."
   },
   {
    "topic": "marketing",
@@ -431,7 +432,7 @@
    "url": "https://web.archive.org/web/20260908132024/https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_66.html",
    "quote": "the buyer has the right to cancel a prepaid entertainment contract sale until midnight of the third business day after the buyer signs a contract which complies with G.S. 66-119(4).",
    "read": "2026-12-29",
-   "note": "Internet Archive copy of the official legislature page, snapshot 2026-09-08; the live site answered 403 on 2026-12-29."
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-09-08; the live site answered 403 on 2026-12-29. 66-121(e): business days exclude Saturdays, Sundays, holidays and days the facility is closed to the buyer."
   },
   {
    "topic": "memberships",
@@ -522,7 +523,7 @@
    "url": "https://web.archive.org/web/20260712210149/https://ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_14.html",
    "quote": "Off-Premises Sale. - A sale, lease, or rental of consumer goods or services with a purchase price of twenty-five dollars ($25.00) or more",
    "read": "2026-12-29",
-   "note": "Internet Archive copy of the official legislature page, snapshot 2026-07-12; the live site answered 403 on 2026-12-29."
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-07-12; the live site answered 403 on 2026-12-29. Excludes sales after prior negotiation at a shop, sales made entirely by mail or phone, and some buyer-initiated visits; courses of instruction count as consumer services. Nonprofits are not sellers. 14-401.13 is a misdemeanour for wilful breaches."
   },
   {
    "topic": "minors-online",
@@ -561,7 +562,7 @@
    "url": "https://web.archive.org/web/20260908132024/https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_66.html",
    "quote": "may not publish or allow a user to publish a pornographic image to the online entity unless the operator has verified",
    "read": "2026-12-29",
-   "note": "Internet Archive copy of the official legislature page, snapshot 2026-09-08; the live site answered 403 on 2026-12-29."
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-09-08; the live site answered 403 on 2026-12-29. Added by S.L. 2025-84; in force since 1 December 2025 according to the UNC School of Government bill summary (lrs.sog.unc.edu/billsum/h-805-2025-2026). Online entity operator means an adult business or a site covered by 66-501."
   },
   {
    "topic": "tracking-notice",
@@ -588,6 +589,149 @@
    "quote": "Actual damages, but not less than liquidated damages, computed at the rate of one hundred dollars ($100.00) a day for each day of violation or one thousand dollars ($1,000), whichever is higher",
    "read": "2026-12-29",
    "note": "Internet Archive copy of the official legislature page, snapshot 2026-10-10; the live site answered 403 on 2026-12-29."
+  },
+  {
+   "topic": "breach",
+   "rule": "The notice to people must be clear and describe the incident, data types, protective steps, a phone number if any, advice to watch statements and credit reports, and contacts for the credit agencies, FTC and attorney general.",
+   "applies_to": "notifying businesses",
+   "law": "North Carolina General Statutes, Chapter 75",
+   "article": "G.S. 75-65(d)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260706045520/http://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_75.html",
+   "quote": "The notice shall be clear and conspicuous. The notice shall include all of the following:",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-07-06; the live site answered 403 on 2026-12-29. Later 2026 session laws could not be checked."
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Suits under Chapter 75 must be started within four years; an attorney general case on the same matter pauses the clock.",
+   "applies_to": "anyone suing under Chapter 75",
+   "law": "North Carolina General Statutes, Chapter 75",
+   "article": "G.S. 75-16.2",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260706045520/http://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_75.html",
+   "quote": "shall be barred unless commenced within four years after the cause of action accrues.",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-07-06; the live site answered 403 on 2026-12-29. Later 2026 session laws could not be checked."
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Anyone collecting a consumer debt, including the business owed, may not harass or mislead. Each breach: actual damages plus a $500 to $4,000 civil penalty, recoverable privately.",
+   "applies_to": "gyms, shops, apps collecting overdue fees",
+   "law": "North Carolina General Statutes, Chapter 75",
+   "article": "G.S. 75-56(b)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260706045520/http://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_75.html",
+   "quote": "but not less than five hundred dollars ($500.00) nor greater than four thousand dollars ($4,000) for each violation.",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-07-06; the live site answered 403 on 2026-12-29. Later 2026 session laws could not be checked. 75-50(3): debt collector means anyone collecting from a consumer, except those regulated under Article 70 of Chapter 58."
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Collection messages must use the real names of collector and creditor, say they are about a debt, and not claim that fees can be added when they cannot.",
+   "applies_to": "anyone collecting a consumer debt",
+   "law": "North Carolina General Statutes, Chapter 75",
+   "article": "G.S. 75-54",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260706045520/http://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_75.html",
+   "quote": "Failing to disclose in all communications attempting to collect a debt that the purpose of such communication is to collect a debt",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-07-06; the live site answered 403 on 2026-12-29. Later 2026 session laws could not be checked."
+  },
+  {
+   "topic": "pricing",
+   "rule": "Send rebates over $5 within 60 days of the claim, allow at least 30 days to claim, and print the terms on the form.",
+   "applies_to": "sellers offering rebates",
+   "law": "North Carolina General Statutes, Chapter 75",
+   "article": "G.S. 75-40(a)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260706045520/http://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_75.html",
+   "quote": "shall provide the rebate to the consumer within 60 days of the date of receipt",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-07-06; the live site answered 403 on 2026-12-29. Later 2026 session laws could not be checked. Loyalty programme refunds are not rebates."
+  },
+  {
+   "topic": "pricing",
+   "rule": "In a declared emergency or abnormal market disruption, do not knowingly charge unreasonably excessive prices for goods or services used for the emergency or for health, safety or economic well-being.",
+   "applies_to": "all sellers in the affected area",
+   "law": "North Carolina General Statutes, Chapter 75",
+   "article": "G.S. 75-38(a)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260706045520/http://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_75.html",
+   "quote": "with the knowledge and intent to charge a price that is unreasonably excessive under the circumstances.",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-07-06; the live site answered 403 on 2026-12-29. Later 2026 session laws could not be checked."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Before selling prepaid contracts, buy a surety bond (or letter of credit) per site: the money owed in unused services, at least $10,000, at most $250,000. Exempt if no joining fee and nobody is charged over 31 days ahead.",
+   "applies_to": "gyms, studios, martial arts and dance businesses",
+   "law": "North Carolina General Statutes, Chapter 66",
+   "article": "G.S. 66-124(a)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260908132024/https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_66.html",
+   "quote": "at no time is any member charged to pay for the use of facilities or services more than 31 days in advance.",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-09-08; the live site answered 403 on 2026-12-29. Later 2026 session laws could not be checked."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Selling before services open: bond or escrow of at least $10,000 per site or all money taken, and the 3-day cancellation runs until the buyer is told services are available.",
+   "applies_to": "pre-opening membership sales",
+   "law": "North Carolina General Statutes, Chapter 66",
+   "article": "G.S. 66-124(b)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260908132024/https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_66.html",
+   "quote": "shall be extended until midnight of the third business day after the date upon which the services become available",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-09-08; the live site answered 403 on 2026-12-29. Later 2026 session laws could not be checked."
+  },
+  {
+   "topic": "memberships",
+   "rule": "An injured buyer may sue for damages and attorney fees; any violation is also an unfair practice (treble damages under Chapter 75).",
+   "applies_to": "prepaid entertainment sellers",
+   "law": "North Carolina General Statutes, Chapter 66",
+   "article": "G.S. 66-125",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260908132024/https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_66.html",
+   "quote": "may bring an action for recovery of damages, including reasonable attorney's fees.",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-09-08; the live site answered 403 on 2026-12-29. Later 2026 session laws could not be checked. 66-125(b): damages may not exceed the largest amount available under any single remedy."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Adult platforms must offer a removal route with visible instructions, remove non-consensual images within 72 hours, and remove any image within 72 hours when the person shown asks.",
+   "applies_to": "adult content platforms",
+   "law": "North Carolina General Statutes, Chapter 66",
+   "article": "G.S. 66-507",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260908132024/https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_66.html",
+   "quote": "must be removed within 72 hours of the request being made, regardless of the age or consent of the performer.",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-09-08; the live site answered 403 on 2026-12-29. Later 2026 session laws could not be checked. Added by S.L. 2025-84, in force since 1 December 2025."
+  },
+  {
+   "topic": "enforcer",
+   "rule": "Attorney general fines up to $10,000 a day; people shown may sue operators or uploaders for $10,000 per day per image or actual damages, plus fees.",
+   "applies_to": "adult content platforms and their users",
+   "law": "North Carolina General Statutes, Chapter 66",
+   "article": "G.S. 66-509",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260908132024/https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_66.html",
+   "quote": "ten thousand dollars ($10,000) for each day during which a pornographic image remains on the online entity",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-09-08; the live site answered 403 on 2026-12-29. Later 2026 session laws could not be checked."
   }
  ],
  "opinions": [],
@@ -630,7 +774,15 @@
    "tried": [
     "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_75.html"
    ],
-   "why": "Check 2025-2026 session laws on AI and chatbots; only the criminal code mention of AI images was seen. ncleg.gov answered 403 and session laws were not opened."
+   "why": "No enacted 2025-2026 chatbot or general AI statute was found by web search; bills (e.g. S 963) and 2026 session laws were not read. ncleg.gov answered 403."
+  },
+  {
+   "topic": "minors-online",
+   "tried": [
+    "https://lrs.sog.unc.edu/billsum/h-301-2025-2026",
+    "https://www.wral.com/news/nccapitol/north-carolina-social-media-granny-flats-june-23/"
+   ],
+   "why": "H 301 (2025) would bar social media accounts under 14 and require parental permission at 14-15. It passed both chambers in different versions; the House refused to concur on 23 June 2026. No final passage was found; confirm on the legislature bill page, not opened."
   }
  ]
 }

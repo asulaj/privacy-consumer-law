@@ -89,7 +89,9 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [South Carolina](../us/sc.md) | A credit memo left unclaimed for more than 5 years is presumed abandoned property. | Businesses holding customer credits | 27-18-150 |
 | [South Dakota](../us/sd.md) | A gift certificate or credit memo unclaimed more than three years is presumed abandoned property (for certificates, the price paid). | Issuers of gift certificates and credit memos | 43-41B-15 |
 | [South Dakota](../us/sd.md) | A gift certificate or closed-loop card with no expiry date and no dormancy, inactivity or service fee is outside the unclaimed property act, so it is not escheated. | Issuers of gift certificates and closed-loop cards | 43-41B-43 |
-| [Tennessee](../us/tn.md) | **not read** | | |
+| [Tennessee](../us/tn.md) | A gift certificate may not expire in under 2 years or carry an issuance fee. The expiry/issue-fee rule does not apply to free loyalty or promotional certificates, discounted bulk or charity sales, or multi-merchant ones. | Sellers of gift certificates | 47-18-127(a), (d) |
+| [Tennessee](../us/tn.md) | For 2 years after issue, no dormancy, administrative or other fees that reduce a gift certificate's value. | Sellers of gift certificates | 47-18-127(b) |
+| [Tennessee](../us/tn.md) | A gift certificate or prepaid card sold without an expiry date stays valid until redeemed or replaced. | Sellers of gift certificates and prepaid cards | 47-18-127(c) |
 | [Texas](../us/tx.md) | Periodic fees that shrink a balance must be reasonable, disclosed and not charged until after the first anniversary. | Issuers of gift cards and prefunded cards; banks, airlines and free loyalty rewards excluded | 604.052 |
 | [Texas](../us/tx.md) | Disclose expiry, fees and restrictions before sale (expiry and periodic fee printed on the card); otherwise the card stays valid until redeemed. | Issuers | 604.101-.103 |
 | [Texas](../us/tx.md) | A balance under $2.50 after an in-person purchase is refunded in cash on request. | Sellers; bank and airline cards, loyalty cards, refunds without receipt and non-reloadable cards of $5 or less excluded | 604.152 |
