@@ -98,5 +98,5 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Virginia](../us/va.md) | Only the attorney general enforces the privacy act; no private right of action. | All | 59.1-584(A), (E) |
 | [Washington](../us/wa.md) | The attorney general may sue to stop unfair or deceptive acts, in the state's name or for residents, and the court may order money restored to those affected. | Any person in trade or commerce | 19.86.080 |
 | [West Virginia](../us/wv.md) | The attorney general enforces the consumer protection act and may sue for civil penalties. | Any business | 46A-7-111 |
-| [Wisconsin](../us/wi.md) | DATCP and the Department of Justice (after consulting DATCP), or a district attorney, may sue to stop deceptive representations and ask the court to restore consumers' money. | all businesses | Wis. Stat. 100.18(11) |
+| [Wisconsin](../us/wi.md) | DATCP, the Department of Justice (after consulting DATCP) or a district attorney (informing DATCP) may sue to stop deceptive representations and ask the court to restore consumers' money. | all businesses | Wis. Stat. 100.18(11) |
 | [Wyoming](../us/wy.md) | The attorney general enforces; a willful violation costs up to $10,000 each, injunction breaches up to $5,000. | Every business | 40-12-113 |

@@ -42,7 +42,7 @@ A second reader then plays the opposing lawyer and tries to prove the rule wrong
 | US federal law | yes | done |
 | Consent forms, codes and signatures | yes | done |
 | 30 European countries | yes | done |
-| 50 US states and DC | yes | 30 done: Alabama, Arizona, Arkansas, California, Colorado, Delaware, District of Columbia, Florida, Idaho, Illinois, Kentucky, Louisiana, Maine, Maryland, Mississippi, Montana, Nevada, New Hampshire, New Mexico, New York, North Dakota, Oregon, Rhode Island, South Carolina, Texas, Utah, Vermont, Virginia, Washington, Wyoming; the other 21 in progress |
+| 50 US states and DC | yes | 33 done: Alabama, Arizona, Arkansas, California, Colorado, Delaware, District of Columbia, Florida, Idaho, Illinois, Iowa, Kentucky, Louisiana, Maine, Maryland, Minnesota, Mississippi, Montana, Nevada, New Hampshire, New Mexico, New York, North Dakota, Oregon, Rhode Island, South Carolina, Texas, Utah, Vermont, Virginia, Washington, Wisconsin, Wyoming; the other 18 in progress |
 | Software duties, documents, guides | yes | done |
 | DPO, document checker | yes, with tests | |
 | Real cases: answers of authorities, fines, good examples | 479 cases | done |

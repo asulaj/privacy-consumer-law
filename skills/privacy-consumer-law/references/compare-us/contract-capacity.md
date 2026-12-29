@@ -49,6 +49,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Massachusetts](../us/ma.md) | In statutes, "minor" means under 18, and "adult" and "age of majority" mean 18. | All Massachusetts statutes | s. 7 |
 | [Michigan](../us/mi.md) | A person is an adult for all purposes, including contracts, at 18. | everyone contracting with young people | MCL 722.52(1) |
 | [Minnesota](../us/mn.md) | A minor is under 18; adulthood begins at 18. | All | 645.451 subd. 2-3 |
+| [Minnesota](../us/mn.md) | A creditor may not knowingly offer or give credit (including paying later) to a person under 18, except at the request of the parent or guardian. | Anyone doing business in the state who lets customers defer payment | 325E.63 subd. 2 |
 | [Mississippi](../us/ms.md) | From 1 July 2023 anyone 18 or older can make binding contracts affecting personal property, mortgages and real property, although the general age of majority in statutes remains 21. | all businesses contracting with 18-20 year olds | § 1; Miss. Code § 93-19-13 |
 | [Mississippi](../us/ms.md) | Where a statute says 'minor' it means anyone under 21, except that for contracts affecting personal or real property it means under 18. | statutes using the word minor | § 2; Miss. Code § 1-3-27 |
 | [Mississippi](../us/ms.md) | A debt or contract made under 18 binds afterwards only if the person ratifies it, after turning 18, in a signed writing. | all businesses contracting with minors | § 3; Miss. Code § 15-3-11 |

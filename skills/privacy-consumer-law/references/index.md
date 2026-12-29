@@ -94,7 +94,7 @@ Compare all by question (EU and EEA countries):
 - [Idaho](us/id.md): 40 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Illinois](us/il.md): 62 rules, 2 opinions, 5 not read. Checked 2026-12-29
 - [Indiana](us/in.md): 22 rules, 0 opinions, 11 not read. Checked 2026-12-29
-- [Iowa](us/ia.md): 39 rules, 1 opinions, 0 not read. Checked 2026-12-29
+- [Iowa](us/ia.md): 46 rules, 2 opinions, 0 not read. Checked 2026-12-30
 - [Kansas](us/ks.md): 34 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Kentucky](us/ky.md): 53 rules, 1 opinions, 2 not read. Checked 2026-12-29
 - [Louisiana](us/la.md): 66 rules, 1 opinions, 0 not read. Checked 2026-12-29
@@ -102,7 +102,7 @@ Compare all by question (EU and EEA countries):
 - [Maryland](us/md.md): 58 rules, 2 opinions, 1 not read. Checked 2026-12-29
 - [Massachusetts](us/ma.md): 61 rules, 2 opinions, 0 not read. Checked 2026-12-29
 - [Michigan](us/mi.md): 46 rules, 0 opinions, 7 not read. Checked 2026-12-29
-- [Minnesota](us/mn.md): 53 rules, 1 opinions, 0 not read. Checked 2026-12-29
+- [Minnesota](us/mn.md): 74 rules, 3 opinions, 0 not read. Checked 2026-12-29
 - [Mississippi](us/ms.md): 41 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Missouri](us/mo.md): 30 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Montana](us/mt.md): 49 rules, 1 opinions, 0 not read. Checked 2026-12-29
@@ -128,7 +128,7 @@ Compare all by question (EU and EEA countries):
 - [Virginia](us/va.md): 62 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Washington](us/wa.md): 85 rules, 2 opinions, 1 not read. Checked 2026-12-29
 - [West Virginia](us/wv.md): 31 rules, 1 opinions, 0 not read. Checked 2026-12-29
-- [Wisconsin](us/wi.md): 34 rules, 1 opinions, 0 not read. Checked 2026-12-29
+- [Wisconsin](us/wi.md): 42 rules, 2 opinions, 2 not read. Checked 2026-12-30
 - [Wyoming](us/wy.md): 36 rules, 0 opinions, 0 not read. Checked 2026-12-29
 
 Compare all by question (US states):
