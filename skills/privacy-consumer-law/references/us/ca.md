@@ -1,0 +1,1151 @@
+# California
+
+Checked on 2026-12-29. Generated from the data files: do not edit.
+
+Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Privacy regulator (CCPA, Delete Act)) · [California Attorney General](https://oag.ca.gov/privacy/ccpa) (Enforces consumer and privacy laws)
+
+**What surprises here**
+
+- CCPA with regulations on opt-out signals, risk assessments, audits and automated decisions (phased 2026 to 2030).
+- All-party consent recording law; since SB 690 only the Attorney General sues over website pen register tools (2027). CMIA covers apps built to hold medical records.
+- Very active minors law: age signals, no addictive features under 16, new Design Code from 1 January 2027; several older rules are blocked by courts.
+- Strict auto-renewal, gym, dance studio and price rules; many AI laws starting in 2026 and 2027.
+- Statutes read in the Legislature's own data file of 27 December 2026; links go to the official page, or to a private copy with the same words.
+
+## enforcer
+
+- The California Privacy Protection Agency can fine up to $2,663 per violation, or $7,988 if intentional or involving someone known to be under 16 (2026 amounts). It has five years from the violation to act. **[in force, changes 2027-01-01]** `us/ca/california-consumer-privacy-act/Civ.-Code-1798.155(a)-1798.199.70`
+  - Who: CCPA businesses
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.155(a), 1798.199.70 · [official text](https://cppa.ca.gov/regulations/cpi_adjustment.html), read 2026-12-29
+  - «Not more than $2,663 for each violation or $7,988 for each intentional violation and violations involving the personal information of consumers whom the violator has actual knowledge are under 16 years of age.»
+- The Attorney General may also sue for injunction and civil penalties of the same levels. `us/ca/california-consumer-privacy-act/Civ.-Code-1798.199.90`
+  - Who: CCPA businesses
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.199.90 · [official text](https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf), read 2026-12-29
+  - «civil action brought in the name of the people of the State of California by the Attorney General»
+- From 2027 fines are up to $2,849 per violation or $8,547 if intentional or involving known under-16s. **[adopted, applies 2027-01-01]** `us/ca/california-consumer-privacy-act/Civ.-Code-1798.199.95(d)`
+  - Who: CCPA businesses
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.199.95(d) · [official text](https://cppa.ca.gov/regulations/cpi_adjustment.html), read 2026-12-29
+  - «Not more than $2,849 for each violation or $8,547 for each intentional violation»
+- A person injured by a violation of this chapter may sue for $5,000 per violation or three times the actual loss, whichever is greater, without proving a loss. **[in force, changes 2027-01-01]** `us/ca/california-invasion-of-privacy/Penal-Code-637.2`
+  - Who: Private plaintiffs
+  - Law: California Invasion of Privacy Act, Penal Code 637.2 · [private copy of the text](https://california.public.law/codes/ca_penal_code_section_637.2), read 2026-12-29
+  - «Five thousand dollars ($5,000) per violation»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Design Code penalties are up to $2,500 per affected child for negligent and $7,500 for intentional violations; Attorney General only. **[in force, changes 2027-01-01]** `us/ca/california-age-appropriate/Civ.-Code-1798.99.35`
+  - Who: Online services
+  - Law: California Age-Appropriate Design Code Act, Civ. Code 1798.99.35 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1798.99.35), read 2026-12-29
+  - «per affected child for each negligent violation»
+  - Note: Preliminary injunction read in the Ninth Circuit opinion of 12 March 2026 (No. 25-2366). AB 2246 replaces this Act on 1 January 2027.
+- From 2027: up to $5,000 per affected child if negligent, $15,000 if intentional. Only the Attorney General or a public prosecutor can sue; there is no private lawsuit. **[adopted, applies 2027-01-01]** `us/ca/age-appropriate-design-code-new/Civ.-Code-1798.99.32`
+  - Who: CCPA-size businesses with online services likely used by children
+  - Law: Age-Appropriate Design Code, new text (AB 2246, 2026), Civ. Code 1798.99.32 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.99.32.), read 2026-12-29
+  - «not more than fifteen thousand dollars ($15,000) per affected child for each intentional violation»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- From 2027: up to $50,000 per affected minor if knowing, $25,000 if negligent. Only the Attorney General or a local public prosecutor can sue. **[adopted, applies 2027-01-01]** `us/ca/addictive-features-law-ab-1709/B&P-22686`
+  - Who: Sites and apps with a personalised feed or autoplay as a significant part of the service; not shops, review sites or cloud storage
+  - Law: Addictive features law (AB 1709, 2026), B&P 22686 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22686.), read 2026-12-29
+  - «Up to fifty thousand dollars ($50,000) per affected minor for a knowing violation.»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- Up to $2,500 per affected child if negligent, $7,500 if intentional; Attorney General only. Whoever makes a good faith effort is not liable for a wrong age signal. **[adopted, applies 2027-01-01]** `us/ca/digital-age-assurance-act-ab/Civ.-Code-1798.503`
+  - Who: App developers, app stores, operating systems
+  - Law: Digital Age Assurance Act (AB 1043, amended by AB 1856), Civ. Code 1798.503 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.503.), read 2026-12-29
+  - «not more than seven thousand five hundred dollars ($7,500) per affected child for each intentional violation»
+  - Note: Text as amended by AB 1856 (2026). No suit against this act found on 29 December 2026. Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- A person actually harmed by a breach of this law may sue: actual loss or $1,000 per violation, whichever is higher, plus lawyers' fees. `us/ca/california-companion-chatbots/B&P-22605`
+  - Who: Operators of companion chatbots: AI that chats like a person and can keep up a relationship. Not customer service bots, work tools, narrow game bots or simple voice speakers
+  - Law: California Companion chatbots law (SB 243), B&P 22605 · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_22605), read 2026-12-29
+  - «Damages in an amount equal to the greater of actual damages or one thousand dollars ($1,000) per violation»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- From 2027 public prosecutors may claim up to $5,000 per affected child if negligent, $15,000 if intentional. A child actually harmed by a breach of the main child safeguards, or a parent, may sue too. **[adopted, applies 2027-01-01]** `us/ca/companion-chatbots-and-children/B&P-21816`
+  - Who: Operators of companion chatbots: AI that chats like a person and can keep up a relationship. Not customer service bots, work tools, narrow game bots or simple voice speakers
+  - Law: Companion chatbots and children law (SB 1119, 2026), B&P 21816 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=21816.), read 2026-12-29
+  - «A civil penalty of not more than fifteen thousand dollars ($15,000) per affected child for each intentional violation.»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- Breaking the renewal law is not a crime, but civil remedies apply (injunction, refunds, penalties under unfair competition law). A business that complies in good faith is protected. The 2025 changes cover contracts signed, changed or extended since 1 July 2025. `us/ca/automatic-renewal-law/B&P-17602(j)-17604`
+  - Who: Any business selling subscriptions to consumers for personal, family or household use
+  - Law: Automatic Renewal Law, B&P 17602(j), 17604 · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_17604), read 2026-12-29
+  - «If a business complies with the provisions of this article in good faith, it shall not be subject to civil remedies.»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- A buyer harmed by a violation may recover three times the actual loss plus lawyers' fees. A mistake corrected within 30 days of signing carries no penalty; the buyer must agree in writing to any correction that raises the cost. `us/ca/health-studio-services-contract/Civ.-Code-1812.94`
+  - Who: Gyms, health studios, fitness and exercise businesses
+  - Law: Health Studio Services Contract Law, Civ. Code 1812.94 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1812.94), read 2026-12-29
+  - «three times the amount at which the actual damages are assessed»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Breaking the dance contract rules is a misdemeanor. Buyers may get three times the actual loss plus lawyers' fees, and a contract that breaks the rules is void. `us/ca/dance-studio-contracts-law/Civ.-Code-1812.59-1812.63`
+  - Who: Dance studios
+  - Law: Dance Studio Contracts Law, Civ. Code 1812.59-1812.63 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1812.63), read 2026-12-29
+  - «relating to dance studio contracts is guilty of a misdemeanor»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Unfair competition and false advertising cost up to $2,500 per violation, claimed only by public prosecutors. Private people can get only money back and an order to stop. `us/ca/unfair-competition-law/B&P-17203-17206-17536`
+  - Who: Any business
+  - Law: Unfair Competition Law, B&P 17203, 17206, 17536 · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_17206), read 2026-12-29
+  - «civil penalty not to exceed two thousand five hundred dollars ($2,500) for each violation»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+
+## comprehensive-privacy
+
+- The CCPA covers a for-profit business that does business in California and either had over $26,625,000 revenue last year, or buys, sells or shares data of 100,000+ consumers or households a year, or earns 50%+ of revenue from selling or sharing data. Same-brand parent or subsidiary companies it shares data with are covered too. **[in force, changes 2027-01-01]** `us/ca/california-consumer-privacy-act/Civ.-Code-1798.140(d)`
+  - Who: For-profit businesses of any sector; not nonprofits or government bodies
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.140(d) · [official text](https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf), read 2026-12-29
+  - «Alone or in combination, annually buys, sells, or shares the personal information of 100,000 or more consumers or households.»
+- From 1 January 2027 the revenue threshold is $28,488,750 (2026: $26,625,000). It is adjusted every odd year. **[adopted, applies 2027-01-01]** `us/ca/california-consumer-privacy-act/Civ.-Code-1798.199.95(d)-1798.140(d)(1)(A)`
+  - Who: For-profit businesses
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.199.95(d), 1798.140(d)(1)(A) · [official text](https://cppa.ca.gov/regulations/cpi_adjustment.html), read 2026-12-29
+  - «Effective January 1, 2027, the new amounts are as follows … $28,488,750 … $26,625,000»
+- At or before collection, tell consumers the categories of personal and sensitive data, the purposes, whether each is sold or shared, and how long each is kept (or, if a period cannot be set, how you decide it). `us/ca/california-consumer-privacy-act/Civ.-Code-1798.100(a)`
+  - Who: CCPA businesses
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.100(a) · [official text](https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf), read 2026-12-29
+  - «The length of time the business intends to retain each category of personal information»
+- Collect, use, keep and share only what is reasonably necessary and proportionate to the disclosed purpose. `us/ca/california-consumer-privacy-act/Civ.-Code-1798.100(c)`
+  - Who: CCPA businesses
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.100(c) · [official text](https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf), read 2026-12-29
+  - «shall be reasonably necessary and proportionate to achieve the purposes for which the personal information was collected or processed»
+- A purpose is allowed only if it matches what a reasonable consumer would expect from the relationship, or is compatible with that. Anything else needs the consumer's consent first. `us/ca/ccpa-regulations-11-ccr/11-CCR-7002`
+  - Who: CCPA businesses
+  - Law: CCPA Regulations, 11 CCR, 11 CCR 7002 · [official text](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf), read 2026-12-29
+  - «shall be consistent with the reasonable expectations of the consumer(s) whose personal information is collected or processed»
+- Have a contract with every third party you sell or share data with, and with every service provider or contractor: limited, named purposes, same level of protection, right to check, notice if they can no longer comply. `us/ca/california-consumer-privacy-act/Civ.-Code-1798.100(d)`
+  - Who: CCPA businesses
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.100(d) · [official text](https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf), read 2026-12-29
+  - «sells that personal information to, or shares it with, a third party or that discloses it to a service provider or contractor for a business purpose shall enter into an agreement»
+- A service provider contract must ban selling or sharing the data, name the specific purposes (not just "the services"), ban other uses and mixing with other data, and require CCPA-level protection. Without such a contract the vendor is a third party and passing data to it may be a sale. `us/ca/ccpa-regulations-11-ccr/11-CCR-7051-7053`
+  - Who: CCPA businesses
+  - Law: CCPA Regulations, 11 CCR, 11 CCR 7051, 7053 · [official text](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf), read 2026-12-29
+  - «Prohibit the service provider or contractor from selling or sharing personal information it collects pursuant to the written contract with the business.»
+- A vendor cannot be a "service provider" for cross-site targeted ads (for example matching your customer list on a social network): that is sharing, so the opt-out right applies. `us/ca/ccpa-regulations-11-ccr/11-CCR-7050(b)`
+  - Who: CCPA businesses and their ad vendors
+  - Law: CCPA Regulations, 11 CCR, 11 CCR 7050(b) · [official text](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf), read 2026-12-29
+  - «A service provider or contractor cannot contract with a business to provide cross- context behavioral advertising.»
+- "Selling" is giving personal data to a third party for money or anything else of value. "Sharing" is giving it to a third party for cross-site targeted ads, even with no money involved. Both give the consumer an opt-out right. `us/ca/california-consumer-privacy-act/Civ.-Code-1798.120-1798.140(ad)-(ah)`
+  - Who: CCPA businesses
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.120, 1798.140(ad), (ah) · [official text](https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf), read 2026-12-29
+  - «to a third party for cross-context behavioral advertising, whether or not for monetary or other valuable consideration»
+- Consent must be freely given, specific, informed and a clear action. Accepting general terms of use, hovering, muting, pausing or closing a box, and anything got through dark patterns, is not consent. `us/ca/california-consumer-privacy-act/Civ.-Code-1798.140(h)`
+  - Who: CCPA businesses
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.140(h) · [official text](https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf), read 2026-12-29
+  - «means any freely given, specific, informed, and unambiguous indication of the consumer’s wishes»
+- Since 1 January 2023 job applicants, staff, contractors and business contacts have the same CCPA rights as customers: the old exemptions ended. `us/ca/california-consumer-privacy-act/Civ.-Code-1798.145(m)-(n)`
+  - Who: CCPA businesses as employers and B2B sellers
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.145(m)-(n) · [official text](https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf), read 2026-12-29
+  - «This subdivision shall become inoperative on January 1, 2023.»
+- The CCPA does not cover medical information under the CMIA or HIPAA, nor data covered by the federal credit reporting (FCRA) and bank privacy (GLBA) laws. For FCRA and GLBA data the right to sue after a breach still applies. `us/ca/california-consumer-privacy-act/Civ.-Code-1798.145(c)-(e)`
+  - Who: Health, credit and financial businesses
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.145(c)-(e) · [official text](https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf), read 2026-12-29
+  - «Medical information governed by the Confidentiality of Medical Information Act … or protected health information that is collected by a covered entity or business associate»
+- On a verified request, tell consumers the categories of data collected, sources, purposes and recipients, and give them the specific pieces of data you hold about them. `us/ca/california-consumer-privacy-act/Civ.-Code-1798.110`
+  - Who: CCPA businesses
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.110 · [official text](https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf), read 2026-12-29
+  - «shall have the right to request that a business that collects personal information about the consumer disclose to the consumer the following»
+- On a verified request, correct inaccurate personal data, using commercially reasonable efforts. `us/ca/california-consumer-privacy-act/Civ.-Code-1798.106`
+  - Who: CCPA businesses
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.106 · [official text](https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf), read 2026-12-29
+  - «shall have the right to request a business that maintains inaccurate personal information about the consumer to correct that inaccurate personal information»
+- On a verified request, delete the data, tell service providers and contractors to delete, and tell every third party you sold or shared it with, unless that is impossible or takes disproportionate effort. **[in force, changes 2027-01-01]** `us/ca/california-consumer-privacy-act/Civ.-Code-1798.105(c)`
+  - Who: CCPA businesses
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.105(c) · [official text](https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf), read 2026-12-29
+  - «notify any service providers or contractors to delete the consumer’s personal information from their records»
+- You may refuse to delete what is reasonably needed to complete the sale or contract, for security, to fix errors, for free speech, for consented public research, for internal uses the consumer would expect, or to meet a legal obligation. `us/ca/california-consumer-privacy-act/Civ.-Code-1798.105(d)`
+  - Who: CCPA businesses
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.105(d) · [official text](https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf), read 2026-12-29
+  - «Complete the transaction for which the personal information was collected, fulfill the terms of a written warranty»
+- From 2027 deletion covers data collected from or about the consumer, not only data the consumer gave. **[adopted, applies 2027-01-01]** `us/ca/california-consumer-privacy-act/Civ.-Code-1798.105(a)-SB-923`
+  - Who: CCPA businesses
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.105(a), SB 923 · [official text](https://cppa.ca.gov/regulations/pdf/20270101_ccpa_statute.pdf), read 2026-12-29
+  - «which the business has collected from or about the consumer»
+- Offer at least two ways to send requests, one a toll-free number; if you have a website, take requests there too. A business that is only online and deals directly with the consumer needs just an email address and, from 2027, also an online form or portal. **[in force, changes 2027-01-01]** `us/ca/california-consumer-privacy-act/Civ.-Code-1798.130(a)(1)`
+  - Who: CCPA businesses
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.130(a)(1) · [official text](https://cppa.ca.gov/regulations/pdf/20270101_ccpa_statute.pdf), read 2026-12-29
+  - «shall only be required to provide an email address and make an online method»
+- Answer requests to know, correct or delete free of charge within 45 days, extendable once by 45 days with notice in the first 45. You need not answer the same person's request to know more than twice in 12 months. `us/ca/california-consumer-privacy-act/Civ.-Code-1798.130(a)(2)-(b)`
+  - Who: CCPA businesses
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.130(a)(2), (b) · [official text](https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf), read 2026-12-29
+  - «within 45 days of receiving a verifiable consumer request from the consumer»
+- Confirm receipt of delete, correct, know and automated-decision requests within 10 business days. `us/ca/ccpa-regulations-11-ccr/11-CCR-7021`
+  - Who: CCPA businesses
+  - Law: CCPA Regulations, 11 CCR, 11 CCR 7021 · [official text](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf), read 2026-12-29
+  - «No later than 10 business days after receiving a request to delete»
+- Keep a record of consumer requests and how you answered for at least 24 months, and use it for nothing else. `us/ca/ccpa-regulations-11-ccr/11-CCR-7101`
+  - Who: CCPA businesses
+  - Law: CCPA Regulations, 11 CCR, 11 CCR 7101 · [official text](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf), read 2026-12-29
+  - «shall maintain records of consumer requests made pursuant to the CCPA and how it responded to the requests for at least 24 months»
+- The privacy policy must list the last 12 months' categories collected, sold, shared and disclosed, the consumer's rights and how to use them, and be updated at least once every 12 months. `us/ca/california-consumer-privacy-act/Civ.-Code-1798.130(a)(5);-11-CCR-7011`
+  - Who: CCPA businesses
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.130(a)(5); 11 CCR 7011 · [official text](https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf), read 2026-12-29
+  - «update that information at least once every 12 months»
+- Link the privacy policy on the home page with the word "privacy". An app must link it on the store or download page and inside the app, for example in the settings menu. `us/ca/ccpa-regulations-11-ccr/11-CCR-7003(d)-7011(d)`
+  - Who: CCPA businesses with a website or app
+  - Law: CCPA Regulations, 11 CCR, 11 CCR 7003(d), 7011(d) · [official text](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf), read 2026-12-29
+  - «It must also be accessible through a link within the application, such as through the application’s settings menu.»
+- No retaliation for using rights. Loyalty and price differences are allowed only if reasonably related to the value of the data to you, with notice and opt-in consent the person can withdraw. After a refusal wait 12 months before asking again. `us/ca/california-consumer-privacy-act/Civ.-Code-1798.125`
+  - Who: CCPA businesses
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.125 · [official text](https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf), read 2026-12-29
+  - «is reasonably related to the value provided to the business»
+- Choice screens must be easy to understand and symmetrical: the privacy-protective path cannot be longer or harder, and asking to be asked later is not a refusal option. `us/ca/ccpa-regulations-11-ccr/11-CCR-7004`
+  - Who: CCPA businesses
+  - Law: CCPA Regulations, 11 CCR, 11 CCR 7004 · [official text](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf), read 2026-12-29
+  - «The path for a consumer to exercise a more privacy- protective option shall not be longer»
+- A cookie banner with only "Accept All" and "More Information" or "Preferences" is not a valid choice: refusing must be as easy, for example "Decline All". Closing the banner is not consent. `us/ca/ccpa-regulations-11-ccr/11-CCR-7004(a)(2)(C)-(a)(3)(D)`
+  - Who: CCPA businesses asking for consent on a site or app
+  - Law: CCPA Regulations, 11 CCR, 11 CCR 7004(a)(2)(C), (a)(3)(D) · [official text](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf), read 2026-12-29
+  - «A website banner that provides only the two options, “Accept All” and “More Information,” or, “Accept All” and “Preferences,” when seeking the consumer’s consent to use their personal information is not equal or symmetrical»
+- Contract terms waiving or limiting CCPA rights or remedies are void. `us/ca/california-consumer-privacy-act/Civ.-Code-1798.192`
+  - Who: CCPA businesses
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.192 · [official text](https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf), read 2026-12-29
+  - «shall be deemed contrary to public policy and shall be void and unenforceable»
+- Employers may not ask staff or applicants for passwords to personal social media, or to open it in front of them. Investigations of misconduct are a limited exception. `us/ca/labor-code/Labor-Code-980`
+  - Who: Employers
+  - Law: Labor Code, Labor Code 980 · [private copy of the text](https://california.public.law/codes/ca_lab_code_section_980), read 2026-12-29
+  - «An employer shall not require or request an employee or applicant for employment to do any of the following: (1)Disclose a username or password for the purpose of accessing personal social media.»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Social networks earning over $100 million a year must have a visible "Delete Account" button in settings, with no obstacles or dark patterns. Using it is also a request to delete all personal data. `us/ca/account-deletion-law-ab-656/Civ.-Code-3273.90-3273.91`
+  - Who: Large social networks
+  - Law: Account deletion law (AB 656), Civ. Code 3273.90-3273.91 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_3273.91), read 2026-12-29
+  - «Is clearly and conspicuously placed as an immediately visible option in the social media platform’s settings menu with the words “Delete Account.”»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- From 2027 an app or operating system may not reset a privacy setting the user has chosen, for example with an update, without the user's consent. **[adopted, applies 2027-01-01]** `us/ca/privacy-settings-law-ab-2561-2026/B&P-22710-22711`
+  - Who: Any app or operating system that handles personal data and has privacy settings
+  - Law: Privacy settings law (AB 2561, 2026), B&P 22710-22711 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22711.), read 2026-12-29
+  - «shall not undo a user’s affirmative configuration of a privacy setting without the user’s consent»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+
+## sensitive-data
+
+- Sensitive data: government ID numbers; account login or card number together with its password or code; precise geolocation; racial or ethnic origin, immigration status, beliefs, union membership; contents of messages not sent to you; genetic and neural data; biometrics used to identify; health; sex life or orientation. `us/ca/california-consumer-privacy-act/Civ.-Code-1798.140(ae)`
+  - Who: CCPA businesses
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.140(ae) · [official text](https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf), read 2026-12-29
+  - «Personal information collected and analyzed concerning a consumer’s health.»
+- A consumer may limit use of sensitive data to what is needed for the requested service and a short list of other uses (security, fraud, short-term use, quality). If you use it for more, say so and offer the right. Data not used to infer characteristics about the person is outside this right. `us/ca/california-consumer-privacy-act/Civ.-Code-1798.121;-11-CCR-7027(m)`
+  - Who: CCPA businesses
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.121; 11 CCR 7027(m) · [official text](https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf), read 2026-12-29
+  - «to limit its use of the consumer’s sensitive personal information»
+- An app, software or device designed to keep medical information and make it available to the person or a health provider, so the person can manage it or for diagnosing, treating or managing a condition, is treated as a health care provider under the CMIA. **[in force, changes 2027-01-01]** `us/ca/confidentiality-of-medical/Civ.-Code-56.06(b)`
+  - Who: Health record and condition-management apps; a plain fitness or wellness app is not covered just for that
+  - Law: Confidentiality of Medical Information Act, Civ. Code 56.06(b) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_56.06), read 2026-12-29
+  - «shall be deemed to be a provider of health care subject to the requirements of this part»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- From 2027 a business offering consumers a health care chatbot, to manage their information or for diagnosis, treatment or management of a condition, is treated as a health care provider under the CMIA. **[adopted, applies 2027-01-01]** `us/ca/confidentiality-of-medical/Civ.-Code-56.06(f)`
+  - Who: Health chatbots
+  - Law: Confidentiality of Medical Information Act as amended by AB 1979 (2026), Civ. Code 56.06(f) · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=56.06.), read 2026-12-29
+  - «Any business that offers a health care chatbot to a consumer for the purpose of allowing the individual to manage the individual’s information, or for the diagnosis, treatment, or management of a medical condition»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- Mental health digital services and reproductive or sexual health digital services are also health care providers under the CMIA. **[in force, changes 2027-01-01]** `us/ca/confidentiality-of-medical/Civ.-Code-56.06(d)-(e)`
+  - Who: Mental and sexual health apps
+  - Law: Confidentiality of Medical Information Act, Civ. Code 56.06(d)-(e) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_56.06), read 2026-12-29
+  - «Any business that offers a reproductive or sexual health digital service to a consumer»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- No disclosing medical information without the patient's signed authorization, except in the cases the law lists (treatment, payment, court order, and others). `us/ca/confidentiality-of-medical/Civ.-Code-56.10(a)`
+  - Who: Providers, health plans, contractors, and apps treated as providers
+  - Law: Confidentiality of Medical Information Act, Civ. Code 56.10(a) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_56.10), read 2026-12-29
+  - «without first obtaining an authorization, except as provided in subdivision (b) or (c)»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- A person whose medical information is negligently released may claim $1,000 without proving harm, plus actual loss. Public prosecutors may claim up to $2,500 per negligent violation, $25,000 if knowing, and $250,000 if done for money. `us/ca/confidentiality-of-medical/Civ.-Code-56.36(b)-(c)`
+  - Who: Providers and deemed providers
+  - Law: Confidentiality of Medical Information Act, Civ. Code 56.36(b)-(c) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_56.36), read 2026-12-29
+  - «Nominal damages of one thousand dollars ($1,000)»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Create, store, keep and destroy medical information so that it stays confidential. Doing it negligently opens the $1,000 claim. **[in force, changes 2027-01-01]** `us/ca/confidentiality-of-medical/Civ.-Code-56.101`
+  - Who: Providers, plans, contractors, deemed providers
+  - Law: Confidentiality of Medical Information Act, Civ. Code 56.101 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_56.101), read 2026-12-29
+  - «shall do so in a manner that preserves the confidentiality of the information contained therein»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Home genetic tests sold to consumers need separate express consent for the test, for keeping the sample, for each extra use, for each transfer to a named third party, and for marketing. If consent is withdrawn, stop and destroy the sample within 30 days. Fines up to $10,000 per violation. `us/ca/genetic-information-privacy-act/Civ.-Code-56.18-56.182`
+  - Who: Genetic testing services
+  - Law: Genetic Information Privacy Act, Civ. Code 56.18-56.182 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_56.181), read 2026-12-29
+  - «separate and express consent for each of the following»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- No collecting, using, sharing or keeping data of people at or within 1,850 feet of a family planning center, except as needed to give the service they asked for. Harmed people can sue for three times their loss. Health providers and HIPAA bodies are exempt. `us/ca/family-planning-center/Civ.-Code-1798.99.91`
+  - Who: Anyone, including ad and location tech
+  - Law: Family planning center geolocation law, Civ. Code 1798.99.91 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1798.99.91), read 2026-12-29
+  - «It shall be unlawful to collect, use, disclose, sell, share, or retain the personal information of a natural person who is physically located at»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- No geofence around a place giving in-person health care to track people there, collect their data, or send them health-related messages or ads. $25,000 per violation. The provider may do it for its own site, for example for security. `us/ca/health-care-geofencing-law-ab-45/Civ.-Code-1798.99.92`
+  - Who: Ad tech, apps, anyone using location
+  - Law: Health care geofencing law (AB 45), Civ. Code 1798.99.92 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1798.99.92), read 2026-12-29
+  - «it shall be unlawful to geofence an entity that provides in-person health care services in California»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- AI-made sexual images of real people without consent: the person can claim $1,500 to $50,000, up to $250,000 if malicious. A service that helps a deepfake porn site and does not stop within 30 days of receiving proof is liable too. `us/ca/digitized-sexually-explicit/Civ.-Code-1708.86`
+  - Who: Creators, sharers, and companies serving such sites
+  - Law: Digitized sexually explicit material law, as amended by AB 621 (2025), Civ. Code 1708.86 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1708.86), read 2026-12-29
+  - «within 30 days of receiving the evidence described in subparagraph (A)»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+
+## minors-privacy
+
+- Personal data of anyone you know to be under 16 is sensitive personal information. Wilfully ignoring age counts as knowing. So the right to limit, and a risk assessment before processing, apply. `us/ca/ccpa-regulations-11-ccr/11-CCR-7001(bbb)(4)`
+  - Who: CCPA businesses
+  - Law: CCPA Regulations, 11 CCR, 11 CCR 7001(bbb)(4) · [official text](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf), read 2026-12-29
+  - «are less than 16 years of age. A business that willfully disregards the consumer’s age shall be deemed to have had actual knowledge of the consumer’s age. Sensitive personal information does not include»
+- No selling or sharing data of a consumer you know is under 16 without opt-in: from the teen if 13 to 15, from a parent if under 13. Wilfully ignoring age counts as knowing. After a refusal wait 12 months, or until they turn 16, before asking again. `us/ca/california-consumer-privacy-act/Civ.-Code-1798.120(c)-1798.135(c)(5)`
+  - Who: CCPA businesses
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.120(c), 1798.135(c)(5) · [official text](https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf), read 2026-12-29
+  - «A business that willfully disregards the consumer’s age shall be deemed to have had actual knowledge»
+- For children under 13, verify that the person opting in is the parent or guardian; this is on top of COPPA consent. `us/ca/ccpa-regulations-11-ccr/11-CCR-7070`
+  - Who: CCPA businesses
+  - Law: CCPA Regulations, 11 CCR, 11 CCR 7070 · [official text](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf), read 2026-12-29
+  - «This consent to the sale or sharing of personal information is in addition to any verifiable parental consent required under COPPA.»
+- If you know you sell or share data of 13 to 15 year olds, keep a documented opt-in process where the teen first asks and then separately confirms, and tell them they can opt out later. `us/ca/ccpa-regulations-11-ccr/11-CCR-7071-7028`
+  - Who: CCPA businesses
+  - Law: CCPA Regulations, 11 CCR, 11 CCR 7071, 7028 · [official text](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf), read 2026-12-29
+  - «shall establish, document, and comply with a reasonable process for allowing such consumers to opt-in»
+- Four Design Code limits on using children's data (harmful use, default profiling, unnecessary data, new purposes) and its dark pattern ban are blocked by a federal court. The limits on location data and on reusing age data are not blocked. **[blocked by court]** `us/ca/california-age-appropriate/Civ.-Code-1798.99.31(b)(1)-(4)-(7)`
+  - Who: Online services likely accessed by children
+  - Law: California Age-Appropriate Design Code Act, Civ. Code 1798.99.31(b)(1)-(4), (7) · [court](https://cdn.ca9.uscourts.gov/datastore/opinions/2026/03/12/25-2366.pdf), read 2026-12-29
+  - «we AFFIRM the district court’s preliminary injunction insofar as it enjoined enforcement of California Civil Code»
+  - Note: Preliminary injunction read in the Ninth Circuit opinion of 12 March 2026 (No. 25-2366). AB 2246 replaces this Act on 1 January 2027.
+- From 2027, for under-18s: no profiling by default unless needed for the feature in use or for the child's safety, privacy or education, with safeguards; no data beyond what the feature needs; no location by default; no dark patterns; no other use of data collected to check age. **[adopted, applies 2027-01-01]** `us/ca/age-appropriate-design-code-new/Civ.-Code-1798.99.29(b)`
+  - Who: CCPA-size businesses with online services likely used by children
+  - Law: Age-Appropriate Design Code, new text (AB 2246, 2026), Civ. Code 1798.99.29(b) · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.99.29.), read 2026-12-29
+  - «Profiling is necessary to provide the online service, product, or feature with which the child is actively and knowingly engaged.»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- A developer that gets the signal is treated as knowing the user's age bracket, in the app and on its website, even if it ignores the signal. If you hold clear and convincing information of a different age, use that instead. **[adopted, applies 2027-01-01]** `us/ca/digital-age-assurance-act-ab/Civ.-Code-1798.501(d)(2)-(3)`
+  - Who: App developers
+  - Law: Digital Age Assurance Act (AB 1043, amended by AB 1856), Civ. Code 1798.501(d)(2)-(3) · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.501.), read 2026-12-29
+  - «shall be deemed to have actual knowledge of the age range of the user to whom that signal pertains»
+  - Note: Text as amended by AB 1856 (2026). No suit against this act found on 29 December 2026. Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- Use the age signal to follow the law, but do not pass it to third parties for other purposes and do not ask for more data than needed. **[adopted, applies 2027-01-01]** `us/ca/digital-age-assurance-act-ab/Civ.-Code-1798.501(d)(4)`
+  - Who: App developers
+  - Law: Digital Age Assurance Act (AB 1043, amended by AB 1856), Civ. Code 1798.501(d)(4) · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.501.), read 2026-12-29
+  - «Share the signal with a third party for a purpose not required by this title.»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- From 1 July 2027 do not sell data children give the chatbot, do not use it beyond the service, safety and legal duties, and show children no ads based on their data or behaviour; only labelled ads tied to the current chat, age, device or rough area. **[adopted, applies 2027-07-01]** `us/ca/companion-chatbots-and-children/B&P-21813`
+  - Who: Operators of companion chatbots: AI that chats like a person and can keep up a relationship. Not customer service bots, work tools, narrow game bots or simple voice speakers
+  - Law: Companion chatbots and children law (SB 1119, 2026), B&P 21813 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=21813.), read 2026-12-29
+  - «Sell the personal information of a child user gathered through the companion chatbot.»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- Let registered users under 18 remove, or ask you to remove, what they posted, tell them how, and say removal may not be complete. Not for posts by others, anonymised content, or content they were paid for. You need not collect age for this. `us/ca/privacy-rights-for-california/B&P-22581`
+  - Who: Services directed to minors or knowing a user is a minor
+  - Law: Privacy Rights for California Minors, B&P 22581 · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_22581), read 2026-12-29
+  - «Permit a minor who is a registered user»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Sites and apps designed, marketed and mainly used for K-12 school purposes may not target ads, build profiles or sell pupil data, and must secure it and delete it on the school's request. Services for the general public are outside, even if a school uses them. **[in force, changes 2027-01-01]** `us/ca/student-online-personal/B&P-22584`
+  - Who: Ed-tech for K-12, when the operator knows it is used for school
+  - Law: Student Online Personal Information Protection Act, B&P 22584 · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_22584), read 2026-12-29
+  - «in the course of the pupil’s, parent’s, or legal guardian’s use of the operator’s site, service, or application for K–12 school purposes»
+- From 2027 school services may not use pupil data to train generative AI or to develop AI, nor collect data on pupils' sexual health, immigration status, orientation or gender identity. Pupils can sue for actual loss or $500 per violation after a 60-day notice. **[adopted, applies 2027-01-01]** `us/ca/student-online-personal/B&P-22584-22585`
+  - Who: Ed-tech for K-12
+  - Law: Student Online Personal Information Protection Act, as amended by AB 1159 (2026), B&P 22584-22585 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22585.), read 2026-12-29
+  - «The greater of actual damages or five hundred dollars ($500) per plaintiff, per violation.»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- From 2027 an adult who appeared as a child in a relative's paid videos can ask for deletion or editing. Social networks must offer a way to ask and pass the request on in three business days; the creator has ten business days, then $3,000 a day. **[adopted, applies 2027-01-01]** `us/ca/child-influencer-law-sb-1247-2026/Fam.-Code-6665-6667`
+  - Who: Social networks and family video creators
+  - Law: Child influencer law (SB 1247, 2026), Fam. Code 6665-6667 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=6666.), read 2026-12-29
+  - «Within 10 business days of receiving a notice or direct request pursuant to this section, a vlogger shall delete the paid content»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+
+## minors-online
+
+- The Design Code covers online services that a CCPA-size business offers and that children (under 18) are likely to use: aimed at children, used by many of them, advertised to them, or designed like such services. **[in force, changes 2027-01-01]** `us/ca/california-age-appropriate/Civ.-Code-1798.99.30`
+  - Who: Online services likely accessed by children
+  - Law: California Age-Appropriate Design Code Act, Civ. Code 1798.99.30 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1798.99.30), read 2026-12-29
+  - «means a consumer or consumers who are under 18 years of age»
+  - Note: Preliminary injunction read in the Ninth Circuit opinion of 12 March 2026 (No. 25-2366). AB 2246 replaces this Act on 1 January 2027.
+- Estimate child users age with reasonable certainty or give everyone the child protections; defaults for children must be high privacy. **[in force, changes 2027-01-01]** `us/ca/california-age-appropriate/Civ.-Code-1798.99.31(a)(5)-(6)`
+  - Who: Online services likely accessed by children
+  - Law: California Age-Appropriate Design Code Act, Civ. Code 1798.99.31(a)(5)-(6) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1798.99.31), read 2026-12-29
+  - «Configure all default privacy settings provided to children by the online service, product, or feature to settings that offer a high level of privacy»
+  - Note: Preliminary injunction read in the Ninth Circuit opinion of 12 March 2026 (No. 25-2366). AB 2246 replaces this Act on 1 January 2027. The court left these duties enforceable.
+- Show privacy terms in child-suited language, signal to a child when monitored or tracked, and provide rights tools. **[in force, changes 2027-01-01]** `us/ca/california-age-appropriate/Civ.-Code-1798.99.31(a)(7)-(10)`
+  - Who: Online services likely accessed by children
+  - Law: California Age-Appropriate Design Code Act, Civ. Code 1798.99.31(a)(7)-(10) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1798.99.31), read 2026-12-29
+  - «provide an obvious signal to the child when the child is being monitored or tracked»
+  - Note: Preliminary injunction read in the Ninth Circuit opinion of 12 March 2026 (No. 25-2366). AB 2246 replaces this Act on 1 January 2027. The court left these duties enforceable.
+- From 2027 estimate users' age (the operating system or store signal counts) or give everybody the child protections; set the most private defaults; write terms a child understands; show a clear sign when a parent or anyone else tracks the child; give easy tools for rights and complaints. **[adopted, applies 2027-01-01]** `us/ca/age-appropriate-design-code-new/Civ.-Code-1798.99.29(a)`
+  - Who: CCPA-size businesses with online services likely used by children
+  - Law: Age-Appropriate Design Code, new text (AB 2246, 2026), Civ. Code 1798.99.29(a) · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.99.29.), read 2026-12-29
+  - «Estimate the age of child users with a reasonable level of certainty appropriate to the risks that arise from the data management practices of the business»
+  - Note: Parts of the older version of these duties are under a preliminary injunction; whether it reaches the new sections is not decided. No separate suit found on 29 December 2026. Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- From 2027 take reasonable steps to prevent four harms to under-18s: foreseeable physical or financial harm, severe psychological harm, highly offensive privacy intrusion, unlawful discrimination. No duty to screen or remove other people's content. **[adopted, applies 2027-01-01]** `us/ca/age-appropriate-design-code-new/Civ.-Code-1798.99.30`
+  - Who: CCPA-size businesses with online services likely used by children
+  - Law: Age-Appropriate Design Code, new text (AB 2246, 2026), Civ. Code 1798.99.30 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.99.30.), read 2026-12-29
+  - «shall take reasonable steps to prevent the following risks of harm to children»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- No personalised "addictive" feed to someone you know is a minor without a parent's verified consent. From 2027 you must have reasonably determined that the user is not a minor before showing it. **[in force, changes 2027-01-01]** `us/ca/protecting-our-kids-from-social/HSC-27001`
+  - Who: Services with a personalised, addictive feed; not shops, review sites or cloud storage
+  - Law: Protecting Our Kids from Social Media Addiction Act (SB 976), HSC 27001 · [private copy of the text](https://california.public.law/codes/ca_health_and_safety_code_section_27001), read 2026-12-29
+  - «does not have actual knowledge that the user is a minor»
+  - Note: Upheld by the Ninth Circuit on 9 September 2025 (No. 25-146). New suits by three platforms: injunctions refused in August 2026, appeals pending (Nos. 26-5120, 26-5121, 26-5132). Attorney General only. Regulations on age checks and parental consent were still proposed on 29 December 2026 (oag.ca.gov/sb976). Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- The ban on sending minors notifications at night (midnight to 6 am) and in school hours (8 am to 3 pm, Monday to Friday, September to May) without a parent's consent is blocked by a federal court. **[blocked by court]** `us/ca/sb-976/HSC-27002(a)`
+  - Who: Services with a personalised, addictive feed; not shops, review sites or cloud storage
+  - Law: SB 976, HSC 27002(a) · [court](https://cdn.ca9.uscourts.gov/datastore/opinions/2025/09/09/25-146.pdf), read 2026-12-29
+  - «The district court preliminarily enjoined California from enforcing two of the Act’s provisions: the restriction on sending minors notifications»
+  - Note: NetChoice v. Bonta, 761 F. Supp. 3d 1202 (N.D. Cal. 2024). The text of the rule is in Health and Safety Code 27002(a).
+- Give parents controls that are on by default: one hour a day of personalised feed, a non-personalised feed as the default, and a private account that only approved contacts can see. The hidden like-count default is blocked by a court. `us/ca/sb-976/HSC-27002(b)(2)-(4)-(5)`
+  - Who: Services with a personalised, addictive feed; not shops, review sites or cloud storage
+  - Law: SB 976, HSC 27002(b)(2), (4), (5) · [private copy of the text](https://california.public.law/codes/ca_health_and_safety_code_section_27002), read 2026-12-29
+  - «in a manner in which the child’s access is limited to one hour per day unless modified by the verified parent»
+  - Note: The law also has a night lock by default (b)(1); a litigation tracker lists it as blocked with the notification rule, but the court order itself was not opened: treat it as doubtful. Attorney General only. Regulations on age checks and parental consent were still proposed on 29 December 2026 (oag.ca.gov/sb976). Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- The rule that hides like counts from minors by default is blocked: the Ninth Circuit found it likely breaks free speech rights. **[blocked by court]** `us/ca/sb-976/HSC-27002(b)(3)`
+  - Who: Services with a personalised, addictive feed; not shops, review sites or cloud storage
+  - Law: SB 976, HSC 27002(b)(3) · [court](https://cdn.ca9.uscourts.gov/datastore/opinions/2025/09/09/25-146.pdf), read 2026-12-29
+  - «Finding the like-count requirement to be content- based and applying strict scrutiny, the panel held that the requirement was not the least restrictive way»
+- The duty to publish each year the number of minor users, and how many have parental consent and controls on, is blocked by a federal court. **[blocked by court]** `us/ca/sb-976/HSC-27005`
+  - Who: Services with a personalised, addictive feed; not shops, review sites or cloud storage
+  - Law: SB 976, HSC 27005 · [court](https://cdn.ca9.uscourts.gov/datastore/opinions/2025/09/09/25-146.pdf), read 2026-12-29
+  - «and the requirement that companies annually disclose the number of minors that use their services»
+  - Note: NetChoice v. Bonta, 761 F. Supp. 3d 1202 (N.D. Cal. 2024). The text of the rule is in Health and Safety Code 27005.
+- You may refuse minors altogether, but not charge more, lower quality or hold back features because a parent or user uses these controls. `us/ca/protecting-our-kids-from-social/HSC-27004`
+  - Who: Services with a personalised, addictive feed; not shops, review sites or cloud storage
+  - Law: Protecting Our Kids from Social Media Addiction Act (SB 976), HSC 27004 · [private copy of the text](https://california.public.law/codes/ca_health_and_safety_code_section_27004), read 2026-12-29
+  - «shall not withhold, degrade, lower the quality of, or increase the price of, any product, service, or feature»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- From 2027 no addictive feed or autoplay for under-16s. You may let them keep an account without those features; otherwise delete the account and its data. **[adopted, applies 2027-01-01]** `us/ca/addictive-features-law-ab-1709/B&P-22682-22684`
+  - Who: Sites and apps with a personalised feed or autoplay as a significant part of the service; not shops, review sites or cloud storage
+  - Law: Addictive features law (AB 1709, 2026), B&P 22682-22684 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22683.), read 2026-12-29
+  - «A covered platform shall not provide an addictive feature to a user who is under 16 years of age.»
+  - Note: Three platforms sued on 4 November 2026 (N.D. Cal., Nos. 5:26-cv-13201, 13204, 14588); argued 17 December, no ruling found on 29 December 2026, so not blocked (litigation tracker of 26 December 2026). Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- From 2027 check a user's age before giving an addictive feed or autoplay: first the signal from the operating system or app store, otherwise the age check required by the social media addiction act. **[adopted, applies 2027-01-01]** `us/ca/addictive-features-law-ab-1709/B&P-22684(a)`
+  - Who: Sites and apps with a personalised feed or autoplay as a significant part of the service; not shops, review sites or cloud storage
+  - Law: Addictive features law (AB 1709, 2026), B&P 22684(a) · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22684.), read 2026-12-29
+  - «Before providing an addictive feature to a user, a covered platform shall verify the age of a user pursuant to the Digital Age Assurance Act»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- From 2027 an operating system with account setup must ask the main user's birth date or age and pass apps one of four brackets: under 13, 13 to 15, 16 to 17, 18 or over. **[adopted, applies 2027-01-01]** `us/ca/digital-age-assurance-act-ab/Civ.-Code-1798.501(a)`
+  - Who: Operating system providers
+  - Law: Digital Age Assurance Act (AB 1043, amended by AB 1856), Civ. Code 1798.501(a) · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.501.), read 2026-12-29
+  - «Provide an accessible interface, at account setup, that requires an account holder to indicate the birth date, age, or both, of the primary user of that device»
+  - Note: Text as amended by AB 1856 (2026). No suit against this act found on 29 December 2026. Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- From 2027 a developer must ask the operating system or app store for the age signal when the app is downloaded and opened, and must not ask the user to change the age given. **[adopted, applies 2027-01-01]** `us/ca/digital-age-assurance-act-ab/Civ.-Code-1798.501(d)(1)`
+  - Who: App developers
+  - Law: Digital Age Assurance Act (AB 1043, amended by AB 1856), Civ. Code 1798.501(d)(1) · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.501.), read 2026-12-29
+  - «A developer shall request a signal with respect to a particular user from an operating system provider or a covered application store when the application is downloaded onto, and launched from, a particular device.»
+  - Note: Text as amended by AB 1856 (2026). No suit against this act found on 29 December 2026. Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- Before 1 July 2027: ask for the signal for users who downloaded your app before 2027, if the app was updated since 1 January 2026. Operating systems must by then let owners of devices already set up enter the age. **[adopted, applies 2027-01-01]** `us/ca/digital-age-assurance-act-ab/Civ.-Code-1798.502`
+  - Who: App developers, app stores, operating systems
+  - Law: Digital Age Assurance Act (AB 1043, amended by AB 1856), Civ. Code 1798.502 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.502.), read 2026-12-29
+  - «the developer shall request a signal from a covered application store or an operating system provider with respect to that user before July 1, 2027.»
+  - Note: Text as amended by AB 1856 (2026). No suit against this act found on 29 December 2026. Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- For users you know are minors: say it is AI, remind them at least every three hours to take a break and that it is not human, and prevent sexually explicit images or prompts. This paragraph ends on 1 January 2027; stricter rules start on 1 July 2027. **[in force, changes 2027-01-01]** `us/ca/california-companion-chatbots/B&P-22602(c)`
+  - Who: Operators of companion chatbots: AI that chats like a person and can keep up a relationship. Not customer service bots, work tools, narrow game bots or simple voice speakers
+  - Law: California Companion chatbots law (SB 243), B&P 22602(c) · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_22602), read 2026-12-29
+  - «at least every three hours for continuing companion chatbot interactions»
+- From 1 January 2027 work out each user's age (operating system or store signal, or the social media act's check) or give everybody the child protections. **[adopted, applies 2027-01-01]** `us/ca/companion-chatbots-and-children/B&P-21811`
+  - Who: Operators of companion chatbots: AI that chats like a person and can keep up a relationship. Not customer service bots, work tools, narrow game bots or simple voice speakers
+  - Law: Companion chatbots and children law (SB 1119, 2026), B&P 21811 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=21811.), read 2026-12-29
+  - «Apply the protections afforded to children under subdivision (d) of Section 21812 and Section 21813 to all users»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- From 2027 services with addictive feeds must show a mental health warning the first time a user opens them each day (10 seconds, a quarter of the screen) and, after three hours of use, a full one of 30 seconds, then every hour. Not for users you have determined are over 17. **[adopted, applies 2027-01-01]** `us/ca/social-media-warning-law-ab-56/HSC-28001-28002`
+  - Who: Services with a personalised, addictive feed; not shops, email, direct messaging or cloud storage
+  - Law: Social Media Warning Law (AB 56), HSC 28001-28002 · [private copy of the text](https://california.public.law/codes/ca_health_and_safety_code_section_28002), read 2026-12-29
+  - «the covered platform shall display, pursuant to subparagraph (B), the black box warning described in subdivision (b) to the user when the user initially accesses the covered platform»
+  - Note: A federal court refused to block it on 21 December 2026 (NetChoice v. Bonta, C.D. Cal., No. 2:26-cv-12370); read in a litigation tracker, not in the order. Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- From 2027 to 2034 a social network earning over $100 million a year that injures a child through its negligence owes the larger of $5,000 per violation (up to $1 million per child) or three times the actual loss. **[adopted, applies 2027-01-01]** `us/ca/social-media-liability-law-ab-2/Civ.-Code-1714.02`
+  - Who: Large social networks
+  - Law: Social media liability law (AB 2, 2026), Civ. Code 1714.02 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1714.02.), read 2026-12-29
+  - «Five thousand dollars ($5,000) per violation up to a maximum, per child, of one million dollars ($1,000,000).»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- If you sell online something on the legal list of things banned for minors (tobacco, e-cigarettes, guns, fireworks, spray paint, tanning, nitrous oxide and others), take reasonable steps to check age at sale or delivery. $7,500 per violation. **[in force, changes 2027-01-01]** `us/ca/parent-s-accountability-and/Civ.-Code-1798.99.1`
+  - Who: Online sellers of age-restricted products
+  - Law: Parent's Accountability and Child Protection Act, as amended by AB 2076 (2026), Civ. Code 1798.99.1 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.99.1.), read 2026-12-29
+  - «take reasonable steps to ensure that the purchaser is of legal age at the time of purchase or delivery»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- **Not read.** The district court orders themselves (SB 976 of 31 December 2024 and August 2026, AB 56 of 21 December 2026) were not opened; their content comes from the Ninth Circuit opinion and a litigation tracker. The Attorney General's SB 976 rules were still proposed.
+- *Opinion, not law.* Which parts of the Design Code can be enforced after the March 2026 ruling? Duane C. Pozza (Wiley, 2026-03-24): Age estimation, high-privacy defaults, child-suited notices, monitoring signals and rights tools took effect; data use limits and dark pattern ban stay enjoined. [Injunction on California AADC Partially Vacated](https://www.wiley.law/alert-Injunction-on-California-AADC-Partially-Vacated-Key-Provisions-May-Take-Effect-on-April-2)
+
+## contract-capacity
+
+- From 2027 a contract term, terms of service included, that a child or parent accepted because of a design feature of a service likely used by children can be cancelled by the child. **[adopted, applies 2027-01-01]** `us/ca/age-appropriate-design-code-new/Civ.-Code-1798.99.31`
+  - Who: CCPA-size businesses with online services likely used by children
+  - Law: Age-Appropriate Design Code, new text (AB 2246, 2026), Civ. Code 1798.99.31 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.99.31.), read 2026-12-29
+  - «is voidable at the child’s election if the contract was entered into as a result of a design feature of an online service»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- A minor is anyone under 18. `us/ca/family-code/Fam.-Code-6500`
+  - Who: Anyone contracting
+  - Law: Family Code, Fam. Code 6500 · [private copy of the text](https://california.public.law/codes/ca_fam_code_section_6500), read 2026-12-29
+  - «A minor is an individual who is under 18 years of age.»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Minors can make contracts like adults but may cancel them (disaffirm). The contracts listed in section 6701 have no effect at all. `us/ca/family-code/Fam.-Code-6700`
+  - Who: Anyone contracting with minors
+  - Law: Family Code, Fam. Code 6700 · [private copy of the text](https://california.public.law/codes/ca_fam_code_section_6700), read 2026-12-29
+  - «subject to the power of disaffirmance»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- A minor may disaffirm before 18 or within a reasonable time after, unless a statute says otherwise. `us/ca/family-code/Fam.-Code-6710`
+  - Who: Anyone contracting with minors
+  - Law: Family Code, Fam. Code 6710 · [private copy of the text](https://california.public.law/codes/ca_fam_code_section_6710), read 2026-12-29
+  - «may be disaffirmed by the minor before majority or within a reasonable time afterwards»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Minors cannot delegate power, contract about land, or about personal property not in their possession or control. `us/ca/family-code/Fam.-Code-6701`
+  - Who: Anyone contracting with minors
+  - Law: Family Code, Fam. Code 6701 · [private copy of the text](https://california.public.law/codes/ca_fam_code_section_6701), read 2026-12-29
+  - «Make a contract relating to any personal property not in the immediate possession or control of the minor»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- A contract a minor makes under a law that expressly allows it cannot be cancelled for being a minor. `us/ca/family-code/Fam.-Code-6711`
+  - Who: Anyone contracting with minors
+  - Law: Family Code, Fam. Code 6711 · [private copy of the text](https://california.public.law/codes/ca_fam_code_section_6711), read 2026-12-29
+  - «under the express authority or direction of a statute»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+
+## biometrics
+
+- Biometric information is body or behaviour data used, or intended to be used, to establish who someone is: face, voice, fingerprint, iris, hand; keystroke and walking patterns; and sleep, health or exercise data that contain identifying information. `us/ca/california-consumer-privacy-act/Civ.-Code-1798.140(c)`
+  - Who: CCPA businesses
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.140(c) · [official text](https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf), read 2026-12-29
+  - «and sleep, health, or exercise data that contain identifying information.»
+- Processing biometrics to identify someone uniquely makes it sensitive personal information, with the right to limit. `us/ca/california-consumer-privacy-act/Civ.-Code-1798.140(ae)(2)`
+  - Who: CCPA businesses
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.140(ae)(2) · [official text](https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf), read 2026-12-29
+  - «The processing of biometric information for the purpose of uniquely identifying a consumer.»
+
+## assessments-officer
+
+- Businesses that buy, receive, sell or share data of 10,000,000+ consumers in a year must publish, by 1 July each year, how many requests they got, granted and refused, and how fast they answered. `us/ca/ccpa-regulations-11-ccr/11-CCR-7102`
+  - Who: CCPA businesses
+  - Law: CCPA Regulations, 11 CCR, 11 CCR 7102 · [official text](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf), read 2026-12-29
+  - «of 10,000,000 or more consumers in a calendar year»
+- Do a risk assessment before: selling or sharing data; processing sensitive data (except staff pay, benefits, work permits); automated significant decisions; profiling staff, applicants or students by systematic observation, or anyone by presence in a sensitive place; training such tools, or face, emotion or identity recognition. `us/ca/ccpa-regulations-11-ccr/11-CCR-7150(b)`
+  - Who: CCPA businesses
+  - Law: CCPA Regulations, 11 CCR, 11 CCR 7150(b) · [official text](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf), read 2026-12-29
+  - «must conduct a risk assessment before initiating that processing»
+- Review each risk assessment at least every three years and update it within 45 days of a material change. Processing started before 2026 and still running must be assessed by 31 December 2027. Keep assessments as long as the processing continues, or five years if longer. `us/ca/ccpa-regulations-11-ccr/11-CCR-7155`
+  - Who: CCPA businesses
+  - Law: CCPA Regulations, 11 CCR, 11 CCR 7155 · [official text](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf), read 2026-12-29
+  - «no later than 45 calendar days from the date of the material change»
+- Send the agency summary information on 2026 and 2027 risk assessments, attested by an executive, by 1 April 2028, then yearly by 1 April. Give the full reports within 30 days if the agency or Attorney General asks. **[adopted, applies 2028-04-01]** `us/ca/ccpa-regulations-11-ccr/11-CCR-7157`
+  - Who: CCPA businesses
+  - Law: CCPA Regulations, 11 CCR, 11 CCR 7157 · [official text](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf), read 2026-12-29
+  - «the business must submit to the Agency the information required by subsection (b) no later than April 1, 2028.»
+- A yearly cybersecurity audit is required if 50%+ of revenue comes from selling or sharing data, or if revenue is above the CCPA threshold and in the past year you processed data of 250,000+ consumers or households, or sensitive data of 50,000+ consumers. `us/ca/ccpa-regulations-11-ccr/11-CCR-7120`
+  - Who: CCPA businesses
+  - Law: CCPA Regulations, 11 CCR, 11 CCR 7120 · [official text](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf), read 2026-12-29
+  - «Processed the sensitive personal information of 50,000 or more consumers in the preceding calendar year.»
+- First cybersecurity audit report due 1 April 2028 (2026 revenue over $100M), 1 April 2029 (2027 revenue $50M to $100M) or 1 April 2030 (2028 revenue under $50M). Use an independent auditor and certify completion to the agency yearly by 1 April. **[adopted, applies 2028-04-01]** `us/ca/ccpa-regulations-11-ccr/11-CCR-7121-7124`
+  - Who: CCPA businesses
+  - Law: CCPA Regulations, 11 CCR, 11 CCR 7121-7124 · [official text](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf), read 2026-12-29
+  - «A business must complete its first cybersecurity audit report no later than»
+- The Design Code duty to write a data protection impact assessment for services likely used by children cannot be enforced: a federal court has blocked it since 2024. **[blocked by court]** `us/ca/california-age-appropriate/Civ.-Code-1798.99.31(a)(1)-(2)`
+  - Who: Online services likely accessed by children
+  - Law: California Age-Appropriate Design Code Act, Civ. Code 1798.99.31(a)(1)-(2) · [court](https://cdn.ca9.uscourts.gov/datastore/opinions/2026/03/12/25-2366.pdf), read 2026-12-29
+  - «we affirmed the preliminary injunction with respect to the DPIA requirement, concluding that it likely facially violates the First Amendment»
+  - Note: Preliminary injunction read in the Ninth Circuit opinion of 12 March 2026 (No. 25-2366). AB 2246 replaces this Act on 1 January 2027.
+- Independent child safety audit of the chatbot by 1 January 2029 or before launch if later, then every two years. Not before 2032 for operators under $500 million revenue. **[adopted, applies 2029-01-01]** `us/ca/companion-chatbots-and-children/B&P-21814`
+  - Who: Operators of companion chatbots: AI that chats like a person and can keep up a relationship. Not customer service bots, work tools, narrow game bots or simple voice speakers
+  - Law: Companion chatbots and children law (SB 1119, 2026), B&P 21814 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=21814.), read 2026-12-29
+  - «On or before January 1, 2029, or before an operator first makes a companion chatbot publicly available, whichever is later, an operator shall ensure the performance of a child safety audit.»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- No national rule found. No duty to appoint a data protection officer found in the CCPA or regulations; assessments and audits are listed as entries. Looked in: [1](https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf), [2](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf)
+
+## opt-out-signals
+
+- If you sell or share data, treat a browser or device opt-out signal such as Global Privacy Control as a valid opt-out for that browser or device, any profile linked to it, and the person if you know who they are. `us/ca/ccpa-regulations-11-ccr/11-CCR-7025(b)-(c)`
+  - Who: CCPA businesses
+  - Law: CCPA Regulations, 11 CCR, 11 CCR 7025(b)-(c) · [official text](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf), read 2026-12-29
+  - «shall process any opt-out preference signal that meets the following requirements as a valid request to opt- out of sale/sharing»
+- Show on your site whether the opt-out signal was processed, for example "Opt-Out Request Honored", and let consumers confirm any opt-out, for example with a switch in their privacy settings. `us/ca/ccpa-regulations-11-ccr/11-CCR-7025(c)(6)-7026(g)`
+  - Who: CCPA businesses that sell or share data
+  - Law: CCPA Regulations, 11 CCR, 11 CCR 7025(c)(6), 7026(g) · [official text](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf), read 2026-12-29
+  - «A business must display whether it has processed the consumer’s opt-out preference signal as a valid request to opt-out of sale/sharing on its website.»
+- If you sell or share data, show a "Do Not Sell or Share My Personal Information" link (and a "Limit the Use of My Sensitive Personal Information" link if needed), or one combined link. You may drop the links only if you process opt-out signals without fee, change in service or pop-up. Signals must be honoured either way. `us/ca/california-consumer-privacy-act/Civ.-Code-1798.135;-11-CCR-7025(e)`
+  - Who: CCPA businesses
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.135; 11 CCR 7025(e) · [official text](https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf), read 2026-12-29
+  - «titled “Do Not Sell or Share My Personal Information,”»
+- Offer at least two ways to opt out of sale or sharing; an online business must accept opt-out signals plus a form behind the link. A cookie banner alone does not count. Do not ask for an account or identity checks. `us/ca/ccpa-regulations-11-ccr/11-CCR-7026`
+  - Who: CCPA businesses
+  - Law: CCPA Regulations, 11 CCR, 11 CCR 7026 · [official text](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf), read 2026-12-29
+  - «shall provide two or more designated methods for submitting requests to opt-out of sale/sharing»
+- After an opt-out stop selling and sharing within 15 business days, and tell the third parties who got the data since the request. Wait 12 months before asking the person to opt back in. `us/ca/ccpa-regulations-11-ccr/11-CCR-7026(f)-(k)`
+  - Who: CCPA businesses that sell or share data
+  - Law: CCPA Regulations, 11 CCR, 11 CCR 7026(f), (k) · [official text](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf), read 2026-12-29
+  - «as soon as feasibly possible, but no later than 15 business days from the date the business receives the request»
+- From 2027 a browser must include an easy to find setting that sends an opt-out signal to the sites visited, and its maker must explain publicly how it works. **[adopted, applies 2027-01-01]** `us/ca/california-consumer-privacy-act/Civ.-Code-1798.136`
+  - Who: Browser developers and maintainers
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.136 · [official text](https://cppa.ca.gov/regulations/pdf/20270101_ccpa_statute.pdf), read 2026-12-29
+  - «A business shall not develop or maintain a browser that does not include functionality configurable by a consumer»
+
+## breach
+
+- Consumers may sue if poor security lets someone steal their unencrypted ID, card, medical or biometric data, or email plus password: $107 to $799 each per incident ($114 to $855 from 2027) or actual loss if higher. For fixed damages they must give 30 days' notice; a real cure blocks them. No other CCPA breach gives a private lawsuit. **[in force, changes 2027-01-01]** `us/ca/california-consumer-privacy-act/Civ.-Code-1798.150`
+  - Who: CCPA businesses
+  - Law: California Consumer Privacy Act (Civ. Code 1798.100 ff), Civ. Code 1798.150 · [official text](https://cppa.ca.gov/regulations/cpi_adjustment.html), read 2026-12-29
+  - «Not less than $114 and not greater than $855 per consumer per incident or actual damages, whichever is greater. Not less than $107 and not greater than $799 per consumer per incident»
+- Tell affected California residents within 30 calendar days of discovering that unencrypted personal information (or encrypted data plus its key) was taken. You may wait only for the police, or as needed to find out the size of the breach and restore the system. `us/ca/data-breach-law/Civ.-Code-1798.82(a)`
+  - Who: Any person or business doing business in California that holds computer data
+  - Law: Data breach law, Civ. Code 1798.82(a) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1798.82), read 2026-12-29
+  - «shall be made within 30 calendar days of discovery or notification of the data breach»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- The breach duty covers only: a name plus a government ID number, a card or account number with its code, medical, health insurance, biometric or genetic data, or licence plate reader data; or a username or email plus the password or security answer. `us/ca/data-breach-law/Civ.-Code-1798.82(h)`
+  - Who: Any business holding Californians' data
+  - Law: Data breach law, Civ. Code 1798.82(h) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1798.82), read 2026-12-29
+  - «in combination with any one or more of the following data elements, when either the name or the data elements are not encrypted»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- The notice must be titled Notice of Data Breach, in plain language, with fixed headings and at least 10-point type. `us/ca/data-breach-law/Civ.-Code-1798.82(d)`
+  - Who: Any notifying business
+  - Law: Data breach law, Civ. Code 1798.82(d) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1798.82), read 2026-12-29
+  - «shall be titled “Notice of Data Breach,”»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- If more than 500 California residents are told about one breach, send a sample of the notice online to the Attorney General within 15 calendar days of telling them. `us/ca/data-breach-law/Civ.-Code-1798.82(f)`
+  - Who: Any notifying business
+  - Law: Data breach law, Civ. Code 1798.82(f) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1798.82), read 2026-12-29
+  - «to the Attorney General within 15 calendar days of notifying affected consumers of the security breach»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- If you were the source of the breach and it exposed Social Security, driver licence or other government ID numbers, offer at least 12 months of free identity theft protection. `us/ca/data-breach-law/Civ.-Code-1798.82(d)(2)(G)`
+  - Who: Any notifying business
+  - Law: Data breach law, Civ. Code 1798.82(d)(2)(G) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1798.82), read 2026-12-29
+  - «shall be provided at no cost to the affected individual for not less than 12 months»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- A business keeping data it does not own must tell the owner immediately after discovering a breach. `us/ca/data-breach-law/Civ.-Code-1798.82(b)`
+  - Who: Processors and vendors
+  - Law: Data breach law, Civ. Code 1798.82(b) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1798.82), read 2026-12-29
+  - «shall notify the owner or licensee of the information of the breach of the security of the data immediately following discovery»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Keep reasonable security for Californians' ID numbers, card data with codes, medical, health insurance, biometric or genetic data, and logins with passwords, and require it by contract from third parties you pass it to. Health providers, HIPAA bodies and some financial firms follow their own rules. `us/ca/data-security-law/Civ.-Code-1798.81.5`
+  - Who: Businesses holding Californians data
+  - Law: Data security law, Civ. Code 1798.81.5 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1798.81.5), read 2026-12-29
+  - «shall implement and maintain reasonable security procedures and practices appropriate to the nature of the information»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+
+## tracking-notice
+
+- A commercial site or app that collects names, emails or other identifying data from Californians must post its privacy policy conspicuously. You break the law if it is still missing 30 days after being told. `us/ca/caloppa/B&P-22575`
+  - Who: Any commercial website or online service, any size
+  - Law: CalOPPA, B&P 22575 · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_22575), read 2026-12-29
+  - «shall conspicuously post its privacy policy on its Web site»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- The policy must list the categories of data collected and of third parties who may get it, how to review or change data if you allow it, how you announce changes, and its effective date. `us/ca/caloppa/B&P-22575(b)(1)-(4)`
+  - Who: Any commercial website or online service, any size
+  - Law: CalOPPA, B&P 22575(b)(1)-(4) · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_22575), read 2026-12-29
+  - «Identify the categories of personally identifiable information that the operator collects»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- If you collect data about a person's activity over time and across other sites, say how you respond to Do Not Track signals. In any case, say whether third parties may do so on your site. `us/ca/caloppa/B&P-22575(b)(5)-(6)`
+  - Who: Websites and apps
+  - Law: CalOPPA, B&P 22575(b)(5)-(6) · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_22575), read 2026-12-29
+  - «Disclose how the operator responds to Web browser “do not track” signals»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Failing to follow the law or your own posted policy is a violation when knowing and willful, or negligent and material. `us/ca/caloppa/B&P-22576`
+  - Who: Websites and apps
+  - Law: CalOPPA, B&P 22576 · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_22576), read 2026-12-29
+  - «Knowingly and willfully. (b) Negligently and materially.»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- No tapping a line, or reading a message while in transit, without consent of everyone in the conversation, and no helping someone else do it. Plaintiffs use this against sites with session replay, chat tools and pixels run by vendors. `us/ca/california-invasion-of-privacy/Penal-Code-631`
+  - Who: Sites, apps, vendors
+  - Law: California Invasion of Privacy Act, Penal Code 631 · [private copy of the text](https://california.public.law/codes/ca_penal_code_section_631), read 2026-12-29
+  - «without the consent of all parties to the communication»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Recording a confidential conversation needs the consent of everyone in it. Not covered: public gatherings and talks where people can reasonably expect to be overheard or recorded. `us/ca/california-invasion-of-privacy/Penal-Code-632`
+  - Who: Anyone recording calls or conversations
+  - Law: California Invasion of Privacy Act, Penal Code 632 · [private copy of the text](https://california.public.law/codes/ca_penal_code_section_632), read 2026-12-29
+  - «intentionally and without the consent of all parties to a confidential communication»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Recording a call involving a cellular or cordless phone needs the consent of all parties, confidential or not. `us/ca/california-invasion-of-privacy/Penal-Code-632.7`
+  - Who: Call recording
+  - Law: California Invasion of Privacy Act, Penal Code 632.7 · [private copy of the text](https://california.public.law/codes/ca_penal_code_section_632.7), read 2026-12-29
+  - «without the consent of all of the parties to a communication»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- No "pen register" or "trap and trace" tool (one that records who contacts whom, not the content) without a court order; a communication service provider may use one with the user's consent. Plaintiffs apply it to tracking pixels. `us/ca/california-invasion-of-privacy/Penal-Code-638.51`
+  - Who: Sites and apps using tracking tech
+  - Law: California Invasion of Privacy Act, Penal Code 638.51 · [private copy of the text](https://california.public.law/codes/ca_penal_code_section_638.51), read 2026-12-29
+  - «may not install or use a pen register or a trap and trace device without first obtaining a court order»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- From 2027 only the Attorney General, not private people, can sue a private business over pen register or trap and trace tools on websites and apps. This also ends pending claims in suits filed since 1 January 2025. Private wiretap and recording claims (sections 631, 632, 632.7) stay. **[adopted, applies 2027-01-01]** `us/ca/california-invasion-of-privacy/Penal-Code-637.2(d)`
+  - Who: Sites and apps
+  - Law: California Invasion of Privacy Act as amended by SB 690 (2026), Penal Code 637.2(d) · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=637.2.), read 2026-12-29
+  - «alleged to arise from conduct occurring on an internet website, online application, or mobile application may be brought under this section only by the Attorney General»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- *Opinion, not law.* Does SB 690 end website tracking litigation under CIPA? Lindsey Tonsager (Covington, 2026-10-05): Only the pen register theory: private wiretap and confidential recording claims remain, and the Governor asked for more reform, so further change may come. [California Governor Signs SB 690, Eliminating Private Website-Based CIPA Pen Register Claims](https://www.insideprivacy.com/state-privacy/california-governor-signs-sb-690-eliminating-private-website-based-cipa-pen-register-claims-and-calling-for-broader-cipa-reform/)
+- *Opinion, not law.* Are pending private pen register suits really over because SB 690 applies backwards? Kristin Bryan (Squire Patton Boggs, 2026-11-10): Probably, and one federal court already said so, but expect plaintiffs to attack the retroactive part; the law has a severability clause in case it falls. Against: Lindsey Tonsager. [California Shuts the Door on Private CIPA Pen Register Suits Over Websites, Leaving the Closely Watched Variety Media Appeal in Limbo](https://www.privacyworld.blog/2026/11/california-shuts-the-door-on-private-cipa-pen-register-suits-over-websites-leaving-the-closely-watched-variety-media-appeal-in-limbo/)
+
+## data-brokers
+
+- A data broker is a business that knowingly collects and sells data about people it has no direct relationship with. Activity covered by the federal credit reporting or bank privacy laws, the insurance privacy law or health privacy laws is left out. `us/ca/delete-act/Civ.-Code-1798.99.80`
+  - Who: Data brokers
+  - Law: Delete Act, Civ. Code 1798.99.80 · [official text](https://cppa.ca.gov/regulations/pdf/data_broker_reg_delete_act_statute_eff_20260101.pdf), read 2026-12-29
+  - «knowingly collects and sells to third parties»
+- Register with the privacy agency by 31 January after each year in which you were a broker, pay the fee and declare what you collect, including minors' data, location and reproductive health data. Not registering costs $200 a day. `us/ca/delete-act/Civ.-Code-1798.99.82`
+  - Who: Data brokers
+  - Law: Delete Act, Civ. Code 1798.99.82 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1798.99.82), read 2026-12-29
+  - «On or before January 31 following each year in which a business meets the definition of data broker»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Since 1 August 2026, check the state deletion platform (DROP) at least every 45 days, delete matching data, tell your vendors, and never sell new data on those people. A request you cannot match is an opt-out of sale. Not deleting costs $200 per request per day. **[in force, changes 2027-01-01]** `us/ca/delete-act/Civ.-Code-1798.99.86(c)-(d)-1798.99.82`
+  - Who: Data brokers
+  - Law: Delete Act, Civ. Code 1798.99.86(c)-(d), 1798.99.82 · [official text](https://cppa.ca.gov/regulations/pdf/data_broker_reg_delete_act_statute_eff_20260101.pdf), read 2026-12-29
+  - «August 1, 2026, after a consumer has submitted a deletion request»
+- From 2027 brokers must check the deletion platform, act on each request, and delete again any new data, every 30 days instead of 45. **[adopted, applies 2027-01-01]** `us/ca/delete-act-as-amended-by-ab-883/Civ.-Code-1798.99.86`
+  - Who: Data brokers
+  - Law: Delete Act as amended by AB 883, Civ. Code 1798.99.86 · [official text](https://cppa.ca.gov/regulations/pdf/data_broker_reg_delete_act_statute_eff_20270101.pdf), read 2026-12-29
+  - «30 days of receiving the request.»
+- From 1 January 2028, and every three years, an independent auditor checks the broker. Keep the report six years and give it to the agency within five business days if asked. **[adopted, applies 2028-01-01]** `us/ca/delete-act/Civ.-Code-1798.99.86(e)`
+  - Who: Data brokers
+  - Law: Delete Act, Civ. Code 1798.99.86(e) · [official text](https://cppa.ca.gov/regulations/pdf/data_broker_reg_delete_act_statute_eff_20260101.pdf), read 2026-12-29
+  - «Beginning January 1, 2028, and every three years thereafter»
+- From 1 July 2027 elected officials and judges can ask brokers to delete their data through the state platform and may sue a broker that does not. **[adopted, applies 2027-07-01]** `us/ca/delete-act-as-amended-by-ab-883/Civ.-Code-1798.99.86.5`
+  - Who: Data brokers
+  - Law: Delete Act as amended by AB 883 (2026), Civ. Code 1798.99.86.5 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.99.86.5.), read 2026-12-29
+  - «may submit a request to delete that person’s personal information pursuant to Section 1798.99.86 through the accessible deletion mechanism»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- **Not read.** Regulations on the deletion platform (DROP) in force from 1 January 2027: only the statute was read in full.
+
+## auto-renewal
+
+- These renewal rules do not apply to services licensed by the state utilities commission or regulated by the federal communications or energy regulators, insurers, alarm companies, banks and credit unions, and registered repair service contracts. `us/ca/automatic-renewal-law/B&P-17605`
+  - Who: Telecoms, energy, insurance, alarm, banking
+  - Law: Automatic Renewal Law, B&P 17605 · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_17605), read 2026-12-29
+  - «The following are exempt from the requirements of this article»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Before the order is completed show, clearly and right next to the consent request: that it renews until cancelled, how to cancel, the amount that will be charged (and any later change), the length of the term, and any minimum. For a free trial or gift, also the price afterwards and how to cancel before paying. `us/ca/automatic-renewal-law/B&P-17601-17602(a)(1)`
+  - Who: Any business selling subscriptions to consumers for personal, family or household use
+  - Law: Automatic Renewal Law, B&P 17601, 17602(a)(1) · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_17602), read 2026-12-29
+  - «Fail to present the automatic renewal offer terms or continuous service offer terms in a clear and conspicuous manner»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Get the consumer's express affirmative consent to the renewal terms before charging, put nothing in the contract that hides or contradicts them, and misstate no important fact. Keep proof of consent for three years, or one year after the contract ends if longer. `us/ca/automatic-renewal-law/B&P-17602(a)(2)-(7)`
+  - Who: Any business selling subscriptions to consumers for personal, family or household use
+  - Law: Automatic Renewal Law, B&P 17602(a)(2)-(7) · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_17602), read 2026-12-29
+  - «Fail to maintain verification of the consumer’s affirmative consent for at least three years»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Send a confirmation the consumer can keep, with the renewal terms, the cancellation policy and how to cancel. If there is a free gift or trial, also how to cancel before paying. `us/ca/automatic-renewal-law/B&P-17602(a)(3)`
+  - Who: Any business selling subscriptions to consumers for personal, family or household use
+  - Law: Automatic Renewal Law, B&P 17602(a)(3) · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_17602), read 2026-12-29
+  - «Fail to provide an acknowledgment that includes the automatic renewal offer terms or continuous service offer terms»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Offer an easy way to cancel: toll-free number, email, postal address (if you bill directly) or another quick, simple route. If by phone, answer promptly in business hours; handle a cancellation voicemail or call it back within one business day. `us/ca/automatic-renewal-law/B&P-17602(c)`
+  - Who: Any business selling subscriptions to consumers for personal, family or household use
+  - Law: Automatic Renewal Law, B&P 17602(c) · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_17602), read 2026-12-29
+  - «the business shall answer calls promptly during normal business hours and shall not obstruct or delay the consumer’s ability to cancel»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Whoever signed up online must be able to cancel online, at will, without extra steps that obstruct: by a prominent link or button in the account or device settings, or a ready-made cancellation email. You may ask for a login, but those who cannot log in must have another way. `us/ca/automatic-renewal-law/B&P-17602(d)`
+  - Who: Any business selling subscriptions to consumers for personal, family or household use
+  - Law: Automatic Renewal Law, B&P 17602(d) · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_17602), read 2026-12-29
+  - «shall allow a consumer to terminate the automatic renewal or continuous service exclusively online»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- A retention offer during cancellation is allowed only beside a clear click to cancel button (or, by phone, after saying the consumer can cancel). `us/ca/automatic-renewal-law/B&P-17602(e)`
+  - Who: Any business selling subscriptions to consumers for personal, family or household use
+  - Law: Automatic Renewal Law, B&P 17602(e) · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_17602), read 2026-12-29
+  - «simultaneously displays a prominently located and continuously and proximately displayed direct link or button entitled “click to cancel,”»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Cancellation must be possible in the same medium used to sign up or the one the consumer normally uses. `us/ca/automatic-renewal-law/B&P-17602(f)`
+  - Who: Any business selling subscriptions to consumers for personal, family or household use
+  - Law: Automatic Renewal Law, B&P 17602(f) · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_17602), read 2026-12-29
+  - «shall be available to the consumer in the same medium that the consumer used in the transaction»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Before a price change takes effect, give clear notice, 7 to 30 days ahead, with how to cancel, in a form the consumer can keep. Any other important change to the terms also needs clear notice first with how to cancel. `us/ca/automatic-renewal-law/B&P-17602(g)`
+  - Who: Any business selling subscriptions to consumers for personal, family or household use
+  - Law: Automatic Renewal Law, B&P 17602(g) · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_17602), read 2026-12-29
+  - «no less than 7 days and no more than 30 days before the fee change takes effect»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Send a yearly reminder to people on a yearly renewing plan or on a plan that runs until cancelled, by the medium used to sign up or usually used, saying what they are subscribed to, how often and how much they pay, and how to cancel. `us/ca/automatic-renewal-law/B&P-17602(h)`
+  - Who: Any business selling subscriptions to consumers for personal, family or household use
+  - Law: Automatic Renewal Law, B&P 17602(h) · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_17602), read 2026-12-29
+  - «send an annual reminder to a consumer under an annual automatic renewal agreement»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Warn the consumer 3 to 21 days before a free gift, trial or discount longer than 31 days ends, and 15 to 45 days before a first term of one year or more renews. Say that it will renew, for how long, how to cancel, and link to the cancellation page if by email. `us/ca/automatic-renewal-law/B&P-17602(b)`
+  - Who: Any business selling subscriptions to consumers for personal, family or household use
+  - Law: Automatic Renewal Law, B&P 17602(b) · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_17602), read 2026-12-29
+  - «at least 15 days and not more than 45 days before»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Goods sent under a renewal without the consumer's affirmative consent are a gift: the consumer may keep them and owes nothing, not even shipping. `us/ca/automatic-renewal-law/B&P-17603`
+  - Who: Any business selling subscriptions to consumers for personal, family or household use
+  - Law: Automatic Renewal Law, B&P 17603 · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_17603), read 2026-12-29
+  - «shall for all purposes be deemed an unconditional gift to the consumer»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+
+## memberships
+
+- Covers contracts for exercise, training or gym use or membership; not licensed professional services, schools, or pure diet coaching. `us/ca/health-studio-services-contract/Civ.-Code-1812.81`
+  - Who: Gyms, health studios, fitness and exercise businesses
+  - Law: Health Studio Services Contract Law, Civ. Code 1812.81 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1812.81), read 2026-12-29
+  - «means a contract for instruction, training or assistance in physical culture, body building, exercising»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- The contract must be written and a copy given or emailed to the customer at signing. `us/ca/health-studio-services-contract/Civ.-Code-1812.82`
+  - Who: Gyms, health studios, fitness and exercise businesses
+  - Law: Health Studio Services Contract Law, Civ. Code 1812.82 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1812.82), read 2026-12-29
+  - «A copy of the written contract shall be physically given to or delivered by email to the customer»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- A fixed contract may last at most three years, and payments may not run past the term (except during a cancellation notice of up to 30 days). Print the initial or minimum term in 14-point type above the signature. Month-to-month contracts are allowed. `us/ca/health-studio-services-contract/Civ.-Code-1812.84-1812.98`
+  - Who: Gyms, health studios, fitness and exercise businesses
+  - Law: Health Studio Services Contract Law, Civ. Code 1812.84, 1812.98 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1812.84), read 2026-12-29
+  - «nor may the term of the contract exceed three years»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Whenever this law lets a member cancel, they can do it in person, by email from the address you hold for them, or by first-class mail. `us/ca/health-studio-services-contract/Civ.-Code-1812.84(c)`
+  - Who: Gyms, health studios, fitness and exercise businesses
+  - Law: Health Studio Services Contract Law, Civ. Code 1812.84(c) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1812.84), read 2026-12-29
+  - «may be canceled by the buyer in person, via email from an email address on file with the health studio, or via first-class mail»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- The total payable, joining fees included and interest excluded, may not exceed $4,400. Contracts with the same studio that overlap in time count as one. `us/ca/health-studio-services-contract/Civ.-Code-1812.86`
+  - Who: Gyms, health studios, fitness and exercise businesses
+  - Law: Health Studio Services Contract Law, Civ. Code 1812.86 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1812.86), read 2026-12-29
+  - «four thousand four hundred dollars ($4,400)»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Services must start within six months of signing, or on the date promised. If not, or if the studio later removes or greatly reduces facilities such as a pool, the member may cancel with a pro rata refund, except temporary closures for reasonable works with notice, and reasonable changes to classes or equipment the contract reserved. `us/ca/health-studio-services-contract/Civ.-Code-1812.85(a)-(c)`
+  - Who: Gyms, health studios, fitness and exercise businesses
+  - Law: Health Studio Services Contract Law, Civ. Code 1812.85(a), (c) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1812.85), read 2026-12-29
+  - «eliminates or substantially reduces the scope of the facilities»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- On death, or a disability a doctor confirms in writing that stops the member from using the services, the member or estate stops paying and gets back unused prepayments. The contract must say so. `us/ca/health-studio-services-contract/Civ.-Code-1812.89(a)`
+  - Who: Gyms, health studios, fitness and exercise businesses
+  - Law: Health Studio Services Contract Law, Civ. Code 1812.89(a) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1812.89), read 2026-12-29
+  - «if, by reason of death or disability»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- A member who moves more than 25 miles away and cannot transfer to a similar studio may stop paying and get unused money back. If the contract says so, you may charge a fee: at most $100, or $50 once half the term has passed. `us/ca/health-studio-services-contract/Civ.-Code-1812.89(b)`
+  - Who: Gyms, health studios, fitness and exercise businesses
+  - Law: Health Studio Services Contract Law, Civ. Code 1812.89(b) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1812.89), read 2026-12-29
+  - «moves further than 25 miles from the health studio»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Money taken before the studio opens goes into a trust account, or is covered by a bond, until five business days after opening. Buyers may cancel with full refund until then. Operators with five or more studios open five years and $1 million net current assets need no trust. `us/ca/health-studio-services-contract/Civ.-Code-1812.96`
+  - Who: Gyms, health studios, fitness and exercise businesses
+  - Law: Health Studio Services Contract Law, Civ. Code 1812.96 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1812.96), read 2026-12-29
+  - «for a health studio facility that has not yet opened for business shall be held in trust»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- A contract that does not follow these rules, or that was signed because of false information from the studio, is void. Members cannot waive their rights. `us/ca/health-studio-services-contract/Civ.-Code-1812.91-1812.93`
+  - Who: Gyms, health studios, fitness and exercise businesses
+  - Law: Health Studio Services Contract Law, Civ. Code 1812.91-1812.93 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1812.91), read 2026-12-29
+  - «shall be void and unenforceable as contrary to public policy»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Athletic facilities with locker rooms must post a steroid warning, and athletic facility contracts carry it in 10-point bold. `us/ca/health-studio-services-contract/Civ.-Code-1812.97`
+  - Who: Gyms, health studios, fitness and exercise businesses
+  - Law: Health Studio Services Contract Law, Civ. Code 1812.97 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1812.97), read 2026-12-29
+  - «Use of steroids to increase strength or growth can cause serious health problems»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Payments may not run over more than one year; lessons may run for up to seven years; no contract may last for the buyer's life. Lessons must start within six months of signing. `us/ca/dance-studio-contracts-law/Civ.-Code-1812.53-1812.54(a)`
+  - Who: Dance studios
+  - Law: Dance Studio Contracts Law, Civ. Code 1812.53, 1812.54(a) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1812.53), read 2026-12-29
+  - «require payments or financing by the buyer over a period in excess of one year»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Studios teaching only ballet, modern, jazz or tap to under-21s are free of the payment, cancellation and bond rules if the contract is under $500, all lessons fall within four months, and it can be cancelled within three days of the first lesson or on moving over 15 miles away. `us/ca/dance-studio-contracts-law/Civ.-Code-1812.67(b)`
+  - Who: Youth dance schools
+  - Law: Dance Studio Contracts Law, Civ. Code 1812.67(b) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1812.67), read 2026-12-29
+  - «which only offers instruction in ballet, modern, jazz, tap dance, or any combination thereof, to persons under 21 years of age»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Dance studios must hold a bond of 25% of last year's income, at least $25,000, filed with the Secretary of State. Not needed if each student pays under $50 in advance, no more than once every 30 days. `us/ca/dance-studio-contracts-law/Civ.-Code-1812.64-1812.67(a)`
+  - Who: Dance studios
+  - Law: Dance Studio Contracts Law, Civ. Code 1812.64, 1812.67(a) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1812.64), read 2026-12-29
+  - «Every dance studio shall maintain a bond issued by a surety company admitted to do business in this state.»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Students may cancel at any time in writing. Refund within 10 days what was paid for lessons not received; no cancellation fee. Some youth schools are exempt (section 1812.67). `us/ca/dance-studio-contracts-law/Civ.-Code-1812.54(b)`
+  - Who: Dance studios
+  - Law: Dance Studio Contracts Law, Civ. Code 1812.54(b) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1812.54), read 2026-12-29
+  - «A dance studio shall not charge a cancellation fee»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- State the hourly rate for each lesson type before signing. `us/ca/dance-studio-contracts-law/Civ.-Code-1812.54(c)`
+  - Who: Dance studios
+  - Law: Dance Studio Contracts Law, Civ. Code 1812.54(c) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1812.54), read 2026-12-29
+  - «a written statement of the hourly rate charged for each type of lesson»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Death or disability releases the student from paying for unreceived lessons and refunds prepayments. `us/ca/dance-studio-contracts-law/Civ.-Code-1812.57`
+  - Who: Dance studios
+  - Law: Dance Studio Contracts Law, Civ. Code 1812.57 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1812.57), read 2026-12-29
+  - «if, by reason of death or disability»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+
+## cooling-off
+
+- The buyer may cancel until midnight of the fifth business day (Sundays and holidays excluded), by mail, email or in person. Refund within 10 days, less services used. The contract must say so above the signature; until it does, the buyer can keep cancelling. `us/ca/health-studio-services-contract/Civ.-Code-1812.85(b)`
+  - Who: Gyms, health studios, fitness and exercise businesses
+  - Law: Health Studio Services Contract Law, Civ. Code 1812.85(b) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1812.85), read 2026-12-29
+  - «prior to midnight of the fifth business day of the health studio after the date of this agreement»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Longer windows for dearer contracts: 20 days for $1,500 to $2,000, 30 days for $2,001 to $2,500, 45 days from $2,501. The contract must state it; refund less the services used. `us/ca/health-studio-services-contract/Civ.-Code-1812.85(d)`
+  - Who: Gyms, health studios, fitness and exercise businesses
+  - Law: Health Studio Services Contract Law, Civ. Code 1812.85(d) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1812.85), read 2026-12-29
+  - «the person shall have the right to cancel the contract within 45 days after the contract is executed»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- A contract of $25 or more made away from the seller's trade premises may be cancelled in writing, by mail or email, until midnight of the third business day; the fifth for people aged 65 or over; the seventh for disaster repairs and personal emergency alarms. `us/ca/home-solicitation-contracts/Civ.-Code-1689.5-1689.7`
+  - Who: Door-to-door and off-premises sales, including courses
+  - Law: Home solicitation contracts, Civ. Code 1689.5-1689.7 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1689.6), read 2026-12-29
+  - «until midnight of the third business day, or until midnight of the fifth business day if the buyer is a senior citizen»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Off-premises means anywhere other than where the seller normally carries on business. Services include courses of instruction. Lawyers, doctors, dentists, banks, investment and estate agents and a few others are outside. `us/ca/home-solicitation-contracts/Civ.-Code-1689.5`
+  - Who: Field sales
+  - Law: Home solicitation contracts, Civ. Code 1689.5 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1689.5), read 2026-12-29
+  - «made at other than appropriate trade premises in an amount of twenty-five dollars ($25) or more»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Goods or courses of $25 or more sold at a seminar can be cancelled in writing until midnight of the third business day, or the fifth if the buyer is 65 or over. The contract must carry the notice and a cancellation form. `us/ca/seminar-sales-law/Civ.-Code-1689.20-1689.24`
+  - Who: Sellers using seminar presentations, including courses and coaching
+  - Law: Seminar sales law, Civ. Code 1689.20-1689.24 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1689.20), read 2026-12-29
+  - «the buyer has the right to cancel a seminar sales solicitation contract or offer until midnight of the third business day»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- A dating or matchmaking contract, online included, can be cancelled until midnight of the third business day; online services must accept cancellation by email. Refund within 10 days. Death or disability also ends it. `us/ca/dating-service-contracts-law/Civ.-Code-1694-1694.3`
+  - Who: Dating apps, matchmakers, social referral services
+  - Law: Dating service contracts law, Civ. Code 1694-1694.3 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1694.1), read 2026-12-29
+  - «the buyer has the right to cancel a dating service contract or offer, until midnight of the third business day after the day on which the buyer signs»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Private vocational and similar schools must refund everything, less at most $250, if the student cancels by the first class or the seventh day after enrolling, whichever is later; then pro rata up to 60% of the course. Hobby and recreational courses, and non-degree schools up to $2,500 in total, are exempt. `us/ca/private-postsecondary-education/Educ.-Code-94874-94920`
+  - Who: Private postsecondary schools
+  - Law: Private Postsecondary Education Act, Educ. Code 94874, 94920 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=94920.), read 2026-12-29
+  - «if notice of cancellation is made through attendance at the first class session, or the seventh day after enrollment, whichever is later»
+  - Note: AB 2771 (2026) changes other parts of this act from 1 January 2027. Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+
+## pricing
+
+- A business offering a financial incentive or price or service difference for data must give a notice of financial incentive. `us/ca/ccpa-regulations-11-ccr/11-CCR-7016`
+  - Who: CCPA businesses
+  - Law: CCPA Regulations, 11 CCR, 11 CCR 7016 · [official text](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf), read 2026-12-29
+  - «explain to the consumer the material terms of a financial incentive or price or service difference»
+- Since 1 July 2024 an advertised or displayed price must include every mandatory fee, except government taxes and actual shipping. Outside: food and drink from restaurants, bars and grocers if the fee is clearly shown with the price, broadband with its federal label, and regulated financial deals. `us/ca/clra-sb-478/Civ.-Code-1770(a)(29)`
+  - Who: Any seller of goods or services to consumers
+  - Law: CLRA (SB 478), Civ. Code 1770(a)(29) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1770), read 2026-12-29
+  - «Advertising, displaying, or offering a price for a good or service that does not include all mandatory fees or charges»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- No false or misleading statements about reasons for or amounts of price reductions. `us/ca/clra/Civ.-Code-1770(a)(13)`
+  - Who: Any seller
+  - Law: CLRA, Civ. Code 1770(a)(13) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1770), read 2026-12-29
+  - «Making false or misleading statements of fact concerning reasons for, existence of, or amounts of, price reductions»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- A former price must have been the prevailing price within the last three months, or its date clearly stated. `us/ca/false-advertising-law/B&P-17501`
+  - Who: Any advertiser
+  - Law: False Advertising Law, B&P 17501 · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_17501), read 2026-12-29
+  - «within three months next immediately preceding the publication of the advertisement»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- A contract paid in instalments over a fixed term may carry an early termination fee only if the total fee, or its formula and maximum, was clearly written in the contract, and never above 30% of the total price. For contracts made or changed since 1 August 2026. `us/ca/fixed-term-installment-contracts/B&P-17800-17860`
+  - Who: Sellers of instalment contracts for goods or services, including fixed-term subscriptions billed in parts
+  - Law: Fixed term installment contracts law (AB 483), B&P 17800-17860 · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_17820), read 2026-12-29
+  - «shall not charge an early termination fee or any similar fee in an amount greater than 30 percent of the total sum for which the consumer is obligated»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Do not use a shared pricing algorithm as part of a price-fixing agreement, and do not force others to adopt the price it recommends. `us/ca/cartwright-act-ab-325/B&P-16729`
+  - Who: Marketplaces, pricing software and their users
+  - Law: Cartwright Act (AB 325), B&P 16729 · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_16729), read 2026-12-29
+  - «if the person coerces another person to set or adopt a recommended price or commercial term recommended by the common pricing algorithm»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- For 30 days after a declared emergency do not raise the price of food, goods, housing, transport, fuel, medical and repair supplies and similar items by more than 10%, unless your own costs rose. Repairs and clean-up: 180 days. **[in force, changes 2027-01-01]** `us/ca/price-gouging-law/Penal-Code-396`
+  - Who: Any seller in the affected area
+  - Law: Price gouging law, Penal Code 396 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=396.), read 2026-12-29
+  - «for a price of more than 10 percent greater than the price charged by that person for those goods or services immediately prior to the proclamation or declaration of emergency»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+
+## gift-cards
+
+- Gift cards may not expire or carry service fees. Exceptions, if the date is printed: cards given free in a loyalty or promotion scheme, sold below value to employers or charities, for perishable food, or usable with several unrelated sellers. `us/ca/gift-certificate-law/Civ.-Code-1749.45-1749.5(a)-(e)`
+  - Who: Any gift card issuer
+  - Law: Gift certificate law, Civ. Code 1749.45, 1749.5(a), (e) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1749.5), read 2026-12-29
+  - «It is unlawful for any person or entity to sell a gift certificate to a purchaser that contains any of the following»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Since 1 April 2026 a gift card with less than $15 left must be paid out in cash on request. Cards donated to charities are outside if marked. Cards printed earlier with the old threshold may be sold until 31 December 2028 if a sign at the till states the $15 right. `us/ca/gift-certificate-law/Civ.-Code-1749.5(b)(2)-(c)-1749.52`
+  - Who: Gift card issuers
+  - Law: Gift certificate law, Civ. Code 1749.5(b)(2), (c), 1749.52 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1749.5), read 2026-12-29
+  - «a gift certificate with a cash value of less than fifteen dollars ($15) is redeemable in cash»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- A $1 monthly dormancy fee is allowed only with $5 or less left, 24 months of no activity, reloadable and printed disclosure. `us/ca/gift-certificate-law/Civ.-Code-1749.5(f)`
+  - Who: Gift card issuers
+  - Law: Gift certificate law, Civ. Code 1749.5(f) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1749.5), read 2026-12-29
+  - «There has been no activity on the gift card for 24 consecutive months»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Gift card value is held in trust for the holder and must be honoured by an issuer in bankruptcy. `us/ca/gift-certificate-law/Civ.-Code-1749.6`
+  - Who: Gift card issuers
+  - Law: Gift certificate law, Civ. Code 1749.6 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1749.6), read 2026-12-29
+  - «constitutes value held in trust by the issuer of the gift certificate»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+
+## marketing
+
+- Do not use someone's name, voice, photo or likeness to advertise or on products without consent (a parent's for a minor): at least $750 or the actual loss, plus profits. From 2027 AI digital replicas are expressly included. **[in force, changes 2027-01-01]** `us/ca/right-of-publicity-as-amended-by/Civ.-Code-3344`
+  - Who: Any advertiser or seller
+  - Law: Right of publicity, as amended by SB 1111 (2026), Civ. Code 3344 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3344.), read 2026-12-29
+  - «without that person’s prior consent, or, in the case of a minor, the prior consent of their parent or legal guardian, shall be liable for any damages»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- Do not advertise alcohol, tobacco, cannabis, weapons, gambling, tattoos, tanning, some supplements and similar listed products on a service directed to minors, or to a user you know is a minor by using their own data. Reasonable good faith steps protect you. `us/ca/privacy-rights-for-california/B&P-22580(a)-(b)-(i)`
+  - Who: Websites and apps
+  - Law: Privacy Rights for California Minors, B&P 22580(a)-(b), (i) · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_22580), read 2026-12-29
+  - «shall not market or advertise a product or service described in subdivision (i)»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- No commercial email to or from California with a subject line you know is misleading, forged headers, or someone else's domain without permission. $1,000 per unsolicited email, up to $1,000,000 per incident; $100 if you had careful procedures to prevent it. `us/ca/commercial-email-law/B&P-17529.5`
+  - Who: Email marketers
+  - Law: Commercial email law, B&P 17529.5 · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_17529.5), read 2026-12-29
+  - «The e-mail advertisement has a subject line that a person knows would be likely to mislead a recipient»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- No sales calls to California numbers on the national Do Not Call list. Allowed: written permission, a request within the last 30 business days, customers of the last 18 months, businesses of up to five people calling within 50 miles, and charities. Use a list no more than three months old. `us/ca/telephone-solicitation-law/B&P-17592(c)-(e)`
+  - Who: Telephone solicitors
+  - Law: Telephone solicitation law, B&P 17592(c), (e) · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_17592), read 2026-12-29
+  - «no telephone solicitor shall call any telephone number on the then current “do not call” list»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- A recorded sales message needs a live person first who gives the caller's name and address or number and gets consent. Not needed for people with an established relationship, debt calls, or calls the person asked for. `us/ca/clra/Civ.-Code-1770(a)(22)`
+  - Who: Callers
+  - Law: CLRA, Civ. Code 1770(a)(22) · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1770), read 2026-12-29
+  - «Disseminating an unsolicited prerecorded message by telephone»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- From 2027 video, music and podcast streaming services may not play ads louder than the programme. Private people cannot sue. **[adopted, applies 2027-01-01]** `us/ca/commercial-loudness-law-sb-576/B&P-22775-22777`
+  - Who: Ad-funded streaming services
+  - Law: Commercial loudness law (SB 576, SB 96), B&P 22775-22777 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22776.), read 2026-12-29
+  - «shall not transmit the audio of commercial advertisements louder than the content the advertisements accompany»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+
+## consumer-act
+
+- Shine the Light: once a year on request, tell a customer free, within 30 days, what data you gave third parties for their direct marketing and who they are. Put a "Your Privacy Rights" link on your home page. Alternative: a posted policy that lets customers refuse such sharing. Businesses with fewer than 20 employees are exempt. `us/ca/shine-the-light/Civ.-Code-1798.83`
+  - Who: Businesses with customer relationships (statutory exemptions)
+  - Law: Shine the Light, Civ. Code 1798.83 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1798.83), read 2026-12-29
+  - «knows or reasonably should know that the third parties used the personal information for the third parties’ direct marketing purposes»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Do not ask for and record address, phone or similar details as a condition of taking a credit card. Allowed if needed for shipping, delivery, installation, a deposit, or a legal duty. Up to $250 for the first violation, $1,000 for each later one. `us/ca/song-beverly-credit-card-act/Civ.-Code-1747.08`
+  - Who: Businesses taking credit cards
+  - Law: Song-Beverly Credit Card Act, Civ. Code 1747.08 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1747.08), read 2026-12-29
+  - «Request, or require as a condition to accepting the credit card as payment in full or in part for goods or services, the cardholder to provide personal identification information»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- From 2027 let customers ask for a human in chat and by phone during business hours, and try in good faith to connect them within 15 minutes or give an appointment within one business day. Up to $5,000, then $10,000 per violation; only public prosecutors sue. **[adopted, applies 2027-01-01]** `us/ca/customer-service-chatbot-law-ab/B&P-22627-22628`
+  - Who: Businesses with over $500 million gross revenue in the US a year, selling to people in California
+  - Law: Customer service chatbot law (AB 1609, 2026), B&P 22627-22628 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22627.), read 2026-12-29
+  - «Connection to a customer service agent within 15 minutes of the request.»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- Makers and managers of connected devices must cut an abuser's access to a device or account within two business days of a documented request from the victim, free, and without needing the abuser's consent. `us/ca/connected-devices-and-abuse-law/B&P-22948.30-22948.32`
+  - Who: Smart home, car and connected device services
+  - Law: Connected devices and abuse law (SB 50), B&P 22948.30-22948.32 · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_22948.31), read 2026-12-29
+  - «may submit a device protection request to an account manager seeking to terminate a perpetrator’s access to a connected device or associated user account»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- No contract term for goods, services, money or credit may stretch dispute rules, such as arbitration, beyond disputes about that very purchase. You cannot get the consumer to waive this. `us/ca/consumer-use-agreements-law-sb-82/Civ.-Code-1670.15`
+  - Who: Any business with consumer terms
+  - Law: Consumer use agreements law (SB 82), Civ. Code 1670.15 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1670.15), read 2026-12-29
+  - «Dispute resolution terms and conditions of a consumer use agreement shall be limited to the use, payment, or provision of the good, service, money, or credit provided by that consumer use agreement.»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Unfair competition covers any unlawful, unfair or fraudulent business practice and deceptive advertising, so breaking other laws is actionable. `us/ca/unfair-competition-law/B&P-17200`
+  - Who: Any business
+  - Law: Unfair Competition Law, B&P 17200 · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_17200), read 2026-12-29
+  - «shall mean and include any unlawful, unfair or fraudulent business act or practice»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Private suits need injury and lost money or property; public prosecutors can also sue. `us/ca/unfair-competition-law/B&P-17204`
+  - Who: Private and public plaintiffs
+  - Law: Unfair Competition Law, B&P 17204 · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_17204), read 2026-12-29
+  - «a person who has suffered injury in fact and has lost money or property as a result of the unfair competition»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- No untrue or misleading statement to sell goods or services, if known or knowable with reasonable care, including online. `us/ca/false-advertising-law/B&P-17500`
+  - Who: Any advertiser
+  - Law: False Advertising Law, B&P 17500 · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_17500), read 2026-12-29
+  - «which is untrue or misleading, and which is known, or which by the exercise of reasonable care should be known»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Consumers harmed by the listed deceptive acts may get actual damages (at least $1,000 in total in a class action), an order to stop, money back, punitive damages and lawyers' fees. People aged 65 or over, or disabled, may get up to $5,000 more. `us/ca/clra/Civ.-Code-1780`
+  - Who: Sellers to consumers
+  - Law: CLRA, Civ. Code 1780 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1780), read 2026-12-29
+  - «in no case shall the total award of damages in a class action be less than one thousand dollars ($1,000)»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Before suing for damages a consumer must send notice by certified or registered mail and wait 30 days. A proper fix in that time bars the damages claim. No notice is needed to ask only for an order to stop. `us/ca/clra/Civ.-Code-1782`
+  - Who: Sellers to consumers
+  - Law: CLRA, Civ. Code 1782 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1782), read 2026-12-29
+  - «Thirty days or more prior to the commencement of an action for damages»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Consumers cannot waive CLRA protections. `us/ca/clra/Civ.-Code-1751`
+  - Who: Sellers to consumers
+  - Law: CLRA, Civ. Code 1751 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1751), read 2026-12-29
+  - «Any waiver by a consumer of the provisions of this title is contrary to public policy»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- If you sell online: ship within 30 days (or the time you stated) or refund, offer a similar item or ask to wait. Before taking payment show your return policy, legal name and street address. `us/ca/business-and-professions-code/B&P-17538`
+  - Who: Online, phone and mail order sellers to Californians
+  - Law: Business and Professions Code, B&P 17538 · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_17538), read 2026-12-29
+  - «the vendor shall disclose to the buyer in writing or by electronic means of communication, such as e-mail or an on-screen notice, the vendor’s return and refund policy, the legal name»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- If you do not give full refunds or exchanges for at least seven days after purchase, display the policy clearly at the till, entrance, on tags or order forms. If you do not, the buyer may return the goods for a full refund within 30 days. `us/ca/refund-policy-law/Civ.-Code-1723`
+  - Who: Retail sellers of goods
+  - Law: Refund policy law, Civ. Code 1723 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1723), read 2026-12-29
+  - «of not allowing equal exchanges, or any combination thereof, for at least seven days following purchase of the goods if they are returned and proof of their purchase is presented, shall conspicuously display that policy»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Do not say "buy" or "purchase" for digital goods (games, films, music, books, apps) that are only licensed, unless the buyer confirms a licence notice or you state clearly beside it that it is a licence and link the terms. Not for subscriptions or files that can be kept offline forever. `us/ca/false-advertising-law-digital/B&P-17500.6`
+  - Who: Digital stores
+  - Law: False advertising law, digital goods (AB 2426), B&P 17500.6 · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_17500.6), read 2026-12-29
+  - «It shall be unlawful for a seller of a digital good to advertise or offer for sale a digital good to a purchaser with the terms “buy,” “purchase,”»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+
+## ai
+
+- From 1 January 2027 special rules apply when technology replaces, or substantially replaces, a human in deciding on loans, housing, education, jobs or pay, or healthcare. A human who understands the output, reviews it and can change it takes you out. Advertising is not such a decision. **[adopted, applies 2027-01-01]** `us/ca/ccpa-regulations-11-ccr/11-CCR-7001(e)-(ddd)-7200`
+  - Who: CCPA businesses
+  - Law: CCPA Regulations, 11 CCR, 11 CCR 7001(e), (ddd), 7200 · [official text](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf), read 2026-12-29
+  - «must be in compliance with the requirements of this Article no later than January 1, 2027.»
+- Give a pre-use notice for automated decisions explaining the use and the opt-out and access rights, at or before collection. **[adopted, applies 2027-01-01]** `us/ca/ccpa-regulations-11-ccr/11-CCR-7220`
+  - Who: CCPA businesses
+  - Law: CCPA Regulations, 11 CCR, 11 CCR 7220 · [official text](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf), read 2026-12-29
+  - «must provide consumers with a Pre-use Notice»
+- Offer an opt-out from automated significant decisions. No opt-out is needed if you give an easy appeal to a human who can overturn the decision, or for hiring, admission or work-allocation tools used only for that, that work and do not unlawfully discriminate. **[adopted, applies 2027-01-01]** `us/ca/ccpa-regulations-11-ccr/11-CCR-7221`
+  - Who: CCPA businesses
+  - Law: CCPA Regulations, 11 CCR, 11 CCR 7221 · [official text](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf), read 2026-12-29
+  - «The business provides the consumer with a method to appeal the decision to a human reviewer»
+- On request explain, in plain words, why you used the automated tool on this person, how it worked for them, and the outcome and how it was used. **[adopted, applies 2027-01-01]** `us/ca/ccpa-regulations-11-ccr/11-CCR-7222`
+  - Who: CCPA businesses
+  - Law: CCPA Regulations, 11 CCR, 11 CCR 7222 · [official text](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf), read 2026-12-29
+  - «must provide a consumer with information about this use when responding to a consumer’s request to access ADMT»
+- If a reasonable person would think the chatbot human, give a clear notice that it is AI. `us/ca/california-companion-chatbots/B&P-22601(b)-22602(a)`
+  - Who: Operators of companion chatbots: AI that chats like a person and can keep up a relationship. Not customer service bots, work tools, narrow game bots or simple voice speakers
+  - Law: California Companion chatbots law (SB 243), B&P 22601(b), 22602(a) · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_22602), read 2026-12-29
+  - «an operator shall issue a clear and conspicuous notification indicating that the companion chatbot is artificially generated»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- No companion chatbot may talk to users unless you keep, and publish on your site, a protocol against suicide and self-harm content that sends users at risk to a crisis service. `us/ca/california-companion-chatbots/B&P-22602(b)`
+  - Who: Operators of companion chatbots: AI that chats like a person and can keep up a relationship. Not customer service bots, work tools, narrow game bots or simple voice speakers
+  - Law: California Companion chatbots law (SB 243), B&P 22602(b) · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_22602), read 2026-12-29
+  - «maintains a protocol for preventing the production of suicidal ideation, suicide, or self-harm content»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Tell users, wherever they use the chatbot, that companion chatbots may not be suitable for some minors. `us/ca/california-companion-chatbots/B&P-22604`
+  - Who: Operators of companion chatbots: AI that chats like a person and can keep up a relationship. Not customer service bots, work tools, narrow game bots or simple voice speakers
+  - Law: California Companion chatbots law (SB 243), B&P 22604 · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_22604), read 2026-12-29
+  - «that companion chatbots may not be suitable for some minors»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- From 1 July 2027 report every year to the state Office of Suicide Prevention how many crisis referrals you made and your protocols, without personal data. **[adopted, applies 2027-07-01]** `us/ca/california-companion-chatbots/B&P-22603`
+  - Who: Operators of companion chatbots: AI that chats like a person and can keep up a relationship. Not customer service bots, work tools, narrow game bots or simple voice speakers
+  - Law: California Companion chatbots law (SB 243), B&P 22603 · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_22603), read 2026-12-29
+  - «an operator shall annually report to the office all of the following»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- From 1 July 2027, if minors may use the chatbot: written child risk assessment before launch, crisis protocol, warnings and reminders, and defaults only a parent can change: no long-term memory, no push notifications, one hour per session, two hours a day. **[adopted, applies 2027-07-01]** `us/ca/companion-chatbots-and-children/B&P-21812`
+  - Who: Operators of companion chatbots: AI that chats like a person and can keep up a relationship. Not customer service bots, work tools, narrow game bots or simple voice speakers
+  - Law: Companion chatbots and children law (SB 1119, 2026), B&P 21812 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=21812.), read 2026-12-29
+  - «Limit the total time per day a child user can spend chatting with companion chatbots under the operator’s control to two hours.»
+  - Note: With guardrails, memory may be on for users aged 16 and 17. Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- From 1 January 2027 to 1 January 2031 nobody may make or sell toys that include a companion chatbot. **[adopted, applies 2027-01-01]** `us/ca/companion-chatbot-toys-law-sb/B&P-22604.5`
+  - Who: Toy makers and sellers
+  - Law: Companion chatbot toys law (SB 867, 2026), B&P 22604.5 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22604.5.), read 2026-12-29
+  - «any toy that includes a companion chatbot»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- No bot may talk to a Californian online while hiding that it is a bot, in order to deceive them into buying something or voting a certain way. Clear disclosure that it is a bot removes liability. `us/ca/bot-disclosure-law/B&P-17941`
+  - Who: Any person using bots online
+  - Law: Bot disclosure law, B&P 17941 · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_17941), read 2026-12-29
+  - «with the intent to mislead the other person about its artificial identity»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Since 2 August 2026 makers of a generative AI system open to the public in California must put hidden origin data (maker, system, time, ID) in the images, video and audio it creates, and offer a free tool to check it. $5,000 per violation, each day counts. Small edits and AI inside games are outside. `us/ca/california-ai-transparency-act/B&P-22757.2-22757.3-22757.4-22757.6`
+  - Who: Producers of public generative AI systems
+  - Law: California AI Transparency Act (as amended by SB 1000, 2026), B&P 22757.2, 22757.3, 22757.4, 22757.6 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22757.3.), read 2026-12-29
+  - «a covered provider shall include a latent disclosure that meets all of the following criteria in any image, video, or audio content»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- If you license your generative AI to others, tell them these duties; if you learn a licensee removed the hidden data, within 72 hours end the licence or warn them. A site that offers AI models for download may not, from 2027, knowingly offer one without the disclosures. **[in force, changes 2027-01-01]** `us/ca/california-ai-transparency-act/B&P-22757.3(b)-22757.3.2`
+  - Who: AI makers, their licensees, model hosting sites
+  - Law: California AI Transparency Act (as amended by SB 1000, 2026), B&P 22757.3(b), 22757.3.2 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22757.3.), read 2026-12-29
+  - «the covered provider shall, when it provides the license, notify the licensee of the licensee’s obligations under this chapter»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- From 2027 social networks, file sharing, mass messaging and search services with over 2,000,000 monthly users must detect origin data in content, show users whether it is AI-made or camera-captured, and not strip it. **[adopted, applies 2027-01-01]** `us/ca/california-ai-transparency-act/B&P-22757.3.1`
+  - Who: Large online platforms
+  - Law: California AI Transparency Act (as amended by SB 1000, 2026), B&P 22757.3.1 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22757.3.1.), read 2026-12-29
+  - «A large online platform shall do all of the following: (1)Detect whether any provenance data is embedded into, attached to, or otherwise associated with content distributed on the large online platform.»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- Developers must post a summary of the data used to train any generative AI offered to Californians, free or paid, and released or substantially changed since 1 January 2022. Exempt: systems only for security, for aircraft, or for national defence. `us/ca/training-data-transparency-ab/Civ.-Code-3111`
+  - Who: Generative AI developers
+  - Law: Training data transparency (AB 2013), Civ. Code 3111 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_3111), read 2026-12-29
+  - «shall post on the developer’s internet website documentation regarding the data used by the developer to train»
+  - Note: One developer sued; its request to block the law was refused and the appeal (9th Cir., No. 26-1591) was argued on 18 November 2026: no ruling found on 29 December 2026. Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Makers of the very largest models (trained with over 10^26 operations) must publish a transparency report with each new model; those above $500 million group revenue must also publish and follow a safety framework, reviewed yearly. Companies that only use such models are not covered. `us/ca/transparency-in-frontier/B&P-22757.11-22757.12`
+  - Who: Large frontier AI developers
+  - Law: Transparency in Frontier Artificial Intelligence Act (SB 53), B&P 22757.11-22757.12 · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_22757.12), read 2026-12-29
+  - «shall write, implement, comply with, and clearly and conspicuously publish on its internet website a frontier AI framework»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Makers of frontier models must report a critical safety incident to the state Office of Emergency Services within 15 days, or to an authority within 24 hours if life is at imminent risk. Large ones risk up to $1,000,000 per violation; only the Attorney General sues. `us/ca/transparency-in-frontier/B&P-22757.13-22757.15`
+  - Who: Frontier AI developers
+  - Law: Transparency in Frontier Artificial Intelligence Act (SB 53), B&P 22757.13, 22757.15 · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_22757.13), read 2026-12-29
+  - «a frontier developer shall report any critical safety incident pertaining to one or more of its frontier models to the Office of Emergency Services within 15 days»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- An AI product or its advertising may not use titles, words or design that suggest the advice comes from a licensed health professional when it does not. `us/ca/ab-489/B&P-4999.9`
+  - Who: AI developers and deployers in health
+  - Law: AB 489, B&P 4999.9 · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_4999.9), read 2026-12-29
+  - «indicates or implies that the care, advice, reports, or assessments being offered through the AI or GenAI technology is being provided by a natural person»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- Health facilities and doctors' offices using generative AI for messages to patients about their health must say so and explain how to reach a human. Not needed if a licensed provider read and reviewed the message, or for appointments, bills and other office matters. `us/ca/health-care-genai-law/HSC-1339.75`
+  - Who: Clinics and medical offices
+  - Law: Health care GenAI law, HSC 1339.75 · [private copy of the text](https://california.public.law/codes/ca_health_and_safety_code_section_1339.75), read 2026-12-29
+  - «indicates to the patient that the communication was generated by generative artificial intelligence»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- From 2027 do not pass off a customer service chatbot as human, and say clearly it is AI if a reasonable person could be misled. **[adopted, applies 2027-01-01]** `us/ca/customer-service-chatbot-law-ab/B&P-22625-22626`
+  - Who: Businesses with over $500 million gross revenue in the US a year, selling to people in California
+  - Law: Customer service chatbot law (AB 1609, 2026), B&P 22625-22626 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22626.), read 2026-12-29
+  - «A large private business shall not represent that a customer service chatbot is a human.»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- If your AI causes harm, you cannot defend yourself by saying that the AI acted on its own. Other defences stay open. `us/ca/ai-liability-law-ab-316/Civ.-Code-1714.46`
+  - Who: Anyone who develops, modifies or uses AI
+  - Law: AI liability law (AB 316), Civ. Code 1714.46 · [private copy of the text](https://california.public.law/codes/ca_civ_code_section_1714.46), read 2026-12-29
+  - «it shall not be a defense, and the defendant may not assert, that the artificial intelligence autonomously caused the harm to the plaintiff»
+  - Note: Same words in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov).
+- From 2027 an advertisement that prominently shows a synthetic performer (an AI-made person who is not a recognisable real one) must say so clearly, for example "no human performer is depicted". Ads for films, games and similar works, and mere translation, are outside. **[adopted, applies 2027-01-01]** `us/ca/synthetic-performers-in-ads-law/B&P-17610`
+  - Who: Anyone who creates and publishes audio or video ads
+  - Law: Synthetic performers in ads law (SB 1050, 2026), B&P 17610 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=17610.), read 2026-12-29
+  - «It is unlawful for any person to create and cause to be published in an advertising medium an advertisement that prominently includes a synthetic performer without a clear and conspicuous disclosure»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- Since 1 October 2025 using software to help choose, rate or promote people breaks anti-discrimination law if it harms a protected group, even without intent; tests that reveal a disability can be an unlawful medical inquiry. Keep the related data four years. `us/ca/civil-rights-council-employment/2-CCR-11008.1-11009-11013`
+  - Who: Employers with five or more employees, and their agents
+  - Law: Civil Rights Council employment regulations, 2 CCR 11008.1, 11009, 11013 · [authority](https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2025/06/2025.06.30-Automated-Decisions-Regs-Release.pdf), read 2026-12-29
+  - «Ensure employers and covered entities maintain employment records, including automated- decision data, for a minimum of four years.»
+  - Note: The final text on the agency site is a scan; the wording was read in the Council's final version of 17 March 2025.
+- From 1 July 2027 employers may not fire or discipline relying only on an automated system. If they rely mainly on it, a human must check the decision with other information, and the worker gets a written notice. $500 per violation. **[adopted, applies 2027-07-01]** `us/ca/no-robo-bosses-act-sb-947-2026/Labor-Code-1522-1526.7`
+  - Who: Employers of any size
+  - Law: No Robo Bosses Act (SB 947, 2026), Labor Code 1522-1526.7 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1522.), read 2026-12-29
+  - «An employer shall not rely solely on an ADS when making a disciplinary or termination decision.»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
+- From 2027 employers may not use AI workplace monitoring to guess emotions or to collect neural data. Monitoring for safety that does neither stays allowed. **[adopted, applies 2027-01-01]** `us/ca/workplace-ai-surveillance-law-ab/Labor-Code-1581`
+  - Who: Employers of any size
+  - Law: Workplace AI surveillance law (AB 1883, 2026), Labor Code 1581 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1581.), read 2026-12-29
+  - «Recognizing, or making inferences or predictions about, an individual’s emotional state.»
+  - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.

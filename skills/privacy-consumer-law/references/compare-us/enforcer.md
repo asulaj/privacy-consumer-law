@@ -1,0 +1,87 @@
+# enforcer
+
+Attorney general or agency that enforces privacy and consumer law, with its official site.
+
+Generated from the data files: do not edit. Open the place's own page for the quote and the link.
+
+| Place | Rule | Who | Article |
+|---|---|---|---|
+| [Alabama](../us/al.md) | The attorney general enforces the privacy act. **[adopted, applies 2027-05-01]** | Controllers | Sec. 11(a) |
+| [Alabama](../us/al.md) | Before suing, the attorney general gives notice and 45 days to correct, with no end date; penalties up to $15,000 per violation. **[adopted, applies 2027-05-01]** | Controllers | Sec. 11(b) |
+| [Alabama](../us/al.md) | Breach violations are unlawful trade practices enforced only by the attorney general, up to $5,000 per day of delay and $500,000 per breach; no private action under the act. | Covered entities | Ala. Code 8-38-9 |
+| [Alaska](../us/ak.md) | The attorney general may sue to stop unlawful practices and get money restored. | Any business | 45.50.501 |
+| [Arizona](../us/az.md) | The attorney general may sue to stop deceptive or unfair practices, obtain restitution and disgorgement, and ban a violator from a trade. | Any person selling or advertising merchandise, including services | 44-1528(A) |
+| [California](../us/ca.md) | The California Privacy Protection Agency can fine up to $2,663 per violation, or $7,988 if intentional or involving someone known to be under 16 (2026 amounts). It has five years from the violation to act. **[in force, changes 2027-01-01]** | CCPA businesses | Civ. Code 1798.155(a), 1798.199.70 |
+| [California](../us/ca.md) | The Attorney General may also sue for injunction and civil penalties of the same levels. | CCPA businesses | Civ. Code 1798.199.90 |
+| [California](../us/ca.md) | From 2027 fines are up to $2,849 per violation or $8,547 if intentional or involving known under-16s. **[adopted, applies 2027-01-01]** | CCPA businesses | Civ. Code 1798.199.95(d) |
+| [California](../us/ca.md) | A person injured by a violation of this chapter may sue for $5,000 per violation or three times the actual loss, whichever is greater, without proving a loss. **[in force, changes 2027-01-01]** | Private plaintiffs | Penal Code 637.2 |
+| [California](../us/ca.md) | Design Code penalties are up to $2,500 per affected child for negligent and $7,500 for intentional violations; Attorney General only. **[in force, changes 2027-01-01]** | Online services | Civ. Code 1798.99.35 |
+| [California](../us/ca.md) | From 2027: up to $5,000 per affected child if negligent, $15,000 if intentional. Only the Attorney General or a public prosecutor can sue; there is no private lawsuit. **[adopted, applies 2027-01-01]** | CCPA-size businesses with online services likely used by children | Civ. Code 1798.99.32 |
+| [California](../us/ca.md) | From 2027: up to $50,000 per affected minor if knowing, $25,000 if negligent. Only the Attorney General or a local public prosecutor can sue. **[adopted, applies 2027-01-01]** | Sites and apps with a personalised feed or autoplay as a significant part of the service; not shops, review sites or cloud storage | B&P 22686 |
+| [California](../us/ca.md) | Up to $2,500 per affected child if negligent, $7,500 if intentional; Attorney General only. Whoever makes a good faith effort is not liable for a wrong age signal. **[adopted, applies 2027-01-01]** | App developers, app stores, operating systems | Civ. Code 1798.503 |
+| [California](../us/ca.md) | A person actually harmed by a breach of this law may sue: actual loss or $1,000 per violation, whichever is higher, plus lawyers' fees. | Operators of companion chatbots: AI that chats like a person and can keep up a relationship. Not customer service bots, work tools, narrow game bots or simple voice speakers | B&P 22605 |
+| [California](../us/ca.md) | From 2027 public prosecutors may claim up to $5,000 per affected child if negligent, $15,000 if intentional. A child actually harmed by a breach of the main child safeguards, or a parent, may sue too. **[adopted, applies 2027-01-01]** | Operators of companion chatbots: AI that chats like a person and can keep up a relationship. Not customer service bots, work tools, narrow game bots or simple voice speakers | B&P 21816 |
+| [California](../us/ca.md) | Breaking the renewal law is not a crime, but civil remedies apply (injunction, refunds, penalties under unfair competition law). A business that complies in good faith is protected. The 2025 changes cover contracts signed, changed or extended since 1 July 2025. | Any business selling subscriptions to consumers for personal, family or household use | B&P 17602(j), 17604 |
+| [California](../us/ca.md) | A buyer harmed by a violation may recover three times the actual loss plus lawyers' fees. A mistake corrected within 30 days of signing carries no penalty; the buyer must agree in writing to any correction that raises the cost. | Gyms, health studios, fitness and exercise businesses | Civ. Code 1812.94 |
+| [California](../us/ca.md) | Breaking the dance contract rules is a misdemeanor. Buyers may get three times the actual loss plus lawyers' fees, and a contract that breaks the rules is void. | Dance studios | Civ. Code 1812.59-1812.63 |
+| [California](../us/ca.md) | Unfair competition and false advertising cost up to $2,500 per violation, claimed only by public prosecutors. Private people can get only money back and an order to stop. | Any business | B&P 17203, 17206, 17536 |
+| [Colorado](../us/co.md) | Only the attorney general and district attorneys enforce the Privacy Act; there is no private right of action. | Controllers and processors | 6-1-1311(1) |
+| [Colorado](../us/co.md) | Civil penalties under the Consumer Protection Act reach $20,000 per violation, counted per consumer or transaction. | All businesses | 6-1-112(1)(a) |
+| [Connecticut](../us/ct.md) | Only the Attorney General enforces the privacy act; there is no private right of action. | Controllers, processors and consumer health data controllers | 42-525(a), (d) |
+| [Connecticut](../us/ct.md) | The 60-day right to cure ended on 31 December 2024. Since 1 January 2025 the Attorney General may, at their discretion, offer a chance to cure. | Controllers, processors and consumer health data controllers | 42-525(c) |
+| [Delaware](../us/de.md) | The Department of Justice alone enforces the privacy act, investigating under the Consumer Protection Unit's powers. | Controllers and processors above the thresholds | 12D-111(a) |
+| [District of Columbia](../us/dc.md) | The Attorney General may sue in Superior Court to stop violations and get restitution; the Department of Licensing and Consumer Protection takes complaints. | All merchants | 28-3909(a) |
+| [Florida](../us/fl.md) | The state attorney enforces FDUTPA for one-circuit violations; the Department of Legal Affairs for multi-circuit ones or on deferral or 90 days of inaction. | Every business | 501.203(2) |
+| [Georgia](../us/ga.md) | The Attorney General may seek in court a civil penalty of up to $5,000 per violation of the Fair Business Practices Act; an administrative order may impose up to $2,000 per wilful violation. | All businesses in consumer transactions | 10-1-397 |
+| [Idaho](../us/id.md) | The attorney general enforces the consumer protection act, with civil penalties up to $5,000 per violation; before suing, must normally offer a chance to appear and settle. | Every business | 48-606(1) and (3) |
+| [Illinois](../us/il.md) | Only the Attorney General may seek the $50,000 civil penalty per violation. **[adopted, applies 2028-01-01]** | Platforms and manufacturers | P.A. 104-0664 § 25(g) |
+| [Indiana](../us/in.md) | The attorney general enforces the privacy act and takes complaints; consumers must first use the business's appeal process. | controllers covered by the act | IC 24-15 |
+| [Iowa](../us/ia.md) | The attorney general enforces the consumer fraud law and may obtain civil penalties up to $40,000 per violation. | All businesses | 714.16(7) |
+| [Kansas](../us/ks.md) | The attorney general or any county or district attorney may sue for declarations, injunctions, damages for consumers and investigation expenses. | any supplier in a consumer transaction | K.S.A. 50-632(a) |
+| [Kentucky](../us/ky.md) | The attorney general alone enforces the privacy act; there is no private right of action. | Controllers and processors | 367.3627(1), (4) |
+| [Kentucky](../us/ky.md) | Before suing under the privacy act the attorney general gives 30 days to cure; the cure right has no end date. | Controllers and processors | 367.3627(2) |
+| [Kentucky](../us/ky.md) | After a failed cure, the attorney general may seek up to $7,500 for each continued violation, plus expenses and fees. | Controllers and processors | 367.3627(3), (5) |
+| [Louisiana](../us/la.md) | The attorney general alone enforces the privacy act, as an unfair trade practice without private action. **[adopted, applies 2027-01-01]** | Controllers and processors | 51:1780.15(A), (C) |
+| [Louisiana](../us/la.md) | The attorney general can sue to stop unfair or deceptive practices and may get civil penalties up to $5,000 per violation where there is intent to defraud, plus $5,000 when the victim is elderly or disabled. | Anyone in trade or commerce | 51:1407(B)-(C) |
+| [Maine](../us/me.md) | The Attorney General may sue for injunction and restitution and, for intentional unfair or deceptive violations, civil penalties up to $10,000 each. | All businesses | 5 M.R.S. 209 |
+| [Maryland](../us/md.md) | The State may recover fines of up to $10,000 per violation, $25,000 for repeats. | Merchants | 13-410(a)-(b) |
+| [Michigan](../us/mi.md) | The attorney general may seek an injunction and, for persistent and knowing violations, a civil fine of up to $25,000. | any business violating the consumer act | MCL 445.905(1) |
+| [Michigan](../us/mi.md) | Before suing, the attorney general gives notice and a chance to stop or to confer, unless a court waives this for good cause. | businesses facing attorney general action | MCL 445.905(2) |
+| [Minnesota](../us/mn.md) | The attorney general investigates and sues for violations of state business, commerce and trade laws, and may obtain a civil penalty of up to $25,000 set by the court. | All businesses | 8.31 subd. 3 |
+| [Missouri](../us/mo.md) | The attorney general may sue for injunctions, restitution and a civil penalty of up to $1,000 per violation. | All businesses | 407.100.6 |
+| [Montana](../us/mt.md) | Only the attorney general enforces the privacy act; no private right of action. | Controllers and processors | 30-14-2817(1) and (5) |
+| [Nevada](../us/nv.md) | The Attorney General enforces the online privacy notice and sale opt-out rules; courts may impose up to $5,000 per violation or an injunction. | Website and online service operators | NRS 603A.360 |
+| [Nevada](../us/nv.md) | Wilful deceptive trade practices cost up to $5,000 per violation; breaking a court order under the act costs up to $10,000 per violation. | Any business | NRS 598.0999 |
+| [Nevada](../us/nv.md) | A breach of the health-data rules is a deceptive trade practice; the law creates no private right of action. | Regulated entities | NRS 603A.550 |
+| [New Hampshire](../us/nh.md) | Only the Attorney General enforces the privacy act. | controllers over the 507-H:2 thresholds | 507-H:11 I |
+| [New Hampshire](../us/nh.md) | Since 1 January 2026 the Attorney General may, but need not, offer a cure period before suing; during 2025 a 60-day cure was mandatory. | controllers over the 507-H:2 thresholds | 507-H:11 II |
+| [New Jersey](../us/nj.md) | Only the Attorney General enforces; there is no private right of action. | Privacy act | s 16 |
+| [New Mexico](../us/nm.md) | The attorney general enforces the Unfair Practices Act and may delegate to district attorneys; they may seek injunctions and restitution. | All trade or commerce | 57-12-15; 57-12-8 |
+| [New York](../us/ny.md) | Only the Attorney General enforces the Child Data Protection Act: injunctions and civil penalties up to $5,000 per violation. | Operators handling minors' data | s 899-mm |
+| [New York](../us/ny.md) | A health club buyer harmed by a violation can sue personally; the court may award up to three times the loss and attorney fees. | Health clubs | s 628 |
+| [North Carolina](../us/nc.md) | In attorney general suits, a knowing statutory violation or a breach of a court order can cost up to $5,000 per violation. | businesses sued by the attorney general | G.S. 75-15.2 |
+| [North Dakota](../us/nd.md) | The attorney general enforces consumer laws; civil penalty up to $5,000 per violation plus fees. | Every business | 51-15-11 |
+| [Ohio](../us/oh.md) | The attorney general may sue to declare and stop violations; breaking an injunction can cost up to $5,000 a day. | suppliers | R.C. 1345.07(A)(2) |
+| [Oklahoma](../us/ok.md) | The Attorney General or a district attorney may sue for declaratory relief, injunction, actual damages and, for unconscionable conduct, penalties. | any person in a consumer transaction | 15 O.S. § 756.1 |
+| [Oklahoma](../us/ok.md) | The Attorney General has exclusive authority to enforce the privacy act; there is no private right of action. **[adopted, applies 2027-01-01]** | controllers and processors over the thresholds | §§ 311, 313(E) |
+| [Oklahoma](../us/ok.md) | Before suing, the Attorney General must give 30 days written notice; no action if the violation is cured and a written statement supplied. The cure period has no sunset. **[adopted, applies 2027-01-01]** | controllers and processors over the thresholds | § 312 |
+| [Oklahoma](../us/ok.md) | Civil penalty up to $7,500 per violation after the cure period, plus injunction and fees. **[adopted, applies 2027-01-01]** | controllers and processors over the thresholds | § 313 |
+| [Oregon](../us/or.md) | Only the Attorney General enforces the privacy act; there is no private right of action. | Controllers and processors | ORS 646A.589(7) |
+| [Oregon](../us/or.md) | Civil penalty up to $7,500 per violation, plus injunction; action within five years. | Controllers | ORS 646A.589(4)-(5) |
+| [Pennsylvania](../us/pa.md) | Only the Attorney General may bring an action for a violation of the breach act, under the consumer protection law. | Entities that breach the notification duties | s.8 |
+| [Pennsylvania](../us/pa.md) | The Attorney General or a district attorney may recover civil penalties up to $1,000 per wilful violation, $3,000 if the victim is 60 or older. | Wilful violators | s.8(b) |
+| [Rhode Island](../us/ri.md) | Only the Attorney General enforces; no private right of action. | Controllers and processors | R.I.G.L. 6-48.1-8(b)-(c) |
+| [Rhode Island](../us/ri.md) | A violation is a deceptive trade practice; intentional unlawful disclosures carry $100 to $500 each. | Controllers and processors | R.I.G.L. 6-48.1-8(a) |
+| [South Carolina](../us/sc.md) | Unfair or deceptive practices are enforced by the Attorney General, who may sue for up to $5,000 per willful violation and $15,000 for breaking an injunction; people may also sue individually. | Any person in trade or commerce | 39-5-110 |
+| [South Carolina](../us/sc.md) | The Department of Consumer Affairs administrator may order a telemarketer to stop and impose up to $5,000 per violation; the Attorney General may also investigate and sue. | Telephone solicitors | 37-21-90 |
+| [South Dakota](../us/sd.md) | The attorney general handles consumer complaints and may file injunction actions in any consumer protection case. | Any business | 37-23-6 |
+| [Tennessee](../us/tn.md) | Only the Attorney General and Reporter enforces the privacy act. | Controllers and processors | 47-18-3212(a) |
+| [Texas](../us/tx.md) | The attorney general alone enforces the privacy act; there is no private right of action (541.156). | All | 541.151 |
+| [Utah](../us/ut.md) | Only the attorney general enforces the privacy act, on referral from the Division of Consumer Protection, after 30 days' notice to cure. | Controllers and processors | 13-61-402 |
+| [Utah](../us/ut.md) | The Division may order a supplier to stop and fine up to $2,500 per violation of the consumer sales act, and may sue. | Suppliers | 13-11-17.1 and 13-11-17 |
+| [Vermont](../us/vt.md) | Violations are Consumer Protection Act violations enforced by the Attorney General; no private right of action. **[adopted, applies 2028-01-01]** | Controllers and processors | 9 V.S.A. 2415j(a) |
+| [Vermont](../us/vt.md) | From January 2028 to June 2029 the Attorney General must give 60 days to cure where possible; afterwards cure is discretionary. **[adopted, applies 2028-01-01]** | Controllers and processors | Act 145, Sec. 3 |
+| [Virginia](../us/va.md) | Only the attorney general enforces the privacy act; no private right of action. | All | 59.1-584(A), (E) |
+| [Washington](../us/wa.md) | The attorney general may sue to stop unfair or deceptive acts, in the state's name or for residents, and the court may order money restored to those affected. | Any person in trade or commerce | 19.86.080 |
+| [West Virginia](../us/wv.md) | The attorney general enforces the consumer protection act and may sue for civil penalties. | Any business | 46A-7-111 |
+| [Wyoming](../us/wy.md) | The attorney general enforces; a willful violation costs up to $10,000 each, injunction breaches up to $5,000. | Every business | 40-12-113 |

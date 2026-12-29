@@ -1,0 +1,1570 @@
+# EU privacy law (GDPR, ePrivacy, EDPB guidance, case law)
+
+Checked on 2026-12-29. Generated from the data files: do not edit.
+
+Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU coordination of data protection authorities)
+
+**What surprises here**
+
+- GDPR reaches non-EU companies that offer services to, or monitor, people in the EU; most need an EU representative.
+- From 18 January 2027 organisations under 1 000 persons keep records only for high-risk processing or for core activities that require a DPO under article 37(1)(b) or (c).
+- A DPO depends on core activity and scale, not headcount; national law can add thresholds.
+- Storing or reading anything on a device (cookies, pixels, SDK identifiers) needs consent unless strictly necessary for what the user asked, under national ePrivacy laws. The Digital Omnibus would change this but is not law: the Council agreed its position on 21 October 2026, Parliament had none when read.
+- The EU-US Data Privacy Framework is in force, but an appeal is pending at the Court of Justice and in July 2026 the EDPB asked the Commission to assess whether a US Supreme Court ruling affects it. Brazil became adequate in January 2026; the United Kingdom stays adequate until December 2031.
+
+## scope-territorial
+
+- GDPR applies to processing in the context of an EU establishment of a controller or processor, wherever the processing physically happens. `acts/eu-privacy/GDPR/3(1)`
+  - Who: Controllers and processors with an EU establishment
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 3(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «This Regulation applies to the processing of personal data in the context of the activities of an establishment of a controller or a processor in the Union, regardless of whether the processing takes place in the Union or not.»
+- A non-EU controller or processor is caught when processing people in the EU and it is related to offering them goods or services (free ones too) or monitoring their behaviour in the EU. `acts/eu-privacy/GDPR/3(2)`
+  - Who: Non-EU controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 3(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «the offering of goods or services, irrespective of whether a payment of the data subject is required, to such data subjects in the Union; or (b) the monitoring of their behaviour as far as their behaviour takes place within the Union.»
+- A website merely reachable from the EU does not show targeting; an EU language or currency with ordering, or mentioning EU customers, may. `acts/eu-privacy/GDPR-recitals/recital-23`
+  - Who: Non-EU controllers
+  - Law: GDPR, Regulation (EU) 2016/679, recitals (as published), recital 23 · [official text](http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «the mere accessibility of the controller's, processor's or an intermediary's website in the Union, of an email address or of other contact details … is insufficient to ascertain such intention»
+- Monitoring includes tracking people on the internet, including later profiling to analyse or predict preferences, behaviour or attitudes. `acts/eu-privacy/GDPR-recitals/recital-24`
+  - Who: Non-EU controllers
+  - Law: GDPR, Regulation (EU) 2016/679, recitals (as published), recital 24 · [official text](http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «it should be ascertained whether natural persons are tracked on the internet including potential subsequent use of personal data processing techniques which consist of profiling a natural person»
+- GDPR covers automated processing, and manual processing of data in (or meant for) a filing system. `acts/eu-privacy/GDPR/2(1)`
+  - Who: All
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 2(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «This Regulation applies to the processing of personal data wholly or partly by automated means and to the processing other than by automated means of personal data which form part of a filing system»
+- Personal data is anything about an identified or identifiable person, including identifiers such as online identifiers and location data. `acts/eu-privacy/GDPR/4(1)`
+  - Who: All
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 4(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «an identifiable natural person is one who can be identified, directly or indirectly, in particular by reference to an identifier such as a name, an identification number, location data, an online identifier»
+- Pseudonymised data is not automatically personal data for every recipient: it may not be for someone who effectively cannot identify the person. It stays personal for the holder of the key. `acts/eu-privacy/C-413-23/para-86`
+  - Who: Controllers and recipients of pseudonymised data
+  - Law: Court of Justice of the EU, C-413/23 P EDPS v SRB, 4 September 2025 (Regulation 2018/1725, same definitions), para 86 · [court](http://publications.europa.eu/resource/cellar/d6e237b2-896f-11f0-9af8-01aa75ed71a1.0001.05/DOC_1), read 2026-12-29
+  - «pseudonymised data must not be regarded as constituting, in all cases and for every person, personal data»
+  - Note: Set aside the General Court judgment and referred the case back. Test is case by case.
+- The duty to tell people about recipients is assessed at collection from the controller's viewpoint, even if the pseudonymised copy is not personal data for the recipient. `acts/eu-privacy/C-413-23/para-112`
+  - Who: Controllers
+  - Law: Court of Justice of the EU, C-413/23 P EDPS v SRB, 4 September 2025, para 112 · [court](http://publications.europa.eu/resource/cellar/d6e237b2-896f-11f0-9af8-01aa75ed71a1.0001.05/DOC_1), read 2026-12-29
+  - «obligation to provide information was applicable in the present case prior to the transfer of the data at issue and irrespective of whether or not those data were personal data»
+- A consent-preference string is personal data where it can reasonably be linked to an identifier such as an IP address. `acts/eu-privacy/C-604-22/operative-part-1`
+  - Who: Ad tech, websites, apps
+  - Law: Court of Justice of the EU, C-604/22 IAB Europe, 7 March 2024, operative part 1 · [court](http://publications.europa.eu/resource/cellar/e87758fb-dc64-11ee-b9d9-01aa75ed71a1.0011.05/DOC_1), read 2026-12-29
+  - «constitutes personal data within the meaning of that provision in so far as, where those data may, by reasonable means, be associated with an identifier, such as, inter alia, the IP address»
+- Testing an app with personal data is processing, unless the data is truly anonymous or fictitious data not about real people. `acts/eu-privacy/C-683-21/operative-part-3`
+  - Who: Developers
+  - Law: Court of Justice of the EU, C-683/21 Nacionalinis visuomenės sveikatos centras, 5 December 2023, operative part 3 · [court](http://publications.europa.eu/resource/cellar/cb653bc3-9350-11ee-8aa6-01aa75ed71a1.0011.05/DOC_1), read 2026-12-29
+  - «the use of personal data for the purposes of the IT testing of a mobile application constitutes ‘processing’»
+- EDPB draft: pseudonymised data attributable with additional information is personal data, even if that information is held by someone else. **[proposal]** `acts/eu-privacy/EDPB-01-2025/executive-summary`
+  - Who: Controllers
+  - Law: EDPB Guidelines 01/2025 on Pseudonymisation (consultation version), executive summary · [authority](https://www.edpb.europa.eu/system/files/2025-01/edpb_guidelines_202501_pseudonymisation_en.pdf), read 2026-12-29
+  - «This statement also holds true if pseudonymised data and additional information are not in the hands of the same person.»
+  - Note: Draft adopted 16 January 2025, before C-413/23 P. No final version found on 2026-12-29. Read with the judgment.
+- An IP address, even one that changes at each connection, is personal data for a website that has legal means to have the visitor identified with the help of the internet provider. `acts/eu-privacy/C-582-14/operative-part-1`
+  - Who: Websites, apps, server logs
+  - Law: Court of Justice of the EU, C-582/14 Breyer, 19 October 2016, operative part 1 · [court](http://publications.europa.eu/resource/cellar/9d0a1dc9-fa71-485d-834a-4de43bc4fd4f.0006.03/DOC_2), read 2026-12-29
+  - «has the legal means which enable it to identify the data subject with additional data which the internet service provider has about that person»
+  - Note: Decided under the directive that came before the GDPR; the definition is the same in substance.
+- Business contacts are personal data: the name, signature and contact details of a person who represents a company are covered by the GDPR. `acts/eu-privacy/C-710-23/operative-part-1`
+  - Who: B2B services, sales lists, supplier files
+  - Law: Court of Justice of the EU, C-710/23, 3 April 2025, operative part 1 · [court](http://publications.europa.eu/resource/cellar/e49c11ac-1065-11f0-b1a3-01aa75ed71a1.0005.05/DOC_1), read 2026-12-29
+  - «the disclosure of the first name, surname, signature and contact details of a natural person representing a legal person constitutes processing of personal data»
+- *Opinion, not law.* Is pseudonymised data still personal data for a recipient after EDPS v SRB? Cédric Burton (Wilson Sonsini (partner), 2025-10-31): Welcomes the relative approach, but says it brings obligations with it: the data stays personal for whoever holds the key and for any recipient able to re-identify people, which complicates contracts and rights requests. Against: EDPB Guidelines 01/2025 draft (broader reading), https://www.edpb.europa.eu/system/files/2025-01/edpb_guidelines_202501_pseudonymisation_en.pdf. [Rethinking Personal Data: The CJEU's Contextual Turn in EDPS vs. SRB](https://fpf.org/blog/rethinking-personal-data-the-cjeus-contextual-turn-in-edps-vs-srb/)
+
+## exemptions
+
+- GDPR does not apply to a natural person's purely personal or household activity. `acts/eu-privacy/GDPR/2(2)(c)`
+  - Who: Private individuals
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 2(2)(c) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «by a natural person in the course of a purely personal or household activity»
+- Household activity includes private social networking, but GDPR still applies to controllers or processors providing the means for it. `acts/eu-privacy/GDPR-recitals/recital-18`
+  - Who: Platform and app providers
+  - Law: GDPR, Regulation (EU) 2016/679, recitals (as published), recital 18 · [official text](http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «this Regulation applies to controllers or processors which provide the means for processing personal data for such personal or household activities»
+- Member States must provide exemptions for journalism and academic, artistic or literary expression where needed; the exemptions are national law. `acts/eu-privacy/GDPR/85(2)`
+  - Who: Media, academia, artists
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 85(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «For processing carried out for journalistic purposes or the purpose of academic artistic or literary expression, Member States shall provide for exemptions or derogations»
+- Research, archiving and statistics need safeguards such as minimisation or pseudonymisation; use non-identifying data where the purpose can be met that way. `acts/eu-privacy/GDPR/89(1)`
+  - Who: Research and statistics
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 89(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «Where those purposes can be fulfilled by further processing which does not permit or no longer permits the identification of data subjects, those purposes shall be fulfilled in that manner.»
+- EU or national law may restrict rights and duties for security, crime, tax, others' rights and similar: check national law. `acts/eu-privacy/GDPR/23(1)`
+  - Who: All
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 23(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «may restrict by way of a legislative measure the scope of the obligations and rights provided for in Articles 12 to 22»
+- EDPB: the private-use exemption does not cover a photo or video shared with an unlimited number of people on a public social media account. `acts/eu-privacy/EDPB-1-2026/para-14`
+  - Who: People who film or photograph others, apps with public sharing
+  - Law: EDPB Statement 1/2026 on smart glasses (13 October 2026), para 14 · [authority](https://www.edpb.europa.eu/system/files/2026-11/20261013_edpb_012026_statement_smart-glasses_en.pdf), read 2026-12-29
+  - «it would not apply if the photo or video is shared to an indefinite number of persons on a public social media account»
+- Selling online access to criminal convictions is not journalism unless it informs the public, after editing or under an editorial policy, with the facts checked and the ethics of the profession respected. `acts/eu-privacy/C-199-24/operative-part-3`
+  - Who: Paid search sites, background-check services
+  - Law: Court of Justice of the EU, C-199/24, 9 July 2026, operative part 3 · [court](http://publications.europa.eu/resource/cellar/9812328c-aa54-11f1-b9e5-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «cannot be regarded as processing of personal data carried out for ‘journalistic purposes’, within the meaning of that provision, unless it has as its purpose the disclosure to the public of information, opinions or ideas»
+
+## deceased
+
+- GDPR does not apply to data of dead people; Member States may legislate, so check national law. `acts/eu-privacy/GDPR-recitals/recital-27`
+  - Who: All
+  - Law: GDPR, Regulation (EU) 2016/679, recitals (as published), recital 27 · [official text](http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «This Regulation does not apply to the personal data of deceased persons. Member States may provide for rules regarding the processing of personal data of deceased persons.»
+
+## eu-representative
+
+- A non-EU controller or processor caught by Art 3(2) must designate in writing a representative in the EU. `acts/eu-privacy/GDPR/27(1)`
+  - Who: Non-EU controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 27(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «Where Article 3(2) applies, the controller or the processor shall designate in writing a representative in the Union.»
+- No representative needed only if processing is occasional AND has no large-scale special or criminal data AND is unlikely to risk people's rights. Public bodies are also exempt. `acts/eu-privacy/GDPR/27(2)`
+  - Who: Non-EU controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 27(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «processing which is occasional, does not include, on a large scale, processing of special categories of data as referred to in Article 9(1) or processing of personal data relating to criminal convictions and offences»
+- EDPB: processing is 'occasional' only if it is not carried out regularly and happens outside the regular course of the company's business. `acts/eu-privacy/EDPB-3-2018/section-4(b)`
+  - Who: Non-EU controllers and processors
+  - Law: EDPB Guidelines 3/2018 on territorial scope, v2.1, section 4(b) · [authority](https://www.edpb.europa.eu/sites/default/files/files/file1/edpb_guidelines_3_2018_territorial_scope_after_public_consultation_en_1.pdf), read 2026-12-29
+  - «a processing activity can only be considered as “occasional” if it is not carried out regularly, and occurs outside the regular course of business or activity of the controller or processor»
+  - Note: Our reading: an app or shop with ongoing EU users works on their data regularly, so it will rarely qualify.
+- The representative must be established in one of the Member States where the targeted or monitored people are. `acts/eu-privacy/GDPR/27(3)`
+  - Who: Non-EU controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 27(3) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «The representative shall be established in one of the Member States where the data subjects, whose personal data are processed in relation to the offering of goods or services to them, or whose behaviour is monitored, are.»
+- Authorities and data subjects can address the representative; appointing one does not shield the company from legal action. `acts/eu-privacy/GDPR/27(4)-(5)`
+  - Who: Non-EU controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 27(4)-(5) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «The designation of a representative by the controller or processor shall be without prejudice to legal actions which could be initiated against the controller or the processor themselves.»
+- EDPB: a representative can be held directly liable only for its own duties (records under Art 30 and supplying information under Art 58(1)(a)). `acts/eu-privacy/EDPB-3-2018/section-4(d)`
+  - Who: Representatives
+  - Law: EDPB Guidelines 3/2018 on territorial scope, v2.1, section 4(d) · [authority](https://www.edpb.europa.eu/sites/default/files/files/file1/edpb_guidelines_3_2018_territorial_scope_after_public_consultation_en_1.pdf), read 2026-12-29
+  - «The possibility to hold a representative directly liable is however limited to its direct obligations referred to in articles 30 and article 58(1) a of the GDPR»
+- A representative does not give a non-EU company the one-stop-shop: a breach must be notified to every authority in Member States where affected people live. `acts/eu-privacy/EDPB-9-2022/section-II.C.2`
+  - Who: Non-EU controllers without EU establishment
+  - Law: EDPB Guidelines 9/2022 on breach notification, v2.0, section II.C.2 · [authority](https://www.edpb.europa.eu/system/files/2023-04/edpb_guidelines_202209_personal_data_breach_notification_v2.0_en.pdf), read 2026-12-29
+  - «the mere presence of a representative in a Member State does not trigger the one- stop- shop system.»
+
+## roles
+
+- The controller is whoever determines the purposes and means of processing. `acts/eu-privacy/GDPR/4(7)`
+  - Who: All
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 4(7) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «‘controller’ means the natural or legal person, public authority, agency or other body which, alone or jointly with others, determines the purposes and means of the processing of personal data»
+- A processor processes personal data on behalf of the controller. `acts/eu-privacy/GDPR/4(8)`
+  - Who: All
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 4(8) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «‘processor’ means a natural or legal person, public authority, agency or other body which processes personal data on behalf of the controller»
+- Joint controllers must transparently allocate duties by an arrangement and share its essence; data subjects may still act against each of them. `acts/eu-privacy/GDPR/26(1)-(3)`
+  - Who: Joint controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 26(1)-(3) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «the data subject may exercise his or her rights under this Regulation in respect of and against each of the controllers»
+- A processor that decides purposes and means itself becomes a controller for that processing. `acts/eu-privacy/GDPR/28(10)`
+  - Who: Processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 28(10) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «if a processor infringes this Regulation by determining the purposes and means of processing, the processor shall be considered to be a controller in respect of that processing»
+- EDPB: a processor may decide non-essential means; essential means (which data, how long, who gets it) stay with the controller. `acts/eu-privacy/EDPB-07-2020/paras-39-40`
+  - Who: Controllers and processors
+  - Law: EDPB Guidelines 07/2020 on controller and processor, v2.1, paras 39-40 · [authority](https://www.edpb.europa.eu/system/files/documents/2023-10/EDPB_guidelines_202007_controllerprocessor_final_en.pdf), read 2026-12-29
+  - «“Essential means” are traditionally and inherently reserved to the controller. While non-essential means can also be determined by the processor, essential means are to be determined by the controller.»
+- A client that commissions an app and takes part in deciding purposes and means can be its controller, even without touching the data. Not if, before the app was made public, it expressly objected to that release and to the resulting processing. `acts/eu-privacy/C-683-21/operative-part-1`
+  - Who: App owners and development clients
+  - Law: Court of Justice of the EU, C-683/21, 5 December 2023, operative part 1 · [court](http://publications.europa.eu/resource/cellar/cb653bc3-9350-11ee-8aa6-01aa75ed71a1.0011.05/DOC_1), read 2026-12-29
+  - «may be regarded as a controller, within the meaning of that provision, even if that entity has not itself performed any processing operations in respect of such data»
+- Joint controllership does not require any arrangement between the parties. `acts/eu-privacy/C-683-21/operative-part-2`
+  - Who: Partners, SDK and platform relationships
+  - Law: Court of Justice of the EU, C-683/21, 5 December 2023, operative part 2 · [court](http://publications.europa.eu/resource/cellar/cb653bc3-9350-11ee-8aa6-01aa75ed71a1.0011.05/DOC_1), read 2026-12-29
+  - «the classification of two entities as joint controllers does not require that there be an arrangement between those entities»
+- A marketplace that is a controller of the data in its users' ads must find ads with sensitive data before publishing them, and refuse them unless the advertiser is that person, has that person's explicit consent, or another article 9(2) exception applies. `acts/eu-privacy/C-492-23/operative-part-1`
+  - Who: Online marketplaces and classified-ad platforms
+  - Law: Court of Justice of the EU, C-492/23 Russmedia, 2 December 2025, operative part 1 · [court](http://publications.europa.eu/resource/cellar/1a7e56c4-cf61-11f0-8da2-01aa75ed71a1.0006.05/DOC_1), read 2026-12-29
+  - «to identify the advertisements that contain sensitive data in terms of Article 9(1) of that regulation»
+- Such a marketplace cannot use the e-Commerce hosting liability shields against these GDPR duties. `acts/eu-privacy/C-492-23/operative-part-3`
+  - Who: Online marketplaces
+  - Law: Court of Justice of the EU, C-492/23 Russmedia, 2 December 2025, operative part 3 · [court](http://publications.europa.eu/resource/cellar/1a7e56c4-cf61-11f0-8da2-01aa75ed71a1.0006.05/DOC_1), read 2026-12-29
+  - «cannot rely, in respect of an infringement of the obligations arising from Article 5(2) and Articles 24 to 26 and 32 of that regulation, on Articles 12 to 15 of that directive»
+- Processors and anyone working under them process only on the controller's instructions, unless law requires otherwise. `acts/eu-privacy/GDPR/29`
+  - Who: Processors and staff
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 29 · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «who has access to personal data, shall not process those data except on instructions from the controller»
+- A site that embeds a social plugin which sends visitors' data to the provider is a controller, together with the provider, for collecting and sending that data, not for what the provider does later. `acts/eu-privacy/C-40-17/operative-part-2`
+  - Who: Sites and apps with social buttons, pixels or similar SDKs
+  - Law: Court of Justice of the EU, C-40/17 Fashion ID, 29 July 2019, operative part 2 · [court](http://publications.europa.eu/resource/cellar/22815873-b1e5-11e9-9d01-01aa75ed71a1.0017.05/DOC_1), read 2026-12-29
+  - «That liability is, however, limited to the operation or set of operations involving the processing of personal data in respect of which it actually determines the purposes and means»
+  - Note: Decided under the directive before the GDPR; the definition of controller is the same.
+- The site that embeds the plugin, not only the provider, must inform visitors and get the consent needed for collecting and sending their data. `acts/eu-privacy/C-40-17/operative-part-4`
+  - Who: Sites and apps with social buttons, pixels or similar SDKs
+  - Law: Court of Justice of the EU, C-40/17 Fashion ID, 29 July 2019, operative part 4 · [court](http://publications.europa.eu/resource/cellar/22815873-b1e5-11e9-9d01-01aa75ed71a1.0017.05/DOC_1), read 2026-12-29
+  - «the duty to inform laid down in that provision is incumbent also on that operator, but the information that the latter must provide to the data subject need relate only to the operation»
+- Whoever runs a business page on a social network is a controller together with the network for the data of the page's visitors. `acts/eu-privacy/C-210-16/operative-part-1`
+  - Who: Businesses with a social media page
+  - Law: Court of Justice of the EU, C-210/16 Wirtschaftsakademie, 5 June 2018, operative part 1 · [court](http://publications.europa.eu/resource/cellar/dbbc003d-689f-11e8-ab9c-01aa75ed71a1.0005.05/DOC_1), read 2026-12-29
+  - «encompasses the administrator of a fan page hosted on a social network»
+  - Note: Decided under the directive before the GDPR; the definition of controller is the same.
+- EDPB: uploading a customer list to a social network to target ads makes you and the network joint controllers. `acts/eu-privacy/EDPB-8-2020/example-3`
+  - Who: Advertisers using customer lists
+  - Law: EDPB Guidelines 8/2020 on targeting social media users, v2.0, example 3 · [authority](https://www.edpb.europa.eu/system/files/documents/2021-04/edpb_guidelines_082020_on_the_targeting_of_social_media_users_en.pdf), read 2026-12-29
+  - «joint controllership still exists between the targeter and the social media provider as regards the use of list-based targeting»
+- A marketplace that is a controller of the data in its ads must take security measures to stop ads with sensitive data from being copied and published elsewhere. `acts/eu-privacy/C-492-23/operative-part-2`
+  - Who: Online marketplaces and classified-ad platforms
+  - Law: Court of Justice of the EU, C-492/23 Russmedia, 2 December 2025, operative part 2 · [court](http://publications.europa.eu/resource/cellar/1a7e56c4-cf61-11f0-8da2-01aa75ed71a1.0006.05/DOC_1), read 2026-12-29
+  - «in order to prevent advertisements published there and containing sensitive data, in terms of Article 9(1) of that regulation, from being copied and unlawfully published on other websites»
+
+## lawful-basis
+
+- Every processing needs one of six bases: consent, contract, legal obligation, vital interests, public task, legitimate interests. `acts/eu-privacy/GDPR/6(1)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 6(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «Processing shall be lawful only if and to the extent that at least one of the following applies: (a) the data subject has given consent»
+- Six principles: lawful, fair and transparent; specified purposes with no incompatible reuse; only the data necessary; accurate; not identifiable longer than needed; secure. `acts/eu-privacy/GDPR/5(1)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 5(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «adequate, relevant and limited to what is necessary in relation to the purposes for which they are processed (‘data minimisation’)»
+- The controller must be able to demonstrate compliance with the principles. `acts/eu-privacy/GDPR/5(2)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 5(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «The controller shall be responsible for, and be able to demonstrate compliance with, paragraph 1 (‘accountability’).»
+- Reusing data for a new purpose without consent or law requires a compatibility test: link, context, data nature, consequences, safeguards. `acts/eu-privacy/GDPR/6(4)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 6(4) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «the controller shall, in order to ascertain whether processing for another purpose is compatible with the purpose for which the personal data are initially collected, take into account»
+- 'Necessary for a contract' means essential, with no workable less intrusive alternative; naming the processing in the terms is irrelevant. `acts/eu-privacy/C-252-21/para-99`
+  - Who: Controllers
+  - Law: Court of Justice of the EU, C-252/21 Meta v Bundeskartellamt, 4 July 2023, para 99 · [court](http://publications.europa.eu/resource/cellar/8e2539fb-1a3f-11ee-806b-01aa75ed71a1.0011.05/DOC_1), read 2026-12-29
+  - «The fact that such processing may be referred to in the contract or may be merely useful for the performance of the contract is, in itself, irrelevant in that regard.»
+- Meta's personalised ads could not rest on legitimate interest: users of a free network cannot reasonably expect that processing without consent. `acts/eu-privacy/C-252-21/para-117`
+  - Who: Social networks and similar services
+  - Law: Court of Justice of the EU, C-252/21 Meta v Bundeskartellamt, 4 July 2023, para 117 · [court](http://publications.europa.eu/resource/cellar/8e2539fb-1a3f-11ee-806b-01aa75ed71a1.0011.05/DOC_1), read 2026-12-29
+  - «the interests and fundamental rights of such a user override the interest of that operator in such personalised advertising by which it finances its activity»
+- A purely commercial interest (selling member data) can be legitimate if lawful, but only if strictly necessary and not overridden by members' rights. `acts/eu-privacy/C-621-22/operative-part`
+  - Who: Associations, clubs, any controller sharing data for money
+  - Law: Court of Justice of the EU, C-621/22 KNLTB, 4 October 2024, operative part · [court](http://publications.europa.eu/resource/cellar/99f85461-8239-11ef-a67d-01aa75ed71a1.0011.05/DOC_1), read 2026-12-29
+  - «may be regarded as necessary for the purposes of the legitimate interests pursued by that controller … only on condition that that processing is strictly necessary»
+- Collecting a customer's title (gender) to personalise marketing is not necessary for the contract. `acts/eu-privacy/C-394-23/operative-part-1`
+  - Who: Online sellers
+  - Law: Court of Justice of the EU, C-394/23 Mousse, 9 January 2025, operative part 1 · [court](http://publications.europa.eu/resource/cellar/c3103eab-ce72-11ef-be2a-01aa75ed71a1.0005.05/DOC_1), read 2026-12-29
+  - «does not appear to be either objectively indispensable or essential to enable the proper performance of a contract»
+- Legitimate interest needs three cumulative conditions (interest, necessity, balancing), assessed and documented before processing starts. `acts/eu-privacy/EDPB-1-2024/executive-summary`
+  - Who: Controllers
+  - Law: EDPB Guidelines 1/2024 on legitimate interest, v2.0 (10 November 2026), executive summary · [authority](https://www.edpb.europa.eu/system/files/2026-11/edpb_guidelines_202401_legitimateinterest_v2_en.pdf), read 2026-12-29
+  - «controllers should carefully assess and document whether these three cumulative conditions are met. This assessment should be done before carrying out t he relevant processing operations.»
+- A legitimate interest must be lawful, clearly articulated, and present and effective; and the person must be told what it is. `acts/eu-privacy/EDPB-1-2024/executive-summary#2`
+  - Who: Controllers
+  - Law: EDPB Guidelines 1/2024 on legitimate interest, v2.0 (10 November 2026), executive summary · [authority](https://www.edpb.europa.eu/system/files/2026-11/edpb_guidelines_202401_legitimateinterest_v2_en.pdf), read 2026-12-29
+  - «only those interests that are lawful, clearly articulated and present and effective may be validly invoked»
+- When relying on legitimate interest, state the interest in the privacy notice. `acts/eu-privacy/GDPR/13(1)(d)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 13(1)(d) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «where the processing is based on point (f) of Article 6(1), the legitimate interests pursued by the controller or by a third party»
+- A platform may not aggregate and use all personal data for targeted ads without limits in time or by type of data. `acts/eu-privacy/C-446-21/operative-part-1`
+  - Who: Ad-funded platforms
+  - Law: Court of Justice of the EU, C-446/21 Schrems v Meta, 4 October 2024, operative part 1 · [court](http://publications.europa.eu/resource/cellar/78fbecbf-8238-11ef-a67d-01aa75ed71a1.0010.05/DOC_1), read 2026-12-29
+  - «precludes any personal data obtained by a controller, such as the operator of an online social network platform … from being aggregated, analysed and processed for the purposes of targeted advertising without restriction as to time»
+- Public authorities cannot use legitimate interest for their tasks. `acts/eu-privacy/GDPR/6(1)-last-subparagraph`
+  - Who: Public bodies
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 6(1) last subparagraph · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «Point (f) of the first subparagraph shall not apply to processing carried out by public authorities in the performance of their tasks.»
+- Member States set conditions for national identification numbers: check national law before storing them. `acts/eu-privacy/GDPR/87`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 87 · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «Member States may further determine the specific conditions for the processing of a national identification number»
+- EDPB: improving the service, measuring how people use it, fraud prevention and behavioural ads are usually not necessary for the contract. Use another basis, such as legitimate interest or consent. `acts/eu-privacy/EDPB-2-2019/paras-48-53`
+  - Who: Apps and online services
+  - Law: EDPB Guidelines 2/2019 on contract as legal basis for online services, v2.0, paras 48-53 · [authority](https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines-art_6-1-b-adopted_after_public_consultation_en.pdf), read 2026-12-29
+  - «details of user engagement, cannot be regarded as necessary for the provision of the service as the service could be delivered in the absence of processing such personal data»
+- EDPB: personalised content can be necessary for the contract only when it is an expected, built-in part of the service. Not when it only serves to keep users engaged. `acts/eu-privacy/EDPB-2-2019/para-57`
+  - Who: Apps and online services
+  - Law: EDPB Guidelines 2/2019 on contract as legal basis for online services, v2.0, para 57 · [authority](https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines-art_6-1-b-adopted_after_public_consultation_en.pdf), read 2026-12-29
+  - «personalisation of content may (but does not always) constitute an intrinsic and expected element of certain online services»
+- If customers were not told, when the data was collected, which legitimate interest you pursue, you cannot rely on it. `acts/eu-privacy/C-394-23/operative-part-1-second-indent`
+  - Who: Online sellers
+  - Law: Court of Justice of the EU, C-394/23 Mousse, 9 January 2025, operative part 1, second indent · [court](http://publications.europa.eu/resource/cellar/c3103eab-ce72-11ef-be2a-01aa75ed71a1.0005.05/DOC_1), read 2026-12-29
+  - «those customers were not informed of the legitimate interest pursued when those data were collected»
+- EDPB: marketing based on tracking people across sites, devices or services will hardly ever pass the legitimate-interest test. Sending every existing customer the same catalogue passes more easily. `acts/eu-privacy/https-www-edpb-europa-eu-system/para-119`
+  - Who: Marketing, ad tech
+  - Law: https://www.edpb.europa.eu/system/files/2026-11/edpb_guidelines_202401_legitimateinterest_v2_en.pdf, para 119 · [authority](https://www.edpb.europa.eu/system/files/2026-11/edpb_guidelines_202401_legitimateinterest_v2_en.pdf), read 2026-12-29
+  - «practices which involve intrusive profiling and tracking practices, e.g. those based on large volumes of data for marketing purposes»
+  - Note: For email and messages the consent rule of ePrivacy article 13 comes first.
+- EDPB draft: a shop should not force people to create an account for a one-time purchase: the contract does not need it. Offer a guest checkout. A subscription or truly exclusive offers can justify an account. **[proposal]** `acts/eu-privacy/EDPB-2-2025/para-23`
+  - Who: Online shops
+  - Law: EDPB Recommendations 2/2025 on mandatory user accounts (consultation version), para 23 · [authority](https://www.edpb.europa.eu/system/files/2025-12/edpb-recommendations-202502-mandatory-user-accounts_en.pdf), read 2026-12-29
+  - «controllers should not rely on Article 6(1)(b) GDPR to impose the creation of an account for the purpose of performing a one -time sale»
+  - Note: Adopted on 3 December 2025 for consultation, which closed on 12 February 2026. No final version found on 2026-12-29.
+- A sports federation cannot rely on legitimate interest to publish all sanctions on agents and their clients and the details of all their transactions. `acts/eu-privacy/C-209-23/operative-part-last-paragraph`
+  - Who: Sports federations, leagues, clubs
+  - Law: Court of Justice of the EU, C-209/23, 16 July 2026, operative part, last paragraph · [court](http://publications.europa.eu/resource/cellar/290f2597-e6df-11f1-b745-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «in so far as those regulations provide for the disclosure and publication, by that federation, first, of any sanctions imposed on agents and their clients and, second, of the details of all transactions involving those agents»
+- Proposed only: the Digital Omnibus would say in the law that developing and running AI can rest on legitimate interest, with safeguards, unless a law requires consent or people's interests prevail, above all children's. **[proposal]** `acts/eu-privacy/digital-omnibus-proposal-com/3-new-GDPR-88c`
+  - Who: AI developers and deployers
+  - Law: Digital Omnibus proposal, COM(2025) 837 (2025/0360(COD)), art 3, new GDPR 88c · [official text](http://publications.europa.eu/resource/cellar/ebf17714-c56e-11f0-8da2-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
+  - «such processing may be pursued for legitimate interests within the meaning of Article 6(1)(f) of Regulation (EU) 2016/679, where appropriate, except where other Union or national laws explicitly require consent»
+  - Note: Not law. The Council mandate of October 2026 keeps a rule on this point.
+
+## consent
+
+- Valid consent is freely given, specific, informed and unambiguous, by statement or clear affirmative action. `acts/eu-privacy/GDPR/4(11)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 4(11) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «any freely given, specific, informed and unambiguous indication of the data subject's wishes by which he or she, by a statement or by a clear affirmative action, signifies agreement»
+- The controller must be able to prove consent was given. `acts/eu-privacy/GDPR/7(1)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 7(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «the controller shall be able to demonstrate that the data subject has consented to processing of his or her personal data»
+- A consent request inside a wider written declaration (terms, sign-up form) must be clearly distinguishable, easy to find and in plain language. Any part that breaks the GDPR does not bind the person. `acts/eu-privacy/GDPR/7(2)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 7(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «the request for consent shall be presented in a manner which is clearly distinguishable from the other matters, in an intelligible and easily accessible form, using clear and plain language»
+- Consent can be withdrawn any time; say so beforehand; withdrawing must be as easy as giving. `acts/eu-privacy/GDPR/7(3)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 7(3) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «Prior to giving consent, the data subject shall be informed thereof. It shall be as easy to withdraw as to give consent.»
+- Making a service conditional on consent to processing it does not need weighs heavily against consent being free. `acts/eu-privacy/GDPR/7(4)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 7(4) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «utmost account shall be taken of whether, inter alia, the performance of a contract, including the provision of a service, is conditional on consent to the processing of personal data that is not necessary»
+- Silence, pre-ticked boxes and inactivity are not consent. `acts/eu-privacy/GDPR-recitals/recital-32`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679, recitals (as published), recital 32 · [official text](http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «Silence, pre-ticked boxes or inactivity should not therefore constitute consent.»
+- Consent is presumed not free if separate operations cannot be consented to separately where appropriate, or a service depends on unnecessary consent. `acts/eu-privacy/GDPR-recitals/recital-43`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679, recitals (as published), recital 43 · [official text](http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «Consent is presumed not to be freely given if it does not allow separate consent to be given to different personal data processing operations despite it being appropriate in the individual case»
+- EDPB: a cookie wall does not give valid consent. Access must not depend on accepting storage or reading on the device, unless the same provider offers a really equivalent service without that consent. A competitor's service does not count. `acts/eu-privacy/EDPB-05-2020/para-39`
+  - Who: Websites and apps
+  - Law: EDPB Guidelines 05/2020 on consent, v1.1, para 39 · [authority](https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_202005_consent_en.pdf), read 2026-12-29
+  - «access to services and functionalities must not be made conditional on the consent of a user to the storing of information, or gaining of access to information already stored, in the terminal equipment of a user (so called cookie walls)»
+  - Note: EDPB guidance, not a law (paras 37 to 41). Paid alternatives are judged apart: see Opinion 08/2024 and C-252/21, para 150.
+- Scrolling or swiping is never consent. `acts/eu-privacy/EDPB-05-2020/para-86`
+  - Who: Controllers
+  - Law: EDPB Guidelines 05/2020 on consent, v1.1, para 86 · [authority](https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_202005_consent_en.pdf), read 2026-12-29
+  - «actions such as scrolling or swiping through a webpage or similar user activity will not under any circumstances satisfy the requirement of a clear and affirmative action»
+- Explicit consent (health data, some transfers, automated decisions) requires an express statement. `acts/eu-privacy/EDPB-05-2020/para-93`
+  - Who: Controllers
+  - Law: EDPB Guidelines 05/2020 on consent, v1.1, para 93 · [authority](https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_202005_consent_en.pdf), read 2026-12-29
+  - «The term explicit refers to the way consent is expressed by the data subject. It means that the data subject must give an express statement of consent.»
+- Users must be able to refuse non-necessary processing and still use the service, offered if necessary for an appropriate fee an equivalent alternative without that processing. `acts/eu-privacy/C-252-21/para-150`
+  - Who: Dominant online services (the reasoning concerns a social network)
+  - Law: Court of Justice of the EU, C-252/21 Meta v Bundeskartellamt, 4 July 2023, para 150 · [court](http://publications.europa.eu/resource/cellar/8e2539fb-1a3f-11ee-806b-01aa75ed71a1.0011.05/DOC_1), read 2026-12-29
+  - «are to be offered, if necessary for an appropriate fee, an equivalent alternative not accompanied by such data processing operations»
+  - Note: Dominance does not by itself prevent valid consent, but it counts when judging whether consent is free (paras 147 to 149 and operative part 6).
+- EDPB: large online platforms usually cannot get valid consent with only 'accept behavioural ads or pay'; they should consider a free alternative without behavioural ads. `acts/eu-privacy/EDPB-08-2024/conclusions`
+  - Who: Large online platforms
+  - Law: EDPB Opinion 08/2024 on consent or pay by large online platforms, conclusions · [authority](https://www.edpb.europa.eu/system/files/2024-04/edpb_opinion_202408_consentorpay_en.pdf), read 2026-12-29
+  - «In most cases, it will not be possible for large online platforms to comply with the requirements for valid consent if they confront users only with a binary choice»
+  - Note: The opinion addresses large online platforms only.
+- Do not steer choices with overloading, skipping, stirring, obstructing, fickle or hidden interfaces; these can breach GDPR. `acts/eu-privacy/EDPB-03-2022/executive-summary`
+  - Who: Social media platforms (useful for any interface)
+  - Law: EDPB Guidelines 03/2022 on deceptive design patterns in social media interfaces, v2.0, executive summary · [authority](https://www.edpb.europa.eu/system/files/documents/2023-02/edpb_03-2022_guidelines_on_deceptive_design_patterns_in_social_media_platform_interfaces_v2_en_0.pdf), read 2026-12-29
+  - «Obstructing means hindering or blocking users in their process of becoming informed or managing their data by making the action hard or impossible to achieve.»
+- EDPB: before asking for consent, say at least: who you are, the purpose of each use, which data, the right to withdraw, any automated decisions, and the risks of transfers without safeguards. `acts/eu-privacy/EDPB-05-2020/para-64`
+  - Who: Controllers
+  - Law: EDPB Guidelines 05/2020 on consent, v1.1, para 64 · [authority](https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_202005_consent_en.pdf), read 2026-12-29
+  - «the EDPB is of the opinion that at least the following information is required for obtaining valid consent»
+- EDPB: every other controller that will rely on the same consent must be named when you ask. Processors need not be named there, but belong in the privacy notice. `acts/eu-privacy/EDPB-05-2020/para-65`
+  - Who: Controllers sharing data, ad tech, partners
+  - Law: EDPB Guidelines 05/2020 on consent, v1.1, para 65 · [authority](https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_202005_consent_en.pdf), read 2026-12-29
+  - «if the data is to be transferred to or processed by other controllers who wish to rely on the original consent, these organisations should all be named»
+- EDPB: if one tap or click gave consent, withdrawing must be just as easy, through the same interface. `acts/eu-privacy/EDPB-05-2020/para-114`
+  - Who: Websites and apps
+  - Law: EDPB Guidelines 05/2020 on consent, v1.1, para 114 · [authority](https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_202005_consent_en.pdf), read 2026-12-29
+  - «data subjects must, in practice, be able to withdraw that consent equally as easily»
+- EDPB: if consent turns out to be invalid or is withdrawn, you cannot switch to another legal basis afterwards to go on with the same use. `acts/eu-privacy/EDPB-05-2020/para-123`
+  - Who: Controllers
+  - Law: EDPB Guidelines 05/2020 on consent, v1.1, para 123 · [authority](https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_202005_consent_en.pdf), read 2026-12-29
+  - «the controller cannot swap from consent to other lawful bases»
+- Consent to a social network's use of data from its own service and consent to data collected on other sites and apps should be asked separately. `acts/eu-privacy/C-252-21/para-151`
+  - Who: Social networks and services that combine data
+  - Law: Court of Justice of the EU, C-252/21 Meta Platforms, 4 July 2023, para 151 · [court](http://publications.europa.eu/resource/cellar/8e2539fb-1a3f-11ee-806b-01aa75ed71a1.0011.05/DOC_1), read 2026-12-29
+  - «to have the possibility of giving separate consent for the processing of the latter data, on the one hand, and the off-Facebook data, on the other»
+- *Opinion, not law.* Is consent in a pay-or-okay model freely given? Alessia D’Amico (Utrecht University (co-authors Pelekis, Santos, Duivenvoorde), 2024-09-11): The authors argue Meta's model does not make consent free: imbalance of power, conditionality, lack of granularity and detriment. Against: Nafiye Yücedağ and co-authors, https://techreg.org/article/download/23044/25208/61214. [Meta's Pay-or-Okay Model](https://techreg.org/article/download/19031/21338/47567)
+- *Opinion, not law.* Should consent-or-pay be judged the same way for every service? Nafiye Yücedağ (Istanbul University (co-authors Akkanat Öztürk, Aşıkoğlu), 2025): Rejects one rule for all: assess case by case, especially the provider's market power and the fee charged; dismissing the model entirely is premature. Against: Alessia D’Amico and co-authors, https://techreg.org/article/download/19031/21338/47567. [Pay or Consent Models in Europe: Already Outdated or an Overlooked Crisis in Freely Given Consent?](https://techreg.org/article/download/23044/25208/61214)
+
+## consent-age
+
+- Where consent is the basis for an online service offered directly to a child, under 16 needs parental consent or authorisation. Member States may lower the age, not below 13. `acts/eu-privacy/GDPR/8(1)`
+  - Who: Online services offered to children, relying on consent
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 8(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «Where the child is below the age of 16 years, such processing shall be lawful only if and to the extent that consent is given or authorised by the holder of parental responsibility over the child.»
+  - Note: The age differs per country: check the national entry.
+- A country may set a lower age than 16 by law, but never below 13. `acts/eu-privacy/GDPR/8(1)-second-subparagraph`
+  - Who: Member States
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 8(1) second subparagraph · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «Member States may provide by law for a lower age for those purposes provided that such lower age is not below 13 years.»
+- Make reasonable efforts, considering available technology, to verify parental consent. `acts/eu-privacy/GDPR/8(2)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 8(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «The controller shall make reasonable efforts to verify in such cases that consent is given or authorised by the holder of parental responsibility over the child, taking into consideration available technology.»
+- The data consent age does not change national contract law on a child's contracts. `acts/eu-privacy/GDPR/8(3)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 8(3) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «Paragraph 1 shall not affect the general contract law of Member States such as the rules on the validity, formation or effect of a contract in relation to a child.»
+- Check age too: reasonable efforts to verify the user is over the digital consent age, proportionate to the risk. `acts/eu-privacy/EDPB-05-2020/para-132`
+  - Who: Controllers
+  - Law: EDPB Guidelines 05/2020 on consent, v1.1, para 132 · [authority](https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_202005_consent_en.pdf), read 2026-12-29
+  - «controllers will be expected to make reasonable efforts to verify that the user is over the age of digital consent, and these measures should be proportionate to the nature and risks of the processing activities»
+- Children get specific protection, especially for marketing, profiles and services aimed at them; parental consent is not needed for preventive or counselling services for children. `acts/eu-privacy/GDPR-recitals/recital-38`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679, recitals (as published), recital 38 · [official text](http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «Such specific protection should, in particular, apply to the use of personal data of children for the purposes of marketing or creating personality or user profiles»
+- EDPB: when relying on legitimate interest, do not profile children or target them with marketing unless you can show that your interest outweighs theirs. `acts/eu-privacy/EDPB-1-2024/section-on-children`
+  - Who: Controllers
+  - Law: EDPB Guidelines 1/2024 on legitimate interest, v2.0 (10 November 2026), section on children · [authority](https://www.edpb.europa.eu/system/files/2026-11/edpb_guidelines_202401_legitimateinterest_v2_en.pdf), read 2026-12-29
+  - «unless controllers can demonstrate that the activities in question which rely on the processing of children’s personal data outweigh the children’s interests, such activities should not be undertaken»
+  - Note: Separately, article 28(2) of the Digital Services Act bans profiling-based ads on online platforms when the platform knows with reasonable certainty that the user is a minor.
+- Recital: automated decisions with legal or similarly serious effects should not concern a child. `acts/eu-privacy/GDPR-recitals/recital-71`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679, recitals (as published), recital 71 · [official text](http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «Such measure should not concern a child.»
+  - Note: A recital, not an article: article 22 makes no difference between adults and children. WP251 does not read it as an absolute ban.
+- EDPB: article 8 does not apply to a service that makes clear it is only for people aged 18 or over, if nothing else, such as content or marketing plans, shows the opposite. `acts/eu-privacy/EDPB-05-2020/para-130`
+  - Who: Adult-only online services
+  - Law: EDPB Guidelines 05/2020 on consent, v1.1, para 130 · [authority](https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_202005_consent_en.pdf), read 2026-12-29
+  - «it is only offering its service to persons aged 18 or over, and this is not undermined by other evidence»
+- EDPB: match the parental check to the risk. In low-risk cases an email to the parent may be enough; in high-risk cases ask for more proof. `acts/eu-privacy/EDPB-05-2020/para-137`
+  - Who: Online services relying on a child's consent
+  - Law: EDPB Guidelines 05/2020 on consent, v1.1, para 137 · [authority](https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_202005_consent_en.pdf), read 2026-12-29
+  - «verification of parental responsibility via email may be sufficient»
+  - Note: Collect no more data on the parent than the check needs.
+- EDPB: a parent's consent stays valid when the child reaches the national age, but from then on the young person can confirm, change or withdraw it. Tell them. `acts/eu-privacy/EDPB-05-2020/paras-147-149`
+  - Who: Online services with child users
+  - Law: EDPB Guidelines 05/2020 on consent, v1.1, paras 147-149 · [authority](https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_202005_consent_en.pdf), read 2026-12-29
+  - «After reaching the age of digital consent, the child will have the possibility to withdraw the consent himself, in line with Article 7(3)»
+- EDPB: age checks must be necessary and use the least intrusive method that works. In many cases they need a DPIA first. `acts/eu-privacy/EDPB-1-2025/para-13`
+  - Who: Services that check or estimate age
+  - Law: EDPB Statement 1/2025 on age assurance, para 13 · [authority](https://www.edpb.europa.eu/system/files/documents/2025-04/edpb_statement_20250211ageassurance_v1-2_en.pdf), read 2026-12-29
+  - «In many cases, age assurance poses a high risk to the rights and freedoms of data subjects, which would therefore require that a Data Protection Impact Assessment»
+- EDPB: an age check should collect only what its purpose needs, such as 'over or under the limit' or an age range, not the full date of birth. `acts/eu-privacy/EDPB-1-2025/paras-19-20`
+  - Who: Services that check or estimate age
+  - Law: EDPB Statement 1/2025 on age assurance, paras 19-20 · [authority](https://www.edpb.europa.eu/system/files/documents/2025-04/edpb_statement_20250211ageassurance_v1-2_en.pdf), read 2026-12-29
+  - «The controller should therefore only collect personal data that are necessary, adequate, and relevant for the purposes that are intended to be served»
+- EDPB: an online platform should not ask users for government ID, or store their age permanently, relying only on the Digital Services Act duty to protect minors. `acts/eu-privacy/EDPB-3-2025/executive-summary-and-para-101`
+  - Who: Online platforms with possible minor users
+  - Law: EDPB Guidelines 3/2025 on the Digital Services Act and the GDPR, v2.0 (17 September 2026), executive summary and para 101 · [authority](https://www.edpb.europa.eu/system/files/2026-09/edpb_guidelines_202503_interplay-dsa-gdpr_v2_en.pdf), read 2026-12-29
+  - «should not estimate or verify and permanently store the age or age range of the recipient of the service as a result of their age estimation process on the basis of Article 28 DSA alone»
+
+## health-data
+
+- Processing data on race, politics, religion, union membership, genetics, biometrics for identification, health, sex life or orientation is prohibited unless an Art 9(2) exception applies. `acts/eu-privacy/GDPR/9(1)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 9(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «data concerning health or data concerning a natural person's sex life or sexual orientation shall be prohibited»
+- Health data is any data about physical or mental health, including care services, that reveals health status. `acts/eu-privacy/GDPR/4(15)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 4(15) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «‘data concerning health’ means personal data related to the physical or mental health of a natural person, including the provision of health care services, which reveal information about his or her health status»
+- Biometric data is data from specific technical processing that allows or confirms unique identification, e.g. face images or fingerprints. `acts/eu-privacy/GDPR/4(14)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 4(14) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «resulting from specific technical processing relating to the physical, physiological or behavioural characteristics of a natural person, which allow or confirm the unique identification of that natural person»
+- The usual route for an app is explicit consent for specified purposes, unless law says consent cannot lift the ban. `acts/eu-privacy/GDPR/9(2)(a)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 9(2)(a) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «the data subject has given explicit consent to the processing of those personal data for one or more specified purposes»
+  - Note: The article 6 basis is needed as well (C-667/21, operative part 3). Being necessary for a contract is not an article 9 exception.
+- The health-care exception covers listed purposes such as preventive or occupational medicine, diagnosis, care or treatment. It must rest on EU or national law or a contract with a health professional, and the data must be handled by or under someone bound by secrecy. `acts/eu-privacy/GDPR/9(2)(h)-and-9(3)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 9(2)(h) and 9(3) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «when those data are processed by or under the responsibility of a professional subject to the obligation of professional secrecy»
+  - Note: A fitness or wellness app with no health professional behind it will normally not fit. An article 6 basis is needed too (C-667/21).
+- Member States may add conditions or limits for genetic, biometric and health data. `acts/eu-privacy/GDPR/9(4)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 9(4) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «Member States may maintain or introduce further conditions, including limitations, with regard to the processing of genetic data, biometric data or data concerning health.»
+- Name, address and order details entered to buy pharmacy-only medicines online are health data, even for non-prescription products. `acts/eu-privacy/C-21-23/operative-part-2`
+  - Who: Online pharmacies and similar shops
+  - Law: Court of Justice of the EU, C-21/23 Lindenapotheke, 4 October 2024, operative part 2 · [court](http://publications.europa.eu/resource/cellar/c3c3e732-8238-11ef-a67d-01aa75ed71a1.0004.05/DOC_1), read 2026-12-29
+  - «constitutes data concerning health, within the meaning of those provisions, even where the sale of those medicinal products does not require a prescription»
+- Data that indirectly discloses sexual orientation is special category data. `acts/eu-privacy/C-184-20/operative-part-2`
+  - Who: Controllers
+  - Law: Court of Justice of the EU, C-184/20 OT, 1 August 2022, operative part 2 · [court](http://publications.europa.eu/resource/cellar/73030d0a-117c-11ed-8fa0-01aa75ed71a1.0006.05/DOC_1), read 2026-12-29
+  - «personal data that are liable to disclose indirectly the sexual orientation of a natural person constitutes processing of special categories of personal data»
+- Tracking visits or entries on sites and apps related to Art 9 topics and linking them to an account is processing special data where it can reveal such information. `acts/eu-privacy/C-252-21/operative-part-2`
+  - Who: Social networks, ad SDKs
+  - Law: Court of Justice of the EU, C-252/21 Meta v Bundeskartellamt, 4 July 2023, operative part 2 · [court](http://publications.europa.eu/resource/cellar/8e2539fb-1a3f-11ee-806b-01aa75ed71a1.0011.05/DOC_1), read 2026-12-29
+  - «where that data processing allows information falling within one of those categories to be revealed»
+- Automated decisions under Art 22 may use special data only with explicit consent or substantial public interest, plus safeguards. `acts/eu-privacy/GDPR/22(4)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 22(4) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «Decisions referred to in paragraph 2 shall not be based on special categories of personal data referred to in Article 9(1), unless point (a) or (g) of Article 9(2) applies»
+- Sensitive data needs two legal grounds at the same time: an article 9(2) exception and an article 6 basis. `acts/eu-privacy/C-667-21/operative-part-3`
+  - Who: Controllers of health and other special data
+  - Law: Court of Justice of the EU, C-667/21, 21 December 2023, operative part 3 · [court](http://publications.europa.eu/resource/cellar/e203c171-9fe8-11ee-b164-01aa75ed71a1.0023.05/DOC_1), read 2026-12-29
+  - «must also satisfy at least one of the conditions of lawfulness set out in Article 6(1) of that regulation»
+- Sensitive data counts as made public by the person only if they chose beforehand, knowingly, to show it to everyone, for example in their settings. Visiting a site or tapping 'Like' is not enough. `acts/eu-privacy/C-252-21/operative-part-3`
+  - Who: Social networks, community and dating features
+  - Law: Court of Justice of the EU, C-252/21 Meta Platforms, 4 July 2023, operative part 3 · [court](http://publications.europa.eu/resource/cellar/8e2539fb-1a3f-11ee-806b-01aa75ed71a1.0011.05/DOC_1), read 2026-12-29
+  - «only in the circumstance where he or she has explicitly made the choice beforehand, as the case may be on the basis of individual settings selected with full knowledge of the facts»
+- Speaking in public about one's sexual orientation does not allow a platform to use other data about it for personalised ads. `acts/eu-privacy/C-446-21/operative-part-2`
+  - Who: Ad-funded platforms
+  - Law: Court of Justice of the EU, C-446/21 Schrems v Meta, 4 October 2024, operative part 2 · [court](http://publications.europa.eu/resource/cellar/78fbecbf-8238-11ef-a67d-01aa75ed71a1.0010.05/DOC_1), read 2026-12-29
+  - «does not authorise the operator of an online social network platform to process other data relating to that person’s sexual orientation»
+- EDPB: if people enter or log in with face or fingerprint on the basis of consent, always offer another way, such as a badge or key, with no limits and no extra cost. `acts/eu-privacy/EDPB-3-2019/para-86`
+  - Who: Gyms, offices, clubs, apps with biometric access
+  - Law: EDPB Guidelines 3/2019 on video devices, v2.0, para 86 · [authority](https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_201903_video_devices_en_0.pdf), read 2026-12-29
+  - «the data controller must offer an alternative solution that does not involve biometric processing – without restraints or additional cost for the data subject»
+- A doping ban is in principle not health data. It becomes health data if the substance or method is named and that can reveal something about the athlete's health. `acts/eu-privacy/C-474-24/operative-part-2`
+  - Who: Sports federations, clubs, competition platforms
+  - Law: Court of Justice of the EU, C-474/24, 14 July 2026, operative part 2 · [court](http://publications.europa.eu/resource/cellar/f4d89c66-b555-11f1-81de-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «is not covered, in principle, by the concept of ‘data concerning health’ within the meaning of Article 9. By contrast, the situation is different where such information makes reference to the name or category of the prohibited substance»
+  - Note: Publishing sanctions also needs a law and an individual balancing (operative part 3).
+
+## criminal-data
+
+- Criminal conviction and offence data may be processed only under official authority or where EU or national law authorises it with safeguards. `acts/eu-privacy/GDPR/10`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 10 · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «shall be carried out only under the control of official authority or when the processing is authorised by Union or Member State law providing for appropriate safeguards»
+- EDPB: article 10 covers only information about criminal legal proceedings. A shop's theft footage or a hotel's internal list of banned guests is outside it, but still needs a legal basis and, often, a careful risk check. `acts/eu-privacy/EDPB-38-2026/para-39`
+  - Who: Shops, hotels, clubs, employers
+  - Law: EDPB Opinion 38/2026 on article 10 (15 December 2026), para 39 · [authority](https://www.edpb.europa.eu/system/files/2026-12/edpb_opinion_202638_scopeofarticle10gdpr_en_.pdf), read 2026-12-29
+  - «Article 10 GDPR applies only to the processing of information concerning an individual which is about criminal legal proceedings»
+  - Note: Paras 41 and 42: suspicions and accusations can still put people at high risk. Penalties on an employee's driving record are inside article 10 (example 2).
+
+## notice
+
+- Information and replies must be concise, transparent, intelligible, accessible, in plain language, especially for children. `acts/eu-privacy/GDPR/12(1)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 12(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «in a concise, transparent, intelligible and easily accessible form, using clear and plain language, in particular for any information addressed specifically to a child»
+- At collection give: identity and contacts (and EU representative), DPO contact, purposes and legal basis, the legitimate interest if you rely on one, recipients or their categories, and transfers outside the EU with their safeguards. `acts/eu-privacy/GDPR/13(1)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 13(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «the purposes of the processing for which the personal data are intended as well as the legal basis for the processing»
+- Also give retention period, rights, consent withdrawal, complaint right, whether data is mandatory, and automated decision logic. `acts/eu-privacy/GDPR/13(2)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 13(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «the period for which the personal data will be stored, or if that is not possible, the criteria used to determine that period»
+- Data got from someone else: inform the person within a reasonable time, one month at most. If you use the data to contact them, at the latest in the first message. If you pass it on, at the latest when you first do so. `acts/eu-privacy/GDPR/14(3)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 14(3) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «within a reasonable period after obtaining the personal data, but at the latest within one month»
+- For data got from others, no notice is needed where it is impossible or would take a disproportionate effort. Then protect people in another way, such as publishing the information. `acts/eu-privacy/GDPR/14(5)(b)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 14(5)(b) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «the provision of such information proves impossible or would involve a disproportionate effort»
+  - Note: Article 14(5) also exempts: the person already has the information; the law expressly requires getting or disclosing the data and protects the person; professional secrecy.
+- Before using data for a new purpose, inform the person about it. `acts/eu-privacy/GDPR/13(3)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 13(3) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «the controller shall provide the data subject prior to that further processing with information on that other purpose»
+- No need to give the notice again for information the person already has. `acts/eu-privacy/GDPR/13(4)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 13(4) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «shall not apply where and insofar as the data subject already has the information»
+- For data got from someone else, the notice must also say which kinds of data you hold and where they came from, including whether from public sources. `acts/eu-privacy/GDPR/14(1)-(2)`
+  - Who: Controllers who buy, import or receive data
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 14(1)-(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «from which source the personal data originate, and if applicable, whether it came from publicly accessible sources»
+- WP29: avoid vague words such as 'may', 'might', 'some' or 'often' in a privacy notice. `acts/eu-privacy/WP260/para-13`
+  - Who: Controllers
+  - Law: WP29 Guidelines on transparency, WP260 rev.01 (endorsed by the EDPB), para 13 · [authority](https://ec.europa.eu/newsroom/article29/document.cfm?doc_id=51025), read 2026-12-29
+  - «Language qualifiers such as “may”, “might”, “some”, “often” and “possible” should also be avoided.»
+- WP29: tell people directly, for example by email or pop-up, when the notice changes in substance: a new purpose, a new controller, or a new way to use their rights. Fixing typos does not count. `acts/eu-privacy/WP260/para-29`
+  - Who: Controllers
+  - Law: WP29 Guidelines on transparency, WP260 rev.01 (endorsed by the EDPB), para 29 · [authority](https://ec.europa.eu/newsroom/article29/document.cfm?doc_id=51025), read 2026-12-29
+  - «a notification of changes should always be communicated by way of an appropriate modality»
+- A camera collects data directly from the person, so the article 13 information is due at that moment, not later under article 14. `acts/eu-privacy/C-422-24/operative-part`
+  - Who: CCTV, body cameras, apps that film people
+  - Law: Court of Justice of the EU, C-422/24, 18 December 2025, operative part · [court](http://publications.europa.eu/resource/cellar/07c982ad-dc01-11f0-8da2-01aa75ed71a1.0006.01/DOC_1), read 2026-12-29
+  - «in which personal data are collected by means of a body camera worn by ticket inspectors on public transport, the provision of information to the data subjects is governed by Article 13»
+
+## access-request
+
+- Answer rights requests within one month of receipt; two more months possible for complexity or number, telling the person within the first month. `acts/eu-privacy/GDPR/12(3)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 12(3) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «without undue delay and in any event within one month of receipt of the request. That period may be extended by two further months where necessary»
+- If you will not act, say why within one month and mention complaint and court remedies. `acts/eu-privacy/GDPR/12(4)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 12(4) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «shall inform the data subject without delay and at the latest within one month of receipt of the request of the reasons for not taking action»
+- Requests are free; only manifestly unfounded or excessive ones may be charged or refused, and you must prove it. `acts/eu-privacy/GDPR/12(5)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 12(5) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «The controller shall bear the burden of demonstrating the manifestly unfounded or excessive character of the request.»
+- With reasonable doubts about identity, ask for the extra information needed to confirm it. `acts/eu-privacy/GDPR/12(6)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 12(6) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «where the controller has reasonable doubts concerning the identity of the natural person making the request referred to in Articles 15 to 21, the controller may request the provision of additional information»
+- On request, confirm whether you process the person's data and give the data, the listed information (purposes, recipients, retention, source, rights, automated decisions) and a copy. Charge only for further copies. Asked electronically, answer electronically. `acts/eu-privacy/GDPR/15(1)-(3)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 15(1), (3) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «The controller shall provide a copy of the personal data undergoing processing. For any further copies requested by the data subject, the controller may charge a reasonable fee»
+  - Note: Recipients must be named if the person asks (C-154/21).
+- The copy must not harm the rights and freedoms of others, for example third parties' data or trade secrets. `acts/eu-privacy/GDPR/15(4)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 15(4) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «The right to obtain a copy referred to in paragraph 3 shall not adversely affect the rights and freedoms of others.»
+  - Note: Recital 63: this should not end in refusing everything. Remove or black out the part that belongs to others and give the rest.
+- Do not demand an ID copy from a user already authenticated in your service. `acts/eu-privacy/EDPB-01-2022/para-73`
+  - Who: Controllers
+  - Law: EDPB Guidelines 01/2022 on the right of access, v2.1, para 73 · [authority](https://www.edpb.europa.eu/system/files/documents/2023-04/edpb_guidelines_202201_data_subject_rights_access_v2_en.pdf), read 2026-12-29
+  - «it is disproportionate to require a copy of an identity document in the event where the data subject making a request is already authenticated by the controller»
+- The person need not give reasons for an access request. `acts/eu-privacy/EDPB-01-2022/executive-summary`
+  - Who: Controllers
+  - Law: EDPB Guidelines 01/2022 on the right of access, v2.1, executive summary · [authority](https://www.edpb.europa.eu/system/files/documents/2023-04/edpb_guidelines_202201_data_subject_rights_access_v2_en.pdf), read 2026-12-29
+  - «the data subject does not have to give reasons for the access request and it is not up to the controller to analyse whether the request will actually help»
+- Even a first access request can be refused as excessive, but only if the controller proves from all the circumstances that it was made with abusive intent, such as creating a compensation claim, and not to check how the data is used. `acts/eu-privacy/C-526-24/operative-part-1`
+  - Who: Controllers
+  - Law: Court of Justice of the EU, C-526/24 Brillen Rottler, 19 March 2026, operative part 1 · [court](http://publications.europa.eu/resource/cellar/4e4876f7-237a-11f1-8c3a-01aa75ed71a1.0010.01/DOC_1), read 2026-12-29
+  - «a first request for access to personal data made by the data subject to the controller pursuant to Article 15 of that regulation may be regarded as ‘excessive’»
+  - Note: A narrow exception. Public reports of many similar requests followed by claims may count as one sign, not as proof alone.
+- No need to collect extra data just to identify someone; if you cannot identify them, say so; Arts 15-20 apply if they add identifying information. `acts/eu-privacy/GDPR/11(1)-(2)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 11(1)-(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «the controller shall not be obliged to maintain, acquire or process additional information in order to identify the data subject for the sole purpose of complying with this Regulation»
+- Make it easy for people to use their rights. When you hold data that does not identify people, you may refuse only by proving that you cannot tell who the person is. `acts/eu-privacy/GDPR/12(2)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 12(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «The controller shall facilitate the exercise of data subject rights under Articles 15 to 22.»
+- If the person asks who received their data, give the actual names. Categories are enough only if the recipients cannot be identified or you prove that the request is unfounded or excessive. `acts/eu-privacy/C-154-21/operative-part`
+  - Who: Controllers
+  - Law: Court of Justice of the EU, C-154/21, 12 January 2023, operative part · [court](http://publications.europa.eu/resource/cellar/5fbe0370-925f-11ed-b508-01aa75ed71a1.0011.05/DOC_1), read 2026-12-29
+  - «an obligation on the part of the controller to provide the data subject with the actual identity of those recipients, unless it is impossible to identify those recipients»
+- The first copy is free, whatever the reason for asking, even to prepare a claim against you. `acts/eu-privacy/C-307-22/operative-part-1`
+  - Who: Controllers
+  - Law: Court of Justice of the EU, C-307/22, 26 October 2023, operative part 1 · [court](http://publications.europa.eu/resource/cellar/a4de6610-73d9-11ee-9220-01aa75ed71a1.0010.05/DOC_1), read 2026-12-29
+  - «to provide the data subject, free of charge, with a first copy of his or her personal data undergoing processing, even where the reason for that request is not related to»
+  - Note: Only proven abuse changes this (C-526/24).
+- A patient's copy covers diagnoses, test results, doctors' assessments and treatments, and the full documents where needed to check and understand the data. `acts/eu-privacy/C-307-22/operative-part-3`
+  - Who: Health apps, clinics, physiotherapists
+  - Law: Court of Justice of the EU, C-307/22, 26 October 2023, operative part 3 · [court](http://publications.europa.eu/resource/cellar/a4de6610-73d9-11ee-9220-01aa75ed71a1.0010.05/DOC_1), read 2026-12-29
+  - «the right to obtain a copy of the data in his or her medical records containing information such as diagnoses, examination results, assessments by treating physicians»
+  - Note: The case was about a doctor and a patient.
+- A copy means a faithful, understandable reproduction of all the person's data. Give extracts or whole documents when the person needs them to use their rights, while protecting other people. `acts/eu-privacy/C-487-21/operative-part-1`
+  - Who: Controllers
+  - Law: Court of Justice of the EU, C-487/21, 4 May 2023, operative part 1 · [court](http://publications.europa.eu/resource/cellar/90065873-ea58-11ed-a05c-01aa75ed71a1.0006.05/DOC_1), read 2026-12-29
+  - «the data subject must be given a faithful and intelligible reproduction of all those data»
+- People can ask when and why their file was opened (access logs). The names of the employees who opened it are normally not owed, unless essential for the person's rights. `acts/eu-privacy/C-579-21/operative-part-2`
+  - Who: Controllers
+  - Law: Court of Justice of the EU, C-579/21, 22 June 2023, operative part 2 · [court](http://publications.europa.eu/resource/cellar/309fe9a3-10dc-11ee-b12e-01aa75ed71a1.0007.05/DOC_1), read 2026-12-29
+  - «information relating to consultation operations carried out on a data subject’s personal data and concerning the dates and purposes of those operations constitutes information which that person has the right to obtain»
+- If explaining an automated decision would reveal trade secrets or other people's data, give that information to the authority or court, which decides how much the person gets. `acts/eu-privacy/C-203-22/operative-part-2`
+  - Who: Controllers using scoring or automated decisions
+  - Law: Court of Justice of the EU, C-203/22 Dun & Bradstreet Austria, 27 February 2025, operative part 2 · [court](http://publications.europa.eu/resource/cellar/44fa73b1-f4ef-11ef-b7db-01aa75ed71a1.0010.05/DOC_1), read 2026-12-29
+  - «that controller is required to provide the allegedly protected information to the competent supervisory authority or court, which must balance the rights and interests at issue»
+- *Opinion, not law.* How far can a company refuse access requests as abusive after Brillen Rottler? Gernot Fritz (E+H Rechtsanwälte (co-author Tanja Pfleger), 2026-03-26): The exception is narrow and needs solid evidence of abusive intent; refusing prematurely raises damages exposure. [Access, Abuse, Damages: CJEU Draws the Line](https://www.eh.at/en/access-abuse-damages-cjeu-draws-the-line/)
+
+## deletion
+
+- Erase without undue delay when no longer needed, consent withdrawn with no other basis, valid objection, unlawful processing, legal duty, or child online-service data. `acts/eu-privacy/GDPR/17(1)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 17(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «the personal data have been collected in relation to the offer of information society services referred to in Article 8(1)»
+- If you made data public and must erase it, take reasonable steps to tell other controllers to delete links and copies. `acts/eu-privacy/GDPR/17(2)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 17(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «shall take reasonable steps, including technical measures, to inform controllers which are processing the personal data that the data subject has requested the erasure»
+- Erasure does not apply where needed for free expression, a legal obligation, public health, research or archiving, or legal claims. `acts/eu-privacy/GDPR/17(3)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 17(3) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «for compliance with a legal obligation which requires processing by Union or Member State law to which the controller is subject»
+- Tell every recipient about erasure, rectification or restriction unless impossible or disproportionate. `acts/eu-privacy/GDPR/19`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 19 · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «The controller shall communicate any rectification or erasure of personal data or restriction of processing carried out in accordance with Article 16, Article 17(1) and Article 18 to each recipient»
+- Correct inaccurate data without undue delay and complete incomplete data. `acts/eu-privacy/GDPR/16`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 16 · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «the right to obtain from the controller without undue delay the rectification of inaccurate personal data concerning him or her»
+- On accuracy dispute, unlawful processing, legal claims or pending objection, restrict: store only, use only in limited cases. `acts/eu-privacy/GDPR/18(1)-(2)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 18(1)-(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «Where processing has been restricted under paragraph 1, such personal data shall, with the exception of storage, only be processed with the data subject's consent»
+- When someone withdraws consent, the authority can require you to tell the companies that gave you the data and those you gave it to. `acts/eu-privacy/C-129-21/operative-part-3`
+  - Who: Directories, data sharers, partners
+  - Law: Court of Justice of the EU, C-129/21 Proximus, 27 October 2022, operative part 3 · [court](http://publications.europa.eu/resource/cellar/eeeabbdd-55d1-11ed-92ed-01aa75ed71a1.0023.05/DOC_1), read 2026-12-29
+  - «take appropriate technical and organisational measures to inform third-party controllers»
+- Being allowed to keep data for legal claims (article 17(3)(e)) is not a legal basis in itself: you still need one from article 6. `acts/eu-privacy/C-484-24/operative-part-2`
+  - Who: Controllers
+  - Law: Court of Justice of the EU, C-484/24, 18 June 2026, operative part 2 · [court](http://publications.europa.eu/resource/cellar/f75056e9-6b02-11f1-ae88-01aa75ed71a1.0005.05/DOC_1), read 2026-12-29
+  - «does not formulate an alternative lawfulness condition which processing could satisfy in order to comply with Article 5(1)(a) of that regulation»
+- Tell the person before you lift a restriction. `acts/eu-privacy/GDPR/18(3)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 18(3) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «shall be informed by the controller before the restriction of processing is lifted»
+- A person can have wrong gender data corrected with reasonable evidence. A state cannot demand proof of surgery. `acts/eu-privacy/C-247-23/operative-part-2`
+  - Who: Public registers; useful for any account or form
+  - Law: Court of Justice of the EU, C-247/23 Deldits, 13 March 2025, operative part 2 · [court](http://publications.europa.eu/resource/cellar/3b2ece7d-ffed-11ef-9503-01aa75ed71a1.0006.05/DOC_1), read 2026-12-29
+  - «make the exercise of that right conditional upon the production of evidence of gender reassignment surgery»
+  - Note: The case concerned a public register.
+
+## portability
+
+- For automated processing based on consent or contract, give data the person provided in a structured, machine-readable format they can move. `acts/eu-privacy/GDPR/20(1)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 20(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «in a structured, commonly used and machine-readable format and have the right to transmit those data to another controller without hindrance»
+  - Note: 'Provided' includes data observed from using the service or device, not conclusions the company draws: see WP242.
+- Transfer directly to another controller where technically feasible. `acts/eu-privacy/GDPR/20(2)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 20(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «the right to have the personal data transmitted directly from one controller to another, where technically feasible»
+- WP29: portable data includes what the service observed, such as activity logs, location or the heart rate from a wearable, but not conclusions the company drew, such as a score or profile. `acts/eu-privacy/WP242/p.-10`
+  - Who: Apps, wearables, connected devices
+  - Law: WP29 Guidelines on data portability, WP242 rev.01 (endorsed by the EDPB), p. 10 · [authority](https://ec.europa.eu/newsroom/article29/document.cfm?doc_id=44099), read 2026-12-29
+  - «It may also include other raw data such as the heartbeat tracked by a wearable device.»
+
+## objection
+
+- People may object, for reasons linked to their own situation, to processing based on public task or legitimate interest. Stop unless you prove compelling grounds that override their interests, or need the data for legal claims. `acts/eu-privacy/GDPR/21(1)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 21(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «The controller shall no longer process the personal data unless the controller demonstrates compelling legitimate grounds for the processing which override the interests, rights and freedoms of the data subject»
+- Objection to direct marketing, including related profiling, is absolute: stop. `acts/eu-privacy/GDPR/21(2)-(3)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 21(2)-(3) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «Where the data subject objects to processing for direct marketing purposes, the personal data shall no longer be processed for such purposes.»
+- Mention the right to object explicitly, clearly and separately, at latest at first communication. `acts/eu-privacy/GDPR/21(4)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 21(4) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «shall be explicitly brought to the attention of the data subject and shall be presented clearly and separately from any other information»
+- In online services people may object by automated means, such as a technical signal from their browser or device. `acts/eu-privacy/GDPR/21(5)`
+  - Who: Online services
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 21(5) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «the data subject may exercise his or her right to object by automated means using technical specifications»
+
+## automated-decisions
+
+- No decision based solely on automated processing with legal or similarly significant effect, unless an exception applies. `acts/eu-privacy/GDPR/22(1)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 22(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «the right not to be subject to a decision based solely on automated processing, including profiling, which produces legal effects concerning him or her or similarly significantly affects him or her»
+- Allowed for a contract, by law, or with explicit consent; for contract and consent give human intervention, a way to express a view and to contest. `acts/eu-privacy/GDPR/22(2)-(3)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 22(2)-(3) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «at least the right to obtain human intervention on the part of the controller, to express his or her point of view and to contest the decision»
+- A credit agency's probability score is itself an automated decision under article 22 when the company that receives it draws strongly on it to make, carry out or end a contract. `acts/eu-privacy/C-634-21/operative-part`
+  - Who: Scoring providers and their customers
+  - Law: Court of Justice of the EU, C-634/21 SCHUFA, 7 December 2023, operative part · [court](http://publications.europa.eu/resource/cellar/acd82fb9-94e3-11ee-b164-01aa75ed71a1.0010.05/DOC_1), read 2026-12-29
+  - «where a third party, to which that probability value is transmitted, draws strongly on that probability value to establish, implement or terminate a contractual relationship»
+  - Note: The case concerned credit scoring. The same reasoning may reach other scores (tenants, fraud, hiring): ask a lawyer.
+- Explain, concisely and intelligibly, the procedure and principles actually applied to the person's data to reach the result. `acts/eu-privacy/C-203-22/operative-part-1`
+  - Who: Controllers
+  - Law: Court of Justice of the EU, C-203/22 Dun & Bradstreet Austria, 27 February 2025, operative part 1 · [court](http://publications.europa.eu/resource/cellar/44fa73b1-f4ef-11ef-b7db-01aa75ed71a1.0010.05/DOC_1), read 2026-12-29
+  - «explain, by means of relevant information and in a concise, transparent, intelligible and easily accessible form, the procedure and principles actually applied»
+- WP29: a person who only rubber-stamps the machine's result does not count. The reviewer must have the authority and skill to change the decision and look at all the data. `acts/eu-privacy/WP251/section-IV.A`
+  - Who: Controllers using scoring, AI or matching
+  - Law: WP29 Guidelines on automated decisions and profiling, WP251 rev.01 (endorsed by the EDPB), section IV.A · [authority](https://ec.europa.eu/newsroom/article29/document.cfm?doc_id=49826), read 2026-12-29
+  - «It should be carried out by someone who has the authority and competence to change the decision.»
+- WP29: as a rule, do not use the exceptions of article 22(2) for automated decisions about children; only where needed, for example for their welfare, and with safeguards. `acts/eu-privacy/WP251/section-V`
+  - Who: Services with child users
+  - Law: WP29 Guidelines on automated decisions and profiling, WP251 rev.01 (endorsed by the EDPB), section V · [authority](https://ec.europa.eu/newsroom/article29/document.cfm?doc_id=49826), read 2026-12-29
+  - «WP29 recommends that, as a rule, controllers should not rely upon the exceptions in Article 22(2) to justify it.»
+- WP29: choosing which ad to show is usually not a decision with serious effects under article 22. It can be if the profiling is intrusive or uses a person's weakness, such as debts. `acts/eu-privacy/WP251/section-IV.B`
+  - Who: Advertising
+  - Law: WP29 Guidelines on automated decisions and profiling, WP251 rev.01 (endorsed by the EDPB), section IV.B · [authority](https://ec.europa.eu/newsroom/article29/document.cfm?doc_id=49826), read 2026-12-29
+  - «the decision to present targeted advertising based on profiling will not have a similarly significant effect on individuals»
+
+## by-design
+
+- Build protection in when choosing the means and while processing, e.g. pseudonymisation and minimisation. `acts/eu-privacy/GDPR/25(1)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 25(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «both at the time of the determination of the means for processing and at the time of the processing itself, implement appropriate technical and organisational measures»
+- By default process only necessary data; do not make personal data public to indefinitely many people without the person's action. `acts/eu-privacy/GDPR/25(2)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 25(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «by default personal data are not made accessible without the individual's intervention to an indefinite number of natural persons»
+- Implement and review measures, proportionate to risk, that demonstrate compliance. `acts/eu-privacy/GDPR/24(1)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 24(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «to ensure and to be able to demonstrate that processing is performed in accordance with this Regulation. Those measures shall be reviewed and updated where necessary.»
+
+## processor-contract
+
+- Use only processors with sufficient guarantees. `acts/eu-privacy/GDPR/28(1)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 28(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «the controller shall use only processors providing sufficient guarantees to implement appropriate technical and organisational measures»
+- Every processor needs a binding contract (e.g. hosting, email, analytics, support tools acting for you) setting subject, duration, nature, purpose, data types, people, duties. `acts/eu-privacy/GDPR/28(3)`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 28(3) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «Processing by a processor shall be governed by a contract or other legal act under Union or Member State law, that is binding on the processor with regard to the controller»
+- The contract must limit the processor to documented instructions, including on transfers abroad. `acts/eu-privacy/GDPR/28(3)(a)`
+  - Who: Processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 28(3)(a) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «processes the personal data only on documented instructions from the controller, including with regard to transfers of personal data to a third country»
+- It must cover staff confidentiality, security, sub-processor rules, help with rights requests, and help with security, breaches and DPIAs. `acts/eu-privacy/GDPR/28(3)(b)-(f)`
+  - Who: Processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 28(3)(b)-(f) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «assists the controller in ensuring compliance with the obligations pursuant to Articles 32 to 36 taking into account the nature of processing»
+- The contract must require: deletion or return of the data at the end, as the controller chooses, and deletion of copies unless the law requires keeping them; information and audits to prove compliance; a warning when an instruction seems unlawful. `acts/eu-privacy/GDPR/28(3)(g)-(h)`
+  - Who: Processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 28(3)(g)-(h) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «at the choice of the controller, deletes or returns all the personal data to the controller after the end of the provision of services»
+- Sub-processors need prior written authorisation; with general authorisation, announce changes so the controller can object. `acts/eu-privacy/GDPR/28(2)`
+  - Who: Processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 28(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «The processor shall not engage another processor without prior specific or general written authorisation of the controller.»
+- The processor must put the same data protection duties in its contract with each sub-processor. If the sub-processor fails, the first processor stays fully liable to the controller. `acts/eu-privacy/GDPR/28(4)`
+  - Who: Processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 28(4) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «the initial processor shall remain fully liable to the controller for the performance of that other processor's obligations»
+- The contract must be in writing, electronic is fine. `acts/eu-privacy/GDPR/28(9)`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 28(9) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «The contract or the other legal act referred to in paragraphs 3 and 4 shall be in writing, including in electronic form.»
+- Restating Art 28 is not enough: say how requirements are met and which security level applies. `acts/eu-privacy/EDPB-07-2020/executive-summary`
+  - Who: Controllers and processors
+  - Law: EDPB Guidelines 07/2020 on controller and processor, v2.1, executive summary · [authority](https://www.edpb.europa.eu/system/files/documents/2023-10/EDPB_guidelines_202007_controllerprocessor_final_en.pdf), read 2026-12-29
+  - «The processing agreement should not, however, merely restate the provisions of the GDPR»
+- The Commission's clauses can be used as the Art 28 contract. `acts/eu-privacy/Commission-2021-915/1`
+  - Who: Controllers and processors
+  - Law: Commission Implementing Decision (EU) 2021/915 (standard clauses controller-processor), art 1 · [official text](http://publications.europa.eu/resource/cellar/2b85eb9d-c72b-11eb-a925-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «fulfil the requirements for contracts between controllers and processors in Article 28(3) and (4) of Regulation (EU) 2016/679»
+- EDPB: have the name, address and contact of every processor and sub-processor, down the whole chain, ready at any time. The processor should send them unasked and keep them up to date. `acts/eu-privacy/EDPB-22-2024/executive-summary`
+  - Who: Controllers and processors
+  - Law: EDPB Opinion 22/2024 on processors and sub-processors, executive summary · [authority](https://www.edpb.europa.eu/system/files/documents/2024-10/edpb_opinion_202422_relianceonprocessors-sub-processors_en.pdf), read 2026-12-29
+  - «controllers should have the information on the identity (i.e. name, address, contact person) of all processors, sub -processors etc. readily available at all times»
+- EDPB: always check that processors and sub-processors give sufficient guarantees, more deeply when the risk is high. You need not ask for every sub-processing contract as a routine. `acts/eu-privacy/EDPB-22-2024/executive-summary-on-verification`
+  - Who: Controllers
+  - Law: EDPB Opinion 22/2024 on processors and sub-processors, executive summary, on verification · [authority](https://www.edpb.europa.eu/system/files/documents/2024-10/edpb_opinion_202422_relianceonprocessors-sub-processors_en.pdf), read 2026-12-29
+  - «the controller does not have a duty to systematically ask for the sub-processing contracts»
+
+## register
+
+- Controllers keep a written record: contacts, purposes, data and people categories, recipients, transfers, erasure limits, security measures. `acts/eu-privacy/GDPR/30(1)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 30(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «Each controller and, where applicable, the controller's representative, shall maintain a record of processing activities under its responsibility.»
+- Processors keep their own record per controller. `acts/eu-privacy/GDPR/30(2)`
+  - Who: Processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 30(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «shall maintain a record of all categories of processing activities carried out on behalf of a controller»
+- The record is written (electronic is fine) and given to the authority on request. `acts/eu-privacy/GDPR/30(3)-(4)`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 30(3)-(4) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «The controller or the processor and, where applicable, the controller's or the processor's representative, shall make the record available to the supervisory authority on request.»
+- Until 17 January 2027: under 250 persons is exempt only if processing is unlikely to risk rights, is occasional, and has no special or criminal data. Regular processing is not occasional, so it rarely helps a software business. **[in force, changes 2027-01-18]** `acts/eu-privacy/GDPR/30(5)-(current-text)`
+  - Who: Organisations under 250 persons
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 30(5) (current text) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «shall not apply to an enterprise or an organisation employing fewer than 250 persons unless the processing it carries out is likely to result in a risk to the rights and freedoms of data subjects, the processing is not occasional»
+- From 18 January 2027: under 1 000 persons, record only the processing likely to be high-risk (Art 35), or a core activity requiring a DPO under 37(1)(b) or (c). **[adopted, applies 2027-01-18]** `acts/eu-privacy/regulation-eu-2026-2835-amending/1(2)-new-GDPR-30(5)`
+  - Who: Organisations under 1 000 persons
+  - Law: Regulation (EU) 2026/2835 amending GDPR (OJ L, 29.12.2026), art 1(2), new GDPR 30(5) · [official text](http://publications.europa.eu/resource/cellar/1e3b13e8-0328-11f2-ac06-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «shall not apply to an enterprise or an organisation employing fewer than 1 000 persons unless and to the extent that a specific processing activity … is likely to result in a high risk»
+  - Note: The three cases of article 35(3) count as high risk. A DPO required only by national law, or appointed by choice, does not bring the duty back. Only the activity concerned needs a record.
+- Enters into force on the twentieth day after publication (published 29 December 2026), i.e. 18 January 2027; no later application date. **[adopted, applies 2027-01-18]** `acts/eu-privacy/regulation-eu-2026-2835/8`
+  - Who: All
+  - Law: Regulation (EU) 2026/2835, art 8 · [official text](http://publications.europa.eu/resource/cellar/1e3b13e8-0328-11f2-ac06-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.»
+  - Note: The act gives no calendar date. 18 January 2027 follows from the publication date (29.12.2026) and is also the entry-into-force date in the EU Publications Office metadata for the act, read on 2026-12-29.
+- Processing that is only ancillary and not high-risk need not be recorded by an under-1 000 organisation. **[adopted, applies 2027-01-18]** `acts/eu-privacy/regulation-eu-2026-2835/recital-13`
+  - Who: Organisations under 1 000 persons
+  - Law: Regulation (EU) 2026/2835, recital 13 · [official text](http://publications.europa.eu/resource/cellar/1e3b13e8-0328-11f2-ac06-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «where the processing of personal data would constitute an ancillary activity and would not result in a high risk to the rights and freedoms of data subjects, it would not be required to maintain records»
+- Recital: handling special data because employment or social security law requires it does not by itself mean a record is needed, unless that processing is assessed as high risk. **[adopted, applies 2027-01-18]** `acts/eu-privacy/regulation-eu-2026-2835/recital-12`
+  - Who: Employers under 1 000 persons
+  - Law: Regulation (EU) 2026/2835, recital 12 · [official text](http://publications.europa.eu/resource/cellar/1e3b13e8-0328-11f2-ac06-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «would not always be likely to result in a high risk to the rights and freedoms of data subjects, and should not, as such, require that records of those processing activities be maintained»
+- Public authorities and bodies do not get the new exemption according to the recital. **[adopted, applies 2027-01-18]** `acts/eu-privacy/regulation-eu-2026-2835/recital-10`
+  - Who: Public bodies
+  - Law: Regulation (EU) 2026/2835, recital 10 · [official text](http://publications.europa.eu/resource/cellar/1e3b13e8-0328-11f2-ac06-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «public authorities and bodies are not concerned by the objectives of that amendment to Regulation (EU) 2016/679 set out in this amending Regulation, and therefore should not benefit from that derogation»
+  - Note: Stated in the recital; the new 30(5) speaks of 'an enterprise or an organisation'.
+- *Opinion, not law.* Does the new under-1 000 record exemption change much in practice? Marco Cappa (ADVANT Nctm (counsel; co-author Giulio Uras), 2026-11-26): Sees narrow but practically significant relief: the old exemption rarely applied, but accountability remains and each activity must be assessed. Written before the regulation was published. [Omnibus IV reshapes record-keeping obligations under the GDPR](https://www.advant-nctm.com/en/news/con-lomnibus-iv-cambia-il-registro-dei-trattamenti)
+
+## security
+
+- Controllers and processors apply risk-appropriate measures: e.g. pseudonymisation, encryption, resilience, restore ability, regular testing. `acts/eu-privacy/GDPR/32(1)`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 32(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «the pseudonymisation and encryption of personal data; (b) the ability to ensure the ongoing confidentiality, integrity, availability and resilience of processing systems and services»
+- Judge risk from destruction, loss, alteration, unauthorised disclosure or access. `acts/eu-privacy/GDPR/32(2)`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 32(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «In assessing the appropriate level of security account shall be taken in particular of the risks that are presented by processing»
+- A hack alone does not prove security was inadequate. `acts/eu-privacy/C-340-21/operative-part-1`
+  - Who: Controllers
+  - Law: Court of Justice of the EU, C-340/21 Natsionalna agentsia za prihodite, 14 December 2023, operative part 1 · [court](http://publications.europa.eu/resource/cellar/4ee050f1-9a62-11ee-b164-01aa75ed71a1.0007.05/DOC_1), read 2026-12-29
+  - «unauthorised disclosure of personal data or unauthorised access to those data by a ‘third party’ … are not sufficient, in themselves, for it to be held that the technical and organisational measures … were not ‘appropriate’»
+- In a damages action the controller must prove its security was appropriate. `acts/eu-privacy/C-340-21/operative-part-3`
+  - Who: Controllers
+  - Law: Court of Justice of the EU, C-340/21, 14 December 2023, operative part 3 · [court](http://publications.europa.eu/resource/cellar/4ee050f1-9a62-11ee-b164-01aa75ed71a1.0007.05/DOC_1), read 2026-12-29
+  - «the controller in question bears the burden of proving that the security measures implemented by it are appropriate pursuant to Article 32»
+- Make sure staff with access act only on instructions. `acts/eu-privacy/GDPR/32(4)`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 32(4) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «shall take steps to ensure that any natural person acting under the authority of the controller or the processor who has access to personal data does not process them except on instructions»
+- One mistake by an employee, such as handing a document to the wrong person, does not alone prove that security was inadequate. The controller must still show what its measures were. `acts/eu-privacy/C-687-21/operative-part-1`
+  - Who: Controllers
+  - Law: Court of Justice of the EU, C-687/21 MediaMarktSaturn, 25 January 2024, operative part 1 · [court](http://publications.europa.eu/resource/cellar/e58dd598-bb66-11ee-b164-01aa75ed71a1.0007.05/DOC_1), read 2026-12-29
+  - «provided to an unauthorised third party in error a document containing personal data is not sufficient, in itself, to consider that the technical and organisational measures implemented by the controller at issue were not ‘appropriate’»
+
+## breach
+
+- A breach includes accidental or unlawful destruction, loss, alteration, unauthorised disclosure of or access to data, so ransomware or lost backups count. `acts/eu-privacy/GDPR/4(12)`
+  - Who: All
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 4(12) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «a breach of security leading to the accidental or unlawful destruction, loss, alteration, unauthorised disclosure of, or access to, personal data»
+- Notify the authority without undue delay, where feasible within 72 hours of awareness, unless risk is unlikely; explain if late. `acts/eu-privacy/GDPR/33(1)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 33(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «not later than 72 hours after having become aware of it, notify the personal data breach to the supervisory authority competent in accordance with Article 55, unless the personal data breach is unlikely to result in a risk»
+- Processors tell the controller without undue delay. `acts/eu-privacy/GDPR/33(2)`
+  - Who: Processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 33(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «The processor shall notify the controller without undue delay after becoming aware of a personal data breach.»
+- Notification states nature, numbers, contact, consequences, measures; phases are allowed. `acts/eu-privacy/GDPR/33(3)-(4)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 33(3)-(4) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «the information may be provided in phases without undue further delay»
+- Document every breach, notified or not. `acts/eu-privacy/GDPR/33(5)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 33(5) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «The controller shall document any personal data breaches, comprising the facts relating to the personal data breach, its effects and the remedial action taken.»
+- High risk: tell the affected people without undue delay, in plain language. `acts/eu-privacy/GDPR/34(1)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 34(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «When the personal data breach is likely to result in a high risk to the rights and freedoms of natural persons, the controller shall communicate the personal data breach to the data subject without undue delay.»
+- No notice to people if data was unintelligible (e.g. encrypted), the high risk is removed, or effort is disproportionate (then announce publicly). `acts/eu-privacy/GDPR/34(3)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 34(3) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «those that render the personal data unintelligible to any person who is not authorised to access it, such as encryption»
+- The controller is in principle 'aware' once the processor tells it, so the contract must make processors report fast. `acts/eu-privacy/EDPB-9-2022/para-44`
+  - Who: Controllers
+  - Law: EDPB Guidelines 9/2022 on breach notification, v2.0, para 44 · [authority](https://www.edpb.europa.eu/system/files/2023-04/edpb_guidelines_202209_personal_data_breach_notification_v2.0_en.pdf), read 2026-12-29
+  - «in principle, the controller should be considered as “aware” once the processor has informed it of the breach»
+- The message to the people affected says, in plain words, what happened, a contact point, the likely consequences, and what you did and they can do. `acts/eu-privacy/GDPR/34(2)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 34(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «shall describe in clear and plain language the nature of the personal data breach and contain at least the information and measures referred to in points (b), (c) and (d) of Article 33(3)»
+- Proposed only: the Digital Omnibus would limit notices to the authority to breaches with likely high risk, and give 96 hours instead of 72, through a single entry point. **[proposal]** `acts/eu-privacy/digital-omnibus-proposal-com/3-new-GDPR-33(1)`
+  - Who: Controllers
+  - Law: Digital Omnibus proposal, COM(2025) 837 (2025/0360(COD)), art 3, new GDPR 33(1) · [official text](http://publications.europa.eu/resource/cellar/ebf17714-c56e-11f0-8da2-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
+  - «without undue delay and, where feasible, not later than 96 hours after having become aware of it, notify the personal data breach via the single-entry point»
+  - Note: Not law: today it is 72 hours for every breach unless a risk is unlikely. The Council mandate of October 2026 keeps high risk only and 96 hours.
+
+## dpia
+
+- Before processing likely to result in high risk, especially with new technology, do a DPIA. `acts/eu-privacy/GDPR/35(1)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 35(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «is likely to result in a high risk to the rights and freedoms of natural persons, the controller shall, prior to the processing, carry out an assessment of the impact»
+- A DPIA is always required for: systematic and extensive evaluation of people based on automated processing or profiling, leading to decisions with legal or similarly serious effects; large-scale special or criminal data; large-scale systematic monitoring of public areas. `acts/eu-privacy/GDPR/35(3)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 35(3) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «a systematic and extensive evaluation of personal aspects relating to natural persons which is based on automated processing, including profiling, and on which decisions are based that produce legal effects»
+  - Note: The first case says 'based on' automated processing, not 'solely': a person who signs off the decision does not remove the duty.
+- Each national authority publishes a list of processing that needs a DPIA: check it for each country. `acts/eu-privacy/GDPR/35(4)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 35(4) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «The supervisory authority shall establish and make public a list of the kind of processing operations which are subject to the requirement for a data protection impact assessment»
+- Nine criteria: scoring, automated decisions, systematic monitoring, sensitive data, large scale, dataset matching, vulnerable people, new technology, blocking a right or service. Two met usually means DPIA. `acts/eu-privacy/WP248/III.B.a`
+  - Who: Controllers
+  - Law: WP29 Guidelines on DPIA, WP248 rev.01, III.B.a · [authority](https://ec.europa.eu/newsroom/article29/document.cfm?doc_id=47711), read 2026-12-29
+  - «In most cases, a data controller can consider that a processing meeting two criteria would require a DPIA to be carried out.»
+- Even one of the nine criteria can be enough to need a DPIA. `acts/eu-privacy/WP248/III.B.a#2`
+  - Who: Controllers
+  - Law: WP29 Guidelines on DPIA, WP248 rev.01, III.B.a · [authority](https://ec.europa.eu/newsroom/article29/document.cfm?doc_id=47711), read 2026-12-29
+  - «in some cases, a data controller can consider that a processing meeting only one of these criteria requires a DPIA»
+- Vulnerable people include children, employees, patients, the elderly, asylum seekers. `acts/eu-privacy/WP248/III.B.a-criterion-7`
+  - Who: Controllers
+  - Law: WP29 Guidelines on DPIA, WP248 rev.01, III.B.a criterion 7 · [authority](https://ec.europa.eu/newsroom/article29/document.cfm?doc_id=47711), read 2026-12-29
+  - «Vulnerable data subjects may include children (they can be considered as not able to knowingly and thoughtfu lly oppose or consent to the processing of their data ), employees»
+- Innovative tech example: combining fingerprint and face recognition for access control; some IoT too. `acts/eu-privacy/WP248/III.B.a-criterion-8`
+  - Who: Controllers
+  - Law: WP29 Guidelines on DPIA, WP248 rev.01, III.B.a criterion 8 · [authority](https://ec.europa.eu/newsroom/article29/document.cfm?doc_id=47711), read 2026-12-29
+  - «like combining use of finger print and face recogni tion for improve d physical access control»
+- Likely no DPIA: a generic daily newsletter; an e-commerce site showing ads with limited profiling on its own site. `acts/eu-privacy/WP248/examples-table`
+  - Who: Controllers
+  - Law: WP29 Guidelines on DPIA, WP248 rev.01, examples table · [authority](https://ec.europa.eu/newsroom/article29/document.cfm?doc_id=47711), read 2026-12-29
+  - «An e-commerce website displaying adverts for vintage car parts involving limited profiling based on items viewed or purchased on its own website.»
+- When unsure, do a DPIA. `acts/eu-privacy/WP248/III.B.a#3`
+  - Who: Controllers
+  - Law: WP29 Guidelines on DPIA, WP248 rev.01, III.B.a · [authority](https://ec.europa.eu/newsroom/article29/document.cfm?doc_id=47711), read 2026-12-29
+  - «In cases where it is not clear whether a DPIA is required, the WP29 recommends that a DPIA is carried out nonetheless»
+- Patient or client data of an individual doctor or lawyer is not large scale; no mandatory DPIA then. `acts/eu-privacy/GDPR-recitals/recital-91`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679, recitals (as published), recital 91 · [official text](http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «The processing of personal data should not be considered to be on a large scale if the processing concerns personal data from patients or clients by an individual physician, other health care professional or lawyer.»
+- Minimum content: description and purposes, necessity and proportionality, risks, measures. `acts/eu-privacy/GDPR/35(7)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 35(7) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «an assessment of the necessity and proportionality of the processing operations in relation to the purposes»
+- Ask the DPO, seek data subjects' views where appropriate, review when risk changes. `acts/eu-privacy/GDPR/35(2)-(9)-(11)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 35(2), (9), (11) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «the controller shall carry out a review to assess if processing is performed in accordance with the data protection impact assessment at least when there is a change of the risk»
+- Authorities may also publish lists of processing needing no DPIA. `acts/eu-privacy/GDPR/35(5)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 35(5) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «may also establish and make public a list of the kind of processing operations for which no data protection impact assessment is required»
+- Where processing rests on a legal obligation or public task whose law already had an impact assessment, paragraphs 1-7 may not apply. `acts/eu-privacy/GDPR/35(10)`
+  - Who: Controllers on legal-obligation or public-task basis
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 35(10) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «a general impact assessment in the context of the adoption of that legal basis, paragraphs 1 to 7 shall not apply»
+- One DPIA may cover a set of similar processing operations with similar high risks. `acts/eu-privacy/GDPR/35(1)-last-sentence`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 35(1) last sentence · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «A single assessment may address a set of similar processing operations that present similar high risks.»
+
+## prior-consultation
+
+- Consult the authority before processing if the DPIA shows high risk without mitigating measures. `acts/eu-privacy/GDPR/36(1)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 36(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «The controller shall consult the supervisory authority prior to processing where a data protection impact assessment under Article 35 indicates that the processing would result in a high risk»
+- If the authority thinks the planned processing would break the GDPR, it advises in writing within 8 weeks, or 14 in complex cases. The clock can stop while it waits for information it asked for. `acts/eu-privacy/GDPR/36(2)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 36(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «within period of up to eight weeks of receipt of the request for consultation, provide written advice to the controller»
+- In practice consult when residual risk stays high. `acts/eu-privacy/WP248/III.E`
+  - Who: Controllers
+  - Law: WP29 Guidelines on DPIA, WP248 rev.01, III.E · [authority](https://ec.europa.eu/newsroom/article29/document.cfm?doc_id=47711), read 2026-12-29
+  - «Whenever the data controller cannot find sufficient measures to reduce the risks to an acceptable level (i.e. the residual risks are still high), consultation with the supervisory authority is required»
+- Send the authority: who is responsible for what, the purposes and means, the safeguards, the DPO's contact, the DPIA, and anything else it asks for. `acts/eu-privacy/GDPR/36(3)`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 36(3) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «the respective responsibilities of the controller, joint controllers and processors involved in the processing»
+
+## dpo
+
+- Public authorities and bodies (not courts acting judicially) must appoint a DPO. `acts/eu-privacy/GDPR/37(1)(a)`
+  - Who: Public sector
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 37(1)(a) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «the processing is carried out by a public authority or body, except for courts acting in their judicial capacity»
+- DPO mandatory if core activities require regular and systematic monitoring of people on a large scale. `acts/eu-privacy/GDPR/37(1)(b)`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 37(1)(b) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «the core activities of the controller or the processor consist of processing operations which, by virtue of their nature, their scope and/or their purposes, require regular and systematic monitoring of data subjects on a large scale»
+- DPO mandatory if core activities are large-scale processing of special categories or criminal data. `acts/eu-privacy/GDPR/37(1)(c)`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 37(1)(c) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «the core activities of the controller or the processor consist of processing on a large scale of special categories of data pursuant to Article 9»
+  - Note: Either kind is enough: the corrigendum of 23 May 2018 replaced 'and' with 'or'.
+- Outside those cases a DPO is voluntary, unless EU or national law requires it: check national thresholds. `acts/eu-privacy/GDPR/37(4)`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 37(4) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «the controller or processor or associations and other bodies representing categories of controllers or processors may or, where required by Union or Member State law shall, designate a data protection officer»
+  - Note: There is no employee-count threshold in the GDPR itself.
+- Core activities are key operations, including data processing inseparable from them (a hospital's records). Payroll and IT support are ancillary. `acts/eu-privacy/WP243/2.1.2`
+  - Who: Controllers and processors
+  - Law: WP29 Guidelines on Data Protection Officers, WP243 rev.01 (endorsed by the EDPB), 2.1.2 · [authority](https://ec.europa.eu/newsroom/article29/document.cfm?doc_id=44100), read 2026-12-29
+  - «‘Core activities’ can be considered as the key operations necessary to achieve the controller’s or processor’s goals.»
+- Large scale has no fixed number: weigh number of people, volume and range of data, duration, geographic reach. `acts/eu-privacy/WP243/2.1.3`
+  - Who: Controllers and processors
+  - Law: WP29 Guidelines on Data Protection Officers, WP243 rev.01 (endorsed by the EDPB), 2.1.3 · [authority](https://ec.europa.eu/newsroom/article29/document.cfm?doc_id=44100), read 2026-12-29
+  - «The number of data subjects concerned - either as a specific number or as a proportion of the relevant population»
+- Large scale: hospital patient data, city transit tracking, bank or insurer customers, search-engine behavioural ads, telecom data. Not: a single doctor or lawyer. `acts/eu-privacy/WP243/2.1.3-examples`
+  - Who: Controllers and processors
+  - Law: WP29 Guidelines on Data Protection Officers, WP243 rev.01 (endorsed by the EDPB), 2.1.3 examples · [authority](https://ec.europa.eu/newsroom/article29/document.cfm?doc_id=44100), read 2026-12-29
+  - «processing of personal data for behavioural advertising by a search engine»
+- Regular = ongoing, recurring or periodic. Systematic = by system, plan or strategy. Internet tracking and profiling count, offline too. `acts/eu-privacy/WP243/2.1.4`
+  - Who: Controllers and processors
+  - Law: WP29 Guidelines on Data Protection Officers, WP243 rev.01 (endorsed by the EDPB), 2.1.4 · [authority](https://ec.europa.eu/newsroom/article29/document.cfm?doc_id=44100), read 2026-12-29
+  - «clearly includes all forms of tracking and profiling on the internet, including for the purposes of behavioural advertising»
+- Examples: email retargeting, scoring, fraud prevention, app location tracking, loyalty programmes, wearable fitness and health monitoring, CCTV, connected devices. `acts/eu-privacy/WP243/2.1.4-examples`
+  - Who: Controllers and processors
+  - Law: WP29 Guidelines on Data Protection Officers, WP243 rev.01 (endorsed by the EDPB), 2.1.4 examples · [authority](https://ec.europa.eu/newsroom/article29/document.cfm?doc_id=44100), read 2026-12-29
+  - «location tracking , for example, by mobile apps ; loyalty programs ; behavioural advertising; monitoring of wellness, fitness and health data via wearable devices»
+- A processor may need a DPO even if its small clients do not (e.g. an analytics provider serving many small shops). `acts/eu-privacy/WP243/2.2`
+  - Who: Processors
+  - Law: WP29 Guidelines on Data Protection Officers, WP243 rev.01 (endorsed by the EDPB), 2.2 · [authority](https://ec.europa.eu/newsroom/article29/document.cfm?doc_id=44100), read 2026-12-29
+  - «The processor must therefore designate a DPO under Article 37 (1)(b).»
+- Unless obviously not needed, document the DPO assessment and update it for new services. `acts/eu-privacy/WP243/2.1`
+  - Who: Controllers and processors
+  - Law: WP29 Guidelines on Data Protection Officers, WP243 rev.01 (endorsed by the EDPB), 2.1 · [authority](https://ec.europa.eu/newsroom/article29/document.cfm?doc_id=44100), read 2026-12-29
+  - «document the internal analysis carried out to determine whether or not a DPO is to be appointed»
+- A voluntary DPO is subject to all DPO rules; do not call someone DPO otherwise. `acts/eu-privacy/WP243/2.1#2`
+  - Who: Controllers and processors
+  - Law: WP29 Guidelines on Data Protection Officers, WP243 rev.01 (endorsed by the EDPB), 2.1 · [authority](https://ec.europa.eu/newsroom/article29/document.cfm?doc_id=44100), read 2026-12-29
+  - «the requirements under Articles 37 to 39 will apply to his or her designation, position and tasks as if the designation had been mandatory»
+- Publish the DPO's contact details and give them to the authority. `acts/eu-privacy/GDPR/37(7)`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 37(7) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «The controller or the processor shall publish the contact details of the data protection officer and communicate them to the supervisory authority.»
+- Involve the DPO in time, give resources, no instructions on tasks, no penalty for doing them, report to top management. `acts/eu-privacy/GDPR/38(1)-(3)`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 38(1)-(3) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «He or she shall not be dismissed or penalised by the controller or the processor for performing his tasks.»
+- Minimum tasks: advise, monitor compliance, advise on DPIAs, cooperate with and be contact for the authority. `acts/eu-privacy/GDPR/39(1)`
+  - Who: DPOs
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 39(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «to inform and advise the controller or the processor and the employees who carry out processing of their obligations»
+- National law may require just cause to dismiss an employee DPO, even for reasons unrelated to DPO tasks. `acts/eu-privacy/C-453-21/operative-part-1`
+  - Who: Employers
+  - Law: Court of Justice of the EU, C-453/21 X-FAB Dresden, 9 February 2023, operative part 1 · [court](http://publications.europa.eu/resource/cellar/93889c5b-a85a-11ed-b508-01aa75ed71a1.0006.05/DOC_1), read 2026-12-29
+  - «solely where there is just cause, even if the dismissal is not related to the performance of that officer’s tasks»
+- Several public authorities may share one DPO. `acts/eu-privacy/GDPR/37(3)`
+  - Who: Public sector
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 37(3) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «a single data protection officer may be designated for several such authorities or bodies, taking account of their organisational structure and size»
+- Anyone can contact the DPO about their data and rights, and the DPO is bound by secrecy. `acts/eu-privacy/GDPR/38(4)-(5)`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 38(4)-(5) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «Data subjects may contact the data protection officer with regard to all issues related to processing of their personal data»
+
+## dpo-who-can-be
+
+- Choose the DPO for professional qualities and expert knowledge of data protection law and practice. The GDPR names no certificate. `acts/eu-privacy/GDPR/37(5)`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 37(5) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «designated on the basis of professional qualities and, in particular, expert knowledge of data protection law and practices and the ability to fulfil the tasks referred to in Article 39»
+- The DPO can be an employee or an outside person working under a service contract. `acts/eu-privacy/GDPR/37(6)`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 37(6) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «may be a staff member of the controller or processor, or fulfil the tasks on the basis of a service contract»
+- A group may share one DPO if easily accessible from each establishment. `acts/eu-privacy/GDPR/37(2)`
+  - Who: Groups
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 37(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «A group of undertakings may appoint a single data protection officer provided that a data protection officer is easily accessible from each establishment.»
+- The DPO may have other duties only if they cause no conflict of interest. `acts/eu-privacy/GDPR/38(6)`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 38(6) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «The data protection officer may fulfil other tasks and duties. The controller or processor shall ensure that any such tasks and duties do not result in a conflict of interests.»
+- Usually conflicted: CEO, COO, CFO, chief medical officer, heads of marketing, HR or IT, or anyone deciding purposes and means. `acts/eu-privacy/WP243/3.5`
+  - Who: Controllers and processors
+  - Law: WP29 Guidelines on Data Protection Officers, WP243 rev.01 (endorsed by the EDPB), 3.5 · [authority](https://ec.europa.eu/newsroom/article29/document.cfm?doc_id=44100), read 2026-12-29
+  - «conflicting positions within the organisation may include senior management positions»
+- Tasks that make the DPO determine purposes and methods of processing can be a conflict; judged case by case. `acts/eu-privacy/C-453-21/operative-part-2`
+  - Who: Controllers and processors
+  - Law: Court of Justice of the EU, C-453/21 X-FAB Dresden, 9 February 2023, operative part 2 · [court](http://publications.europa.eu/resource/cellar/93889c5b-a85a-11ed-b508-01aa75ed71a1.0006.05/DOC_1), read 2026-12-29
+  - «which would result in him or her determining the objectives and methods of processing personal data»
+- WP29 recommends that the DPO be located in the EU, even if the company is not. For a company with no EU establishment, a DPO outside may work better. `acts/eu-privacy/WP243/2.4`
+  - Who: Controllers and processors
+  - Law: WP29 Guidelines on Data Protection Officers, WP243 rev.01 (endorsed by the EDPB), 2.4 · [authority](https://ec.europa.eu/newsroom/article29/document.cfm?doc_id=44100), read 2026-12-29
+  - «the WP29 recommends that the DPO be located within the European Union»
+
+## codes-certification
+
+- Approved codes and certifications help demonstrate compliance; they do not replace it. `acts/eu-privacy/GDPR/24(3)-40`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 24(3), 40 · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «Adherence to approved codes of conduct as referred to in Article 40 or approved certification mechanisms as referred to in Article 42 may be used as an element by which to demonstrate compliance»
+- Certification is voluntary and does not reduce responsibility. `acts/eu-privacy/GDPR/42(3)-(4)`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 42(3)-(4) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «A certification pursuant to this Article does not reduce the responsibility of the controller or the processor for compliance with this Regulation»
+- A certificate lasts at most three years, renewable. `acts/eu-privacy/GDPR/42(7)`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 42(7) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «Certification shall be issued to a controller or processor for a maximum period of three years»
+
+## transfers
+
+- Personal data may leave the EEA, and be passed on from there, only under the conditions of Chapter V: an adequacy decision, safeguards such as standard clauses, or a narrow exception. `acts/eu-privacy/GDPR/44`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 44 · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «Any transfer of personal data which are undergoing processing or are intended for processing after transfer to a third country or to an international organisation shall take place only if»
+- Transfer to a country with a Commission adequacy decision needs no authorisation. `acts/eu-privacy/GDPR/45(1)`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 45(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «Such a transfer shall not require any specific authorisation.»
+- With no adequacy decision, use safeguards such as the Commission's standard clauses, binding corporate rules, an approved code or certification. People must keep enforceable rights and effective remedies. `acts/eu-privacy/GDPR/46(1)-(2)`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 46(1)-(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «standard data protection clauses adopted by the Commission in accordance with the examination procedure referred to in Article 93(2)»
+- The 2021 transfer clauses are for importers whose processing is NOT itself subject to GDPR. `acts/eu-privacy/Commission-2021-914/1(1)`
+  - Who: Exporters and importers
+  - Law: Commission Implementing Decision (EU) 2021/914 (transfer SCCs), art 1(1) · [official text](http://publications.europa.eu/resource/cellar/55862dbf-c72b-11eb-a925-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «to a controller or (sub-)processor whose processing of the data is not subject to that Regulation (data importer)»
+  - Note: For an importer already under the GDPR the Commission says it is preparing another set (its Q&A on the clauses). None was found on 2026-12-29: ask a lawyer.
+- Using standard clauses, check the third country's public authority access: protection must be essentially equivalent. `acts/eu-privacy/C-311-18/operative-part-2`
+  - Who: Data exporters
+  - Law: Court of Justice of the EU, C-311/18 Schrems II, 16 July 2020, operative part 2 · [court](http://publications.europa.eu/resource/cellar/c93f72bb-c749-11ea-adf7-01aa75ed71a1.0001.05/DOC_1), read 2026-12-29
+  - «a level of protection essentially equivalent to that guaranteed within the European Union by that regulation»
+- US transfers are adequate only to organisations on the Data Privacy Framework List. `acts/eu-privacy/Commission-2023-1795/1`
+  - Who: Transfers to US organisations
+  - Law: Commission Implementing Decision (EU) 2023/1795 (EU-US Data Privacy Framework), art 1 · [official text](http://publications.europa.eu/resource/cellar/abb0ba05-5750-11ee-9220-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «the United States ensures an adequate level of protection for personal data transferred from the Union to organisations in the United States that are included in the ‘Data Privacy Framework List’»
+- The General Court dismissed the action to annul the Data Privacy Framework. `acts/eu-privacy/T-553-23/operative-part-1`
+  - Who: Transfers to US organisations
+  - Law: Court of Justice of the EU, T-553/23 Latombe v Commission (General Court), 3 September 2025, operative part 1 · [court](http://publications.europa.eu/resource/cellar/83e7b287-88a0-11f0-9af8-01aa75ed71a1.0008.05/DOC_1), read 2026-12-29
+  - «Dismisses the action; 2. Orders Mr Philippe Latombe to bear his own costs»
+- An appeal against that judgment was brought on 31 October 2025 and was pending when read. `acts/eu-privacy/C-703-25/notice-of-appeal`
+  - Who: Transfers to US organisations
+  - Law: Appeal C-703/25 P Latombe v Commission (OJ C/2025/6610), notice of appeal · [official text](http://publications.europa.eu/resource/cellar/b0741381-defb-11f0-8439-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «Appeal brought on 31 October 2025 by Philippe Latombe against the judgment of the General Court»
+  - Note: No judgment on the appeal found on 2026-12-29.
+- After the US Supreme Court ruling on FTC removal protection, the EDPB asked the Commission to assess whether the Data Privacy Framework is affected. It remains in force. `acts/eu-privacy/edpb-letter-to-the-commission-of/letter`
+  - Who: Transfers to US organisations
+  - Law: EDPB letter to the Commission of 31 July 2026 on Trump v. Slaughter, letter · [authority](https://www.edpb.europa.eu/system/files/2026-08/edpb_letter_20260731_us_supremecourt_judgment_trump_v_slaughter_en.pdf), read 2026-12-29
+  - «the EDPB asks the European Commission to closely assess whether this development affects the functioning of Commission Implementing Decision EU 2023/1795»
+- Without adequacy or safeguards only narrow exceptions (e.g. informed explicit consent, contract necessity, legal claims). `acts/eu-privacy/GDPR/49(1)`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 49(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «the data subject has explicitly consented to the proposed transfer, after having been informed of the possible risks of such transfers»
+- A foreign court or authority order is not enough by itself; an international agreement is needed, without prejudice to other grounds. `acts/eu-privacy/GDPR/48`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 48 · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «may only be recognised or enforceable in any manner if based on an international agreement»
+- EDPB: a transfer exists when a company under the GDPR sends data, or makes it available, to another company outside the EEA. This includes viewing it remotely, for example for support, and cloud storage there. `acts/eu-privacy/EDPB-05-2021/section-2.2`
+  - Who: Controllers and processors
+  - Law: EDPB Guidelines 05/2021 on what counts as a transfer, v2.0, section 2.2 · [authority](https://www.edpb.europa.eu/system/files/documents/2023-02/edpb_guidelines_05-2021_interplay_between_the_application_of_art3-chapter_v_of_the_gdpr_v2_en_0.pdf), read 2026-12-29
+  - «remote access from a third country (even if it takes place only by means of displaying personal data on a screen»
+  - Note: A company that is itself under the GDPR can still be the receiver of a transfer.
+- EDPB: it is not a transfer when a person in the EU gives data directly to a foreign company, or when your own employee reads company data while travelling abroad. The GDPR's other rules still apply. `acts/eu-privacy/EDPB-05-2021/examples-1-3-and-8`
+  - Who: Controllers and processors
+  - Law: EDPB Guidelines 05/2021 on what counts as a transfer, v2.0, examples 1, 3 and 8 · [authority](https://www.edpb.europa.eu/system/files/documents/2023-02/edpb_guidelines_05-2021_interplay_between_the_application_of_art3-chapter_v_of_the_gdpr_v2_en_0.pdf), read 2026-12-29
+  - «does not qualify as a transfer of personal data, since George is not another controller, but an employee»
+- EDPB: before exporting data, map every transfer, choose the legal tool, check the foreign country's law and practice, add protections if needed, write it all down, and review it regularly. `acts/eu-privacy/EDPB-01-2020/executive-summary`
+  - Who: Data exporters without an adequacy decision
+  - Law: EDPB Recommendations 01/2020 on supplementary measures, v2.0, executive summary · [authority](https://www.edpb.europa.eu/system/files/documents/2021-06/edpb_recommendations_202001vo.2.0_supplementarymeasurestransferstools_en.pdf), read 2026-12-29
+  - «You should conduct this assessment with due diligence and document it thoroughly.»
+  - Note: If no protection works, do not make the transfer.
+- Adequate today: Andorra, Argentina, Brazil, Canada (commercial organisations), Faroe Islands, Guernsey, Israel, Isle of Man, Japan, Jersey, New Zealand, South Korea, Switzerland, United Kingdom, Uruguay, the European Patent Organisation, and US companies in the Data Privacy Framework. `acts/eu-privacy/european-commission-list-of/list-read-on-2026-12-29`
+  - Who: Controllers and processors
+  - Law: European Commission, list of adequacy decisions, list read on 2026-12-29 · [official text](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en), read 2026-12-29
+  - «Republic of Korea … Switzerland … the United Kingdom under the GDPR and the LED … the United States (commercial organisations participating in the EU-US Data Privacy Framework)»
+  - Note: Read the list again before each new transfer: decisions can be repealed or annulled.
+- Brazil has been adequate since January 2026, for transfers to companies subject to its data protection law (LGPD). `acts/eu-privacy/Commission-2026-179/1`
+  - Who: Transfers to Brazil
+  - Law: Commission Implementing Decision (EU) 2026/179 (Brazil), art 1 · [official text](http://publications.europa.eu/resource/cellar/c5ae831f-fbeb-11f0-8da5-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «Brazil ensures an adequate level of protection for personal data transferred from the European Union to controllers and processors in Brazil subject to the General Data Protection Law (LGPD)»
+- The United Kingdom stays adequate until 27 December 2031, unless the decision is extended. `acts/eu-privacy/Commission-2025-2574/2`
+  - Who: Transfers to the United Kingdom
+  - Law: Commission Implementing Decision (EU) 2025/2574, amending Decision (EU) 2021/1772 (United Kingdom), art 2 · [official text](http://publications.europa.eu/resource/cellar/c33195e2-dfa5-11f0-8439-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «This Decision shall expire on 27 December 2031, unless extended in accordance with the procedure referred to in Article 93(2) of Regulation (EU) 2016/679»
+- EDPB: a company that got data under the EU standard clauses may pass it on using the model clauses of the Council of Europe or of the Ibero-American network. `acts/eu-privacy/EDPB-3-2026/statement`
+  - Who: Importers passing data on
+  - Law: EDPB Statement 3/2026 on other model clauses (10 November 2026), statement · [authority](https://www.edpb.europa.eu/system/files/2026-11/edpb_statement_202603_useofothermodelclauses_en.pdf), read 2026-12-29
+  - «entities receiving data under the EU SCCs have also the possibility to rely on»
+  - Note: Only for passing data on. The first export from the EU still needs an EU tool.
+- Binding corporate rules let a group move data to its own companies abroad, but the authority must approve them first and every company must be bound by them. `acts/eu-privacy/GDPR/47(1)`
+  - Who: International groups
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 47(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «are legally binding and apply to and are enforced by every member concerned of the group of undertakings, or group of enterprises engaged in a joint economic activity, including their employees»
+- EDPB: before answering a foreign authority's request for data, check two things: a legal basis under article 6 and a ground for transfer under Chapter V. A processor must tell its controller first. `acts/eu-privacy/EDPB-02-2024/section-5`
+  - Who: Controllers and processors in the EU
+  - Law: EDPB Guidelines 02/2024 on article 48, v2.1, section 5 · [authority](https://www.edpb.europa.eu/system/files/documents/2025-06/edpb_guidelines_202402_article48_v2_en.pdf), read 2026-12-29
+  - «first, there must be a legal basis for the data processing together with all relevant provisions of the GDPR; and secondly, the provisions of Chapter V must be complied with»
+- *Opinion, not law.* Does Trump v. Slaughter end the EU-US Data Privacy Framework? Sabra Ibnouthen (KU Leuven CiTiP (researcher), 2026-10-13): It does not change transfers overnight: the framework stays until repealed or annulled, though the FTC independence assumption is in question. Against: Youp Drukker, https://solv.nl/en/blog/how-much-longer-will-the-data-privacy-framework-hold-up/. [Trump v. Slaughter and the EU-US Data Privacy Framework: Schrems III in the making?](https://www.law.kuleuven.be/citip/blog/trump-v-slaughter-and-the-eu-us-data-privacy-framework-schrems-iii-in-the-making/)
+- *Opinion, not law.* Will the Data Privacy Framework survive, and are standard clauses a fallback? Youp Drukker (SOLV Attorneys, 2026-07-03): Expects withdrawal or successful challenge, and doubts a transfer impact assessment for the US can still come out positive. Against: Sabra Ibnouthen, KU Leuven CiTiP (more cautious). [How much longer will the Data Privacy Framework hold up?](https://solv.nl/en/blog/how-much-longer-will-the-data-privacy-framework-hold-up/)
+
+## fines
+
+- Up to EUR 10 000 000 or 2 % of worldwide annual turnover, whichever higher: controller and processor duties (Arts 8, 11, 25-39, 42, 43). `acts/eu-privacy/GDPR/83(4)`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 83(4) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «administrative fines up to 10 000 000 EUR, or in the case of an undertaking, up to 2 % of the total worldwide annual turnover of the preceding financial year, whichever is higher»
+- Up to EUR 20 000 000 or 4 % of worldwide annual turnover, whichever is higher, for breaking the basic principles, the consent rules, people's rights or the transfer rules. `acts/eu-privacy/GDPR/83(5)`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 83(5) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «administrative fines up to 20 000 000 EUR, or in the case of an undertaking, up to 4 % of the total worldwide annual turnover of the preceding financial year, whichever is higher»
+- The maximum fine is a percentage of the worldwide turnover of the whole economic group, not only of the company that broke the rule. It is a ceiling: the actual fine must still be effective, proportionate and dissuasive. `acts/eu-privacy/C-383-23/operative-part`
+  - Who: Groups
+  - Law: Court of Justice of the EU, C-383/23 ILVA, 13 February 2025, operative part · [court](http://publications.europa.eu/resource/cellar/525d3ba3-e9ec-11ef-b5e9-01aa75ed71a1.0006.05/DOC_1), read 2026-12-29
+  - «the maximum amount of the fine is to be determined on the basis of a percentage of the undertaking’s total worldwide annual turnover»
+- A fine needs intent or negligence; no need to attribute it to a named person first. `acts/eu-privacy/C-807-21/operative-part-1-2`
+  - Who: Companies
+  - Law: Court of Justice of the EU, C-807/21 Deutsche Wohnen, 5 December 2023, operative part 1-2 · [court](http://publications.europa.eu/resource/cellar/ccaa8d05-9350-11ee-8aa6-01aa75ed71a1.0006.05/DOC_1), read 2026-12-29
+  - «intentionally or negligently committed an infringement referred to in Article 83(4) to (6)»
+- A controller can be fined for processing its processor performs on its behalf, unless the processor went outside the mandate. `acts/eu-privacy/C-683-21/operative-part-4`
+  - Who: Controllers
+  - Law: Court of Justice of the EU, C-683/21, 5 December 2023, operative part 4 · [court](http://publications.europa.eu/resource/cellar/cb653bc3-9350-11ee-8aa6-01aa75ed71a1.0011.05/DOC_1), read 2026-12-29
+  - «such a fine may be imposed on a controller in respect of personal data processing operations performed by a processor on behalf of that controller»
+- Authorities start from infringement class, seriousness and turnover, then adjust; no precise prediction possible. `acts/eu-privacy/EDPB-04-2022/executive-summary`
+  - Who: Companies
+  - Law: EDPB Guidelines 04/2022 on calculation of fines, v2.1, executive summary · [authority](https://www.edpb.europa.eu/system/files/2023-06/edpb_guidelines_042022_calculationofadministrativefines_en.pdf), read 2026-12-29
+  - «the final amount of the fine depends on all the circumstances of the case»
+- Authorities can warn, order compliance, ban processing and suspend data flows, not only fine. `acts/eu-privacy/GDPR/58(2)`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 58(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «to impose a temporary or definitive limitation including a ban on processing»
+- With cross-border processing, the authority of the main establishment leads and is the sole interlocutor. `acts/eu-privacy/GDPR/56(1)-56(6)`
+  - Who: EU-established businesses
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 56(1), 56(6) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «The lead supervisory authority shall be the sole interlocutor of the controller or processor for the cross-border processing»
+- Cross-border cases from 2 April 2027: the lead authority has 15 months, from confirming that it is competent, to submit a draft decision. One extension of up to 12 months for complex cases; 12 months in the simple cooperation procedure. **[adopted, applies 2027-04-02]** `acts/eu-privacy/regulation-eu-2025-2518-gdpr/12(1)-art-37(2)`
+  - Who: Cross-border cases
+  - Law: Regulation (EU) 2025/2518 (GDPR procedural rules), art 12(1), art 37(2) · [official text](http://publications.europa.eu/resource/cellar/96d99c7a-d704-11f0-8da2-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «shall submit a draft decision pursuant to Article 60(3) of Regulation (EU) 2016/679 within 15 months»
+- It covers investigations opened, or complaints lodged, after 2 April 2027. **[adopted, applies 2027-04-02]** `acts/eu-privacy/regulation-eu-2025-2518/36`
+  - Who: Cross-border cases
+  - Law: Regulation (EU) 2025/2518, art 36 · [official text](http://publications.europa.eu/resource/cellar/96d99c7a-d704-11f0-8da2-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «Chapters III and IV shall apply to ex officio investigations opened after 2 April 2027 and to complaint-based investigations where the complaint was lodged after 2 April 2027.»
+- People may complain to an authority where they live or work, and sue where the company is established or where they live. `acts/eu-privacy/GDPR/77(1)-79(2)`
+  - Who: Data subjects
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 77(1), 79(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «such proceedings may be brought before the courts of the Member State where the data subject has his or her habitual residence»
+- Fine amount weighs gravity, duration, intent, mitigation, measures, history, cooperation, data categories and how the authority learned of it. `acts/eu-privacy/GDPR/83(2)`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 83(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «the manner in which the infringement became known to the supervisory authority, in particular whether, and if so to what extent, the controller or processor notified the infringement»
+- Each country may add its own penalties, especially for breaches that GDPR fines do not cover: check national law. `acts/eu-privacy/GDPR/84(1)`
+  - Who: All
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 84(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «Member States shall lay down the rules on other penalties applicable to infringements of this Regulation»
+- Cooperate with the authority on request. `acts/eu-privacy/GDPR/31`
+  - Who: Controllers, processors and representatives
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 31 · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «shall cooperate, on request, with the supervisory authority in the performance of its tasks»
+- Ignoring an authority's order can cost up to EUR 20 000 000 or 4 % of worldwide annual turnover, whichever is higher. `acts/eu-privacy/GDPR/83(5)(e)-83(6)`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 83(5)(e), 83(6) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «Non-compliance with an order by the supervisory authority»
+- If the same or linked operations break several rules, the total fine cannot exceed the maximum set for the most serious breach. `acts/eu-privacy/GDPR/83(3)`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 83(3) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «the total amount of the administrative fine shall not exceed the amount specified for the gravest infringement»
+- The authority can order you to hand over any information it needs, carry out audits, and get access to your data, equipment and premises. `acts/eu-privacy/GDPR/58(1)`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 58(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «to obtain, from the controller and the processor, access to all personal data and to all information necessary for the performance of its tasks»
+- A person can sue the authority if it does not handle a complaint or gives no news within three months. `acts/eu-privacy/GDPR/78(2)`
+  - Who: Data subjects
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 78(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «does not handle a complaint or does not inform the data subject within three months on the progress or outcome of the complaint»
+- A person can complain to the authority and sue in court about the same matter: the authority cannot drop the complaint only because a court case is open. `acts/eu-privacy/C-414-24/operative-part`
+  - Who: Controllers, data subjects
+  - Law: Court of Justice of the EU, C-414/24, 18 June 2026, operative part · [court](http://publications.europa.eu/resource/cellar/f7bc5f2a-6b02-11f1-ae88-01aa75ed71a1.0010.01/DOC_1), read 2026-12-29
+  - «from rejecting that complaint on the sole ground that judicial proceedings under Article 79(1) thereof, and concerning the same subject matter, have already been brought»
+- In cross-border cases, a complaint about a rights request can be closed early if you show that the problem is fixed and the person does not object within four weeks. **[adopted, applies 2027-04-02]** `acts/eu-privacy/regulation-eu-2025-2518-gdpr/5`
+  - Who: Cross-border cases
+  - Law: Regulation (EU) 2025/2518 (GDPR procedural rules), art 5 · [official text](http://publications.europa.eu/resource/cellar/96d99c7a-d704-11f0-8da2-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «based on supporting evidence, that the alleged infringement has been brought to an end, that supervisory authority shall consider the complaint devoid of purpose»
+- In cross-border cases, the person must first have sent the rights request to the company before complaining to the authority about it. **[adopted, applies 2027-04-02]** `acts/eu-privacy/regulation-eu-2025-2518-gdpr/4(3)`
+  - Who: Cross-border cases
+  - Law: Regulation (EU) 2025/2518 (GDPR procedural rules), art 4(3) · [official text](http://publications.europa.eu/resource/cellar/96d99c7a-d704-11f0-8da2-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «where a complaint relates to the exercise of a right of the data subject that relies on the data subject concerned making a request to the controller, that request shall be made to the controller before»
+
+## damages
+
+- Anyone harmed, financially or not, can claim compensation. The controller answers for its processing. A processor answers only for breaking processor duties or acting outside the controller's instructions. Both escape by proving they are in no way responsible. `acts/eu-privacy/GDPR/82(1)-(3)`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 82(1)-(3) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «A controller or processor shall be exempt from liability under paragraph 2 if it proves that it is not in any way responsible for the event giving rise to the damage.»
+- An infringement alone gives no damages; but there is no seriousness threshold for non-material harm. `acts/eu-privacy/C-300-21/operative-part-1-2`
+  - Who: Data subjects
+  - Law: Court of Justice of the EU, C-300/21 Österreichische Post, 4 May 2023, operative part 1-2 · [court](http://publications.europa.eu/resource/cellar/b3fcbc6d-ea58-11ed-a05c-01aa75ed71a1.0006.05/DOC_1), read 2026-12-29
+  - «the mere infringement of the provisions of that regulation is not sufficient to confer a right to compensation»
+- Fear that leaked data will be misused can itself be damage to compensate, but the person must prove it is real and well founded. `acts/eu-privacy/C-340-21/operative-part-6`
+  - Who: Controllers
+  - Law: Court of Justice of the EU, C-340/21, 14 December 2023, operative part 6 · [court](http://publications.europa.eu/resource/cellar/4ee050f1-9a62-11ee-b164-01aa75ed71a1.0007.05/DOC_1), read 2026-12-29
+  - «the fear experienced by a data subject with regard to a possible misuse of his or her personal data by third parties as a result of an infringement of that regulation is capable, in itself, of constituting ‘non-material damage’»
+  - Note: A purely hypothetical risk is not enough: C-687/21, operative part 5, denied damages where the stranger never read the document.
+- Fear or annoyance from unauthorised sharing can be damage if proven; the controller's degree of fault does not change the amount. `acts/eu-privacy/C-655-23/operative-part-2-3`
+  - Who: Controllers
+  - Law: Court of Justice of the EU, C-655/23 Quirin Privatbank, 4 September 2025, operative part 2-3 · [court](http://publications.europa.eu/resource/cellar/3b686325-896e-11f0-9af8-01aa75ed71a1.0005.01/DOC_1), read 2026-12-29
+  - «precluding the degree of fault on the part of the controller from being taken into account for the purpose of assessing the compensation»
+- Breaching the access right can itself give a right to compensation. `acts/eu-privacy/C-526-24/operative-part-2`
+  - Who: Controllers
+  - Law: Court of Justice of the EU, C-526/24, 19 March 2026, operative part 2 · [court](http://publications.europa.eu/resource/cellar/4e4876f7-237a-11f1-8c3a-01aa75ed71a1.0010.01/DOC_1), read 2026-12-29
+  - «conferring on the data subject a right to compensation for the damage resulting from an infringement of the right of access»
+- When several companies are responsible for the same harm, each one must pay all of it to the person, and can then claim the others' share from them. `acts/eu-privacy/GDPR/82(4)-(5)`
+  - Who: Controllers and processors
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 82(4)-(5) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «each controller or processor shall be held liable for the entire damage in order to ensure effective compensation of the data subject»
+- The controller does not escape liability just by saying that an employee made the mistake. `acts/eu-privacy/C-741-21/operative-part-2`
+  - Who: Controllers
+  - Law: Court of Justice of the EU, C-741/21 juris, 11 April 2024, operative part 2 · [court](http://publications.europa.eu/resource/cellar/bf026a15-f7e2-11ee-a251-01aa75ed71a1.0010.05/DOC_1), read 2026-12-29
+  - «to claim that the damage in question was caused by the failure of a person acting under his or her authority»
+- The person claiming must prove both the breach of the GDPR and the harm it caused. `acts/eu-privacy/C-687-21/operative-part-4`
+  - Who: Data subjects
+  - Law: Court of Justice of the EU, C-687/21 MediaMarktSaturn, 25 January 2024, operative part 4 · [court](http://publications.europa.eu/resource/cellar/e58dd598-bb66-11ee-b164-01aa75ed71a1.0007.05/DOC_1), read 2026-12-29
+  - «is required to establish not only the infringement of provisions of that regulation, but also that that infringement caused him or her material or non-material damage»
+- Compensation repairs the harm in full; it does not punish. `acts/eu-privacy/C-667-21/operative-part-4`
+  - Who: Controllers and processors
+  - Law: Court of Justice of the EU, C-667/21, 21 December 2023, operative part 4 · [court](http://publications.europa.eu/resource/cellar/e203c171-9fe8-11ee-b164-01aa75ed71a1.0023.05/DOC_1), read 2026-12-29
+  - «must allow the damage actually suffered as a result of the infringement of that regulation to be compensated in its entirety, and not a dissuasive or punitive function»
+- Losing control of one's data, or not knowing whether it was used, can be harm if the person proves it and did not mainly cause it. `acts/eu-privacy/C-526-24/operative-part-3`
+  - Who: Controllers
+  - Law: Court of Justice of the EU, C-526/24 Brillen Rottler, 19 March 2026, operative part 3 · [court](http://publications.europa.eu/resource/cellar/4e4876f7-237a-11f1-8c3a-01aa75ed71a1.0010.01/DOC_1), read 2026-12-29
+  - «the loss of control over his or her personal data or his or her uncertainty as to whether his or her data have been processed, provided that it is demonstrated»
+
+## collective-actions
+
+- People may mandate a qualifying non-profit to complain and sue for them (damages where national law allows). `acts/eu-privacy/GDPR/80(1)`
+  - Who: Data subjects
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 80(1) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «The data subject shall have the right to mandate a not-for-profit body, organisation or association»
+- Member States may let such bodies act without any mandate. `acts/eu-privacy/GDPR/80(2)`
+  - Who: Member States
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 80(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «independently of a data subject's mandate, has the right to lodge, in that Member State, a complaint»
+- National law may let competitors sue for GDPR breaches as unfair commercial practices. `acts/eu-privacy/C-21-23/operative-part-1`
+  - Who: Businesses
+  - Law: Court of Justice of the EU, C-21/23 Lindenapotheke, 4 October 2024, operative part 1 · [court](http://publications.europa.eu/resource/cellar/c3c3e732-8238-11ef-a67d-01aa75ed71a1.0004.05/DOC_1), read 2026-12-29
+  - «confers on competitors of the person allegedly responsible for an infringement of the laws protecting personal data standing to bring proceedings»
+- National law may let consumer associations sue a company over privacy breaches with no mandate from any user. `acts/eu-privacy/C-319-20/operative-part`
+  - Who: Businesses with consumers
+  - Law: Court of Justice of the EU, C-319/20 Meta Platforms Ireland, 28 April 2022, operative part · [court](http://publications.europa.eu/resource/cellar/fe826456-c6d3-11ec-b6f4-01aa75ed71a1.0011.05/DOC_1), read 2026-12-29
+  - «to bring legal proceedings, in the absence of a mandate conferred on it for that purpose and independently of the infringement of specific rights of the data subjects»
+- An unclear or incomplete privacy notice is enough for such an association to sue. `acts/eu-privacy/C-757-22/operative-part`
+  - Who: Businesses with consumers
+  - Law: Court of Justice of the EU, C-757/22 Meta Platforms Ireland, 11 July 2024, operative part · [court](http://publications.europa.eu/resource/cellar/a37e84d1-3f61-11ef-865a-01aa75ed71a1.0005.05/DOC_1), read 2026-12-29
+  - «in a concise, transparent, intelligible and easily accessible form, in clear and plain language, with information relating to the purposes of that data processing and to the recipients of such data»
+  - Note: Where national law allows actions without a mandate (article 80(2)).
+
+## employees
+
+- Member States or collective agreements may set specific employment data rules, including workplace monitoring: check national law. `acts/eu-privacy/GDPR/88(1)-(2)`
+  - Who: Employers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 88(1)-(2) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «with particular regard to the transparency of processing, the transfer of personal data within a group of undertakings, or a group of enterprises engaged in a joint economic activity and monitoring systems at the work place»
+- Special data may be processed for employment and social security duties where law or collective agreement allows with safeguards. `acts/eu-privacy/GDPR/9(2)(b)`
+  - Who: Employers
+  - Law: GDPR, Regulation (EU) 2016/679 (consolidated 2016-05-04), 9(2)(b) · [official text](http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1), read 2026-12-29
+  - «carrying out the obligations and exercising specific rights of the controller or of the data subject in the field of employment and social security and social protection law»
+- EDPB: consent is rarely valid between employer and staff, because employees can hardly refuse. Use it only when saying no has no consequences at all. `acts/eu-privacy/EDPB-05-2020/paras-21-22`
+  - Who: Employers
+  - Law: EDPB Guidelines 05/2020 on consent, v1.1, paras 21-22 · [authority](https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_202005_consent_en.pdf), read 2026-12-29
+  - «the EDPB deems it problematic for employers to process personal data of current or future employees on the basis of consent as it is unlikely to be freely given»
+- National rules and collective agreements on staff data must respect the GDPR's principles, legal bases and limits on sensitive data. Courts can check this in full. `acts/eu-privacy/C-65-23/operative-part-1-2`
+  - Who: Employers
+  - Law: Court of Justice of the EU, C-65/23, 19 December 2024, operative part 1-2 · [court](http://publications.europa.eu/resource/cellar/fbe07f2e-bdec-11ef-91ed-01aa75ed71a1.0005.05/DOC_1), read 2026-12-29
+  - «to comply not only with the requirements arising from Article 88(2) of that regulation, but also with those arising from Article 5, Article 6(1) and Article 9(1) and (2) thereof»
+- WP29: a candidate's public social profile is not free to use. The employer needs a legal ground and may look only at what is necessary and relevant for the job. `acts/eu-privacy/WP29-2-2017/section-5.1`
+  - Who: Employers, recruiters
+  - Law: WP29 Opinion 2/2017 on data processing at work, WP249, section 5.1 · [authority](https://ec.europa.eu/newsroom/article29/document.cfm?doc_id=45631), read 2026-12-29
+  - «employers should not assume that merely because an individual’s social media profile is publicly available they are then allowed to process those data for their own purposes»
+  - Note: WP249 looks at the GDPR but is not on the list the EDPB formally endorsed: national authorities still use it as guidance.
+- WP29: tracking the location of an employee's vehicle outside working hours is unlikely to have a legal basis. `acts/eu-privacy/WP29-2-2017/section-5.7`
+  - Who: Employers
+  - Law: WP29 Opinion 2/2017 on data processing at work, WP249, section 5.7 · [authority](https://ec.europa.eu/newsroom/article29/document.cfm?doc_id=45631), read 2026-12-29
+  - «it is unlikely that there is a legal basis for monitoring the locations of employees’ vehicles outside agreed working hours»
+
+## cookies
+
+- Storing or reading information on a user's device needs consent after clear information about purposes. `acts/eu-privacy/ePrivacy/5(3)`
+  - Who: Websites, apps and service providers
+  - Law: ePrivacy Directive 2002/58/EC (consolidated 2009-12-19), 5(3) · [official text](http://publications.europa.eu/resource/cellar/6def8269-d337-4373-83c1-8c57678fc93f.0006.03/DOC_3), read 2026-12-29
+  - «the storing of information, or the gaining of access to information already stored, in the terminal equipment of a subscriber or user is only allowed on condition that the subscriber or user concerned has given his or her consent»
+  - Note: A directive: the binding rule is each country's transposition.
+- No consent only for transmission, or what is strictly necessary for a service the user explicitly asked for. `acts/eu-privacy/ePrivacy/5(3)-second-sentence`
+  - Who: Websites, apps and service providers
+  - Law: ePrivacy Directive 2002/58/EC (consolidated 2009-12-19), 5(3) second sentence · [official text](http://publications.europa.eu/resource/cellar/6def8269-d337-4373-83c1-8c57678fc93f.0006.03/DOC_3), read 2026-12-29
+  - «as strictly necessary in order for the provider of an information society service explicitly requested by the subscriber or user to provide the service»
+  - Note: A directive: the binding rule is each country's transposition.
+- A pre-ticked box is not consent to cookies. `acts/eu-privacy/C-673-17/operative-part-1`
+  - Who: Websites and apps
+  - Law: Court of Justice of the EU, C-673/17 Planet49, 1 October 2019, operative part 1 · [court](http://publications.europa.eu/resource/cellar/3d6585b3-e42f-11e9-9c4e-01aa75ed71a1.0022.05/DOC_1), read 2026-12-29
+  - «by way of a pre-checked checkbox which the user must deselect to refuse his or her consent»
+- The cookie rule applies whether or not the information is personal data. `acts/eu-privacy/C-673-17/operative-part-2`
+  - Who: Controllers
+  - Law: Court of Justice of the EU, C-673/17 Planet49, 1 October 2019, operative part 2 · [court](http://publications.europa.eu/resource/cellar/3d6585b3-e42f-11e9-9c4e-01aa75ed71a1.0022.05/DOC_1), read 2026-12-29
+  - «are not to be interpreted differently according to whether or not the information stored or accessed on a website user’s terminal equipment is personal data»
+- Cookie information must include duration and whether third parties have access. `acts/eu-privacy/C-673-17/operative-part-3`
+  - Who: Controllers
+  - Law: Court of Justice of the EU, C-673/17 Planet49, 1 October 2019, operative part 3 · [court](http://publications.europa.eu/resource/cellar/3d6585b3-e42f-11e9-9c4e-01aa75ed71a1.0022.05/DOC_1), read 2026-12-29
+  - «includes the duration of the operation of cookies and whether or not third parties may have access to those cookies»
+- EDPB: tracking pixels and tracked links fall within Art 5(3) analysis, not just cookies. `acts/eu-privacy/EDPB-2-2023/section-3.1`
+  - Who: Websites, apps, email senders
+  - Law: EDPB Guidelines 2/2023 on the technical scope of Art 5(3) ePrivacy, v2.0, section 3.1 · [authority](https://www.edpb.europa.eu/system/files/2024-10/edpb_guidelines_202302_technical_scope_art_53_eprivacydirective_v2_en_0.pdf), read 2026-12-29
+  - «A tracking pixel is a hyperlink to a resource , usually an image file, embedded into a piece of content like a website or an email.»
+- EDPB: sending locally processed information back from the device (e.g. to a server) is access covered by Art 5(3). `acts/eu-privacy/EDPB-2-2023/section-3.2`
+  - Who: Apps and SDKs
+  - Law: EDPB Guidelines 2/2023 on the technical scope of Art 5(3) ePrivacy, v2.0, section 3.2 · [authority](https://www.edpb.europa.eu/system/files/2024-10/edpb_guidelines_202302_technical_scope_art_53_eprivacydirective_v2_en_0.pdf), read 2026-12-29
+  - «such an operation (instructed by the entity producing the client-side code distributed on the user terminal equipment) would constitute a ‘gaining of access to information already stored ’»
+- EDPB: collecting a unique identifier (e.g. a hashed email) through client code is access covered by Art 5(3). `acts/eu-privacy/EDPB-2-2023/section-3.5`
+  - Who: Websites and apps
+  - Law: EDPB Guidelines 2/2023 on the technical scope of Art 5(3) ePrivacy, v2.0, section 3.5 · [authority](https://www.edpb.europa.eu/system/files/2024-10/edpb_guidelines_202302_technical_scope_art_53_eprivacydirective_v2_en_0.pdf), read 2026-12-29
+  - «In the context of ‘unique identifier’ collection on websites or mobile applications, the entity collecting is instructing the browser»
+- Commission proposal, not law: device access for personal data would move into the GDPR, with refusal in one click, no new request for six months after a no, and no consent for a few uses such as own audience measurement and security. **[proposal]** `acts/eu-privacy/digital-omnibus-proposal-com/3-new-GDPR-88a`
+  - Who: All
+  - Law: Digital Omnibus proposal, COM(2025) 837 (2025/0360(COD)), art 3, new GDPR 88a · [official text](http://publications.europa.eu/resource/cellar/ebf17714-c56e-11f0-8da2-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
+  - «if the data subject declines a request for consent, the controller shall not make a new request for consent for the same purpose for a period of at least six months»
+  - Note: Proposed on 19 November 2025. The Council wants to keep these rules in the ePrivacy Directive: see the entry on its mandate.
+- Location data (other than traffic data) from public networks or services needs anonymisation or consent, with prior information. `acts/eu-privacy/ePrivacy/9(1)`
+  - Who: Providers of public electronic communications
+  - Law: ePrivacy Directive 2002/58/EC (consolidated 2009-12-19), 9(1) · [official text](http://publications.europa.eu/resource/cellar/6def8269-d337-4373-83c1-8c57678fc93f.0006.03/DOC_3), read 2026-12-29
+  - «such data may only be processed when they are made anonymous, or with the consent of the users or subscribers»
+  - Note: For providers of networks and communication services. An app that reads the phone's own location is judged under article 5(3) and the GDPR. A directive: the binding rule is each country's transposition.
+- EDPB: if the law requires consent to read data from a device, the later use of that personal data normally needs consent too, not legitimate interest. `acts/eu-privacy/https-www-edpb-europa-eu-system/para-114`
+  - Who: Websites, apps, ad tech
+  - Law: https://www.edpb.europa.eu/system/files/2026-11/edpb_guidelines_202401_legitimateinterest_v2_en.pdf, para 114 · [authority](https://www.edpb.europa.eu/system/files/2026-11/edpb_guidelines_202401_legitimateinterest_v2_en.pdf), read 2026-12-29
+  - «consent would likely constitute the appropriate legal basis both for storing and gaining access to information already stored on the user’s device and for the subsequent processing of personal data»
+- Council position, not law: cookie rules would stay in the ePrivacy Directive, with more uses free of consent, and after a refusal no new request for at least four months. Browser signals would be dropped. **[proposal]** `acts/eu-privacy/digital-omnibus-proposal-council/ePrivacy-art-5(3)`
+  - Who: Websites and apps
+  - Law: Digital Omnibus proposal, Council mandate 14756/26 of 22 October 2026, ePrivacy art 5(3) · [official text](https://data.consilium.europa.eu/doc/document/ST-14756-2026-INIT/en/pdf), read 2026-12-29
+  - «If the subscriber or user refuses a request for consent, the provider shall not make a new request for consent for the same purpose for a period of at least four months.»
+  - Note: Agreed on 21 October 2026 for talks with Parliament, which had no position when read. Countries would apply it 24 months after adoption.
+
+## marketing
+
+- Marketing by automated calls, fax, email, SMS or messaging app needs consent before sending. The only exception is for your own customers (article 13(2)). `acts/eu-privacy/ePrivacy/13(1)`
+  - Who: Senders
+  - Law: ePrivacy Directive 2002/58/EC (consolidated 2009-12-19), 13(1) · [official text](http://publications.europa.eu/resource/cellar/6def8269-d337-4373-83c1-8c57678fc93f.0006.03/DOC_3), read 2026-12-29
+  - «for the purposes of direct marketing may be allowed only in respect of subscribers or users who have given their prior consent»
+  - Note: A directive: the binding rule is each country's transposition. The EDPB counts SMS, MMS, RCS and messenger apps as electronic mail (Guidelines 1/2024, para 113).
+- Own-customer exception: the company that lawfully got a customer's address in a sale may email that customer about its own similar products. Offer a free and easy refusal both when you collect the address and in every message. `acts/eu-privacy/ePrivacy/13(2)`
+  - Who: Sellers
+  - Law: ePrivacy Directive 2002/58/EC (consolidated 2009-12-19), 13(2) · [official text](http://publications.europa.eu/resource/cellar/6def8269-d337-4373-83c1-8c57678fc93f.0006.03/DOC_3), read 2026-12-29
+  - «may use these electronic contact details for direct marketing of its own similar products or services provided that customers clearly and distinctly are given the opportunity to object»
+  - Note: A directive: the binding rule is each country's transposition.
+- Other marketing (e.g. live calls): each country chooses opt-in or opt-out. `acts/eu-privacy/ePrivacy/13(3)`
+  - Who: Senders
+  - Law: ePrivacy Directive 2002/58/EC (consolidated 2009-12-19), 13(3) · [official text](http://publications.europa.eu/resource/cellar/6def8269-d337-4373-83c1-8c57678fc93f.0006.03/DOC_3), read 2026-12-29
+  - «the choice between these options to be determined by national legislation»
+  - Note: A directive: the binding rule is each country's transposition.
+- Never disguise the sender or omit a valid stop address. `acts/eu-privacy/ePrivacy/13(4)`
+  - Who: Senders
+  - Law: ePrivacy Directive 2002/58/EC (consolidated 2009-12-19), 13(4) · [official text](http://publications.europa.eu/resource/cellar/6def8269-d337-4373-83c1-8c57678fc93f.0006.03/DOC_3), read 2026-12-29
+  - «which do not have a valid address to which the recipient may send a request that such communications cease»
+  - Note: A directive: the binding rule is each country's transposition.
+- The marketing rules of articles 13(1) and (3) protect every natural person, including people who work for themselves. For companies and other legal persons each country decides. `acts/eu-privacy/ePrivacy/13(5)`
+  - Who: Senders
+  - Law: ePrivacy Directive 2002/58/EC (consolidated 2009-12-19), 13(5) · [official text](http://publications.europa.eu/resource/cellar/6def8269-d337-4373-83c1-8c57678fc93f.0006.03/DOC_3), read 2026-12-29
+  - «Paragraphs 1 and 3 shall apply to subscribers who are natural persons.»
+  - Note: Self-employed people: C-528/25, 19 November 2026. A directive: the binding rule is each country's transposition.
+- A free account can count as a sale for the own-customer exception when it is there to sell a paid product, as with a publisher that gives some articles free and sells the rest. Its newsletter is then direct marketing. `acts/eu-privacy/C-654-23/operative-part-1`
+  - Who: Freemium publishers and similar
+  - Law: Court of Justice of the EU, C-654/23 Inteligo Media, 13 November 2025, operative part 1 · [court](http://publications.europa.eu/resource/cellar/efe59dec-c073-11f0-a612-01aa75ed71a1.0006.05/DOC_1), read 2026-12-29
+  - «is obtained by the publisher of an online publication ‘in the context of the sale of a product or a service’»
+  - Note: The free account counted because it promoted the paid content (paras 54 to 56). A service with nothing to sell was not decided.
+- Where the soft opt-in applies, no separate GDPR Art 6 basis is needed. `acts/eu-privacy/C-654-23/operative-part-2`
+  - Who: Senders
+  - Law: Court of Justice of the EU, C-654/23 Inteligo Media, 13 November 2025, operative part 2 · [court](http://publications.europa.eu/resource/cellar/efe59dec-c073-11f0-a612-01aa75ed71a1.0006.05/DOC_1), read 2026-12-29
+  - «the conditions for lawful processing laid down in Article 6(1) of that regulation are not applicable»
+  - Note: Only for sending the message under article 13(2). Notice, security, objection and any other use of the address still follow the GDPR.
+- Direct marketing may be a legitimate interest; it is not automatic. `acts/eu-privacy/GDPR-recitals/recital-47`
+  - Who: Controllers
+  - Law: GDPR, Regulation (EU) 2016/679, recitals (as published), recital 47 · [official text](http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «The processing of personal data for direct marketing purposes may be regarded as carried out for a legitimate interest.»
+- EDPB: direct marketing does not automatically qualify as legitimate interest. `acts/eu-privacy/EDPB-1-2024/para-108`
+  - Who: Controllers
+  - Law: EDPB Guidelines 1/2024 on legitimate interest, v2.0 (10 November 2026), para 108 · [authority](https://www.edpb.europa.eu/system/files/2026-11/edpb_guidelines_202401_legitimateinterest_v2_en.pdf), read 2026-12-29
+  - «This does not mean that direct marketing always constitutes a legitimate interest and that it is automatically possible to rely on Article 6(1)(f) GDPR»
+- Ads shown in an email inbox that look like real emails count as email marketing: they need the user's prior, specific consent. `acts/eu-privacy/C-102-20/operative-part-1`
+  - Who: Email providers, advertisers
+  - Law: Court of Justice of the EU, C-102/20 StWL, 25 November 2021, operative part 1 · [court](http://publications.europa.eu/resource/cellar/28a7836c-4dec-11ec-91ac-01aa75ed71a1.0006.05/DOC_1), read 2026-12-29
+  - «the display, in the inbox of an electronic mail service user, of advertising messages in a form similar to that of real emails»
+- EDPB: marketing by SMS, MMS, RCS or messaging app follows the same consent rule as email. `acts/eu-privacy/https-www-edpb-europa-eu-system/para-113`
+  - Who: Senders
+  - Law: https://www.edpb.europa.eu/system/files/2026-11/edpb_guidelines_202401_legitimateinterest_v2_en.pdf, para 113 · [authority](https://www.edpb.europa.eu/system/files/2026-11/edpb_guidelines_202401_legitimateinterest_v2_en.pdf), read 2026-12-29
+  - «direct marketing by email, SMS, MMS, RCS, messenger and other kinds of similar applications can only t ake place with the prior consent of the individual recipient»
+  - Note: The own-customer exception of article 13(2) still applies (para 115).
+- Proposed only: marketing to consumers would leave the ePrivacy Directive and move into the Digital Fairness Act. Article 13 would then cover only businesses. **[proposal]** `acts/eu-privacy/proposal-for-a-directive-com/2-new-ePrivacy-13(7)`
+  - Who: Senders
+  - Law: Proposal for a directive COM(2026) 1110 (2026/0357(COD)), art 2, new ePrivacy 13(7) · [official text](http://publications.europa.eu/resource/cellar/bf26f07a-de86-11f1-ba80-01aa75ed71a1.0001.02/DOC_1), read 2026-12-29
+  - «This Article shall not apply to traders addressing unsolicited communications for direct marketing purposes to users or subscribers who are consumers.»
+  - Note: Proposed in November 2026 together with the Digital Fairness Act, COM(2026) 1100.
+- *Opinion, not law.* What does Inteligo Media change for free accounts and the soft opt-in? Joris Deene (Everest Attorneys (partner), 2025-11-13): The own-customer rule stands on its own and can cover free accounts in a freemium model, against the Belgian authority's advice based on legitimate interest. He warns that wholly free services remain unclear and that it cannot be used if no refusal was offered at sign-up. [May you send direct marketing to users with free accounts?](https://www.ictrechtswijzer.be/en/are-you-allowed-to-send-direct-marketing-to-users-with-a-free-account/)
+
+## cctv
+
+- EDPB: cameras are for cases where milder measures, such as locks, lighting or staff, do not work. Check where and when filming is strictly necessary before you switch it on. `acts/eu-privacy/EDPB-3-2019/paras-25-26`
+  - Who: Gyms, shops, clubs, offices
+  - Law: EDPB Guidelines 3/2019 on video devices, v2.0, paras 25-26 · [authority](https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_201903_video_devices_en_0.pdf), read 2026-12-29
+  - «the controller is obliged to assess where and when video surveillance measures are strictly necessary»
+- EDPB: people do not expect cameras in toilets, saunas, treatment rooms, or places for rest, sport and leisure, fitness rooms included. There their rights will often prevail over your interest. `acts/eu-privacy/EDPB-3-2019/paras-37-38`
+  - Who: Gyms, spas, clubs
+  - Law: EDPB Guidelines 3/2019 on video devices, v2.0, paras 37-38 · [authority](https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_201903_video_devices_en_0.pdf), read 2026-12-29
+  - «such as sitting areas, tables in restaurants, parks, cinemas and fitness facilities»
+  - Note: National law or the national authority may be stricter.
+- EDPB: delete footage after a few days in most cases. The more you go beyond 72 hours, the more reasons you must give. `acts/eu-privacy/EDPB-3-2019/para-121`
+  - Who: Anyone using CCTV
+  - Law: EDPB Guidelines 3/2019 on video devices, v2.0, para 121 · [authority](https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_201903_video_devices_en_0.pdf), read 2026-12-29
+  - «The longer the storage period set (especially when beyond 72 hours), the more argumentation for the legitimacy of the purpose and the necessity of storage has to be provided.»
+  - Note: Some countries set their own limit.
+- EDPB: put the most important information on a sign seen before entering the filmed area, and the rest within easy reach, for example online or at the desk. `acts/eu-privacy/EDPB-3-2019/paras-111-112`
+  - Who: Anyone using CCTV
+  - Law: EDPB Guidelines 3/2019 on video devices, v2.0, paras 111-112 · [authority](https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_201903_video_devices_en_0.pdf), read 2026-12-29
+  - «the most important information should be displayed on the warning sign itself (first layer) while the further mandatory details may be provided by other means (second layer)»
+
+## communications
+
+- Messages and calls are confidential: nobody but the users may read, store or intercept them or their traffic data without consent, unless a law allows it. Technical storage needed for delivery is allowed. `acts/eu-privacy/ePrivacy/5(1)`
+  - Who: Providers of networks and communication services, chat apps included
+  - Law: ePrivacy Directive 2002/58/EC (consolidated 2009-12-19), 5(1) · [official text](http://publications.europa.eu/resource/cellar/6def8269-d337-4373-83c1-8c57678fc93f.0006.03/DOC_3), read 2026-12-29
+  - «they shall prohibit listening, tapping, storage or other kinds of interception or surveillance of communications and the related traffic data by persons other than users, without the consent of the users concerned»
+  - Note: A directive: the binding rule is each country's transposition.
+- A chat inside an app or marketplace counts as a communication service, unless it is only a minor extra, barely used and inseparable from another service. Chat in an online game may be an example. `acts/eu-privacy/directive-eu-2018-1972-european/2(5)-recital-17`
+  - Who: Apps and marketplaces with messages
+  - Law: Directive (EU) 2018/1972 (European Electronic Communications Code), art 2(5), recital 17 · [official text](http://publications.europa.eu/resource/cellar/4bb873d0-01d2-11e9-adde-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «does not include services which enable interpersonal and interactive communication merely as a minor ancillary feature that is intrinsically linked to another service»
+  - Note: The exception is read narrowly. If your chat matters to users on its own, ask a lawyer. A directive: see each country's law.
+- Until 3 April 2028 a messaging provider may scan messages for child sexual abuse material, but only under strict conditions: never on end-to-end encrypted messages, with a DPIA and prior consultation, human review, information to users and reports. `acts/eu-privacy/regulation-eu-2026-1881/3`
+  - Who: Messaging and chat providers
+  - Law: Regulation (EU) 2026/1881, art 3 · [official text](http://publications.europa.eu/resource/cellar/6244f9e9-8a20-11f1-8e61-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
+  - «not applied to interpersonal communications to which end-to-end encryption is, has been or will be applied»
+  - Note: A permission, not a duty. In force since 31 July 2026.

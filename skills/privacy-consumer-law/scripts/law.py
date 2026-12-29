@@ -2,7 +2,8 @@
 """Print one article of a law from its official source, with the link and the date read.
 
   law.py eu 02011L0083-20260927 11a          EU act (CELEX number), article
-  law.py eu 02011L0083-20260927 11a --lang it
+  law.py eu 02011L0083-20260927 11a --lang it          any of the 24 languages of the EU
+  law.py eu 02011L0083-20260927 all          the whole act, recitals and annexes included
   law.py versions 32011L0083                 consolidated versions of an EU act, newest first
   law.py it "decreto.legislativo:2005-09-06;206" 54-bis     Italian law, text in force today
   law.py usc 15 8403                         United States Code, title and section
@@ -25,7 +26,11 @@ from html.parser import HTMLParser
 
 TODAY = datetime.date.today().isoformat()
 BLOCKS = {"p", "div", "br", "tr", "li", "h1", "h2", "h3", "h4", "h5", "h6", "table", "section", "article", "head", "fp", "pre"}
-LANGS = {"en": ("eng", "Article"), "it": ("ita", "Articolo")}
+LANGS = {
+    "bg": ("bul", "Член"), "cs": ("ces", "Článek"), "da": ("dan", "Artikel"), "de": ("deu", "Artikel"), "el": ("ell", "Άρθρο"), "en": ("eng", "Article"), "es": ("spa", "Artículo"), "et": ("est", "Artikkel"),
+    "fi": ("fin", "artikla"), "fr": ("fra", "Article"), "ga": ("gle", "Airteagal"), "hr": ("hrv", "Članak"), "hu": ("hun", "cikk"), "it": ("ita", "Articolo"), "lt": ("lit", "straipsnis"), "lv": ("lav", "pants"),
+    "mt": ("mlt", "Artikolu"), "nl": ("nld", "Artikel"), "pl": ("pol", "Artykuł"), "pt": ("por", "Artigo"), "ro": ("ron", "Articolul"), "sk": ("slk", "Článok"), "sl": ("slv", "Člen"), "sv": ("swe", "Artikel"),
+}
 
 
 class Text(HTMLParser):
@@ -79,28 +84,41 @@ def show(url, edition, found, wanted):
     print(f"SOURCE: {url}\nEDITION: {edition}\nREAD: {TODAY}\n\n" + "\n".join(found))
 
 
+LETTERS = [{"a", "bis", "α", "а"}, {"b", "ter", "β", "б"}, {"c", "quater", "γ", "в"}, {"d", "quinquies", "δ", "г"}, {"e", "sexies", "ε", "д"}, {"f", "septies", "στ", "е"}]
+
+
 def same(text):
     return re.sub(r"[\s-]", "", text).lower()
 
 
+def names(article):
+    """«11a» is «11 bis» in Spanish, French, Italian and Dutch, «11α» in Greek, «11а» in Bulgarian."""
+    number, letter = re.fullmatch(r"(\d*)(.*)", same(article)).groups()
+    return {number + one for group in LETTERS if letter in group for one in group} | {same(article)}
+
+
 def eu(act, article, lang):
     if lang not in LANGS:
-        stop("NOT READ: --lang is en or it")
+        stop(f"NOT READ: --lang is one of {', '.join(LANGS)}")
     code, word = LANGS[lang]
+    title = "(?:Airteagal|Article)" if lang == "ga" else word  # the older acts in Irish keep English parts
     url = f"http://publications.europa.eu/resource/celex/{act}"
     page = lines(fetch(url, {"Accept": "application/xhtml+xml,text/html;q=0.9", "Accept-Language": code}))
-    heading = re.compile(rf"^{word}\s+(\d+\s*-?\s*[a-z]*)$", re.I)
+    edition = "consolidated " + act.rsplit("-", 1)[1] if act.startswith("0") and "-" in act else "as published, without later changes"
+    if article == "all":
+        return show(url, edition, page, act)
+    number = r"(\d+)\s*(?:\.\s?[oº])?[\s.-]*([a-zα-ωа-я]{0,14})\.?"
+    heading = re.compile(rf"^(?:{title}\s+{number}|{number}\s+{title})$", re.I)
     end = re.compile(r"^(CHAPTER|TITLE|SECTION|ANNEX|CAPO|TITOLO|SEZIONE|ALLEGATO)\b")
-    found, inside = [], False
+    found, inside, wanted = [], False, names(article)
     for line in page:
         match = heading.match(line)
         if match:
-            inside = same(match.group(1)) == same(article)
+            inside = same("".join(filter(None, match.groups()))) in wanted
         elif end.match(line):
             inside = False
         if inside:
             found.append(line)
-    edition = "consolidated " + act.rsplit("-", 1)[1] if act.startswith("0") and "-" in act else "as published, without later changes"
     show(url, edition, found, f"{word} {article} in {act}")
 
 

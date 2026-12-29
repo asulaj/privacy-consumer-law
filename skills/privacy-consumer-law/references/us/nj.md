@@ -1,0 +1,752 @@
+# New Jersey
+
+Checked on 2026-12-29. Generated from the data files: do not edit.
+
+Authorities: [New Jersey Office of the Attorney General](https://www.njoag.gov/) (Attorney General: sole enforcer of the privacy act; consumer fraud) · [New Jersey Division of Consumer Affairs](https://www.njconsumeraffairs.gov/) (Rules, data privacy, data broker registry, consumer complaints)
+
+**What surprises here**
+
+- C
+- o
+- m
+- p
+- r
+- e
+- h
+- e
+- n
+- s
+- i
+- v
+- e
+- 
+- p
+- r
+- i
+- v
+- a
+- c
+- y
+- 
+- a
+- c
+- t
+- 
+- i
+- n
+- 
+- f
+- o
+- r
+- c
+- e
+- 
+- s
+- i
+- n
+- c
+- e
+- 
+- J
+- a
+- n
+- u
+- a
+- r
+- y
+- 
+- 2
+- 0
+- 2
+- 5
+- ,
+- 
+- w
+- i
+- t
+- h
+- 
+- a
+- 
+- b
+- a
+- n
+- 
+- o
+- n
+- 
+- t
+- a
+- r
+- g
+- e
+- t
+- e
+- d
+- 
+- a
+- d
+- s
+- 
+- a
+- n
+- d
+- 
+- s
+- a
+- l
+- e
+- 
+- f
+- o
+- r
+- 
+- a
+- g
+- e
+- s
+- 
+- 1
+- 3
+- -
+- 1
+- 6
+- 
+- w
+- i
+- t
+- h
+- o
+- u
+- t
+- 
+- c
+- o
+- n
+- s
+- e
+- n
+- t
+- 
+- a
+- n
+- d
+- 
+- b
+- r
+- o
+- w
+- s
+- e
+- r
+- 
+- o
+- p
+- t
+- -
+- o
+- u
+- t
+- 
+- s
+- i
+- g
+- n
+- a
+- l
+- s
+- .
+- 
+- 2
+- 0
+- 2
+- 6
+- 
+- a
+- d
+- d
+- e
+- d
+- 
+- a
+- 
+- d
+- a
+- t
+- a
+- 
+- b
+- r
+- o
+- k
+- e
+- r
+- 
+- l
+- a
+- w
+- 
+- (
+- r
+- e
+- w
+- r
+- i
+- t
+- e
+- 
+- a
+- w
+- a
+- i
+- t
+- i
+- n
+- g
+- 
+- t
+- h
+- e
+- 
+- G
+- o
+- v
+- e
+- r
+- n
+- o
+- r
+- )
+- ,
+- 
+- a
+- 
+- s
+- u
+- r
+- v
+- e
+- i
+- l
+- l
+- a
+- n
+- c
+- e
+- 
+- g
+- r
+- o
+- c
+- e
+- r
+- y
+- 
+- p
+- r
+- i
+- c
+- i
+- n
+- g
+- 
+- b
+- a
+- n
+- 
+- a
+- n
+- d
+- 
+- a
+- 
+- K
+- i
+- d
+- s
+- 
+- C
+- o
+- d
+- e
+- 
+- w
+- i
+- t
+- h
+- 
+- a
+- 
+- p
+- r
+- i
+- v
+- a
+- t
+- e
+- 
+- r
+- i
+- g
+- h
+- t
+- 
+- o
+- f
+- 
+- a
+- c
+- t
+- i
+- o
+- n
+- 
+- f
+- r
+- o
+- m
+- 
+- 2
+- 0
+- 2
+- 7
+- .
+- 
+- C
+- o
+- n
+- s
+- u
+- m
+- e
+- r
+- 
+- F
+- r
+- a
+- u
+- d
+- 
+- A
+- c
+- t
+- 
+- g
+- i
+- v
+- e
+- s
+- 
+- t
+- r
+- i
+- p
+- l
+- e
+- 
+- d
+- a
+- m
+- a
+- g
+- e
+- s
+- .
+- 
+- O
+- n
+- e
+- -
+- p
+- a
+- r
+- t
+- y
+- 
+- c
+- o
+- n
+- s
+- e
+- n
+- t
+- 
+- f
+- o
+- r
+- 
+- r
+- e
+- c
+- o
+- r
+- d
+- i
+- n
+- g
+- .
+- 
+- L
+- a
+- w
+- 
+- t
+- e
+- x
+- t
+- s
+- 
+- r
+- e
+- a
+- d
+- 
+- i
+- n
+- 
+- S
+- t
+- a
+- t
+- e
+- 
+- L
+- i
+- b
+- r
+- a
+- r
+- y
+- 
+- c
+- o
+- p
+- i
+- e
+- s
+- 
+- o
+- f
+- 
+- s
+- e
+- s
+- s
+- i
+- o
+- n
+- 
+- l
+- a
+- w
+- s
+- ;
+- 
+- l
+- a
+- t
+- e
+- r
+- 
+- a
+- m
+- e
+- n
+- d
+- m
+- e
+- n
+- t
+- s
+- 
+- m
+- a
+- y
+- 
+- e
+- x
+- i
+- s
+- t
+- .
+
+## enforcer
+
+- Only the Attorney General enforces; there is no private right of action. `us/nj/data-privacy-act-p-l-2023-c-266/s-16`
+  - Who: Privacy act
+  - Law: Data privacy act (P.L.2023, c.266), s 16 · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/49475bf3-9913-4dc9-a2cf-309b1defc4ac/content), read 2026-12-29
+  - «The Office of the Attorney General shall ha ve sole and … exclusive authority to enforce a violation»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+
+## comprehensive-privacy
+
+- Applies if in a calendar year you process data of at least 100,000 consumers (payment-only data excluded), or 25,000 and earn revenue or discounts from selling data. `us/nj/data-privacy-act-p-l-2023-c-266/s-2-(C.56:8-166.5)`
+  - Who: Controllers doing business in or targeting New Jersey
+  - Law: Data privacy act (P.L.2023, c.266), s 2 (C.56:8-166.5) · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/49475bf3-9913-4dc9-a2cf-309b1defc4ac/content), read 2026-12-29
+  - «control or process the personal data of at least 100,000 … consumers,»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+- Protects residents acting as individuals or households, not people in a commercial or employment role. `us/nj/data-privacy-act-p-l-2023-c-266/s-1`
+  - Who: Consumers
+  - Law: Data privacy act (P.L.2023, c.266), s 1 · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/49475bf3-9913-4dc9-a2cf-309b1defc4ac/content), read 2026-12-29
+  - «shall not include a person acting in a commercial or employment … context.»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+- Exempt data and bodies include HIPAA health data, Gramm-Leach-Bliley financial institutions, certain insurers, credit reporting data, state agencies and federally governed research. No general non-profit exemption appears. `us/nj/data-privacy-act-p-l-2023-c-266/s-10`
+  - Who: Exemptions
+  - Law: Data privacy act (P.L.2023, c.266), s 10 · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/49475bf3-9913-4dc9-a2cf-309b1defc4ac/content), read 2026-12-29
+  - «protected health infor mation collected by a covered entity or … business associate»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+- January 2026 amendment added exemptions, including national securities associations. `us/nj/p-l-2025-c-367-amending/s-10`
+  - Who: Insurance support and securities bodies
+  - Law: P.L.2025, c.367 (amending exemptions), s 10 · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/cf999787-052e-4888-b896-a5d8f7c2fe23/content), read 2026-12-29
+  - «a national securities association registered pursuant to section»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+- Rights to access, correct, delete, portability and opt-out; answer within 45 days, extendable once by 45; an appeal answered within 45 days. `us/nj/data-privacy-act-p-l-2023-c-266/s-4`
+  - Who: Controllers
+  - Law: Data privacy act (P.L.2023, c.266), s 4 · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/49475bf3-9913-4dc9-a2cf-309b1defc4ac/content), read 2026-12-29
+  - «shall provide a response to the consumer within 45 days of the … controller’s receipt of the request.»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+- The 30-day cure notice applied only until the first day of the 18th month after the effective date (15 January 2025), so it ended in mid-2026. `us/nj/data-privacy-act-p-l-2023-c-266/s-14(b)`
+  - Who: Controllers
+  - Law: Data privacy act (P.L.2023, c.266), s 14(b) · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/49475bf3-9913-4dc9-a2cf-309b1defc4ac/content), read 2026-12-29
+  - «Until the first day of the 18th month next followin g the … effective date»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+
+## sensitive-data
+
+- Processing sensitive data needs consent; data of a known child (under 13) follows COPPA. `us/nj/data-privacy-act-p-l-2023-c-266/s-9(a)(4)`
+  - Who: Controllers
+  - Law: Data privacy act (P.L.2023, c.266), s 9(a)(4) · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/49475bf3-9913-4dc9-a2cf-309b1defc4ac/content), read 2026-12-29
+  - «not process sensitive data concerning a consumer without first … obtaining the consumer’s consent,»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+- Since 30 June 2026 selling sensitive data is banned, consent or not. A bill awaiting the Governor would drop this ban for ordinary controllers. `us/nj/data-broker-act-p-l-2026-c-25/NJDPA`
+  - Who: Any seller of sensitive data, inside or outside the privacy act
+  - Law: Data broker act (P.L.2026, c.25) amending the privacy act, NJDPA · [**secondary source, law not read**](https://www.zwillgen.com/privacy/new-jersey-enacts-data-broker-registration-requirements-sensitive-data-restrictions/), read 2026-12-29
+  - «the legislation also amends the NJDPA to prohibit the sale of sensitive data for all entities»
+  - Note: Law text not opened (legislature site unreachable). See the A5828 entry under data-brokers.
+- Obtaining genetic information from a person or their DNA sample needs informed consent, with limited exceptions. `us/nj/genetic-privacy-act-p-l-1996-c/s-6`
+  - Who: Anyone obtaining genetic information
+  - Law: Genetic Privacy Act (P.L.1996, c.126), s 6 · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/056c45bb-a751-482c-b5ca-4c510f865430/content), read 2026-12-29
+  - «No person shall obtain genetic information from»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+
+## minors-privacy
+
+- No targeted advertising, sale or significant-effect profiling without consent for people at least 13 but under 17. `us/nj/data-privacy-act-p-l-2023-c-266/s-9(a)(7)`
+  - Who: Controllers who know or wilfully disregard age
+  - Law: Data privacy act (P.L.2023, c.266), s 9(a)(7) · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/49475bf3-9913-4dc9-a2cf-309b1defc4ac/content), read 2026-12-29
+  - «is at least 13 years of age but … younger than 17 years of age;»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+
+## minors-online
+
+- Design code for under-18s (child under 13, minor 13-17): highest privacy by default, data minimisation, no dark patterns. Compliance reported from 1 September 2027. **[adopted, applies 2027-09-01]** `us/nj/new-jersey-kids-code-act-p-l/covered-providers`
+  - Who: Over $25M revenue or data of 25,000+ consumers, with account-based interactive services likely used by minors
+  - Law: New Jersey Kids Code Act (P.L.2026, c.73, A4015), covered providers · [**secondary source, law not read**](https://staussfirm.com/2026/08/11/new-jersey-enacts-kids-privacy-law-with-private-right-of-action/), read 2026-12-29
+  - «The law uses two age tiers: a “child” is under 13, and a “minor” is 13 to 17.»
+  - Note: Law text not opened. Start date from search-reported summaries; verify against the act.
+- No push notifications to minors by default, none 10 p.m.-6 a.m., none 8 a.m.-4 p.m. on school-year weekdays. **[adopted, applies 2027-09-01]** `us/nj/new-jersey-kids-code-act/notifications`
+  - Who: Covered providers
+  - Law: New Jersey Kids Code Act, notifications · [**secondary source, law not read**](https://staussfirm.com/2026/08/11/new-jersey-enacts-kids-privacy-law-with-private-right-of-action/), read 2026-12-29
+  - «between 10:00 p.m. and 6:00 a.m. at any time,»
+  - Note: Law text not opened.
+- Injured under-18s can sue; statutory damages $5,000 per violation reported. Parents and the Attorney General may also sue. **[adopted, applies 2027-09-01]** `us/nj/new-jersey-kids-code-act/remedies`
+  - Who: Covered providers
+  - Law: New Jersey Kids Code Act, remedies · [**secondary source, law not read**](https://staussfirm.com/2026/08/11/new-jersey-enacts-kids-privacy-law-with-private-right-of-action/), read 2026-12-29
+  - «a private right of action with $5,000 in statutory damages per violation.»
+  - Note: Law text not opened.
+- Signed 11 August 2026: covered services must set children's privacy to the highest level and restrict engagement features. **[adopted, applies 2027-09-01]** `us/nj/new-jersey-kids-code-act/A4015/S3413`
+  - Who: Online services
+  - Law: New Jersey Kids Code Act (Governor release), A4015/S3413 · [authority](https://www.nj.gov/governor/news/2026/20260811a.shtml), read 2026-12-29
+  - «requires platforms to set their default privacy settings for children to the highest level of privacy,»
+  - Note: Start date taken from secondary reports.
+
+## contract-capacity
+
+- At 18 a person has full legal capacity, including to contract, unless a statute sets another age. `us/nj/age-of-majority-act-p-l-1972-c-81/N.J.S.A.-9:17B-1`
+  - Who: Everyone
+  - Law: Age of majority act (P.L.1972, c.81), N.J.S.A. 9:17B-1 · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/e3d815f2-67ff-457c-bc9a-89304b7e983d/content), read 2026-12-29
+  - «all other purposes … be deemed to be an adult»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+
+## biometrics
+
+- Biometric data used to identify a person is sensitive data needing consent; photos and recordings count only when processed to identify. No standalone biometric law read. `us/nj/data-privacy-act-p-l-2023-c-266/s-1-and-s-9(a)(4)`
+  - Who: Controllers under the act
+  - Law: Data privacy act (P.L.2023, c.266), s 1 and s 9(a)(4) · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/49475bf3-9913-4dc9-a2cf-309b1defc4ac/content), read 2026-12-29
+  - «fingerprint, voicepri nt, eye retinas, irises, facial mapping, … facial geometry, facial templates,»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+
+## assessments-officer
+
+- No processing with heightened risk (targeted ads, risky profiling, sale, sensitive data) without a documented data protection assessment, given to the Division on request. No privacy officer duty found in the act. `us/nj/data-privacy-act-p-l-2023-c-266/s-9(a)(9)`
+  - Who: Controllers
+  - Law: Data privacy act (P.L.2023, c.266), s 9(a)(9) · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/49475bf3-9913-4dc9-a2cf-309b1defc4ac/content), read 2026-12-29
+  - «without conducting and documenting a data protection … assessment»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+- Keep reasonable administrative, technical and physical security practices suited to the volume and nature of the data. `us/nj/data-privacy-act-p-l-2023-c-266/s-9(a)(3)`
+  - Who: Controllers
+  - Law: Data privacy act (P.L.2023, c.266), s 9(a)(3) · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/49475bf3-9913-4dc9-a2cf-309b1defc4ac/content), read 2026-12-29
+  - «take reasonable measures to establish, implement, and maintain … administrative, technical, and physical data security practices»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+
+## opt-out-signals
+
+- Since six months after the start date, honour a user-chosen universal opt-out mechanism. `us/nj/data-privacy-act-p-l-2023-c-266/s-8(b)(1)`
+  - Who: Controllers doing targeted ads or sales
+  - Law: Data privacy act (P.L.2023, c.266), s 8(b)(1) · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/49475bf3-9913-4dc9-a2cf-309b1defc4ac/content), read 2026-12-29
+  - «shall allow consumers to exercise the … right to opt -out of such processing through a user -selected universal … opt-out mechanism.»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+
+## breach
+
+- Disclose a breach to affected residents in the most expedient time possible and without unreasonable delay; no notice if misuse is established as not reasonably possible (kept written 5 years). `us/nj/identity-theft-prevention-act-p/s-12-(C.56:8-163)`
+  - Who: Businesses holding computerised personal information of residents
+  - Law: Identity Theft Prevention Act (P.L.2005, c.226), s 12 (C.56:8-163) · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/820c7f4b-8299-462e-a92a-be4ddd0d453a/content), read 2026-12-29
+  - «shall be made in the most expedient tim e16 … possible and without unreasonable delay,»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+- Notify nationwide consumer reporting agencies too when more than 1,000 persons are notified at once. `us/nj/identity-theft-prevention-act/s-12(f)`
+  - Who: Over 1,000 persons notified
+  - Law: Identity Theft Prevention Act, s 12(f) · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/820c7f4b-8299-462e-a92a-be4ddd0d453a/content), read 2026-12-29
+  - «than 1,000 persons at one time, the business or public entity shall also30 notify, without unreasonable delay, all consumer reporting agencie s31»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+- Personal information includes a user name or email with a password or security answer giving access to an online account. `us/nj/online-account-breach-act-p-l/C.56:8-161`
+  - Who: Online account credentials
+  - Law: Online account breach act (P.L.2019, c.95), C.56:8-161 · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/f2d60b95-a0c3-40a9-9bb3-6af4af1a1a9c/content), read 2026-12-29
+  - «in … combination with any password or security question and answer … that would permit access to an online account»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+
+## tracking-notice
+
+- Give a clear privacy notice with data categories, purposes, third parties, rights, appeal and contact; disclose sale, targeted ads and profiling with how to opt out. `us/nj/data-privacy-act-p-l-2023-c-266/s-3(a)`
+  - Who: Controllers
+  - Law: Data privacy act (P.L.2023, c.266), s 3(a) · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/49475bf3-9913-4dc9-a2cf-309b1defc4ac/content), read 2026-12-29
+  - «shall provide to a consumer a reasonably … accessible, clear, and meaningful privacy notice»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+- A participant may record, or one with a party's prior consent, unless done to commit a crime or tort: one-party consent. `us/nj/wiretapping-act-amendment-p-l/N.J.S.A.-2A:156A-4(d)`
+  - Who: Recording of calls and electronic communications
+  - Law: Wiretapping Act amendment (P.L.1999, c.151), N.J.S.A. 2A:156A-4(d) · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/b0de3401-3ceb-415b-99cb-585a5191aab0/content), read 2026-12-29
+  - «where such person is a party to the communication»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+- Employers may not require applicants or staff to disclose user names or passwords, or give access, to personal accounts. `us/nj/employer-social-media-password/C.34:6B-5-to--10`
+  - Who: Employers
+  - Law: Employer social media password law (P.L.2013, c.155), C.34:6B-5 to -10 · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/5ea18ae9-2cbf-4625-a5b1-6a5744c61061/content), read 2026-12-29
+  - «prospective … employee to provide or disclose an y user name or password,»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+
+## data-brokers
+
+- Annual registration with the Division, fees $5,000 to $1,500,000 by number of consumers; registration duties apply from 27 March 2027. **[adopted, applies 2027-03-27]** `us/nj/data-broker-act-p-l-2026-c-25/registration`
+  - Who: Data brokers and data collectors (businesses selling their own customers' data to brokers)
+  - Law: Data broker act (P.L.2026, c.25), registration · [**secondary source, law not read**](https://www.zwillgen.com/privacy/new-jersey-enacts-data-broker-registration-requirements-sensitive-data-restrictions/), read 2026-12-29
+  - «the data broker registration requirements are effective on March 27, 2027.»
+  - Note: Law text not opened.
+- Would set a flat lower fee regime, let collectors sell sensitive data with consent, drop the ban for other controllers and cut the penalty to $500 per record. Awaits the Governor. **[proposal]** `us/nj/a5828-s5045-rewrite-of-p-l-2026/passed-17-December-2026`
+  - Who: Data brokers, collectors and sellers of sensitive data
+  - Law: A5828/S5045 (rewrite of P.L.2026, c.25), passed 17 December 2026 · [**secondary source, law not read**](https://www.troutmanprivacy.com/2026/12/new-jersey-legislature-passes-overhaul-of-data-broker-law/), read 2026-12-29
+  - «On December 17, 2026, the New Jersey Legislature passed A5828»
+  - Note: Not signed as of 29 December 2026 on the sources seen.
+- *Opinion, not law.* Is the 2026 data broker law open to constitutional challenge? Marci Rozen (ZwillGen, 2026-07-09): Carve-outs may fail content neutrality for commercial data sharing under Sorrell, and the large fees may act as a tax on speech. [New Jersey Enacts New Data Broker Registration Requirements and Sensitive Data Restrictions](https://www.zwillgen.com/privacy/new-jersey-enacts-data-broker-registration-requirements-sensitive-data-restrictions/)
+
+## auto-renewal
+
+- If sold online, give an online way to start termination: a clear, prominent link or button in the account or device settings, or a termination email. `us/nj/p-l-2023-c-241/s-1`
+  - Who: Sellers of health club service subscriptions online
+  - Law: P.L.2023, c.241, s 1 · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/e19ca71d-d372-47f3-aa79-2c32bec23e6c/content), read 2026-12-29
+  - «selling … subscription services online shall provide a consumer with an online»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+
+## memberships
+
+- A contract may not obligate the buyer for services beyond three years from signing. `us/nj/health-club-services-act-as/C.56:8-42(d)`
+  - Who: Health clubs
+  - Law: Health Club Services Act as amended by P.L.2023, c.241, C.56:8-42(d) · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/e19ca71d-d372-47f3-aa79-2c32bec23e6c/content), read 2026-12-29
+  - «not obligate the buyer for more than three years from the date the … contract is signed by the buyer.»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+- Cancel for any reason before midnight of the third operating day after getting the contract; by phone, online (if signed online), mail or delivery; refund within 30 days. `us/nj/health-club-services-act/C.56:8-42(e)`
+  - Who: Health clubs
+  - Law: Health Club Services Act, C.56:8-42(e) · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/e19ca71d-d372-47f3-aa79-2c32bec23e6c/content), read 2026-12-29
+  - «may be … cancelled by the buyer for any reason at any time before midnight of … the third operating day»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+- Contract must allow cancellation on death or physician-confirmed permanent disability (and, further on, on a move over 25 miles), with limited deductions. `us/nj/health-club-services-act/C.56:8-42(f)`
+  - Who: Health clubs
+  - Law: Health Club Services Act, C.56:8-42(f) · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/e19ca71d-d372-47f3-aa79-2c32bec23e6c/content), read 2026-12-29
+  - «upon the buyer's … death or permanent disability,»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+
+## cooling-off
+
+- A consumer may cancel a home improvement contract for any reason until midnight of the third business day after receiving a copy; money refunded within 30 days. `us/nj/home-improvement-contractors-act/home-improvement-contract`
+  - Who: Home improvement contractors
+  - Law: Home improvement contractors act (P.L.2023, c.237), home improvement contract · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/4d6ff792-bd12-47cd-8322-c70cf1caf934/content), read 2026-12-29
+  - «home improvement … contract may be cancelled by a consumer for any reason at any ti me … before midnight of the third business day»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+
+## pricing
+
+- A surcharge may not exceed the seller's actual processing cost, and must be disclosed before the charge is incurred (signs, or electronic notice online). `us/nj/credit-card-surcharge-act-p-l/C.56:8-156.1-2`
+  - Who: Sellers adding card surcharges
+  - Law: Credit card surcharge act (P.L.2023, c.146), C.56:8-156.1-2 · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/a1026357-3fe4-4109-bc70-f46fcd671199/content), read 2026-12-29
+  - «surcharge that is greater than … the actual cost to the seller to process … the credit card payment»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+- Bans personalised prices for groceries based on personal data; uniform discounts and opt-in loyalty programs allowed. Reported start 1 August 2027. **[adopted, applies 2027-08-01]** `us/nj/fair-price-protection-act-p-l/surveillance-pricing`
+  - Who: Retailers of groceries and foodstuffs
+  - Law: Fair Price Protection Act (P.L.2026, c.65), surveillance pricing · [**secondary source, law not read**](https://www.insideprivacy.com/state-privacy/new-jersey-enacts-ban-on-surveillance-pricing/), read 2026-12-29
+  - «A bona fide discount offered as part of a loyalty program, provided that consumers opt in on a voluntary basis,»
+  - Note: Law text not opened; start date from law firm summaries relayed by search.
+- Retailers may not use personal data to set individualised grocery prices; one-year moratorium on new electronic shelf labels. **[adopted, applies 2027-08-01]** `us/nj/fair-price-protection-act/signed-23-July-2026`
+  - Who: Retailers of groceries
+  - Law: Fair Price Protection Act (Governor release), signed 23 July 2026 · [authority](https://www.nj.gov/governor/news/2026/20260723a.shtml), read 2026-12-29
+  - «prohibits retailers from using personal data to set individualized prices on groceries and other necessities»
+  - Note: Start date from secondary reports.
+
+## gift-cards
+
+- The funds stay valid until redeemed and do not expire; a card itself may carry an expiry only as federal law allows. `us/nj/unclaimed-property-law-as/N.J.S.A.-46:30B-42.1(i)`
+  - Who: Stored value and gift cards sold from 1 December 2012
+  - Law: Unclaimed property law as amended by P.L.2015, c.8, N.J.S.A. 46:30B-42.1(i) · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/f24bbefa-3c10-4947-be14-cd59e5bc9275/content), read 2026-12-29
+  - «shall be valid until redemption and shall not … expire.»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+- A balance under $5 is refunded in cash on request (exceptions: cards of $5 or less, refund-credit cards, multi-merchant cards). `us/nj/unclaimed-property-law-as/46:30B-42.1(h)`
+  - Who: Single-merchant cards
+  - Law: Unclaimed property law as amended by P.L.2015, c.8, 46:30B-42.1(h) · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/f24bbefa-3c10-4947-be14-cd59e5bc9275/content), read 2026-12-29
+  - «a balance of less than $5 remains on the card after … redemption, at the owner’s request»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+- No fees except disclosed activation, reload or replacement fees (general purpose reloadable cards excluded). `us/nj/unclaimed-property-law-as/46:30B-42.1(j)`
+  - Who: Cards sold from 1 December 2012
+  - Law: Unclaimed property law as amended by P.L.2015, c.8, 46:30B-42.1(j) · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/f24bbefa-3c10-4947-be14-cd59e5bc9275/content), read 2026-12-29
+  - «no fees or charges shall be imposed on a stored … value card except that the issuer may charge»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+
+## marketing
+
+- No unsolicited telemarketing sales calls between 9 p.m. and 8 a.m. local time at the customer's location. `us/nj/telemarketing-do-not-call-act-p/s-3-(C.56:8-129)`
+  - Who: Telemarketers
+  - Law: Telemarketing do-not-call act (P.L.2003, c.76), s 3 (C.56:8-129) · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/caee031b-fef7-4b68-9278-55b9cb2cac16/content), read 2026-12-29
+  - «unsolicited telemarketing sales call to any customer between the hours18 of 9 p.m. and 8 a.m.»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+- Telemarketers register with the Director every year, on a form the Director sets. `us/nj/telemarketing-do-not-call-act/registration`
+  - Who: Telemarketers
+  - Law: Telemarketing do-not-call act, registration · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/caee031b-fef7-4b68-9278-55b9cb2cac16/content), read 2026-12-29
+  - «annually register8 … with the director.»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+
+## consumer-act
+
+- Unconscionable practices, deception, fraud, false promises and knowing omissions are unlawful, whether or not anyone was misled. `us/nj/consumer-fraud-act-1971/N.J.S.A.-56:8-2`
+  - Who: Sale and advertising of merchandise, including services
+  - Law: Consumer Fraud Act (1971 amendment, P.L.1971, c.247), N.J.S.A. 56:8-2 · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/2be57278-e8f1-46af-8ca9-425dd792ecc8/content), read 2026-12-29
+  - «whether or not … any person has in fact been misled, deceived or damaged thereby,»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+- A person with an ascertainable loss can sue; the court awards triple damages plus attorney fees and costs. `us/nj/consumer-fraud-act/N.J.S.A.-56:8-19`
+  - Who: Private claimants
+  - Law: Consumer Fraud Act, N.J.S.A. 56:8-19 · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/2be57278-e8f1-46af-8ca9-425dd792ecc8/content), read 2026-12-29
+  - «award threefold the damages sustained by any person in interest.»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.
+
+## ai
+
+- Using deepfakes to commit crimes is an offence; victims can sue for actual damages, at least $1,000 liquidated damages per knowing or reckless violation. `us/nj/deceptive-audio-or-visual-media/civil-action`
+  - Who: Creators and sharers of deepfakes
+  - Law: Deceptive audio or visual media act (P.L.2025, c.40), civil action · [official text](https://repo.njstatelib.org/server/api/core/bitstreams/b2c951f8-5f1e-474e-a567-ec7897b82a3a/content), read 2026-12-29
+  - «actual damages, but not less than liquidated damages … computed at the rate of $1,000 for each»
+  - Note: Read in the State Library's copy of the session law; later amendments not checked.

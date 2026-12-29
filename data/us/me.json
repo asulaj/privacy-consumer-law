@@ -1,0 +1,588 @@
+{
+ "id": "me",
+ "name": "Maine",
+ "checked": "2026-12-29",
+ "authorities": [
+  {
+   "role": "attorney general (consumer protection, privacy, breach)",
+   "name": "Office of the Maine Attorney General",
+   "url": "https://www.maine.gov/ag/"
+  },
+  {
+   "role": "employer surveillance",
+   "name": "Maine Department of Labor",
+   "url": "https://www.maine.gov/labor/"
+  }
+ ],
+ "summary": [
+  "No comprehensive consumer privacy law: LD 1822 died between the chambers in April 2026.",
+  "Sector rules still bite: breach notice within 30 days, student-data operators, employee surveillance and social media, ADV: subject lines on cold email.",
+  "Subscriptions of listed online services and health clubs need express consent and cancellation the same way the consumer joined.",
+  "A visible notice is required when a chatbot could be taken for a human; therapy by AI alone is banned.",
+  "Card surcharges are banned; gift obligations never expire."
+ ],
+ "entries": [
+  {
+   "topic": "consumer-act",
+   "rule": "Unfair or deceptive acts or practices in any trade or commerce are unlawful; courts follow FTC Act interpretations.",
+   "applies_to": "All businesses",
+   "law": "Maine Unfair Trade Practices Act",
+   "article": "5 M.R.S. 207",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/5/title5sec207.html",
+   "quote": "Unfair methods of competition and unfair or deceptive acts or practices in the conduct of any trade or commerce are declared unlawful.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "enforcer",
+   "rule": "The Attorney General may sue for injunction and restitution and, for intentional unfair or deceptive violations, civil penalties up to $10,000 each.",
+   "applies_to": "All businesses",
+   "law": "Maine Unfair Trade Practices Act",
+   "article": "5 M.R.S. 209",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/5/title5sec209.html",
+   "quote": "Each intentional violation of section 207 in which the Attorney General establishes that the conduct giving rise to the violation is either unfair or deceptive is a violation for which a civil penalty of not more than $10,000",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "A consumer who loses money or property may sue for actual damages, restitution and injunction, with attorney's fees; a written demand at least 30 days before a damages suit is required.",
+   "applies_to": "Purchases or leases for personal, family or household use",
+   "law": "Maine Unfair Trade Practices Act",
+   "article": "5 M.R.S. 213(1)-(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/5/title5sec213.html",
+   "quote": "At least 30 days prior to the filing of an action for damages, a written demand for relief, identifying the claimant and reasonably describing the unfair and deceptive act",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "pricing",
+   "rule": "False or misleading statements about the reasons for, existence of or amount of price reductions are a deceptive trade practice.",
+   "applies_to": "All businesses",
+   "law": "Maine Uniform Deceptive Trade Practices Act",
+   "article": "10 M.R.S. 1212(1)(K)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/10/title10sec1212.html",
+   "quote": "Makes false or misleading statements of fact concerning the reasons for, existence of or amounts of, price reductions",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "pricing",
+   "rule": "Sellers may not add a surcharge for paying by credit or debit card; a discount for other means is not a surcharge.",
+   "applies_to": "All private sellers (government entities have an exception)",
+   "law": "Maine Consumer Credit Code",
+   "article": "9-A M.R.S. 8-509(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/9-A/title9-Asec8-509.html",
+   "quote": "A seller in a sales transaction may not impose a surcharge on a cardholder who elects to use a credit card or debit card in lieu of payment by cash, check or similar means.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "pricing",
+   "rule": "Ticket and short-term lodging prices must show the total, including mandatory fees, more prominently than other prices; compliance with 16 CFR 464 satisfies it.",
+   "applies_to": "Ticket sellers and short-term lodging",
+   "law": "Maine price transparency law",
+   "article": "10 M.R.S. 1250-P",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/10/title10sec1250-P.html",
+   "quote": "Shall clearly and conspicuously disclose the total price of the short-term lodging or ticket, including any mandatory fee, whenever the price is advertised or displayed",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "pricing",
+   "rule": "After the Governor declares an abnormal market disruption, necessities may not be sold at an unconscionable price; more than 15% over the prior price plus added cost is presumed so.",
+   "applies_to": "Sellers of necessities during a declared disruption",
+   "law": "Maine profiteering law",
+   "article": "10 M.R.S. 1105",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/10/title10sec1105.html",
+   "quote": "There is a rebuttable presumption that a price is unconscionable when it exceeds by more than 15% the sum of",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "auto-renewal",
+   "rule": "Before offering auto-renewal, clearly disclose all material terms and cancellation methods and get express consent by checkbox, e-signature or other affirmative act.",
+   "applies_to": "Sellers of online periodicals, media players, mobile apps, social networks, internet games, online software and health club memberships",
+   "law": "Maine automatic subscription and health club renewal law",
+   "article": "10 M.R.S. 1210-C(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/10/title10sec1210-C.html",
+   "quote": "A seller shall obtain the express consent of a consumer to automatic subscription or health club membership renewal prior to enrollment through a check box, electronic signature requirement or other affirmative action",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "auto-renewal",
+   "rule": "Consumers must be able to cancel by the same method and manner they joined; any cancellation phone number must be toll-free and prominent. The disclosure covers charges, frequency and refund policy.",
+   "applies_to": "Same sellers",
+   "law": "Maine automatic subscription and health club renewal law",
+   "article": "10 M.R.S. 1210-C(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/10/title10sec1210-C.html",
+   "quote": "The seller must provide for cancellation of the subscription or health club membership by a consumer using the same method and in the same manner by which the consumer initially agreed to the subscription or membership.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "auto-renewal",
+   "rule": "For terms of 12 months or more renewing for over a month, send a renewal notice no more than 30 days before renewal.",
+   "applies_to": "Extended renewals of the listed services and memberships",
+   "law": "Maine automatic subscription and health club renewal law",
+   "article": "10 M.R.S. 1210-C(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/10/title10sec1210-C.html",
+   "quote": "No more than 30 days before the renewal date for an extended automatic subscription or health club membership renewal, the seller shall provide notice to the consumer regarding the renewal",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "The renewal rules cover health clubs such as gyms, studios and exercise clubs; nonprofits, schools, government clubs, incidental services and health care facilities are excluded. Online sign-ups count.",
+   "applies_to": "Gyms and studios",
+   "law": "Maine automatic subscription and health club renewal law",
+   "article": "10 M.R.S. 1210-C(1)(B-1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/10/title10sec1210-C.html",
+   "quote": "\"Health club\" includes, but is not limited to, fitness centers, gyms, health studios, exercise clubs and facilities that offer access to equipment, classes or amenities such as pools, saunas or courts.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "auto-renewal",
+   "rule": "Violations are unfair trade practices; unauthorized charges must be refunded or credited threefold. A seller's error fully refunded bars a UTPA action. The Attorney General enforces.",
+   "applies_to": "Sellers covered by chapter 205-B",
+   "law": "Maine automatic subscription and health club renewal law",
+   "article": "10 M.R.S. 1210-D",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/10/title10sec1210-D.html",
+   "quote": "is required to provide to the consumer a refund or credit for 3 times the unauthorized amounts billed or paid.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "auto-renewal",
+   "rule": "A free offer that requires action to avoid charges needs billing information taken directly from the consumer and clear disclosure of the obligations when the consumer agrees.",
+   "applies_to": "Sellers making free offers",
+   "law": "Maine free offer law",
+   "article": "10 M.R.S. 1210(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/10/title10sec1210.html",
+   "quote": "The seller obtains directly from the consumer information necessary for billing the consumer",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "A consumer may void a sale arising from unsolicited seller contact, by visit or phone, away from the seller's place of business, returning the goods.",
+   "applies_to": "Unsolicited door-to-door and telephone sales of goods or services",
+   "law": "Maine Consumer Solicitation Sales Act",
+   "article": "32 M.R.S. 4663",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/32/title32sec4663.html",
+   "quote": "without the consumer soliciting the initial contact or sale, the consumer may void the contract or sale by giving notice of his intention not to be bound",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "Written notice mailed within 3 full business days cancels; home food service plans give first-time buyers until the 10th day.",
+   "applies_to": "Same sales",
+   "law": "Maine Consumer Solicitation Sales Act",
+   "article": "32 M.R.S. 4664",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/32/title32sec4664.html",
+   "quote": "within 3 full business days following the day on which the contract or sale was made.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "Such contracts must be written, signed by both, dated, give the seller's address and state the right to avoid; a copy is given at signing. Violation is a crime.",
+   "applies_to": "Sellers in unsolicited sales",
+   "law": "Maine Consumer Solicitation Sales Act",
+   "article": "32 M.R.S. 4662",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/32/title32sec4662.html",
+   "quote": "The seller shall furnish a completely executed copy of the contract or agreement to the consumer immediately after the consumer signs the agreement or contract.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "A buyer may cancel a credit home solicitation sale until midnight of the third business day after signing a compliant agreement.",
+   "applies_to": "Credit sales solicited at the buyer's home",
+   "law": "Maine Consumer Credit Code",
+   "article": "9-A M.R.S. 3-502",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/9-A/title9-Asec3-502.html",
+   "quote": "the buyer has the right to cancel a home solicitation sale until midnight of the third business day after the day on which the buyer signs an agreement or offer to purchase",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "Until the seller gives the required written cancellation statement, the buyer may cancel by any means.",
+   "applies_to": "Same sales",
+   "law": "Maine Consumer Credit Code",
+   "article": "9-A M.R.S. 3-503(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/9-A/title9-Asec3-503.html",
+   "quote": "Until the seller has complied with this section, the buyer may cancel the home solicitation sale by notifying the seller in any manner and by any means",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "gift-cards",
+   "rule": "Gift obligations may not have a time limit for redemption, and no fees except one disclosed fee at issuance.",
+   "applies_to": "Issuers of gift cards and certificates",
+   "law": "Maine Revised Unclaimed Property Act",
+   "article": "33 M.R.S. 2067(4)-(5)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/33/title33sec2067.html",
+   "quote": "A period of limitation may not be imposed on the owner's right to redeem the gift obligation.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "gift-cards",
+   "rule": "On in-person redemption, a remaining balance under $5 is refunded in cash on request, with exceptions for small or promotional cards.",
+   "applies_to": "Merchants redeeming gift obligations",
+   "law": "Maine Revised Unclaimed Property Act",
+   "article": "33 M.R.S. 2067(6)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/33/title33sec2067.html",
+   "quote": "If a gift obligation is redeemed in person and a balance of less than $5 remains following redemption, at the consumer's request the merchant redeeming the gift obligation must refund the balance in cash",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "gift-cards",
+   "rule": "Unused gift obligations are presumed abandoned (and reportable) after 2 years, unless the issuer sold $250,000 or less in face value the past year.",
+   "applies_to": "Gift card issuers",
+   "law": "Maine Revised Unclaimed Property Act",
+   "article": "33 M.R.S. 2067(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/33/title33sec2067.html",
+   "quote": "A gift obligation is not presumed abandoned if it was sold by a single issuer who in the past calendar year sold no more than $250,000 in face value of gift obligations.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "gift-cards",
+   "rule": "Stored-value obligations carry no fees or expiry, except disclosed transaction fees at issue and reload; multi-merchant network cards are outside the fee limits.",
+   "applies_to": "Issuers of stored-value cards",
+   "law": "Maine Revised Unclaimed Property Act",
+   "article": "33 M.R.S. 2066(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/33/title33sec2066.html",
+   "quote": "fees, charges or a period of limitation may not be imposed on stored-value obligations, except that the issuer may charge a transaction fee for the initial issuance",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Unsolicited commercial email (2 or more Maine recipients, no business relationship) needs ADV: at the start of the subject (ADV:ADLT for adult material), sender name, return address and opt-out statement.",
+   "applies_to": "Senders of cold commercial email",
+   "law": "Maine email solicitation law",
+   "article": "10 M.R.S. 1497(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/10/title10sec1497.html",
+   "quote": "The first 4 characters as follows: \"ADV:\"",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Recipients may sue for the greater of actual damages or $250 per violation plus fees; willful violations up to treble.",
+   "applies_to": "Senders of email in breach",
+   "law": "Maine email solicitation law",
+   "article": "10 M.R.S. 1497(7)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/10/title10sec1497.html",
+   "quote": "Recovery of actual damages from each violation or up to $250 in damages for each violation, whichever is greater.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "No autodialed or prerecorded solicitation (including data gathering) to residential, cellular, emergency or unlisted numbers, unless an exception such as prior written express consent applies.",
+   "applies_to": "Automated callers",
+   "law": "Maine automated solicitation law",
+   "article": "10 M.R.S. 1498(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/10/title10sec1498.html",
+   "quote": "A person may not use an automated telephone calling device or an artificial or prerecorded voice to make solicitation calls to",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Do not call numbers on the do-not-call registry for 3 months or more; check the FCC reassigned numbers database first. Established business relationships are exempt.",
+   "applies_to": "Telephone solicitors calling Maine residents",
+   "law": "Maine telephone solicitation law",
+   "article": "10 M.R.S. 1499-B(6)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/10/title10sec1499-B.html",
+   "quote": "to fail to use the reassigned numbers database to verify that a consumer's telephone number has not been reassigned prior to initiating a telephone sales call",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "A telephone solicitor must at once give their real first and last name and the business they call for.",
+   "applies_to": "Telephone solicitors",
+   "law": "Maine telephone solicitation law",
+   "article": "10 M.R.S. 1499-B(7)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/10/title10sec1499-B.html",
+   "quote": "A telephone solicitor who makes a telephone sales call to a consumer must immediately disclose the following information upon making contact with that consumer",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Unsolicited advertising or charity faxes are barred, unless there is a business relationship and no stop request.",
+   "applies_to": "Fax senders",
+   "law": "Maine fax law",
+   "article": "10 M.R.S. 1496(2)-(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/10/title10sec1496.html",
+   "quote": "Promoting real property, goods or services for purchase or rent by the recipient of such a message.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "Intentionally intercepting wire or oral communications is a Class C crime; the sender, receiver or someone they authorised may record (one-party consent).",
+   "applies_to": "Anyone recording calls or conversations",
+   "law": "Maine interception of communications law",
+   "article": "15 M.R.S. 709(4), 710",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/15/title15sec710.html",
+   "quote": "who intentionally or knowingly intercepts, attempts to intercept or procures any other person to intercept or attempt to intercept any wire or oral communication is guilty of a Class C crime.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "Interception excludes hearing or recording by the sender, the receiver or a person given prior authority by either.",
+   "applies_to": "Call recording and session tools",
+   "law": "Maine interception of communications law",
+   "article": "15 M.R.S. 709(4)(C)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/15/title15sec709.html",
+   "quote": "A person given prior authority by the sender or receiver.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "Notify employees before electronic monitoring starts, tell applicants at interview and remind employees in writing yearly. Security cameras and company-vehicle GPS are excluded.",
+   "applies_to": "All employers",
+   "law": "Maine employer surveillance law (P.L. 2025, c. 524)",
+   "article": "26 M.R.S. 620-A(2), (5)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/26/title26sec620-A.html",
+   "quote": "An employer may not use employer surveillance unless the employer notifies the employee before beginning the use of employer surveillance.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "No audiovisual monitoring in an employee's home, vehicle or property unless job duties require it; employees may refuse monitoring apps on personal devices.",
+   "applies_to": "All employers",
+   "law": "Maine employer surveillance law (P.L. 2025, c. 524)",
+   "article": "26 M.R.S. 620-A(3)-(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/26/title26sec620-A.html",
+   "quote": "An employee may decline a request by an employer to install data collection or transmission applications on the employee's personal electronic devices",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "Employers may not ask for personal social media passwords or access, require contact adds or settings changes, or penalise refusal.",
+   "applies_to": "Employers and applicants",
+   "law": "Maine employee social media privacy law",
+   "article": "26 M.R.S. 616",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/26/title26sec616.html",
+   "quote": "Require or coerce an employee or applicant to disclose, or request that an employee or applicant disclose, the password or any other means for accessing a personal social media account",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "Investigate promptly; notify residents if misuse occurred or is reasonably possible (information brokers: whenever data was acquired), within 30 days of awareness and scope, absent law enforcement delay.",
+   "applies_to": "Any person holding computerized personal information",
+   "law": "Maine Notice of Risk to Personal Data Act",
+   "article": "10 M.R.S. 1348(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/10/title10sec1348.html",
+   "quote": "the notices must be made no more than 30 days after the person identified in paragraph A or B becomes aware of a breach of security and identifies its scope.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "Notify the Department of Professional and Financial Regulation if regulated by it, otherwise the Attorney General; over 1,000 residents, also nationwide credit bureaus.",
+   "applies_to": "Same",
+   "law": "Maine Notice of Risk to Personal Data Act",
+   "article": "10 M.R.S. 1348(5)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/10/title10sec1348.html",
+   "quote": "shall notify the appropriate state regulators within the Department of Professional and Financial Regulation, or if the person is not regulated by the department, the Attorney General.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "A vendor holding data for another must tell the owner immediately after discovery.",
+   "applies_to": "Processors and vendors",
+   "law": "Maine Notice of Risk to Personal Data Act",
+   "article": "10 M.R.S. 1348(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/10/title10sec1348.html",
+   "quote": "shall notify the person maintaining personal information of a breach of the security of the system immediately following discovery",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "Fines up to $500 per violation, capped at $2,500 per day in violation, plus injunctions.",
+   "applies_to": "Private businesses",
+   "law": "Maine Notice of Risk to Personal Data Act",
+   "article": "10 M.R.S. 1349(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/10/title10sec1349.html",
+   "quote": "A fine of not more than $500 per violation, up to a maximum of $2,500 for each day the person is in violation of this chapter",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Do not refuse goods or services because a person will not give a social security number, outside listed exceptions.",
+   "applies_to": "All businesses",
+   "law": "Maine social security number law",
+   "article": "10 M.R.S. 1272-B",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/10/title10sec1272-B.html",
+   "quote": "may not deny goods or services to an individual because the individual refuses to provide a social security number.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-privacy",
+   "rule": "K-12 ed-tech operators may not, without parent or adult-student written consent, target ads using student data, profile students for non-school purposes or sell student data.",
+   "applies_to": "Operators of sites and apps designed for and used in K-12 school purposes",
+   "law": "Maine Student Information Privacy Act",
+   "article": "20-A M.R.S. 953(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/20-A/title20-Asec953.html",
+   "quote": "without explicit written or electronic consent from a student's parent or an eligible student",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-privacy",
+   "rule": "Those operators must keep reasonable security procedures suited to the student data.",
+   "applies_to": "K-12 ed-tech operators",
+   "law": "Maine Student Information Privacy Act",
+   "article": "20-A M.R.S. 953(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/20-A/title20-Asec953.html",
+   "quote": "Implement and maintain reasonable security procedures and practices appropriate to the nature of the student data to protect that data from unauthorized access",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "In statutes, an adult is a person who has reached 18; full age is 18 and over. Under-18s are minors (the right to void contracts is case law, not read).",
+   "applies_to": "All ages",
+   "law": "Maine rules of construction",
+   "article": "1 M.R.S. 72(1), (2-B)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/1/title1sec72.html",
+   "quote": "\"Full age\" means the age of 18 and over.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "ai",
+   "rule": "If a chatbot or other technology could make a reasonable consumer think they deal with a human, give a clear and conspicuous notice that they do not. A violation is an unfair trade practice.",
+   "applies_to": "Anyone using chatbots in trade or commerce",
+   "law": "Maine AI chatbot disclosure law (P.L. 2025, c. 294)",
+   "article": "10 M.R.S. 1500-DD(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/10/title10sec1500-DD-1.html",
+   "quote": "unless the consumer is notified in a clear and conspicuous manner that the consumer is not engaging with a human being.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "ai",
+   "rule": "Do not provide, advertise or offer therapy or psychotherapy, including via AI, unless a licensed professional provides it; IRB research is exempt.",
+   "applies_to": "Health and wellbeing apps and providers",
+   "law": "Maine AI therapy law (P.L. 2025, c. 687)",
+   "article": "10 M.R.S. 1500-EE(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://legislature.maine.gov/statutes/10/title10sec1500-EE-2.html",
+   "quote": "A person may not provide, advertise or otherwise offer therapy or psychotherapy services, including through the use of Internet-based artificial intelligence, to the public unless the therapy or psychotherapy services are provided by a licensed professional.",
+   "read": "2026-12-29"
+  }
+ ],
+ "opinions": [
+  {
+   "topic": "tracking-notice",
+   "question": "When does Maine's workplace surveillance law start and what must an employer do first?",
+   "view": "It takes effect July 29, 2026. Employers must notify before monitoring begins, tell applicants during interviews and give annual written notice.",
+   "author": "Anne-Marie Storey",
+   "firm": "Bernstein Shur",
+   "title": "Maine Enacts Law to Protect Workers from Employer Surveillance: What Employers Need to Know",
+   "url": "https://www.bernsteinshur.com/insights-events/maine-enacts-law-to-protect-workers-from-employer-surveillance-what-employers-need-to-know/",
+   "date": "2026-07-14",
+   "read": "2026-12-29"
+  }
+ ],
+ "none_found": [
+  {
+   "topic": "comprehensive-privacy",
+   "looked_in": "Title 10 chapter list; LD 1822 status page (legislature.maine.gov/LawMakerWeb)",
+   "note": "LD 1822, the Maine Online Data Privacy Act, failed passage and was placed in legislative files (April 2026). Broadband provider privacy (35-A) not read."
+  },
+  {
+   "topic": "biometrics",
+   "looked_in": "Title 10 chapter list; web search",
+   "note": "No Maine biometric statute found; search, not a full code review."
+  },
+  {
+   "topic": "assessments-officer",
+   "looked_in": "Title 10 chapter list; LD 1822 status",
+   "note": "No duty to run data assessments or name a privacy officer found, as no comprehensive law passed."
+  },
+  {
+   "topic": "opt-out-signals",
+   "looked_in": "LD 1822 status page",
+   "note": "No law requiring businesses to honour browser opt-out signals."
+  },
+  {
+   "topic": "data-brokers",
+   "looked_in": "Title 10 chapter list and ch. 210-B",
+   "note": "No data broker registry found; 'information broker' matters only in the breach law."
+  },
+  {
+   "topic": "minors-online",
+   "looked_in": "Title 10 chapter list (ch. 1055 minors marketing repealed); web search of 2026 acts",
+   "note": "No age verification, app store, social media or design code law found. Trackers are secondary; LD 2162 (chatbots and minors) reportedly did not pass, not checked on the legislature site."
+  }
+ ],
+ "not_read": []
+}

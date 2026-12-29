@@ -1,0 +1,642 @@
+{
+ "id": "al",
+ "name": "Alabama",
+ "checked": "2026-12-29",
+ "authorities": [
+  {
+   "role": "attorney general: privacy act, consumer protection, breach, app stores, adult sites",
+   "name": "Alabama Attorney General",
+   "url": "https://www.alabamaag.gov/"
+  },
+  {
+   "role": "telemarketing and do-not-call",
+   "name": "Alabama Public Service Commission",
+   "url": "https://psc.alabama.gov/"
+  }
+ ],
+ "summary": [
+  "Age of majority is 19, but an unemancipated 18-year-old's contract is binding.",
+  "A privacy act applies from 1 May 2027 (25,000 consumers, or over 25% of revenue from sales); businesses under 500 employees that sell no data are exempt; 45-day cure that does not end.",
+  "App store and developer age and parental consent duties start 1 January 2027; adult sites already must verify 18.",
+  "No automatic renewal, biometric, data broker or general AI law was found.",
+  "Breach notice within 45 days; recording needs one party's consent; home and phone sales carry 3-business-day cancellation."
+ ],
+ "entries": [
+  {
+   "topic": "enforcer",
+   "rule": "The attorney general enforces the privacy act.",
+   "applies_to": "Controllers",
+   "law": "Alabama Personal Data Protection Act (2026, HB 351)",
+   "article": "Sec. 11(a)",
+   "status": "adopted, applies 2027-05-01",
+   "source": "official",
+   "url": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf",
+   "quote": "The Attorney General may enforce violations of this act.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "enforcer",
+   "rule": "Before suing, the attorney general gives notice and 45 days to correct, with no end date; penalties up to $15,000 per violation.",
+   "applies_to": "Controllers",
+   "law": "Alabama Personal Data Protection Act (2026, HB 351)",
+   "article": "Sec. 11(b)",
+   "status": "adopted, applies 2027-05-01",
+   "source": "official",
+   "url": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf",
+   "quote": "If the controller fails to correct the violation within 45 days after receipt of the notice of violation",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "The act covers those processing data of more than 25,000 consumers (payment-only data excluded), or deriving over 25% of gross revenue from selling data.",
+   "applies_to": "Persons doing business in or targeting Alabama above the thresholds",
+   "law": "Alabama Personal Data Protection Act (2026, HB 351)",
+   "article": "Sec. 3",
+   "status": "adopted, applies 2027-05-01",
+   "source": "official",
+   "url": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf",
+   "quote": "(1) Control or process the personal data of more than",
+   "read": "2026-12-29",
+   "note": "The thresholds read: more than 25,000 consumers, excluding data used solely to complete a payment; or more than 25 percent of gross revenue from sales of personal data."
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "Exempt: businesses with fewer than 500 employees and nonprofits with fewer than 100, if they sell no personal data.",
+   "applies_to": "Persons doing business in or targeting Alabama above the thresholds",
+   "law": "Alabama Personal Data Protection Act (2026, HB 351)",
+   "article": "Sec. 4(a)(7)-(8)",
+   "status": "adopted, applies 2027-05-01",
+   "source": "official",
+   "url": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf",
+   "quote": "with fewer than 500 employees, provided the business does not engage in the sale of personal data",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "Also exempt: public bodies, universities, GLBA institutions, HIPAA entities and others, plus job applicant, employee and much health and credit data.",
+   "applies_to": "Persons doing business in or targeting Alabama above the thresholds",
+   "law": "Alabama Personal Data Protection Act (2026, HB 351)",
+   "article": "Sec. 4(a)-(b)",
+   "status": "adopted, applies 2027-05-01",
+   "source": "official",
+   "url": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf",
+   "quote": "A covered entity or business associate as defined in the privacy regulations of 45 C.F.R.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "A sale means exchange for money, or for other value with material benefit where the recipient is unrestricted; analytics and marketing-service disclosures are not sales.",
+   "applies_to": "Persons doing business in or targeting Alabama above the thresholds",
+   "law": "Alabama Personal Data Protection Act (2026, HB 351)",
+   "article": "Sec. 2(20)",
+   "status": "adopted, applies 2027-05-01",
+   "source": "official",
+   "url": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf",
+   "quote": "and the third party is not restricted in its subsequent uses of the personal data",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "Consumers may confirm and access, correct, delete, get a portable copy, and opt out of targeted advertising, sale and solely automated significant decisions.",
+   "applies_to": "Alabama consumers",
+   "law": "Alabama Personal Data Protection Act (2026, HB 351)",
+   "article": "Sec. 5(a)",
+   "status": "adopted, applies 2027-05-01",
+   "source": "official",
+   "url": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf",
+   "quote": "Profiling in furtherance of solely automated significant decisions concerning the consumer.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "Answer within 45 days, extendable once by 45; one free request per 12 months.",
+   "applies_to": "Controllers",
+   "law": "Alabama Personal Data Protection Act (2026, HB 351)",
+   "article": "Sec. 5(d)",
+   "status": "adopted, applies 2027-05-01",
+   "source": "official",
+   "url": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf",
+   "quote": "A controller shall respond to a consumer's request within 45 days of receipt of the request.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "Give a privacy notice with data categories, purposes, third-party sharing, a contact mechanism and how to use rights and opt out.",
+   "applies_to": "Controllers",
+   "law": "Alabama Personal Data Protection Act (2026, HB 351)",
+   "article": "Sec. 7(d)",
+   "status": "adopted, applies 2027-05-01",
+   "source": "official",
+   "url": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf",
+   "quote": "An active email address or other mechanism that the",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "Let consumers revoke consent as easily as they gave it, and stop processing within 45 days at the latest.",
+   "applies_to": "Controllers",
+   "law": "Alabama Personal Data Protection Act (2026, HB 351)",
+   "article": "Sec. 7(a)(3)",
+   "status": "adopted, applies 2027-05-01",
+   "source": "official",
+   "url": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf",
+   "quote": "revoke the consumer's consent under this act that is at least",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "No sensitive data processing without consent (race, religion, health, sex life, orientation, immigration, genetic or biometric identifiers, child data, precise location).",
+   "applies_to": "Controllers",
+   "law": "Alabama Personal Data Protection Act (2026, HB 351)",
+   "article": "Sec. 7(b)(2)",
+   "status": "adopted, applies 2027-05-01",
+   "source": "official",
+   "url": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf",
+   "quote": "Process sensitive data concerning a consumer other than a known child without obtaining that consumer's consent",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-privacy",
+   "rule": "With actual knowledge a consumer is 13 to 15, no targeted advertising and no sale without consent.",
+   "applies_to": "Controllers",
+   "law": "Alabama Personal Data Protection Act (2026, HB 351)",
+   "article": "Sec. 7(b)(4)",
+   "status": "adopted, applies 2027-05-01",
+   "source": "official",
+   "url": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf",
+   "quote": "which a controller has actual knowledge that the consumer is at least 13 years of age but younger than 16 years of age",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-privacy",
+   "rule": "A child is under 13; children's data follows COPPA, and COPPA parental consent satisfies the act.",
+   "applies_to": "Controllers",
+   "law": "Alabama Personal Data Protection Act (2026, HB 351)",
+   "article": "Secs. 2(4), 4(c), 7(b)(2)",
+   "status": "adopted, applies 2027-05-01",
+   "source": "official",
+   "url": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf",
+   "quote": "comply with the verifiable parental consent requirements of the federal Children's Online Privacy Protection Act of 1998 are compliant",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "opt-out-signals",
+   "rule": "The opt-out section says that where a preference signal conflicts with a program or setting, the signal wins, though the business may ask the consumer to confirm.",
+   "applies_to": "Controllers",
+   "law": "Alabama Personal Data Protection Act (2026, HB 351)",
+   "article": "Sec. 6(c)(1)",
+   "status": "adopted, applies 2027-05-01",
+   "source": "official",
+   "url": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf",
+   "quote": "opt-out preference signal sent in accordance with this section conflicts",
+   "read": "2026-12-29",
+   "note": "The section requires an opt-out link or contact; it speaks of signals but does not itself say in plain words that signals must be honoured."
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "Sites must give a clear link to opt out of targeted advertising or sale, or up-to-date contact details for the request.",
+   "applies_to": "Controllers that advertise or sell",
+   "law": "Alabama Personal Data Protection Act (2026, HB 351)",
+   "article": "Sec. 6(b)",
+   "status": "adopted, applies 2027-05-01",
+   "source": "official",
+   "url": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf",
+   "quote": "A controller must allow a consumer to opt-out by",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "biometrics",
+   "rule": "Outside the privacy act no biometric law was found; data used to identify a person is sensitive data.",
+   "applies_to": "Controllers",
+   "law": "Alabama Personal Data Protection Act (2026, HB 351)",
+   "article": "Secs. 2(3), 2(21)(b)",
+   "status": "adopted, applies 2027-05-01",
+   "source": "official",
+   "url": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf",
+   "quote": "The processing of genetic or biometric data for the",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-online",
+   "rule": "App stores verify age category for new accounts (existing ones by 1 October 2027), link minors to a parent account and get consent for each download or purchase.",
+   "applies_to": "App store providers; under 18 unless married or emancipated",
+   "law": "Alabama App Store Accountability Act (2026, HB 161)",
+   "article": "Secs. 2-3",
+   "status": "adopted, applies 2027-01-01",
+   "source": "official",
+   "url": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB161-enr.pdf",
+   "quote": "Obtain verifiable parental consent from the holder",
+   "read": "2026-12-29",
+   "note": "CCIA v. Marshall (M.D. Ala., No. 2:26-cv-00897) challenges it; secondary reports say the case is stayed until the attorney general adopts rules. No order was opened and no injunction was found."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Developers check age category and consent through the store on download, purchase and significant changes, and use the lowest age shown.",
+   "applies_to": "Developers of mobile apps",
+   "law": "Alabama App Store Accountability Act (2026, HB 161)",
+   "article": "Sec. 9(a)",
+   "status": "adopted, applies 2027-01-01",
+   "source": "official",
+   "url": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB161-enr.pdf",
+   "quote": "Verify through the app store's data sharing",
+   "read": "2026-12-29",
+   "note": "CCIA v. Marshall (M.D. Ala., No. 2:26-cv-00897) challenges it; secondary reports say the case is stayed until the attorney general adopts rules. No order was opened and no injunction was found."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "No enforcing contracts or terms against a minor without verified parental consent; no sharing of age data.",
+   "applies_to": "Developers (app stores have a parallel rule)",
+   "law": "Alabama App Store Accountability Act (2026, HB 161)",
+   "article": "Sec. 9(c)",
+   "status": "adopted, applies 2027-01-01",
+   "source": "official",
+   "url": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB161-enr.pdf",
+   "quote": "unless the developer has verified through the app store",
+   "read": "2026-12-29",
+   "note": "CCIA v. Marshall (M.D. Ala., No. 2:26-cv-00897) challenges it; secondary reports say the case is stayed until the attorney general adopts rules. No order was opened and no injunction was found."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Knowing or reckless violation is a deceptive practice enforced only by the attorney general, up to $7,500 per violation.",
+   "applies_to": "App stores and developers",
+   "law": "Alabama App Store Accountability Act (2026, HB 161)",
+   "article": "Sec. 11(a)",
+   "status": "adopted, applies 2027-01-01",
+   "source": "official",
+   "url": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB161-enr.pdf",
+   "quote": "may collect a civil penalty of up to seven thousand five hundred dollars ($7,500)",
+   "read": "2026-12-29",
+   "note": "CCIA v. Marshall (M.D. Ala., No. 2:26-cv-00897) challenges it; secondary reports say the case is stayed until the attorney general adopts rules. No order was opened and no injunction was found."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Verify by a reasonable method that visitors are 18 or older.",
+   "applies_to": "Commercial sites and apps with over 33 1/3% sexual material harmful to minors",
+   "law": "Act on age verification for adult websites (2024, HB 164)",
+   "article": "Secs. 2-3",
+   "status": "in force",
+   "source": "official",
+   "url": "https://alaleg.gov/files/pdf/SearchableInstruments/2024RS/HB164-enr.pdf",
+   "quote": "that individuals under 18 years of age cannot access the material",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Show the state health warnings and a helpline notice on the site.",
+   "applies_to": "Commercial sites and apps with over 33 1/3% sexual material harmful to minors",
+   "law": "Act on age verification for adult websites (2024, HB 164)",
+   "article": "Sec. 9(a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://alaleg.gov/files/pdf/SearchableInstruments/2024RS/HB164-enr.pdf",
+   "quote": "Display the following notices on the home or",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Injured people may sue for actual and punitive damages; the attorney general may recover up to $10,000 per violation; keeping ID data creates liability.",
+   "applies_to": "Commercial sites and apps with over 33 1/3% sexual material harmful to minors",
+   "law": "Act on age verification for adult websites (2024, HB 164)",
+   "article": "Secs. 4, 6",
+   "status": "in force",
+   "source": "official",
+   "url": "https://alaleg.gov/files/pdf/SearchableInstruments/2024RS/HB164-enr.pdf",
+   "quote": "penalty up to ten thousand dollars ($10,000) per violation",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "Majority is at 19.",
+   "applies_to": "Everyone",
+   "law": "Age of majority statute",
+   "article": "Ala. Code 26-1-1(a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://web.archive.org/web/2023/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/26-1-1.htm",
+   "quote": "Any person in this state, at the arrival at the age of 19 years, shall be relieved of his or her disabilities of minority",
+   "read": "2026-12-29",
+   "note": "Read in an Internet Archive copy of the Legislature's old code page; the current code browser could not be read, so later amendments were not checked."
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "An unemancipated 18-year-old of sound mind can make a binding contract and cannot undo it for minority.",
+   "applies_to": "Anyone contracting with 18-year-olds",
+   "law": "Age of majority statute",
+   "article": "Ala. Code 26-1-1(f)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://web.archive.org/web/2023/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/26-1-1.htm",
+   "quote": "The minor, by reason of his or her minority, may not rescind, avoid, or repudiate the contract",
+   "read": "2026-12-29",
+   "note": "Read in an Internet Archive copy of the Legislature's old code page; the current code browser could not be read, so later amendments were not checked."
+  },
+  {
+   "topic": "breach",
+   "rule": "Sensitive data includes name plus SSN, ID numbers, account or card with code, medical data, health insurance ID, or online credentials.",
+   "applies_to": "Any business, nonprofit or public body holding such data",
+   "law": "Alabama Data Breach Notification Act of 2018",
+   "article": "Ala. Code 8-38-2(6)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://web.archive.org/web/20230523175617/http://alisondb.legislature.state.al.us/alison/CodeOfAlabama/1975/8-38-2.htm",
+   "quote": "A user name or email address, in combination with a password or security question and answer",
+   "read": "2026-12-29",
+   "note": "Read in an Internet Archive copy of the Legislature's old code page; the current code browser could not be read, so later amendments were not checked."
+  },
+  {
+   "topic": "breach",
+   "rule": "After a breach likely to cause substantial harm, investigate and notify residents as fast as possible, within 45 days of determining it.",
+   "applies_to": "Covered entities",
+   "law": "Alabama Data Breach Notification Act of 2018",
+   "article": "Ala. Code 8-38-4, 8-38-5",
+   "status": "in force",
+   "source": "official",
+   "url": "https://web.archive.org/web/2023/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-38-5.htm",
+   "quote": "the covered entity shall provide notice within 45 days",
+   "read": "2026-12-29",
+   "note": "Read in an Internet Archive copy of the Legislature's old code page; the current code browser could not be read, so later amendments were not checked."
+  },
+  {
+   "topic": "breach",
+   "rule": "If more than 1,000 people must be notified, also tell the attorney general within 45 days and consumer reporting agencies.",
+   "applies_to": "Covered entities",
+   "law": "Alabama Data Breach Notification Act of 2018",
+   "article": "Ala. Code 8-38-6, 8-38-7",
+   "status": "in force",
+   "source": "official",
+   "url": "https://web.archive.org/web/2023/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-38-6.htm",
+   "quote": "exceeds 1,000, the entity shall provide written notice of the breach to the Attorney General",
+   "read": "2026-12-29",
+   "note": "Read in an Internet Archive copy of the Legislature's old code page; the current code browser could not be read, so later amendments were not checked."
+  },
+  {
+   "topic": "enforcer",
+   "rule": "Breach violations are unlawful trade practices enforced only by the attorney general, up to $5,000 per day of delay and $500,000 per breach; no private action under the act.",
+   "applies_to": "Covered entities",
+   "law": "Alabama Data Breach Notification Act of 2018",
+   "article": "Ala. Code 8-38-9",
+   "status": "in force",
+   "source": "official",
+   "url": "https://web.archive.org/web/2023/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-38-9.htm",
+   "quote": "A violation of this chapter does not establish a private cause of action",
+   "read": "2026-12-29",
+   "note": "Read in an Internet Archive copy of the Legislature's old code page; the current code browser could not be read, so later amendments were not checked."
+  },
+  {
+   "topic": "breach",
+   "rule": "Destroy or make unreadable records with sensitive data when no longer retained.",
+   "applies_to": "Covered entities",
+   "law": "Alabama Data Breach Notification Act of 2018",
+   "article": "Ala. Code 8-38-10",
+   "status": "in force",
+   "source": "official",
+   "url": "https://web.archive.org/web/2023/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-38-10.htm",
+   "quote": "shall take reasonable measures to dispose, or arrange for the disposal, of records containing sensitive personally identifying information",
+   "read": "2026-12-29",
+   "note": "Read in an Internet Archive copy of the Legislature's old code page; the current code browser could not be read, so later amendments were not checked."
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "Eavesdropping is recording or listening to a private communication without the consent of at least one participant: one-party consent.",
+   "applies_to": "Anyone recording calls or conversations",
+   "law": "Criminal Code, eavesdropping",
+   "article": "Ala. Code 13A-11-30, 13A-11-31",
+   "status": "in force",
+   "source": "official",
+   "url": "https://web.archive.org/web/2023/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/13A-11-30.htm",
+   "quote": "without the consent of at least one of the persons engaged in the communication",
+   "read": "2026-12-29",
+   "note": "Read in an Internet Archive copy of the Legislature's old code page; the current code browser could not be read, so later amendments were not checked."
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "A broad list of deceptive practices is unlawful, ending with any unconscionable, false, misleading or deceptive act.",
+   "applies_to": "Anyone in trade or commerce; some regulated sectors exempt",
+   "law": "Alabama Deceptive Trade Practices Act",
+   "article": "Ala. Code 8-19-5",
+   "status": "in force",
+   "source": "official",
+   "url": "https://web.archive.org/web/2023/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-19-5.htm",
+   "quote": "Engaging in any other unconscionable, false, misleading, or deceptive act or practice in the conduct of trade or commerce.",
+   "read": "2026-12-29",
+   "note": "Read in an Internet Archive copy of the Legislature's old code page; the current code browser could not be read, so later amendments were not checked."
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "A harmed consumer may recover actual damages or $100, whichever is greater, up to triple, with fees; a written demand comes first and no class actions.",
+   "applies_to": "Consumers",
+   "law": "Alabama Deceptive Trade Practices Act",
+   "article": "Ala. Code 8-19-10",
+   "status": "in force",
+   "source": "official",
+   "url": "https://web.archive.org/web/2023/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-19-10.htm",
+   "quote": "may not bring an action on behalf of a class",
+   "read": "2026-12-29",
+   "note": "Read in an Internet Archive copy of the Legislature's old code page; the current code browser could not be read, so later amendments were not checked."
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Knowing violations carry civil penalties up to $2,000 each; breach of an injunction up to $25,000.",
+   "applies_to": "Violators",
+   "law": "Alabama Deceptive Trade Practices Act",
+   "article": "Ala. Code 8-19-11",
+   "status": "in force",
+   "source": "official",
+   "url": "https://web.archive.org/web/2023/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-19-11.htm",
+   "quote": "shall forfeit and pay a civil penalty of not more than $2,000 per violation",
+   "read": "2026-12-29",
+   "note": "Read in an Internet Archive copy of the Legislature's old code page; the current code browser could not be read, so later amendments were not checked."
+  },
+  {
+   "topic": "pricing",
+   "rule": "False statements about reasons, existence or amounts of price reductions are unlawful.",
+   "applies_to": "Sellers",
+   "law": "Alabama Deceptive Trade Practices Act",
+   "article": "Ala. Code 8-19-5(11)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://web.archive.org/web/2023/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-19-5.htm",
+   "quote": "Making a false or misleading statement of fact concerning the reasons for, existence of, or amounts of, price reductions.",
+   "read": "2026-12-29",
+   "note": "Read in an Internet Archive copy of the Legislature's old code page; the current code browser could not be read, so later amendments were not checked."
+  },
+  {
+   "topic": "pricing",
+   "rule": "Ship goods or provide services when promised, or within 30 days, or offer refund or a new date.",
+   "applies_to": "Sellers taking payment",
+   "law": "Alabama Deceptive Trade Practices Act",
+   "article": "Ala. Code 8-19-5(17)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://web.archive.org/web/2023/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-19-5.htm",
+   "quote": "failing to ship the goods or furnish such services within 30 days",
+   "read": "2026-12-29",
+   "note": "Read in an Internet Archive copy of the Legislature's old code page; the current code browser could not be read, so later amendments were not checked."
+  },
+  {
+   "topic": "pricing",
+   "rule": "Unconscionable prices during a declared emergency are unlawful.",
+   "applies_to": "Sellers and renters",
+   "law": "Price gouging law",
+   "article": "Ala. Code 8-31-3",
+   "status": "in force",
+   "source": "official",
+   "url": "https://web.archive.org/web/2023/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-31-3.htm",
+   "quote": "to impose unconscionable prices for the sale or rental of any commodity or rental facility during the period of a declared state of emergency",
+   "read": "2026-12-29",
+   "note": "Read in an Internet Archive copy of the Legislature's old code page; the current code browser could not be read, so later amendments were not checked."
+  },
+  {
+   "topic": "gift-cards",
+   "rule": "No Alabama expiry or fee rule was found, but unredeemed gift certificates, unless exempt, are unclaimed property three years after the year of sale (60% if merchandise only).",
+   "applies_to": "Issuers of gift certificates",
+   "law": "Uniform Disposition of Unclaimed Property Act",
+   "article": "Ala. Code 35-12-72(a)(17)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://web.archive.org/web/2023/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/35-12-72.htm",
+   "quote": "Gift certificate, other than those exempt under Section 35-12-73, three years after June 30 of the year in which the certificate was sold",
+   "read": "2026-12-29",
+   "note": "The exemption section 35-12-73 (reported to cover some retailers) could not be opened. Read in an Internet Archive copy of the Legislature's old code page; the current code browser could not be read, so later amendments were not checked."
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "A sale solicited at the buyer's residence may be cancelled until midnight of the third business day; the written notice is required, otherwise up to one year.",
+   "applies_to": "Home solicitation sales under the consumer credit code",
+   "law": "Alabama Consumer Credit Act",
+   "article": "Ala. Code 5-19-12",
+   "status": "in force",
+   "source": "official",
+   "url": "https://web.archive.org/web/2023/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/5-19-12.htm",
+   "quote": "Until the seller has complied with this section the buyer may cancel the home solicitation sale within one year after the date of the sale",
+   "read": "2026-12-29",
+   "note": "Read in an Internet Archive copy of the Legislature's old code page; the current code browser could not be read, so later amendments were not checked."
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "A phone-sale contract must be written and signed; the buyer may cancel within 3 business days after the confirmation.",
+   "applies_to": "Commercial telephone sellers",
+   "law": "Alabama Telemarketing Act",
+   "article": "Ala. Code 8-19A-14",
+   "status": "in force",
+   "source": "official",
+   "url": "https://web.archive.org/web/2023/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-19A-14.htm",
+   "quote": "The purchaser may give notice of cancellation to the commercial telephone seller in writing within three business days after receipt of the confirmation.",
+   "read": "2026-12-29",
+   "note": "Read in an Internet Archive copy of the Legislature's old code page; the current code browser could not be read, so later amendments were not checked."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Telephone sellers need a licence before soliciting Alabama buyers.",
+   "applies_to": "Commercial telephone sellers; exemptions in 8-19A-4",
+   "law": "Alabama Telemarketing Act",
+   "article": "Ala. Code 8-19A-5",
+   "status": "in force",
+   "source": "official",
+   "url": "https://web.archive.org/web/2023/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-19A-5.htm",
+   "quote": "Prior to doing business in this state, a commercial telephone seller shall obtain a license from the division.",
+   "read": "2026-12-29",
+   "note": "Read in an Internet Archive copy of the Legislature's old code page; the current code browser could not be read, so later amendments were not checked."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Within 30 seconds state name, company and what is sold.",
+   "applies_to": "Telephone sellers",
+   "law": "Alabama Telemarketing Act",
+   "article": "Ala. Code 8-19A-12",
+   "status": "in force",
+   "source": "official",
+   "url": "https://web.archive.org/web/2023/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-19A-12.htm",
+   "quote": "Within the first 30 seconds of a telephone call, a commercial telephone seller or salesperson shall identify himself or herself",
+   "read": "2026-12-29",
+   "note": "Read in an Internet Archive copy of the Legislature's old code page; the current code browser could not be read, so later amendments were not checked."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Civil penalty up to $10,000 per violation.",
+   "applies_to": "Telephone sellers",
+   "law": "Alabama Telemarketing Act",
+   "article": "Ala. Code 8-19A-18",
+   "status": "in force",
+   "source": "official",
+   "url": "https://web.archive.org/web/2023/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-19A-18.htm",
+   "quote": "is liable for a civil penalty of up to ten thousand dollars ($10,000) for each violation",
+   "read": "2026-12-29",
+   "note": "Read in an Internet Archive copy of the Legislature's old code page; the current code browser could not be read, so later amendments were not checked."
+  },
+  {
+   "topic": "marketing",
+   "rule": "No sales calls to residential subscribers on the do-not-call database.",
+   "applies_to": "Telephone solicitors",
+   "law": "Do-not-call law",
+   "article": "Ala. Code 8-19C-2",
+   "status": "in force",
+   "source": "official",
+   "url": "https://web.archive.org/web/2023/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-19C-2.htm",
+   "quote": "to the telephone line of any residential subscriber in this state who has given notice to the commission of his or her objection",
+   "read": "2026-12-29",
+   "note": "Read in an Internet Archive copy of the Legislature's old code page; the current code browser could not be read, so later amendments were not checked."
+  },
+  {
+   "topic": "ai",
+   "rule": "Health insurers using AI for prior authorisation must base decisions on the individual's record, disclose AI use, and have a clinician make any denial, delay or change.",
+   "applies_to": "Health benefit plan providers",
+   "law": "Act on AI in health coverage decisions (2026, SB 63)",
+   "article": "Sec. 1(b)-(c)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/SB63-enr.pdf",
+   "quote": "shall always be made by a licensed physician or other health care professional",
+   "read": "2026-12-29",
+   "note": "Effective 1 October 2026. No general AI or chatbot law was found: HB 324 (chatbots) has no enrolled version."
+  }
+ ],
+ "opinions": [
+  {
+   "topic": "comprehensive-privacy",
+   "question": "Which businesses under 500 employees still fall under Alabama's privacy act?",
+   "view": "Small firms are exempt only if they sell no data, so check whether you sell under the act's own narrow definition; analytics and marketing-service disclosures are not sales. Thresholds are lower than in other states.",
+   "author": "Chris Burkhalter",
+   "firm": "Burr & Forman",
+   "title": "Alabama Enacts Comprehensive Data Protection Law",
+   "url": "https://www.burr.com/newsroom/articles/alabama-enacts-comprehensive-data-protection-law",
+   "date": "2026-07-02",
+   "read": "2026-12-29"
+  }
+ ],
+ "none_found": [
+  {
+   "topic": "assessments-officer",
+   "looked_in": [
+    "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf"
+   ],
+   "note": "The privacy act as enrolled has no data protection assessment or privacy officer duty."
+  },
+  {
+   "topic": "data-brokers",
+   "looked_in": [
+    "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf"
+   ],
+   "note": "No data broker registration or law was found; the privacy act has none."
+  },
+  {
+   "topic": "auto-renewal",
+   "looked_in": [
+    "https://web.archive.org/web/2023/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-19-5.htm",
+    "https://web.archive.org/web/2023/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/5-19-12.htm"
+   ],
+   "note": "No automatic renewal statute was found by search; the deceptive practices list and home sales section do not address it. The code could not be searched in full."
+  }
+ ],
+ "not_read": [
+  {
+   "topic": "memberships",
+   "tried": [
+    "https://alaleg.gov/code-of-alabama",
+    "https://alaleg.gov/graphql (refused, 403)",
+    "web search for an Alabama health club cancellation law"
+   ],
+   "why": "The code browser's data service refused access, so Title 8 chapters could not be listed; the search found no health club or studio contract statute, which is not proof there is none."
+  }
+ ]
+}

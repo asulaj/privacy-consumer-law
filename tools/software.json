@@ -1,0 +1,357 @@
+{
+"files": {"P": "acts/eu-privacy", "C": "acts/eu-consumer", "X": "acts/eu-platforms-ai-health", "A": "acts/eu-ai-act", "F": "acts/forms-signatures", "U": "acts/us-federal"},
+"defaults": {"P": "2016/679 (cons", "C": "2011/83/EU on consumer rights", "A": "consolidated text of 27 July"},
+"chapters": {"people": "People and their data", "shop": "Selling and subscriptions", "content": "Content, ranking and marketplaces", "ai": "Artificial intelligence", "us": "People in the United States"},
+"parts": [
+{"id": "data-map", "chapter": "people", "title": "Know what you hold, and hold less", "tag": "personal-data", "checks": ["ROLE-1", "ROLE-2", "ROLE-3", "ROLE-4", "ROLE-5"], "topics": ["dpo", "dpia-list"],
+ "must": [
+  {"do": "Every field has a purpose written down before it is collected, and only what that purpose needs is asked.", "law": ["P|5(1)"]},
+  {"do": "Every purpose has one legal basis: consent, contract, legal obligation, vital interest, public task or legitimate interest.", "law": ["P|6(1)"]},
+  {"do": "Using old data for something new needs a compatibility test or a new consent, and people are told before.", "law": ["P|6(4)", "P|13(3)"]},
+  {"do": "Keep a record of the processing, unless the exemption for smaller companies really covers you.", "law": ["P|30(1)", "P|30(5) (current text)", "P|2026/2835 amending|art 1(2), new GDPR 30(5)"]},
+  {"do": "Assess the impact before starting anything likely to be of high risk: large amounts of health data, systematic scoring or tracking, new technology on vulnerable people.", "law": ["P|35(1)", "P|35(3)", "P|35(7)"]}],
+ "build": ["Write purpose, basis, retention and recipients next to each table in the schema, in a form a script can read. Generate the record from there: a hand-written one is false in a month.", "Refuse in review any new column about people without those four words.", "Three states for optional data: not asked, refused, given. An empty field does not tell them apart."],
+ "test": ["A script lists every table with personal data and fails if one is missing from the record.", "For each field asked in a form, someone can point at the code that uses it."],
+ "mistakes": ["«Legitimate interest» for everything.", "Consent asked for what the contract needs: when the person withdraws it, the service falls."]},
+
+{"id": "notice", "chapter": "people", "title": "Tell people, at the right moment", "tag": "personal-data", "checks": ["INFO-1", "INFO-2", "INFO-3", "SHOP-18"], "topics": ["language"],
+ "must": [
+  {"do": "The notice is there when the data is collected, not after the form.", "law": ["P|13(1)", "P|13(2)"]},
+  {"do": "Plain words, easy to reach, readable by a child if children use the product.", "law": ["P|12(1)"]},
+  {"do": "Data that came from somebody else (an import, a coach, an employer, an address book): tell the person at the first contact and at the latest within a month.", "law": ["P|14(3)"]},
+  {"do": "The right to object is shown on its own, separate from the rest, at the first contact.", "law": ["P|21(4)"]}],
+ "build": ["Give the notice a version and a date, keep every old version, and store which one each person was shown.", "Put one line next to the field that needs it («We use your phone only for…») and the link to the rest.", "Notify a new version inside the product when a purpose, a recipient or a right changes."],
+ "test": ["From every form that collects data, the notice is one tap away before sending.", "Search the code for vendors: each one is in the notice, by name or category."],
+ "mistakes": ["A box «I accept the privacy policy». The notice informs: nobody has to accept it, and accepting it proves no consent."]},
+
+{"id": "consent-ledger", "chapter": "people", "title": "Ask for consent, and be able to prove it", "tag": "consent", "checks": ["CONS-1", "CONS-2", "CONS-3", "CONS-5", "CONS-11"], "topics": ["marketing", "special-data"],
+ "must": [
+  {"do": "A clear act of the person: nothing ticked, switched on, assumed from silence or from scrolling.", "law": ["P|4(11)", "P|recitals|recital 32", "P|05/2020|para 86"]},
+  {"do": "One yes for each purpose, apart from the terms and from the other purposes.", "law": ["P|7(2)", "F|05/2020|para 60"]},
+  {"do": "Saying no costs nothing that does not depend on that data.", "law": ["P|7(4)", "P|C-252/21|para 150"]},
+  {"do": "For health and other special data the yes is explicit: a sentence that says it, and an act that answers exactly that sentence.", "law": ["P|9(2)(a)", "P|05/2020|para 93"]},
+  {"do": "You can show who agreed, when, and to which words.", "law": ["P|7(1)", "F|05/2020|para 108"]}],
+ "build": ["A table where rows are only added: person, purpose, version of the text, language, given or withdrawn, time, screen and app version. Never a true or false on the profile alone.", "The texts live in versions and are never edited. A new text is a new version.", "The current state is computed from the last row. Whoever sends or shares asks for that state in the same moment, not from a copied list.", "A code by email or SMS strengthens the proof of who agreed. It is not required for a simple consent, and it does not repair a bad question."],
+ "test": ["For any person and any purpose, you can print the sentence they saw and the moment they said yes.", "A new account has every optional purpose off.", "Refuse everything: the product still does what the person pays for."],
+ "mistakes": ["`marketing_consent boolean default true`.", "One box for «terms, privacy and news».", "Asking again at every visit until the person gives in."]},
+
+{"id": "consent-withdraw", "chapter": "people", "title": "Take a consent back", "tag": "consent", "checks": ["CONS-4"], "topics": [],
+ "must": [
+  {"do": "Withdrawing is as easy as giving, in the same place, and people know it before they say yes.", "law": ["P|7(3)", "F|05/2020|para 114-115"]},
+  {"do": "The processing stops, and the data goes unless another basis, chosen from the start, covers it.", "law": ["P|17(1)"]},
+  {"do": "Whoever received the data is told.", "law": ["P|19"]}],
+ "build": ["One screen with every consent, its text and its switch. The switch writes a new row in the ledger and puts the consequences in a queue: stop sending, tell vendors, delete.", "Jobs already in the queue check the consent again just before they act."],
+ "test": ["Withdraw while a campaign is being sent: the person receives nothing more.", "Count the taps to give and to withdraw. They match."],
+ "mistakes": ["The switch changes colour and the vendor keeps its copy."]},
+
+{"id": "device-storage", "chapter": "people", "title": "Cookies, SDKs and everything you read on a device", "tag": "tracking", "checks": ["CONS-8", "CONS-9"], "topics": ["cookies"],
+ "must": [
+  {"do": "Before writing or reading anything on the device, ask, unless it is strictly necessary for what the person requested. Apps and pixels too, not only cookies.", "law": ["P|2002/58|5(3)", "P|2002/58|5(3) second sentence", "P|2/2023|section 3.1"]},
+  {"do": "It does not matter whether the information is personal data.", "law": ["P|C-673/17|operative part 2"]},
+  {"do": "Say what each one is for, how long it lasts and who else reads it.", "law": ["P|C-673/17|operative part 3"]},
+  {"do": "No wall that forces a yes.", "law": ["P|05/2020|para 39"]}],
+ "build": ["One gate in the code: no analytics, advertising, replay or marketing package is imported or started before the gate says yes for its category. A tag manager that loads first has already failed.", "«Refuse» on the first screen, as visible as «accept». A link to change one's mind on every page.", "Load fonts, videos and maps from your own server, or after a tap.", "In an app, start SDKs by hand after the choice: many start alone at launch. The system prompt of the phone for tracking is a rule of the store and does not replace consent."],
+ "test": ["Clean browser, no choice: the network panel shows only your own hosts and what is strictly necessary. `dpo/site.mjs` does this.", "After «refuse», open five pages: still nothing. After «accept» and then «refuse», it stops again.", "In the app, the same with a network proxy, at first launch."],
+ "mistakes": ["A banner that only informs.", "«Legitimate interest» switched on in the second layer of the banner."]},
+
+{"id": "age", "chapter": "people", "title": "Ages, children and parents", "tag": "minors", "checks": ["CONS-7", "KIDS-1", "KIDS-3", "KIDS-4"], "topics": ["consent-age", "contract-capacity", "minors-online"],
+ "must": [
+  {"do": "When consent is the basis of an online service offered to a child, below the national age (between 13 and 16) a parent says yes.", "law": ["P|8(1)", "P|8(1) second subparagraph"]},
+  {"do": "Make a reasonable effort to check that it is the parent, in proportion to the risk.", "law": ["P|8(2)", "F|05/2020|para 137, footnote 68"]},
+  {"do": "The age for data consent says nothing about who can sign a contract. That is national law, and it is nearly always 18.", "law": ["P|8(3)"]},
+  {"do": "Online platforms, unless micro or small, do not show minors adverts based on profiling.", "law": ["X|2022/2065|28(2)", "X|2022/2065|19(1)"]}],
+ "build": ["Ask the date of birth or the year with an empty field, before anything else is collected. Never «I am over 16».", "A table country → age of consent, with the date it was checked. Use the country of the person, not of the server.", "Two different links to an adult: who consents for the data, who signs and pays. Often the same person, never the same record.", "The parent acts from their own address or device, sees what the child will share, and can see and stop it later.", "On the birthday that changes the rules, ask the young person again."],
+ "test": ["One account for each age and country at the border: 13, 14, 15, 16, 17, 18.", "A child cannot reach the payment, and cannot go back and type another age."],
+ "mistakes": ["One age for the whole of Europe.", "A child's subscription signed with the child's tick. The family can undo it."]},
+
+{"id": "special-data", "chapter": "people", "title": "Health and other special data", "tag": "health", "checks": ["CONS-6", "RISK-1", "BIO-1", "HEALTH-1"], "topics": ["special-data", "dpia-list"],
+ "must": [
+  {"do": "It is forbidden unless one of the listed exceptions applies. For an app it is nearly always explicit consent.", "law": ["P|9(1)", "P|9(2)(a)"]},
+  {"do": "«Needed for the contract» is not one of the exceptions.", "law": ["F|05/2020|para 99"]},
+  {"do": "Data that reveals health indirectly counts too: an order, a note, a pattern.", "law": ["P|C-21/23|operative part 2", "P|4(15)"]},
+  {"do": "On a large scale it needs an impact assessment and, when it is at the heart of what you do, a data protection officer.", "law": ["P|35(3)", "P|37(1)(c)"]},
+  {"do": "Software meant to diagnose, treat or monitor a disease may be a medical device. What decides is what you say it is for.", "law": ["X|2017/745|2(1)", "X|2017/745|2(12)"]}],
+ "build": ["Separate tables, separate permission, every read recorded with who and why.", "Off by default for everybody, staff included. The person decides who sees it, one by one, with an end date.", "Never in notifications, emails, logs, analytics events, crash reports, search indexes or prompts.", "Ask at the moment of use («Do you want to add an injury?»), not at sign-up."],
+ "test": ["Sign in as each role: what is not shared does not come back from the API, not only from the screen.", "Search logs and vendor dashboards for a test injury with an unusual name."],
+ "mistakes": ["A free note field called «goals» full of diagnoses.", "A photo of a medical certificate kept forever, when its end date was enough."]},
+
+{"id": "access-export", "chapter": "people", "title": "Give people their data", "tag": "personal-data", "checks": ["RIGHT-3"], "topics": [],
+ "must": [
+  {"do": "Answer within a month of the request, free. Two more months only for complex cases, and saying so within the first.", "law": ["P|12(3)", "P|12(5)"]},
+  {"do": "Give the data, why it is used, who received it, how long it stays, where it came from.", "law": ["P|15(1), (3)"]},
+  {"do": "What the person provided, handled on consent or contract, comes in a format another machine can read.", "law": ["P|20(1)", "P|20(2)"]},
+  {"do": "Do not reveal other people's data while doing it.", "law": ["P|15(4)"]},
+  {"do": "Do not ask for an identity document from somebody already signed in.", "law": ["P|01/2022|para 73"]}],
+ "build": ["One function that walks the data map: a new table enters the export by itself, or the test fails.", "A request has a date, a due date, a state and somebody who answers. An alarm rings before the month ends.", "A download that expires, behind the login. Never an attachment with everything inside."],
+ "test": ["Export an account that has used everything: each table of the data map is in the file or has a written reason.", "The names of the vendors are in the answer."],
+ "mistakes": ["Exporting the profile and forgetting messages, notes about the person, scores and logs."]},
+
+{"id": "rectify-object", "chapter": "people", "title": "Correct, limit, object", "tag": "personal-data", "checks": ["RIGHT-4"], "topics": [],
+ "must": [
+  {"do": "Correct wrong data without delay.", "law": ["P|16"]},
+  {"do": "Freeze data while a dispute about it is open.", "law": ["P|18(1)-(2)"]},
+  {"do": "Stop marketing at once when a person objects. No reasons, no balancing.", "law": ["P|21(2)-(3)"]},
+  {"do": "For anything based on legitimate interest, stop unless you have compelling reasons for that person's case.", "law": ["P|21(1)"]},
+  {"do": "Tell those who received the data.", "law": ["P|19"]}],
+ "build": ["A flag for each purpose, read by the code that processes. «Object to statistics» must turn off statistics.", "Frozen rows stay readable for the dispute and invisible to everything else."],
+ "test": ["Object to marketing: the address stays only in the list of those who must not be contacted."],
+ "mistakes": ["Answering the email and changing nothing in the system."]},
+
+{"id": "erase", "chapter": "people", "title": "Delete, really", "tag": "personal-data", "checks": ["RIGHT-1", "RIGHT-2"], "topics": ["deceased"],
+ "must": [
+  {"do": "Erase without undue delay when the data is no longer needed, consent is withdrawn, the person objects and is right, or the use was unlawful.", "law": ["P|17(1)"]},
+  {"do": "Keep only what a law obliges you to keep, or what a legal claim needs. Say which.", "law": ["P|17(3)"]},
+  {"do": "Tell every recipient, and whoever copied what you made public.", "law": ["P|19", "P|17(2)"]}],
+ "build": ["Delete by the data map: tables, files, thumbnails, search index, caches, queues, logs, analytics, every vendor. Each one confirms, and what fails is tried again.", "Rows a law makes you keep (invoices) move apart, stripped of what the law does not ask for, with their own end date and no access from the product.", "Backups: do not open them to erase one person. Keep them for a short, stated time, and keep a list of deleted ids to apply again after a restore.", "Inside the app, not by email: the big app stores ask for it too."],
+ "test": ["Create a person who has used everything, delete, then search every system for their id, email and an unusual word they wrote. Zero.", "Restore a backup: the person does not come back."],
+ "mistakes": ["`deleted_at` and nothing else.", "Replacing the name with «Deleted user» and keeping email, health data and photos.", "«For legal reasons», without the law."]},
+
+{"id": "retention", "chapter": "people", "title": "Everything has an end date", "tag": "personal-data", "checks": ["KEEP-1"], "topics": [],
+ "must": [
+  {"do": "Keep data in a form that identifies people only as long as the purpose needs it.", "law": ["P|5(1)"]},
+  {"do": "Say the period, or how it is decided, in the notice.", "law": ["P|13(2)"]}],
+ "build": ["One table of periods in the repository: data, purpose, event that starts the clock, length, law or reason, what happens at the end. The job reads it; nobody writes numbers in the code.", "A daily job that deletes, writes how many rows, and rings if it did not run or found nothing for too long.", "Accounts never used again: warn, wait, delete."],
+ "test": ["Move the clock forward in a test: every category disappears on its day.", "Ask the database for the oldest row of each table. It is younger than its limit."],
+ "mistakes": ["A period in the notice that no code applies."]},
+
+{"id": "security", "chapter": "people", "title": "Only who must see, sees", "tag": "personal-data", "checks": ["SAFE-1", "SAFE-2", "SAFE-3", "SAFE-4", "SAFE-6", "SAFE-7"], "topics": [],
+ "must": [
+  {"do": "Protection in proportion to the risk: encryption, pseudonyms, resilience, recovery, regular tests.", "law": ["P|32(1)", "P|32(2)"]},
+  {"do": "People who work for you touch data only on instruction.", "law": ["P|29", "P|32(4)"]},
+  {"do": "The most private setting is the default, and nothing becomes public without the person doing it.", "law": ["P|25(1)", "P|25(2)"]},
+  {"do": "A product with digital elements on the EU market reports exploited flaws and serious incidents since 11 September 2026. The other duties of the Cyber Resilience Act start on 11 December 2027.", "law": ["X|2024/2847|14(1)-(2)", "X|2024/2847|14(3)-(4)", "X|2024/2847|71(2)"]}],
+ "build": ["Permission checked on the server, on the row, at every request. Never by hiding a button.", "Encryption on every hop. Secrets in a vault, changed when somebody leaves.", "Passwords in a slow hash made for passwords. A second factor for staff and administrators.", "Logs with ids, never with names, emails, tokens, health or bodies of requests.", "Test data is invented. A copy of production on a laptop is a breach that has not happened yet.", "Alarms for reading many people at once, exports and sign-ins from new places."],
+ "test": ["Two accounts, two companies: change every id in every request. Nothing of the other comes back.", "Run the scanner on the repository and on the logs of one day."],
+ "mistakes": ["Protected screens over an open API."]},
+
+{"id": "breach", "chapter": "people", "title": "The night it goes wrong", "tag": "personal-data", "checks": ["SAFE-5"], "topics": ["authorities", "privacy-sanctions"],
+ "must": [
+  {"do": "Tell the authority within 72 hours of knowing, unless a risk for people is unlikely. In stages, if not everything is known.", "law": ["P|33(1)", "P|33(3)-(4)"]},
+  {"do": "A processor tells the controller without undue delay.", "law": ["P|33(2)"]},
+  {"do": "If the risk is high, tell the people too, in plain words.", "law": ["P|34(1)"]},
+  {"do": "Write down every breach, also those you do not notify.", "law": ["P|33(5)"]}],
+ "build": ["A page that opens in one click: who decides, who writes, the form of the authority, the texts ready, the numbers of vendors.", "A switch to cut access, tokens and keys at once, tried before it is needed.", "A query that tells, for a table and a period, which people and how many. Without it the 72 hours go in counting.", "Lost and altered data are breaches too, not only leaked data."],
+ "test": ["Once a year, a pretend leak on a Friday evening, with a clock."],
+ "mistakes": ["Starting the clock when the lawyer answers."]},
+
+{"id": "vendors", "chapter": "people", "title": "Everyone else who touches the data", "tag": "vendors", "checks": ["INFO-4", "VEND-1", "VEND-2", "VEND-3", "VEND-4"], "topics": [],
+ "must": [
+  {"do": "A binding contract with each processor: documented instructions, secrecy, security, sub-processors, help, deletion, audits.", "law": ["P|28(3)", "P|28(3)(a)", "P|28(3)(b)-(f)", "P|28(3)(g)-(h)"]},
+  {"do": "No sub-processor without your authorisation, and time to object to a new one.", "law": ["P|28(2)", "P|28(4)"]},
+  {"do": "Outside the EEA only with an adequacy decision, standard clauses or another tool of the law, and a real look at that country.", "law": ["P|44", "P|45(1)", "P|46(1)-(2)", "P|C-311/18|operative part 2"]},
+  {"do": "A vendor that uses the data for its own purposes is not a processor: it needs its own basis, and people must know.", "law": ["P|28(10)"]}],
+ "build": ["A file in the repository: vendor, what it receives, why, where, contract with date, sub-processors page, who checks it. A test compares it with the packages and hosts in the code.", "Send ids and not names, the minimum and not the object. Put your own service between the app and the vendor.", "Remote support from outside the EEA is a transfer, even when the disk is in Frankfurt."],
+ "test": ["Add a new vendor package: the build fails until the file has its line."],
+ "mistakes": ["«They are GDPR compliant», copied from their website."]},
+
+{"id": "decisions", "chapter": "people", "title": "Scores and automatic decisions", "tag": "profiling", "checks": ["RIGHT-5"], "topics": ["ai"],
+ "must": [
+  {"do": "No decision with legal or similarly serious effects by software alone, except for a contract, a law or explicit consent.", "law": ["P|22(1)", "P|22(2)-(3)"]},
+  {"do": "A score that others follow almost always is already a decision.", "law": ["P|C-634/21|operative part"]},
+  {"do": "Explain in plain words the procedure and the criteria really applied to that person.", "law": ["P|C-203/22|operative part 1"]},
+  {"do": "Not on children, and not on health data without explicit consent.", "law": ["P|recitals|recital 71", "P|22(4)"]}],
+ "build": ["Store for each decision: inputs, version of the rule or model, result, who confirmed. Without it nobody can explain or correct.", "A person with the power, the time and the information to change the result. Measure how often they do.", "«Ask for a human» next to the result."],
+ "test": ["Take a refused person and explain why in three sentences, from the stored data."],
+ "mistakes": ["A human who clicks «confirm» on 400 cases a day."]},
+
+{"id": "marketing", "chapter": "people", "title": "Send promotions", "tag": "marketing", "checks": ["CONS-10"], "topics": ["marketing"],
+ "must": [
+  {"do": "Consent before email, SMS, automated calls and similar messages.", "law": ["P|2002/58|13(1)"]},
+  {"do": "Exception: your own customers, their address taken during a sale, your own similar products, a way out offered then and in every message.", "law": ["P|2002/58|13(2)"]},
+  {"do": "Say who writes, with a valid address to say stop.", "law": ["P|2002/58|13(4)"]}],
+ "build": ["Two separate roads in the code: service messages and promotions. A receipt with an offer inside is a promotion.", "The function that sends asks the ledger for each person, at that moment, for that channel.", "A way out with one tap, without login, that writes in the ledger and reaches every tool.", "A list of those who must not be contacted, kept as a hash, applied to imports."],
+ "test": ["Unsubscribe, then import an old list with that address: nothing goes out."],
+ "mistakes": ["«All users» as a list.", "A push with a discount treated as a service message."]},
+
+{"id": "staff", "chapter": "people", "title": "Your own staff and other people's", "tag": "employees", "checks": ["STAFF-1"], "topics": ["employees"],
+ "must": [
+  {"do": "Staff have the same rights as customers, and their consent is rarely free.", "law": ["F|05/2020|para 21"]},
+  {"do": "National law and collective agreements add rules on monitoring. Read them before counting, timing or locating anybody.", "law": ["P|88(1)-(2)"]},
+  {"do": "AI that recruits, assigns tasks on behaviour or judges performance is on the high-risk list. Those duties start on 2 December 2027.", "law": ["A|Annex III, point 4(a)", "A|Annex III, point 4(b)", "A|art 113(c)"]}],
+ "build": ["Statistics on classes, rooms and hours. Not on a named person, unless a lawful purpose needs it and that person was told.", "Access records exist for security and are read for security: write who may open them, and record who does."],
+ "test": ["Search the product for every screen that ranks or times a worker."],
+ "mistakes": ["A dashboard «most punctual coaches», added because the data was there."]},
+
+{"id": "order", "chapter": "shop", "title": "The screen before the payment", "tag": "sells", "checks": ["SHOP-1", "SHOP-2", "SHOP-7", "SHOP-14", "SHOP-17"], "topics": ["precontract", "language"],
+ "must": [
+  {"do": "Right before the button: what it is, the total price, how long the contract lasts, how to end it.", "law": ["C|8(2)", "C|6(1)(e)", "C|6(1)(o)"]},
+  {"do": "The button says that it costs money. Only its own words count.", "law": ["F|2011/83|8(2)", "C|C-249/21|Operative part"]},
+  {"do": "Every extra needs its own yes. Nothing is chosen for the buyer.", "law": ["C|22"]},
+  {"do": "Say it when the price was adapted to the person by software.", "law": ["C|6(1)(ea)"]},
+  {"do": "Show the steps of the order and let people correct mistakes before sending.", "law": ["C|2000/31|10(1)", "C|2000/31|11(1)-(2)"]}],
+ "build": ["The server computes total, period and renewal, and the screen shows that answer. Never two calculations.", "«Buy now», «Pay now», «Order and pay». Store the wording used for each order.", "The same summary on every road: site, app, link in a chat, desk."],
+ "test": ["Hide everything except the button: is it clear that it costs money?", "Compare the first price seen with the amount charged, for every plan and country."],
+ "mistakes": ["«Continue», «Confirm», «Sign up», «Start your journey». The buyer is not bound."]},
+
+{"id": "receipt", "chapter": "shop", "title": "Something the buyer can keep", "tag": "sells", "checks": ["SHOP-6", "SHOP-12"], "topics": ["unfair-terms"],
+ "must": [
+  {"do": "Confirm the contract on something that lasts and cannot be changed by you, before the service starts: an email, a PDF. A link is not enough.", "law": ["C|8(7)", "C|C-49/11|Operative part"]},
+  {"do": "Include what was accepted about starting at once and losing the withdrawal.", "law": ["C|8(7)(b)"]},
+  {"do": "People can store and print the terms.", "law": ["C|2000/31|10(3)"]}],
+ "build": ["Freeze at the moment of the order: the terms with their version, the summary, the price, the language, the wording of the button. Send them and keep them.", "Terms in versions, never edited, each with the day it starts."],
+ "test": ["Ask for the contract of an order of last year: the exact text comes out, not today's."],
+ "mistakes": ["«You can find the terms on our site»."]},
+
+{"id": "withdrawal", "chapter": "shop", "title": "Change one's mind in 14 days", "tag": "sells", "checks": ["SHOP-3", "SHOP-4", "SHOP-5"], "topics": ["withdrawal"],
+ "must": [
+  {"do": "14 days without giving a reason, for contracts made online, by phone or away from the shop.", "law": ["C|9(1)"]},
+  {"do": "If you do not say so, the period grows by twelve months.", "law": ["C|10(1)"]},
+  {"do": "Contracts made on a screen need a withdrawal function on the screen: visible for the whole period, a first step, a second step that only confirms, a receipt with date and time.", "law": ["C|11a(1)", "C|11a(2)", "C|11a(3)", "C|11a(4)"]},
+  {"do": "To start a service inside the 14 days, the buyer asks for it expressly and acknowledges what is lost when it is completed. Without that they pay nothing for what they used.", "law": ["C|8(8)", "C|14(4)(a)", "C|16(a)"]},
+  {"do": "If they asked for it and withdraw halfway, they pay the part already used, by time.", "law": ["C|14(3)", "C|C-641/19|Operative part 1"]}],
+ "build": ["Order state «withdrawn», different from «cancelled»: it has its own refund, its own receipt and its own end date.", "Compute on the server for each order: whether the right exists, which exception applies, the last day. Show the button from that answer.", "One box, not ticked, with one sentence for «start now» and what it costs. Store text and time.", "Ask only name, order and where to send the receipt. The reason is optional, and after."],
+ "test": ["Withdraw on day 14 at 23:59, in the buyer's time zone.", "Withdraw with a class already used, with an instalment paid, with a discount.", "The email arrives with date, time and what was withdrawn."],
+ "mistakes": ["«No refunds» in the terms.", "Calling a flexible monthly plan «leisure service on a specific date» to skip the right. Ask a lawyer first."]},
+
+{"id": "refund", "chapter": "shop", "title": "Give the money back", "tag": "sells", "checks": ["SHOP-8"], "topics": ["withdrawal"],
+ "must": [
+  {"do": "All payments, standard delivery included, without delay and at the latest 14 days after the withdrawal.", "law": ["C|13(1)"]},
+  {"do": "The same means of payment, unless the buyer expressly agrees to another, and with no fee.", "law": ["C|13(1)"]}],
+ "build": ["The refund starts from the withdrawal, not from a ticket. An alarm rings on day 10.", "Partial refunds show the calculation: days, price, amount.", "Credit is an offer the person can refuse, never the default."],
+ "test": ["A card that no longer exists: who notices, and what happens?"],
+ "mistakes": ["Refunding less the «administration cost»."]},
+
+{"id": "renewal", "chapter": "shop", "title": "Trials, renewals and new prices", "tag": "subscription", "checks": ["SUBS-2", "SUBS-3", "SUBS-4", "SUBS-5"], "topics": ["renewal", "price-change"],
+ "must": [
+  {"do": "Say before the order that it renews, for how long, and how to stop it.", "law": ["C|6(1)(o)"]},
+  {"do": "A free trial that becomes paid says so clearly at the start, with the price. Otherwise there is a new right to withdraw when it converts.", "law": ["C|C-565/22|Operative part"]},
+  {"do": "A deadline to cancel the renewal that is unreasonably early is unfair.", "law": ["C|93/13/EEC|Annex point 1(h)"]},
+  {"do": "Change price or service only for a valid reason written in the contract, with notice and a free way out.", "law": ["C|93/13/EEC|Annex point 1(j)", "C|93/13/EEC|Annex point 1(l)", "C|2019/770|19(1)", "C|2019/770|19(2)"]},
+  {"do": "The first of a series of card payments is authenticated by the bank.", "law": ["X|2015/2366|97(1)", "X|2018/389|14(2)"]}],
+ "build": ["Rules by country as data: must a notice be sent, how many days before, what it says, what happens without it. One value for all countries is wrong somewhere.", "Tie each charge to the contract version, the consent and the notice that allow it. No tie, no charge.", "Price changes are a campaign with a date: who is told, when, what they can do, what happens to those who say nothing."],
+ "test": ["Move the clock to the end of the trial, to the notice and to the renewal, for each country.", "Raise a price: whoever has not been told is charged the old one."],
+ "mistakes": ["One reminder for all countries, or none because «it is in the terms»."]},
+
+{"id": "cancel", "chapter": "shop", "title": "Leave", "tag": "subscription", "checks": ["SUBS-1", "HOST-4"], "topics": ["cancellation", "memberships"],
+ "must": [
+  {"do": "No obstacles out of proportion to leave or to change provider.", "law": ["C|2005/29/EC|9(d)"]},
+  {"do": "The Commission's reading: leaving is as easy as joining, with the same means.", "law": ["C|OJ C 526|Section 4.2.7"]},
+  {"do": "Several countries want a cancellation button, with their own words. Read the national page.", "law": ["C|2005/29/EC|9(d)"]}],
+ "build": ["Cancel from the same place as the purchase, in two steps: what ends and when, then confirm. Offers to stay, if any, after, once, with a «no» as large as the «yes».", "A receipt with the date received and the last day. Access until that day.", "Cancelling works for people who cannot sign in any more."],
+ "test": ["Count screens and taps to join and to leave.", "Leave from the phone, with a payment overdue, without the password."],
+ "mistakes": ["«Call us from Monday to Friday».", "«Are you sure? You will lose your progress», with the sad face."]},
+
+{"id": "discounts", "chapter": "shop", "title": "Discounts, urgency and reviews", "tag": "sells", "checks": ["SHOP-9", "SHOP-10", "SHOP-11"], "topics": ["price-reduction", "unfair-practices"],
+ "must": [
+  {"do": "For goods, a reduction shows the lowest price of at least the last 30 days, and the percentage is computed on it.", "law": ["C|98/6/EC|6a(1)", "C|98/6/EC|6a(2)", "C|C-330/23|Operative part"]},
+  {"do": "«Only today» and «last places» are true or they are forbidden.", "law": ["C|2005/29/EC|Annex I point 7"]},
+  {"do": "Say whether and how you check that reviews come from customers. Never invent, buy or bend them.", "law": ["C|2005/29/EC|7(6)", "C|2005/29/EC|Annex I point 23b", "C|2005/29/EC|Annex I point 23c"]},
+  {"do": "«Free» means free.", "law": ["C|2005/29/EC|Annex I point 20"]}],
+ "build": ["A price history that is only added to. The crossed-out price is a query, never a field somebody types.", "Counters read the real stock, and disappear when the reading fails.", "A review is tied to an order. What is hidden has a reason and a name."],
+ "test": ["Raise the price for a week and discount it: the old price shown is the lowest, not the raised one."],
+ "mistakes": ["A countdown that starts again at every visit."]},
+
+{"id": "who-we-are", "chapter": "shop", "title": "Who you are, and everyone can use it", "tag": "sells", "checks": ["SHOP-13", "SHOP-15", "SHOP-16"], "topics": ["imprint", "accessibility", "complaints"],
+ "must": [
+  {"do": "Name, address, email, register and VAT number always easy to find.", "law": ["C|2000/31|5(1)(a)-(c)", "C|2000/31|5(1)(d)-(g)"]},
+  {"do": "Shops, banking, tickets, e-books and others are accessible since 28 June 2025. Very small service companies are exempt.", "law": ["C|2019/882|2(2)", "C|2019/882|4(5)", "C|2019/882|Annex I section III(c)"]},
+  {"do": "Publish how the service meets the accessibility rules.", "law": ["C|2019/882|13(2)"]},
+  {"do": "The EU platform for online disputes is closed. Remove the link, and name the dispute body when one is due.", "law": ["C|2024/3228|1", "C|2013/11/EU|13(1)-(2)"]}],
+ "build": ["Company data in one place, used by the site, the apps, emails and invoices.", "Accessibility tests in the pipeline, and one person who buys and leaves with a screen reader before each large release."],
+ "test": ["Buy and cancel with the keyboard only, then with VoiceOver or TalkBack, with text at 200 %."],
+ "mistakes": ["An overlay widget instead of an accessible page."]},
+
+{"id": "moderation", "chapter": "content", "title": "What users publish", "tag": "hosts-content", "checks": ["HOST-1", "HOST-2", "HOST-3"], "topics": ["sector-duties"],
+ "must": [
+  {"do": "Anyone can report illegal content electronically, also without an account.", "law": ["X|2022/2065|16(1)", "X|2022/2065|16(2)"]},
+  {"do": "Confirm the report, decide with care, say the outcome.", "law": ["X|2022/2065|16(4)-(5)", "X|2022/2065|16(6)"]},
+  {"do": "Whoever is blocked, hidden or closed is told what, why, for how long, under which rule and how to object.", "law": ["X|2022/2065|17(1)", "X|2022/2065|17(3)"]},
+  {"do": "Rules on moderation in the terms, in words a minor understands if minors use it.", "law": ["X|2022/2065|14(1)", "X|2022/2065|14(3)"]},
+  {"do": "A contact point for authorities and one for users.", "law": ["X|2022/2065|11(1)-(3)", "X|2022/2065|12(1)"]},
+  {"do": "Small platforms are exempt from the chapter on platforms, not from these duties.", "law": ["X|2022/2065|19(1)"]}],
+ "build": ["A report is a row: content, reason, who, when, decision, who decided, message sent. A queue with a clock.", "The reasons of a decision come from a list tied to the terms, plus the facts of the case.", "What was removed is kept apart for the objection, then deleted."],
+ "test": ["Report something from a private window: the receipt arrives.", "Hide a post: the author receives the reason and can object."],
+ "mistakes": ["The account just stops working."]},
+
+{"id": "ranking", "chapter": "content", "title": "Feeds, rankings and adverts", "tag": "marketplace", "checks": ["MARK-2", "KIDS-1"], "topics": [],
+ "must": [
+  {"do": "Platforms that are not micro or small explain in the terms the main reasons why something comes first, and how to change them.", "law": ["X|2022/2065|27(1)-(2)", "X|2022/2065|27(3)", "X|2022/2065|19(1)"]},
+  {"do": "Show paid places as paid.", "law": ["C|2005/29/EC|Annex I point 11a", "C|2005/29/EC|7(4a)"]},
+  {"do": "On those same platforms each advert says that it is one, for whom, and why the person sees it.", "law": ["X|2022/2065|26(1)"]},
+  {"do": "And adverts are never targeted with special data.", "law": ["X|2022/2065|26(3)"]}],
+ "build": ["Write the ranking down as a list of signals with their weight, and generate the public text from it.", "Payment is a visible field of the result, not a hidden point."],
+ "test": ["Ask support why this one is first. The answer matches the code."],
+ "mistakes": ["«Recommended for you», when it means «pays more»."]},
+
+{"id": "sellers", "chapter": "content", "title": "Other people sell through you", "tag": "marketplace", "checks": ["MARK-1", "MARK-3"], "topics": ["sector-duties"],
+ "must": [
+  {"do": "Before the purchase: who sells, whether it is a business, and what changes if it is not.", "law": ["C|6a(1)(b),(d)", "C|6a(1)(c)"]},
+  {"do": "A marketplace that is not micro or small collects and checks the seller's identity before they sell to consumers in the EU.", "law": ["X|2022/2065|29(1)", "X|2022/2065|30(1)", "X|2022/2065|30(2)", "X|2022/2065|30(7)"]},
+  {"do": "Businesses on the platform have clear terms, notice of changes and reasons for a suspension.", "law": ["X|2019/1150|3(1)", "X|2019/1150|3(2)", "X|2019/1150|4(1)"]}],
+ "build": ["A seller has a state: collected, checked, expired. Sales open only on «checked».", "The name of the seller is on the product, the order, the receipt and the refund."],
+ "test": ["Buy from a private person: the page says that consumer rights do not apply."],
+ "mistakes": ["The platform's logo everywhere, the seller's only on the invoice."]},
+
+{"id": "ai-notice", "chapter": "ai", "title": "Say that it is a machine", "tag": "ai", "checks": ["AI-3"], "topics": ["ai"],
+ "must": [
+  {"do": "People who talk to a machine know it from the first moment, unless it is obvious.", "law": ["A|art 50(1)", "A|art 50(5)"]},
+  {"do": "Whoever provides a system that generates text, images, sound or video marks the result so that a machine can recognise it.", "law": ["A|art 50(2)"]},
+  {"do": "A made or altered image, voice or video that looks real is labelled by whoever publishes it.", "law": ["A|art 50(4), first subparagraph", "A|art 3(60)"]}],
+ "build": ["The notice is in the first message, in the interface, readable by a screen reader. Not in the terms, not in a tooltip.", "Give the bot a name that does not sound like a colleague, and a road to a person.", "Keep a field «made by AI» with each content, from creation to publication, so that the label cannot get lost."],
+ "test": ["Give the chat to somebody who knows nothing. Ask after one minute who was writing."],
+ "mistakes": ["«Anna from support is typing…»"]},
+
+{"id": "ai-data", "chapter": "ai", "title": "What the model receives", "tag": "ai", "checks": ["AI-5", "VEND-4", "AI-4"], "topics": ["ai"],
+ "must": [
+  {"do": "The provider of the model is a vendor like the others: contract, instructions, transfers, notice.", "law": ["P|28(3)", "P|28(3)(a)"]},
+  {"do": "Only the data that the request needs.", "law": ["P|5(1)", "P|25(1)"]},
+  {"do": "Health data in a prompt is health data: explicit consent or another exception.", "law": ["P|9(1)", "P|9(2)(a)"]},
+  {"do": "People who use AI for you know enough to use it well.", "law": ["A|art 4(1)"]}],
+ "build": ["One service of yours between the product and the model. It removes names and contacts, puts back what is needed in the answer, and records what kind of data left, never the text.", "Training on your data off, by contract and by setting. Shortest retention the provider offers.", "Text from users can contain orders for the model. It must never gain rights the user does not have.", "Try with invented people."],
+ "test": ["Print the real prompt of each feature and read it aloud to the person it is about.", "Write an injury in a note: is it in the prompt?"],
+ "mistakes": ["The whole user object, «so the answers are better»."]},
+
+{"id": "ai-risk", "chapter": "ai", "title": "Know which AI you are using, and for what", "tag": "ai", "checks": ["AI-1", "AI-2"], "topics": ["ai"],
+ "must": [
+  {"do": "Some uses are forbidden: hidden manipulation, exploiting weakness, social scoring, emotions at work and at school, faces collected from the web, intimate images.", "law": ["A|art 5(1)(a)", "A|art 5(1)(b)", "A|art 5(1)(ba)", "A|art 5(1)(c)", "A|art 5(1)(e)", "A|art 5(1)(f)"]},
+  {"do": "Some are high-risk: hiring and managing workers, credit, education, biometrics and others. They bring heavy duties for who makes them and for who uses them, from 2 December 2027 for this list.", "law": ["A|art 113(c)", "A|art 6(2)", "A|Annex III, point 4(a)", "A|Annex III, point 5(b)", "A|Annex III, point 3(b)"]},
+  {"do": "Put your name on somebody else's high-risk system, or change what it is for, and you become its provider.", "law": ["A|art 25(1)(a)", "A|art 25(1)(c)"]}],
+ "build": ["A register: feature, purpose in one sentence, model, who provides it, whom it affects, the point of the act read, the answer, date and name.", "The purpose is also limited in the instructions, in the interface and in the terms. What you write there decides the category.", "Keep inputs, version, output and human decision for what matters to a person."],
+ "test": ["For each AI feature somebody can say in one minute why it is not forbidden and not high-risk."],
+ "mistakes": ["«We only call an API»: true for the model, false for what you do with the answer."]},
+
+{"id": "us-choices", "chapter": "us", "title": "Do not sell, do not share, and the browser that says it for them", "tag": "tracking", "region": "us", "checks": ["US-1", "US-2", "US-3", "US-8"], "topics": ["comprehensive-privacy", "opt-out-signals", "sensitive-data", "tracking-notice"],
+ "must": [
+  {"do": "There is no single federal privacy law. The federal rule is: what you say must be true, and you may not harm people unfairly.", "law": ["U|FTC Act|15 U.S.C. 45(a)(1)", "U|FTC Act|15 U.S.C. 45(n)"]},
+  {"do": "About twenty states add rights and thresholds. Read the page of each state where you have people.", "law": ["U|FTC Act|15 U.S.C. 45(a)(1)"]},
+  {"do": "Chats, replays and pixels may count as listening in. Federal law is content with the consent of one side, several states want everybody's.", "law": ["U|Wiretap|18 U.S.C. 2511(1)(a)", "U|Wiretap|18 U.S.C. 2511(2)(d)"]}],
+ "build": ["One switch «do not sell or share» that stops advertising, audiences and data for others. The signal of the browser (Global Privacy Control) turns it on by itself, also without an account.", "State of residence as a field, with the date. Rights by state as data, not as code.", "The simplest road is to give everybody the strictest rights."],
+ "test": ["Browser with the signal on: no request to advertising hosts, and the choice is remembered after sign-in."],
+ "mistakes": ["The European banner used as an answer to American rules: they ask for a way out, not only for a way in."]},
+
+{"id": "us-children", "chapter": "us", "title": "Children under 13", "tag": "minors", "region": "us", "checks": ["US-4"], "topics": ["minors-privacy", "minors-online"],
+ "must": [
+  {"do": "If the product is for children, or you know that a child uses it: a parent's verified consent before collecting anything.", "law": ["U|COPPA Rule|16 CFR 312.5(a)(1)", "U|COPPA Rule|16 CFR 312.2 (directed to children)"]},
+  {"do": "The parent can allow the use and refuse the sharing with others.", "law": ["U|COPPA Rule|16 CFR 312.5(a)(2)"]},
+  {"do": "A children's notice, a written security programme, a published retention period.", "law": ["U|COPPA Rule|16 CFR 312.4(d)", "U|COPPA Rule|16 CFR 312.8(b)", "U|COPPA Rule|16 CFR 312.10"]}],
+ "build": ["A neutral age question that does not suggest the answer and cannot be tried again.", "Until the parent answers, keep only what is needed to reach them, and delete it if they do not.", "No advertising or analytics package in the children's part."],
+ "test": ["Type 11, go back, type 14: it must not open."],
+ "mistakes": ["«This app is not for children» on a product full of cartoons."]},
+
+{"id": "us-subscriptions", "chapter": "us", "title": "Subscriptions and memberships", "tag": "subscription", "region": "us", "checks": ["US-5", "US-10", "US-11"], "topics": ["auto-renewal", "memberships", "cooling-off", "pricing", "gift-cards"],
+ "must": [
+  {"do": "Before asking for the card: all the important terms, clearly. Then an express yes to being charged. Then a simple way to stop.", "law": ["U|ROSCA|15 U.S.C. 8403(1)", "U|ROSCA|15 U.S.C. 8403(2)", "U|ROSCA|15 U.S.C. 8403(3)"]},
+  {"do": "The federal «click to cancel» rule of 2024 is not in force. State laws go further and differ.", "law": ["U|Negative Option Rule|16 CFR 425.1(a)"]},
+  {"do": "There is no general right to change one's mind online. States give it to gyms, studios and others.", "law": ["U|Cooling-Off|16 CFR 429.0(a)(4)"]}],
+ "build": ["Terms of the renewal next to the button, a separate yes, a copy by email, reminders and online cancellation by state, as data.", "Membership contracts by state: longest term, days to cancel, refund for moving or illness, compulsory words."],
+ "test": ["A resident of each state you sell in: right contract, right reminder, right way out."],
+ "mistakes": ["The renewal explained only in the terms."]},
+
+{"id": "us-messages", "chapter": "us", "title": "Texts, calls and emails", "tag": "marketing", "region": "us", "checks": ["US-6"], "topics": ["marketing"],
+ "must": [
+  {"do": "Promotional calls and texts with automatic systems need a written agreement of the person, which an online form can give.", "law": ["U|FCC TCPA rules|47 CFR 64.1200(f)(9)"]},
+  {"do": "People can say stop in any reasonable way, and it works quickly.", "law": ["U|FCC TCPA rules|47 CFR 64.1200(a)(10)"]},
+  {"do": "Promotional email does not need consent, but it needs a real sender, an honest subject, a postal address and a way out that works within ten business days.", "law": ["U|CAN-SPAM Act|15 U.S.C. 7704(a)(1)", "U|CAN-SPAM Act|15 U.S.C. 7704(a)(4)(A)(i)", "U|CAN-SPAM Act|15 U.S.C. 7704(a)(5)"]}],
+ "build": ["Consent for texts is a row of the ledger, with number, words and time. Never taken from a checkout field.", "Send by the time zone of the number, and against the do-not-call lists.", "Words like STOP, END, CANCEL and QUIT handled before anything else."],
+ "test": ["Answer STOP: one confirmation, then silence, from every sender you use."],
+ "mistakes": ["«By giving your number you agree to receive offers»."]},
+
+{"id": "us-health", "chapter": "us", "title": "Fitness, sleep, cycle, food, body", "tag": "health", "region": "us", "checks": ["US-7", "US-9", "US-12"], "topics": ["sensitive-data", "biometrics", "breach"],
+ "must": [
+  {"do": "Most apps are outside HIPAA, and inside the FTC rule on health records if they can draw health information from several sources.", "law": ["U|HIPAA|45 CFR 160.102(a)", "U|Health Breach Notification Rule|16 CFR 318.2 (personal health record)"]},
+  {"do": "Giving health data to others without the person's authorisation is a breach to notify.", "law": ["U|Health Breach Notification Rule|16 CFR 318.2 (breach of security)", "U|Health Breach Notification Rule|16 CFR 318.3(a)"]},
+  {"do": "People, the FTC and sometimes the media are told within 60 days.", "law": ["U|Health Breach Notification Rule|16 CFR 318.4(a)"]}],
+ "build": ["No advertising or analytics package on screens with health data. Not even the address of the page.", "Consent to collect and consent to share are two rows, as Washington wants.", "Face, finger and voice: the release first, a destruction date, a public policy."],
+ "test": ["Open the health screens with a proxy: only your own hosts."],
+ "mistakes": ["«We are not a hospital, so there is no law»."]}
+]}

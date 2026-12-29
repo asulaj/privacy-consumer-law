@@ -1,0 +1,1059 @@
+# Italy
+
+Checked on 2026-12-29. Generated from the data files: do not edit.
+
+Authorities: [Garante per la protezione dei dati personali](https://www.garanteprivacy.it) (data protection) · [Autorità Garante della Concorrenza e del Mercato (AGCM)](https://www.agcm.it) (consumer protection and competition) · [Autorità per le Garanzie nelle Comunicazioni (AGCOM)](https://www.agcom.it) (communications, digital services (DSA), age verification, influencers) · [Agenzia per l’Italia Digitale (AgID)](https://www.agid.gov.it) (accessibility of services, national AI authority)
+
+**What surprises here**
+
+- Children consent alone to online services at 14, also for AI. A social network age limit of 15 (13 with a linked parent account) is adopted but has no start date.
+- Contracts of minors can be annulled up to five years after they turn 18, even if they ticked «I am 18». Only the minor's side can ask.
+- Services that renew automatically must warn the consumer 30 days before expiry, or the consumer can leave at any time without cost. Order buttons, and the online withdrawal function since 19 June 2026, have prescribed words.
+- Onerous standard clauses, such as tacit renewal, need specific written approval even between businesses; the Cassazione (2026) says an online tick is not enough and an OTP signature can be.
+- No staff number triggers a DPO. Marketing by email, SMS, push or chat needs consent, company mailboxes included; since 29 October 2026 so do email tracking pixels.
+- The lowest price of the previous 30 days must be shown for discounts on goods, not on services such as memberships. Work platforms have new duties since 2 December 2026.
+
+## authorities
+
+- The Garante per la protezione dei dati personali adopts corrective measures and imposes GDPR fines. `europe/it/codice-in-materia-di-protezione/166(3)`
+  - Who: All controllers
+  - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 166(3) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art166!vig=2026-12-29), read 2026-12-29
+  - «Il Garante è l'organo competente ad adottare i provvedimenti correttivi di cui all'articolo 58, paragrafo 2, del Regolamento, nonché ad irrogare le sanzioni di cui all'articolo 83 del medesimo Regolamento e di cui ai commi 1 e 2.»
+- The competition and market authority (AGCM) enforces the unfair commercial practice rules, acting on its own motion or on complaint, including for regulated sectors. `europe/it/codice-del-consumo-d-lgs-206-2005/27(1)-(2)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 27(1)-(2) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art27!vig=2026-12-29), read 2026-12-29
+  - «L'Autorità garante della concorrenza e del mercato, di seguito denominata "Autorità", esercita le attribuzioni disciplinate dal presente articolo»
+
+## consent-age
+
+- A child aged 14 or over may consent alone to processing for information society services offered directly to them. `europe/it/codice-in-materia-di-protezione/2-quinquies(1)`
+  - Who: Online services relying on consent; children 14+
+  - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 2-quinquies(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art2quinquies!vig=2026-12-29), read 2026-12-29
+  - «il minore che ha compiuto i quattordici anni può esprimere il consenso al trattamento dei propri dati personali in relazione all'offerta diretta di servizi della società dell'informazione.»
+- Below 14, consent-based processing for online services is lawful only if the holder of parental responsibility gives the consent. `europe/it/codice-in-materia-di-protezione/2-quinquies(1)#2`
+  - Who: Online services; children under 14
+  - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 2-quinquies(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art2quinquies!vig=2026-12-29), read 2026-12-29
+  - «trattamento dei dati personali del minore di età inferiore a quattordici anni, fondato sull'articolo 6, paragrafo 1, lettera a), del Regolamento, è lecito a condizione che sia prestato da chi esercita la responsabilità genitoriale.»
+- For services offered directly to minors, privacy information and messages must be especially clear, simple, concise, complete, easy to reach and understandable to the child, so that the consent means something. `europe/it/codice-in-materia-di-protezione/2-quinquies(2)`
+  - Who: Online services offered directly to minors
+  - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 2-quinquies(2) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art2quinquies!vig=2026-12-29), read 2026-12-29
+  - «il titolare del trattamento redige con linguaggio particolarmente chiaro e semplice, conciso ed esaustivo, facilmente accessibile e comprensibile dal minore»
+
+## contract-capacity
+
+- Majority is 18; from then a person can do every act for which no different age is set. `europe/it/codice-civile/2`
+  - Who: Natural persons
+  - Law: Codice civile, 2 · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2!vig=2026-12-29), read 2026-12-29
+  - «La maggiore età è fissata al compimento del diciottesimo anno. Con la maggiore età si acquista la capacità di compiere tutti gli atti per i quali non sia stabilita una età diversa.»
+- Until 18 (or emancipation) parents represent the child. Ordinary acts may be done by one parent alone; contracts that give or take personal rights of enjoyment (such as a lease) and extraordinary acts need both. `europe/it/codice-civile/320`
+  - Who: Contracts with minors
+  - Law: Codice civile, 320 · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art320!vig=2026-12-29), read 2026-12-29
+  - «Gli atti di ordinaria amministrazione, esclusi i contratti con i quali si concedono o si acquistano diritti personali di godimento, possono essere compiuti disgiuntamente da ciascun genitore.»
+- A contract made by a minor is not void but can be annulled (annullabile). Until annulled it binds the business. Only the minor's side can ask for annulment, not the business. `europe/it/codice-civile/1425`
+  - Who: Any business contracting with a minor
+  - Law: Codice civile, 1425 · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art1425!vig=2026-12-29), read 2026-12-29
+  - «Il contratto è annullabile se una delle parti era legalmente incapace di contrattare.»
+  - Note: Who can ask: art. 1441 and art. 322 civil code. The code has no written exception for small everyday purchases; how courts treat them was not verified here.
+- A minor's contract stands only if the minor hid their age by deception; merely declaring to be adult (for example ticking a box) does not stop annulment. `europe/it/codice-civile/1426`
+  - Who: Online sign-ups with self-declared age
+  - Law: Codice civile, 1426 · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art1426!vig=2026-12-29), read 2026-12-29
+  - «Il contratto non è annullabile, se il minore ha con raggiri occultato la sua minore età; ma la semplice dichiarazione da lui fatta di essere maggiorenne non è di ostacolo all'impugnazione del contratto.»
+- After annulment for incapacity the minor returns what was received only as far as it benefited them. `europe/it/codice-civile/1443`
+  - Who: Businesses that supplied a minor
+  - Law: Codice civile, 1443 · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art1443!vig=2026-12-29), read 2026-12-29
+  - «la prestazione ricevuta se non nei limiti in cui è stata rivolta a suo vantaggio.»
+- The action to annul lasts five years from the day the minor turns 18. Later, a person who is sued under the contract can still raise the annulment as a defence. After 18 the person can also confirm the contract. `europe/it/codice-civile/1442`
+  - Who: Contracts made by minors
+  - Law: Codice civile, 1442 · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art1442!vig=2026-12-29), read 2026-12-29
+  - «Quando l'annullabilità dipende da vizio del consenso o da incapacità legale, il termine decorre dal giorno in cui è cessata la violenza … ovvero il minore ha raggiunto la maggiore età.»
+  - Note: Defence: art. 1442(4). Confirmation (convalida): art. 1444, also by knowingly performing the contract.
+- **Not read.** How courts treat small everyday purchases made by minors was not verified in a judgment.
+
+## minors-online
+
+- Adopted, not yet operative: a minor may open their own account on a social network or video-sharing platform only from age 15. No start date is set. **[adopted, start date not set]** `europe/it/d-l-190-2026-as-converted-art-7/7-bis(1)`
+  - Who: Social networks and video-sharing platforms
+  - Law: D.L. 190/2026 (as converted), art. 7-bis, 7-bis(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026;190~art7bis!vig=2026-12-29), read 2026-12-29
+  - «consentita ai minori a decorrere dal compimento del quindicesimo anno di età.»
+  - Note: Added by the conversion law (text dated 22-12-2026), but para 9 says the article enters into force and takes effect only on the conditions of Directive (EU) 2015/1535 (notice to the Commission and standstill). No start date is set. No notice for this article was found (searched 29-12-2026).
+- Adopted, not yet operative: from age 13 a minor may use a social network or video-sharing platform with an account linked to a parent's account. Below 13 there is no access. **[adopted, start date not set]** `europe/it/d-l-190-2026-as-converted-art-7/7-bis(1)#2`
+  - Who: Social networks and video-sharing platforms
+  - Law: D.L. 190/2026 (as converted), art. 7-bis, 7-bis(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026;190~art7bis!vig=2026-12-29), read 2026-12-29
+  - «che utilizzino un account collegato ad un account di uno dei genitori, a decorrere dal compimento del tredicesimo anno di età.»
+  - Note: Added by the conversion law (text dated 22-12-2026), but para 9 says the article enters into force and takes effect only on the conditions of Directive (EU) 2015/1535 (notice to the Commission and standstill). No start date is set. No notice for this article was found (searched 29-12-2026).
+- Adopted, not yet operative: contracts for accounts opened below the age limit are void, so the platform cannot use the contract (GDPR 6(1)(b)) as its reason for processing the data. **[adopted, start date not set]** `europe/it/d-l-190-2026-as-converted-art-7/7-bis(5)`
+  - Who: Social networks and video-sharing platforms
+  - Law: D.L. 190/2026 (as converted), art. 7-bis, 7-bis(5) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026;190~art7bis!vig=2026-12-29), read 2026-12-29
+  - «I contratti relativi ad account personali attivati in violazione del requisito anagrafico di cui al comma 1 sono nulli e non costituiscono idonea base giuridica»
+  - Note: Added by the conversion law (text dated 22-12-2026), but para 9 says the article enters into force and takes effect only on the conditions of Directive (EU) 2015/1535 (notice to the Commission and standstill). No start date is set. No notice for this article was found (searched 29-12-2026).
+- Websites and video-sharing platforms that spread pornographic content in Italy must check that users are 18. AGCOM can fine them, give 20 days to comply and then block them. `europe/it/d-l-123-2023-conv-l-159-2023/13-bis`
+  - Who: Porn sites and video platforms
+  - Law: D.L. 123/2023 (conv. L. 159/2023), 13-bis · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-09-15;123~art13bis!vig=2026-12-29), read 2026-12-29
+  - «sono tenuti a verificare la maggiore età degli utenti»
+  - Note: Start dates given by AGCOM: 12 November 2025 for providers in Italy or outside the EU, 1 February 2026 for providers in other EU states.
+- AGCOM rules for checking age 18: an independent certified third party makes the check, once per session. It does not learn for which service the proof is used, and the proof given to the site carries no identity data. `europe/it/agcom-delibera-96-25-cons/page-on-age-verification`
+  - Who: Services that must verify age 18
+  - Law: AGCOM delibera 96/25/CONS, page on age verification · [authority](https://www.agcom.it/competenze/consumatori/interventi-regolamentari-tutela-degli-utenti-finali-attuazione-del-nuovo/tutela-minori-age-verification), read 2026-12-29
+  - «Il meccanismo di "doppio anonimato" non consente infatti ai fornitori di verifica dell'età di sapere per quale servizio viene emessa la prova dell'età.»
+- Phones, tablets, consoles and similar devices must allow and include parental-control apps, and makers must tell buyers about them. Internet providers must offer such apps in their contracts, free of charge on request. Data from these apps cannot be used for commercial purposes or profiling. `europe/it/d-l-123-2023-conv-l-159-2023/13`
+  - Who: Device manufacturers and internet providers
+  - Law: D.L. 123/2023 (conv. L. 159/2023), 13 · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-09-15;123~art13!vig=2026-12-29), read 2026-12-29
+  - «non possono essere utilizzati per scopi commerciali e di profilazione.»
+- A minor over 14 or a parent can ask a site or social network to hide, remove or block cyberbullying content about the minor (identified by its URL). If nobody answers in 24 hours or acts in 48, they can go to the Garante, which acts within 48 hours. `europe/it/legge-71-2017/2(1)-(2)`
+  - Who: Operators of websites and social media
+  - Law: Legge 71/2017, 2(1)-(2) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2017-05-29;71~art2!vig=2026-12-29), read 2026-12-29
+  - «Qualora, entro le ventiquattro ore successive al ricevimento dell'istanza di cui al comma 1, il soggetto responsabile non abbia comunicato di avere assunto l'incarico di provvedere all'oscuramento, alla rimozione o al blocco richiesto, ed entro quarantotto ore non vi abbia provveduto»
+  - Note: Art. 1(3): pure mere-conduit, caching and hosting providers under D.Lgs. 70/2003 arts. 14-16 are not «site operators» here.
+- Adverts that directly urge children to buy, or to persuade parents to buy, are always an aggressive commercial practice. `europe/it/codice-del-consumo-d-lgs-206-2005/26(1)(e)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 26(1)(e) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art26!vig=2026-12-29), read 2026-12-29
+  - «includere in un messaggio pubblicitario un'esortazione diretta ai bambini affinchè acquistino o convincano i genitori o altri adulti»
+- A practice able to reach children and teenagers that may, even indirectly, threaten their safety is unfair. `europe/it/codice-del-consumo-d-lgs-206-2005/21(4)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 21(4) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art21!vig=2026-12-29), read 2026-12-29
+  - «È considerata, altresì, scorretta la pratica commerciale che, in quanto suscettibile di raggiungere bambini ed adolescenti, può, anche indirettamente, minacciare la loro sicurezza.»
+- Anyone, including minors over 14, who has good reason to fear that private sexually explicit images or recordings of them will be shared on platforms without consent may report it to the Garante, which decides within 48 hours. Parents or guardians can report for a minor. `europe/it/codice-in-materia-di-protezione/144-bis(1)`
+  - Who: Platforms and users
+  - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 144-bis(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art144bis!vig=2026-12-29), read 2026-12-29
+  - «compresi i minori ultraquattordicenni, abbia fondato motivo di ritenere che registrazioni audio, immagini o video … a contenuto sessualmente esplicito che lo riguardano, destinati a rimanere privati … ha facoltà di segnalare il pericolo al Garante»
+- All advertising, sponsorship or indirect promotion of gambling with money prizes is banned, on social media too. Outside the ban: national lotteries with deferred draw, small local draws and the official safe-gambling logos. The fine is 20 % of the value, at least 50,000 euro. `europe/it/d-l-87-2018-conv-l-96-2018/9(1)`
+  - Who: All media, sites, influencers
+  - Law: D.L. 87/2018 (conv. L. 96/2018), 9(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2018-07-12;87~art9!vig=2026-12-29), read 2026-12-29
+  - «è vietata qualsiasi forma di pubblicità, anche indiretta, relativa a giochi o scommesse con vincite di denaro … Sono esclusi dal divieto di cui al presente comma le lotterie nazionali a estrazione differita»
+- Adopted, not yet operative: platforms must verify the age of users with a solution that works with the EU digital identity wallets, under technical rules AGCOM must adopt within nine months of the conversion law. **[adopted, start date not set]** `europe/it/d-l-190-2026-as-converted/7-bis(2)`
+  - Who: Social networks and video-sharing platforms
+  - Law: D.L. 190/2026 (as converted), 7-bis(2) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026;190~art7bis!vig=2026-12-29), read 2026-12-29
+  - «verificano l'età degli utenti, avvalendosi di una soluzione interoperabile con i portafogli europei di identità digitale»
+  - Note: Added by the conversion law (text dated 22-12-2026), but para 9 says the article enters into force and takes effect only on the conditions of Directive (EU) 2015/1535 (notice to the Commission and standstill). No start date is set. No notice for this article was found (searched 29-12-2026).
+- Adopted, not yet operative: no age check is needed for users who already have an account created at least eight years earlier with the same provider. The provider uses the data it already has. **[adopted, start date not set]** `europe/it/d-l-190-2026-as-converted/7-bis(3)-(4)`
+  - Who: Social networks and video-sharing platforms
+  - Law: D.L. 190/2026 (as converted), 7-bis(3)-(4) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026;190~art7bis!vig=2026-12-29), read 2026-12-29
+  - «non si applica agli utenti che, alla data di entrata in vigore della legge di conversione del presente decreto, risultino titolari, presso il medesimo fornitore, di un account creato da almeno otto anni.»
+  - Note: Added by the conversion law (text dated 22-12-2026), but para 9 says the article enters into force and takes effect only on the conditions of Directive (EU) 2015/1535 (notice to the Commission and standstill). No start date is set. No notice for this article was found (searched 29-12-2026).
+- The social media age limit covers only «online social networking services» (as in the EU Digital Markets Act) and «video-sharing platforms» (as in the Italian media code), not every app with accounts. **[adopted, start date not set]** `europe/it/d-l-190-2026-as-converted/7-bis(1)-definitions`
+  - Who: Any app with social features
+  - Law: D.L. 190/2026 (as converted), 7-bis(1), definitions · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026;190~art7bis!vig=2026-12-29), read 2026-12-29
+  - «come definiti, rispettivamente, dall'articolo 2, punto 7), del regolamento (UE) 2022/1925»
+  - Note: Added by the conversion law (text dated 22-12-2026), but para 9 says the article enters into force and takes effect only on the conditions of Directive (EU) 2015/1535 (notice to the Commission and standstill). No start date is set. No notice for this article was found (searched 29-12-2026). An app whose main purpose is another one (booking, training, shopping) has to compare its features with these two definitions.
+- Outside the social media age limit: non-profit encyclopaedias and educational or scientific archives, school-run teaching services, open-source software platforms (unless they are AI systems), research-only services and public bodies. **[adopted, start date not set]** `europe/it/d-l-190-2026-as-converted/7-bis(6)`
+  - Who: Social networks and video-sharing platforms
+  - Law: D.L. 190/2026 (as converted), 7-bis(6) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026;190~art7bis!vig=2026-12-29), read 2026-12-29
+  - «Le disposizioni del presente articolo non si applicano ai fornitori di: a) enciclopedie online senza scopo di lucro;»
+  - Note: Added by the conversion law (text dated 22-12-2026), but para 9 says the article enters into force and takes effect only on the conditions of Directive (EU) 2015/1535 (notice to the Commission and standstill). No start date is set. No notice for this article was found (searched 29-12-2026).
+- Adopted, not yet operative: AGCOM can fine platforms that do not follow the age limit, order them to comply within 20 days and then block the site or platform. **[adopted, start date not set]** `europe/it/d-l-190-2026-as-converted/7-bis(7)`
+  - Who: Social networks and video-sharing platforms
+  - Law: D.L. 190/2026 (as converted), 7-bis(7) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026;190~art7bis!vig=2026-12-29), read 2026-12-29
+  - «li diffida ad adeguarsi entro venti giorni. In caso di inottemperanza alla diffida, l'Autorità per le garanzie nelle comunicazioni adotta ogni provvedimento utile per il blocco del sito o della piattaforma»
+  - Note: Added by the conversion law (text dated 22-12-2026), but para 9 says the article enters into force and takes effect only on the conditions of Directive (EU) 2015/1535 (notice to the Commission and standstill). No start date is set. No notice for this article was found (searched 29-12-2026).
+- Providers of audiovisual sharing services available in Italy must give the Garante, or publish on their site, a contact for urgent non-consensual intimate image orders. Platforms that receive an order keep the material, only as evidence, for 12 months. `europe/it/codice-in-materia-di-protezione/144-bis(4)-(6)`
+  - Who: Platforms where users share images, audio or video
+  - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 144-bis(4), (6) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art144bis!vig=2026-12-29), read 2026-12-29
+  - «indicano senza ritardo al Garante o pubblicano nel proprio sito internet un recapito al quale possono essere comunicati i provvedimenti adottati»
+- AGCOM is Italy's Digital Services Coordinator: it enforces the EU Digital Services Act on online platforms and hosting providers established in Italy, including the protection of minors on platforms. `europe/it/d-l-123-2023-conv-l-159-2023/15(1)`
+  - Who: Online platforms, marketplaces, hosting providers
+  - Law: D.L. 123/2023 (conv. L. 159/2023), 15(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-09-15;123~art15!vig=2026-12-29), read 2026-12-29
+  - «l'Autorità per le garanzie nelle comunicazioni è designata quale Coordinatore dei Servizi Digitali»
+- **Not read.** No EU notification (TRIS) of art. 7-bis D.L. 190/2026 was found on 29 December 2026; notification 26888 concerns an earlier, different bill of 2025. Check TRIS before relying on any start date.
+
+## dpo
+
+- Italy sets no number of employees above which a DPO is needed. A private business needs one when its core activity is regular and systematic monitoring of people on a large scale, or large-scale processing of health, biometric or criminal data (GDPR 37(1)(b)-(c)). `europe/it/garante-faq-on-the-dpo-private/FAQ-3`
+  - Who: Private businesses
+  - Law: Garante FAQ on the DPO (private sector), FAQ 3 · [authority](https://www.garanteprivacy.it/faq-sul-responsabile-della-protezione-dei-dati-rpd-in-ambito-privato), read 2026-12-29
+  - «Sono tenuti alla designazione del RPD il titolare o il responsabile del trattamento che rientrino nei casi previsti dall’art. 37, par. 1, lettere b) e c), del RGPD.»
+  - Note: The Garante lists businesses only as examples and still recommends a DPO where it is not mandatory. No figure for «large scale» is given.
+- The Garante names, as examples of private businesses that must appoint a DPO: health care and diagnostics (hospitals, spas, laboratories, rehabilitation), IT service companies, call centres, recruitment and staff-leasing firms, pay TV, security firms, banks and insurers. `europe/it/garante-faq-on-the-dpo-private/FAQ-3#2`
+  - Who: Businesses on the list, when they meet GDPR 37(1)(b) or (c)
+  - Law: Garante FAQ on the DPO (private sector), FAQ 3 · [authority](https://www.garanteprivacy.it/faq-sul-responsabile-della-protezione-dei-dati-rpd-in-ambito-privato), read 2026-12-29
+  - «società operanti nel settore della cura della salute, della prevenzione/diagnostica sanitaria quali ospedali privati, terme, laboratori di analisi mediche e centri di riabilitazione;»
+- The Garante says a DPO is not mandatory for: professionals working alone or not on a large scale, agents not on a large scale, individual or family firms, and SMEs only for ordinary supplier and staff data. An SME that monitors users or handles health data on a large scale is not covered. `europe/it/garante-faq-on-the-dpo-private/FAQ-4`
+  - Who: Professionals, micro and small firms
+  - Law: Garante FAQ on the DPO (private sector), FAQ 4 · [authority](https://www.garanteprivacy.it/faq-sul-responsabile-della-protezione-dei-dati-rpd-in-ambito-privato), read 2026-12-29
+  - «imprese individuali o familiari; piccole e medie imprese, con riferimento ai trattamenti dei dati personali connessi alla gestione corrente dei rapporti con fornitori e dipendenti»
+- The DPO's name and contacts must be sent to the Garante through its online procedure (servizi.gpdp.it/comunicazionerpd). `europe/it/garante-faq-on-the-dpo-private/FAQ-7`
+  - Who: Controllers and processors with a DPO
+  - Law: Garante FAQ on the DPO (private sector), FAQ 7 · [authority](https://www.garanteprivacy.it/faq-sul-responsabile-della-protezione-dei-dati-rpd-in-ambito-privato), read 2026-12-29
+  - «Il nominativo del responsabile della protezione dei dati e i relativi dati di contatto vanno invece comunicati all’Autorità di controllo tramite una procedura telematica ad hoc»
+
+## special-data
+
+- Genetic, biometric and health data may be processed only with a GDPR 9(2) condition and in line with the safeguard measures set by the Garante. `europe/it/codice-in-materia-di-protezione/2-septies(1)`
+  - Who: All controllers
+  - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 2-septies(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art2septies!vig=2026-12-29), read 2026-12-29
+  - «possono essere oggetto di trattamento in presenza di una delle condizioni di cui al paragrafo 2 del medesimo articolo ed in conformità alle misure di garanzia disposte dal Garante»
+- Biometrics may be used, as a security measure, for physical or logical access to personal data by authorised staff, and only following the Garante safeguards. This does not allow fingerprints or face recognition for customers entering a gym, or for staff clocking in. `europe/it/codice-in-materia-di-protezione/2-septies(7)`
+  - Who: All controllers
+  - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 2-septies(7) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art2septies!vig=2026-12-29), read 2026-12-29
+  - «è ammesso l'utilizzo dei dati biometrici con riguardo alle procedure di accesso fisico e logico ai dati da parte dei soggetti autorizzati, nel rispetto delle misure di garanzia»
+- Genetic, biometric and health data must never be disseminated (made public). `europe/it/codice-in-materia-di-protezione/2-septies(8)`
+  - Who: All controllers
+  - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 2-septies(8) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art2septies!vig=2026-12-29), read 2026-12-29
+  - «I dati personali di cui al comma 1 non possono essere diffusi.»
+- A private business may process data on criminal convictions only if a law (or a regulation, where a law says so) authorises it with safeguards: for example some jobs, legal claims in court, insurance or tenders. The consent of the person is not enough. `europe/it/codice-in-materia-di-protezione/2-octies(1)`
+  - Who: All controllers
+  - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 2-octies(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art2octies!vig=2026-12-29), read 2026-12-29
+  - «è consentito, ai sensi dell'articolo 10 del medesimo regolamento, solo se autorizzato da una norma di legge o, nei casi previsti dalla legge, di regolamento, che prevedano garanzie appropriate»
+  - Note: Areas listed in art. 2-octies(3). Text in force from 18-12-2025, after L. 182/2025 repealed paras 2, 4 and 6.
+- Employers cannot use fingerprints or face recognition to record staff attendance: the Garante holds that current law does not allow it (decisions 2021-2026). It fined an employer 15,000 euro for it on 26 February 2026. `europe/it/garante-decision-of-26-february/decision`
+  - Who: Employers
+  - Law: Garante decision of 26 February 2026 (doc-web 10233224), decision · [authority](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10233224), read 2026-12-29
+  - «l’ordinamento vigente non consente il trattamento di dati biometrici dei dipendenti per finalità di rilevazione della presenza in servizio.»
+- The Garante banned a gym's fingerprint entry system: access showed no high risk justifying biometrics, and badges were a sufficient alternative (2012, decided under the pre-GDPR code). `europe/it/garante-decision-of-29-march/3.2`
+  - Who: Gyms and sports centres
+  - Law: Garante decision of 29 March 2012 (doc-web 1891999), 3.2 · [authority](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/1891999), read 2026-12-29
+  - «le operazioni di accesso alla palestra non risultano connotate da un elevato grado di rischiosità per i beni o per le persone, tale da giustificare l´obiettiva necessità di effettuare un accertamento particolarmente rigoroso dei soggetti legittimati all´ingresso.»
+  - Note: Pre-GDPR decision; shows the authority approach to proportionality.
+- Data processed in breach of the privacy rules cannot be used (except in court, under art. 160-bis). `europe/it/codice-in-materia-di-protezione/2-decies(1)`
+  - Who: All controllers
+  - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 2-decies(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art2decies!vig=2026-12-29), read 2026-12-29
+  - «I dati personali trattati in violazione della disciplina rilevante in materia di trattamento dei dati personali non possono essere utilizzati»
+- **Not read.** No general decision of the Garante with the art. 2-septies safeguards for health, genetic and biometric data was found, only decisions on single cases. Check the Garante site before using biometrics.
+- *Opinion, not law.* May a gym or beauty centre use fingerprints or face recognition for members entering? Elio Errichiello (Studio dell’avv. Elio Errichiello (Napoli), 2026-11-03): The riskiest choice. Convenience is no lawful condition under art. 9 GDPR, and consent given in an unbalanced relation is hardly free (he says this mainly about staff). The business, not the device vendor, answers for compliance. [Privacy palestre Napoli: cosa rischiano i gestori](https://www.dataprotectionlaw.it/2026/11/03/privacy-palestre-napoli-certificati-biometria-marketing/)
+
+## dpia-list
+
+- Large-scale scoring, profiling or predictive processing, also online or through apps (performance, economic situation, health, preferences, behaviour, location), needs a DPIA. `europe/it/garante-dpia-list-provv-467-of/item-1`
+  - Who: All controllers
+  - Law: Garante DPIA list, provv. 467 of 11 October 2018, Annex 1, item 1 · [authority](https://www.garanteprivacy.it/documents/10160/0/ALLEGATO+1+Elenco+delle+tipologie+di+trattamenti+soggetti+al+meccanismo+di+coerenza+da+sottoporre+a+valutazione+di+impatto.pdf/b9ceefa9-dd65-df86-fed4-df3c3570f59d?version=1.11), read 2026-12-29
+  - «1. Trattamenti valutativi o di scoring su larga scala, nonché trattamenti che comportano la profilazione degli interessati … attraverso app»
+- Systematic observation, monitoring or control of people, also online or via apps, including unique identifiers tracking usage habits over long periods, needs a DPIA. `europe/it/garante-dpia-list-provv-467-of/item-3`
+  - Who: All controllers
+  - Law: Garante DPIA list, provv. 467 of 11 October 2018, Annex 1, item 3 · [authority](https://www.garanteprivacy.it/documents/10160/0/ALLEGATO+1+Elenco+delle+tipologie+di+trattamenti+soggetti+al+meccanismo+di+coerenza+da+sottoporre+a+valutazione+di+impatto.pdf/b9ceefa9-dd65-df86-fed4-df3c3570f59d?version=1.11), read 2026-12-29
+  - «3. Trattamenti che prevedono un utilizzo sistematico di dati per l’osservazione, il monitoraggio o il controllo degli interessati, compresa la raccolta di dati attraverso reti, effettuati anche on -line o attraverso app»
+- Employment technology (including video surveillance and geolocation) that makes remote monitoring of staff possible needs a DPIA. `europe/it/garante-dpia-list-provv-467-of/item-5`
+  - Who: Employers
+  - Law: Garante DPIA list, provv. 467 of 11 October 2018, Annex 1, item 5 · [authority](https://www.garanteprivacy.it/documents/10160/0/ALLEGATO+1+Elenco+delle+tipologie+di+trattamenti+soggetti+al+meccanismo+di+coerenza+da+sottoporre+a+valutazione+di+impatto.pdf/b9ceefa9-dd65-df86-fed4-df3c3570f59d?version=1.11), read 2026-12-29
+  - «5. Trattamenti effettuati nell’ambito del rapporto di lavoro mediante sistemi tecnologici (anche con riguardo ai sistemi di videosorveglianza e di geolocalizzazione) dai quali derivi la possibilità di effettu are un controllo a distanza dell’attività dei dipendenti»
+- Non-occasional processing of data on vulnerable people, including minors, disabled, elderly and patients, needs a DPIA. `europe/it/garante-dpia-list-provv-467-of/item-6`
+  - Who: All controllers
+  - Law: Garante DPIA list, provv. 467 of 11 October 2018, Annex 1, item 6 · [authority](https://www.garanteprivacy.it/documents/10160/0/ALLEGATO+1+Elenco+delle+tipologie+di+trattamenti+soggetti+al+meccanismo+di+coerenza+da+sottoporre+a+valutazione+di+impatto.pdf/b9ceefa9-dd65-df86-fed4-df3c3570f59d?version=1.11), read 2026-12-29
+  - «6. Trattamenti non occasionali di dati relativi a soggetti vulnerabili (minori, disabili, anziani, inferm i di mente, pazienti, richiedenti asilo).»
+- Innovative technology (IoT, AI, voice assistants, wearables, Wi-Fi tracking) needs a DPIA when at least one other WP248 criterion also applies. `europe/it/garante-dpia-list-provv-467-of/item-7`
+  - Who: All controllers
+  - Law: Garante DPIA list, provv. 467 of 11 October 2018, Annex 1, item 7 · [authority](https://www.garanteprivacy.it/documents/10160/0/ALLEGATO+1+Elenco+delle+tipologie+di+trattamenti+soggetti+al+meccanismo+di+coerenza+da+sottoporre+a+valutazione+di+impatto.pdf/b9ceefa9-dd65-df86-fed4-df3c3570f59d?version=1.11), read 2026-12-29
+  - «7.Trattamenti effettuati attraverso l’uso di tecnologie innovative, anche con particolari misure di carattere organizzativo … ogniqualvolta ricorra anche almeno un altro dei criteri individuati»
+- Systematic processing of biometric data, considering volume, duration or persistence, needs a DPIA. `europe/it/garante-dpia-list-provv-467-of/item-11`
+  - Who: All controllers
+  - Law: Garante DPIA list, provv. 467 of 11 October 2018, Annex 1, item 11 · [authority](https://www.garanteprivacy.it/documents/10160/0/ALLEGATO+1+Elenco+delle+tipologie+di+trattamenti+soggetti+al+meccanismo+di+coerenza+da+sottoporre+a+valutazione+di+impatto.pdf/b9ceefa9-dd65-df86-fed4-df3c3570f59d?version=1.11), read 2026-12-29
+  - «11. Trattamenti sistematici di dati biometrici, tenendo conto, in particolare, del volume dei dati, della durata, ovvero della persistenza, dell’attività di trattamento»
+- Combining or matching datasets, including crossing digital consumption data with payment data, needs a DPIA. `europe/it/garante-dpia-list-provv-467-of/item-9`
+  - Who: All controllers
+  - Law: Garante DPIA list, provv. 467 of 11 October 2018, Annex 1, item 9 · [authority](https://www.garanteprivacy.it/documents/10160/0/ALLEGATO+1+Elenco+delle+tipologie+di+trattamenti+soggetti+al+meccanismo+di+coerenza+da+sottoporre+a+valutazione+di+impatto.pdf/b9ceefa9-dd65-df86-fed4-df3c3570f59d?version=1.11), read 2026-12-29
+  - «9. Trattamenti di dati personali effettuati mediante interconnessione, combinazione o raffronto di informazioni , compresi i trattamenti che prevedono l’incrocio dei dati di consumo di beni digitali con dati di pagamento (es. mobile payment»
+- Automated decisions that have legal or similarly serious effects need a DPIA, including decisions that stop someone from using a service or keeping a contract (for example an automatic account block or credit check). `europe/it/garante-dpia-list-provv-467-of/item-2`
+  - Who: All controllers
+  - Law: Garante DPIA list, provv. 467 of 11 October 2018, Annex 1, item 2 · [authority](https://www.garanteprivacy.it/documents/10160/0/ALLEGATO+1+Elenco+delle+tipologie+di+trattamenti+soggetti+al+meccanismo+di+coerenza+da+sottoporre+a+valutazione+di+impatto.pdf/b9ceefa9-dd65-df86-fed4-df3c3570f59d?version=1.11), read 2026-12-29
+  - «comprese le decisioni che impediscono di esercitare un diritto o di avvalersi di un bene»
+- Large-scale processing of very personal data needs a DPIA: private communications, location, or financial data that could be used for payment fraud. `europe/it/garante-dpia-list-provv-467-of/item-4`
+  - Who: All controllers
+  - Law: Garante DPIA list, provv. 467 of 11 October 2018, Annex 1, item 4 · [authority](https://www.garanteprivacy.it/documents/10160/0/ALLEGATO+1+Elenco+delle+tipologie+di+trattamenti+soggetti+al+meccanismo+di+coerenza+da+sottoporre+a+valutazione+di+impatto.pdf/b9ceefa9-dd65-df86-fed4-df3c3570f59d?version=1.11), read 2026-12-29
+  - «4. Trattamenti su larga scala di dati aventi carattere estremamente personale»
+- Large-scale electronic exchange of data between different controllers needs a DPIA. `europe/it/garante-dpia-list-provv-467-of/item-8`
+  - Who: All controllers
+  - Law: Garante DPIA list, provv. 467 of 11 October 2018, Annex 1, item 8 · [authority](https://www.garanteprivacy.it/documents/10160/0/ALLEGATO+1+Elenco+delle+tipologie+di+trattamenti+soggetti+al+meccanismo+di+coerenza+da+sottoporre+a+valutazione+di+impatto.pdf/b9ceefa9-dd65-df86-fed4-df3c3570f59d?version=1.11), read 2026-12-29
+  - «8. Trattamenti che comportano lo scambio tra diversi titolari di dati su larga scala con modalità telematiche»
+- Combining health, biometric or other special data, or criminal data, with other personal data collected for different purposes needs a DPIA. `europe/it/garante-dpia-list-provv-467-of/item-10`
+  - Who: Health, fitness and HR apps
+  - Law: Garante DPIA list, provv. 467 of 11 October 2018, Annex 1, item 10 · [authority](https://www.garanteprivacy.it/documents/10160/0/ALLEGATO+1+Elenco+delle+tipologie+di+trattamenti+soggetti+al+meccanismo+di+coerenza+da+sottoporre+a+valutazione+di+impatto.pdf/b9ceefa9-dd65-df86-fed4-df3c3570f59d?version=1.11), read 2026-12-29
+  - «interconnessi con altri dati personali raccolti per finalità diverse.»
+- Systematic processing of genetic data needs a DPIA, considering volume, duration or persistence. `europe/it/garante-dpia-list-provv-467-of/item-12`
+  - Who: All controllers
+  - Law: Garante DPIA list, provv. 467 of 11 October 2018, Annex 1, item 12 · [authority](https://www.garanteprivacy.it/documents/10160/0/ALLEGATO+1+Elenco+delle+tipologie+di+trattamenti+soggetti+al+meccanismo+di+coerenza+da+sottoporre+a+valutazione+di+impatto.pdf/b9ceefa9-dd65-df86-fed4-df3c3570f59d?version=1.11), read 2026-12-29
+  - «12. Trattamenti sistematici di dati genetici, tenendo conto, in particolare, del volume dei dati»
+
+## employees
+
+- Cameras and other tools that make remote monitoring of staff possible can be installed only for organisation, production, work safety or protection of company assets, and only after an agreement with the company union representatives (or national unions, for firms in several provinces). `europe/it/legge-300-1970-statuto-dei/4(1)`
+  - Who: Employers
+  - Law: Legge 300/1970 (Statuto dei lavoratori), 4(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1970-05-20;300~art4!vig=2026-12-29), read 2026-12-29
+  - «possono essere impiegati esclusivamente per esigenze organizzative e produttive, per la sicurezza del lavoro e per la tutela del patrimonio aziendale e possono essere installati previo accordo collettivo stipulato dalla rappresentanza sindacale unitaria o dalle rappresentanze sindacali aziendali.»
+- Without a union agreement (or without unions in the company) the tools can be installed only after authorisation from the labour inspectorate. The law gives no other way: workers' individual consent is not mentioned. `europe/it/legge-300-1970/4(1)`
+  - Who: Employers
+  - Law: Legge 300/1970, 4(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1970-05-20;300~art4!vig=2026-12-29), read 2026-12-29
+  - «In mancanza di accordo, gli impianti e gli strumenti di cui al primo periodo possono essere installati previa autorizzazione delle sede territoriale dell'Ispettorato nazionale del lavoro»
+- No agreement or authorisation is needed for tools workers use to do their job, or for recording entry and attendance. The Garante reads this narrowly: tracking added on top of a work tool, such as long-kept email logs, is not covered. `europe/it/legge-300-1970/4(2)`
+  - Who: Employers
+  - Law: Legge 300/1970, 4(2) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1970-05-20;300~art4!vig=2026-12-29), read 2026-12-29
+  - «non si applica agli strumenti utilizzati dal lavoratore per rendere la prestazione lavorativa e agli strumenti di registrazione degli accessi e delle presenze.»
+- Data from these tools can be used for any employment purpose only if workers were properly told how the tools are used and how checks are made, and if privacy law is respected. `europe/it/legge-300-1970/4(3)`
+  - Who: Employers
+  - Law: Legge 300/1970, 4(3) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1970-05-20;300~art4!vig=2026-12-29), read 2026-12-29
+  - «sono utilizzabili a tutti i fini connessi al rapporto di lavoro a condizione che sia data al lavoratore adeguata informazione»
+- Employers may not investigate, at hiring or during employment, the political, religious or union opinions of workers or facts irrelevant to their professional aptitude. `europe/it/legge-300-1970/8`
+  - Who: Employers
+  - Law: Legge 300/1970, 8 · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1970-05-20;300~art8!vig=2026-12-29), read 2026-12-29
+  - «È fatto divieto al datore di lavoro, ai fini dell'assunzione, come nel corso dello svolgimento del rapporto di lavoro, di effettuare indagini, anche a mezzo di terzi, sulle opinioni politiche, religiose o sindacali del lavoratore»
+- Employers, clients and platforms must tell workers in writing, before work starts, about fully automated systems used to hire, manage, evaluate, monitor or dismiss them; announce changes 24 hours before; answer questions in 30 days; and inform unions. A DPIA is needed. Trade secrets are excluded. `europe/it/d-lgs-152-1997/1-bis`
+  - Who: Employers, clients, digital platforms
+  - Law: D.Lgs. 152/1997, 1-bis · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1997-05-26;152~art1bis!vig=2026-12-29), read 2026-12-29
+  - «sono tenuti a informare il lavoratore dell'utilizzo di sistemi decisionali o di monitoraggio integralmente automatizzati»
+- Logs of staff email traffic (sender, recipient, time, size; not the messages) should be kept about 21 days at most. Longer is possible only with proven special reasons; otherwise the union agreement or inspectorate authorisation is needed. `europe/it/garante-guidance-on-email/metadata-retention`
+  - Who: Employers using email services
+  - Law: Garante guidance on email metadata (6 June 2024), metadata retention · [authority](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10026277), read 2026-12-29
+  - «a titolo orientativo, tale conservazione non dovrebbe comunque superare i 21 giorni.»
+- Unsolicited CVs need no consent to be processed for recruitment; the privacy information is given at the first useful contact. `europe/it/codice-in-materia-di-protezione/111-bis`
+  - Who: Recruiting businesses
+  - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 111-bis · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art111bis!vig=2026-12-29), read 2026-12-29
+  - «il consenso al trattamento dei dati personali presenti nei curricula non è dovuto.»
+- In public or private selections that check health, candidates may not be asked about a past cancer if active treatment ended more than 10 years ago without relapse (5 years if the illness began before age 21). `europe/it/legge-193-2023-oblio-oncologico/4(1)`
+  - Who: Recruiters
+  - Law: Legge 193/2023 (oblio oncologico), 4(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2023-12-07;193~art4!vig=2026-12-29), read 2026-12-29
+  - «è fatto divieto di richiedere informazioni relative allo stato di salute»
+- A business with at least 50 employees on average in the last year (and smaller ones in some sectors or with a «231» compliance model) must have a confidential internal channel to report wrongdoing, privacy and consumer law breaches included. Firms up to 249 employees may share one. `europe/it/d-lgs-24-2023-whistleblowing/4(1)-(4);-2(1)(q)`
+  - Who: Employers
+  - Law: D.Lgs. 24/2023 (whistleblowing), 4(1), (4); 2(1)(q) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2023-03-10;24~art4!vig=2026-12-29), read 2026-12-29
+  - «attivano, ai sensi del presente articolo, propri canali di segnalazione, che garantiscano, anche tramite il ricorso a strumenti di crittografia, la riservatezza dell'identità della persona segnalante»
+  - Note: Threshold: art. 2(1)(q).
+- The platform work decree applies to any app that organises paid work on request for customers and uses automated monitoring or decision systems, whatever its country, for work done in Italy. It covers self-employed workers too. `europe/it/d-lgs-208-2026-work-through/2;-3(1)(a)`
+  - Who: Platforms that organise paid work with automated monitoring or decision systems, for work done in Italy
+  - Law: D.Lgs. 208/2026 (work through digital platforms), 2; 3(1)(a) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-11-02;208~art3!vig=2026-12-29), read 2026-12-29
+  - «comporta l'uso di sistemi di monitoraggio automatizzati o di sistemi decisionali automatizzati;»
+  - Note: In force from 2-12-2026. All four conditions of art. 3(1)(a) must be met; art. 2 gives the territorial scope.
+- If facts show that the platform directs and controls the worker, also through automated systems, an employment contract is presumed unless the platform proves otherwise. Not for registered professions doing their own work. For older contracts it counts only from 2 December 2026. `europe/it/d-lgs-208-2026-work-through/5(1)-(3)-(4)`
+  - Who: Platforms that organise paid work with automated monitoring or decision systems, for work done in Italy
+  - Law: D.Lgs. 208/2026 (work through digital platforms), 5(1), (3), (4) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-11-02;208~art5!vig=2026-12-29), read 2026-12-29
+  - «il rapporto di lavoro tra la piattaforma digitale e le persone che svolgono un lavoro mediante piattaforme digitali si presume di natura subordinata, salvo prova contraria.»
+- Work platforms may not process workers' emotional state, private chats, data collected while not working, or infer health, religion, union membership and similar. No biometric identification against a database; checking a face against the worker's own earlier photo is possible if GDPR allows it. `europe/it/d-lgs-208-2026-work-through/6(1)`
+  - Who: Platforms that organise paid work with automated monitoring or decision systems, for work done in Italy
+  - Law: D.Lgs. 208/2026 (work through digital platforms), 6(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-11-02;208~art6!vig=2026-12-29), read 2026-12-29
+  - «non possono trattare dati personali relativi allo stato emotivo o psicologico delle persone che svolgono un lavoro mediante piattaforme digitali;»
+  - Note: Fines: GDPR 83 (art. 6(3)).
+- Platform workers can ask for a written explanation of an automated decision (15 days). If an account is limited, suspended or closed, or pay refused, written reasons are due by the day it takes effect. A human review must be answered in 14 days; wrong decisions corrected in 14 days. `europe/it/d-lgs-208-2026-work-through/10`
+  - Who: Platforms that organise paid work with automated monitoring or decision systems, for work done in Italy
+  - Law: D.Lgs. 208/2026 (work through digital platforms), 10 · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-11-02;208~art10!vig=2026-12-29), read 2026-12-29
+  - «è tenuto a fornire una motivazione scritta alla persona interessata entro il giorno in cui la decisione acquista efficacia.»
+- Work platforms must have trained people who watch and can overrule automated decisions, and must review the effects of those decisions at least every two years with workers' representatives. `europe/it/d-lgs-208-2026-work-through/9(1)-(2)`
+  - Who: Platforms that organise paid work with automated monitoring or decision systems, for work done in Italy
+  - Law: D.Lgs. 208/2026 (work through digital platforms), 9(1)-(2) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-11-02;208~art9!vig=2026-12-29), read 2026-12-29
+  - «intervenire al fine di rifiutare o modificare le decisioni automatizzate.»
+- Work platforms must do a DPIA after hearing the workers and their representatives, and give it to the representatives. `europe/it/d-lgs-208-2026-work-through/7(1)-(2)`
+  - Who: Platforms that organise paid work with automated monitoring or decision systems, for work done in Italy
+  - Law: D.Lgs. 208/2026 (work through digital platforms), 7(1)-(2) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-11-02;208~art7!vig=2026-12-29), read 2026-12-29
+  - «sentite le persone che svolgono la prestazione lavorativa presso la piattaforma medesima e i loro rappresentanti.»
+- Work platforms must give workers private, secure channels to talk to each other and to their representatives, which the platform may not monitor. Fine: 3,000 to 18,000 euro. `europe/it/d-lgs-208-2026-work-through/16(1)-(3)`
+  - Who: Platforms that organise paid work with automated monitoring or decision systems, for work done in Italy
+  - Law: D.Lgs. 208/2026 (work through digital platforms), 16(1)-(3) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-11-02;208~art16!vig=2026-12-29), read 2026-12-29
+  - «sono punite con la sanzione amministrativa pecuniaria da euro 3.000 a euro 18.000.»
+- Security cameras: put the sign before people enter the filmed area, with controller and purpose, and link to a full notice. No Garante permit is needed, but where staff work the union agreement or inspectorate authorisation is. `europe/it/garante-faq-on-video/FAQ-2-4-9`
+  - Who: Gyms, shops, offices with cameras
+  - Law: Garante FAQ on video surveillance (December 2020), FAQ 2-4, 9 · [authority](https://www.garanteprivacy.it/documents/10160/0/FAQ+VIDEOSORVEGLIANZA+-+Il+vademecum.pdf/b31ba90b-a4e1-9b6e-d258-8af097d60ec7?version=2.0), read 2026-12-29
+  - «L’informativa va collocata prima di entrare nella zona sorvegliata.»
+- Camera recordings should normally be deleted after a few days; 24 hours is enough for a small shop, and more than 72 hours needs a stronger written reason. `europe/it/garante-faq-on-video/FAQ-5`
+  - Who: Gyms, shops, offices with cameras
+  - Law: Garante FAQ on video surveillance (December 2020), FAQ 5 · [authority](https://www.garanteprivacy.it/documents/10160/0/FAQ+VIDEOSORVEGLIANZA+-+Il+vademecum.pdf/b31ba90b-a4e1-9b6e-d258-8af097d60ec7?version=2.0), read 2026-12-29
+  - «Quanto più prolungato è il periodo di conservazione previsto (soprattutto se superiore a 72 ore)»
+
+## deceased
+
+- GDPR rights over a dead person's data may be exercised by anyone with an own interest, or acting for the deceased as their agent, or for family reasons deserving protection. `europe/it/codice-in-materia-di-protezione/2-terdecies(1)`
+  - Who: Controllers holding data of deceased people
+  - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 2-terdecies(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art2terdecies!vig=2026-12-29), read 2026-12-29
+  - «possono essere esercitati da chi ha un interesse proprio, o agisce a tutela dell'interessato, in qualità di suo mandatario, o per ragioni familiari meritevoli di protezione.»
+- For online services, relatives have no access to the data if the person had expressly forbidden it in writing to the provider. The ban must be specific, free and informed, can be withdrawn at any time, and does not stop heirs from protecting property rights or defending claims. `europe/it/codice-in-materia-di-protezione/2-terdecies(2)-(5)`
+  - Who: Online services
+  - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 2-terdecies(2)-(5) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art2terdecies!vig=2026-12-29), read 2026-12-29
+  - «l'interessato lo ha espressamente vietato con dichiarazione scritta presentata al titolare»
+
+## privacy-sanctions
+
+- A sanctioned party may close the matter, within the time to appeal, by complying with the Garante's requirements and paying half the fine. `europe/it/codice-in-materia-di-protezione/166(8)`
+  - Who: All controllers
+  - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 166(8) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art166!vig=2026-12-29), read 2026-12-29
+  - «il trasgressore e gli obbligati in solido possono definire la controversia adeguandosi alle prescrizioni del Garante, ove impartite, e mediante il pagamento di un importo pari alla metà della sanzione irrogata.»
+- Processing that breaches the traffic, location, unsolicited-communication or directory rules in order to profit or harm, causing damage, is a crime: 6 to 18 months. `europe/it/codice-in-materia-di-protezione/167(1)`
+  - Who: Individuals responsible
+  - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 167(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art167!vig=2026-12-29), read 2026-12-29
+  - «agli articoli 123, 126 e 130 o dal provvedimento di cui all'articolo 129 arreca nocumento all'interessato, è punito con la reclusione da sei mesi a un anno e sei mesi.»
+- Knowingly making false statements or producing false documents to the Garante is a crime punished with 6 months to 3 years. `europe/it/codice-in-materia-di-protezione/168(1)`
+  - Who: Anyone in proceedings before the Garante
+  - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 168(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art168!vig=2026-12-29), read 2026-12-29
+  - «è punito con la reclusione da sei mesi a tre anni.»
+- Ignoring certain orders and measures of the Garante is a crime when it causes concrete harm to people: 3 months to 2 years of prison, if the victim complains. `europe/it/codice-in-materia-di-protezione/170`
+  - Who: Controllers under an order
+  - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 170 · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art170!vig=2026-12-29), read 2026-12-29
+  - «Chiunque, non osservando il provvedimento adottato dal Garante … arreca un concreto nocumento a uno o più soggetti interessati al trattamento è punito , a querela della persona offesa»
+- Breaking the worker remote-monitoring or opinion-investigation rules is punished with the criminal penalties of art. 38 of the Workers' Statute. `europe/it/codice-in-materia-di-protezione/171`
+  - Who: Employers
+  - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 171 · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art171!vig=2026-12-29), read 2026-12-29
+  - «La violazione delle disposizioni di cui agli articoli 4, comma 1, e 8 della legge 20 maggio 1970, n. 300 , è punita con le sanzioni di cui all'articolo 38 della medesima legge.»
+- A person can complain to the Garante or go to court on the same matter, not both. Exception: they can go to court when the Garante does not decide in time. `europe/it/codice-in-materia-di-protezione/140-bis`
+  - Who: Data subjects
+  - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 140-bis · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art140bis!vig=2026-12-29), read 2026-12-29
+  - «Il reclamo al Garante non può essere proposto se, per il medesimo oggetto e tra le stesse parti, è stata già adita l'autorità giudiziaria.»
+- Processing special or criminal data in breach of the national conditions or safeguard measures, to profit or harm and causing damage, is punished with 1 to 3 years. `europe/it/codice-in-materia-di-protezione/167(2)`
+  - Who: Individuals responsible
+  - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 167(2) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art167!vig=2026-12-29), read 2026-12-29
+  - «articoli 2-sexies e 2-octies, o delle misure di garanzia di cui all'articolo 2-septies ... arreca nocumento all'interessato, è punito con la reclusione da uno a tre anni.»
+- A business with fewer than five employees must report data breaches to the Garante through a dedicated procedure. The duty itself and the 72 hours of GDPR 33 stay. `europe/it/codice-in-materia-di-protezione/2-quaterdecies.1`
+  - Who: Businesses with fewer than 5 employees
+  - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 2-quaterdecies.1 · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art2quaterdecies.1!vig=2026-12-29), read 2026-12-29
+  - «Le imprese con meno di cinque dipendenti si avvalgono, per l'adempimento dell'obbligo di cui all'articolo 33 del regolamento, di una specifica procedura di notifica.»
+  - Note: In force from 20-2-2026. The law does not describe the procedure: para 2 leaves it to a measure of the Garante, with guided self-assessment and an assistance channel. The Garante breach page (garanteprivacy.it/data-breach, read 29-12-2026) does not mention it: until then the ordinary online notification is the only one shown.
+- Selling, sharing or fraudulently acquiring a large-scale personal database for profit or to cause harm is a crime: up to 6 years for unlawful sharing, up to 4 years for fraudulent acquisition. `europe/it/codice-in-materia-di-protezione/167-bis;-167-ter`
+  - Who: Individuals responsible
+  - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 167-bis; 167-ter · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art167ter!vig=2026-12-29), read 2026-12-29
+  - «acquisisce con mezzi fraudolenti un archivio automatizzato o una parte sostanziale di esso contenente dati personali oggetto di trattamento su larga scala è punito con la reclusione da uno a quattro anni.»
+  - Note: Unlawful sharing: art. 167-bis, 1 to 6 years.
+- **Not read.** Whether the Garante has already adopted the special breach procedure for businesses with fewer than five employees was not established.
+
+## cookies
+
+- Storing or reading information on a user's device needs consent after simplified information. `europe/it/codice-in-materia-di-protezione/122(1)`
+  - Who: Websites, apps, SDKs
+  - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 122(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art122!vig=2026-12-29), read 2026-12-29
+  - «sono consentiti unicamente a condizione che il contraente o l'utente abbia espresso il proprio consenso»
+- No consent is needed for storage or access strictly necessary to transmit a communication or to provide a service the user explicitly asked for. `europe/it/codice-in-materia-di-protezione/122(1)#2`
+  - Who: Websites, apps, SDKs
+  - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 122(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art122!vig=2026-12-29), read 2026-12-29
+  - «nella misura strettamente necessaria al fornitore di un servizio della società dell'informazione esplicitamente richiesto»
+- Scrolling a page is not consent in itself. `europe/it/garante-cookie-guidelines-10/section-6.1`
+  - Who: Websites and apps
+  - Law: Garante cookie guidelines, 10 June 2021, section 6.1 · [authority](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/9677876), read 2026-12-29
+  - «il semplice “scroll down” del cursore di pagina è inadatto»
+- Accept, refuse and «more choices» must look equal (same size, emphasis, colour) and be equally easy to use. `europe/it/garante-cookie-guidelines-10/section-7.1`
+  - Who: Websites and apps
+  - Law: Garante cookie guidelines, 10 June 2021, section 7.1 · [authority](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/9677876), read 2026-12-29
+  - «l’esigenza dell’utilizzo di comandi e di caratteri di uguali dimensioni, enfasi e colori»
+- Record the choice and do not ask again a user who refused, kept the defaults or accepted only some cookies, unless conditions change significantly, the stored choice cannot be known (cookies deleted), or at least 6 months have passed. `europe/it/garante-cookie-guidelines-10/section-6.2`
+  - Who: Websites and apps
+  - Law: Garante cookie guidelines, 10 June 2021, section 6.2 · [authority](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/9677876), read 2026-12-29
+  - «quando siano trascorsi almeno 6 mesi dalla precedente presentazione del banner.»
+- A site using only technical cookies needs no banner; information in the home page or privacy notice suffices. `europe/it/garante-cookie-guidelines-10/section-7.1#2`
+  - Who: Websites and apps
+  - Law: Garante cookie guidelines, 10 June 2021, section 7.1 · [authority](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/9677876), read 2026-12-29
+  - «di essi potrà essere data informazione nella homepage o nell’informativa generale senza l’esigenza di apporre specifici banner»
+- Third-party analytics need no consent only if they cannot single out users: at least the last part of the IPv4 address masked (similar for IPv6), only aggregated statistics, for one site or app, and the third party does not combine or pass on the data. Otherwise consent is needed. `europe/it/garante-cookie-guidelines-10/section-7.2`
+  - Who: Websites and apps using analytics
+  - Law: Garante cookie guidelines, 10 June 2021, section 7.2 · [authority](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/9677876), read 2026-12-29
+  - «mascheramento almeno della quarta componente dell’indirizzo»
+- The Garante suggests a banner with an X at the top right that closes it and keeps the default (no tracking). Another design is allowed, but closing or ignoring the banner must never mean consent and refusing must be as easy as accepting. `europe/it/garante-cookie-guidelines-10/section-7.1#3`
+  - Who: Websites and apps
+  - Law: Garante cookie guidelines, 10 June 2021, section 7.1 · [authority](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/9677876), read 2026-12-29
+  - «suggerisce l’adozione dello specifico modello … contraddistinto da una X posizionata di regola, e secondo prassi consolidata, in alto a destra»
+- A cookie wall (no access without accepting tracking) is unlawful, unless the site offers a real equivalent way in without tracking, assessed case by case. `europe/it/garante-cookie-guidelines-10/section-6.1#2`
+  - Who: Websites and apps
+  - Law: Garante cookie guidelines, 10 June 2021, section 6.1 · [authority](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/9677876), read 2026-12-29
+  - «è da ritenersi illecito, salva l’ipotesi da verificare caso per caso»
+- Legitimate interest can never be the reason for using tracking cookies or similar tools: only consent, or the technical exceptions of the law. `europe/it/garante-cookie-guidelines-10/section-5`
+  - Who: Websites, apps, SDKs
+  - Law: Garante cookie guidelines, 10 June 2021, section 5 · [authority](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/9677876), read 2026-12-29
+  - «la scriminante del legittimo interesse del titolare per giustificare il ricorso a cookie o altri strumenti di tracciamento»
+- Every page needs a footer link to an area where the user can see and change cookie choices at any time. `europe/it/garante-cookie-guidelines-10/section-7.1#4`
+  - Who: Websites and apps
+  - Law: Garante cookie guidelines, 10 June 2021, section 7.1 · [authority](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/9677876), read 2026-12-29
+  - «attraverso un link da posizionarsi nel footer del sito e che ne renda esplicita la funzionalità»
+
+## marketing
+
+- Advertising, direct sales, market research or commercial messages by automated call, email, SMS or any other electronic message (chat apps and push included) need prior consent. This protects companies too, not only consumers. `europe/it/codice-in-materia-di-protezione/130(1)-(2)`
+  - Who: Any sender
+  - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 130(1)-(2) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art130!vig=2026-12-29), read 2026-12-29
+  - «l'uso di sistemi automatizzati di chiamata o di comunicazione di chiamata senza l'intervento di un operatore per l'invio di materiale pubblicitario o di vendita diretta o per il compimento di ricerche di mercato o di comunicazione commerciale è consentito con il consenso del contraente o utente.»
+  - Note: «Contraente» includes legal persons: art. 121(1-bis)(f) and Garante guidelines 2013 (doc-web 2542348). Push and chat apps follow from the words «o di altro tipo» in para 2.
+- Without consent you may email a customer about your own products or services similar to those they bought, if they gave the address in that sale and were told, then and in every message, that they can object easily and free of charge. Email only. `europe/it/codice-in-materia-di-protezione/130(4)`
+  - Who: Sellers, email only; not for free sign-ups, partners or other channels
+  - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 130(4) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art130!vig=2026-12-29), read 2026-12-29
+  - «può non richiedere il consenso dell'interessato, sempre che si tratti di servizi analoghi a quelli oggetto della vendita e l'interessato, adeguatamente informato, non rifiuti tale uso, inizialmente o in occasione di successive comunicazioni.»
+- Marketing messages that hide the sender, do not say that they are commercial, or give no contact for exercising privacy rights are always forbidden. `europe/it/codice-in-materia-di-protezione/130(5)`
+  - Who: Any sender
+  - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 130(5) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art130!vig=2026-12-29), read 2026-12-29
+  - «effettuato camuffando o celando l'identità del mittente»
+- When a person registers a number (fixed or mobile) in the public opt-out register, all earlier phone marketing consents are cancelled. Still valid: consents tied to a contract in force or ended at most 30 days ago, and consents given after registering. `europe/it/legge-5-2018-registro-pubblico/1(5)-(6)`
+  - Who: Telemarketers
+  - Law: Legge 5/2018 (registro pubblico delle opposizioni), 1(5)-(6) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2018-01-11;5~art1!vig=2026-12-29), read 2026-12-29
+  - «Con l'iscrizione al registro di cui al comma 2 si intendono revocati tutti i consensi precedentemente espressi»
+- Whoever sells or does market research by phone must check the opt-out register every month and before each campaign, and clean the lists. The business that orders the calls is liable together with its call centre. `europe/it/legge-5-2018-registro-pubblico/1(11)-(12)`
+  - Who: Telemarketers
+  - Law: Legge 5/2018 (registro pubblico delle opposizioni), 1(11)-(12) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2018-01-11;5~art1!vig=2026-12-29), read 2026-12-29
+  - «hanno l'obbligo di consultare mensilmente, e comunque precedentemente all'inizio di ogni campagna promozionale, il registro pubblico delle opposizioni»
+- The Garante marketing guidelines: the own-customer exception (soft spam) applies to email only, not to phone or SMS. `europe/it/garante-guidelines-on/soft-spam`
+  - Who: Sellers
+  - Law: Garante guidelines on promotional activity and spam (2013), soft spam · [authority](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/2542348), read 2026-12-29
+  - «Per la sola posta elettronica, tuttavia, può ricorrere»
+- Commercial email must be clearly recognisable as such on receipt and say that the person can object. The sender must prove that the message was requested. This adds to the consent rule, it does not replace it. `europe/it/d-lgs-70-2003/9`
+  - Who: Senders of commercial email
+  - Law: D.Lgs. 70/2003, 9 · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-09;70~art9!vig=2026-12-29), read 2026-12-29
+  - «essere identificate come tali fin dal momento in cui il destinatario le riceve e contenere l'indicazione che il destinatario del messaggio può opporsi al ricevimento in futuro di tali comunicazioni.»
+- Tracking who opens an email with a pixel needs the consent of the recipient first. Deadline to comply: 29 October 2026. `europe/it/garante-guidelines-on-tracking/section-6`
+  - Who: Newsletters, CRM and email tools
+  - Law: Garante guidelines on tracking pixels in emails, 17 April 2026 (no. 284), section 6 · [authority](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10241943), read 2026-12-29
+  - «avrà l’obbligo della preventiva acquisizione del consenso dei destinatari.»
+  - Note: Guidelines published in the official gazette on 29 April 2026, six months to adapt; the Garante confirmed 29 October 2026.
+- No consent is needed for an email pixel that only counts the overall open rate anonymously (same pixel for everybody, IP address and device data anonymised), or that is needed for the security of a login. `europe/it/garante-guidelines-on-tracking/section-5`
+  - Who: Newsletters, CRM and email tools
+  - Law: Garante guidelines on tracking pixels in emails, 17 April 2026 (no. 284), section 5 · [authority](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10241943), read 2026-12-29
+  - «sia funzionale all’effettuazione di un conteggio di tipo statistico che misuri la percentuale globale di apertura dei messaggi.»
+- One consent can cover marketing emails and their tracking pixels, if the request is neutral and says so. The user must be able to stop only the tracking, for example from a link in the footer, and refusing tracking must not limit the service. `europe/it/garante-guidelines-on-tracking/section-6#2`
+  - Who: Newsletters, CRM and email tools
+  - Law: Garante guidelines on tracking pixels in emails, 17 April 2026 (no. 284), section 6 · [authority](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10241943), read 2026-12-29
+  - «possa, in linea di principio, essere ricompreso in quello, più generale, alla ricezione delle comunicazioni promozionali»
+- Company mailboxes are protected too: marketing email to a business needs its prior consent, unless the own-customer exception applies. `europe/it/garante-guidelines-on/section-2.2`
+  - Who: B2B marketing
+  - Law: Garante guidelines on promotional activity and spam (2013), section 2.2 · [authority](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/2542348), read 2026-12-29
+  - «introducendo la qualifica di "contraente"- la quale riguarda certamente anche le persone giuridiche»
+- Ask separate consents for marketing, for profiling and for passing data to third parties. One marketing consent can cover all channels if this is explained. No pre-ticked boxes, and signing up must not depend on it. `europe/it/garante-guidelines-on/section-2.6`
+  - Who: All senders
+  - Law: Garante guidelines on promotional activity and spam (2013), section 2.6 · [authority](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/2542348), read 2026-12-29
+  - «il titolare del trattamento deve acquisire un consenso specifico per ciascuna distinta finalità quali ad esempio: marketing, profilazione, comunicazione a terzi dei dati»
+- The Garante advises a confirmation email with a link (double opt-in) to check that the person who signed up is the owner of the address. It is advice, not a duty; proof of the consent is a duty. `europe/it/garante-guidelines-on/section-2.6#2`
+  - Who: Newsletters and sign-up forms
+  - Law: Garante guidelines on promotional activity and spam (2013), section 2.6 · [authority](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/2542348), read 2026-12-29
+  - «con la quale si chiede di confermare la propria identità cliccando su un apposito link.»
+- Loyalty programmes: detailed purchase data of identifiable customers can be kept at most 12 months for profiling and 24 months for marketing, unless made truly anonymous. `europe/it/garante-decision-on-loyalty/section-8`
+  - Who: Loyalty cards, shops
+  - Law: Garante decision on loyalty cards, 24 February 2005, section 8 · [authority](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/1103045), read 2026-12-29
+  - «possono essere conservati per finalità di profilazione o di marketing per un periodo non superiore, rispettivamente, a dodici e a ventiquattro mesi dalla loro registrazione»
+  - Note: Before the GDPR; still cited by the Garante as its reference. A longer time needs a documented reason.
+- Marketing calls by a human operator, and paper mail, to numbers and addresses of public directories are allowed unless the person is in the opt-out register. Other numbers need another valid GDPR reason; the safe one is consent. `europe/it/codice-in-materia-di-protezione/130(3)-(3-bis)`
+  - Who: Telemarketers
+  - Law: Codice in materia di protezione dei dati personali, D.Lgs. 196/2003, 130(3)-(3-bis) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art130!vig=2026-12-29), read 2026-12-29
+  - «è consentito nei confronti di chi non abbia esercitato il diritto di opposizione, con modalità semplificate e anche in via telematica»
+- Every commercial message (email, app notice, web advert) must show from the first sending that it is commercial, on whose behalf it is sent, and the conditions of discounts, prizes and contests. `europe/it/d-lgs-70-2003/8(1)`
+  - Who: Any online advertiser
+  - Law: D.Lgs. 70/2003, 8(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-09;70~art8!vig=2026-12-29), read 2026-12-29
+  - «che si tratta di un'offerta promozionale come sconti, premi, o omaggi e le relative condizioni di accesso;»
+
+## consumer-definition
+
+- A consumer is only a natural person acting for purposes outside their trade, business, craft or profession. `europe/it/codice-del-consumo-d-lgs-206-2005/3(1)(a)`
+  - Who: All consumer rules
+  - Law: Codice del consumo, D.Lgs. 206/2005, 3(1)(a) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art3!vig=2026-12-29), read 2026-12-29
+  - «la persona fisica che agisce per scopi estranei all'attività imprenditoriale, commerciale, artigianale o professionale eventualmente svolta;»
+- The unfair commercial practice rules also protect micro-enterprises: fewer than 10 persons and a yearly turnover or balance sheet up to 2 million euro. Misleading or unlawful comparative advertising to them follows D.Lgs. 145/2007 instead. The other consumer rights (withdrawal, guarantee) do not apply to them. `europe/it/codice-del-consumo-d-lgs-206-2005/19(1);-18(1)(d-bis)`
+  - Who: B2B with micro-enterprises
+  - Law: Codice del consumo, D.Lgs. 206/2005, 19(1); 18(1)(d-bis) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art19!vig=2026-12-29), read 2026-12-29
+  - «nonché alle pratiche commerciali scorrette tra professionisti e microimprese.»
+- Between businesses, abuse of another firm's economic dependence is banned and the clause is void. Dependence is presumed, unless disproved, when a firm uses the intermediation services of a digital platform decisive for reaching customers or suppliers. `europe/it/legge-192-1998/9`
+  - Who: B2B, especially platforms
+  - Law: Legge 192/1998, 9 · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-06-18;192~art9!vig=2026-12-29), read 2026-12-29
+  - «È vietato l'abuso da parte di una o più imprese dello stato di dipendenza economica»
+
+## precontract
+
+- Just before an online order with payment, show clearly the main features, total price, duration, conditions to end and any minimum period. The button must say only «ordine con obbligo di pagare» or an equally clear formula; otherwise the consumer is not bound. `europe/it/codice-del-consumo-d-lgs-206-2005/51(2)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 51(2) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art51!vig=2026-12-29), read 2026-12-29
+  - «soltanto le parole "ordine con obbligo di pagare" o una formulazione corrispondente inequivocabile … Se il professionista non osserva il presente comma, il consumatore non è vincolato dal contratto o dall'ordine.»
+- For contracts proposed by phone the trader must confirm the offer in writing. The consumer is bound only after signing it or accepting it in writing, also with an electronic signature or on a durable medium. The call alone is not enough. `europe/it/codice-del-consumo-d-lgs-206-2005/51(6)`
+  - Who: Traders selling to consumers by phone
+  - Law: Codice del consumo, D.Lgs. 206/2005, 51(6) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art51!vig=2026-12-29), read 2026-12-29
+  - «il quale è vincolato solo dopo aver firmato l'offerta o dopo averla accettata per iscritto;»
+- Before a distance contract the trader must state the duration or, for open-ended or auto-renewing contracts, the conditions for ending it. `europe/it/codice-del-consumo-d-lgs-206-2005/49(1)(q)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 49(1)(q) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art49!vig=2026-12-29), read 2026-12-29
+  - «q) la durata del contratto, se applicabile, o, se il contratto è a tempo indeterminato o è un contratto a rinnovo automatico, le condizioni per recedere dal contratto;»
+- Extra payments assumed by pre-ticked or default options give no consent; the consumer is entitled to repayment. `europe/it/codice-del-consumo-d-lgs-206-2005/65`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 65 · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art65!vig=2026-12-29), read 2026-12-29
+  - «utilizzando opzioni prestabilite che il consumatore deve rifiutare per evitare il pagamento supplementare, il consumatore ha diritto al rimborso di tale pagamento.»
+- Before an online order say: the steps, whether the contract is stored and accessible, how to correct errors, codes of conduct, languages, dispute tools. Terms must be easy to save and print. Not for contracts made only by email exchange. Fine: 103 to 10,000 euro. `europe/it/d-lgs-70-2003/12(1)-(3);-21`
+  - Who: Online sellers (consumers, and businesses unless agreed otherwise)
+  - Law: D.Lgs. 70/2003, 12(1)-(3); 21 · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-09;70~art12!vig=2026-12-29), read 2026-12-29
+  - «le lingue a disposizione per concludere il contratto oltre all'italiano;»
+- After an online order send, without delay and electronically, a receipt with the applicable terms, the main features, the detailed price, means of payment, withdrawal, delivery costs and taxes. Businesses may agree otherwise; not for contracts made only by email exchange. `europe/it/d-lgs-70-2003/13(2)-(4)`
+  - Who: Online sellers
+  - Law: D.Lgs. 70/2003, 13(2), (4) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-09;70~art13!vig=2026-12-29), read 2026-12-29
+  - «accusare ricevuta dell'ordine del destinatario contenente un riepilogo delle condizioni generali e particolari applicabili al contratto»
+- The consumer must get a confirmation of a distance contract on a durable medium (email or PDF, not just a web page) within a reasonable time, at the latest at delivery or before the service starts, with all the pre-contract information. `europe/it/codice-del-consumo-d-lgs-206-2005/51(7)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 51(7) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art51!vig=2026-12-29), read 2026-12-29
+  - «Il professionista fornisce al consumatore la conferma del contratto concluso su un mezzo durevole, entro un termine ragionevole dopo la conclusione del contratto a distanza»
+- Before a distance contract give the total price with taxes and all extra costs; for open-ended contracts and subscriptions, the total cost per billing period and per month. Costs not announced are not owed by the consumer. `europe/it/codice-del-consumo-d-lgs-206-2005/49(1)(e)-(6)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 49(1)(e), (6) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art49!vig=2026-12-29), read 2026-12-29
+  - «il prezzo totale dei beni o dei servizi comprensivo delle imposte»
+- If the price was personalised by an automated decision, tell the consumer before the contract. `europe/it/codice-del-consumo-d-lgs-206-2005/49(1)(e-bis)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 49(1)(e-bis) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art49!vig=2026-12-29), read 2026-12-29
+  - «l'informazione che il prezzo è stato personalizzato sulla base di un processo decisionale automatizzato»
+- E-commerce sites must show, at the latest at the start of the order, delivery restrictions and accepted means of payment. `europe/it/codice-del-consumo-d-lgs-206-2005/51(3)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 51(3) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art51!vig=2026-12-29), read 2026-12-29
+  - «I siti di commercio elettronico indicano in modo chiaro e leggibile, al più tardi all'inizio del processo di ordinazione»
+- The rules on information, withdrawal and distance contracts do not apply, among others, to health care by health professionals, social services, gambling, package travel, housing rental and most passenger transport. `europe/it/codice-del-consumo-d-lgs-206-2005/47(1)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 47(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art47!vig=2026-12-29), read 2026-12-29
+  - «di assistenza sanitaria, per i servizi prestati da professionisti sanitari a pazienti»
+  - Note: A gym, a personal trainer or a wellness course is not «health care by health professionals» unless a health professional treats patients. For small off-premises contracts up to 50 euro see art. 47(2).
+- Unrequested goods, digital content or services never have to be paid; silence is not consent. `europe/it/codice-del-consumo-d-lgs-206-2005/66-quinquies(1)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 66-quinquies(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art66quinquies!vig=2026-12-29), read 2026-12-29
+  - «l'assenza di una risposta da parte del consumatore in seguito a tale fornitura non richiesta non costituisce consenso.»
+- Terms, order forms and online communications for distance contracts must mention that these consumer code rules (Parte III, Titolo III, Capo I) apply. `europe/it/codice-del-consumo-d-lgs-206-2005/66-quater(1)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 66-quater(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art66quater!vig=2026-12-29), read 2026-12-29
+  - «devono contenere un riferimento al presente Capo.»
+- Goods must be delivered without delay and within 30 days of the contract, unless the parties agree otherwise. `europe/it/codice-del-consumo-d-lgs-206-2005/61(1)`
+  - Who: Sellers of goods
+  - Law: Codice del consumo, D.Lgs. 206/2005, 61(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art61!vig=2026-12-29), read 2026-12-29
+  - «il professionista è obbligato a consegnare i beni al consumatore senza ritardo ingiustificato e al più tardi entro trenta giorni dalla data di conclusione del contratto.»
+
+## withdrawal
+
+- Consumers can withdraw from distance and off-premises contracts within 14 days without reasons: from the contract for services and digital content, from delivery for goods. Exceptions are listed in art. 59. `europe/it/codice-del-consumo-d-lgs-206-2005/52(1)-(2)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 52(1)-(2) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art52!vig=2026-12-29), read 2026-12-29
+  - «il consumatore dispone di un periodo di quattordici giorni per recedere»
+- The period is 30 days for contracts made during home visits the consumer did not ask for, or sales trips organised by the trader. `europe/it/codice-del-consumo-d-lgs-206-2005/52(1-bis)`
+  - Who: Doorstep sellers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 52(1-bis) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art52!vig=2026-12-29), read 2026-12-29
+  - «Il periodo di recesso di quattordici giorni di cui al comma 1 è prolungato a trenta giorni»
+- On sites and apps give a withdrawal function labelled «recedere dal contratto qui» or equally clear, prominent and available for the whole withdrawal period. It asks only name, contract and electronic contact, then a second step «conferma recesso». Other ways to withdraw stay valid. `europe/it/codice-del-consumo-d-lgs-206/54-bis(1)-(5)`
+  - Who: Consumer contracts concluded on a website or app from 19 June 2026, when the consumer has a right of withdrawal
+  - Law: Codice del consumo, D.Lgs. 206/2005 (added by D.Lgs. 209/2025), 54-bis(1)-(5) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art54bis!vig=2026-12-29), read 2026-12-29
+  - «La funzione di recesso è indicata in modo facilmente leggibile con le parole: "recedere dal contratto qui"»
+- The trader must acknowledge an online withdrawal on a durable medium, including its content and the date and time it was sent. `europe/it/codice-del-consumo-d-lgs-206-2005/54-bis(6)`
+  - Who: Consumer contracts concluded on a website or app from 19 June 2026
+  - Law: Codice del consumo, D.Lgs. 206/2005, 54-bis(6) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art54bis!vig=2026-12-29), read 2026-12-29
+  - «il professionista invia al consumatore, senza indebito ritardo, un avviso di ricevimento del recesso su un supporto durevole, comprensivo del suo contenuto e della data e dell'ora della sua trasmissione.»
+- No right of withdrawal for leisure services where the contract sets a specific date or period of performance, such as a ticket or a class booked for a day. An ordinary gym membership or app subscription with free access is not clearly covered: give the 14 days. `europe/it/codice-del-consumo-d-lgs-206-2005/59(1)(n)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 59(1)(n) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art59!vig=2026-12-29), read 2026-12-29
+  - «i servizi riguardanti le attività del tempo libero qualora il contratto preveda una data o un periodo di esecuzione specifici;»
+  - Note: Whether a fixed-period membership is a «specific period» is disputed; the safe reading is that the right exists.
+- If a service started during the withdrawal period, the consumer who withdraws pays only the part already supplied, and only if they had expressly asked for the early start and had been told about the right and this cost. Otherwise they pay nothing. `europe/it/codice-del-consumo-d-lgs-206-2005/57(3)-(4)`
+  - Who: Traders selling to consumers of services
+  - Law: Codice del consumo, D.Lgs. 206/2005, 57(3)-(4) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art57!vig=2026-12-29), read 2026-12-29
+  - «un importo proporzionale a quanto è stato fornito fino al momento in cui il consumatore ha informato il professionista»
+- Refund all payments, standard delivery included, within 14 days of the withdrawal notice, with the same means of payment and no charge. For goods you may wait until they are back or proof of sending arrives. Extra cost of express delivery is not refunded. `europe/it/codice-del-consumo-d-lgs-206-2005/56(1)-(3)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 56(1)-(3) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art56!vig=2026-12-29), read 2026-12-29
+  - «Il professionista rimborsa tutti i pagamenti ricevuti dal consumatore, eventualmente comprensivi delle spese di consegna, senza indebito ritardo e comunque entro quattordici giorni dal giorno in cui è informato della decisione del consumatore»
+- If the consumer was not told about the right of withdrawal, the period is 12 months longer. If the trader gives the information during those 12 months, 14 days run from that day. `europe/it/codice-del-consumo-d-lgs-206-2005/53(1)-(2)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 53(1)-(2) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art53!vig=2026-12-29), read 2026-12-29
+  - «Se in violazione dell'articolo 49, comma 1, lettera h), il professionista non fornisce al consumatore le informazioni sul diritto di recesso, il periodo di recesso termina dodici mesi dopo la fine del periodo di recesso iniziale»
+- A service fully performed loses the right of withdrawal only if it started with the consumer's express prior consent and their acceptance that the right is lost once it is completed. `europe/it/codice-del-consumo-d-lgs-206-2005/59(1)(a)`
+  - Who: Services sold at a distance
+  - Law: Codice del consumo, D.Lgs. 206/2005, 59(1)(a) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art59!vig=2026-12-29), read 2026-12-29
+  - «solo se l'esecuzione è iniziata con il previo consenso espresso del consumatore e l'accettazione del fatto che perderà il proprio diritto di recesso a seguito della completa esecuzione del contratto»
+- Digital content (downloads, streaming, videos) loses the right of withdrawal at the start only if the consumer expressly agreed to start at once, acknowledged losing the right, and the trader sent the confirmation on a durable medium. All three are needed. `europe/it/codice-del-consumo-d-lgs-206-2005/59(1)(o)`
+  - Who: Paid digital content without physical medium
+  - Law: Codice del consumo, D.Lgs. 206/2005, 59(1)(o) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art59!vig=2026-12-29), read 2026-12-29
+  - «il consumatore abbia riconosciuto di perdere così il proprio diritto di recesso;»
+  - Note: A digital service (such as an app subscription or cloud) follows point (a) for services, not this one.
+- No right of withdrawal for made-to-measure or clearly personalised goods, goods that spoil quickly, and sealed goods not returnable for hygiene or health once opened. `europe/it/codice-del-consumo-d-lgs-206-2005/59(1)(c)-(e)`
+  - Who: Online shops
+  - Law: Codice del consumo, D.Lgs. 206/2005, 59(1)(c)-(e) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art59!vig=2026-12-29), read 2026-12-29
+  - «la fornitura di beni confezionati su misura o chiaramente personalizzati;»
+  - Note: Points (a), (b), (c) and (e) of the exceptions do not apply to contracts made during unsolicited home visits or sales trips (art. 59(1-bis)).
+- *Opinion, not law.* Does the online withdrawal function of art. 54-bis apply beyond financial services, and does it widen the right to withdraw? Andrea Bernasconi (Studio Previti, undated): It applies to consumer contracts concluded through online interfaces generally, not only financial ones (the prevailing reading), and creates no new right: art. 59 exclusions stay. Co-author Gianmarco Rizzo. [Recesso online: il nuovo articolo 54-bis del Codice del Consumo e l’introduzione del pulsante digitale di recesso](https://www.previti.it/recesso-online-il-nuovo-articolo-54-bis-del-codice-del-consumo-e-lintroduzione-del-pulsante-digitale-di-recesso)
+
+## renewal
+
+- For fixed-term service contracts with automatic renewal, 30 days before expiry the trader must tell the consumer the date by which they can cancel. `europe/it/codice-del-consumo-d-lgs-206-2005/65-bis`
+  - Who: Fixed-term services with auto-renewal
+  - Law: Codice del consumo, D.Lgs. 206/2005, 65-bis · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art65bis!vig=2026-12-29), read 2026-12-29
+  - «il professionista, trenta giorni prima della scadenza del contratto, è tenuto ad avvisare il consumatore della data entro cui può inviare formale disdetta.»
+- The renewal notice goes in writing, by SMS or another electronic channel chosen by the consumer; without it the consumer may leave at any time, free, until the next expiry. `europe/it/codice-del-consumo-d-lgs-206-2005/65-bis#2`
+  - Who: Fixed-term services with auto-renewal
+  - Law: Codice del consumo, D.Lgs. 206/2005, 65-bis · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art65bis!vig=2026-12-29), read 2026-12-29
+  - «la sua mancanza consente al consumatore, sino alla successiva scadenza del contratto, di recedere in qualsiasi momento senza spese»
+- In standard terms, clauses such as tacit renewal, limits on withdrawal, limits of liability or a chosen court have no effect unless specifically approved in writing, apart from the general acceptance. This applies between businesses too. For consumers the unfair terms rules apply as well. `europe/it/codice-civile/1341(2)`
+  - Who: Standard form contracts, B2B and B2C
+  - Law: Codice civile, 1341(2) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art1341!vig=2026-12-29), read 2026-12-29
+  - «non hanno effetto, se non sono specificamente approvate per iscritto … tacita proroga o rinnovazione»
+  - Note: How to approve online: see Cass. ord. 20945/2026.
+
+## cancellation
+
+- Costly or disproportionate obstacles, not in the contract, when a consumer wants to cancel or switch are one of the signs used to decide that a practice is aggressive and banned. Making leaving as easy as joining is the safe choice. `europe/it/codice-del-consumo-d-lgs-206-2005/25(1)(d)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 25(1)(d) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art25!vig=2026-12-29), read 2026-12-29
+  - «qualsiasi ostacolo non contrattuale, oneroso o sproporzionato, imposto dal professionista qualora un consumatore intenda esercitare diritti contrattuali, compresi il diritto di risolvere un contratto»
+- A clause requiring cancellation notice excessively early to avoid tacit renewal is presumed unfair. `europe/it/codice-del-consumo-d-lgs-206-2005/33(2)(i)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 33(2)(i) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33!vig=2026-12-29), read 2026-12-29
+  - «stabilire un termine eccessivamente anticipato rispetto alla scadenza del contratto per comunicare la disdetta»
+- AGCM fined a gym chain 3 million euro (June 2025) for unclear information on renewal, price increases and cancellation, no notice 30 days before renewal, and obstacles to people ending the contract because they could no longer use it. `europe/it/agcm-decision-ps12879-press/PS12879`
+  - Who: Gyms and subscription businesses
+  - Law: AGCM decision PS12879 (press release, June 2025), PS12879 · [authority](https://www.agcm.it/media/comunicati-stampa/2025/6/PS12879), read 2026-12-29
+  - «ometteva la comunicazione preventiva sul rinnovo automatico dell’abbonamento, sulla data entro cui il consumatore può inviare formale disdetta»
+  - Note: Decision no. 31581 of 10 June 2025. No ruling on an appeal was found.
+- Presumed unfair: the trader keeps the money paid if the consumer does not go on, without paying double if the trader does not; a manifestly excessive penalty; a right to end only for the trader; ending an open-ended contract without reasonable notice. `europe/it/codice-del-consumo-d-lgs-206-2005/33(2)(e)-(h)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 33(2)(e)-(h) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33!vig=2026-12-29), read 2026-12-29
+  - «riconoscere al solo professionista e non anche al consumatore la facoltà di recedere dal contratto»
+
+## price-change
+
+- A clause letting the trader change terms or service features alone without a valid reason stated in the contract is presumed unfair. `europe/it/codice-del-consumo-d-lgs-206-2005/33(2)(m)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 33(2)(m) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33!vig=2026-12-29), read 2026-12-29
+  - «consentire al professionista di modificare unilateralmente le clausole del contratto, ovvero le caratteristiche del prodotto o del servizio da fornire, senza un giustificato motivo indicato nel contratto stesso;»
+  - Note: Exceptions only for financial services (art. 33(3)-(4)) and prices tied to indexes (art. 33(5)-(6)).
+- A clause letting the trader raise the price, without letting the consumer leave when the final price is too high compared with the one agreed, is presumed unfair. A lawful indexation clause is fine if it explains clearly how the price changes. `europe/it/codice-del-consumo-d-lgs-206-2005/33(2)(o)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 33(2)(o) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33!vig=2026-12-29), read 2026-12-29
+  - «o) consentire al professionista di aumentare il prezzo del bene o del servizio senza che il consumatore possa recedere se il prezzo finale è eccessivamente elevato»
+- A continuing app or digital service may be changed beyond updates only if the contract gives a valid reason, at no cost and with clear notice. If the change hurts the user more than slightly, they can leave free of charge within 30 days, unless the old version stays available. `europe/it/codice-del-consumo-d-lgs-206-2005/135-vicies-semel`
+  - Who: Digital content and services
+  - Law: Codice del consumo, D.Lgs. 206/2005, 135-vicies semel · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art135viciessemel!vig=2026-12-29), read 2026-12-29
+  - «Il consumatore ha il diritto di recedere dal contratto qualora tale modifica incida negativamente»
+
+## price-reduction
+
+- When you announce a price cut on goods you must show the earlier price: the lowest one applied to everyone in the 30 days before. It does not cover services, so not memberships or subscriptions; there the ban on misleading prices applies. `europe/it/codice-del-consumo-d-lgs-206-2005/17-bis(2)`
+  - Who: Sellers of goods
+  - Law: Codice del consumo, D.Lgs. 206/2005, 17-bis(2) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art17bis!vig=2026-12-29), read 2026-12-29
+  - «prezzo più basso applicato dal professionista alla generalità dei consumatori nei trenta giorni»
+- For goods on sale for less than 30 days, say to which period the earlier price refers. Perishable food, launch prices and below-cost sales are outside the rule. If the discount grows during one campaign, the earlier price stays the one before the first cut. `europe/it/codice-del-consumo-d-lgs-206-2005/17-bis(3)-(6)`
+  - Who: Sellers of goods
+  - Law: Codice del consumo, D.Lgs. 206/2005, 17-bis(3)-(6) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art17bis!vig=2026-12-29), read 2026-12-29
+  - «Per i prodotti che sono stati immessi sul mercato da meno di trenta giorni, il professionista è tenuto ad indicare il periodo di tempo a cui il prezzo precedente fa riferimento.»
+- The price-cut rule covers only goods, not services. It also leaves out conditional or personal offers: loyalty programmes, vouchers, spending thresholds, offers for one customer or for members of a card. `europe/it/ministry-of-enterprises-mimit/FAQ`
+  - Who: Sellers of goods and services
+  - Law: Ministry of Enterprises (MIMIT) FAQ on price reductions, FAQ · [authority](https://www.mimit.gov.it/it/assistenza/domande-frequenti/annunci-di-riduzione-di-prezzo-domande-frequenti-faq), read 2026-12-29
+  - «la norma in materia di annunci di riduzione di prezzo si applica solo ai beni e non ai servizi.»
+  - Note: False or permanently «discounted» prices for services are still misleading practices (arts 21-23).
+
+## unfair-terms
+
+- Clauses excluding liability for death or injury, limiting consumer remedies for non-performance, or binding to terms the consumer could not know are void even if negotiated. `europe/it/codice-del-consumo-d-lgs-206-2005/36(2)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 36(2) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art36!vig=2026-12-29), read 2026-12-29
+  - «Sono nulle le clausole che, quantunque oggetto di trattativa, abbiano per oggetto o per effetto di: a) escludere o limitare la responsabilità del professionista in caso di morte o danno alla persona»
+- A clause choosing a court other than the consumer's home is presumed unfair. For distance and off-premises contracts the court of the consumer's residence is mandatory, if in Italy. `europe/it/codice-del-consumo-d-lgs-206-2005/33(2)(u)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 33(2)(u) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33!vig=2026-12-29), read 2026-12-29
+  - «stabilire come sede del foro competente sulle controversie località diversa da quella di residenza o domicilio elettivo del consumatore;»
+  - Note: Mandatory court: art. 66-bis.
+- AGCM can declare standard clauses unfair, publish the decision and fine (5,000 to 10 million euro). A trader can ask AGCM first: it answers within 120 days, and clauses it accepts cannot be challenged by it later. Judges stay free to decide. `europe/it/codice-del-consumo-d-lgs-206-2005/37-bis(1)-(3)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 37-bis(1)-(3) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art37bis!vig=2026-12-29), read 2026-12-29
+  - «L'Autorità garante della concorrenza e del mercato … dichiara la vessatorietà»
+- Standard terms bind the other party only if it knew them, or should have known them using ordinary care, when the contract was made. `europe/it/codice-civile/1341(1)`
+  - Who: B2B and B2C
+  - Law: Codice civile, 1341(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art1341!vig=2026-12-29), read 2026-12-29
+  - «Le condizioni generali di contratto predisposte da uno dei contraenti sono efficaci nei confronti dell'altro, se al momento della conclusione del contratto questi le ha conosciute o avrebbe dovuto conoscerle usando l'ordinaria diligenza.»
+- What proves a signature: a document with a qualified, digital or advanced electronic signature counts as written and signed. With any other method (tick, simple OTP, email) a judge decides freely, looking at security, integrity and whether it cannot be changed. `europe/it/codice-dell-amministrazione/20(1-bis)`
+  - Who: All contracts made electronically
+  - Law: Codice dell'amministrazione digitale, D.Lgs. 82/2005, 20(1-bis) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art20!vig=2026-12-29), read 2026-12-29
+  - «In tutti gli altri casi, l'idoneità del documento informatico a soddisfare il requisito della forma scritta e il suo valore probatorio sono liberamente valutabili in giudizio»
+  - Note: An OTP or tick alone is a simple electronic signature: keep the logs (identity, time, version of the text).
+- Only contracts listed in art. 1350 of the civil code (such as property sales and rentals over nine years) need a qualified or digital signature. An ordinary subscription, membership or online purchase needs no written form: a click is enough to conclude it, except for clauses needing specific approval. `europe/it/codice-dell-amministrazione/21(2-bis)`
+  - Who: All contracts made electronically
+  - Law: Codice dell'amministrazione digitale, D.Lgs. 82/2005, 21(2-bis) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art21!vig=2026-12-29), read 2026-12-29
+  - «sono sottoscritte, a pena di nullità, con firma elettronica qualificata o con firma digitale.»
+  - Note: Other laws can require written form for single kinds of contract. Specific approval of onerous clauses: art. 1341(2) civil code.
+- An advanced electronic signature (FEA) is not just a drawn signature or an OTP: the provider must identify the user with a valid ID document, explain the service, get a signed acceptance and keep copies for at least 20 years. `europe/it/dpcm-22-february-2013-technical/57(1)(a)-(b)`
+  - Who: Businesses offering FEA to customers
+  - Law: DPCM 22 February 2013 (technical rules on electronic signatures), 57(1)(a)-(b) · [official text](https://www.agid.gov.it/sites/default/files/repository_files/leggi_decreti_direttive/dpcm_22_febbraio_2013_-_nuove_regole_tecniche.pdf), read 2026-12-29
+  - «conservare per almeno venti anni copia del do- cumento di riconoscimento e la dichiarazione di cui alla lettera a)»
+- Logs, screenshots and other electronic records are full proof of the facts they show, unless the person against whom they are used disputes that they are true. `europe/it/codice-civile/2712`
+  - Who: Anyone keeping electronic evidence
+  - Law: Codice civile, 2712 · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2712!vig=2026-12-29), read 2026-12-29
+  - «formano piena prova dei fatti e delle cose rappresentate, se colui contro il quale sono prodotte non ne disconosce la conformità ai fatti o alle cose medesime.»
+- Cassazione (2026, a contract between businesses): online, a tick on the box of an onerous clause is not enough. The clause needs a specific approval with an electronic signature, which can be a simple one, such as an OTP sent by SMS or email. `europe/it/cass-civ-ord-20-june-2026-no/principle-of-law`
+  - Who: Online standard terms, B2B; prudent for B2C
+  - Law: Cass. civ., ord. 20 June 2026 no. 20945, principle of law · [**secondary source, law not read**](https://www.studiocarcaterra.it/2026/08/contratti-online-la-semplice-spunta-non-basta-per-approvare-le-clausole-vessatorie-cass-20945-2026/), read 2026-12-29
+  - «non essendo di per sé sufficiente la mera “spunta” (o “flaggatura”) della casella corrispondente alla clausola stessa»
+  - Note: Principle of law as reproduced by a law firm; the official Italgiure text could not be opened. Lawyers disagree on how much it changes: see opinions.
+- Unfair clauses are void, the rest of the contract stays. Only the consumer benefits, and a judge can raise it without being asked. `europe/it/codice-del-consumo-d-lgs-206-2005/36(1)-(3)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 36(1), (3) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art36!vig=2026-12-29), read 2026-12-29
+  - «La nullità opera soltanto a vantaggio del consumatore e può essere rilevata d'ufficio dal giudice.»
+- A clause individually negotiated is not unfair, but with standard forms the trader must prove the negotiation. `europe/it/codice-del-consumo-d-lgs-206-2005/34(4)-(5)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 34(4)-(5) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art34!vig=2026-12-29), read 2026-12-29
+  - «incombe sul professionista l'onere di provare che le clausole, o gli elementi di clausola, malgrado siano dal medesimo unilateralmente predisposti, siano stati oggetto di specifica trattativa con il consumatore.»
+- Consumers cannot give up the rights of the consumer code; clauses against it are void, and choosing a foreign law does not remove the minimum protection. `europe/it/codice-del-consumo-d-lgs-206-2005/143`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 143 · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art143!vig=2026-12-29), read 2026-12-29
+  - «I diritti attribuiti al consumatore dal codice sono irrinunciabili. È nulla ogni pattuizione in contrasto con le disposizioni del codice.»
+- **Not read.** The official text of Cass. ord. 20945 of 20 June 2026 could not be opened (search application only). The principle of law was read as reproduced by a law firm.
+- *Opinion, not law.* Is a ticked box online enough to approve the onerous clauses of art. 1341(2) civil code? Giulio Coraggio (DLA Piper, 2026-06-30): No after Cass. 20945/2026: a tick accepts the contract as a whole, not the onerous clauses. Add a separate, specific approval signed with a simple electronic signature such as an OTP, B2B included, and keep the logs. Against: The majority case law described by Vincenzo Giangiacomo: https://cms.law/it/ita/publication/clausole-vessatorie-nei-contratti-conclusi-online. [Il “flag” non è una firma: clausole vessatorie ex art. 1341 c.c. e contratti telematici dopo Cass. ord. n. 20945/2026](https://dirittoaldigitale.com/2026/06/30/clausole-vessatorie-contratti-online/)
+- *Opinion, not law.* Is a ticked box online enough to approve the onerous clauses of art. 1341(2) civil code? Vincenzo Giangiacomo (CMS, 2026-11-18): The clearly prevailing case law still treats a tick as valid specific approval; the 2026 ordinance departs from it. As a precaution, B2B sellers should consider an OTP signature for those clauses and keep evidence. Co-author Milena Lorenzi. [Clausole vessatorie nei contratti conclusi online](https://cms.law/it/ita/publication/clausole-vessatorie-nei-contratti-conclusi-online)
+- *Opinion, not law.* Is a simple OTP signature enough to approve the onerous clauses of art. 1341(2) civil code online? Roberto Arcella (Studio Legale Arcella, 2026-07-14): A tick is not enough, but the ordinance overlooks the digital code: under its art. 20(1-bis) a simple OTP signature does not surely meet «in writing». He advises at least an advanced electronic signature on a separate act for those clauses. Against: Giulio Coraggio and Cass. ord. 20945/2026, for whom a simple electronic signature such as an OTP is enough: https://dirittoaldigitale.com/2026/06/30/clausole-vessatorie-contratti-online/. [La «doppia firma» delle clausole vessatorie online e la firma elettronica dimenticata](https://avvocatotelematico.studiolegalearcella.it/public_html/2026/07/14/la-doppia-firma-delle-clausole-vessatorie-online-e-la-firma-elettronica-dimenticata/)
+
+## guarantee
+
+- The seller answers for defects that appear within two years of delivery; the claim is barred after 26 months. For used goods the parties can agree a shorter time, not under one year. `europe/it/codice-del-consumo-d-lgs-206-2005/133(1)-(3)-(4)`
+  - Who: Sellers of goods
+  - Law: Codice del consumo, D.Lgs. 206/2005, 133(1), (3)-(4) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art133!vig=2026-12-29), read 2026-12-29
+  - «che si manifesta entro due anni da tale momento.»
+- If the consumer chooses repair, the two-year liability is extended once by 12 months, and the seller must tell the consumer about this before the choice. Contracts from 31 July 2026. `europe/it/codice-del-consumo-d-lgs-206-2005/133(1-bis)`
+  - Who: Sellers of goods; contracts from 31 July 2026
+  - Law: Codice del consumo, D.Lgs. 206/2005, 133(1-bis) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art133!vig=2026-12-29), read 2026-12-29
+  - «il periodo di responsabilità è esteso una volta di dodici mesi»
+- A defect that appears within one year of delivery is presumed to have been there at delivery, unless the seller proves otherwise or this does not fit the kind of goods or defect. `europe/it/codice-del-consumo-d-lgs-206-2005/135(1)`
+  - Who: Sellers of goods
+  - Law: Codice del consumo, D.Lgs. 206/2005, 135(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art135!vig=2026-12-29), read 2026-12-29
+  - «si presume che qualsiasi difetto di conformità che si manifesta entro un anno dal momento in cui il bene è stato consegnato esistesse già a tale data»
+- Digital content or a service supplied once: the trader answers for defects that appear within two years. For subscriptions the trader answers for the whole time of the contract, and must supply the needed updates. `europe/it/codice-del-consumo-d-lgs-206-2005/135-quaterdecies(3)-(5)`
+  - Who: Digital content and services
+  - Law: Codice del consumo, D.Lgs. 206/2005, 135-quaterdecies(3), (5) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art135quaterdecies!vig=2026-12-29), read 2026-12-29
+  - «che si manifestano entro due anni a decorrere dal momento della fornitura»
+- The digital content and service rules also protect a consumer who gives personal data instead of money, unless the data are used only to supply the service or to respect a legal duty. `europe/it/codice-del-consumo-d-lgs-206-2005/135-octies(4)`
+  - Who: Free digital services that take personal data
+  - Law: Codice del consumo, D.Lgs. 206/2005, 135-octies(4) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art135octies!vig=2026-12-29), read 2026-12-29
+  - «il consumatore fornisce o si obbliga a fornire dati personali al professionista»
+- Tell users about updates, security ones included, and supply them: for a subscription, for its whole length; for a one-time purchase, as long as the consumer can reasonably expect. `europe/it/codice-del-consumo-d-lgs-206-2005/135-undecies(1)`
+  - Who: Apps, digital content and services
+  - Law: Codice del consumo, D.Lgs. 206/2005, 135-undecies(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art135undecies!vig=2026-12-29), read 2026-12-29
+  - «Il professionista è obbligato a tenere informato il consumatore sugli aggiornamenti disponibili, anche di sicurezza»
+- Who must prove: the trader proves that a digital service worked properly during the whole subscription, and within the first year for a one-time supply. `europe/it/codice-del-consumo-d-lgs-206-2005/135-sexiesdecies`
+  - Who: Apps, digital content and services
+  - Law: Codice del consumo, D.Lgs. 206/2005, 135-sexiesdecies · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art135sexiesdecies!vig=2026-12-29), read 2026-12-29
+  - «l'onere della prova della conformità al contratto del contenuto digitale o il servizio digitale durante il periodo di tempo in cui avviene la fornitura è a carico del professionista»
+- When a digital contract ends for a defect, refund, stop using the content the user created (with exceptions) and let the user get it back free of charge in a common format. `europe/it/codice-del-consumo-d-lgs-206-2005/135-undevicies(2)-(4)-(5)`
+  - Who: Apps, digital content and services
+  - Law: Codice del consumo, D.Lgs. 206/2005, 135-undevicies(2), (4)-(5) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art135undevicies!vig=2026-12-29), read 2026-12-29
+  - «Il consumatore ha il diritto di recuperare dal professionista tali contenuti digitali gratuitamente e senza impedimenti»
+- Since 27 September 2026 shops selling goods must show the harmonised notice on the two-year legal guarantee; if the producer gives a free durability guarantee over two years, also the harmonised label. `europe/it/codice-del-consumo-d-lgs-206-2005/49(1)(n)-(n-bis);-65-ter`
+  - Who: Sellers of goods, online and in shops
+  - Law: Codice del consumo, D.Lgs. 206/2005, 49(1)(n)-(n-bis); 65-ter · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art65ter!vig=2026-12-29), read 2026-12-29
+  - «sono fornite mediante l'utilizzo dell'avviso armonizzato di cui all'allegato II-octies, parte 1.»
+- Since 27 September 2026 remind the consumer, before the contract, of the legal guarantee for digital content and services, and give the minimum period of software updates if the producer or supplier made it available. `europe/it/codice-del-consumo-d-lgs-206-2005/49(1)(n-ter)-(n-quater)`
+  - Who: Apps, digital content and services
+  - Law: Codice del consumo, D.Lgs. 206/2005, 49(1)(n-ter)-(n-quater) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art49!vig=2026-12-29), read 2026-12-29
+  - «un promemoria dell'esistenza della garanzia legale di conformità per il contenuto digitale e i servizi digitali;»
+
+## unfair-practices
+
+- Claiming reviews come from real users without reasonable checks, or posting or commissioning fake reviews and endorsements, is always unfair. `europe/it/codice-del-consumo-d-lgs-206-2005/23(1)(bb-ter)-(bb-quater)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 23(1)(bb-ter)-(bb-quater) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art23!vig=2026-12-29), read 2026-12-29
+  - «indicare che le recensioni di un prodotto sono inviate da consumatori che hanno effettivamente utilizzato o acquistato il prodotto senza adottare misure ragionevoli e proporzionate per verificare che le recensioni provengano da tali consumatori;»
+- A trader showing consumer reviews must say whether and how it verifies that they come from consumers who used or bought the product. `europe/it/codice-del-consumo-d-lgs-206-2005/22(5-bis)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 22(5-bis) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art22!vig=2026-12-29), read 2026-12-29
+  - «sono considerate rilevanti le informazioni che indicano se e in che modo il professionista garantisce che le recensioni pubblicate provengano da consumatori che hanno effettivamente acquistato o utilizzato il prodotto.»
+- Since 27 September 2026, vague green claims («eco», «green», «sustainable») are banned when the detail is not clear in the same message and the trader cannot prove recognised excellent environmental performance. `europe/it/codice-del-consumo-d-lgs-206/23(1)(d-bis)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005 (D.Lgs. 30/2026), 23(1)(d-bis) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art23!vig=2026-12-29), read 2026-12-29
+  - «formulare un'asserzione ambientale generica per la quale il professionista non è in grado di dimostrare l'eccellenza riconosciuta delle prestazioni ambientali pertinenti all'asserzione;»
+- Traders may not charge consumers fees for using a given means of payment. `europe/it/codice-del-consumo-d-lgs-206-2005/62(1)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 62(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art62!vig=2026-12-29), read 2026-12-29
+  - «i professionisti non possono imporre ai consumatori, in relazione all'uso di determinati strumenti di pagamento, spese per l'uso di detti strumenti»
+- Relevant influencers (500,000 followers or one million monthly views) must label filtered or edited content («contenuto modificato», «filtri»…) when it may harm minors with unrealistic models or suggests results the product cannot give. Hidden advertising is always banned. `europe/it/agcom-delibera-197-25-cons-code/3.3`
+  - Who: Influencers above AGCOM thresholds and those engaging them
+  - Law: AGCOM delibera 197/25/CONS, Code of conduct (Annex B), 3.3 · [authority](https://www.agcom.it/sites/default/files/media/allegato/2025/197_25_cons_allegato%20B_codice.pdf), read 2026-12-29
+  - «contenuto modificato, foto modificata»
+- Advertising to businesses must be recognisable, truthful and fair. Comparisons must be objective, verifiable and not discredit the competitor. Fines go from 5,000 to 500,000 euro, at least 50,000 if health, safety or minors are at risk. `europe/it/d-lgs-145-2007/1(2);-4;-8(9)`
+  - Who: B2B advertising
+  - Law: D.Lgs. 145/2007, 1(2); 4; 8(9) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2007-08-02;145~art1!vig=2026-12-29), read 2026-12-29
+  - «La pubblicità deve essere palese, veritiera e corretta.»
+- Since 27 September 2026 it is always unfair to call a product carbon neutral, reduced or positive because emissions are offset, and to show a sustainability label not based on a certification scheme or set by public authorities. `europe/it/codice-del-consumo-d-lgs-206-2005/23(1)(b-bis)-(d-quater)`
+  - Who: Traders making green claims
+  - Law: Codice del consumo, D.Lgs. 206/2005, 23(1)(b-bis), (d-quater) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art23!vig=2026-12-29), read 2026-12-29
+  - «asserire, sulla base della compensazione delle emissioni di gas a effetto serra, che un prodotto ha un impatto neutro, ridotto o positivo»
+- Since 27 September 2026 it is always unfair not to tell the consumer that a software update will make a device or app work worse, or to present as necessary an update that only improves features. `europe/it/codice-del-consumo-d-lgs-206-2005/23(1)(bb-quinquies)-(bb-sexies)`
+  - Who: App and device makers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 23(1)(bb-quinquies)-(bb-sexies) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art23!vig=2026-12-29), read 2026-12-29
+  - «non informare il consumatore del fatto che un dato aggiornamento del software inciderà negativamente sul funzionamento»
+- False urgency is always unfair: saying falsely that an offer lasts only a very short time, to push an immediate decision (fake countdowns, fake «last places»). `europe/it/codice-del-consumo-d-lgs-206-2005/23(1)(g)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 23(1)(g) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art23!vig=2026-12-29), read 2026-12-29
+  - «dichiarare, contrariamente al vero, che il prodotto sarà disponibile solo per un periodo molto limitato»
+- Calling something free is always unfair if the consumer must pay anything beyond the unavoidable cost of answering the offer and collecting the product. A trial that turns into a paid contract must say so clearly. `europe/it/codice-del-consumo-d-lgs-206-2005/23(1)(v)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 23(1)(v) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art23!vig=2026-12-29), read 2026-12-29
+  - «descrivere un prodotto come gratuito o senza alcun onere, se il consumatore deve pagare un supplemento di prezzo»
+- Paid placement must be visible: advertorials that do not say they are paid, and search results that do not mark adverts or paid ranking, are always unfair. `europe/it/codice-del-consumo-d-lgs-206-2005/23(1)(m)-(m-bis)`
+  - Who: Media, influencers, marketplaces, directories
+  - Law: Codice del consumo, D.Lgs. 206/2005, 23(1)(m)-(m-bis) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art23!vig=2026-12-29), read 2026-12-29
+  - «fornire risultati di ricerca in risposta a una ricerca online del consumatore senza che sia chiaramente indicato ogni eventuale annuncio pubblicitario a pagamento»
+- Sites where consumers search products of several sellers must explain, one click from the results, the main ranking parameters and their relative weight. General online search engines are outside this rule. `europe/it/codice-del-consumo-d-lgs-206-2005/22(4-bis)`
+  - Who: Marketplaces, comparison sites, directories
+  - Law: Codice del consumo, D.Lgs. 206/2005, 22(4-bis) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art22!vig=2026-12-29), read 2026-12-29
+  - «in merito ai parametri principali che determinano la classificazione dei prodotti presentati al consumatore come risultato della sua ricerca»
+- An offer with price must show the total price with taxes and all extra costs, or how it is calculated. Costs that appear only at the end are a misleading omission. `europe/it/codice-del-consumo-d-lgs-206-2005/22(4)(c)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 22(4)(c) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art22!vig=2026-12-29), read 2026-12-29
+  - «il prezzo comprensivo delle imposte o, se la natura del prodotto comporta l'impossibilità di calcolare ragionevolmente il prezzo in anticipo, le modalità di calcolo del prezzo»
+- AGCOM influencer rules bind «relevant» influencers: at least 500,000 followers, or one million average monthly views, on at least one platform. They must register with AGCOM. Below the threshold, the ban on hidden advertising and the media-law protection of minors still apply. `europe/it/agcom-delibera-197-25-cons/para-4(i)`
+  - Who: Influencers and the brands that engage them
+  - Law: AGCOM delibera 197/25/CONS, Guidelines (Annex A), para 4(i) · [authority](https://www.agcom.it/sites/default/files/media/allegato/2025/197_25_cons_allegato%20A_linee%20guida.pdf), read 2026-12-29
+  - «pari ad almeno 500.000 su almeno una delle piattaforme di social media o condivisione di video utilizzate, o un numero di visualizzazioni medie mensili»
+
+## complaints
+
+- Traders committed to using an ADR body must name it, with its website, on their site and in their general terms. `europe/it/codice-del-consumo-d-lgs-206-2005/141-sexies(1)-(2)`
+  - Who: Traders committed to ADR
+  - Law: Codice del consumo, D.Lgs. 206/2005, 141-sexies(1)-(2) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art141sexies!vig=2026-12-29), read 2026-12-29
+  - «I professionisti stabiliti in Italia che si sono impegnati a ricorrere ad uno o più organismi ADR»
+- When a complaint is not resolved, the trader must give the ADR body information on a durable medium and state whether it will use ADR. `europe/it/codice-del-consumo-d-lgs-206-2005/141-sexies(3)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 141-sexies(3) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art141sexies!vig=2026-12-29), read 2026-12-29
+  - «precisando se intenda avvalersi dei pertinenti organismi ADR»
+- A telephone line for contacting the trader about a concluded contract may not cost the consumer more than the basic rate. `europe/it/codice-del-consumo-d-lgs-206-2005/64`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 64 · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art64!vig=2026-12-29), read 2026-12-29
+  - «il consumatore non è tenuto a pagare più della tariffa di base»
+
+## language
+
+- All information to consumers must be given at least in Italian, not smaller or less visible than other languages. Foreign words in common use are allowed. `europe/it/codice-del-consumo-d-lgs-206-2005/9(1)-(3)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 9(1)-(3) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art9!vig=2026-12-29), read 2026-12-29
+  - «Tutte le informazioni destinate ai consumatori e agli utenti devono essere rese almeno in lingua italiana.»
+- When the sale uses individual communication (chat, email, phone), pre-contract information must be given in Italian if the consumer asks. `europe/it/codice-del-consumo-d-lgs-206-2005/49(7)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 49(7) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art49!vig=2026-12-29), read 2026-12-29
+  - «sono fornite, ove il consumatore lo richieda, in lingua italiana.»
+
+## imprint
+
+- A site or app must show, easy to reach and always available: business name, registered seat, contacts for direct and fast communication (email included), and REA or business register number. Keep it up to date. Fine: 103 to 10,000 euro. `europe/it/d-lgs-70-2003/7(1)(a)-(d)-(2)`
+  - Who: Any online business service
+  - Law: D.Lgs. 70/2003, 7(1)(a)-(d), (2) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-09;70~art7!vig=2026-12-29), read 2026-12-29
+  - «il numero di iscrizione al repertorio delle attività economiche, REA, o al registro delle imprese;»
+- Also show the VAT number, the supervisory authority if a permit is needed, the professional register and title for regulated professions, and prices, saying whether they include taxes, delivery and other costs (to consumers: always the total price). `europe/it/d-lgs-70-2003/7(1)(e)-(h)`
+  - Who: Online service providers
+  - Law: D.Lgs. 70/2003, 7(1)(e)-(h) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-09;70~art7!vig=2026-12-29), read 2026-12-29
+  - «il numero della partita IVA o altro numero»
+- The VAT number (partita IVA) must appear on the home page of the business website. **[in force, changes 2027-01-01]** `europe/it/d-p-r-633-1972/35(1)`
+  - Who: VAT-registered businesses
+  - Law: D.P.R. 633/1972, 35(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1972-10-26;633~art35!vig=2026-12-29), read 2026-12-29
+  - «deve essere indicato nelle dichiarazioni, nella home-page dell'eventuale sito web»
+  - Note: From 1 January 2027 the same duty is in the new VAT code, D.Lgs. 10/2026, annex art. 68(1).
+- S.p.A., S.a.p.A. and S.r.l. with a website must show on it: seat, business register office and number, paid-up capital, and whether the company is in liquidation or has a single shareholder. Partnerships and sole traders do not have this website duty. `europe/it/codice-civile/2250(7)`
+  - Who: S.p.A., S.a.p.A., S.r.l.
+  - Law: Codice civile, 2250(7) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2250!vig=2026-12-29), read 2026-12-29
+  - «forniscono, attraverso tale mezzo, tutte le informazioni di cui al primo, secondo, terzo e quarto comma»
+- From 1 January 2027 the duty to show the VAT number (partita IVA) on the home page is in the new VAT code; nothing changes in practice. **[adopted, applies 2027-01-01]** `europe/it/d-lgs-10-2026-vat-code-annex/68(1)`
+  - Who: VAT-registered businesses
+  - Law: D.Lgs. 10/2026 (VAT code, annex), 68(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-01-19;10:1~art68!vig=2026-12-29), read 2026-12-29
+  - «che deve essere indicato nelle dichiarazioni, nella home-page dell'eventuale sito web»
+
+## accessibility
+
+- Micro-enterprises providing services are exempt: fewer than 10 people and a yearly turnover or balance sheet up to 2 million euro. Both conditions are needed. The exemption does not cover products. `europe/it/d-lgs-82-2022/3(3)`
+  - Who: Micro-enterprises
+  - Law: D.Lgs. 82/2022, 3(3) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2022-05-27;82~art3!vig=2026-12-29), read 2026-12-29
+  - «Le microimprese che forniscono servizi sono esentate dall'osservanza dei requisiti di accessibilità»
+- Fines: 5,000 to 40,000 euro for not meeting the accessibility requirements, 2,500 to 30,000 euro for ignoring orders of the authority or not cooperating. `europe/it/d-lgs-82-2022/24(1)-(3)`
+  - Who: Economic operators covered
+  - Law: D.Lgs. 82/2022, 24(1)-(3) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2022-05-27;82~art24!vig=2026-12-29), read 2026-12-29
+  - «sanzione amministrativa pecuniaria da 5.000 euro a 40.000 euro»
+- Private firms offering services to the public through sites or apps, with average turnover over 500 million euro in the last three years, are also under the older accessibility law: fine up to 5 % of turnover if they ignore an AgID warning. `europe/it/legge-4-2004/3(1-bis)`
+  - Who: Large private firms
+  - Law: Legge 4/2004, 3(1-bis) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2004-01-09;4~art3!vig=2026-12-29), read 2026-12-29
+  - «fatturato medio, negli ultimi tre anni di attività, superiore a cinquecento milioni di euro.»
+  - Note: Fine: L. 4/2004 art. 9(1-bis).
+- Accessibility rules cover, among services: any site or app where a consumer can conclude a contract (shops, bookings, subscriptions), consumer banking, e-books, electronic communications, passenger transport and access to audiovisual media. Since 28 June 2025. Purely informative sites are not covered. `europe/it/d-lgs-82-2022-accessibility/1(3);-2(1)(hh)`
+  - Who: Businesses selling to consumers online
+  - Law: D.Lgs. 82/2022 (accessibility), 1(3); 2(1)(hh) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2022-05-27;82~art2!vig=2026-12-29), read 2026-12-29
+  - «al fine di concludere un contratto di consumo;»
+  - Note: Old service contracts can stay as they are until they expire, at most five years (art. 25). Old videos, office files, archives and third-party content are partly excluded (art. 1(5)).
+- Service providers must publish, in an accessible form, how the service meets the accessibility requirements, keep it while the service exists, and tell AgID at once when the service does not comply. `europe/it/d-lgs-82-2022-accessibility/12(2)-(5)`
+  - Who: Services covered, micro-enterprises excluded
+  - Law: D.Lgs. 82/2022 (accessibility), 12(2), (5) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2022-05-27;82~art12!vig=2026-12-29), read 2026-12-29
+  - «Le informazioni sono messe a disposizione del pubblico in forma scritta e orale, anche in modo da essere accessibili a persone con disabilità.»
+
+## memberships
+
+- Sports associations and companies affiliated to a federation or promotion body must adopt a safeguarding model and code of conduct to protect minors and prevent abuse and discrimination, following the guidelines of that body. `europe/it/d-lgs-39-2021/16(2)`
+  - Who: Amateur and professional sports associations and companies (ASD, SSD), not ordinary private gyms
+  - Law: D.Lgs. 39/2021, 16(2) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2021-02-28;39~art16!vig=2026-12-29), read 2026-12-29
+  - «modelli organizzativi e di controllo dell'attività sportiva nonché codici di condotta»
+- Before giving someone work, or organised volunteer activity, with direct and regular contact with minors, the organisation must ask for their criminal record certificate for offences against minors. `europe/it/d-p-r-313-2002/25-bis(1)`
+  - Who: Employers, including gyms and courses with children
+  - Law: D.P.R. 313/2002, 25-bis(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2002-11-14;313~art25bis!vig=2026-12-29), read 2026-12-29
+  - «contatti diretti e regolari con minori»
+- Paid fitness and sport courses in gyms and centres must be coordinated by a kinesiologist (sport science graduate) or a qualified instructor for that discipline, whose names are published. Fine: 1,000 to 10,000 euro. `europe/it/d-lgs-36-2021-sport-reform/42(1)-(3)-(5)`
+  - Who: Gyms, studios and sport centres
+  - Law: D.Lgs. 36/2021 (sport reform), 42(1)-(3), (5) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2021-02-28;36~art42!vig=2026-12-29), read 2026-12-29
+  - «devono essere svolti con il coordinamento di un chinesiologo o di un istruttore di specifica disciplina»
+  - Note: Exempt (art. 42(4)): activities regulated by federations and promotion bodies; recreational movement not tied to a recognised sport; disciplines expressing a philosophy.
+- Every facility where people train must have first-aid equipment and at least one person with a BLS-D (defibrillation) certificate. `europe/it/d-lgs-36-2021-sport-reform/42(6)`
+  - Who: Gyms, studios and sport centres
+  - Law: D.Lgs. 36/2021 (sport reform), 42(6) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2021-02-28;36~art42!vig=2026-12-29), read 2026-12-29
+  - «di almeno un operatore in possesso del certificato Basic Life Support and Defibrillation (BLS-D).»
+- No medical certificate is required by national law for recreational training, such as an ordinary gym. A gym may still ask for one by contract or insurance: this is health data and needs explicit consent or another valid GDPR 9 condition. `europe/it/d-l-69-2013-conv-l-98-2013/42-bis(1)`
+  - Who: Gyms and fitness apps
+  - Law: D.L. 69/2013 (conv. L. 98/2013), 42-bis(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2013-06-21;69~art42bis!vig=2026-12-29), read 2026-12-29
+  - «è soppresso l'obbligo di certificazione per l'attività ludico-motoria e amatoriale»
+  - Note: Regional laws were not read and can add rules.
+- Members of clubs affiliated to federations or promotion bodies who do organised, non-competitive sport need a medical certificate every year. Competitive athletes follow other, stricter rules. `europe/it/decree-of-the-ministry-of-health/3(1)-(2)`
+  - Who: Sports clubs and their members
+  - Law: Decree of the Ministry of Health, 24 April 2013, 3(1)-(2) · [official text](https://www.uslnordovest.toscana.it/attachments/article/2308/All.%203%20-%20D.M.%2024%20aprile%202013.pdf), read 2026-12-29
+  - «I praticanti di attivita' sportive non agonistiche si sottopongono a controllo medico annuale»
+  - Note: Text on the site of a public health body. Art. 2 (amateur activity) was superseded by art. 42-bis D.L. 69/2013. Who issues the certificate: art. 42-bis(2).
+- No national rule found. No national law on the length, price or cancellation of gym memberships was found in the places opened; the general consumer rules apply. National law does regulate instructors, first aid and medical certificates (see entries). Regional laws were not read. Looked in: [1](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art59!vig=2026-12-29), [2](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2021-02-28;36~art33!vig=2026-12-29), [3](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2021-02-28;36~art42!vig=2026-12-29), [4](https://www.agcm.it/media/comunicati-stampa/2025/6/PS12879)
+
+## sector-duties
+
+- Before a purchase, online marketplaces must show: the main ranking parameters, whether the seller is a trader (as declared by the seller) and, if not, that consumer rights do not apply, and who, seller or marketplace, does what under the contract. `europe/it/codice-del-consumo-d-lgs-206-2005/49-bis(1)`
+  - Who: Online marketplaces
+  - Law: Codice del consumo, D.Lgs. 206/2005, 49-bis(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art49bis!vig=2026-12-29), read 2026-12-29
+  - «il fornitore del mercato online, fermo restando quanto previsto dalla parte II, Titolo III, indica altresì al consumatore … se il terzo che offre beni, servizi o contenuto digitale è un professionista o meno»
+- Selling electricity or gas by phone or message is banned, unless the consumer asked through the seller's own online form or is already its energy customer and agreed to offers. The number must identify the seller. Contracts made against the rule are void. `europe/it/codice-del-consumo-d-lgs-206/51(8-bis)-(8-ter)`
+  - Who: Energy sellers
+  - Law: Codice del consumo, D.Lgs. 206/2005 (added by D.L. 21/2026), 51(8-bis)-(8-ter) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art51!vig=2026-12-29), read 2026-12-29
+  - «è vietato effettuare sollecitazioni commerciali per telefono, anche mediante l'invio di messaggi a consumatori, finalizzate alla proposta o alla conclusione di contratti di fornitura di energia elettrica e gas.»
+- Lawyers, doctors, accountants and other intellectual professions may use AI only as support, with human work prevailing, and must tell clients in clear, simple and complete language which AI systems they use. `europe/it/legge-132-2025/13(1)-(2)`
+  - Who: Intellectual professions
+  - Law: Legge 132/2025, 13(1)-(2) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-09-23;132~art13!vig=2026-12-29), read 2026-12-29
+  - «le informazioni relative ai sistemi di intelligenza artificiale utilizzati dal professionista sono comunicate al soggetto destinatario»
+- In any contract, also between private parties, you may not ask about a past cancer if active treatment ended more than 10 years ago without relapse (5 years if the illness began before 21). Data already held cannot be used against the person. `europe/it/legge-193-2023-oblio-oncologico/2(1)`
+  - Who: Insurers, banks, gyms and apps with health questionnaires
+  - Law: Legge 193/2023 (oblio oncologico), 2(1) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2023-12-07;193~art2!vig=2026-12-29), read 2026-12-29
+  - «concernenti patologie oncologiche da cui la stessa sia stata precedentemente affetta e il cui trattamento attivo si sia concluso, senza episodi di recidiva, da più di dieci anni»
+  - Note: The rule applies when the answer can influence the terms of the contract. The duty to print this right on forms is for banks, insurers and intermediaries (art. 2(2)).
+- **Not read.** Regional laws on gyms, and national rules on health apps and telemedicine, were not read.
+
+## ai
+
+- Under 14, access to AI technologies and the related data processing need parental consent; from 14 to 18 the minor may consent if information is accessible and understandable. `europe/it/legge-132-2025/4(4)`
+  - Who: AI services
+  - Law: Legge 132/2025, 4(4) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-09-23;132~art4!vig=2026-12-29), read 2026-12-29
+  - «L'accesso alle tecnologie di intelligenza artificiale da parte dei minori di anni quattordici nonché il conseguente trattamento dei dati personali richiedono il consenso di chi esercita la responsabilità genitoriale»
+- Employers and clients must inform workers of AI use in the cases and manner of art. 1-bis D.Lgs. 152/1997. `europe/it/legge-132-2025/11(2)`
+  - Who: Employers
+  - Law: Legge 132/2025, 11(2) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-09-23;132~art11!vig=2026-12-29), read 2026-12-29
+  - «Il datore di lavoro o il committente è tenuto a informare il lavoratore dell'utilizzo dell'intelligenza artificiale»
+- Sharing, without consent, AI-made or altered images, video or voices that look genuine and can mislead, causing unjust damage, is a crime (1 to 5 years). It is prosecuted if the victim complains; in some cases (for example a victim unable to act because of age or illness) also without a complaint. `europe/it/codice-penale-art-612-quater-l/612-quater`
+  - Who: Everyone
+  - Law: Codice penale, art. 612-quater (L. 132/2025 art. 26), 612-quater · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-09-23;132~art26!vig=2026-12-29), read 2026-12-29
+  - «immagini, video o voci falsificati o alterati mediante l'impiego di sistemi di intelligenza artificiale e idonei a indurre in inganno sulla loro genuinità, è punito con la reclusione da uno a cinque anni.»
+- In health care AI is only a support: the medical decision always stays with the doctor, and the patient has the right to know that AI is used. `europe/it/legge-132-2025/7(3)-(5)`
+  - Who: Health providers and health apps used by them
+  - Law: Legge 132/2025, 7(3), (5) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-09-23;132~art7!vig=2026-12-29), read 2026-12-29
+  - «L'interessato ha diritto di essere informato sull'impiego di tecnologie di intelligenza artificiale.»
+- Information on personal data used by AI systems must be in clear and simple language, so that users understand the risks and can object. `europe/it/legge-132-2025/4(3)`
+  - Who: AI services
+  - Law: Legge 132/2025, 4(3) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-09-23;132~art4!vig=2026-12-29), read 2026-12-29
+  - «sono rese con linguaggio chiaro e semplice, in modo da garantire all'utente la conoscibilità dei relativi rischi e il diritto di opporsi»
+- The Italian AI law adds no new duties to those of the EU AI Act for AI systems and general-purpose models; its sector rules (minors, health, work, professions) still apply. `europe/it/legge-132-2025/3(5)`
+  - Who: Providers and users of AI systems
+  - Law: Legge 132/2025, 3(5) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-09-23;132~art3!vig=2026-12-29), read 2026-12-29
+  - «La presente legge non produce nuovi obblighi rispetto a quelli previsti dal regolamento (UE) 2024/1689»
+- For health research and for study and research on athletic movements and sports performance, personal data, health data included, may be anonymised, pseudonymised or turned into synthetic data after giving the privacy information. `europe/it/legge-132-2025/8(3)`
+  - Who: Sports, fitness and health research with AI
+  - Law: Legge 132/2025, 8(3) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-09-23;132~art8!vig=2026-12-29), read 2026-12-29
+  - «alla ricerca sui gesti atletici, sui movimenti e sulle prestazioni nell'attività sportiva in tutte le sue forme»
+  - Note: The article starts from research bodies and purposes (para 1). A commercial app that trains its product should not rely on it without advice.
+- AgID and the cybersecurity agency (ACN) are Italy's national AI authorities; the Garante keeps its powers on personal data and AGCOM on digital services. `europe/it/legge-132-2025/20(1)-(4)`
+  - Who: Providers and users of AI systems
+  - Law: Legge 132/2025, 20(1), (4) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-09-23;132~art20!vig=2026-12-29), read 2026-12-29
+  - «l'Agenzia per l'Italia digitale (AgID) e l'Agenzia per la cybersicurezza nazionale (ACN) sono designate quali Autorità nazionali per l'intelligenza artificiale»
+
+## consumer-sanctions
+
+- AGCM fines for unfair practices go from 5,000 to 10 million euro (at least 50,000 if health, safety or minors are at risk). The same fines apply to breaches of the rules on online contracts, withdrawal, renewal notice and ADR information. `europe/it/codice-del-consumo-d-lgs-206-2005/27(9);-66(2)-(3)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 27(9); 66(2)-(3) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art27!vig=2026-12-29), read 2026-12-29
+  - «sanzione amministrativa pecuniaria da 5.000 euro a 10.000.000 euro»
+- In cross-border coordinated (CPC) cases the maximum is 4% of turnover in the states concerned, or 2,000,000 euro if unknown. `europe/it/codice-del-consumo-d-lgs-206-2005/27(9-bis)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 27(9-bis) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art27!vig=2026-12-29), read 2026-12-29
+  - «l'importo massimo della sanzione irrogata dall'Autorità è pari al 4 per cento del fatturato annuo»
+- Ignoring AGCM orders or commitments costs 10,000 to 10,000,000 euro; repeated non-compliance may suspend the business for up to 30 days. `europe/it/codice-del-consumo-d-lgs-206-2005/27(12)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 27(12) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art27!vig=2026-12-29), read 2026-12-29
+  - «sanzione amministrativa pecuniaria da 10.000 a 10.000.000 euro … sospensione dell'attività d'impresa per un periodo non superiore a trenta giorni.»
+- Consumers harmed by unfair practices may also sue for damages and, where applicable, price reduction or termination. `europe/it/codice-del-consumo-d-lgs-206-2005/27(15-bis)`
+  - Who: Traders selling to consumers
+  - Law: Codice del consumo, D.Lgs. 206/2005, 27(15-bis) · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art27!vig=2026-12-29), read 2026-12-29
+  - «I consumatori lesi da pratiche commerciali sleali possono altresì adire il giudice ordinario»
+- Listed consumer bodies can sue a trader for groups of consumers, without a mandate, to stop a breach or get compensation. The covered laws are listed in annex II-septies. For infringements from 25 June 2023. `europe/it/codice-del-consumo-d-lgs-206-2005/140-ter`
+  - Who: Traders
+  - Law: Codice del consumo, D.Lgs. 206/2005, 140-ter · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art140ter!vig=2026-12-29), read 2026-12-29
+  - «azione rappresentativa: un'azione per la tutela degli interessi collettivi dei consumatori promossa, nelle materie di cui all'allegato II-septies, da un ente legittimato in quanto parte ricorrente per conto dei consumatori»
+- A class action for identical individual rights can be brought by any member of the class, or by a non-profit body on the list of the Ministry of Justice. A collective injunction to stop harmful conduct also exists (art. 840-sexiesdecies). `europe/it/codice-di-procedura-civile/840-bis`
+  - Who: Businesses
+  - Law: Codice di procedura civile, 840-bis · [official text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443:1~art840bis!vig=2026-12-29), read 2026-12-29
+  - «I diritti individuali omogenei sono tutelabili anche attraverso l'azione di classe»

@@ -1,0 +1,472 @@
+{
+ "id": "mo",
+ "name": "Missouri",
+ "checked": "2026-12-29",
+ "authorities": [
+  {
+   "role": "attorney general (consumer protection)",
+   "name": "Missouri Attorney General",
+   "url": "https://ago.mo.gov/"
+  }
+ ],
+ "summary": [
+  "No comprehensive privacy, biometric, data broker or general auto-renewal law found; the Merchandising Practices Act does the work, with a private action and punitive damages.",
+  "Health spas: 3 business days to cancel, 36 months maximum, registration ($100 a year per location); martial arts schools and nonprofits are outside.",
+  "Texts count as telephone solicitation for the no-call list; from the second violation in 12 months people may sue for up to $5,000 each.",
+  "Age verification for sites more than one-third harmful to minors since 28 August 2026, $10,000 a day.",
+  "Contract age is 18."
+ ],
+ "entries": [
+  {
+   "topic": "enforcer",
+   "rule": "The attorney general may sue for injunctions, restitution and a civil penalty of up to $1,000 per violation.",
+   "applies_to": "All businesses",
+   "law": "Missouri Merchandising Practices Act, RSMo 407.010-.130",
+   "article": "407.100.6",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=407.100",
+   "quote": "The court may award to the state a civil penalty of not more than one thousand dollars per violation",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Deception, fraud, false promise, misrepresentation, unfair practice or omission of material fact in the sale or advertisement of goods or services is unlawful, before, during or after the sale.",
+   "applies_to": "All persons selling in or from Missouri; some regulated financial and insurance entities excluded",
+   "law": "Missouri Merchandising Practices Act, RSMo 407.010-.130",
+   "article": "407.020.1",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=407.020",
+   "quote": "The act, use or employment by any person of any deception, fraud, false pretense, false promise, misrepresentation, unfair practice or the concealment, suppression, or omission of any material fact",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "A consumer with an ascertainable loss may sue for actual damages, with punitive damages and fees at the court's discretion, and class actions.",
+   "applies_to": "Purchasers and lessees for personal, family or household use",
+   "law": "Missouri Merchandising Practices Act, RSMo 407.010-.130",
+   "article": "407.025.1-.2",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=407.025",
+   "quote": "may bring a private civil action in either the circuit court of the county in which the seller or lessor resides or in which the transaction complained of took place, to recover actual damages.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "A claimant must show they acted as a reasonable consumer would and that the practice would cause a reasonable person to buy; courts may dismiss claims unlikely to mislead.",
+   "applies_to": "Private claimants",
+   "law": "Missouri Merchandising Practices Act, RSMo 407.010-.130",
+   "article": "407.025.1(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=407.025",
+   "quote": "That the person acted as a reasonable consumer would in light of all circumstances",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "Notify affected Missouri residents without unreasonable delay; covered data includes SSN, government ID, financial account or card with code, medical and health insurance information.",
+   "applies_to": "Anyone owning or licensing residents' personal information",
+   "law": "Missouri breach law, RSMo 407.1500",
+   "article": "407.1500.2(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=407.1500",
+   "quote": "shall provide notice to the affected consumer that there has been a breach of security following discovery or notification of the breach.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "Notice must describe the incident, data type, a phone number if any, credit agency contacts and vigilance advice.",
+   "applies_to": "Anyone giving breach notice",
+   "law": "Missouri breach law",
+   "article": "407.1500.2(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=407.1500",
+   "quote": "Advice that directs the affected consumer to remain vigilant by reviewing account statements and monitoring free credit reports.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "If more than 1,000 consumers are notified at once, also tell the attorney general and nationwide consumer reporting agencies without unreasonable delay.",
+   "applies_to": "Anyone giving breach notice",
+   "law": "Missouri breach law",
+   "article": "407.1500.2(8)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=407.1500",
+   "quote": "In the event a person provides notice to more than one thousand consumers at one time pursuant to this section, the person shall notify, without unreasonable delay, the attorney general's office",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "No notice is needed if investigation shows identity theft or fraud is not reasonably likely; document and keep five years. The AG alone may sue; civil penalty up to $150,000 per breach.",
+   "applies_to": "Anyone",
+   "law": "Missouri breach law",
+   "article": "407.1500.4",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=407.1500",
+   "quote": "may seek a civil penalty not to exceed one hundred fifty thousand dollars per breach of the security of the system",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "One party's consent allows interception of a wire communication, unless done to commit a crime or tort.",
+   "applies_to": "Anyone",
+   "law": "Missouri wiretap law",
+   "article": "542.402.2(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=542.402",
+   "quote": "to intercept a wire communication where such person is a party to the communication or where one of the parties to the communication has given prior consent to such interception unless such communication is intercepted for the purpose of committing any criminal or tortious act.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "A person unlawfully intercepted may sue: actual damages, at least $100 a day or $10,000, punitive damages and fees.",
+   "applies_to": "Private claimants",
+   "law": "Missouri wiretap law",
+   "article": "542.418.2",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=542.418",
+   "quote": "Actual damages, but not less than liquidated damages computed at the rate of one hundred dollars a day for each day of violation or ten thousand dollars whichever is greater;",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "assessments-officer",
+   "rule": "Do not publicly display Social Security numbers, require them over unsecured connections or as the only website login, or use them (or their last four digits) as employee numbers.",
+   "applies_to": "Non-government persons and entities",
+   "law": "Missouri SSN law",
+   "article": "407.1355.1",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=407.1355",
+   "quote": "Require an individual to use his or her Social Security number to access an internet website, unless a password, unique personal identification number, or other authentication device is also required",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Since 28 August 2026 a site (including social media) more than one-third of which is sexual material harmful to minors must verify users are 18+ through a third party that keeps no identifying data.",
+   "applies_to": "Commercial publishers of such material",
+   "law": "Missouri age verification law",
+   "article": "407.3405.2-.3",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=407.3405",
+   "quote": "shall use a third party to perform reasonable age-verification methods to verify that an individual attempting to access the material is eighteen years of age or older.",
+   "read": "2026-12-29",
+   "note": "Attorney general rule 15 CSR 60-18 preceded the statute (reported in force 30 November 2025). No court order found."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Penalties: $10,000 per day operating without verification, $10,000 per retention of identifying data, up to $250,000 more if a minor got access.",
+   "applies_to": "Same publishers",
+   "law": "Missouri age verification law",
+   "article": "407.3405.6",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=407.3405",
+   "quote": "Ten thousand dollars per day that a commercial entity operates a website in violation of the age-verification requirements under this section;",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "The legal age to contract is 18.",
+   "applies_to": "All",
+   "law": "RSMo 431.055",
+   "article": "431.055",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=431.055",
+   "quote": "The legal age at which a person becomes competent to contract in Missouri is eighteen years",
+   "read": "2026-12-29",
+   "note": "A minor's common-law right to disaffirm was not researched in case law."
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "A homeless or abused, self-supporting 16- or 17-year-old living apart with parental consent may contract for housing, employment, education, health care, banking and similar, without later disaffirmance for age.",
+   "applies_to": "Providers contracting with such minors",
+   "law": "RSMo 431.056",
+   "article": "431.056",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=431.056",
+   "quote": "A minor shall be qualified and competent to contract for housing, employment, purchase of an automobile, receipt of a student loan",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Covers gyms and exercise facilities selling contracts of more than three months paid ahead; excludes nonprofits, member-owned clubs, martial arts schools, public facilities and businesses earning 20% or less from facility use.",
+   "applies_to": "Gyms and fitness studios",
+   "law": "Missouri health spa law, RSMo 407.325-.340",
+   "article": "407.325(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=407.325",
+   "quote": "Any organization primarily operated for the purpose of teaching a particular form of self-defense such as judo or karate;",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Register each location with the attorney general before offering contracts ($100 a year each).",
+   "applies_to": "Health spas",
+   "law": "Missouri health spa law, RSMo 407.325-.340",
+   "article": "407.327",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=407.327",
+   "quote": "It shall be unlawful for any health spa to offer, advertise, or execute or cause to be executed by the buyer any health spa contract in this state unless",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Contracts must give penalty-free cancellation within three business days by certified mail or personal delivery, refund within 30 days, and a “BUYER'S RIGHT TO CANCEL” notice.",
+   "applies_to": "Health spas",
+   "law": "Missouri health spa law, RSMo 407.325-.340",
+   "article": "407.330",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=407.330",
+   "quote": "A provision for the penalty-free cancellation of the contract within three business days of its making and refund upon such notice of all moneys paid under the contract;",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Contracts must allow cancellation on death or permanent disability (60+ consecutive days) with pro-rata refund, and extension for temporary disability.",
+   "applies_to": "Health spas",
+   "law": "Missouri health spa law, RSMo 407.325-.340",
+   "article": "407.330.1(3)-(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=407.330",
+   "quote": "A provision for the cancellation of the contract if the buyer dies or becomes permanently disabled and unable to use a substantial portion of the services for sixty or more consecutive days.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "No contract longer than 36 months (a renewal option is allowed); non-compliant contracts are voidable by the buyer.",
+   "applies_to": "Health spas",
+   "law": "Missouri health spa law, RSMo 407.325-.340",
+   "article": "407.334",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=407.334",
+   "quote": "No health spa contract shall have a duration for a period longer than thirty-six months, but the contract may give the buyer a right of renewal.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "A spa that moves 10 miles away or closes without an alternative within 10 miles must refund the unused part pro rata.",
+   "applies_to": "Health spas",
+   "law": "Missouri health spa law, RSMo 407.325-.340",
+   "article": "407.332.3",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=407.332",
+   "quote": "shall be required to refund to the buyer funds paid or accepted in payment of the contract in an amount computed by dividing the contract price by the number of weeks in the contract term",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Pre-opening payments go into a restricted account until opening and attorney general release, unless a registered spa posts a $25,000 bond.",
+   "applies_to": "Health spas selling before opening",
+   "law": "Missouri health spa law, RSMo 407.325-.340",
+   "article": "407.329",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=407.329",
+   "quote": "The provisions of this section shall not apply to any health spa duly registered pursuant to the provisions of section 407.327 which has posted a bond or letter of credit in the amount of twenty-five thousand dollars.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Discount buying club contracts: cancel within three business days with full refund in 14 days; no term over 24 months and no automatic renewal clause.",
+   "applies_to": "Buying clubs (discount purchase memberships), not all clubs",
+   "law": "Missouri buying club law, RSMo 407.670-.679",
+   "article": "407.672, 407.675",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=407.675",
+   "quote": "No contract shall contain an automatic renewal clause; provided, however, that such an agreement may provide for the buyer to exercise a renewal.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "A consumer credit sale solicited and signed at the buyer's residence may be cancelled until midnight of the third business day; emergencies excepted.",
+   "applies_to": "Home solicitation credit sales",
+   "law": "Missouri home solicitation law",
+   "article": "407.705",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=407.705",
+   "quote": "the buyer has the right to cancel a home solicitation sale until midnight of the third business day after the day on which the buyer signs an agreement or offer to purchase",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "The signed agreement must carry a 10-point “Notice of Cancellation”; until the seller complies, the buyer may cancel in any manner.",
+   "applies_to": "Home solicitation sellers",
+   "law": "Missouri home solicitation law",
+   "article": "407.710",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=407.710",
+   "quote": "Until the seller has complied with this section the buyer may cancel the home solicitation sale by notifying the seller in any manner and by any means of his intention to cancel.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "No telephone solicitation, including SMS or MMS, to a residential or wireless subscriber on the no-call list, except with prior express permission or a business contact within 180 days or current relationship.",
+   "applies_to": "Marketers",
+   "law": "Missouri no-call law, RSMo 407.1095-.1110",
+   "article": "407.1095(3), 407.1098",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=407.1095",
+   "quote": "any voice, facsimile, short messaging service (SMS), or multimedia messaging service (MMS), for the purpose of encouraging the purchase or rental of, or investment in, property, goods or services",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "A person getting more than one violating solicitation in 12 months may sue for actual loss or up to $5,000 each; AG penalty up to $5,000 per knowing violation.",
+   "applies_to": "Marketers",
+   "law": "Missouri no-call law, RSMo 407.1095-.1110",
+   "article": "407.1107.3",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=407.1107",
+   "quote": "to receive up to five thousand dollars in damages for each such knowing violation, whichever is greater",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Telemarketers call residences only 8 a.m. to 9 p.m. local time and must honour do-not-call requests; consumers harmed may sue for actual and punitive damages.",
+   "applies_to": "Telemarketers and sellers",
+   "law": "Missouri telemarketing law, RSMo 407.1070-.1085",
+   "article": "407.1076",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=407.1076",
+   "quote": "Engage in telemarketing to a consumer's residence at any time other than between 8:00 a.m. and 9:00 p.m. local time at the called consumer's location;",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Advertising email needs a toll-free number or valid return address for opting out; $500 or actual damages to the recipient.",
+   "applies_to": "Businesses emailing in Missouri",
+   "law": "Missouri email law, RSMo 407.1120-.1132",
+   "article": "407.1123, 407.1129",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=407.1129",
+   "quote": "Damages to the recipient of a commercial electronic mail message sent in violation of sections 407.1120 to 407.1132 are five hundred dollars, or actual damages, whichever is greater.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Unsolicited commercial email (no consent and no business relationship in 24 months) needs “ADV:” in the subject; opt-outs must be honoured. Up to $5,000 per knowing violation, $25,000 a day.",
+   "applies_to": "Email senders to Missouri subscribers",
+   "law": "Missouri unsolicited email law, RSMo 407.1135-.1141",
+   "article": "407.1138",
+   "status": "in force",
+   "source": "official",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=407.1138",
+   "quote": "fail to use the exact characters \"ADV:\" as the first four characters in the subject line of the unsolicited commercial electronic mail message.",
+   "read": "2026-12-29",
+   "note": "Federal CAN-SPAM preempts much state email regulation; not analysed here."
+  }
+ ],
+ "opinions": [
+  {
+   "topic": "consumer-act",
+   "question": "Did the 2020 reasonable-consumer and damages amendments rightly narrow the Merchandising Practices Act?",
+   "view": "Yes: they make the reasonable consumer test explicit, allow early dismissal and require provable loss, curbing meritless class claims. The authors testified for the amendments; consumer advocates disagreed.",
+   "author": "Jennifer Artman",
+   "firm": "Shook, Hardy & Bacon L.L.P.",
+   "title": "Two years since MMPA reform: How has it changed Missouri consumer litigation?",
+   "url": "https://news.mobar.org/two-years-since-mmpa-reform-how-has-it-changed-missouri-consumer-litigation/",
+   "date": "undated",
+   "read": "2026-12-29",
+   "disagrees_with": "National Consumer Law Center pre-enactment analysis, http://protectmissouriconsumers.com/wp-content/uploads/2017/01/NCLC-analysis-of-MO-SB-591-3-11-20.pdf"
+  }
+ ],
+ "none_found": [
+  {
+   "topic": "comprehensive-privacy",
+   "looked_in": [
+    "https://revisor.mo.gov/main/OneChapter.aspx?chapter=407"
+   ],
+   "note": "No comprehensive consumer privacy act in chapter 407, and no 2026 enactment found by search."
+  },
+  {
+   "topic": "sensitive-data",
+   "looked_in": [
+    "https://revisor.mo.gov/main/OneChapter.aspx?chapter=407"
+   ],
+   "note": "No sensitive or consumer health data statute found (medical information is covered only for breach)."
+  },
+  {
+   "topic": "minors-privacy",
+   "looked_in": [
+    "https://revisor.mo.gov/main/OneChapter.aspx?chapter=407"
+   ],
+   "note": "No children's privacy statute found beyond age verification (see minors-online)."
+  },
+  {
+   "topic": "biometrics",
+   "looked_in": [
+    "https://revisor.mo.gov/main/OneChapter.aspx?chapter=407"
+   ],
+   "note": "No biometric privacy statute found."
+  },
+  {
+   "topic": "data-brokers",
+   "looked_in": [
+    "https://revisor.mo.gov/main/OneChapter.aspx?chapter=407"
+   ],
+   "note": "No data broker registration found."
+  },
+  {
+   "topic": "opt-out-signals",
+   "looked_in": [
+    "https://revisor.mo.gov/main/OneChapter.aspx?chapter=407"
+   ],
+   "note": "No duty to honour browser signals found."
+  },
+  {
+   "topic": "pricing",
+   "looked_in": [
+    "https://revisor.mo.gov/main/OneChapter.aspx?chapter=407"
+   ],
+   "note": "No all-in pricing or junk fee statute found in chapter 407; only the general merchandising practices ban."
+  },
+  {
+   "topic": "gift-cards",
+   "looked_in": [
+    "https://revisor.mo.gov/main/OneChapter.aspx?chapter=407"
+   ],
+   "note": "No gift card expiry or fee statute found in chapter 407; unclaimed property rules (chapter 447) were not read."
+  },
+  {
+   "topic": "auto-renewal",
+   "looked_in": [
+    "https://revisor.mo.gov/main/OneChapter.aspx?chapter=407"
+   ],
+   "note": "No general automatic renewal statute in chapter 407; only the buying club ban on automatic renewal clauses."
+  },
+  {
+   "topic": "ai",
+   "looked_in": [
+    "https://revisor.mo.gov/main/OneChapter.aspx?chapter=407",
+    "https://www.senate.mo.gov/26info/pdf-bill/tat/SB1019.pdf"
+   ],
+   "note": "No AI or chatbot statute in chapter 407. A 2026 ban on advertising AI as a therapist (proposed section 407.3007, in HB 2372 drafts) does not appear in the revisor's chapter list, and the SB 1019 truly agreed text has no AI provision."
+  }
+ ],
+ "not_read": []
+}

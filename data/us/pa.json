@@ -1,0 +1,573 @@
+{
+ "id": "pa",
+ "name": "Pennsylvania",
+ "checked": "2026-12-29",
+ "authorities": [
+  {
+   "role": "attorney general (consumer protection, privacy, telemarketing)",
+   "name": "Pennsylvania Office of Attorney General, Bureau of Consumer Protection",
+   "url": "https://www.attorneygeneral.gov/"
+  }
+ ],
+ "summary": [
+  "No comprehensive privacy law: HB 78 passed the House but not the Senate in the 2025-2026 session.",
+  "The wiretap act needs all parties' consent, has a private action with at least $1,000, and is used against website tracking.",
+  "Health clubs: contracts of at most 36 months, no automatic renewal, 3 business days to cancel, bond and registration.",
+  "A 2026 law requires disclosure of AI-generated advertising; telemarketing rules now expressly cover texts, with Sunday and evening bans.",
+  "For statute construction 'adult' means 21, but contract capacity starts at 18."
+ ],
+ "entries": [
+  {
+   "topic": "enforcer",
+   "rule": "Only the Attorney General may bring an action for a violation of the breach act, under the consumer protection law.",
+   "applies_to": "Entities that breach the notification duties",
+   "law": "Breach of Personal Information Notification Act (Act 94 of 2005)",
+   "article": "s.8",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2005&ActNum=0094.&SessInd=0&iFrame=true",
+   "quote": "The Office of Attorney General shall have exclusive authority to bring an action under the Unfair Trade Practices and Consumer Protection Law for a violation of this act.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "enforcer",
+   "rule": "The Attorney General or a district attorney may recover civil penalties up to $1,000 per wilful violation, $3,000 if the victim is 60 or older.",
+   "applies_to": "Wilful violators",
+   "law": "Unfair Trade Practices and Consumer Protection Law (Act 387 of 1968)",
+   "article": "s.8(b)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1968&ActNum=0387.&SessInd=0&iFrame=true",
+   "quote": "a civil penalty of not exceeding one thousand dollars ($1,000) per violation, which civil penalty shall be in addition to other relief",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Unfair or deceptive acts listed in s.2(4) are unlawful.",
+   "applies_to": "Any trade or commerce",
+   "law": "Unfair Trade Practices and Consumer Protection Law (Act 387 of 1968)",
+   "article": "s.3(a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1968&ActNum=0387.&SessInd=0&iFrame=true",
+   "quote": "Unfair methods of competition and unfair or deceptive acts or practices in the conduct of any trade or commerce as defined by subclauses (i) through (xxi)",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Catch-all: any other fraudulent or deceptive conduct likely to cause confusion or misunderstanding.",
+   "applies_to": "Any trade or commerce",
+   "law": "Unfair Trade Practices and Consumer Protection Law (Act 387 of 1968)",
+   "article": "s.2(4)(xxi)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1968&ActNum=0387.&SessInd=0&iFrame=true",
+   "quote": "Engaging in any other fraudulent or deceptive conduct which creates a likelihood of confusion or of misunderstanding.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Private action for actual damages or $100, whichever is greater; the court may treble, and award attorney fees.",
+   "applies_to": "Buyers and lessees for personal, family or household use with ascertainable loss",
+   "law": "Unfair Trade Practices and Consumer Protection Law (Act 387 of 1968)",
+   "article": "s.9.2(a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1968&ActNum=0387.&SessInd=0&iFrame=true",
+   "quote": "may bring a private action to recover actual damages or one hundred dollars ($100), whichever is greater. The court may, in its discretion, award up to three times the actual damages sustained",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Data collected only to verify high-volume third-party sellers may not be used for other purposes and needs reasonable security.",
+   "applies_to": "Online marketplaces",
+   "law": "Unfair Trade Practices and Consumer Protection Law (Act 387 of 1968)",
+   "article": "s.9.4(g)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1968&ActNum=0387.&SessInd=0&iFrame=true",
+   "quote": "Data collected solely to comply with the requirements of this section may not be used for any other purpose unless required by Federal or State law.",
+   "read": "2026-12-29",
+   "note": "Not a consumer health data rule. Pennsylvania has no general sensitive or health data statute that was found."
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "At 18 a person may make binding contracts and cannot use minority as a defence.",
+   "applies_to": "Individuals 18 and older",
+   "law": "Domestic Relations Code, 23 Pa.C.S.",
+   "article": "5101(a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/consolidated/view-statute?txtType=HTM&ttl=23&div=0&chapter=51&iFrame=true",
+   "quote": "Any individual 18 years of age and older shall have the right to enter into binding and legally enforceable contracts and the defense of minority shall not be available to such individuals.",
+   "read": "2026-12-29",
+   "note": "No statute on how a minor under 18 cancels a contract was found; that follows case law (not read)."
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "In statutes, the word \"adult\" is defined as 21 or over unless the context shows otherwise: check how each law defines age.",
+   "applies_to": "Reading Pennsylvania statutes",
+   "law": "Statutory Construction Act, 1 Pa.C.S.",
+   "article": "1991",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/consolidated/view-statute?txtType=HTM&ttl=1&div=0&chapter=19&iFrame=true",
+   "quote": "\"Adult.\" An individual 21 years of age or over.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "Covered: name with SSN, driver or state ID, card or account with code, health insurance data, username or email with password; medical information only when held by a state agency or its contractor.",
+   "applies_to": "Businesses and other entities",
+   "law": "Breach of Personal Information Notification Act (Act 94 of 2005, as amended 2022 and 2024)",
+   "article": "s.2 \"Personal information\"",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2005&ActNum=0094.&SessInd=0&iFrame=true",
+   "quote": "(iv) Medical information in the possession of a State agency or State agency contractor. (v) Health insurance information. (vi) A user name or e-mail address, in combination with a password or security question and answer",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "Notify residents without unreasonable delay after determining that a breach occurred (no fixed number of days for businesses).",
+   "applies_to": "Entities doing business in Pennsylvania",
+   "law": "Breach of Personal Information Notification Act (Act 94 of 2005, as amended 2022 and 2024)",
+   "article": "s.3(a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2005&ActNum=0094.&SessInd=0&iFrame=true",
+   "quote": "the notice shall be made without unreasonable delay.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "Notify the Attorney General at the same time when more than 500 residents are affected.",
+   "applies_to": "Entities notifying more than 500 residents",
+   "law": "Breach of Personal Information Notification Act (Act 94 of 2005, as amended 2022 and 2024)",
+   "article": "s.3(c.1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2005&ActNum=0094.&SessInd=0&iFrame=true",
+   "quote": "must be given to more than 500 affected individuals in this Commonwealth, notice shall be made concurrently to the Office of Attorney General",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "Also notify the nationwide consumer reporting agencies.",
+   "applies_to": "Entities notifying more than 500 persons at once",
+   "law": "Breach of Personal Information Notification Act (Act 94 of 2005, as amended 2022 and 2024)",
+   "article": "s.5",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2005&ActNum=0094.&SessInd=0&iFrame=true",
+   "quote": "When an entity provides notification under this act to more than 500 persons at one time, the entity shall also notify, without unreasonable delay, all consumer reporting agencies",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "Pay for a credit report and 12 months of credit monitoring.",
+   "applies_to": "Entities notifying under s.5 where SSN, bank account or licence number was accessed",
+   "law": "Breach of Personal Information Notification Act (Act 94 of 2005, as amended 2022 and 2024)",
+   "article": "s.5.4",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2005&ActNum=0094.&SessInd=0&iFrame=true",
+   "quote": "Access to credit monitoring services for a period of 12 months following notification.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "Interception is a felony unless all parties gave prior consent (or another exception applies).",
+   "applies_to": "Anyone intercepting wire, electronic or oral communications",
+   "law": "Wiretapping and Electronic Surveillance Control Act, 18 Pa.C.S.",
+   "article": "5703, 5704(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/consolidated/view-statute?txtType=HTM&ttl=18&div=0&chapter=57&iFrame=true",
+   "quote": "(4) A person, to intercept a wire, electronic or oral communication, where all parties to the communication have given prior consent to such interception.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "Private action: actual damages of at least $100 a day or $1,000, whichever is higher, plus punitive damages and fees.",
+   "applies_to": "Persons whose communications are intercepted",
+   "law": "Wiretapping and Electronic Surveillance Control Act, 18 Pa.C.S.",
+   "article": "5725(a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/consolidated/view-statute?txtType=HTM&ttl=18&div=0&chapter=57&iFrame=true",
+   "quote": "Actual damages, but not less than liquidated damages computed at the rate of $100 a day for each day of violation, or $1,000, whichever is higher.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "Exception: a business may record marketing or service calls only for training, quality control or monitoring with one party's consent, and destroy recordings within one year.",
+   "applies_to": "Telephone marketing or customer service businesses",
+   "law": "Wiretapping and Electronic Surveillance Control Act, 18 Pa.C.S.",
+   "article": "5704(15)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/consolidated/view-statute?txtType=HTM&ttl=18&div=0&chapter=57&iFrame=true",
+   "quote": "communications recorded pursuant to this paragraph shall be destroyed within one year from the date of recording.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "The Superior Court rejected that sending data over the internet is itself consent; a reasonably conspicuous privacy policy disclosing third-party tracking may show implied consent, which the business must prove.",
+   "applies_to": "Websites using third-party tracking",
+   "law": "Thompson v. C. & J. Clark America, Inc. (Pa. Super.), interpreting 18 Pa.C.S. 5704(4)",
+   "article": "No. 74 WDA 2026, 23 October 2026",
+   "status": "in force",
+   "source": "secondary",
+   "url": "https://blogs.duanemorris.com/classactiondefense/2026/11/07/pennsylvania-superior-court-shoes-in-consent-framework-for-state-wiretap-claims/",
+   "quote": "Superior Court vacated a lower court’s grant of summary judgment to footwear retailer C. & J. Clark America, Inc.",
+   "read": "2026-12-29",
+   "note": "The opinion itself was not opened; this is a law firm's account. Precedential status and further appeal not checked."
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "Knowingly making a false or misleading statement in a privacy policy about use of personal information is a deceptive business practice offence.",
+   "applies_to": "Businesses",
+   "law": "Crimes Code, deceptive business practices",
+   "article": "18 Pa.C.S. 4107(a)(10)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/consolidated/view-statute?txtType=HTM&ttl=18&div=0&chapter=41&iFrame=true",
+   "quote": "knowingly makes a false or misleading statement in a privacy policy, published on the Internet or otherwise distributed or published, regarding the use of personal information submitted by members of the public",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "The act applies to contracts for health club services rendered over more than three months.",
+   "applies_to": "Gyms, spas, racquet clubs, weight and physical culture services; excluded: incidental nonprofits, member-owned private clubs, government facilities, diet-only weight programmes",
+   "law": "Health Club Act (Act 87 of 1989)",
+   "article": "s.2",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1989&ActNum=0087.&SessInd=0&iFrame=true",
+   "quote": "\"Health club contract.\" An agreement in which the buyer of health club services purchases, or becomes obligated to purchase, health club services to be rendered over a period of more than three months",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "The buyer may cancel without penalty within three business days of signing and receiving the contract, with a full refund including any initiation fee.",
+   "applies_to": "Health clubs",
+   "law": "Health Club Act (Act 87 of 1989)",
+   "article": "s.3(a)(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1989&ActNum=0087.&SessInd=0&iFrame=true",
+   "quote": "permitting the buyer to cancel the contract without penalty within three business days of its signing and the buyer receiving a fully completed copy thereof.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Cancel on death, permanent disability, or a move more than 25 additional miles with no comparable club within five miles; pro-rata refund less at most $100 ($50 past half term). Refunds within 40 days.",
+   "applies_to": "Health clubs",
+   "law": "Health Club Act (Act 87 of 1989)",
+   "article": "s.3(a)(6)-(7)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1989&ActNum=0087.&SessInd=0&iFrame=true",
+   "quote": "A provision permitting the buyer to cancel the contract if the buyer moves more than 25 additional miles from the health club",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Cancellation is by certified mail or personal delivery; refunds and release of payment authorisations within 40 days.",
+   "applies_to": "Health clubs",
+   "law": "Health Club Act (Act 87 of 1989)",
+   "article": "s.3(a)(8)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1989&ActNum=0087.&SessInd=0&iFrame=true",
+   "quote": "that all money to be refunded upon cancellation of the health club contract shall be paid within 40 days of receipt of the notice of cancellation",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Maximum contract term is 36 months.",
+   "applies_to": "Health clubs",
+   "law": "Health Club Act (Act 87 of 1989)",
+   "article": "s.4(a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1989&ActNum=0087.&SessInd=0&iFrame=true",
+   "quote": "The maximum term of a health club contract shall be 36 months.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "auto-renewal",
+   "rule": "No automatic renewal clause: a renewal option must be affirmatively accepted when each term expires.",
+   "applies_to": "Health clubs only",
+   "law": "Health Club Act (Act 87 of 1989)",
+   "article": "s.4(b)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1989&ActNum=0087.&SessInd=0&iFrame=true",
+   "quote": "No health club contract may contain an automatic renewal clause, unless the contract provides for a renewal option for continued membership which must be affirmatively accepted by the buyer",
+   "read": "2026-12-29",
+   "note": "No general automatic renewal statute for other businesses was found."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Register at least 30 days before selling, and file a bond or letter of credit of $25,000 to $200,000 (exemption for 12-month contracts paid in equal monthly instalments, s.13).",
+   "applies_to": "Health clubs",
+   "law": "Health Club Act (Act 87 of 1989)",
+   "article": "s.11, s.17",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1989&ActNum=0087.&SessInd=0&iFrame=true",
+   "quote": "Before entering into a health club contract for health club services, a health club shall file and maintain with the director, in form and substance satisfactory to him, a bond with corporate surety",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "A non-complying contract is voidable by the buyer; violations are unfair trade practices with private action.",
+   "applies_to": "Buyers of non-complying contracts",
+   "law": "Health Club Act (Act 87 of 1989)",
+   "article": "s.7, s.15(a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1989&ActNum=0087.&SessInd=0&iFrame=true",
+   "quote": "A health club contract which does not comply with this act shall be voidable at the option of the buyer.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "The buyer may cancel in writing within three full business days.",
+   "applies_to": "Sales of $25 or more from contact at the buyer's residence, in person or by telephone",
+   "law": "Unfair Trade Practices and Consumer Protection Law (Act 387 of 1968)",
+   "article": "s.7(a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1968&ActNum=0387.&SessInd=0&iFrame=true",
+   "quote": "sold or contracted to be sold to a buyer, as a result of, or in connection with, a contact with or call on the buyer or resident at his residence either in person or by telephone",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "Give a receipt or contract in the language of the sales talk and in English, with a three-day notice in bold 10 point and a cancellation form.",
+   "applies_to": "Home and telephone sellers",
+   "law": "Unfair Trade Practices and Consumer Protection Law (Act 387 of 1968)",
+   "article": "s.7(b)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1968&ActNum=0387.&SessInd=0&iFrame=true",
+   "quote": "which is in the same language (Spanish, English, etc.) as that principally used in the oral sales presentation, and also in English",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "pricing",
+   "rule": "False or misleading statements about the reasons for, existence or amount of price reductions are unlawful.",
+   "applies_to": "Sellers advertising discounts",
+   "law": "Unfair Trade Practices and Consumer Protection Law (Act 387 of 1968)",
+   "article": "s.2(4)(xi)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1968&ActNum=0387.&SessInd=0&iFrame=true",
+   "quote": "Making false or misleading statements of fact concerning the reasons for, existence of, or amounts of price reductions;",
+   "read": "2026-12-29",
+   "note": "No statute on total price or junk fees was found."
+  },
+  {
+   "topic": "pricing",
+   "rule": "No unconscionably excessive price in the affected area; 20% above the previous seven-day average is prima facie evidence. Attorney General, civil penalty up to $10,000 per violation.",
+   "applies_to": "Sellers in the chain of distribution during and 30 days after a Governor's disaster emergency",
+   "law": "Price Gouging Act (Act 133 of 2006)",
+   "article": "s.4(a)-(b), s.5",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2006&ActNum=0133.&SessInd=0&iFrame=true",
+   "quote": "charge a price that exceeds an amount equal to or in excess of 20% of the average price at which the same or similar consumer goods or services were obtainable",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "gift-cards",
+   "rule": "Unredeemed value is unclaimed property after 2 years past expiry (or the federal minimum), or 3 years from issue if none, unless the card has no expiry and no post-sale fee.",
+   "applies_to": "Holders of unredeemed gift cards or certificates",
+   "law": "Fiscal Code, Article XIII.1 (Act 176 of 1929)",
+   "article": "1301.6(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1929&ActNum=0176.&SessInd=0&iFrame=true",
+   "quote": "The consideration paid for a gift certificate or gift card which has remained unredeemed for two (2) years or more after its redemption period has expired",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "gift-cards",
+   "rule": "A card with no expiry and no post-sale charge (including dormancy, maintenance, cash-out or replacement fee) is exempt from escheat. No state ban on expiry or cash-back duty was found.",
+   "applies_to": "Issuers",
+   "law": "Fiscal Code, Article XIII.1 (Act 176 of 1929)",
+   "article": "1301.1 \"Qualified gift certificate\"",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1929&ActNum=0176.&SessInd=0&iFrame=true",
+   "quote": "Any type of postsale charge or fee, including, but not limited to, a service charge, dormancy fee, account maintenance fee, cash-out fee",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Calls, voicemails and texts to sell are solicitations; excluded with prior express written consent, existing debt or contract, or business relationship within 12 months, among others. Amendments took effect 90 days after 20 July 2026.",
+   "applies_to": "Sellers and telemarketers",
+   "law": "Telemarketer Registration Act (Act 147 of 1996, amended by Act 47 of 2026)",
+   "article": "s.2 \"Telephone solicitation\"",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1996&ActNum=0147.&SessInd=0&iFrame=true",
+   "quote": "\"Telephone solicitation.\" A telephone call, voicemail, ringless voicemail or text message made to a residential, business or wireless telephone subscriber for the purpose of soliciting the sale",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "No solicitation on Sunday, after 7 p.m. or before 9 a.m.; honour stop requests, including replies such as \"stop\" or \"unsubscribe\" to texts.",
+   "applies_to": "Telemarketers and sellers",
+   "law": "Telemarketer Registration Act (Act 147 of 1996, amended by Act 47 of 2026)",
+   "article": "s.5(a)(1)-(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1996&ActNum=0147.&SessInd=0&iFrame=true",
+   "quote": "Initiating or causing to be initiated a telephone solicitation on a Sunday or after 7 p.m. or before 9 a.m.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "No solicitation to numbers on the do-not-call list (residential, wireless or business); obtain lists quarterly.",
+   "applies_to": "Telemarketers",
+   "law": "Telemarketer Registration Act (Act 147 of 1996, amended by Act 47 of 2026)",
+   "article": "s.5.2(a)-(b)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1996&ActNum=0147.&SessInd=0&iFrame=true",
+   "quote": "who does not wish to receive telephone solicitations and has caused the subscriber's name, address and telephone number to be enrolled on a do-not-call list",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Register with the Attorney General 30 days before selling, with a $500 biennial fee and $50,000 bond.",
+   "applies_to": "Telemarketers not exempt under s.3(b.1) (retail businesses of two years and licensed businesses are exempt)",
+   "law": "Telemarketer Registration Act (Act 147 of 1996, amended by Act 47 of 2026)",
+   "article": "s.3(a)-(b), s.4",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1996&ActNum=0147.&SessInd=0&iFrame=true",
+   "quote": "shall be required to register with the Office of Attorney General at least 30 days prior to offering for sale consumer goods or services through any medium",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "ai",
+   "rule": "Ads using AI-made or heavily altered content that creates a false impression of the goods or services need a clear disclosure in the same medium. Text-only, parody and evidently fictional content are excluded. Effective 60 days after 22 October 2026.",
+   "applies_to": "Advertisers",
+   "law": "Artificial Intelligence Deceptive Advertising Act (Act 99 of 2026)",
+   "article": "s.4(a)-(b), s.6",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2026&ActNum=0099.&SessInd=0&iFrame=true",
+   "quote": "A disclosure under this section must state that the advertisement contains content that was modified or generated using artificial intelligence.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "ai",
+   "rule": "Attorney General or district attorney enforce; civil fine up to $3,000 plus fees.",
+   "applies_to": "Violators",
+   "law": "Artificial Intelligence Deceptive Advertising Act (Act 99 of 2026)",
+   "article": "s.5",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2026&ActNum=0099.&SessInd=0&iFrame=true",
+   "quote": "A civil fine that does not exceed $3,000.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "ai",
+   "rule": "Creating and distributing a forged digital likeness of a real person as genuine, to defraud or injure, is a crime; technology providers are excepted.",
+   "applies_to": "Persons creating forged likenesses to defraud or injure",
+   "law": "Crimes Code, digital forgery (Act 35 of 2025)",
+   "article": "18 Pa.C.S. 4101.1",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2025&ActNum=0035.&SessInd=0&iFrame=true",
+   "quote": "generates or creates and distributes a forged digital likeness as genuine",
+   "read": "2026-12-29"
+  }
+ ],
+ "opinions": [
+  {
+   "topic": "tracking-notice",
+   "question": "Can a website rely on its privacy policy as consent to third-party tracking under the Pennsylvania wiretap act?",
+   "view": "After Thompson, merely using a website is not consent. A reasonably conspicuous policy disclosing third-party tracking can support implied consent, but the business must prove the link was conspicuous, which the record there did not.",
+   "author": "Gerald L. Maatman, Jr.",
+   "firm": "Duane Morris LLP",
+   "title": "Pennsylvania Superior Court Shoes In Consent Framework For State Wiretap Claims",
+   "url": "https://blogs.duanemorris.com/classactiondefense/2026/11/07/pennsylvania-superior-court-shoes-in-consent-framework-for-state-wiretap-claims/",
+   "date": "2026-11-07",
+   "read": "2026-12-29"
+  }
+ ],
+ "none_found": [
+  {
+   "topic": "comprehensive-privacy",
+   "looked_in": [
+    "https://www.palegis.us/legislation/bills/2025/hb78",
+    "https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0",
+    "https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0"
+   ],
+   "note": "No comprehensive privacy act. HB 78 passed the House on 1 October 2025, reached second consideration in the Senate on 25 June 2026 and shows no passage; it is not in the lists of 2025 and 2026 acts."
+  },
+  {
+   "topic": "minors-privacy",
+   "looked_in": [
+    "https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0",
+    "https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0"
+   ],
+   "note": "No children's or teens' privacy statute in the 2025 and 2026 act lists; federal COPPA applies."
+  },
+  {
+   "topic": "minors-online",
+   "looked_in": [
+    "https://www.palegis.us/legislation/bills/2025/hb1430",
+    "https://www.palegis.us/legislation/bills/2025/sb603",
+    "https://www.palegis.us/legislation/bills/2025/hb1513",
+    "https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0",
+    "https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0"
+   ],
+   "note": "No social media, app store, age verification or design code law enacted. HB 1430 (parental consent under 16), HB 1513 stayed in committee; SB 603 (porn age checks) got only first consideration on 28 September 2026. A 2026 school phone policy act (not about online services) was listed."
+  },
+  {
+   "topic": "biometrics",
+   "looked_in": [
+    "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2005&ActNum=0094.&SessInd=0&iFrame=true",
+    "https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0",
+    "https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0"
+   ],
+   "note": "No biometric statute. The breach act's definition of personal information does not list biometric data."
+  },
+  {
+   "topic": "assessments-officer",
+   "looked_in": [
+    "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2005&ActNum=0094.&SessInd=0&iFrame=true",
+    "https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0",
+    "https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0"
+   ],
+   "note": "No duty for private businesses to do data protection assessments, appoint an officer or keep a written security program was found (the breach act's encryption and storage policy duties apply to entities handling data for the Commonwealth; insurers have their own code)."
+  },
+  {
+   "topic": "opt-out-signals",
+   "looked_in": [
+    "https://www.palegis.us/legislation/bills/2025/hb78",
+    "https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0",
+    "https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0"
+   ],
+   "note": "No duty to honour browser opt-out signals; HB 78 did not become law."
+  },
+  {
+   "topic": "data-brokers",
+   "looked_in": [
+    "https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0",
+    "https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0"
+   ],
+   "note": "No data broker registration act in the 2025 and 2026 act lists."
+  }
+ ],
+ "not_read": []
+}

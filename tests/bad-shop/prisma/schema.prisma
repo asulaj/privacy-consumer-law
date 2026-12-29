@@ -1,0 +1,16 @@
+model User {
+  id Int @id
+  email String
+  passwordHash String
+  marketingConsent Boolean @default(true)
+}
+model HealthEntry {
+  id Int @id
+  userId Int
+  bodyWeight Float
+  injuryNote String?
+}
+model Tag {
+  id Int @id
+  label String
+}

@@ -1,0 +1,142 @@
+#!/usr/bin/env python3
+"""Print only the rules you need, with their quote and link, instead of opening whole pages.
+
+  python3 rules.py CONS-7 --in it,de                 a question of the DPO: what it asks, the articles, the national rules
+  python3 rules.py "acts/eu-privacy/GDPR/7(2)"            one rule by name
+  python3 rules.py cancellation renewal --in fr,us-ca   topics, for some places
+  python3 rules.py --find "pre-ticked" --in acts,it  words, in the rules of some places
+  python3 rules.py cancellation --in it,de --short   one line for each rule, without quotes: to choose which ones to read whole
+  python3 rules.py --cases cookies --in it,fr        real cases: who asked, who was punished, who did it right
+  python3 rules.py --topics                          the list of topics
+
+Places: it, de, fr … for Europe; us-ca, us-ny … for the states; acts for EU acts and US federal law. Standard library only, Python 3.8+.
+"""
+import argparse
+import functools
+import json
+import pathlib
+import re
+import sys
+
+SKILL = pathlib.Path(__file__).resolve().parent.parent
+PAGES = SKILL / "references"
+CHECKS = {one["id"]: one for one in json.loads((SKILL / "dpo/checks.json").read_text(encoding="utf-8"))["checks"]}
+
+
+def pages(places):
+    found = []
+    for place in places:
+        if place == "acts":
+            found += sorted((PAGES / "acts").glob("*.md"))
+            continue
+        folder, name = ("us", place[3:]) if place.startswith("us-") else ("europe", place)
+        file = PAGES / folder / f"{name}.md"
+        if not file.is_file():
+            sys.exit(f"No page for «{place}». Europe: {', '.join(one.stem for one in sorted((PAGES / 'europe').glob('*.md')))}. States: {', '.join('us-' + one.stem for one in sorted((PAGES / 'us').glob('*.md')))}")
+        found.append(file)
+    return found
+
+
+@functools.lru_cache(maxsize=None)
+def read(file):
+    """The page as (topic, block) pairs: a block is a rule with its indented lines."""
+    topic, block, blocks = "", [], []
+    for line in file.read_text(encoding="utf-8").split("\n"):
+        if line.startswith("## "):
+            topic = line[3:].strip()
+        elif line.startswith("- "):
+            block = [line]
+            blocks.append((topic, block))
+        elif line.startswith("  ") and block:
+            block.append(line)
+        else:
+            block = []
+    return [(topic, "\n".join(block)) for topic, block in blocks]
+
+
+@functools.lru_cache(maxsize=None)
+def by_name(name):
+    parts = name.split("/", 2)
+    file = PAGES / parts[0] / f"{parts[1]}.md" if len(parts) == 3 else None
+    for _, block in read(file) if file and file.is_file() else []:
+        if block.split("\n")[0].endswith(f"`{name}`"):
+            return block
+    return f"- NO RULE NAMED `{name}`"
+
+
+def show(file, wanted, short=False):
+    shown = [block.split("\n")[0] if short else block for topic, block in read(file) if topic in wanted]
+    title = file.read_text(encoding="utf-8").split("\n", 1)[0].lstrip("# ")
+    print(f"## {title}: {', '.join(wanted)}\n")
+    print("\n".join(shown) if shown else "Nothing on this in our pages. That is not proof that no rule exists.")
+    print()
+
+
+def cases(topics, places, most=None):
+    """Real cases on some topics, the places asked for first."""
+    for topic in topics:
+        file = PAGES / "cases" / f"{topic}.md"
+        blocks = read(file) if file.is_file() else []
+        near = [one for one in blocks if any(f", {place.upper()}, " in one[1].split("\n")[0] for place in places)]
+        for kind in dict.fromkeys(kind for kind, _ in blocks):
+            found = [block for title, block in near + [one for one in blocks if one not in near] if title == kind]
+            print(f"### {topic}. {kind}\n")
+            print("\n".join(found[:most]) + (f"\n\n{len(found) - most} more: rules.py --cases {topic}" if most and len(found) > most else "") + "\n")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("what", nargs="*")
+    parser.add_argument("--in", dest="places", default="")
+    parser.add_argument("--find")
+    parser.add_argument("--topics", action="store_true")
+    parser.add_argument("--short", action="store_true")
+    parser.add_argument("--cases", action="store_true")
+    options = parser.parse_args()
+    places = [one.strip().lower() for one in options.places.split(",") if one.strip()]
+    if options.topics:
+        for folder in ("europe", "us"):
+            print(f"{folder}: " + ", ".join(sorted(one.stem for one in (PAGES / f"compare-{folder}").glob("*.md"))))
+        return
+    if options.find:
+        words, count = options.find.lower(), 0
+        for file in pages(places or ["acts"]):
+            for topic, block in read(file):
+                if words in block.lower():
+                    count += 1
+                    print(block)
+        print(f"\n{count} rules with «{options.find}»")
+        return
+    if not options.what:
+        parser.error("say what: a question, the name of a rule, or a topic")
+    if options.cases:
+        known = sorted(file.stem for file in (PAGES / "cases").glob("*.md"))
+        missing = [one for one in options.what if one not in known]
+        if missing:
+            sys.exit(f"No cases on {', '.join(missing)}. Topics: {', '.join(known)}")
+        cases(options.what, places)
+        return
+    topics = []
+    for one in options.what:
+        if one in CHECKS:
+            check = CHECKS[one]
+            print(f"# {one}. {check['ask']}\n\n- Normally: {check['severity']}\n- Proof: {check['proof']}\n- Broken when: {check['breach']}\n")
+            print("\n".join(by_name(name) for name in check["law"]) + "\n")
+            wanted, kind = check.get("topics", []), "us" if check["region"] == "us" else "europe"
+            for file in pages(places) if wanted else []:
+                if file.parent.name == kind:
+                    show(file, wanted, options.short)
+            cases(check.get("cases", []), places, 2)
+        elif "/" in one:
+            print(by_name(one) + "\n")
+        else:
+            topics.append(one)
+    if topics:
+        if not places:
+            parser.error("a topic needs --in, for example --in it,de,us-ca")
+        for file in pages(places):
+            show(file, topics, options.short)
+
+
+if __name__ == "__main__":
+    main()

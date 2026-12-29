@@ -1,0 +1,688 @@
+{
+ "id": "mi",
+ "name": "Michigan",
+ "checked": "2026-12-29",
+ "authorities": [
+  {
+   "role": "Attorney general: consumer protection, breach fines",
+   "name": "Michigan Attorney General",
+   "url": "https://web.archive.org/web/20260525055456/https://legislature.mi.gov/Laws/MCL?objectName=mcl-445-905"
+  }
+ ],
+ "summary": [
+  "No comprehensive privacy law was read; see not_read.",
+  "Breach notice without unreasonable delay; civil fine up to $250 per missed notice, $750,000 cap.",
+  "Gift cards may not expire in under 5 years or carry inactivity fees.",
+  "Recorded advertising calls without consent expose the caller to $1,000 damages per subscriber suit.",
+  "Every page is an Internet Archive copy of the official site, which refused the connection."
+ ],
+ "entries": [
+  {
+   "topic": "consumer-act",
+   "rule": "Unfair, unconscionable or deceptive practices in trade or commerce are unlawful; the act lists them one by one.",
+   "applies_to": "businesses dealing with consumers",
+   "law": "Michigan Consumer Protection Act",
+   "article": "MCL 445.903(1)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260127144759/https://legislature.mi.gov/Laws/MCL?objectName=MCL-445-903",
+   "quote": "Unfair, unconscionable, or deceptive methods, acts, or practices in the conduct of trade or commerce are unlawful and are defined as follows",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-01-27; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "The consumer act covers business providing goods, property or services mainly for personal, family or household purposes, including advertising and solicitation.",
+   "applies_to": "all consumer-facing businesses",
+   "law": "Michigan Consumer Protection Act",
+   "article": "MCL 445.902(1)(g)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261222235830/https://www.legislature.mi.gov/Laws/MCL?objectName=MCL-445-902",
+   "quote": "\"Trade or commerce\" means the conduct of a business providing goods, property, or service primarily for personal, family, or household purposes",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-12-22; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "The consumer act does not apply to transactions or conduct specifically authorised under laws run by a state or federal regulatory board or officer.",
+   "applies_to": "regulated businesses",
+   "law": "Michigan Consumer Protection Act",
+   "article": "MCL 445.904(1)(a)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261222150247/https://www.legislature.mi.gov/Laws/MCL?objectName=MCL-445-904",
+   "quote": "A transaction or conduct specifically authorized under laws administered by a regulatory board or officer acting under statutory authority of this state or the United States.",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-12-22; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "A person who suffers loss may sue for actual damages or $250, whichever is greater, plus reasonable attorney fees.",
+   "applies_to": "any business violating the act",
+   "law": "Michigan Consumer Protection Act",
+   "article": "MCL 445.911(2)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20250820145616/https://legislature.mi.gov/Laws/MCL?objectName=MCL-445-911",
+   "quote": "a person who suffers loss as a result of a violation of this act may bring an action to recover actual damages or $250.00, whichever is greater, together with reasonable attorney fees.",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2025-08-20; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "enforcer",
+   "rule": "The attorney general may seek an injunction and, for persistent and knowing violations, a civil fine of up to $25,000.",
+   "applies_to": "any business violating the consumer act",
+   "law": "Michigan Consumer Protection Act",
+   "article": "MCL 445.905(1)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260525055456/https://legislature.mi.gov/Laws/MCL?objectName=mcl-445-905",
+   "quote": "for persistent and knowing violation of section 3 the court may assess the defendant a civil fine of not more than $25,000.00.",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-05-25; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "enforcer",
+   "rule": "Before suing, the attorney general gives notice and a chance to stop or to confer, unless a court waives this for good cause.",
+   "applies_to": "businesses facing attorney general action",
+   "law": "Michigan Consumer Protection Act",
+   "article": "MCL 445.905(2)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260525055456/https://legislature.mi.gov/Laws/MCL?objectName=mcl-445-905",
+   "quote": "the attorney general shall notify the person of his or her intended action and give the person an opportunity to cease and desist from the alleged unlawful method, act, or practice",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-05-25; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "pricing",
+   "rule": "False or misleading statements about price reductions (that they exist, why, or how large) are unlawful.",
+   "applies_to": "any seller",
+   "law": "Michigan Consumer Protection Act",
+   "article": "MCL 445.903(1)(i)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260127144759/https://legislature.mi.gov/Laws/MCL?objectName=MCL-445-903",
+   "quote": "Making false or misleading statements of fact concerning the reasons for, existence of, or amounts of price reductions.",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-01-27; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "pricing",
+   "rule": "\"Free\" offers must disclose the conditions clearly, with equal prominence, right beside the word.",
+   "applies_to": "any seller using free offers",
+   "law": "Michigan Consumer Protection Act",
+   "article": "MCL 445.903(1)(r)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260127144759/https://legislature.mi.gov/Laws/MCL?objectName=MCL-445-903",
+   "quote": "Representing that a consumer will receive goods or services free or without charge, or using words of similar import in the representation, without clearly and conspicuously disclosing with equal prominence",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-01-27; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "Not revealing a material fact the consumer could not reasonably know, where the omission tends to mislead, is unlawful; this general rule reaches hidden data practices.",
+   "applies_to": "any consumer business",
+   "law": "Michigan Consumer Protection Act",
+   "article": "MCL 445.903(1)(s)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260127144759/https://legislature.mi.gov/Laws/MCL?objectName=MCL-445-903",
+   "quote": "Failing to reveal a material fact, the omission of which tends to mislead or deceive the consumer, and which fact could not reasonably be known by the consumer.",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-01-27; the live site refused the connection on 2026-12-29. The link to data practices is a reading of the general rule, not an express statute."
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "A consumer's waiver of a legal right is unlawful unless clearly stated and specifically consented to.",
+   "applies_to": "contract terms with consumers",
+   "law": "Michigan Consumer Protection Act",
+   "article": "MCL 445.903(1)(t)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260127144759/https://legislature.mi.gov/Laws/MCL?objectName=MCL-445-903",
+   "quote": "Entering into a consumer transaction in which the consumer waives or purports to waive a right, benefit, or immunity provided by law, unless the waiver is clearly stated and the consumer has specifically consented to it.",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-01-27; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "When a consumer transaction is rescinded or cancelled under its terms or the law, deposits and payments must be restored promptly.",
+   "applies_to": "any seller",
+   "law": "Michigan Consumer Protection Act",
+   "article": "MCL 445.903(1)(u)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260127144759/https://legislature.mi.gov/Laws/MCL?objectName=MCL-445-903",
+   "quote": "promptly restore to the person or persons entitled to it a deposit, down payment, or other payment",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-01-27; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "Breaking the home solicitation and telephone solicitation act is also a consumer act violation.",
+   "applies_to": "door-to-door and telephone sellers",
+   "law": "Michigan Consumer Protection Act",
+   "article": "MCL 445.903(1)(gg)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260127144759/https://legislature.mi.gov/Laws/MCL?objectName=MCL-445-903",
+   "quote": "Violating 1971 PA 227, MCL 445.111 to 445.117, in connection with a home solicitation sale or telephone solicitation",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-01-27; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "minors-privacy",
+   "rule": "Taking advantage of a consumer unable to protect their interests because of disability, illiteracy or not understanding the agreement's language is unlawful (age is not listed).",
+   "applies_to": "any consumer business",
+   "law": "Michigan Consumer Protection Act",
+   "article": "MCL 445.903(1)(x)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260127144759/https://legislature.mi.gov/Laws/MCL?objectName=MCL-445-903",
+   "quote": "Taking advantage of the consumer's inability reasonably to protect his or her interests by reason of disability, illiteracy, or inability to understand the language of an agreement",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-01-27; the live site refused the connection on 2026-12-29. Not a minors rule; included because age is not among the listed grounds."
+  },
+  {
+   "topic": "breach",
+   "rule": "A business that owns or licenses data must notify affected residents of a breach, unless it determines the breach is not likely to cause substantial loss, injury or identity theft.",
+   "applies_to": "persons and agencies with databases of Michigan residents",
+   "law": "Identity Theft Protection Act",
+   "article": "MCL 445.72(1)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260901233135/https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-445-72",
+   "quote": "shall provide a notice of the security breach to each resident of this state",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-09-01; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "breach",
+   "rule": "Breach notice is due without unreasonable delay; delay is allowed to determine scope and restore integrity, or at law enforcement's request.",
+   "applies_to": "notifying businesses",
+   "law": "Identity Theft Protection Act",
+   "article": "MCL 445.72(4)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260901233135/https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-445-72",
+   "quote": "A person or agency shall provide any notice required under this section without unreasonable delay.",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-09-01; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "breach",
+   "rule": "Nationwide consumer reporting agencies must also be told when more than 1,000 residents are notified (not if subject to GLBA).",
+   "applies_to": "businesses notifying over 1,000 residents",
+   "law": "Identity Theft Protection Act",
+   "article": "MCL 445.72(8)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260901233135/https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-445-72",
+   "quote": "This subsection does not apply if either of the following is met: … (a) The person or agency is required under this section to provide notice of a security breach to 1,000 or fewer residents of this state.",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-09-01; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "breach",
+   "rule": "Compliance with HIPAA's notice rules counts as compliance with this breach law.",
+   "applies_to": "HIPAA-covered persons",
+   "law": "Identity Theft Protection Act",
+   "article": "MCL 445.72(10)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260901233135/https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-445-72",
+   "quote": "is considered to be in compliance with this section.",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-09-01; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "breach",
+   "rule": "Knowing failure to notify: civil fine up to $250 per failure, capped at $750,000 per breach; the attorney general or a prosecutor sues.",
+   "applies_to": "notifying businesses",
+   "law": "Identity Theft Protection Act",
+   "article": "MCL 445.72(13)-(14)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260901233135/https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-445-72",
+   "quote": "may be ordered to pay a civil fine of not more than $250.00 for each failure to provide notice.",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-09-01; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "breach",
+   "rule": "Breach notice covers name plus Social Security, driver licence or state ID number, or account or card number with its access code.",
+   "applies_to": "businesses holding these data",
+   "law": "Identity Theft Protection Act",
+   "article": "MCL 445.63(r)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260901233250/https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-445-63",
+   "quote": "\"Personal information\" means the first name or first initial and last name linked to 1 or more of the following data elements of a resident of this state",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-09-01; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "breach",
+   "rule": "Data with personal information removed from a database must be destroyed unless kept for another lawful purpose; federal disposal compliance suffices.",
+   "applies_to": "persons with databases of personal information",
+   "law": "Identity Theft Protection Act",
+   "article": "MCL 445.72a(1)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260901233214/https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-445-72a",
+   "quote": "shall destroy any data that contain personal information concerning an individual when that data is removed from the database",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-09-01; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "A person is an adult for all purposes, including contracts, at 18.",
+   "applies_to": "everyone contracting with young people",
+   "law": "Age of Majority Act of 1971",
+   "article": "MCL 722.52(1)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261222033958/https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-722-52",
+   "quote": "a person who is at least 18 years of age on or after January 1, 1972, is an adult of legal age for all purposes whatsoever",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-12-22; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "A home solicitation buyer may cancel until midnight of the third business day after signing.",
+   "applies_to": "sellers soliciting sales at the buyer's residence",
+   "law": "Home Solicitation Sales Act (1971 PA 227)",
+   "article": "MCL 445.112(1)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260926203620/https://legislature.mi.gov/Laws/MCL?objectName=mcl-445-112",
+   "quote": "a buyer has the right to cancel a home solicitation sale until midnight of the third business day after the day on which the buyer signs an agreement or offer to purchase",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-09-26; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "No cancellation right for emergency work if the seller has substantially begun, the buyer waives in their own handwriting, and goods cannot be returned.",
+   "applies_to": "emergency service sellers",
+   "law": "Home Solicitation Sales Act (1971 PA 227)",
+   "article": "MCL 445.112(5)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260926203620/https://legislature.mi.gov/Laws/MCL?objectName=mcl-445-112",
+   "quote": "A buyer may not cancel a home solicitation sale if the buyer requests the seller to provide goods or services without delay because of an emergency",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-09-26; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "The written agreement needs a cancellation notice in at least 10-point bold, 2 points larger than the contract, in the language of the sales talk.",
+   "applies_to": "home solicitation sellers",
+   "law": "Home Solicitation Sales Act (1971 PA 227)",
+   "article": "MCL 445.113(3)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260109133019/https://legislature.mi.gov/Laws/MCL?objectName=mcl-445-113",
+   "quote": "The notices required by this section shall be in not less than 10-point bold type and shall be 2 points larger than the text of the contract.",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-01-09; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "Until the seller gives the required notice, the buyer may cancel at any time, by any means.",
+   "applies_to": "home solicitation sellers",
+   "law": "Home Solicitation Sales Act (1971 PA 227)",
+   "article": "MCL 445.113(4)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260109133019/https://legislature.mi.gov/Laws/MCL?objectName=mcl-445-113",
+   "quote": "Until the seller has complied with this section, the buyer may cancel the home solicitation sale by notifying the seller in any manner and by any means of his or her intention to cancel.",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-01-09; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "Covers sales over $25 solicited in person, by phone or in writing at the buyer's residence and agreed there; sales at a fixed business place are excluded.",
+   "applies_to": "home, phone and mail solicitation sellers",
+   "law": "Home Solicitation Sales Act (1971 PA 227)",
+   "article": "MCL 445.111(a)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260119052948/https://legislature.mi.gov/Laws/MCL?objectName=mcl-445-111",
+   "quote": "\"Home solicitation sale\" means a sale of goods or services of more than $25.00 in which the seller or a person acting for the seller engages in a personal, telephonic, or written solicitation of the sale, the solicitation is received by the buyer at a residence of the buyer",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-01-19; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Telephone sales solicitations using any recorded message are banned.",
+   "applies_to": "telephone solicitors",
+   "law": "Home Solicitation Sales Act (1971 PA 227)",
+   "article": "MCL 445.111a(1)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260109145913/https://legislature.mi.gov/Laws/MCL?objectName=mcl-445-111a",
+   "quote": "A person shall not make a telephone solicitation that consists in whole or in part of a recorded message.",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-01-09; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Do not call residential numbers on the federal do-not-call list, which is Michigan's list.",
+   "applies_to": "telephone solicitors",
+   "law": "Home Solicitation Sales Act (1971 PA 227)",
+   "article": "MCL 445.111a(5)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260109145913/https://legislature.mi.gov/Laws/MCL?objectName=mcl-445-111a",
+   "quote": "A telephone solicitor shall not make a telephone solicitation to a residential telephone subscriber whose name and residential telephone number is on the then-current version of the federal list.",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-01-09; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Calls to existing customers (bought and paid within 12 months) or with prior express permission are not telephone solicitations, unless the customer asked not to be called.",
+   "applies_to": "telephone solicitors",
+   "law": "Home Solicitation Sales Act (1971 PA 227)",
+   "article": "MCL 445.111(m)(ii)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260119052948/https://legislature.mi.gov/Laws/MCL?objectName=mcl-445-111",
+   "quote": "A voice communication to an existing customer of the person on whose behalf the voice communication is made, unless the existing customer is a consumer who has requested that he or she not receive calls",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-01-19; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "Eavesdropping means recording or transmitting private discourse without the permission of everyone engaged in it.",
+   "applies_to": "call recording and interception tools",
+   "law": "Michigan Penal Code",
+   "article": "MCL 750.539a(2)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261212121047/https://www.legislature.mi.gov/Laws/MCL?objectName=MCL-750-539A",
+   "quote": "\"Eavesdrop\" or \"eavesdropping\" means to overhear, record, amplify or transmit any part of the private discourse of others without the permission of all persons engaged in the discourse.",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-12-12; the live site refused the connection on 2026-12-29. Courts have addressed whether a participant may record; no case was opened here, so check it before relying on either view."
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "Wilfully using a device to eavesdrop on a private conversation without all parties' consent is a felony.",
+   "applies_to": "call recording and monitoring",
+   "law": "Michigan Penal Code",
+   "article": "MCL 750.539c",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261222034010/https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-750-539c",
+   "quote": "Any person who is present or who is not present during a private conversation and who wilfully uses any device to eavesdrop upon the conversation without the consent of all parties thereto",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-12-22; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "gift-cards",
+   "rule": "Accept a gift card for part payment when its balance is lower than the price.",
+   "applies_to": "retail sellers of goods or services",
+   "law": "Gift certificate rules in the Michigan Consumer Protection Act",
+   "article": "MCL 445.903e(1)(g)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20250808051356/https://legislature.mi.gov/Laws/MCL?objectName=MCL-445-903E",
+   "quote": "If the value of the gift certificate or remaining balance of the gift certificate is less than the purchase price of goods or services, refuse to accept the gift certificate and apply it to the purchase price",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2025-08-08; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "gift-cards",
+   "rule": "Terms of a gift card may not be changed after issue.",
+   "applies_to": "retail sellers of goods or services",
+   "law": "Gift certificate rules in the Michigan Consumer Protection Act",
+   "article": "MCL 445.903e(1)(c)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20250808051356/https://legislature.mi.gov/Laws/MCL?objectName=MCL-445-903E",
+   "quote": "Alter any term or condition of a gift certificate after it is issued.",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2025-08-08; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "gift-cards",
+   "rule": "Terms must be printed conspicuously on the card, its packaging or a delivered document (with a toll-free number), and flagged in offers and ads.",
+   "applies_to": "gift card sellers",
+   "law": "Gift certificate rules in the Michigan Consumer Protection Act",
+   "article": "MCL 445.903e(1)(e)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20250808051356/https://legislature.mi.gov/Laws/MCL?objectName=MCL-445-903E",
+   "quote": "If a gift certificate has any terms or conditions, fail to disclose the terms and conditions by conspicuously printing the terms and conditions on 1 of the following",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2025-08-08; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "gift-cards",
+   "rule": "No inactivity or other service fee for holding or using a gift card; a fee at sale is allowed unless taken from its face value.",
+   "applies_to": "retail sellers",
+   "law": "Gift certificate rules in the Michigan Consumer Protection Act",
+   "article": "MCL 445.903f",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20250403232253/https://legislature.mi.gov/Laws/MCL?objectName=MCL-445-903F",
+   "quote": "shall not charge an inactivity fee or other service fee to a consumer for the possession or use of a gift certificate.",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2025-04-03; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "gift-cards",
+   "rule": "Gift cards may not expire in less than 5 years.",
+   "applies_to": "retail sellers",
+   "law": "Gift certificate rules in the Michigan Consumer Protection Act",
+   "article": "MCL 445.903g",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20250714085925/https://www.legislature.mi.gov/Laws/MCL?objectName=MCL-445-903G",
+   "quote": "shall not sell a gift certificate to a consumer that expires within a period of less than 5 years.",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2025-07-14; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "marketing",
+   "rule": "No recorded advertising calls to residential, business or toll-free numbers unless the subscriber consented or gave the caller their number.",
+   "applies_to": "callers reaching Michigan subscribers",
+   "law": "Michigan recorded commercial message law (1913 PA 206)",
+   "article": "MCL 484.125(2)(a)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260114023951/https://legislature.mi.gov/Laws/MCL?objectName=MCL-484-125",
+   "quote": "Deliver a recorded message for the purpose of presenting commercial advertising to the subscriber, unless either of the following occurs",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-01-14; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "marketing",
+   "rule": "A wrongly called subscriber may sue for $1,000 plus reasonable attorney fees; violation is also a misdemeanor.",
+   "applies_to": "callers",
+   "law": "Michigan recorded commercial message law (1913 PA 206)",
+   "article": "MCL 484.125(5)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260114023951/https://legislature.mi.gov/Laws/MCL?objectName=MCL-484-125",
+   "quote": "A subscriber contacted by a caller in violation of this section may bring an action to recover damages of $1,000.00, together with reasonable attorneys' fees.",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-01-14; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Open each sales call with the caller's name and the organisation's full name, give a number on request, and do not block caller ID.",
+   "applies_to": "telephone solicitors",
+   "law": "Home Solicitation Sales Act (1971 PA 227)",
+   "article": "MCL 445.111b(1)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260109193826/https://legislature.mi.gov/Laws/MCL?objectName=mcl-445-111b",
+   "quote": "a person making a telephone solicitation to a residential telephone subscriber shall state his or her name and the full name of the organization or other person on whose behalf the call was initiated",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-01-09; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Unsolicited commercial e-mail to residents must start the subject with \"ADV:\", identify the sender and offer an opt-out.",
+   "applies_to": "senders of unsolicited commercial e-mail",
+   "law": "Unsolicited Commercial E-mail Protection Act",
+   "article": "MCL 445.2503(a)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20250515144624/https://www.legislature.mi.gov/Laws/MCL?objectName=MCL-445-2503",
+   "quote": "Include in the e-mail subject line \"ADV:\" as the first 4 characters.",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2025-05-15; the live site refused the connection on 2026-12-29. Federal CAN-SPAM preempts much of state e-mail labelling law; have a lawyer check whether this still applies."
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "Sellers, renters and lenders of books, sound or video recordings may not disclose who bought or borrowed what, except as the act allows (including ordinary-course disclosures with written notice).",
+   "applies_to": "retailers, rental and lending businesses of books, music or video",
+   "law": "Preservation of Personal Privacy Act (Video Rental Privacy Act)",
+   "article": "MCL 445.1712(1)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20250623002810/https://www.legislature.mi.gov/Laws/MCL?objectName=MCL-445-1712",
+   "quote": "shall not knowingly disclose to any person, other than the customer, a record or information that personally identifies the customer as having purchased, leased, rented, or borrowed those materials",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2025-06-23; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "A customer with actual damages may sue for them, including emotional distress, plus costs and attorney fees.",
+   "applies_to": "businesses covered by the act",
+   "law": "Preservation of Personal Privacy Act (Video Rental Privacy Act)",
+   "article": "MCL 445.1715(2)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20250403011405/https://www.legislature.mi.gov/Laws/MCL?objectName=MCL-445-1715",
+   "quote": "A customer described in subsection (1) who suffers actual damages as a result of a violation of this act may bring a civil action",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2025-04-03; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Anyone obtaining Social Security numbers in the ordinary course of business needs a privacy policy on their confidentiality, access and disposal.",
+   "applies_to": "businesses holding Social Security numbers",
+   "law": "Social Security Number Privacy Act",
+   "article": "MCL 445.84(1)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20250801084413/https://www.legislature.mi.gov/Laws/MCL?objectName=MCL-445-84",
+   "quote": "a person who obtains 1 or more social security numbers in the ordinary course of business shall create a privacy policy",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2025-08-01; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "biometrics",
+   "rule": "No recording or observing device in a private place without consent of those entitled to privacy there.",
+   "applies_to": "anyone, including premises with cameras in private areas",
+   "law": "Michigan Penal Code",
+   "article": "MCL 750.539d(1)(a)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260207220221/https://www.legislature.mi.gov/Laws/MCL?objectName=MCL-750-539D",
+   "quote": "Install, place, or use in any private place, without the consent of the person or persons entitled to privacy in that place, any device for observing, recording, transmitting, photographing, or eavesdropping",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2026-02-07; the live site refused the connection on 2026-12-29. A rule on devices in private places, not a biometric data law."
+  },
+  {
+   "topic": "minors-privacy",
+   "rule": "Operators of school-purpose sites and apps may not use student data for targeted advertising, profiling for non-school purposes, or sale.",
+   "applies_to": "operators of K-12 school-purpose online services",
+   "law": "Student Online Personal Protection Act",
+   "article": "MCL 388.1295(1)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20250324150159/https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1295",
+   "quote": "Engage in targeted advertising on the operator's site, service, or application",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2025-03-24; the live site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "minors-privacy",
+   "rule": "Delete student data under school control when the school or district asks, and keep reasonable security.",
+   "applies_to": "operators of K-12 school-purpose online services",
+   "law": "Student Online Personal Protection Act",
+   "article": "MCL 388.1295(2)(b)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20250324150159/https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1295",
+   "quote": "Delete a student's covered information if the K-12 school or school district requests deletion",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of the official legislature page, snapshot 2025-03-24; the live site refused the connection on 2026-12-29."
+  }
+ ],
+ "opinions": [],
+ "none_found": [
+  {
+   "topic": "auto-renewal",
+   "looked_in": [
+    "https://web.archive.org/web/20260127144759/https://legislature.mi.gov/Laws/MCL?objectName=MCL-445-903",
+    "https://web.archive.org/web/20261222235830/https://www.legislature.mi.gov/Laws/MCL?objectName=MCL-445-902"
+   ],
+   "note": "The list of unlawful practices in MCL 445.903 has no automatic renewal rule; the whole code was not searched."
+  },
+  {
+   "topic": "memberships",
+   "looked_in": [
+    "https://web.archive.org/web/20260127144759/https://legislature.mi.gov/Laws/MCL?objectName=MCL-445-903"
+   ],
+   "note": "No health club or studio contract rule appears in the consumer protection act; the whole code was not searched."
+  }
+ ],
+ "not_read": [
+  {
+   "topic": "comprehensive-privacy",
+   "tried": [
+    "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-445-72"
+   ],
+   "why": "Check whether any comprehensive privacy bill passed in 2025-2026 (none was found in earlier searching, which is not proof). The legislature site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "minors-online",
+   "tried": [
+    "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-445-72"
+   ],
+   "why": "Check for social media, app store, age check or design code acts, 2025-2026. The legislature site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "assessments-officer",
+   "tried": [
+    "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-445-72"
+   ],
+   "why": "Check whether any law requires assessments or a privacy officer. The legislature site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "opt-out-signals",
+   "tried": [
+    "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-445-72"
+   ],
+   "why": "No comprehensive act was read, so no browser signal duty could be confirmed either way. The legislature site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "data-brokers",
+   "tried": [
+    "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-445-72"
+   ],
+   "why": "Check for any data broker registration or duties. The legislature site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "ai",
+   "tried": [
+    "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-445-72"
+   ],
+   "why": "Check 2025-2026 acts on chatbots and AI, including those passed in the December 2026 lame duck session. The legislature site refused the connection on 2026-12-29."
+  },
+  {
+   "topic": "contract-capacity",
+   "tried": [
+    "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-600-1403"
+   ],
+   "why": "Read MCL 600.1403 (minor who misrepresents age) and common law on disaffirming contracts; no archive copy was found."
+  }
+ ]
+}

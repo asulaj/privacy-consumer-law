@@ -1,0 +1,1331 @@
+# France
+
+Checked on 2026-12-29. Generated from the data files: do not edit.
+
+Authorities: [Commission nationale de l'informatique et des libertés (CNIL)](https://www.cnil.fr) (data protection (loi 78-17, art. 8)) · [Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF)](https://www.economie.gouv.fr/dgccrf) (consumer protection, online marketing and phone marketing (Code de la consommation, art. L. 522-1)) · [Autorité de régulation de la communication audiovisuelle et numérique (Arcom)](https://www.arcom.fr) (online content, age verification, platforms under the DSA (LCEN, art. 8-1 and 9-2)) · [Autorité nationale des jeux (ANJ)](https://anj.fr) (gambling, games with monetisable digital objects)
+
+**What surprises here**
+
+- Under 15, consent for online services must be given jointly by the child and a parent; this applies to anyone living in France. The under-15 social media ban voted in July 2026 was struck down; a narrower bill was filed on 17 December 2026.
+- Phoning consumers to sell is opt-in since 11 August 2026: consent lasts one year at most, calls are limited in hours and number, and a contract signed after an unlawful call is void.
+- Any contract that can be signed online needs a free online cancellation path starting from « résilier votre contrat »; fixed-term services that renew by themselves need a notice 3 to 1 months before.
+- Digital services: a minimum term of 24 months at most, then 10 days' notice at most.
+- Penal code offences (up to 5 years, 300 000 €) sit beside CNIL fines; email tracking pixels usually need consent.
+- French is required in offers, terms, invoices and advertising.
+
+## authorities
+
+- No national rule found. Not a rule of conduct: the authorities, what each one is in charge of and their sites are in this file's `authorities` list. Looked in: [1](https://www.cnil.fr), [2](https://www.economie.gouv.fr/dgccrf), [3](https://www.arcom.fr)
+
+## consent-age
+
+- A minor may consent alone to processing for information society services from age 15. `europe/fr/loi-n-78-17-informatique-et/45`
+  - Who: Providers of online services offered directly to children, based on consent
+  - Law: Loi n° 78-17 Informatique et Libertés, 45 · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «un mineur peut consentir seul à un traitement de données à caractère personnel en ce qui concerne l'offre directe de services de la société de l'information à compter de l'âge de quinze ans»
+- Under 15, processing based on consent is lawful only if the child and the holder(s) of parental authority consent together. `europe/fr/loi-n-78-17-informatique-et/45#2`
+  - Who: Children under 15
+  - Law: Loi n° 78-17 Informatique et Libertés, 45 · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «Lorsque le mineur est âgé de moins de quinze ans, le traitement n'est licite que si le consentement est donné conjointement par le mineur concerné et le ou les titulaires de l'autorité parentale»
+- Information about processing concerning a child must be written in clear, simple terms the child easily understands. `europe/fr/loi-n-78-17-informatique-et/45#3`
+  - Who: Controllers offering services to children
+  - Law: Loi n° 78-17 Informatique et Libertés, 45 · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «Le responsable de traitement rédige en des termes clairs et simples, aisément compréhensibles par le mineur, les informations et communications relatives au traitement qui le concerne»
+- Data collected from a child under 15 must be explained to the child (GDPR art. 13 information) in clear, easily accessible language. `europe/fr/loi-n-78-17-informatique-et/48`
+  - Who: Any controller collecting data from under-15s
+  - Law: Loi n° 78-17 Informatique et Libertés, 48 · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «lorsque les données à caractère personnel sont collectées auprès d'un mineur de moins de quinze ans, le responsable de traitement transmet au mineur les informations mentionnées à l'article 13 de ce règlement dans un langage clair et facilement accessible»
+- French choices left open by the GDPR, such as consent at 15, apply when the person lives in France, even if the business is not established there. `europe/fr/loi-n-78-17-informatique-et/3-II`
+  - Who: Foreign apps and shops with users in France
+  - Law: Loi n° 78-17 Informatique et Libertés, 3 II · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «s'appliquent dès lors que la personne concernée réside en France, y compris lorsque le responsable de traitement n'est pas établi en France»
+  - Note: Exception for journalism and freedom of expression: the law of the controller's country applies.
+
+## contract-capacity
+
+- Age of majority is 18. `europe/fr/code-civil/414`
+  - Who: Everyone
+  - Law: Code civil, 414 · [private copy of the text](https://codes.droit.org/PDF/Code%20civil.pdf), read 2026-12-29
+  - «La majorité est fixée à dix-huit ans accomplis ; à cet âge, chacun est capable d'exercer les droits dont il a la jouissance»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Non-emancipated minors lack capacity to contract, within the limits set by law. `europe/fr/code-civil/1146`
+  - Who: Under 18
+  - Law: Code civil, 1146 · [private copy of the text](https://codes.droit.org/PDF/Code%20civil.pdf), read 2026-12-29
+  - «Sont incapables de contracter, dans la mesure définie par la loi : 1° Les mineurs non émancipés»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- A minor may alone carry out everyday acts allowed by law or custom, if concluded on normal terms. `europe/fr/code-civil/1148`
+  - Who: Minors
+  - Law: Code civil, 1148 · [private copy of the text](https://codes.droit.org/PDF/Code%20civil.pdf), read 2026-12-29
+  - «Toute personne incapable de contracter peut néanmoins accomplir seule les actes courants autorisés par la loi ou l'usage, pourvu qu'ils soient conclus à des conditions normales»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Everyday acts of a minor can still be annulled if the minor loses out (lésion), unless this results from an unforeseeable event. A false declaration of majority does not prevent annulment. A minor cannot undo commitments made in the exercise of their own profession. `europe/fr/code-civil/1149`
+  - Who: Traders contracting with minors, including via self-declared age
+  - Law: Code civil, 1149 · [private copy of the text](https://codes.droit.org/PDF/Code%20civil.pdf), read 2026-12-29
+  - «Les actes courants accomplis par le mineur peuvent être annulés pour simple lésion. … La simple déclaration de majorité faite par le mineur ne fait pas obstacle à l'annulation»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- The capable party can block annulment by proving the act was useful to the minor and not disadvantageous, or benefited them; the limitation period runs from majority or emancipation. `europe/fr/code-civil/1151-and-1152`
+  - Who: Traders contracting with minors
+  - Law: Code civil, 1151 and 1152 · [private copy of the text](https://codes.droit.org/PDF/Code%20civil.pdf), read 2026-12-29
+  - «Le contractant capable peut faire obstacle à l'action en nullité engagée contre lui en établissant que l'acte était utile à la personne protégée et exempt de lésion ou qu'il a profité à celle-ci»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- A minor aged 16 or over can be emancipated by the judge at the parents' request and then contracts like an adult, with some limits. `europe/fr/code-civil/413-2`
+  - Who: Traders contracting with 16-17 year olds
+  - Law: Code civil, 413-2 · [private copy of the text](https://codes.droit.org/PDF/Code%20civil.pdf), read 2026-12-29
+  - «Le mineur, même non marié, pourra être émancipé lorsqu'il aura atteint l'âge de seize ans révolus»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+
+## minors-online
+
+- On request, erase without delay data an online service collected when the person was a minor, and take reasonable steps to tell other controllers holding it. No answer within one month lets the person go to the CNIL, which decides within three weeks. `europe/fr/loi-n-78-17-informatique-et/51-II`
+  - Who: Online service providers
+  - Law: Loi n° 78-17 Informatique et Libertés, 51 II · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «le responsable du traitement est tenu d'effacer dans les meilleurs délais les données à caractère personnel qui ont été collectées dans le cadre de l'offre de services de la société de l'information lorsque la personne concernée était mineure»
+- In certain health research (interventional research with minimal risk, non-interventional research, public-interest studies), minors aged 15 or over may object to their parents accessing their data and then receive the information and exercise their rights alone. `europe/fr/loi-n-78-17-informatique-et/70`
+  - Who: Health research, studies and evaluations
+  - Law: Loi n° 78-17 Informatique et Libertés, 70 · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «le mineur âgé de quinze ans ou plus peut s'opposer à ce que les titulaires de l'exercice de l'autorité parentale aient accès aux données le concernant»
+- A blanket ban on social networks for under-15s was struck down before promulgation: it covered every service whatever its risks, gave parents no say and did not frame age checks. It is not law. **[no longer in force]** `europe/fr/loi-visant-a-proteger-les/Conseil-constitutionnel-décision-2026-911-DC-art.-1`
+  - Who: Social networks, under-15s
+  - Law: Loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (now loi 2026-813, without art. 1), Conseil constitutionnel, décision 2026-911 DC, art. 1 · [court](https://www.conseil-constitutionnel.fr/decision/2026/2026911DC.htm), read 2026-12-29
+  - «L'article 1 er de la loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux est contraire à la Constitution»
+  - Note: Never entered into force. The rest was promulgated as loi 2026-813 of 24 August 2026 and does not regulate social networks. A new, narrower bill is pending (see n° 3668).
+- Proposal only. Under-15s would be barred from social networks with listed risky features (autoplay, endless scroll, contact by or suggestion of strangers, re-engagement notifications). Parents could authorise a child of 13 or 14. Contracts in breach would be void. **[proposal]** `europe/fr/projet-de-loi-encadrant-l-acces/n°-3668-single-article-(new-LCEN-art.-6-9)`
+  - Who: Social networks run by online platforms; not encyclopedias, educational or non-profit sharing services
+  - Law: Projet de loi encadrant l'accès des mineurs aux réseaux sociaux, n° 3668, single article (new LCEN art. 6-9) · [official text](https://www.assemblee-nationale.fr/dyn/opendata/PRJLANR5L17B3668.html), read 2026-12-29
+  - «L’accès à un service de réseaux sociaux en ligne fourni par une plateforme en ligne est interdit aux mineurs de moins de quinze ans lorsque, en raison de ses fonctionnalités, il présente un risque pour leur vie privée, leur sûreté ou leur sécurité»
+  - Note: Government bill filed 17 December 2026, not yet voted. As drafted: from 1 April 2027, existing accounts four months later, ending at the latest on 31 December 2028.
+- Pornographic content offered online must not be accessible to minors. Sites must verify age with a system meeting Arcom's standard, including at least one « double anonymity » option; a self-declared age is not enough. `europe/fr/loi-n-2004-575-lcen-art-10-arcom/Arcom-référentiel-9-October-2024`
+  - Who: Publishers of pornographic content and video-sharing platforms
+  - Law: Loi n° 2004-575 (LCEN), art. 10; Arcom référentiel, Arcom référentiel, 9 October 2024 · [authority](https://www.arcom.fr/sites/default/files/2024-10/Arcom-Referentiel-technique-sur-la-verification-de-age-pour-la-protection-des-mineurs-contre-la-pornographie-en-ligne.pdf), read 2026-12-29
+  - «devront proposer à leurs utilisateurs au moins un dispositif de vérification de l'âge conforme aux standards de protection de la vie privée en « double anonymat »»
+  - Note: The standard also asks for a check at each visit. The consolidated articles 10 and 10-1 LCEN (fines, blocking) were not opened. See also Code pénal art. 227-24.
+- Devices giving access to online content harmful to minors must ship with an accessible parental control, offered at first start-up, free of charge. `europe/fr/code-des-postes-et-des/L.-34-9-3`
+  - Who: Makers of connected terminals, OS providers, distributors
+  - Law: Code des postes et des communications électroniques, L. 34-9-3 · [private copy of the text](https://codes.droit.org/PDF/Code%20des%20postes%20et%20des%20communications%20%C3%A9lectroniques.pdf), read 2026-12-29
+  - «sont équipés d'un dispositif aisément accessible et compréhensible permettant à leurs utilisateurs de restreindre ou de contrôler l'accès de telles personnes à ces services et contenus»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Data of minors collected when parental control is activated may never be used commercially (marketing, profiling, targeted ads), even after majority. `europe/fr/code-des-postes-et-des/L.-34-9-3-I`
+  - Who: Makers, OS providers
+  - Law: Code des postes et des communications électroniques, L. 34-9-3 I · [private copy of the text](https://codes.droit.org/PDF/Code%20des%20postes%20et%20des%20communications%20%C3%A9lectroniques.pdf), read 2026-12-29
+  - «ne doivent pas, y compris après la majorité des intéressés, être utilisées à des fins commerciales, telles que le marketing direct, le profilage et la publicité ciblée sur le comportement»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Both parents jointly protect a minor child's image rights and involve the child according to age and maturity (relevant to posting children's photos). `europe/fr/code-civil/372-1`
+  - Who: Parents; services publishing children's images
+  - Law: Code civil, 372-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20civil.pdf), read 2026-12-29
+  - «Les parents protègent en commun le droit à l'image de leur enfant mineur, dans le respect du droit à la vie privée mentionné à l'article 9»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Under 16, an employer whose activity is making videos featuring a child for paid distribution on online platforms needs prior individual administrative authorisation. `europe/fr/code-du-travail/L.-7124-1-5°`
+  - Who: Child influencers and their producers
+  - Law: Code du travail, L. 7124-1 5° · [private copy of the text](https://codes.droit.org/PDF/Code%20du%20travail.pdf), read 2026-12-29
+  - «Par un employeur dont l'activité consiste à réaliser des enregistrements audiovisuels dont le sujet principal est un enfant de moins de seize ans, en vue d'une diffusion à titre lucratif sur un service de plateforme en ligne»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Advertising that directly exhorts children to buy, or to persuade adults to buy for them, is an aggressive commercial practice. `europe/fr/code-de-la-consommation/L.-121-7-5°`
+  - Who: All advertisers (transposes the UCPD blacklist)
+  - Law: Code de la consommation, L. 121-7 5° · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Dans une publicité, d'inciter directement les enfants à acheter ou à persuader leurs parents ou d'autres adultes de leur acheter le produit faisant l'objet de la publicité»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Online platforms established in France: CNIL enforces the DSA ban on ads to minors based on profiling. `europe/fr/loi-n-78-17-informatique-et/124-5`
+  - Who: Online platforms with main establishment in France
+  - Law: Loi n° 78-17 Informatique et Libertés, 124-5 · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «à l'interdiction de la présentation aux mineurs de publicités fondées sur le profilage»
+  - Note: Also covers ad transparency and no ads profiled on special categories.
+- Games with monetisable digital objects (JONUM) are not open to minors. `europe/fr/loi-n-2024-449-sren-art-40-41/ANJ-FAQ`
+  - Who: Operators of JONUM (web3-style games with tradeable rewards)
+  - Law: Loi n° 2024-449 (SREN), art. 40-41, ANJ FAQ · [authority](https://anj.fr/foire-aux-questions/jonum), read 2026-12-29
+  - «L’accès des mineurs à un jeu à objets numériques monétisables (JONUM) n'est pas autorisé en France»
+  - Note: Experimental regime; the law itself was not opened.
+- Making violent, pornographic or gravely degrading content visible to a minor is a crime (3 years, 75 000 €), even if the minor clicked « I am 18 ». `europe/fr/code-penal/227-24`
+  - Who: Any publisher or platform
+  - Law: Code pénal, 227-24 · [private copy of the text](https://codes.droit.org/PDF/Code%20p%C3%A9nal.pdf), read 2026-12-29
+  - «y compris si l'accès d'un mineur aux messages mentionnés au premier alinéa résulte d'une simple déclaration de celui-ci indiquant qu'il est âgé d'au moins dix-huit ans»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- **Not read.** Articles 10 and 10-1 of the LCEN (age checks on pornographic sites: formal notice, fines, blocking) are missing from the consolidated copy that can be opened; Légifrance answers 403.
+- *Opinion, not law.* Does the 14 August 2026 censure of the under-15 social media ban leave room for a new restriction? Marina Carrier (Avocat, 2026-08-17): It ties social network access to freedom of communication, so any future restriction must be justified precisely; age checks raise a separate privacy problem for all users, adults included. [Accès aux réseaux sociaux et liberté constitutionnelle de communication : quelles conséquences après la décision du 14 août 2026 ?](https://www.village-justice.com/articles/acces-aux-reseaux-sociaux-liberte-constitutionnelle-communication-quelles,58665.html)
+
+## dpo
+
+- No national headcount or sector threshold: a DPO is designated only under the conditions of GDPR art. 37. `europe/fr/loi-n-78-17-informatique-et/57`
+  - Who: All controllers and processors
+  - Law: Loi n° 78-17 Informatique et Libertés, 57 · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «Ils désignent un délégué à la protection des données dans les conditions prévues par la section 4 du chapitre IV du même règlement»
+- Appointment, replacement and end of a DPO are notified to the CNIL only through its online service. `europe/fr/cnil-procedure-gdpr-art-37-7/CNIL-désigner-un-DPO`
+  - Who: Organisations appointing a DPO
+  - Law: CNIL procedure (GDPR art. 37(7)), CNIL, désigner un DPO · [authority](https://www.cnil.fr/fr/designation-dpo), read 2026-12-29
+  - «La désignation d’un DPO, son remplacement ou la déclaration de la fin de ses missions se font exclusivement depuis le téléservice dédié»
+
+## special-data
+
+- Health-data processing inside this special section may be carried out only for a public-interest purpose. The section does not cover care, nor processing based on explicit consent or on GDPR art. 9(2)(c) to (f): see art. 65. `europe/fr/loi-n-78-17-informatique-et/66-I-and-65`
+  - Who: Health databases, research and studies that cannot rely on explicit consent or another excluded ground
+  - Law: Loi n° 78-17 Informatique et Libertés, 66 I and 65 · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «Les traitements relevant de la présente section ne peuvent être mis en œuvre qu'en considération de la finalité d'intérêt public qu'ils présentent»
+- Only for health processing that stays in this section (see art. 65): send the CNIL a declaration of conformity to its reference framework, or get its authorisation. The CNIL decides in two months, extendable once; silence means yes, unless a required prior opinion was not clearly favourable. `europe/fr/loi-n-78-17-informatique-et/66-II-III-and-V`
+  - Who: Health databases, research and studies in section 3
+  - Law: Loi n° 78-17 Informatique et Libertés, 66 II, III and V · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «Les traitements mentionnés au I qui ne sont pas conformes à un référentiel mentionné au II ne peuvent être mis en œuvre qu'après autorisation de la Commission nationale de l'informatique et des libertés»
+- Care, diagnosis and health-service management processing is allowed when run by a health professional or someone bound by professional secrecy. `europe/fr/loi-n-78-17-informatique-et/44-1°`
+  - Who: Health professionals and secrecy-bound persons
+  - Law: Loi n° 78-17 Informatique et Libertés, 44 1° · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «mis en œuvre par un membre d'une profession de santé, ou par une autre personne à laquelle s'impose en raison de ses fonctions l'obligation de secret professionnel»
+- Employers may process biometrics only as strictly needed to control access to workplaces and work devices, following CNIL model regulations. `europe/fr/loi-n-78-17-informatique-et/44-4°`
+  - Who: Employers and administrations
+  - Law: Loi n° 78-17 Informatique et Libertés, 44 4° · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «portent sur des données biométriques strictement nécessaires au contrôle de l'accès aux lieux de travail ainsi qu'aux appareils et aux applications utilisés»
+- Research needing genetic characteristics requires prior informed and express consent. `europe/fr/loi-n-78-17-informatique-et/75`
+  - Who: Health research
+  - Law: Loi n° 78-17 Informatique et Libertés, 75 · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «Dans le cas où la recherche nécessite l'examen des caractéristiques génétiques, le consentement éclairé et exprès des personnes concernées doit être obtenu préalablement»
+- Criminal-offence data may be processed only by the listed bodies (courts, public authorities, justice auxiliaries, parties preparing litigation, rights societies, court-data reusers). `europe/fr/loi-n-78-17-informatique-et/46`
+  - Who: All private businesses, e.g. no general background-check databases
+  - Law: Loi n° 78-17 Informatique et Libertés, 46 · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «Les traitements de données à caractère personnel relatives aux condamnations pénales, aux infractions ou aux mesures de sûreté connexes ne peuvent être effectués que par»
+- Use of the national identification number (NIR/social security number) is limited to categories of controllers and purposes fixed by decree. `europe/fr/loi-n-78-17-informatique-et/30`
+  - Who: Any controller holding French social security numbers
+  - Law: Loi n° 78-17 Informatique et Libertés, 30 · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «détermine les catégories de responsables de traitement et les finalités de ces traitements au vu desquelles ces derniers peuvent être mis en œuvre lorsqu'ils portent sur des données comportant le numéro d'inscription»
+- The special health-data regime (public interest, CNIL framework or authorisation) does not apply to care, nor to processing based on explicit consent or on GDPR art. 9(2)(c) to (f). A wellness or fitness app relying on explicit consent stays under the GDPR alone. `europe/fr/loi-n-78-17-informatique-et/65-1°`
+  - Who: Health, wellness and fitness apps, gyms
+  - Law: Loi n° 78-17 Informatique et Libertés, 65 1° · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «Les traitements relevant du 1° de l'article 44 de la présente loi et des a et c à f du 2 de l'article 9 du règlement (UE) 2016/679»
+  - Note: Applies the wording of the exception; the second sentence of the rule is our example.
+
+## dpia-list
+
+- A DPIA is required for large-scale location data processing, e.g. a mobile app collecting users' location. `europe/fr/cnil-list-of-processing/list-entry`
+  - Who: Controllers meeting the listed type
+  - Law: CNIL list of processing requiring a DPIA (délibération n° 2018-327), list entry · [authority](https://www.cnil.fr/sites/cnil/files/atoms/files/liste-traitements-aipd-requise.pdf), read 2026-12-29
+  - «Traitements de données de localisation à large échelle»
+  - Note: List is not exhaustive; GDPR art. 35(1) criteria still apply.
+- A DPIA is required for profiling that can exclude someone from a contract, or suspend or end it. `europe/fr/cnil-list-of-processing/list-entry#2`
+  - Who: Controllers meeting the listed type
+  - Law: CNIL list of processing requiring a DPIA (délibération n° 2018-327), list entry · [authority](https://www.cnil.fr/sites/cnil/files/atoms/files/liste-traitements-aipd-requise.pdf), read 2026-12-29
+  - «Traitements impliquant le profilage des personnes pouvant aboutir à leur exclusion du bénéfice d’un contrat ou à la suspension voire à la rupture de celui-ci»
+  - Note: List is not exhaustive; GDPR art. 35(1) criteria still apply.
+- A DPIA is required for profiling that uses data from external sources (e.g. data brokers, personalised advertising). `europe/fr/cnil-list-of-processing/list-entry#3`
+  - Who: Controllers meeting the listed type
+  - Law: CNIL list of processing requiring a DPIA (délibération n° 2018-327), list entry · [authority](https://www.cnil.fr/sites/cnil/files/atoms/files/liste-traitements-aipd-requise.pdf), read 2026-12-29
+  - «Traitements de profilage faisant appel à des données provenant de sources externes»
+  - Note: List is not exhaustive; GDPR art. 35(1) criteria still apply.
+- A DPIA is required for biometric identification where vulnerable people (pupils, elderly, patients) are among those identified. `europe/fr/cnil-list-of-processing/list-entry#4`
+  - Who: Controllers meeting the listed type
+  - Law: CNIL list of processing requiring a DPIA (délibération n° 2018-327), list entry · [authority](https://www.cnil.fr/sites/cnil/files/atoms/files/liste-traitements-aipd-requise.pdf), read 2026-12-29
+  - «Traitements de données biométriques aux fins d'identifier une personne physique de manière unique»
+  - Note: List is not exhaustive; GDPR art. 35(1) criteria still apply.
+- A DPIA is required for constant monitoring of employees' activity. `europe/fr/cnil-list-of-processing/list-entry#5`
+  - Who: Controllers meeting the listed type
+  - Law: CNIL list of processing requiring a DPIA (délibération n° 2018-327), list entry · [authority](https://www.cnil.fr/sites/cnil/files/atoms/files/liste-traitements-aipd-requise.pdf), read 2026-12-29
+  - «Traitements ayant pour finalité de surveiller de manière constante l’activité des employés concernés»
+  - Note: List is not exhaustive; GDPR art. 35(1) criteria still apply.
+- A DPIA is required for health-data processing by health or care establishments and for health-data warehouses, and for research on vulnerable people's genetic data. `europe/fr/cnil-list-of-processing/list-entry-health-data`
+  - Who: Clinics, hospitals, care homes, health-data warehouses
+  - Law: CNIL list of processing requiring a DPIA (délibération n° 2018-327), list entry, health data · [authority](https://www.cnil.fr/sites/cnil/files/atoms/files/liste-traitements-aipd-requise.pdf), read 2026-12-29
+  - «Traitements de données de santé mis en œuvre par les établissements de santé»
+  - Note: List is not exhaustive; GDPR art. 35(1) criteria still apply.
+- A DPIA is required for profiling staff or candidates, for example an algorithm that helps recruitment. `europe/fr/cnil-list-of-processing/list-entry-HR-profiling`
+  - Who: Employers, recruitment tools
+  - Law: CNIL list of processing requiring a DPIA (délibération n° 2018-327), list entry, HR profiling · [authority](https://www.cnil.fr/sites/cnil/files/atoms/files/liste-traitements-aipd-requise.pdf), read 2026-12-29
+  - «traitement visant à faciliter le recrutement, notamment»
+  - Note: List is not exhaustive; GDPR art. 35(1) criteria still apply.
+- No DPIA is needed for ordinary HR processing (pay, training, expenses, working time) by organisations with fewer than 250 staff, without profiling. `europe/fr/cnil-list-of-processing-that/exempt-list-HR`
+  - Who: Small and medium employers
+  - Law: CNIL list of processing that needs no DPIA (GDPR art. 35(5)), exempt list, HR · [authority](https://www.cnil.fr/sites/cnil/files/atoms/files/liste-traitements-aipd-non-requise.pdf), read 2026-12-29
+  - «gestion du personnel des organismes qui emploient moins de 250 personnes, à l’exception du recours au profilage»
+- No DPIA is needed when a non-profit body manages its members and donors for its usual activities, if the data are not sensitive. `europe/fr/cnil-list-of-processing-that/exempt-list-associations`
+  - Who: Clubs, associations, foundations
+  - Law: CNIL list of processing that needs no DPIA (GDPR art. 35(5)), exempt list, associations · [authority](https://www.cnil.fr/sites/cnil/files/atoms/files/liste-traitements-aipd-non-requise.pdf), read 2026-12-29
+  - «Traitements mis en œuvre par une association, une fondation ou toute autre institution sans but lucratif pour la gestion de ses membres et de ses donateurs dans le cadre de ses activités habituelles»
+- No DPIA is needed for badge access control and working-time clocks without biometrics, when no sensitive data are revealed. `europe/fr/cnil-list-of-processing-that/exempt-list-badges`
+  - Who: Employers, gyms and other premises with badges
+  - Law: CNIL list of processing that needs no DPIA (GDPR art. 35(5)), exempt list, badges · [authority](https://www.cnil.fr/sites/cnil/files/atoms/files/liste-traitements-aipd-non-requise.pdf), read 2026-12-29
+  - «Traitements mis en œuvre aux seules fins de gestion des contrôles d’accès physiques et des horaires pour le calcul du temps de travail, en dehors de tout dispositif biométrique»
+
+## employees
+
+- Restrictions on employees' rights and freedoms must be justified by the task and proportionate. `europe/fr/code-du-travail/L.-1121-1`
+  - Who: Employers
+  - Law: Code du travail, L. 1121-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20du%20travail.pdf), read 2026-12-29
+  - «Nul ne peut apporter aux droits des personnes et aux libertés individuelles et collectives de restrictions qui ne seraient pas justifiées par la nature de la tâche à accomplir ni proportionnées au but recherché»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- No personal information about an employee may be collected by a device not previously made known to them. `europe/fr/code-du-travail/L.-1222-4`
+  - Who: Employers
+  - Law: Code du travail, L. 1222-4 · [private copy of the text](https://codes.droit.org/PDF/Code%20du%20travail.pdf), read 2026-12-29
+  - «Aucune information concernant personnellement un salarié ne peut être collectée par un dispositif qui n'a pas été porté préalablement à sa connaissance»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Job applicants must be told in advance about recruitment methods and tools used on them; methods must be relevant. `europe/fr/code-du-travail/L.-1221-8`
+  - Who: Recruiters
+  - Law: Code du travail, L. 1221-8 · [private copy of the text](https://codes.droit.org/PDF/Code%20du%20travail.pdf), read 2026-12-29
+  - «Le candidat à un emploi est expressément informé, préalablement à leur mise en oeuvre, des méthodes et techniques d'aide au recrutement utilisées à son égard»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- The works council (CSE) must be informed and consulted before introducing means of monitoring employee activity. `europe/fr/code-du-travail/L.-2312-38`
+  - Who: Companies with a CSE
+  - Law: Code du travail, L. 2312-38 · [private copy of the text](https://codes.droit.org/PDF/Code%20du%20travail.pdf), read 2026-12-29
+  - «Le comité est informé et consulté, préalablement à la décision de mise en œuvre dans l'entreprise, sur les moyens ou les techniques permettant un contrôle de l'activité des salariés»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- No personal information on a job candidate may be collected by a device not made known to them beforehand. `europe/fr/code-du-travail/L.-1221-9`
+  - Who: Recruiters, recruitment tools
+  - Law: Code du travail, L. 1221-9 · [private copy of the text](https://codes.droit.org/PDF/Code%20du%20travail.pdf), read 2026-12-29
+  - «Aucune information concernant personnellement un candidat à un emploi ne peut être collectée par un dispositif qui n'a pas été porté préalablement à sa connaissance»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Employees must be told beforehand about the methods used to assess them; the results are confidential and the methods must be relevant. `europe/fr/code-du-travail/L.-1222-3`
+  - Who: Employers, performance tools
+  - Law: Code du travail, L. 1222-3 · [private copy of the text](https://codes.droit.org/PDF/Code%20du%20travail.pdf), read 2026-12-29
+  - «Le salarié est expressément informé, préalablement à leur mise en oeuvre, des méthodes et techniques d'évaluation professionnelles mises en oeuvre à son égard»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+
+## deceased
+
+- Data rights end at death, but anyone can set directives on keeping, erasing and communicating their data after death, registered with a CNIL-certified trusted third party or with the controller. `europe/fr/loi-n-78-17-informatique-et/84-85`
+  - Who: Everyone
+  - Law: Loi n° 78-17 Informatique et Libertés, 84-85 · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «Toute personne peut définir des directives relatives à la conservation, à l'effacement et à la communication de ses données à caractère personnel après son décès»
+- Specific directives registered with a controller need specific consent; accepting the general terms is not enough. Clauses limiting these rights are void. `europe/fr/loi-n-78-17-informatique-et/85-I`
+  - Who: Online services
+  - Law: Loi n° 78-17 Informatique et Libertés, 85 I · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «Elles font l'objet du consentement spécifique de la personne concernée et ne peuvent résulter de la seule approbation par celle-ci des conditions générales d'utilisation»
+- Without directives, heirs may access the data needed to settle the estate, receive digital goods and family memories, have accounts closed, object to further processing or have data updated. The controller proves it did so, free of charge. `europe/fr/loi-n-78-17-informatique-et/85-II`
+  - Who: Heirs; controllers
+  - Law: Loi n° 78-17 Informatique et Libertés, 85 II · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «les héritiers peuvent faire procéder à la clôture des comptes utilisateurs du défunt, s'opposer à la poursuite des traitements de données à caractère personnel le concernant ou faire procéder à leur mise à jour»
+- Every online public communication service must tell users what happens to their data at death and let them choose whether it goes to a third party they name. `europe/fr/loi-n-78-17-informatique-et/85-III`
+  - Who: All websites and apps
+  - Law: Loi n° 78-17 Informatique et Libertés, 85 III · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «Tout prestataire d'un service de communication au public en ligne informe l'utilisateur du sort des données qui le concernent à son décès et lui permet de choisir de communiquer ou non ses données à un tiers qu'il désigne»
+- When data are collected, the person must be told of the right to set directives on their data after death, unless they already know. `europe/fr/loi-n-78-17-informatique-et/48#2`
+  - Who: All controllers
+  - Law: Loi n° 78-17 Informatique et Libertés, 48 · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «du droit de définir des directives relatives au sort de ses données à caractère personnel après sa mort»
+
+## privacy-sanctions
+
+- CNIL may impose fines up to 10 M€ or 2 %, rising to 20 M€ or 4 % of worldwide turnover for the graver GDPR breaches, and daily penalties up to 100 000 €. `europe/fr/loi-n-78-17-informatique-et/20-IV`
+  - Who: Controllers and processors (fines do not apply to the State)
+  - Law: Loi n° 78-17 Informatique et Libertés, 20 IV · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «une amende administrative ne pouvant excéder 10 millions d'euros ou, s'agissant d'une entreprise, 2 % du chiffre d'affaires annuel mondial total»
+- Simplified procedure for straightforward cases: fine up to 20 000 € (100 000 € if worldwide turnover above 50 M€) and daily penalty 100 € (500 €). `europe/fr/loi-n-78-17-informatique-et/22-1`
+  - Who: Simple, settled cases
+  - Law: Loi n° 78-17 Informatique et Libertés, 22-1 · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «Lorsque le chiffre d'affaires annuel mondial total de l'exercice précédent du responsable de traitement est supérieur à 50 millions d'euros, ces montants sont portés, respectivement, à 100 000 euros d'amende»
+- Collecting personal data by fraudulent, unfair or unlawful means is a crime: up to 5 years and 300 000 €. `europe/fr/code-penal/226-18`
+  - Who: Anyone
+  - Law: Code pénal, 226-18 · [private copy of the text](https://codes.droit.org/PDF/Code%20p%C3%A9nal.pdf), read 2026-12-29
+  - «Le fait de collecter des données à caractère personnel par un moyen frauduleux, déloyal ou illicite est puni de cinq ans d'emprisonnement et de 300 000 euros d'amende»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Processing for marketing despite the person's objection is a crime: up to 5 years and 300 000 €. `europe/fr/code-penal/226-18-1`
+  - Who: Marketers
+  - Law: Code pénal, 226-18-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20p%C3%A9nal.pdf), read 2026-12-29
+  - «malgré l'opposition de cette personne, lorsque ce traitement répond à des fins de prospection, notamment commerciale»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Storing health, sexual-orientation, gender-identity, religious, political, ethnic or union data without express consent, or data on offences and convictions, outside the cases allowed by law, is a crime (5 years, 300 000 €). `europe/fr/code-penal/226-19`
+  - Who: Anyone processing such data
+  - Law: Code pénal, 226-19 · [private copy of the text](https://codes.droit.org/PDF/Code%20p%C3%A9nal.pdf), read 2026-12-29
+  - «de mettre ou de conserver en mémoire informatisée, sans le consentement exprès de l'intéressé, des données à caractère personnel qui, directement ou indirectement, font apparaître les origines raciales ou ethniques»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Processing, even by negligence, without the required formalities is a crime: 5 years, 300 000 €. `europe/fr/code-penal/226-16`
+  - Who: Controllers
+  - Law: Code pénal, 226-16 · [private copy of the text](https://codes.droit.org/PDF/Code%20p%C3%A9nal.pdf), read 2026-12-29
+  - «Le fait, y compris par négligence, de procéder ou de faire procéder à des traitements de données à caractère personnel sans qu'aient été respectées les formalités préalables»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Keeping data beyond the period fixed by law or declared to the CNIL is a crime: 5 years, 300 000 €. `europe/fr/code-penal/226-20`
+  - Who: Controllers
+  - Law: Code pénal, 226-20 · [private copy of the text](https://codes.droit.org/PDF/Code%20p%C3%A9nal.pdf), read 2026-12-29
+  - «Le fait de conserver des données à caractère personnel au-delà de la durée prévue par la loi ou le règlement»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- A single group action regime covers every sector, data breaches included: approved associations may seek cessation and damages; representative trade unions may act on employees' data. It applies to actions started since the law was published on 2 May 2025. `europe/fr/loi-n-2025-391-art-16/16-I-C`
+  - Who: Group actions against any professional, including data breaches
+  - Law: Loi n° 2025-391, art. 16, 16 I C · [private copy of the text](https://aida.ineris.fr/sites/aida/files/2025-05/Loi%202025-391%20du%2030%20avril%202025_0.pdf), read 2026-12-29
+  - «L’action de groupe peut être exercée par les organisations syndicales représentatives … En matière de protection des données personnelles»
+  - Note: Official Journal copy hosted on a private site. It repealed art. 37 of loi 78-17; the CNIL consolidated page still shows the old art. 37.
+- Associations declared for two years with 24 months of real activity may bring a group action that only seeks cessation, without an approval. `europe/fr/loi-n-2025-391-art-16/16-I-C-1`
+  - Who: Non-profit associations
+  - Law: Loi n° 2025-391, art. 16, 16 I C 1 · [private copy of the text](https://aida.ineris.fr/sites/aida/files/2025-05/Loi%202025-391%20du%2030%20avril%202025_0.pdf), read 2026-12-29
+  - «L’action de groupe qui tend à la seule cessation du manquement peut également être exercée par les associations à but non lucratif régulièrement déclarées depuis deux ans au moins»
+  - Note: Official Journal copy hosted on a private site.
+- A person may mandate a listed association to file complaints and exercise their rights under GDPR arts. 77-79 and 82. `europe/fr/loi-n-78-17-informatique-et/38`
+  - Who: Data subjects
+  - Law: Loi n° 78-17 Informatique et Libertés, 38 · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «Toute personne peut mandater une association ou une organisation mentionnée au IV de l'article 37»
+  - Note: Loi 2025-391 repealed art. 37, to which this quote refers; the CNIL page still shows the older wording. The right to mandate a non-profit body also follows from GDPR art. 80(1).
+- Processing without the GDPR security, privacy-by-design or record-keeping measures (arts. 24, 25, 30, 32) is a crime: up to 5 years and 300 000 €. `europe/fr/code-penal/226-17`
+  - Who: Controllers and processors
+  - Law: Code pénal, 226-17 · [private copy of the text](https://codes.droit.org/PDF/Code%20p%C3%A9nal.pdf), read 2026-12-29
+  - «sans mettre en oeuvre les mesures prescrites aux articles 24,25,30 et 32 du règlement (UE) 2016/679 du 27 avril 2016»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Not notifying a data breach to the CNIL or to the people concerned when required is a crime: up to 5 years and 300 000 €. Same for a processor that does not tell its controller. `europe/fr/code-penal/226-17-1`
+  - Who: Controllers and processors
+  - Law: Code pénal, 226-17-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20p%C3%A9nal.pdf), read 2026-12-29
+  - «de ne pas procéder à la notification d'une violation de données à caractère personnel à la Commission nationale de l'informatique et des libertés ou à l'intéressé»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Using the national identification (social security) number outside the authorised cases is a crime: up to 5 years and 300 000 €. `europe/fr/code-penal/226-16-1`
+  - Who: Anyone storing social security numbers
+  - Law: Code pénal, 226-16-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20p%C3%A9nal.pdf), read 2026-12-29
+  - «incluant parmi les données sur lesquelles il porte le numéro d'inscription des personnes au répertoire national d'identification des personnes physiques»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Sending personal data outside the EU against GDPR chapter V is a crime: up to 5 years and 300 000 €. `europe/fr/code-penal/226-22-1`
+  - Who: Exporters of data
+  - Law: Code pénal, 226-22-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20p%C3%A9nal.pdf), read 2026-12-29
+  - «Le fait de procéder ou de faire procéder à un transfert de données à caractère personnel faisant l'objet ou destinées à faire l'objet d'un traitement vers un Etat n'appartenant pas à l'Union européenne»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Recording private words, the image of someone in a private place, or anyone's location without consent is a crime (1 year, 45 000 €). For a minor, the parents consent. `europe/fr/code-penal/226-1`
+  - Who: Apps recording sound, image or location
+  - Law: Code pénal, 226-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20p%C3%A9nal.pdf), read 2026-12-29
+  - «En captant, enregistrant ou transmettant, par quelque moyen que ce soit, la localisation en temps réel ou en différé d'une personne sans le consentement de celle-ci»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+
+## cookies
+
+- Reading or writing on a user's device needs clear prior information and consent, except purely for communication or strictly necessary for a service the user expressly requested. `europe/fr/loi-n-78-17-informatique-et/82`
+  - Who: Any website, app or connected device
+  - Law: Loi n° 78-17 Informatique et Libertés, 82 · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «Ces accès ou inscriptions ne peuvent avoir lieu qu'à condition que l'abonné ou la personne utilisatrice ait exprimé, après avoir reçu cette information, son consentement»
+- Exemption from consent: trackers whose sole purpose is enabling communication, or strictly necessary for a service the user asked for. `europe/fr/loi-n-78-17-informatique-et/82#2`
+  - Who: All publishers
+  - Law: Loi n° 78-17 Informatique et Libertés, 82 · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «est strictement nécessaire à la fourniture d'un service de communication en ligne à la demande expresse de l'utilisateur»
+- Refusing trackers must be as simple as accepting them; continuing to browse is not consent; the business must be able to prove consent. `europe/fr/loi-78-17-art-82-as-explained-by/82`
+  - Who: Websites of businesses
+  - Law: Loi 78-17 art. 82 as explained by the government (verified 13 October 2026), 82 · [authority](https://entreprendre.service-public.gouv.fr/vosdroits/F31228), read 2026-12-29
+  - «Le refus doit être aussi simple que l’acceptation . La simple poursuite de la navigation, sans action exprimant un accord, ne constitue pas un consentement valable»
+  - Note: Government business guide; follows the CNIL guidelines and recommendation.
+- Audience measurement is exempt from consent only if used strictly to measure the publisher's own site or app, without cross-matching, sharing non-anonymous data or tracking across sites. `europe/fr/cnil-position-on-audience/guidance`
+  - Who: Analytics on websites and apps
+  - Law: CNIL position on audience measurement (art. 82), guidance · [authority](https://www.cnil.fr/fr/cookies-solutions-pour-les-outils-de-mesure-daudience), read 2026-12-29
+  - «être utilisés pour une finalité strictement limitée à la seule mesure de l’audience du site ou de l’application»
+- For exempt analytics the CNIL recommends a tracker lifetime of 13 months, not automatically extended, and data kept at most 25 months. `europe/fr/cnil-recommendation/guidance`
+  - Who: Publishers using exempt analytics
+  - Law: CNIL recommendation, guidance · [authority](https://www.cnil.fr/fr/cookies-solutions-pour-les-outils-de-mesure-daudience), read 2026-12-29
+  - «les informations collectées par l'intermédiaire de ces traceurs soient conservées pour une durée maximale de vingt-cinq mois»
+  - Note: Recommendation, not a statutory number.
+- Tracking pixels in emails need consent when they measure opens to improve campaigns, build interest profiles, or detect fraud. `europe/fr/cnil-recommendation-on-tracking/purposes-needing-consent`
+  - Who: Senders of newsletters and marketing emails
+  - Law: CNIL, recommendation on tracking pixels in emails (délibération n° 2026-042 of 12 March 2026), purposes needing consent · [authority](https://www.cnil.fr/sites/default/files/2026-05/support_webinaire_pixels.pdf), read 2026-12-29
+  - «L’analyse du taux d’ouverture des courriels pour mesurer et optimiser les performances des campagnes en personnalisant le contenu des messages»
+  - Note: Published 14 April 2026. For addresses collected before, the CNIL only asked senders to inform people within three months so that they can object.
+- No consent for email pixels used only to secure a login, or to measure individual deliverability of emails the person asked for or that belong to a service they asked for, with strictly limited data. `europe/fr/cnil-recommendation-on-tracking/exempt-purposes`
+  - Who: Senders of transactional or requested emails
+  - Law: CNIL, recommendation on tracking pixels in emails (délibération n° 2026-042 of 12 March 2026), exempt purposes · [authority](https://www.cnil.fr/sites/default/files/2026-05/support_webinaire_pixels.pdf), read 2026-12-29
+  - «La mise en œuvre de mesures de sécurité participant à l’authentification de l’utilisateur»
+  - Note: Published 14 April 2026. For addresses collected before, the CNIL only asked senders to inform people within three months so that they can object.
+- Remember the user's choice, refusal included, so as not to ask again at each visit; six months is good practice. `europe/fr/cnil-cookies-and-other-trackers/FAQ-21`
+  - Who: All sites and apps with a cookie banner
+  - Law: CNIL, cookies and other trackers FAQ (loi 78-17, art. 82), FAQ 21 · [authority](https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies/FAQ), read 2026-12-29
+  - «une conservation des choix pendant une durée de 6 mois constitue une bonne pratique»
+- Trackers used to bill affiliate links need consent. `europe/fr/cnil-cookies-and-other-trackers/FAQ-13`
+  - Who: Sites with affiliate links, advertisers
+  - Law: CNIL, cookies and other trackers FAQ (loi 78-17, art. 82), FAQ 13 · [authority](https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies/FAQ), read 2026-12-29
+  - «Les traceurs utilisés pour la facturation des opérations d’affiliation n’entrent pas dans les exemptions de l’article 82»
+- Legitimate interest never replaces consent for a non-essential tracker, even if the banner says so. `europe/fr/cnil-cookies-and-other-trackers/FAQ-33`
+  - Who: Sites, apps and ad vendors
+  - Law: CNIL, cookies and other trackers FAQ (loi 78-17, art. 82), FAQ 33 · [authority](https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies/FAQ), read 2026-12-29
+  - «aucun traceur non essentiel ne peut être déposé sans consentement préalable de la personne concernée même si l’interface présente l’intérêt légitime comme base légale du traitement»
+- A CAPTCHA needs consent if its provider also uses the data for other purposes than protecting the site. `europe/fr/cnil-cookies-and-other-trackers/FAQ-17`
+  - Who: Sites and apps with anti-robot tools
+  - Law: CNIL, cookies and other trackers FAQ (loi 78-17, art. 82), FAQ 17 · [authority](https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies/FAQ), read 2026-12-29
+  - «nécessitera le consentement des utilisateurs lorsque les opérations de lecture et d’écriture poursuivent également d’autres finalités qui ne sont pas strictement nécessaires à la fourniture d’un service»
+- Cookie walls (accept or stay out, or pay) are neither always banned nor always allowed: the CNIL looks case by case at whether a real alternative exists. `europe/fr/cnil-cookies-and-other-trackers/FAQ-32`
+  - Who: Publishers with « pay or consent » walls
+  - Law: CNIL, cookies and other trackers FAQ (loi 78-17, art. 82), FAQ 32 · [authority](https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies/FAQ), read 2026-12-29
+  - «pour déterminer au cas par cas si le consentement des personnes est libre et si un cookie wall est licite ou non»
+- *Opinion, not law.* Are cookie walls lawful in France after the Conseil d'État ruling of 19 June 2020? Anne Messas (Avocate à la Cour (with Synthia Tientcheu Tcheuko, trainee), 2020-07-06): The CNIL could not ban them generally in soft law, but that does not make them generally allowed; they are likely to be judged case by case. [« Cookiegate » : après la décision du Conseil d'Etat, où en sommes-nous ?](https://www.village-justice.com/articles/cookiegate-apres-decision-conseil-etat-sommes-nous,36009.html)
+
+## marketing
+
+- Automated calls, fax and email direct marketing to a natural person require prior consent. `europe/fr/code-des-postes-et-des/L.-34-5`
+  - Who: B2C and natural-person subscribers
+  - Law: Code des postes et des communications électroniques, L. 34-5 · [private copy of the text](https://codes.droit.org/PDF/Code%20des%20postes%20et%20des%20communications%20%C3%A9lectroniques.pdf), read 2026-12-29
+  - «Est interdite la prospection directe au moyen de système automatisé de communications électroniques au sens du 6° de l'article L. 32, d'un télécopieur ou de courriers électroniques utilisant les coordonnées d'une personne physique»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Own-customer exception: email marketing without consent if the contact details were collected from the person at a sale or service, for similar products of the same business, with a clear, free and easy way to refuse at collection and in every message. `europe/fr/code-des-postes-et-des/L.-34-5#2`
+  - Who: Existing customers
+  - Law: Code des postes et des communications électroniques, L. 34-5 · [private copy of the text](https://codes.droit.org/PDF/Code%20des%20postes%20et%20des%20communications%20%C3%A9lectroniques.pdf), read 2026-12-29
+  - «la prospection directe par courrier électronique est autorisée si les coordonnées du destinataire ont été recueillies auprès de lui … à l'occasion d'une vente ou d'une prestation de services, si la prospection directe concerne des produits ou services analogues»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- SMS, MMS and email marketing need prior consent for consumers; business contacts may be targeted on legitimate interest, with a right to object, when the offer relates to their job. `europe/fr/cnil-guidance/prospection-par-courrier-électronique`
+  - Who: Email and SMS marketers
+  - Law: CNIL guidance, prospection par courrier électronique · [authority](https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique), read 2026-12-29
+  - «La prospection à l’égard de professionnels peut être fondée sur l’intérêt légitime de l’organisme lorsque l'objet de la sollicitation est en rapport avec la profession de la personne démarchée»
+- Merely creating an online account is not a sale, so it does not open the similar-products exception. `europe/fr/cnil-guidance-on-l-34-5/prospection-par-courrier-électronique`
+  - Who: Online shops and apps
+  - Law: CNIL guidance on L. 34-5, prospection par courrier électronique · [authority](https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique), read 2026-12-29
+  - «cette exception ne peut pas être mobilisée lorsqu’aucune vente ou prestation de service n’a été effectuée, y compris lorsque le client a créé un compte en ligne»
+- Phone marketing to consumers needs prior free, specific, informed, unambiguous and revocable consent, proved by the trader (since 11 August 2026). Exempt: calls made while performing an ongoing contract and related to its object. Home-energy and ageing-adaptation sales calls are banned even with consent. `europe/fr/code-de-la-consommation/L.-223-1`
+  - Who: Any business phoning consumers
+  - Law: Code de la consommation, L. 223-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Il est interdit de démarcher par téléphone, directement ou par l'intermédiaire d'un tiers agissant pour son compte, un consommateur qui n'a pas exprimé préalablement son consentement»
+  - Note: Newspapers and magazines excepted (L. 223-5). A trader who profits from an unlawful call is presumed responsible. A lawyer reports that decree 2026-662 is challenged before the Conseil d'État; it applies meanwhile. Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- A contract concluded after a phone solicitation that broke the opt-in rule is void. `europe/fr/code-de-la-consommation/L.-223-1#2`
+  - Who: Traders
+  - Law: Code de la consommation, L. 223-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Tout contrat conclu avec un consommateur à la suite d'un démarchage téléphonique réalisé en violation des dispositions du présent article est nul»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Breaches of the electronic marketing rule are fined up to 75 000 € (natural person) and 375 000 € (legal person) by the consumer authority. **[in force, changes 2027-10-31]** `europe/fr/code-des-postes-et-des/L.-34-5#3`
+  - Who: Marketers
+  - Law: Code des postes et des communications électroniques, L. 34-5 · [private copy of the text](https://codes.droit.org/PDF/Code%20des%20postes%20et%20des%20communications%20%C3%A9lectroniques.pdf), read 2026-12-29
+  - «sont sanctionnés par une amende administrative, prononcée par l'autorité administrative chargée de la concurrence et de la consommation … dont le montant ne peut excéder 75 000 € pour une personne physique et 375 000 € pour une personne morale»
+  - Note: Conseil constitutionnel, decision 2026-1210 QPC: the fining powers fall on 31 October 2027 unless a new law comes first; the ban itself stays. Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Every marketing email, SMS or automated call must give a valid contact for stopping it at no cost. Hiding the sender or using a subject unrelated to the offer is banned. `europe/fr/code-des-postes-et-des/L.-34-5-fifth-paragraph`
+  - Who: All senders, business recipients included
+  - Law: Code des postes et des communications électroniques, L. 34-5, fifth paragraph · [private copy of the text](https://codes.droit.org/PDF/Code%20des%20postes%20et%20des%20communications%20%C3%A9lectroniques.pdf), read 2026-12-29
+  - «Il est également interdit de dissimuler l'identité de la personne pour le compte de laquelle la communication est émise et de mentionner un objet sans rapport avec la prestation ou le service proposé»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Phone consent request: name the trader and any caller acting for it, the goods or services, a period of at most one year, how to withdraw and how to get proof. No tacit renewal; a pre-written clause or continued browsing is not consent. `europe/fr/code-de-la-consommation/R.-223-1`
+  - Who: Businesses collecting phone consent
+  - Law: Code de la consommation, R. 223-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «La période pendant laquelle le consommateur consent à être démarché, qui ne peut excéder un an à compter de la date de recueil du consentement»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Keep digital proof of phone consent (information given, date, time) for three years and give it free to the consumer on request. Withdrawal is as easy as consent and can be spoken. `europe/fr/code-de-la-consommation/R.-223-2-and-R.-223-3`
+  - Who: Businesses phoning consumers
+  - Law: Code de la consommation, R. 223-2 and R. 223-3 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Ces éléments sont conservés pendant une période de trois ans à compter de la date de recueil du consentement»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Sales calls only Monday to Friday, not on public holidays, 10:00-13:00 and 14:00-20:00 in the consumer's time zone, and at most four attempts per 30 days, even with consent. `europe/fr/code-de-la-consommation/D.-223-9`
+  - Who: Businesses phoning consumers
+  - Law: Code de la consommation, D. 223-9 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «de démarcher ou de tenter de démarcher téléphoniquement un même consommateur plus de quatre fois au cours d'une période de trente jours calendaires»
+  - Note: The consumer may accept a call at another precise day and time; the trader must be able to prove it (L. 223-1). Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Selling home-energy saving, renewable energy or ageing-adaptation services by email, message or social network is banned outside an ongoing contract; the contract is void and the fine reaches 375 000 €. `europe/fr/code-de-la-consommation/L.-223-8-and-L.-242-16-1`
+  - Who: Energy and home-renovation sellers and their lead sellers
+  - Law: Code de la consommation, L. 223-8 and L. 242-16-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «La prospection commerciale de consommateurs par des professionnels par message sur un service de communications interpersonnelles, par courrier électronique ou sur un service de réseaux sociaux en ligne ayant pour objet l'offre de prestations de services»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Promotional emails, prizes and contests must be recognisable as advertising on receipt and give a working way to stop them. `europe/fr/code-de-la-consommation/L.-122-8`
+  - Who: Senders of promotional emails
+  - Law: Code de la consommation, L. 122-8 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «doivent pouvoir être identifiés de manière claire et non équivoque dès leur réception par leur destinataire»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- All online advertising must be clearly identifiable as advertising and show on whose behalf it is made. `europe/fr/loi-n-2004-575-lcen/20`
+  - Who: Publishers, advertisers, apps
+  - Law: Loi n° 2004-575 (LCEN), 20 · [private copy of the text](https://www.laamrani-law.com/bibliotheque/france/loi/2004/2004-575/), read 2026-12-29
+  - «Toute publicité, sous quelque forme que ce soit, accessible par un service de communication au public en ligne, doit pouvoir être clairement identifiée comme telle»
+  - Note: Légifrance refuses automated access; read in the consolidated copy (version of 6 December 2026) on a law firm's site.
+- The powers of CNIL, DGCCRF and ARCEP to fine the same email or SMS marketing breach are unconstitutional and end on 31 October 2027. Until then only one of them may pursue the same facts. The ban on unsolicited marketing stays. **[in force, changes 2027-10-31]** `europe/fr/conseil-constitutionnel-decision/1-and-paras-18-20`
+  - Who: Senders of electronic marketing
+  - Law: Conseil constitutionnel, décision n° 2026-1210 QPC (CPCE art. L. 34-5), art. 1 and paras 18-20 · [court](https://www.conseil-constitutionnel.fr/decision/2026/20261210QPC.htm), read 2026-12-29
+  - «des poursuites ne pourront être engagées ou continuées sur le fondement de l'article L. 34-5 du code des postes et des communications électroniques par l'une des autorités compétentes»
+- Sales calls may not hide the caller's number, and the number shown must belong to the business on whose behalf the call is made. Fine up to 75 000 € or 375 000 €. `europe/fr/code-de-la-consommation/L.-221-17-and-L.-242-14`
+  - Who: Businesses phoning consumers
+  - Law: Code de la consommation, L. 221-17 and L. 242-14 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «l'utilisation d'un numéro masqué est interdite»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- **Not read.** The DGCCRF guidance on phone consent answers 403 to automated access; it reportedly says a trader may not phone to ask for consent.
+- *Opinion, not law.* Does consent to be phoned by unnamed partners satisfy the opt-in rule for phone marketing? Guillaume Leclerc (Avocat au Barreau de Paris, 2026-12-08): In his view consent given to partners without naming them does not meet the requirements; an unanswered or dropped call also counts toward the four-per-30-days cap. [Démarchage téléphonique : tentatives, contrat en cours, demande d'information, les zones grises](https://www.village-justice.com/articles/demarchage-telephonique-tentatives-contrat-cours-demande-information-les-zones,60383.html)
+
+## consumer-definition
+
+- Consumer: a natural person acting outside their commercial, industrial, craft, liberal or agricultural activity. `europe/fr/code-de-la-consommation/liminaire-1°`
+  - Who: General
+  - Law: Code de la consommation, liminaire 1° · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Consommateur : toute personne physique qui agit à des fins qui n'entrent pas dans le cadre de son activité commerciale, industrielle, artisanale, libérale ou agricole»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- « Non-professionnel »: a legal person not acting for professional purposes (e.g. associations), protected by several consumer rules including renewal and unfair terms. `europe/fr/code-de-la-consommation/liminaire-2°`
+  - Who: Associations and other non-professional legal persons
+  - Law: Code de la consommation, liminaire 2° · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Non-professionnel : toute personne morale qui n'agit pas à des fins professionnelles»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Off-premises protections (information, withdrawal, payment ban) extend to businesses with five employees or fewer when the contract is outside their main activity. `europe/fr/code-de-la-consommation/L.-221-3`
+  - Who: Micro-businesses solicited off-premises
+  - Law: Code de la consommation, L. 221-3 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «dès lors que l'objet de ces contrats n'entre pas dans le champ de l'activité principale du professionnel sollicité et que le nombre de salariés employés par celui-ci est inférieur ou égal à cinq»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Renewal and cancellation rules (chapter L. 215) also apply between professionals and non-professionals. `europe/fr/code-de-la-consommation/L.-215-3`
+  - Who: Non-professional legal persons
+  - Law: Code de la consommation, L. 215-3 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Les dispositions du présent chapitre sont également applicables aux contrats conclus entre des professionnels et des non-professionnels»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+
+## precontract
+
+- Before any paid contract, give essential characteristics, price, delivery time, identity and contacts, legal guarantees and the consumer mediator option. `europe/fr/code-de-la-consommation/L.-111-1`
+  - Who: All traders
+  - Law: Code de la consommation, L. 111-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Avant que le consommateur ne soit lié par un contrat à titre onéreux, le professionnel communique au consommateur, de manière lisible et compréhensible, les informations suivantes»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Online/distance contracts must also disclose whether the price is personalised by automated decision. `europe/fr/code-de-la-consommation/L.-221-5-I-11°`
+  - Who: Distance sellers using personalised pricing
+  - Law: Code de la consommation, L. 221-5 I 11° · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «L'application d'un prix personnalisé sur la base d'une prise de décision automatisée, s'il y a lieu»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- The order button must state clearly « commande avec obligation de paiement » or an equally unambiguous wording. `europe/fr/code-de-la-consommation/L.-221-14`
+  - Who: Electronic contracts with consumers
+  - Law: Code de la consommation, L. 221-14 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «la fonction utilisée par le consommateur pour valider sa commande comporte la mention claire et lisible : commande avec obligation de paiement ou une formule analogue, dénuée de toute ambiguïté»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Online shops must show accepted payment means and delivery restrictions at the latest when the order process starts. `europe/fr/code-de-la-consommation/L.-221-14#2`
+  - Who: E-commerce sites
+  - Law: Code de la consommation, L. 221-14 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Les sites de commerce en ligne indiquent clairement et lisiblement, au plus tard au début du processus de commande, les moyens de paiement acceptés»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- After a phone solicitation, the offer must be confirmed on paper or durable medium, and the consumer is bound only after signing and accepting it on a durable medium. `europe/fr/code-de-la-consommation/L.-221-16`
+  - Who: Phone sales
+  - Law: Code de la consommation, L. 221-16 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Le consommateur n'est engagé par cette offre qu'après l'avoir signée et acceptée sur support durable»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Missing pre-contract information: fine up to 3 000 € (person) or 15 000 € (company) for the general list; up to 15 000 € or 75 000 € for the legal-guarantee information and for all information due in online, distance and off-premises contracts. `europe/fr/code-de-la-consommation/L.-131-1-L.-131-1-1-and-L.-242-10`
+  - Who: Traders
+  - Law: Code de la consommation, L. 131-1, L. 131-1-1 and L. 242-10 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Tout manquement aux obligations d'information prévues aux articles L. 221-5, L. 221-6, L. 221-8, L. 221-11 … est passible d'une amende administrative dont le montant ne peut excéder 15 000 euros pour une personne physique et 75 000 euros pour une personne morale»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Distance-selling rules (information, withdrawal) also apply to « free » digital services paid with personal data, unless the data serve only to supply the service or meet legal duties. `europe/fr/code-de-la-consommation/L.-221-1-III`
+  - Who: Free apps and online services
+  - Law: Code de la consommation, L. 221-1 III · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «pour lesquels le consommateur lui fournit ou s'engage à lui fournir des données à caractère personnel»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Distance-selling rules (information, withdrawal) do not apply to healthcare by health professionals, gambling, financial services, package travel, vending machines or home rental, among others. `europe/fr/code-de-la-consommation/L.-221-2`
+  - Who: Clinics, travel, betting, letting and similar businesses
+  - Law: Code de la consommation, L. 221-2 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Les contrats portant sur les services de santé fournis par des professionnels de la santé aux patients pour évaluer, maintenir ou rétablir leur état de santé»
+  - Note: Passenger transport is also out, except the order-button rules of L. 221-14. Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- If the last button does not make clear that ordering means paying, the online contract is void. `europe/fr/code-de-la-consommation/L.-242-2-(with-L.-221-14)`
+  - Who: Online shops, apps, subscriptions
+  - Law: Code de la consommation, L. 242-2 (with L. 221-14) · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Les dispositions du deuxième alinéa de l'article L. 221-14 sont prévues à peine de nullité du contrat conclu par voie électronique»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Confirm an online contract on a durable medium (email, PDF) at delivery or before the service starts, with all mandatory information and the model withdrawal form. `europe/fr/code-de-la-consommation/L.-221-13`
+  - Who: Online and distance sellers
+  - Law: Code de la consommation, L. 221-13 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Le contrat est accompagné du formulaire type de rétractation mentionné au 7° du même article»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- An online offer must state the steps to conclude, how to correct errors, the languages offered (French among them), archiving and applicable codes. The contract terms must be downloadable. `europe/fr/code-civil/1127-1`
+  - Who: Anyone selling online, to businesses too (they can agree otherwise)
+  - Law: Code civil, 1127-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20civil.pdf), read 2026-12-29
+  - «Les langues proposées pour la conclusion du contrat au nombre desquelles doit figurer la langue française»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- The online contract is valid only if the buyer could check the order, its total price and correct errors before confirming. The seller acknowledges the order electronically without delay. `europe/fr/code-civil/1127-2`
+  - Who: Anyone selling online, to businesses too (they can agree otherwise)
+  - Law: Code civil, 1127-2 · [private copy of the text](https://codes.droit.org/PDF/Code%20civil.pdf), read 2026-12-29
+  - «Le contrat n'est valablement conclu que si le destinataire de l'offre a eu la possibilité de vérifier le détail de sa commande et son prix total et de corriger d'éventuelles erreurs avant de confirmer celle-ci»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Every extra payment needs the consumer's express consent: money taken through a pre-ticked option must be refunded. `europe/fr/code-de-la-consommation/L.-121-17`
+  - Who: All sellers
+  - Law: Code de la consommation, L. 121-17 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «le professionnel s'assure du consentement exprès du consommateur pour tout paiement supplémentaire venant s'ajouter au prix de l'objet principal du contrat»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Unless the contract says otherwise, money paid in advance is « arrhes »: the consumer can walk away by losing it, the trader by giving back double. `europe/fr/code-de-la-consommation/L.-214-1`
+  - Who: Businesses taking deposits
+  - Law: Code de la consommation, L. 214-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «les sommes versées d'avance sont des arrhes, au sens de l'article 1590 du code civil»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Money paid in advance for a service earns the consumer interest at the legal rate once three months have passed, until the service is performed. `europe/fr/code-de-la-consommation/L.-214-2`
+  - Who: Pre-sales and prepaid memberships
+  - Law: Code de la consommation, L. 214-2 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «les sommes versées d'avance portent intérêt au taux légal à l'expiration d'un délai de trois mois à compter du versement jusqu'à l'exécution de la prestation»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Contracts for apps, digital content or online services must state, clearly and on a durable or downloadable medium, duration, renewal, how to leave, service quality levels, the data collected, security measures and any data given instead of a price. `europe/fr/code-de-la-consommation/L.-224-25-5`
+  - Who: Apps, SaaS and digital content sold to consumers
+  - Law: Code de la consommation, L. 224-25-5 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «les informations relatives aux données à caractère personnel nécessaires pour la fourniture des contenus numériques ou des services numériques ou recueillies dans le cadre de cette fourniture»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+
+## withdrawal
+
+- 14 days to withdraw from distance, telephone-solicited or off-premises contracts, without reason. `europe/fr/code-de-la-consommation/L.-221-18`
+  - Who: Consumers
+  - Law: Code de la consommation, L. 221-18 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Le consommateur dispose d'un délai de quatorze jours pour exercer son droit de rétractation d'un contrat conclu à distance, à la suite d'un démarchage téléphonique ou hors établissement»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Online-interface distance contracts need a free, always-accessible withdrawal function (transposing directive 2023/2673). `europe/fr/code-de-la-consommation/L.-221-21`
+  - Who: Traders selling through websites or apps
+  - Law: Code de la consommation, L. 221-21 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Pour les contrats conclus à distance au moyen d'une interface en ligne, le professionnel met à la disposition du consommateur, sans frais pour ce dernier, une fonctionnalité lui permettant d'exercer gratuitement son droit de rétractation»
+  - Note: Ordonnance 2026-2 of 5 January 2026. Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- The function is labelled « renoncer au contrat ici » (or equally clear), visible, available for the whole period; a second « confirmer la rétractation » step, then an acknowledgement with date and time. `europe/fr/code-de-la-consommation/D.-221-5`
+  - Who: Online sellers
+  - Law: Code de la consommation, D. 221-5 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «la fonctionnalité de rétractation est identifiée, de manière lisible, par les mots “ renoncer au contrat ici ” ou par une formule analogue dénuée d'ambiguïté»
+  - Note: Décret 2026-3 of 5 January 2026. Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Starting a paid service within the 14 days needs the consumer's express request. If they then withdraw, they owe only the share already supplied, and nothing if the request was not collected or the withdrawal information was missing. `europe/fr/code-de-la-consommation/L.-221-25`
+  - Who: Service providers
+  - Law: Code de la consommation, L. 221-25 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «le professionnel recueille sa demande expresse par tout moyen pour les contrats conclus à distance et sur papier ou sur support durable pour les contrats conclus hors établissement»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- No withdrawal for accommodation (not residential), goods transport, car hire, catering or leisure activities to be provided on a specific date or period, such as a dated event. A general gym membership is not covered, says the Commission des clauses abusives. `europe/fr/code-de-la-consommation/L.-221-28-12°`
+  - Who: Event tickets, dated bookings
+  - Law: Code de la consommation, L. 221-28 12° · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «De prestations de services d'hébergement, autres que d'hébergement résidentiel, de services de transport de biens, de locations de voitures, de restauration ou d'activités de loisirs qui doivent être fournis à une date ou à une période déterminée»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Digital content not on a physical medium: right lost only with express prior consent, acknowledgement of loss and the trader's confirmation. `europe/fr/code-de-la-consommation/L.-221-28-13°`
+  - Who: Apps, streaming, digital downloads
+  - Law: Code de la consommation, L. 221-28 13° · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Il a donné préalablement son consentement exprès pour que l'exécution du contrat commence avant l'expiration du délai de rétractation ; et b) Il a reconnu qu'il perdra son droit de rétractation»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Refund everything, standard delivery included, within 14 days of being told, by the same payment means. A goods seller may wait for the goods or proof of dispatch. Extra cost of express delivery is not refunded. Late refunds are increased by law, up to 50 % and more. `europe/fr/code-de-la-consommation/L.-221-24-(and-L.-242-4)`
+  - Who: Traders
+  - Law: Code de la consommation, L. 221-24 (and L. 242-4) · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «le professionnel rembourse le consommateur de la totalité des sommes versées, y compris les frais de livraison, sans retard injustifié et au plus tard dans les quatorze jours»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Off-premises contracts: no payment may be taken for 7 days after signature; taking it is a crime (2 years, 150 000 €). `europe/fr/code-de-la-consommation/L.-221-10-and-L.-242-7`
+  - Who: Door-to-door and off-premises sellers
+  - Law: Code de la consommation, L. 221-10 and L. 242-7 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Le professionnel ne peut recevoir aucun paiement ou aucune contrepartie, sous quelque forme que ce soit, de la part du consommateur avant l'expiration d'un délai de sept jours»
+  - Note: Penalty in L. 242-7; exceptions exist in L. 221-10. Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- If the consumer was not told about the right to withdraw, the period is extended by 12 months; giving the information later starts a new 14 days. `europe/fr/code-de-la-consommation/L.-221-20`
+  - Who: Distance and off-premises sellers
+  - Law: Code de la consommation, L. 221-20 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «le délai de rétractation est prolongé de douze mois à compter de l'expiration du délai de rétractation initial»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- After withdrawal from a digital service, stop using the content the user created and give it back free on request in a common machine-readable format; the account may be closed. `europe/fr/code-de-la-consommation/L.-221-26-1`
+  - Who: Apps and digital services
+  - Law: Code de la consommation, L. 221-26-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Le consommateur a le droit de récupérer ce contenu numérique sans frais, sans que le professionnel y fasse obstacle, dans un délai raisonnable et dans un format couramment utilisé»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Breaking the withdrawal rules (period, online function, refunds) is fined up to 15 000 € (person) or 75 000 € (company). `europe/fr/code-de-la-consommation/L.-242-13`
+  - Who: Distance and off-premises sellers
+  - Law: Code de la consommation, L. 242-13 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «encadrant les conditions d'exercice du droit de rétractation reconnu au consommateur, ainsi que ses effets, est passible d'une amende administrative»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- *Opinion, not law.* Does a gym membership bought online fall under the dated-leisure exception to withdrawal (L. 221-28)? Maître Elias Bourran (Beaubourg Avocats, 2026-12-22): A twelve-month commitment in a general membership does not by itself bring it within the exception; handing over a badge or a first session does not remove the right to withdraw. [Contrôle DGCCRF des salles de sport : sanctions et défense](https://beaubourg-avocats.fr/controle-dgccrf-salles-de-sport)
+- *Opinion, not law.* Does a gym membership bought online fall under the dated-leisure exception to withdrawal (L. 221-28)? Reda Kohen (Cabinet Kohen Avocats, Paris, 2026-11-12): The label « gym » settles nothing: whether a remote sign-up can be withdrawn from, or is excluded, depends on the offer and the contract, which must be examined. Against: Commission des clauses abusives, recommandation n° 24-01, for which the exception never covers a gym membership. [Résiliation d'un abonnement de salle de sport : comment l'arrêter ?](https://kohenavocats.fr/2026/11/12/resiliation-abonnement-salle-de-sport-comment-arreter/)
+
+## renewal
+
+- Fixed-term service contracts with tacit renewal: tell the consumer by dedicated letter or email, 3 months to 1 month before the last day to refuse renewal, that they can refuse. The final date stands in a visible box. `europe/fr/code-de-la-consommation/L.-215-1`
+  - Who: Service providers, including gyms and apps with fixed terms; also towards non-profit clients. Not open-ended contracts; insurance has its own rules
+  - Law: Code de la consommation, L. 215-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «au plus tôt trois mois et au plus tard un mois avant le terme de la période autorisant le rejet de la reconduction»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Without that notice, the consumer can end the contract free of charge at any time from the renewal date. `europe/fr/code-de-la-consommation/L.-215-1#2`
+  - Who: Service providers
+  - Law: Code de la consommation, L. 215-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «le consommateur peut mettre gratuitement un terme au contrat, à tout moment à compter de la date de reconduction»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- After such a termination, amounts paid after the renewal date are refunded within 30 days, less the value of service supplied. `europe/fr/code-de-la-consommation/L.-215-1#3`
+  - Who: Service providers
+  - Law: Code de la consommation, L. 215-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «sont dans ce cas remboursées dans un délai de trente jours à compter de la date de résiliation»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Renewal articles (L. 215-1 to L. 215-3, L. 241-3) must be reproduced in full in the contracts concerned. `europe/fr/code-de-la-consommation/L.-215-4`
+  - Who: Service contracts
+  - Law: Code de la consommation, L. 215-4 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «sont intégralement reproduites dans les contrats de prestation de services auxquels elles s'appliquent»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- TV and on-demand audiovisual media subscriptions: free termination any time after first renewal when the consumer moves or tax household changes. `europe/fr/code-de-la-consommation/L.-215-1#4`
+  - Who: Streaming and TV providers
+  - Law: Code de la consommation, L. 215-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «le consommateur peut mettre gratuitement un terme au contrat, à tout moment à compter de la première reconduction, dès lors qu'il change de domicile ou que son foyer fiscal évolue»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+
+## cancellation
+
+- If a contract was concluded online, or the trader offers online contracting at the time of cancellation, cancellation must be possible electronically through a free function, with confirmation on a durable medium. `europe/fr/code-de-la-consommation/L.-215-1-1`
+  - Who: Any trader with contracts concluded online, or that can be concluded online when the client cancels
+  - Law: Code de la consommation, L. 215-1-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «le professionnel met à la disposition du consommateur une fonctionnalité gratuite permettant d'accomplir, par voie électronique, la notification et les démarches nécessaires à la résiliation du contrat»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- The function is shown as « résilier votre contrat » (or equally clear), directly and easily accessible from the interface where contracts are concluded. `europe/fr/code-de-la-consommation/D.-215-1`
+  - Who: Online traders
+  - Law: Code de la consommation, D. 215-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «La fonctionnalité de résiliation du contrat prévue à l'article L. 215-1-1 est présentée au consommateur sous la mention : “ résilier votre contrat ”»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Do not require the consumer to create an account in order to notify cancellation. `europe/fr/code-de-la-consommation/D.-215-1#2`
+  - Who: Online traders
+  - Law: Code de la consommation, D. 215-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Le professionnel s'abstient d'imposer au consommateur, au stade de la notification de sa résiliation, la création d'un espace personnalisé»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- In open-ended contracts, a longer notice for the consumer than for the trader, or a fee for leaving, is irrebuttably unfair. `europe/fr/code-de-la-consommation/R.-212-1-10°-and-11°`
+  - Who: All consumer contracts
+  - Law: Code de la consommation, R. 212-1 10° and 11° · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Soumettre, dans les contrats à durée indéterminée, la résiliation à un délai de préavis plus long pour le consommateur que pour le professionnel»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Internet and voice contracts can be ended early without charges by consumers admitted to over-indebtedness proceedings. `europe/fr/code-de-la-consommation/L.-224-37-1`
+  - Who: Telecom providers
+  - Law: Code de la consommation, L. 224-37-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «peut être résilié, par anticipation, par un consommateur qui a formé une demande de traitement de situation de surendettement jugée recevable»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- The cancellation form asks for name, email or postal address, a client or contract reference and the wished end date. Where early exit needs a legitimate ground, it lets the consumer state it and send the proof electronically. `europe/fr/code-de-la-consommation/D.-215-2`
+  - Who: Traders with contracts that can be concluded online
+  - Law: Code de la consommation, D. 215-2 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «la fonctionnalité de résiliation prévue à l'article L. 215-1-1 comporte des rubriques permettant de fournir au professionnel les informations suivantes, ou d'en confirmer l'exactitude»
+  - Note: Telecom services also ask for the phone number. Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Next comes a summary page the consumer can correct, then the final button « notification de la résiliation » (or an equally clear wording): with « résilier votre contrat » this makes the three-step cancellation. `europe/fr/code-de-la-consommation/D.-215-3`
+  - Who: Traders with contracts that can be concluded online
+  - Law: Code de la consommation, D. 215-3 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «une page qui présente un récapitulatif de sa résiliation lui permettant de vérifier et, le cas échéant, de modifier les informations fournies»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Missing or non-compliant online cancellation: fine up to 15 000 € (person) or 75 000 € (company). `europe/fr/code-de-la-consommation/L.-241-3-1`
+  - Who: Traders with contracts that can be concluded online
+  - Law: Code de la consommation, L. 241-3-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Tout manquement aux dispositions de l'article L. 215-1-1 relatives aux modalités de résiliation par voie électronique des contrats est passible d'une amende administrative dont le montant ne peut excéder 15 000 €»
+  - Note: The government guide F37351 gives higher figures (75 000 and 375 000 €); the Code is followed here. Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Apps, digital content and online services sold to consumers cannot impose a minimum term longer than 24 months. `europe/fr/code-de-la-consommation/L.-224-25-6`
+  - Who: Digital subscriptions
+  - Law: Code de la consommation, L. 224-25-6 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «une clause imposant le respect d'une durée minimum d'exécution du contrat de plus de vingt-quatre mois à compter de la date de conclusion du contrat ou de sa modification»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Once any minimum term is over, the consumer leaves an app or digital service contract with at most 10 days' notice. `europe/fr/code-de-la-consommation/L.-224-25-9`
+  - Who: Digital subscriptions
+  - Law: Code de la consommation, L. 224-25-9 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «la durée du préavis de résiliation par un consommateur d'un contrat de fourniture de contenus numériques ou de services numériques ne peut excéder dix jours»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- While a minimum term runs, each invoice of a digital service must show the time left or its end date. `europe/fr/code-de-la-consommation/L.-224-25-7`
+  - Who: Digital subscriptions with a minimum term
+  - Law: Code de la consommation, L. 224-25-7 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «les facturations établies par le professionnel mentionnent la durée d'engagement restant à courir ou la date de la fin de l'engagement»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Open-ended contracts can be ended by either side at any time with the agreed or, failing that, a reasonable notice. `europe/fr/code-civil/1211`
+  - Who: Monthly and open-ended subscriptions
+  - Law: Code civil, 1211 · [private copy of the text](https://codes.droit.org/PDF/Code%20civil.pdf), read 2026-12-29
+  - «Lorsque le contrat est conclu pour une durée indéterminée, chaque partie peut y mettre fin à tout moment, sous réserve de respecter le délai de préavis contractuellement prévu»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+
+## price-change
+
+- A clause letting the trader change duration, characteristics or price alone is always unfair. In open-ended contracts a price clause is allowed if the consumer is warned in reasonable time and can leave. `europe/fr/code-de-la-consommation/R.-212-1-3°-and-R.-212-4`
+  - Who: Consumer contracts
+  - Law: Code de la consommation, R. 212-1 3° and R. 212-4 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Réserver au professionnel le droit de modifier unilatéralement les clauses du contrat relatives à sa durée, aux caractéristiques ou au prix du bien à livrer ou du service à rendre»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Non-conformity updates to digital services need a valid reason in the contract, advance notice on a durable medium, no extra cost; if the change has more than minor negative impact, free termination within 30 days. `europe/fr/code-de-la-consommation/L.-224-25-26`
+  - Who: Providers of digital content or services
+  - Law: Code de la consommation, L. 224-25-26 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Le contrat autorise le principe de telles mises à jour et en fournit une raison valable»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+
+## price-reduction
+
+- Any price reduction announcement must show the previous price: the lowest price applied to all consumers in the preceding 30 days. Not for products about to perish, nor for comparisons with other traders' prices. `europe/fr/code-de-la-consommation/L.-112-1-1`
+  - Who: All sellers (goods and services)
+  - Law: Code de la consommation, L. 112-1-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Ce prix antérieur correspond au prix le plus bas pratiqué par le professionnel à l'égard de tous les consommateurs au cours des trente derniers jours précédant l'application de la réduction de prix»
+  - Note: The law says « prix antérieur » of the product; for service promotions some lawyers apply only the general ban on misleading practices. Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- For successive reductions over a set period, the reference price is that before the first reduction. `europe/fr/code-de-la-consommation/L.-112-1-1#2`
+  - Who: Sellers
+  - Law: Code de la consommation, L. 112-1-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «en cas de réductions de prix successives pendant une période déterminée, le prix antérieur est celui pratiqué avant l'application de la première réduction de prix»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Advertising that mimics a national sales period outside the legal sales dates is misleading. `europe/fr/code-de-la-consommation/L.-121-4-23°`
+  - Who: All advertisers
+  - Law: Code de la consommation, L. 121-4 23° · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «que le consommateur bénéficie d'une réduction de prix comparable à celle des soldes, tels que définis à l'article L. 310-3 du code de commerce , en dehors de leur période légale»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+
+## unfair-terms
+
+- Terms creating a significant imbalance are unfair; decrees set a black list (irrebuttable) and a grey list (presumption). `europe/fr/code-de-la-consommation/L.-212-1`
+  - Who: Consumer and non-professional contracts
+  - Law: Code de la consommation, L. 212-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «sont abusives les clauses qui ont pour objet ou pour effet de créer, au détriment du consommateur, un déséquilibre significatif entre les droits et obligations des parties au contrat»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Black list example: acceptance of clauses not in the signed document or not known before contracting is prohibited. `europe/fr/code-de-la-consommation/R.-212-1-1°`
+  - Who: Consumer contracts
+  - Law: Code de la consommation, R. 212-1 1° · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Constater l'adhésion du consommateur à des clauses qui ne figurent pas dans l'écrit qu'il accepte ou qui sont reprises dans un autre document auquel il n'est pas fait expressément référence»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Black list: the trader may not have a discretionary right to terminate unless the consumer has the same. `europe/fr/code-de-la-consommation/R.-212-1-8°`
+  - Who: Consumer contracts
+  - Law: Code de la consommation, R. 212-1 8° · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Reconnaître au professionnel le droit de résilier discrétionnairement le contrat, sans reconnaître le même droit au consommateur»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Black list: removing or reducing the consumer's right to damages for the trader's breach. `europe/fr/code-de-la-consommation/R.-212-1-6°`
+  - Who: Consumer contracts
+  - Law: Code de la consommation, R. 212-1 6° · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Supprimer ou réduire le droit à réparation du préjudice subi par le consommateur en cas de manquement par le professionnel à l'une quelconque de ses obligations»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Unfair terms are deemed unwritten; the rest of the contract stays in force. `europe/fr/code-de-la-consommation/L.-241-1`
+  - Who: Consumer contracts
+  - Law: Code de la consommation, L. 241-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Les clauses abusives sont réputées non écrites.»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Black-listed clauses expose the trader to an administrative fine up to 15 000 € (person) or 75 000 € (company); up to 4 % of turnover, or 2 million € if unknown, for large EU-wide infringements. `europe/fr/code-de-la-consommation/L.-241-2`
+  - Who: Traders
+  - Law: Code de la consommation, L. 241-2 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «la présence d'une ou de plusieurs clauses abusives relevant du décret pris en application du quatrième alinéa de l'article L. 212-1 est passible d'une amende administrative»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- A civil fine may hit a trader that keeps using clauses finally judged unfair against it. `europe/fr/code-de-la-consommation/L.-241-1-1`
+  - Who: Traders
+  - Law: Code de la consommation, L. 241-1-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «une amende civile peut être prononcée à l'encontre d'un professionnel qui dans les contrats proposés ou conclus avec des consommateurs ou des non-professionnels continue de recourir, dans des contrats identiques, à des clauses contractuelles qui ont été jugées abusives»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- In adhesion contracts, including B2B, a non-negotiable clause creating a significant imbalance is deemed unwritten. `europe/fr/code-civil/1171`
+  - Who: Any adhesion contract
+  - Law: Code civil, 1171 · [private copy of the text](https://codes.droit.org/PDF/Code%20civil.pdf), read 2026-12-29
+  - «Dans un contrat d'adhésion, toute clause non négociable, déterminée à l'avance par l'une des parties, qui crée un déséquilibre significatif entre les droits et obligations des parties au contrat est réputée non écrite»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Grey list, presumed unfair unless the trader proves otherwise: keeping money when the consumer gives up without equal compensation the other way, disproportionate penalties, ending without reasonable notice, transferring the contract to the consumer's harm, forcing mediation or arbitration. `europe/fr/code-de-la-consommation/R.-212-2`
+  - Who: Consumer contracts
+  - Law: Code de la consommation, R. 212-2 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Autoriser le professionnel à conserver des sommes versées par le consommateur lorsque celui-ci renonce à conclure ou à exécuter le contrat»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- An online seller established in another EU country cannot deprive consumers living in France of the mandatory protection of French contract law. `europe/fr/loi-n-2004-575-lcen/17`
+  - Who: Foreign online sellers with customers in France
+  - Law: Loi n° 2004-575 (LCEN), 17 · [private copy of the text](https://www.laamrani-law.com/bibliotheque/france/loi/2004/2004-575/), read 2026-12-29
+  - «De priver un consommateur ayant sa résidence habituelle sur le territoire national de la protection que lui assurent les dispositions impératives de la loi française relatives aux obligations contractuelles»
+  - Note: Légifrance refuses automated access; read in the consolidated copy (version of 6 December 2026) on a law firm's site.
+
+## guarantee
+
+- Goods: conformity defects appearing within 2 years of delivery. `europe/fr/code-de-la-consommation/L.-217-3`
+  - Who: Sellers to consumers
+  - Law: Code de la consommation, L. 217-3 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Il répond des défauts de conformité existant au moment de la délivrance du bien au sens de l'article L. 216-1, qui apparaissent dans un délai de deux ans à compter de celle-ci»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Goods: defects appearing within 24 months of delivery are presumed to have existed then; 12 months for second-hand goods. `europe/fr/code-de-la-consommation/L.-217-7`
+  - Who: Sellers
+  - Law: Code de la consommation, L. 217-7 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Les défauts de conformité qui apparaissent dans un délai de vingt-quatre mois à compter de la délivrance du bien … sont, sauf preuve contraire, présumés exister au moment de la délivrance … Pour les biens d'occasion, ce délai est fixé à douze mois»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- One-off digital content or service: liable for defects appearing within 2 years; continuous supply: during the whole supply period. `europe/fr/code-de-la-consommation/L.-224-25-12`
+  - Who: Digital content and service providers
+  - Law: Code de la consommation, L. 224-25-12 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «le professionnel répond des défauts de conformité existant au moment de la fourniture et qui apparaissent dans un délai de deux ans à compter de celle-ci»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- One-off digital supply: defects appearing within 12 months are presumed present at supply; for continuous supply the trader bears the burden of proof for the whole period. `europe/fr/code-de-la-consommation/L.-224-25-16`
+  - Who: Digital providers
+  - Law: Code de la consommation, L. 224-25-16 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Les défauts de conformité qui apparaissent dans un délai de douze mois à compter de la fourniture du contenu numérique ou du service numérique sont présumés exister au moment de cette fourniture»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Pre-contract information must mention both the legal conformity guarantee and the hidden-defects guarantee. `europe/fr/code-de-la-consommation/L.-111-1-5°`
+  - Who: All traders
+  - Law: Code de la consommation, L. 111-1 5° · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «L'existence et les modalités de mise en œuvre des garanties légales, notamment la garantie légale de conformité et la garantie légale des vices cachés»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Terms of sale must contain the official box explaining the legal guarantees, using the model annexed to the Code; one model for goods, others for one-off and continuous digital supply. `europe/fr/code-de-la-consommation/D.-211-2-to-D.-211-4`
+  - Who: Sellers of goods, apps and digital services
+  - Law: Code de la consommation, D. 211-2 to D. 211-4 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «comportent un encadré informant le consommateur des modalités de mise en œuvre des garanties légales»
+  - Note: Missing guarantee notice: fine up to 3 000 or 15 000 € (L. 241-2-1). Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Tell users about, and supply, the updates needed to keep an app or digital service in conformity: during the whole contract for continuous supply, otherwise for as long as can reasonably be expected. `europe/fr/code-de-la-consommation/L.-224-25-25`
+  - Who: Apps, digital content and services
+  - Law: Code de la consommation, L. 224-25-25 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Le professionnel veille à ce que le consommateur soit informé des mises à jour nécessaires au maintien de la conformité du contenu numérique ou du service numérique et à ce qu'il les reçoive»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Goods repaired under the legal guarantee get six more months of guarantee. `europe/fr/code-de-la-consommation/L.-217-13`
+  - Who: Sellers of goods
+  - Law: Code de la consommation, L. 217-13 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Tout bien réparé dans le cadre de la garantie légale de conformité bénéficie d'une extension de cette garantie de six mois»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Without an agreed date, deliver the goods or service within 30 days. If still not supplied after a reasonable extra time, the consumer may end the contract and is refunded within 14 days. `europe/fr/code-de-la-consommation/L.-216-1-L.-216-6-and-L.-216-7`
+  - Who: All sellers
+  - Law: Code de la consommation, L. 216-1, L. 216-6 and L. 216-7 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «le professionnel délivre le bien ou fournit le service sans retard injustifié et au plus tard trente jours après la conclusion du contrat»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+
+## unfair-practices
+
+- Claiming reviews come from real users without reasonable verification is blacklisted, as is posting or commissioning fake reviews or altering reviews. `europe/fr/code-de-la-consommation/L.-121-4-27°-and-28°`
+  - Who: Any trader or platform
+  - Law: Code de la consommation, L. 121-4 27° and 28° · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «De diffuser ou faire diffuser par une autre personne morale ou physique des faux avis ou de fausses recommandations de consommateurs ou modifier des avis de consommateurs»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Anyone collecting, moderating or publishing consumer reviews must explain the rules, whether reviews are checked, date them, give reasons for rejection and offer a free reporting function. `europe/fr/code-de-la-consommation/L.-111-7-2`
+  - Who: Review sites, marketplaces, apps with ratings
+  - Law: Code de la consommation, L. 111-7-2 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «toute personne physique ou morale dont l'activité consiste, à titre principal ou accessoire, à collecter, à modérer ou à diffuser des avis en ligne provenant de consommateurs est tenue de délivrer aux utilisateurs une information loyale, claire et transparente»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- False claims that a product or service cures diseases, dysfunctions or malformations are blacklisted. `europe/fr/code-de-la-consommation/L.-121-4-16°`
+  - Who: Health and wellness apps and products
+  - Law: Code de la consommation, L. 121-4 16° · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «D'affirmer faussement qu'un produit ou une prestation de services est de nature à guérir des maladies, des dysfonctionnements ou des malformations»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- French national addition: no French flag or map on food packaging whose primary ingredients are not of French origin. `europe/fr/code-de-la-consommation/L.-121-4-24°`
+  - Who: Food packaging
+  - Law: Code de la consommation, L. 121-4 24° · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «De faire figurer un drapeau français, une carte de France ou tout symbole représentatif de la France sur les emballages alimentaires»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Misleading practices: up to 2 years and 300 000 €, or 3 years if a contract followed; 5 years and 750 000 € if committed online. The fine can reach 10 % of average turnover or 50 % of the advertising spend (80 % for environmental claims). `europe/fr/code-de-la-consommation/L.-132-2-and-L.-132-2-1`
+  - Who: All traders
+  - Law: Code de la consommation, L. 132-2 and L. 132-2-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Lorsque l'infraction a été commise par l'utilisation d'un service de communication au public en ligne ou par le biais d'un support numérique ou électronique, les peines sont portées à cinq ans d'emprisonnement et à 750 000 euros d'amende»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Influencers must signal commercial intent clearly (e.g. « publicité » or « collaboration commerciale » or an equivalent); omission is a misleading practice. `europe/fr/loi-n-2023-451-influence/5-2`
+  - Who: Influencers
+  - Law: Loi n° 2023-451 (influence commerciale), 5-2 · [private copy of the text](https://www.lavorodirittieuropa.it/images/ty4u5j6h4yr3e.pdf), read 2026-12-29
+  - «l'absence d'indication par une mention claire, lisible et compréhensible, sur tout support utilisé, de l'intention commerciale poursuivie par une personne physique ou morale exerçant une activité d'influence»
+  - Note: Read in a Légifrance printout of 28 September 2026 hosted on a private site.
+- Influencers may not promote risky cosmetic-surgery procedures, nicotine products, certain animals, specified financial and crypto products, or sports betting tips. **[in force, changes 2027-01-01]** `europe/fr/loi-n-2023-451-influence/4`
+  - Who: Influencers and brands using them
+  - Law: Loi n° 2023-451 (influence commerciale), 4 · [private copy of the text](https://www.lavorodirittieuropa.it/images/ty4u5j6h4yr3e.pdf), read 2026-12-29
+  - «Est interdite aux personnes exerçant l'activité d'influence commerciale par voie électronique toute promotion, directe ou indirecte, en faveur d'abonnements à des conseils ou à des pronostics sportifs»
+  - Note: Arts. 4 and 5 do not apply as such to influencers established in another EU/EEA State (art. 5-1). The current version of art. 4 runs to 1 January 2027. Read in a Légifrance printout of 28 September 2026 hosted on a private site.
+- Gambling promotions by influencers only on platforms where all under-18s can be excluded and exclusion is activated, with an under-18 ban notice. `europe/fr/loi-n-2023-451-influence/4-VII`
+  - Who: Influencers, gambling operators
+  - Law: Loi n° 2023-451 (influence commerciale), 4 VII · [private copy of the text](https://www.lavorodirittieuropa.it/images/ty4u5j6h4yr3e.pdf), read 2026-12-29
+  - «la possibilité technique d'exclure de l'audience dudit contenu tous les utilisateurs âgés de moins de dix-huit ans»
+  - Note: Read in a Légifrance printout of 28 September 2026 hosted on a private site.
+- Influencers based outside the EU/EEA/Switzerland targeting France must appoint a written EU representative. `europe/fr/loi-n-2023-451-influence/9`
+  - Who: Non-EU influencers
+  - Law: Loi n° 2023-451 (influence commerciale), 9 · [private copy of the text](https://www.lavorodirittieuropa.it/images/ty4u5j6h4yr3e.pdf), read 2026-12-29
+  - «désignent par écrit une personne morale ou physique assurant leur représentation sur le territoire de l'Union européenne»
+  - Note: Read in a Légifrance printout of 28 September 2026 hosted on a private site.
+- Influencer content with retouched faces or silhouettes must say « Images retouchées »; faces or silhouettes made with AI must say « Images virtuelles », or an equivalent clear wording. `europe/fr/loi-n-2023-451-influence/5-I`
+  - Who: Influencers
+  - Law: Loi n° 2023-451 (influence commerciale), 5 I · [private copy of the text](https://www.lavorodirittieuropa.it/images/ty4u5j6h4yr3e.pdf), read 2026-12-29
+  - «D'une production par tout procédé d'intelligence artificielle visant à représenter un visage ou une silhouette sont accompagnés de la mention : “ Images virtuelles ”»
+  - Note: Read in a Légifrance printout of 28 September 2026 hosted on a private site.
+- Before a phone sales call, state identity, caller and commercial purpose at the start; stop at once if the consumer objects and do not call again. `europe/fr/code-de-la-consommation/L.-221-16#2`
+  - Who: Phone sellers
+  - Law: Code de la consommation, L. 221-16 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Si le consommateur s'oppose à la poursuite de la communication, le professionnel met fin sans délai à l'appel et s'abstient de le contacter à nouveau»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Banned: refusing to sell to a consumer without a legitimate reason, and making the sale depend on accepting insurance or phone marketing. `europe/fr/code-de-la-consommation/L.-121-11`
+  - Who: All traders
+  - Law: Code de la consommation, L. 121-11 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «ou au consentement au démarchage téléphonique mentionné au chapitre III du titre II du livre II, sans permettre au consommateur d'acheter le bien ou d'obtenir la fourniture du service séparément»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- No payment may be asked for goods or services, digital content included, the consumer did not order. `europe/fr/code-de-la-consommation/L.-121-12`
+  - Who: All traders
+  - Law: Code de la consommation, L. 121-12 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Est interdit le fait d'exiger le paiement immédiat ou différé de biens ou de services fournis par un professionnel … sans que ceux-ci aient fait l'objet d'une commande préalable du consommateur»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Beside online reviews, show whether they are checked, the date of each review and of the experience, and how they are sorted; elsewhere on the site, whether reviews are rewarded and how long they are kept. `europe/fr/code-de-la-consommation/D.-111-10`
+  - Who: Sites and apps publishing consumer reviews
+  - Law: Code de la consommation, D. 111-10 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «La date de publication de chaque avis, ainsi que celle de l'expérience de consommation concernée par l'avis»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Marketplaces, comparison sites and review sites that do not give the mandatory information risk up to 75 000 € (person) or 375 000 € (company). `europe/fr/code-de-la-consommation/L.-131-4`
+  - Who: Marketplaces, comparison sites, review sites
+  - Law: Code de la consommation, L. 131-4 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Tout manquement aux obligations d'information mentionnées aux articles L. 111-7, L. 111-7-2 et L. 111-7-3 du présent code»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- The contract between an influencer and an advertiser or agent must be in writing, or it is void, once pay or gifts reach a threshold set by decree. It must submit to French law when it targets people in France. `europe/fr/loi-n-2023-451-influence/8-I-and-II`
+  - Who: Influencers, brands, agents
+  - Law: Loi n° 2023-451 (influence commerciale), 8 I and II · [private copy of the text](https://www.lavorodirittieuropa.it/images/ty4u5j6h4yr3e.pdf), read 2026-12-29
+  - «La soumission du contrat au droit français, notamment au code de la consommation»
+  - Note: Law firms report the threshold as 1 000 € before tax (décret 2025-1137, since 1 January 2026); the decree itself was not opened. Read in a Légifrance printout of 28 September 2026 hosted on a private site.
+- Advertiser, agent and influencer are jointly liable for harm caused to third parties in carrying out the influence contract. `europe/fr/loi-n-2023-451-influence/8-III`
+  - Who: Influencers, brands, agents
+  - Law: Loi n° 2023-451 (influence commerciale), 8 III · [private copy of the text](https://www.lavorodirittieuropa.it/images/ty4u5j6h4yr3e.pdf), read 2026-12-29
+  - «sont solidairement responsables des dommages causés aux tiers dans l'exécution du contrat d'influence commerciale qui les lie»
+  - Note: Read in a Légifrance printout of 28 September 2026 hosted on a private site.
+- Influencers who sell products delivered by a supplier (dropshipping) answer to the buyer as online sellers: full pre-contract information, supplier's identity, stock and legality of the products. `europe/fr/loi-n-2023-451-influence/6`
+  - Who: Influencers selling products
+  - Law: Loi n° 2023-451 (influence commerciale), 6 · [private copy of the text](https://www.lavorodirittieuropa.it/images/ty4u5j6h4yr3e.pdf), read 2026-12-29
+  - «Ces personnes communiquent à l'acheteur les informations prévues à l'article L. 221-5 du code de la consommation ainsi que l'identité du fournisseur et s'assurent de la disponibilité des produits et de leur licéité»
+  - Note: Read in a Légifrance printout of 28 September 2026 hosted on a private site.
+- From 1 January 2027 any advertising for ultra-fast-fashion brands and products is banned, influencers included. **[adopted, applies 2027-01-01]** `europe/fr/loi-n-2026-602-of-8-july-2026/ban-on-advertising-(government-page)`
+  - Who: Fashion brands, advertisers, influencers, publishers
+  - Law: Loi n° 2026-602 of 8 July 2026 (textile industry), ban on advertising (government page) · [authority](https://www.ecologie.gouv.fr/politiques-publiques/reduire-limpact-environnemental-lindustrie-textile-loi-du-8-juillet-2026), read 2026-12-29
+  - «toute forme de publicité pour les marques et produits d'ultra fast-fashion sera interdite, y compris via les influenceurs»
+  - Note: The text of the law was not opened. Decrees must still set the thresholds that define ultra-fast fashion.
+- **Not read.** Decree 2025-1137 (threshold above which an influencer contract must be written) was seen only through law firms: 1 000 € before tax.
+- **Not read.** The text of loi 2026-602 on fast fashion was read only on the ministry page; its implementing decrees were not found.
+
+## complaints
+
+- Every consumer has a free right to a consumer mediator; the trader must guarantee access (no national complaints book). `europe/fr/code-de-la-consommation/L.-612-1`
+  - Who: All B2C traders
+  - Law: Code de la consommation, L. 612-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Tout consommateur a le droit de recourir gratuitement à un médiateur de la consommation en vue de la résolution amiable du litige qui l'oppose à un professionnel»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Show the competent mediator's contact details and website visibly on the website and terms of sale or service (or order forms). `europe/fr/code-de-la-consommation/R.-616-1`
+  - Who: All B2C traders
+  - Law: Code de la consommation, R. 616-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «en inscrivant ces informations de manière visible et lisible sur son site internet, sur ses conditions générales de vente ou de service, sur ses bons de commande»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Also give the mediator's details when a complaint could not be settled directly. `europe/fr/code-de-la-consommation/L.-616-1`
+  - Who: All B2C traders
+  - Law: Code de la consommation, L. 616-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Le professionnel est également tenu de fournir cette même information au consommateur, dès lors qu'un litige n'a pas pu être réglé dans le cadre d'une réclamation préalable»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- The phone number given for contract performance or complaints cannot be premium-rate and must appear in the contract and letters. `europe/fr/code-de-la-consommation/L.-121-16`
+  - Who: All traders
+  - Law: Code de la consommation, L. 121-16 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «en vue d'obtenir la bonne exécution d'un contrat conclu avec un professionnel ou le traitement d'une réclamation ne peut pas être surtaxé»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- The mediator can refuse a case if the consumer did not first complain in writing to the trader, or came more than one year after that complaint. `europe/fr/code-de-la-consommation/L.-612-2`
+  - Who: Consumers, traders
+  - Law: Code de la consommation, L. 612-2 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Le consommateur ne justifie pas avoir tenté, au préalable, de résoudre son litige directement auprès du professionnel par une réclamation écrite»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Not giving the mediator's details is fined up to 3 000 € (person) or 15 000 € (company). `europe/fr/code-de-la-consommation/L.-641-1`
+  - Who: All traders dealing with consumers
+  - Law: Code de la consommation, L. 641-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Tout manquement aux obligations d'information mentionnées aux articles L. 616-1 et L. 616-2 est passible d'une amende administrative»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+
+## language
+
+- French is mandatory to name, offer, present, describe use and guarantee terms of goods and services, and on invoices and receipts. `europe/fr/loi-n-94-665-toubon-art-2/2`
+  - Who: All goods and services marketed in France, including e-commerce
+  - Law: Loi n° 94-665 (Toubon), art. 2, 2 · [authority](https://www.culture.gouv.fr/thematiques/langue-francaise-et-langues-de-france/agir-pour-les-langues/garantir-l-emploi-du-francais), read 2026-12-29
+  - «dans la désignation, l’offre, la présentation, le mode d’emploi ou d’utilisation, la description de l’étendue et des conditions de garantie d’un bien, d’un produit ou d’un service, ainsi que dans les factures et quittances»
+  - Note: The same ministry page says EU law lets French be required only for mandatory information, and only if proportionate. The law's text was not opened on Légifrance.
+- French is mandatory in all written, spoken and audiovisual advertising (translations may be added). `europe/fr/loi-n-94-665-art-2/2`
+  - Who: Advertisers
+  - Law: Loi n° 94-665, art. 2, 2 · [authority](https://www.culture.gouv.fr/thematiques/langue-francaise-et-langues-de-france/agir-pour-les-langues/garantir-l-emploi-du-francais), read 2026-12-29
+  - «l’emploi de la langue française est obligatoire dans toute publicité écrite, parlée ou audiovisuelle»
+  - Note: Culture ministry page quoting the law.
+- Internal rules and any document that creates duties for an employee or is needed to do the job must be in French; translations may be added. `europe/fr/code-du-travail/L.-1321-6`
+  - Who: Employers in France, software given to staff
+  - Law: Code du travail, L. 1321-6 · [private copy of the text](https://codes.droit.org/PDF/Code%20du%20travail.pdf), read 2026-12-29
+  - «Il en va de même pour tout document comportant des obligations pour le salarié ou des dispositions dont la connaissance est nécessaire pour l'exécution de son travail»
+  - Note: Not for documents received from abroad or meant for foreigners. Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+
+## imprint
+
+- A company's site or app must show its name, registered office, phone number and, if registered, registration number and share capital. An individual shows name, address and phone, plus the registration number if any. `europe/fr/loi-n-2004-575-lcen/1-1-I-1°-and-2°`
+  - Who: Anyone professionally publishing a site, app or other online public service
+  - Law: Loi n° 2004-575 (LCEN), 1-1 I 1° and 2° · [private copy of the text](https://www.laamrani-law.com/bibliotheque/france/loi/2004/2004-575/), read 2026-12-29
+  - «S'il s'agit de personnes morales, leur dénomination ou leur raison sociale et leur siège social, leur numéro de téléphone et, s'il s'agit d'entreprises assujetties aux formalités d'inscription au registre du commerce et des sociétés»
+  - Note: Légifrance refuses automated access; read in the consolidated copy (version of 6 December 2026) on a law firm's site.
+- Also show the host's name, address and phone number and, where another company stores data processed directly by you for the service, that company's name and address. `europe/fr/loi-n-2004-575-lcen/1-1-I-4°-and-5°`
+  - Who: All professional sites and apps
+  - Law: Loi n° 2004-575 (LCEN), 1-1 I 4° and 5° · [private copy of the text](https://www.laamrani-law.com/bibliotheque/france/loi/2004/2004-575/), read 2026-12-29
+  - «Le nom, la dénomination ou la raison sociale, l'adresse et le numéro de téléphone du fournisseur de services d'hébergement»
+  - Note: Légifrance refuses automated access; read in the consolidated copy (version of 6 December 2026) on a law firm's site.
+- Sole traders show first and last name with « entrepreneur individuel » or « EI ». `europe/fr/government-business-guide/F37351`
+  - Who: Sole traders
+  - Law: Government business guide (entreprendre.service-public.gouv.fr), F37351 · [authority](https://entreprendre.service-public.gouv.fr/vosdroits/F37351), read 2026-12-29
+  - «Nom et prénom, accompagnés de la mention « entrepreneur individuel » ou des initiales « EI » pour un entrepreneur individuel»
+  - Note: Government page verified 13 October 2026.
+- Missing legal notices are a crime: up to 1 year and 75 000 € for the publisher or the manager; a company can be fined up to 375 000 €. `europe/fr/loi-n-2004-575-lcen/1-2`
+  - Who: Professional sites
+  - Law: Loi n° 2004-575 (LCEN), 1-2 · [private copy of the text](https://www.laamrani-law.com/bibliotheque/france/loi/2004/2004-575/), read 2026-12-29
+  - «Est puni d'un an d'emprisonnement et de 75 000 euros d'amende le fait, pour une personne physique ou le dirigeant de droit ou de fait d'une personne morale dont l'activité est d'éditer un service de communication au public en ligne, de ne pas respecter les I et II»
+  - Note: Company maximum confirmed by the government guide F37351. Légifrance refuses automated access; read in the consolidated copy (version of 6 December 2026) on a law firm's site.
+- Online sellers in a licensed activity show the licensing authority's name and address; members of a regulated profession show the rules, their title, the State that granted it and the professional body. `europe/fr/loi-n-2004-575-lcen/19-5°-and-6°`
+  - Who: Regulated professions
+  - Law: Loi n° 2004-575 (LCEN), 19 5° and 6° · [private copy of the text](https://www.laamrani-law.com/bibliotheque/france/loi/2004/2004-575/), read 2026-12-29
+  - «Si son activité est soumise à un régime d'autorisation, le nom et l'adresse de l'autorité ayant délivré celle-ci … Si elle est membre d'une profession réglementée, la référence aux règles professionnelles applicables, son titre professionnel»
+  - Note: Légifrance refuses automated access; read in the consolidated copy (version of 6 December 2026) on a law firm's site.
+- Online sellers also show name, address, email, a phone number that works, company registration, share capital and VAT number, easily and permanently. Any price shown says whether taxes and delivery are included. `europe/fr/loi-n-2004-575-lcen/19-1°-to-4°`
+  - Who: Anyone selling goods or services online
+  - Law: Loi n° 2004-575 (LCEN), 19 1° to 4° · [private copy of the text](https://www.laamrani-law.com/bibliotheque/france/loi/2004/2004-575/), read 2026-12-29
+  - «L'adresse où elle est établie, son adresse de courrier électronique, ainsi que des coordonnées téléphoniques permettant d'entrer effectivement en contact avec elle»
+  - Note: Légifrance refuses automated access; read in the consolidated copy (version of 6 December 2026) on a law firm's site.
+- Someone publishing a non-professional site may stay anonymous and show only the host's details, if the host holds their identity. `europe/fr/loi-n-2004-575-lcen/1-1-II`
+  - Who: Personal blogs and pages
+  - Law: Loi n° 2004-575 (LCEN), 1-1 II · [private copy of the text](https://www.laamrani-law.com/bibliotheque/france/loi/2004/2004-575/), read 2026-12-29
+  - «Les personnes éditant à titre non professionnel un service de communication au public en ligne peuvent ne tenir à la disposition du public, pour préserver leur anonymat»
+  - Note: Légifrance refuses automated access; read in the consolidated copy (version of 6 December 2026) on a law firm's site.
+- Anyone named on a site has a right of reply for three months; the publisher must post the reply free within three days of receiving it, or risk 3 750 €. `europe/fr/loi-n-2004-575-lcen/1-1-III`
+  - Who: Publishers of sites and apps
+  - Law: Loi n° 2004-575 (LCEN), 1-1 III · [private copy of the text](https://www.laamrani-law.com/bibliotheque/france/loi/2004/2004-575/), read 2026-12-29
+  - «est tenu d'insérer dans les trois jours de leur réception les réponses de toute personne nommée ou désignée dans le service de communication au public en ligne»
+  - Note: Légifrance refuses automated access; read in the consolidated copy (version of 6 December 2026) on a law firm's site.
+
+## accessibility
+
+- Economic operators must supply products and services meeting accessibility requirements (EAA, since 28 June 2025). `europe/fr/code-de-la-consommation/L.-412-13`
+  - Who: Listed products and services: e-commerce, consumer banking, e-books, telecoms, audiovisual media access, passenger transport (D. 412-50)
+  - Law: Code de la consommation, L. 412-13 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «les opérateurs économiques mettent sur le marché des produits et fournissent des services conformes aux exigences d'accessibilité prévues par arrêté conjoint des ministres»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Micro-enterprises providing services (fewer than 10 staff and turnover or balance sheet of at most 2 million €) are exempt. The exemption does not cover makers or sellers of products. `europe/fr/code-de-la-consommation/L.-412-13-I`
+  - Who: Micro-enterprises (services)
+  - Law: Code de la consommation, L. 412-13 I · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Les entreprises employant moins de dix personnes qui fournissent des services et dont le chiffre d'affaires annuel n'excède pas deux millions d'euros ou dont le total du bilan n'excède pas deux millions d'euros sont dispensées»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Requirements apply only if they need no fundamental alteration and impose no disproportionate burden; the operator must assess and document this. `europe/fr/code-de-la-consommation/L.-412-13-II`
+  - Who: Operators relying on exemption
+  - Law: Code de la consommation, L. 412-13 II · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Les opérateurs économiques effectuent une évaluation, dans des conditions définies par décret, afin de déterminer si la conformité aux exigences d'accessibilité mentionnées au même I introduit une modification fondamentale ou impose une charge disproportionnée»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Keep the assessment five years; service providers invoking disproportionate burden redo it when the service changes, on request and at least every five years. `europe/fr/code-de-la-consommation/D.-412-60`
+  - Who: Operators relying on exemption
+  - Law: Code de la consommation, D. 412-60 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «En tout état de cause, au moins tous les cinq ans»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Designing or providing a non-conforming service, or not publishing the required accessibility information, is a 5th-class offence. `europe/fr/code-de-la-consommation/R.-451-4-I-10°`
+  - Who: Service providers
+  - Law: Code de la consommation, R. 451-4 I 10° · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «De concevoir ou fournir des services, à titre gratuit ou onéreux, pour lesquels les obligations mentionnées au 1° de l'article D. 412-57 ne sont pas satisfaites»
+  - Note: Fine amounts: Code pénal art. 131-13 and 131-41 (not quoted here). Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- The government's guide says small-business websites must be accessible since 28 June 2025. The law itself covers only listed services such as e-commerce, and exempts micro-enterprises that provide services. `europe/fr/government-guide/F37351`
+  - Who: SMEs publishing a website
+  - Law: Government guide, F37351 · [authority](https://entreprendre.service-public.gouv.fr/vosdroits/F37351), read 2026-12-29
+  - «Depuis le 28 juin 2025, un site internet réalisé par une PME … doit être accessible aux personnes handicapées»
+  - Note: Where the guide and the Code differ, the Code prevails (L. 412-13, D. 412-50).
+- Services covered: e-commerce, consumer banking, e-books, electronic communications, access to audiovisual media, and passenger-transport sites, apps and tickets. `europe/fr/code-de-la-consommation/D.-412-50`
+  - Who: Shops and apps selling online to consumers
+  - Law: Code de la consommation, D. 412-50 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Les dispositions de la présente section s'appliquent aux services suivants tels que définis à l'article 3 de la directive (UE) 2019/882 … Commerce électronique»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Service providers must publish, in writing and orally and in an accessible form, how the service meets accessibility requirements, and keep it as long as the service exists. `europe/fr/code-de-la-consommation/D.-412-57-2°`
+  - Who: E-commerce and other services covered, except micro-enterprises
+  - Law: Code de la consommation, D. 412-57 2° · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Les informations sont mises à la disposition du public sous forme écrite et orale, y compris d'une façon qui est accessible aux personnes handicapées»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+
+## memberships
+
+- Delete clauses binding members to house rules they could not read before signing. `europe/fr/commission-des-clauses-abusives/recommendation`
+  - Who: For-profit sports and fitness clubs
+  - Law: Commission des clauses abusives, recommandation n° 24-01 (revising n° 87-03), recommendation · [authority](https://www.clauses-abusives.fr/recommandation/contrats-de-clubs-de-sport-a-caractere-lucratif/), read 2026-12-29
+  - «de faire adhérer le consommateur à des règles de fonctionnement du club qui figurent dans un autre document que le contrat et dont le consommateur n’a pas eu connaissance avant la conclusion du contrat»
+  - Note: A recommendation, not binding law, but courts and the DGCCRF use it.
+- Delete clauses that deny a withdrawal right for a club contract concluded at a distance: the « leisure on a specific date » exception does not cover a club membership. `europe/fr/commission-des-clauses-abusives/recommendation#2`
+  - Who: For-profit sports and fitness clubs
+  - Law: Commission des clauses abusives, recommandation n° 24-01 (revising n° 87-03), recommendation · [authority](https://www.clauses-abusives.fr/recommandation/contrats-de-clubs-de-sport-a-caractere-lucratif/), read 2026-12-29
+  - «celle-ci ne peut s’appliquer à l’adhésion à un contrat de club de sport à caractère lucratif»
+  - Note: A recommendation, not binding law, but courts and the DGCCRF use it.
+- Delete clauses that require a recorded-delivery letter to withdraw. `europe/fr/commission-des-clauses-abusives/recommendation#3`
+  - Who: For-profit sports and fitness clubs
+  - Law: Commission des clauses abusives, recommandation n° 24-01 (revising n° 87-03), recommendation · [authority](https://www.clauses-abusives.fr/recommandation/contrats-de-clubs-de-sport-a-caractere-lucratif/), read 2026-12-29
+  - «d’imposer au consommateur d’exercer son droit de rétraction à travers l’usage d’une lettre recommandée avec avis de réception»
+  - Note: A recommendation, not binding law, but courts and the DGCCRF use it.
+- Delete clauses letting the club unilaterally change opening hours or drop activities in fixed-term contracts (outside R. 212-4). `europe/fr/commission-des-clauses-abusives/recommendation#4`
+  - Who: For-profit sports and fitness clubs
+  - Law: Commission des clauses abusives, recommandation n° 24-01 (revising n° 87-03), recommendation · [authority](https://www.clauses-abusives.fr/recommandation/contrats-de-clubs-de-sport-a-caractere-lucratif/), read 2026-12-29
+  - «le droit de modifier unilatéralement les horaires d’ouverture, de fermeture du club, le programme des cours en supprimant une des activités offertes»
+  - Note: A recommendation, not binding law, but courts and the DGCCRF use it.
+- Delete clauses taking image consent in advance for any medium and unlimited time. `europe/fr/commission-des-clauses-abusives/recommendation#5`
+  - Who: For-profit sports and fitness clubs
+  - Law: Commission des clauses abusives, recommandation n° 24-01 (revising n° 87-03), recommendation · [authority](https://www.clauses-abusives.fr/recommandation/contrats-de-clubs-de-sport-a-caractere-lucratif/), read 2026-12-29
+  - «de pouvoir recueillir le consentement du consommateur quant à l’utilisation de son image à travers tout type de support et de manière indéterminée dans le temps»
+  - Note: A recommendation, not binding law, but courts and the DGCCRF use it.
+- Delete clauses excluding all liability for health harm linked to training at the club. `europe/fr/commission-des-clauses-abusives/recommendation#6`
+  - Who: For-profit sports and fitness clubs
+  - Law: Commission des clauses abusives, recommandation n° 24-01 (revising n° 87-03), recommendation · [authority](https://www.clauses-abusives.fr/recommandation/contrats-de-clubs-de-sport-a-caractere-lucratif/), read 2026-12-29
+  - «d’exclure toute responsabilité du professionnel en cas de conséquence préjudiciable sur la santé du consommateur liée à sa pratique sportive au sein du club»
+  - Note: A recommendation, not binding law, but courts and the DGCCRF use it.
+- Sports associations, companies and federations must hold liability insurance covering themselves, staff, volunteers and participants. `europe/fr/code-du-sport/L.-321-1`
+  - Who: Sports clubs and operators
+  - Law: Code du sport, L. 321-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20du%20sport.pdf), read 2026-12-29
+  - «Les associations, les sociétés et les fédérations sportives souscrivent pour l'exercice de leur activité des garanties d'assurance couvrant leur responsabilité civile»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Sports associations and federations must inform members of the value of personal-injury insurance and of legal/psychological support cover for violence victims. `europe/fr/code-du-sport/L.-321-4`
+  - Who: Sports associations and federations
+  - Law: Code du sport, L. 321-4 · [private copy of the text](https://codes.droit.org/PDF/Code%20du%20sport.pdf), read 2026-12-29
+  - «Les associations et les fédérations sportives sont tenues d'informer leurs adhérents de l'intérêt que présente la souscription d'un contrat d'assurance de personnes»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Premises where physical or sports activities are practised must meet hygiene and safety guarantees set by regulation. `europe/fr/code-du-sport/L.-322-2`
+  - Who: Gyms, clubs, sport venues
+  - Law: Code du sport, L. 322-2 · [private copy of the text](https://codes.droit.org/PDF/Code%20du%20sport.pdf), read 2026-12-29
+  - «Les établissements où sont pratiquées une ou des activités physiques ou sportives doivent présenter pour chaque type d'activité et d'établissement des garanties d'hygiène et de sécurité»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Delete clauses saying that using the badge or the club waives the right to withdraw from a contract concluded online. `europe/fr/commission-des-clauses-abusives/recommendation-right-to-withdraw`
+  - Who: For-profit sports and fitness clubs
+  - Law: Commission des clauses abusives, recommandation n° 24-01 (revising n° 87-03), recommendation, right to withdraw · [authority](https://www.clauses-abusives.fr/recommandation/contrats-de-clubs-de-sport-a-caractere-lucratif/), read 2026-12-29
+  - «que la simple utilisation des services par le consommateur équivaut à une renonciation expresse de sa part à son droit de rétractation»
+  - Note: A recommendation, not binding law, but courts and the DGCCRF use it.
+- Fixed-term membership: the club cannot change the price alone, not even for a new VAT rate. Open-ended membership: only with reasonable notice so that the member can leave. `europe/fr/commission-des-clauses-abusives/recommendation-price`
+  - Who: For-profit sports and fitness clubs
+  - Law: Commission des clauses abusives, recommandation n° 24-01 (revising n° 87-03), recommendation, price · [authority](https://www.clauses-abusives.fr/recommandation/contrats-de-clubs-de-sport-a-caractere-lucratif/), read 2026-12-29
+  - «pour un contrat conclu à durée déterminée, d’autoriser le professionnel à modifier unilatéralement le prix de l’abonnement»
+  - Note: A recommendation, not binding law, but courts and the DGCCRF use it.
+- Delete clauses excluding all liability for thefts inside the club, for accidents on the premises, or capping compensation. `europe/fr/commission-des-clauses-abusives/recommendation-liability`
+  - Who: For-profit sports and fitness clubs
+  - Law: Commission des clauses abusives, recommandation n° 24-01 (revising n° 87-03), recommendation, liability · [authority](https://www.clauses-abusives.fr/recommandation/contrats-de-clubs-de-sport-a-caractere-lucratif/), read 2026-12-29
+  - «d’exclure la responsabilité du professionnel pour les vols commis à l’intérieur de l’établissement»
+  - Note: A recommendation, not binding law, but courts and the DGCCRF use it.
+- Delete clauses blocking access for a missed payment without making an exception for a bank or payment-system fault, and clauses charging a flat recovery fee. `europe/fr/commission-des-clauses-abusives/recommendation-payment-failure`
+  - Who: For-profit sports and fitness clubs
+  - Law: Commission des clauses abusives, recommandation n° 24-01 (revising n° 87-03), recommendation, payment failure · [authority](https://www.clauses-abusives.fr/recommandation/contrats-de-clubs-de-sport-a-caractere-lucratif/), read 2026-12-29
+  - «d’appliquer au consommateur en cas de non paiement de facture(s) une indemnité forfaire de recouvrement»
+  - Note: A recommendation, not binding law, but courts and the DGCCRF use it.
+- Paid coaching or teaching of sport needs a registered diploma or certificate. Working without it, or employing someone without it, is a crime: up to 1 year and 15 000 €. `europe/fr/code-du-sport/L.-212-1-and-L.-212-8`
+  - Who: Coaches, gyms, studios, marketplaces of coaches
+  - Law: Code du sport, L. 212-1 and L. 212-8 · [private copy of the text](https://codes.droit.org/PDF/Code%20du%20sport.pdf), read 2026-12-29
+  - «Seuls peuvent, contre rémunération, enseigner, animer ou encadrer une activité physique ou sportive ou entraîner ses pratiquants»
+  - Note: People in training for such a diploma may also be paid, under its rules. Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- People convicted of the listed crimes cannot coach, even unpaid, nor work with minors in a sports establishment; the authorities check records every year. `europe/fr/code-du-sport/L.-212-9`
+  - Who: Coaches, volunteers, gyms, clubs
+  - Law: Code du sport, L. 212-9 · [private copy of the text](https://codes.droit.org/PDF/Code%20du%20sport.pdf), read 2026-12-29
+  - «Nul ne peut exercer les fonctions mentionnées au premier alinéa de l'article L. 212-1 à titre rémunéré ou bénévole»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Paid coaches must declare their activity to the authority; not doing so is a crime: up to 1 year and 15 000 €. `europe/fr/code-du-sport/L.-212-11-and-L.-212-12`
+  - Who: Paid coaches and instructors
+  - Law: Code du sport, L. 212-11 and L. 212-12 · [private copy of the text](https://codes.droit.org/PDF/Code%20du%20sport.pdf), read 2026-12-29
+  - «Les personnes exerçant contre rémunération les activités mentionnées au premier alinéa de l'article L. 212-1 déclarent leur activité à l'autorité administrative»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Anyone running a sports establishment must insure its civil liability and that of teachers, staff and users; otherwise up to 6 months and 7 500 €. `europe/fr/code-du-sport/L.-321-7-and-L.-321-8`
+  - Who: Gyms, studios, sports centres
+  - Law: Code du sport, L. 321-7 and L. 321-8 · [private copy of the text](https://codes.droit.org/PDF/Code%20du%20sport.pdf), read 2026-12-29
+  - «est subordonnée à la souscription par l'exploitant d'un contrat d'assurance couvrant sa responsabilité civile»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Display on the premises the instructors' diplomas and professional cards, hygiene and safety rules, the insurance certificate and information on where to report violence or abuse. `europe/fr/code-du-sport/R.-322-5`
+  - Who: Gyms, studios, sports centres
+  - Law: Code du sport, R. 322-5 · [private copy of the text](https://codes.droit.org/PDF/Code%20du%20sport.pdf), read 2026-12-29
+  - «Des diplômes et titres des personnes exerçant dans l'établissement les fonctions mentionnées à l'article L. 212-1»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Keep a first-aid kit, a way to call for help and an emergency board; report every serious accident to the prefect. `europe/fr/code-du-sport/R.-322-4-and-R.-322-6`
+  - Who: Gyms, studios, sports centres
+  - Law: Code du sport, R. 322-4 and R. 322-6 · [private copy of the text](https://codes.droit.org/PDF/Code%20du%20sport.pdf), read 2026-12-29
+  - «doivent disposer d'une trousse de secours destinée à apporter les premiers soins en cas d'accident et d'un moyen de communication permettant d'alerter rapidement les services de secours»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- A medical certificate can be required for a federation licence, not by law for joining a private gym. `europe/fr/code-du-sport/L.-231-2`
+  - Who: Federations, clubs issuing licences
+  - Law: Code du sport, L. 231-2 · [private copy of the text](https://codes.droit.org/PDF/Code%20du%20sport.pdf), read 2026-12-29
+  - «la délivrance ou le renouvellement d'une licence par une fédération sportive peut être subordonné à la présentation d'un certificat médical»
+  - Note: The code sets no medical certificate for a for-profit gym membership; this second half is what the text leaves out, not a sentence of it. Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Paid matchmaking: written contract of one year at most, no tacit renewal, seven days to change one's mind with no payment taken before. `europe/fr/code-de-la-consommation/L.-224-90-and-L.-224-91`
+  - Who: Marriage and long-term matchmaking agencies
+  - Law: Code de la consommation, L. 224-90 and L. 224-91 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Ces contrats sont établis pour une durée déterminée, qui ne peut être supérieure à un an ; ils ne peuvent être renouvelés par tacite reconduction»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+
+## sector-duties
+
+- Marketplaces and comparison sites must give fair, clear information on ranking, paid links affecting it, and whether sellers are professionals. `europe/fr/code-de-la-consommation/L.-111-7-II`
+  - Who: Marketplaces, comparators
+  - Law: Code de la consommation, L. 111-7 II · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Tout fournisseur de place de marché en ligne ou de comparateur en ligne est tenu de délivrer au consommateur une information loyale, claire et transparente»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Electronic contracts of 120 € or more: the business keeps the contract for 10 years from its conclusion, or from delivery if later, and gives the consumer access on request. `europe/fr/code-de-la-consommation/L.-213-1-D.-213-1-and-D.-213-2`
+  - Who: Online sellers
+  - Law: Code de la consommation, L. 213-1, D. 213-1 and D. 213-2 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «le contractant professionnel assure la conservation de l'écrit qui le constate pendant un délai déterminé par ce même décret»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- An online seller answers to the buyer for the whole contract, subcontractors and delivery included, unless the failure comes from the buyer, an unforeseeable third party or force majeure. `europe/fr/loi-n-2004-575-lcen/15-I`
+  - Who: Online sellers of goods and services
+  - Law: Loi n° 2004-575 (LCEN), 15 I · [private copy of the text](https://www.laamrani-law.com/bibliotheque/france/loi/2004/2004-575/), read 2026-12-29
+  - «est responsable de plein droit à l'égard de l'acheteur de la bonne exécution des obligations résultant du contrat, que ces obligations soient à exécuter par elle-même ou par d'autres prestataires de services»
+  - Note: Légifrance refuses automated access; read in the consolidated copy (version of 6 December 2026) on a law firm's site.
+- Hosting services keep the data that identify whoever created content, and hand them to a judge; failure costs up to 1 year and 250 000 €. `europe/fr/loi-n-2004-575-lcen/6-V`
+  - Who: Hosts, platforms and apps storing user content
+  - Law: Loi n° 2004-575 (LCEN), 6 V · [private copy of the text](https://www.laamrani-law.com/bibliotheque/france/loi/2004/2004-575/), read 2026-12-29
+  - «détiennent et conservent les données de nature à permettre l'identification de quiconque a contribué à la création du contenu»
+  - Note: Légifrance refuses automated access; read in the consolidated copy (version of 6 December 2026) on a law firm's site.
+- Arcom can fine platforms for breaking the DSA up to 6 % of worldwide turnover. `europe/fr/loi-n-2004-575-lcen/9-2-III`
+  - Who: Online platforms and hosts established in France
+  - Law: Loi n° 2004-575 (LCEN), 9-2 III · [private copy of the text](https://www.laamrani-law.com/bibliotheque/france/loi/2004/2004-575/), read 2026-12-29
+  - «ne peut excéder 6 % du chiffre d'affaires mondial hors taxes de l'exercice précédant la sanction»
+  - Note: Légifrance refuses automated access; read in the consolidated copy (version of 6 December 2026) on a law firm's site.
+
+## ai
+
+- No national AI law yet: the bill designating French AI Act authorities (DDADUE, n° 2518) is still a bill before the National Assembly. **[proposal]** `europe/fr/projet-de-loi-d-adaptation-au/projet-de-loi-n°-2518`
+  - Who: AI providers and deployers
+  - Law: Projet de loi d'adaptation au droit de l'Union (n° 2518), projet de loi n° 2518 · [official text](https://www.assemblee-nationale.fr/dyn/17/textes/l17b2518_projet-loi), read 2026-12-29
+  - «Projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, portant diverses dispositions d’adaptation au droit de l’Union européenne»
+  - Note: Adopted by the Senate, filed in the National Assembly on 20 February 2026, still pending. The EU AI Act applies directly. See also Senate bill n° 192.
+- Automated processing may produce legal or similarly significant decisions only in GDPR art. 22(2)(a)/(c) cases with the rules communicated on request, or administrative decisions with safeguards. `europe/fr/loi-n-78-17-informatique-et/47`
+  - Who: Automated decision-making
+  - Law: Loi n° 78-17 Informatique et Libertés, 47 · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «Aucune décision produisant des effets juridiques à l'égard d'une personne ou l'affectant de manière significative ne peut être prise sur le seul fondement d'un traitement automatisé de données à caractère personnel, y compris le profilage, à l'exception»
+- CNIL must promote privacy-respecting AI innovation and take account of micro, small and medium businesses. `europe/fr/loi-n-78-17-informatique-et/8`
+  - Who: CNIL
+  - Law: Loi n° 78-17 Informatique et Libertés, 8 · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «promouvoir une innovation en matière d' intelligence artificielle respectueuse du droit à la vie privée»
+- Publishing AI-generated images or voice of a real person without consent, when not obvious or labelled, is a crime: 1 year and 15 000 €, or 2 years and 45 000 € online. `europe/fr/code-penal/226-8`
+  - Who: AI tools, publishers, users
+  - Law: Code pénal, 226-8 · [private copy of the text](https://codes.droit.org/PDF/Code%20p%C3%A9nal.pdf), read 2026-12-29
+  - «un contenu visuel ou sonore généré par un traitement algorithmique et représentant l'image ou les paroles d'une personne, sans son consentement»
+  - Note: Sexual deepfakes: up to 3 years and 75 000 € online (226-8-1). Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Proposal only: the Government would name by ordinance the French authorities for biometric high-risk AI and for some banned practices, and set up AI sandboxes. **[proposal]** `europe/fr/projet-de-loi-d-adaptation-au/14`
+  - Who: AI providers and deployers
+  - Law: Projet de loi d'adaptation au droit de l'Union (Sénat n° 192, 2026-2027), art. 14 · [official text](https://www.senat.fr/leg/pjl26-192.html), read 2026-12-29
+  - «permettre la désignation, dans des conditions garantissant la conformité du dispositif de sanctions aux exigences constitutionnelles et conventionnelles, des autorités compétentes sur les systèmes d’intelligence artificielle à haut risque»
+  - Note: Filed in the Senate on 25 November 2026.
+
+## consumer-sanctions
+
+- The administrative authority in charge of competition and consumers (DGCCRF) imposes administrative fines for the listed breaches. `europe/fr/code-de-la-consommation/L.-522-1`
+  - Who: Traders
+  - Law: Code de la consommation, L. 522-1 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «L'autorité administrative chargée de la concurrence et de la consommation est l'autorité compétente pour prononcer les amendes administratives»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Sanction decisions may be published at the trader's expense, with a daily penalty up to 0.05 % of worldwide turnover (cap 150 000 €). `europe/fr/code-de-la-consommation/L.-522-6`
+  - Who: Sanctioned businesses
+  - Law: Code de la consommation, L. 522-6 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «La décision prononcée par l'autorité administrative chargée de la concurrence et de la consommation peut faire l'objet d'une mesure de publicité»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Phone marketing breaches: up to 75 000 € (person) or 375 000 € (company), for calling without consent or outside the rules and for the information and confirmation duties. The decision is published at the trader's expense. `europe/fr/code-de-la-consommation/L.-242-12-and-L.-242-16`
+  - Who: Phone marketers
+  - Law: Code de la consommation, L. 242-12 and L. 242-16 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Tout manquement aux dispositions des articles L. 223-1 à L. 223-5 est passible d'une amende administrative dont le montant ne peut excéder 75 000 € pour une personne physique et 375 000 € pour une personne morale»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- Group actions may seek cessation and compensation of any loss from a professional's breach of legal or contractual duties. `europe/fr/loi-n-2025-391-art-16/16-I-A`
+  - Who: Consumers and others in similar situations
+  - Law: Loi n° 2025-391, art. 16, 16 I A · [private copy of the text](https://aida.ineris.fr/sites/aida/files/2025-05/Loi%202025-391%20du%2030%20avril%202025_0.pdf), read 2026-12-29
+  - «Une action de groupe est exercée en justice par un demandeur mentionné au C du présent I pour le compte de plusieurs personnes physiques ou morales, placées dans une situation similaire»
+  - Note: Applies to actions started since 2 May 2025. Official Journal copy hosted on a private site.
+- A court may add a civil penalty when a business broke its duties on purpose to make money and harmed several people: up to twice the profit for a person, five times for a company. It cannot be insured. `europe/fr/code-civil/1254`
+  - Who: All businesses
+  - Law: Code civil, 1254 · [private copy of the text](https://codes.droit.org/PDF/Code%20civil.pdf), read 2026-12-29
+  - «Si l'auteur est une personne morale, ce montant ne peut être supérieur au quintuple du montant du profit réalisé»
+  - Note: Asked by the public prosecutor or the Government. Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
+- A contract concluded after an aggressive practice is void. `europe/fr/code-de-la-consommation/L.-132-10`
+  - Who: All traders
+  - Law: Code de la consommation, L. 132-10 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
+  - «Le contrat conclu à la suite d'une pratique commerciale agressive mentionnée aux articles L. 121-6 et L. 121-7 est nul et de nul effet»
+  - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.

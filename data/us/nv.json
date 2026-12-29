@@ -1,0 +1,747 @@
+{
+ "id": "nv",
+ "name": "Nevada",
+ "checked": "2026-12-29",
+ "authorities": [
+  {
+   "role": "Enforces privacy and deceptive trade law",
+   "name": "Nevada Attorney General",
+   "url": "https://ag.nv.gov/"
+  }
+ ],
+ "summary": [
+  "No comprehensive privacy law. NRS 603A requires an online privacy notice and a sale opt-out, narrowly defined.",
+  "Consumer health data law (SB 370) has no size threshold, needs consent and bans geofencing near care providers.",
+  "Recording a phone call needs everyone to agree in practice (Lane v. Allstate).",
+  "Gym and dance studio contracts cannot auto-renew; 3 business day cancellation and security deposits.",
+  "AB 406 bars AI offered as mental health care.",
+  "Texts read on private copies or secondary pages; the legislature site refuses automated reading."
+ ],
+ "entries": [
+  {
+   "topic": "enforcer",
+   "rule": "The Attorney General enforces the online privacy notice and sale opt-out rules; courts may impose up to $5,000 per violation or an injunction.",
+   "applies_to": "Website and online service operators",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 603A.360",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_603a.360",
+   "quote": "The Attorney General shall enforce the provisions of NRS 603A.300 to 603A.360",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "enforcer",
+   "rule": "Wilful deceptive trade practices cost up to $5,000 per violation; breaking a court order under the act costs up to $10,000 per violation.",
+   "applies_to": "Any business",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 598.0999",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_598.0999",
+   "quote": "if the court finds that a person has willfully engaged in a deceptive trade practice",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "An operator must publish a notice listing covered information collected, third parties, any review or change process, change notification, third-party tracking over time, and the effective date.",
+   "applies_to": "Commercial websites and online services that collect covered information from Nevada residents and have nexus with Nevada",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 603A.340",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_603a.340",
+   "quote": "Identifies the categories of covered information that the operator collects through its Internet website or online service",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "Operator means a commercial site or service that collects and keeps consumer information and has nexus with Nevada; processors, GLBA and HIPAA entities and certain vehicle makers and repairers are excluded.",
+   "applies_to": "Websites, apps and online services",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 603A.330",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_603a.330",
+   "quote": "Purposefully directs its activities toward this State, consummates some transaction with this State or a resident thereof",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "Every operator must give a designated request address; a consumer may order it not to sell covered information, now or later. Answer within 60 days.",
+   "applies_to": "Website and online service operators",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 603A.345",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_603a.345",
+   "quote": "A consumer may, at any time, submit a verified request through a designated request address to an operator directing the operator not to make any sale",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "Sale means exchanging covered information for money so the buyer can license or sell it on; processor, expected-use and several other disclosures are excluded.",
+   "applies_to": "Operators",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 603A.333",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_603a.333",
+   "quote": "means the exchange of covered information for monetary consideration by the operator to a person for the person to license or sell the covered information to additional persons",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Personal information for breach and security duties is a name plus SSN, licence or ID number, account or card number with code, medical or insurance ID, or login credentials.",
+   "applies_to": "Any business holding Nevada residents data",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 603A.040",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_603a.040",
+   "quote": "A medical identification number or a health insurance identification number.",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Consumer health data is identifiable data a regulated entity actually uses to identify a consumer past, present or future health status.",
+   "applies_to": "Apps, sites and businesses processing health data; no size threshold",
+   "law": "Nevada SB 370 (2023), consumer health data",
+   "article": "NRS 603A.430",
+   "status": "in force",
+   "source": "secondary",
+   "url": "https://openagreements.org/practice-guides/privacy/us/nevada",
+   "quote": "that a regulated entity uses to identify the past, present or future health status of the consumer",
+   "read": "2026-12-29",
+   "note": "NRS 603A.400-603A.550 was not on the consolidated site; statute text is quoted as reproduced in this practice guide."
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "The health-data rules reach anyone doing business in Nevada or targeting its consumers who decides purpose and means of processing, sharing or selling such data.",
+   "applies_to": "Any business, any size",
+   "law": "Nevada SB 370 (2023), consumer health data",
+   "article": "NRS 603A.465",
+   "status": "in force",
+   "source": "secondary",
+   "url": "https://openagreements.org/practice-guides/privacy/us/nevada",
+   "quote": "Alone or with other persons, determines the purpose and means of processing, sharing or selling consumer health data.",
+   "read": "2026-12-29",
+   "note": "NRS 603A.400-603A.550 was not on the consolidated site; statute text is quoted as reproduced in this practice guide."
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Collecting consumer health data needs affirmative voluntary consent, or necessity for a product the consumer requested. Sharing needs a separate consent or the same necessity or legal basis.",
+   "applies_to": "Regulated entities",
+   "law": "Nevada SB 370 (2023), consumer health data",
+   "article": "NRS 603A.500",
+   "status": "in force",
+   "source": "secondary",
+   "url": "https://openagreements.org/practice-guides/privacy/us/nevada",
+   "quote": "which must be separate and distinct from the consent provided pursuant to subsection 1 for the collection of the data",
+   "read": "2026-12-29",
+   "note": "NRS 603A.400-603A.550 was not on the consolidated site; statute text is quoted as reproduced in this practice guide."
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Publish a consumer health data privacy policy with the listed contents and link it conspicuously on the main website.",
+   "applies_to": "Regulated entities",
+   "law": "Nevada SB 370 (2023), consumer health data",
+   "article": "NRS 603A.495",
+   "status": "in force",
+   "source": "secondary",
+   "url": "https://openagreements.org/practice-guides/privacy/us/nevada",
+   "quote": "A regulated entity shall post conspicuously on the main Internet website maintained by the regulated entity a hyperlink to the policy",
+   "read": "2026-12-29",
+   "note": "NRS 603A.400-603A.550 was not on the consolidated site; statute text is quoted as reproduced in this practice guide."
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "On request, confirm processing, list third parties that received or bought the data, stop collecting, sharing or selling, and delete the data.",
+   "applies_to": "Regulated entities",
+   "law": "Nevada SB 370 (2023), consumer health data",
+   "article": "NRS 603A.505",
+   "status": "in force",
+   "source": "secondary",
+   "url": "https://openagreements.org/practice-guides/privacy/us/nevada",
+   "quote": "Provide the consumer with a list of all third parties with whom the regulated entity has shared consumer health data",
+   "read": "2026-12-29",
+   "note": "NRS 603A.400-603A.550 was not on the consolidated site; statute text is quoted as reproduced in this practice guide."
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Answer health-data requests within 45 days of authentication, extendable once by 45 days with notice.",
+   "applies_to": "Regulated entities",
+   "law": "Nevada SB 370 (2023), consumer health data",
+   "article": "NRS 603A.510",
+   "status": "in force",
+   "source": "secondary",
+   "url": "https://openagreements.org/practice-guides/privacy/us/nevada",
+   "quote": "without undue delay and not later than 45 days after authenticating the request",
+   "read": "2026-12-29",
+   "note": "NRS 603A.400-603A.550 was not on the consolidated site; statute text is quoted as reproduced in this practice guide."
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Selling consumer health data needs a signed plain-language written authorization, revocable and expiring after one year; goods or services cannot be conditioned on it.",
+   "applies_to": "Regulated entities and any person",
+   "law": "Nevada SB 370 (2023), consumer health data",
+   "article": "NRS 603A.535",
+   "status": "in force",
+   "source": "secondary",
+   "url": "https://openagreements.org/practice-guides/privacy/us/nevada",
+   "quote": "A statement that the consumer may revoke the written authorization at any time",
+   "read": "2026-12-29",
+   "note": "NRS 603A.400-603A.550 was not on the consolidated site; statute text is quoted as reproduced in this practice guide."
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "No geofence within 1,750 feet of an in-person health care provider to track people seeking care, collect health data or send related messages or ads.",
+   "applies_to": "Any person, including ad and location tech",
+   "law": "Nevada SB 370 (2023), consumer health data",
+   "article": "NRS 603A.540",
+   "status": "in force",
+   "source": "secondary",
+   "url": "https://openagreements.org/practice-guides/privacy/us/nevada",
+   "quote": "A person shall not implement a geofence within 1,750 feet of any medical facility",
+   "read": "2026-12-29",
+   "note": "NRS 603A.400-603A.550 was not on the consolidated site; statute text is quoted as reproduced in this practice guide."
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Health-data rules do not apply to HIPAA-covered entities or GLBA institutions, among other exemptions such as nonrestricted gaming licensees.",
+   "applies_to": "Exempt entities",
+   "law": "Nevada SB 370 (2023), consumer health data",
+   "article": "NRS 603A.490",
+   "status": "in force",
+   "source": "secondary",
+   "url": "https://openagreements.org/practice-guides/privacy/us/nevada",
+   "quote": "Any person or entity that is subject to the Health Insurance Portability and Accountability Act of 1996",
+   "read": "2026-12-29",
+   "note": "NRS 603A.400-603A.550 was not on the consolidated site; statute text is quoted as reproduced in this practice guide."
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "A processor working outside or against its contract is treated as a regulated entity for that data.",
+   "applies_to": "Processors and vendors",
+   "law": "Nevada SB 370 (2023), consumer health data",
+   "article": "NRS 603A.530",
+   "status": "in force",
+   "source": "secondary",
+   "url": "https://openagreements.org/practice-guides/privacy/us/nevada",
+   "quote": "Shall be deemed a regulated entity for the purposes of NRS 603A.400 to 603A.550",
+   "read": "2026-12-29",
+   "note": "NRS 603A.400-603A.550 was not on the consolidated site; statute text is quoted as reproduced in this practice guide."
+  },
+  {
+   "topic": "enforcer",
+   "rule": "A breach of the health-data rules is a deceptive trade practice; the law creates no private right of action.",
+   "applies_to": "Regulated entities",
+   "law": "Nevada SB 370 (2023), consumer health data",
+   "article": "NRS 603A.550",
+   "status": "in force",
+   "source": "secondary",
+   "url": "https://openagreements.org/practice-guides/privacy/us/nevada",
+   "quote": "Do not create a private right of action",
+   "read": "2026-12-29",
+   "note": "NRS 603A.400-603A.550 was not on the consolidated site; statute text is quoted as reproduced in this practice guide."
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "People aged 18 without legal disability, and minors declared emancipated, can contract as adults.",
+   "applies_to": "Anyone contracting with young people",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 129.010",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_129.010",
+   "quote": "All persons of the age of 18 years who are under no legal disability",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "breach",
+   "rule": "Notify affected residents of a breach of unencrypted personal information as fast as possible and without unreasonable delay.",
+   "applies_to": "Any entity owning or licensing personal data",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 603A.220",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_603a.220",
+   "quote": "The disclosure must be made in the most expedient time possible and without unreasonable delay",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "breach",
+   "rule": "A business that only maintains another owner data must notify the owner immediately after discovering a breach.",
+   "applies_to": "Processors and vendors",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 603A.220",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_603a.220",
+   "quote": "shall notify the owner or licensee of the information of any breach of the security of the system data immediately following discovery",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "breach",
+   "rule": "A business that sent the breach notice may sue whoever unlawfully obtained or benefited from the data, recovering notice costs, fees and possibly punitive damages.",
+   "applies_to": "Data collectors",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 603A.270",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_603a.270",
+   "quote": "may commence an action for damages against a person that unlawfully obtained or benefited from personal information",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "breach",
+   "rule": "Keep reasonable security measures over residents personal information and require the same by contract from anyone you disclose it to.",
+   "applies_to": "Data collectors",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 603A.210",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_603a.210",
+   "quote": "shall implement and maintain reasonable security measures to protect those records from unauthorized access",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "breach",
+   "rule": "Businesses accepting payment cards must comply with the current PCI DSS for those transactions.",
+   "applies_to": "Businesses accepting cards",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 603A.215",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_603a.215",
+   "quote": "accepts a payment card in connection with a sale of goods or services, the data collector shall comply with the current version of the Payment Card Industry",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "breach",
+   "rule": "Take reasonable measures to destroy customer records holding personal information once you stop keeping them.",
+   "applies_to": "Any business in Nevada",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 603A.200",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_603a.200",
+   "quote": "shall take reasonable measures to ensure the destruction of those records when the business decides that it will no longer maintain the records",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "Phone calls: the statute allows interception only with one party consent and an emergency, so in practice recording needs everyone on the call to agree (Lane v. Allstate).",
+   "applies_to": "Call recording, support lines, voice features",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 200.620",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_200.620",
+   "quote": "An emergency situation exists and it is impractical to obtain a court order",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "The Nevada Supreme Court read the wire statute to bar one-party recording of phone calls unless a judge approves or later ratifies it.",
+   "applies_to": "Anyone recording calls",
+   "law": "Lane v. Allstate Insurance Co., 114 Nev. 1176 (1998)",
+   "article": "NRS 200.620",
+   "status": "in force",
+   "source": "secondary",
+   "url": "https://702defense.com/blog/is-it-illegal-to-record-someone-without-consent-in-nevada/",
+   "quote": "Thus, single party interception must be judicially pre-approved or judicially ratified where an emergency exists to make pre-approval impractical.",
+   "read": "2026-12-29",
+   "note": "Court opinion quoted on a law firm page; the court text itself was not reachable."
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "Secretly listening to or recording a private in-person conversation needs the authorization of at least one participant.",
+   "applies_to": "Recording and listening features",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 200.650",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_200.650",
+   "quote": "unless authorized to do so by one of the persons engaging in the conversation",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "marketing",
+   "rule": "An ad email makes the sender liable unless there is a prior relationship, express consent, or it shows sender name, address, email, opt-out and ADV or advertisement first in the subject.",
+   "applies_to": "Email marketers",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 41.730",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_41.730",
+   "quote": "The abbreviation “ADV” or the word “advertisement” as the first word of the subject line",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "marketing",
+   "rule": "No unsolicited sales calls to numbers on the Nevada do-not-call registry, subject to statutory exceptions.",
+   "applies_to": "Telephone solicitors",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 228.590",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_228.590",
+   "quote": "a telephone solicitor shall not intentionally make an unsolicited telephone call for the sale of goods or services",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Telephone sellers soliciting people in Nevada, even from outside the state, must be registered with the state unless exempt.",
+   "applies_to": "Telemarketers",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 599B.080",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_599b.080",
+   "quote": "or solicits persons in this State from a location outside this State",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Telephone and door-to-door sellers must say who they are, whom they represent and why within 30 seconds.",
+   "applies_to": "Telephone and door sellers",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 598.092",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_598.092",
+   "quote": "within 30 seconds after beginning the conversation",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "A door-to-door sale of $25 or more can be cancelled in writing until midnight of the third business day.",
+   "applies_to": "Sales made away from the seller place of business",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 598.230",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_598.230",
+   "quote": "no later than midnight of the third business day after the date such door-to-door sale contract was entered into or signed",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "Door-to-door sale covers consumer goods or services of $25 or more sold by personal solicitation away from the business place, invited or not.",
+   "applies_to": "Field sales",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 598.180",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_598.180",
+   "quote": "with a purchase price of $25 or more which is the result of any door-to-door solicitation or personal solicitation",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Special rules apply to dance studios and health clubs when fees are paid over 3 months ahead on terms over 3 months, joining fee exceeds $75, or over $100 is taken at once.",
+   "applies_to": "Gyms, health clubs, dance studios",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 598.942",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_598.942",
+   "quote": "The dance studio or health club requires the payment of a fee for initiation or membership in an amount greater than $75",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Before advertising or trading, such studios and clubs must register and deposit security, starting at $10,000 for fewer than 400 members.",
+   "applies_to": "Gyms, health clubs, dance studios",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 598.946",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_598.946",
+   "quote": "before advertising its services or conducting business in this State, the owner of a dance studio or a health club must register",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "memberships",
+   "rule": "The contract must be written, complete, in the language of the sales pitch, given to the buyer, with a term not measured by the buyer life and the cancellation right stated.",
+   "applies_to": "Gyms, health clubs, dance studios",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 598.948",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_598.948",
+   "quote": "Be in the language in which the sales presentation was given",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "auto-renewal",
+   "rule": "Covered gym and dance studio contracts must not contain any automatic renewal clause.",
+   "applies_to": "Gyms, health clubs, dance studios within the scope of NRS 598.942",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 598.948",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_598.948",
+   "quote": "Not contain a clause by which the contract is automatically renewed",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "Gym and dance studio buyers may cancel in writing within 3 business days of receiving the contract; all money comes back within 15 days.",
+   "applies_to": "Gyms, health clubs, dance studios",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 598.950",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_598.950",
+   "quote": "The studio or club shall return all money paid by the buyer within 15 days after it receives the notice of cancellation",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "memberships",
+   "rule": "A disabled member unable to use facilities for over 3 months may suspend the contract; if permanently disabled, cancel with a pro rata refund.",
+   "applies_to": "Gyms, health clubs, dance studios",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 598.954",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_598.954",
+   "quote": "he or she may cancel the contract and receive a refund pro rata of the amount paid pursuant to it",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "memberships",
+   "rule": "If a club closes over 1 month without the buyer fault, the buyer gets an equal extension or pro rata refund; the buyer chooses when the club is at fault.",
+   "applies_to": "Gyms, health clubs, dance studios",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 598.956",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_598.956",
+   "quote": "If the studio or club is closed because of the fault of its owner or management, the election must be made by the buyer",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "gift-cards",
+   "rule": "A certificate that expires must print, in 10-point type visible before purchase, the expiry date or a toll-free number for balance and expiry.",
+   "applies_to": "Gift certificates and cards",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 598.0921",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_598.0921",
+   "quote": "printed plainly and conspicuously on the front or back of the gift certificate in at least 10-point font",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "gift-cards",
+   "rule": "Service fees must be printed, inactivity fees need 3 years of nonuse, and no fees may exceed $1 a month or start within 12 months of issue.",
+   "applies_to": "Gift certificates and cards",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 598.0921",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_598.0921",
+   "quote": "He or she imposes upon the buyer or holder of a gift certificate a service fee",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "pricing",
+   "rule": "Knowingly false or misleading statements about price, or reasons for or amounts of reductions, are deceptive trade practices.",
+   "applies_to": "Any seller",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 598.0915",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_598.0915",
+   "quote": "Makes false or misleading statements of fact concerning the price of goods or services for sale or lease",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Knowingly failing to disclose a material fact, breaking a law on the sale of goods or services, trading without licences or using coercion are deceptive practices.",
+   "applies_to": "Any business",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 598.0923",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_598.0923",
+   "quote": "Fails to disclose a material fact in connection with the sale or lease of goods or services",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "An advertised scientific, clinical or quantifiable claim needs factual evidence held when made, produced within 6 working days on request.",
+   "applies_to": "Advertisers, including health and fitness claims",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 598.0925",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_598.0925",
+   "quote": "has possession of factually objective scientific, clinical or quantifiable evidence which substantiates the assertion",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Victims of a deceptive trade practice may sue and, if they win, get damages, equitable relief, costs and attorney fees.",
+   "applies_to": "Any business",
+   "law": "Nevada Revised Statutes",
+   "article": "NRS 41.600",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://nevada.public.law/statutes/nrs_41.600",
+   "quote": "An action may be brought by any person who is a victim of consumer fraud",
+   "read": "2026-12-29",
+   "note": "Read on a private consolidated copy (NRS as accessed May 2025). The legislature site refuses automated reading; 2025 amendments may not show."
+  },
+  {
+   "topic": "ai",
+   "rule": "AI systems may not be offered as providing professional mental or behavioral health care, nor be represented as a therapist or able to give such care; admin tools for providers are allowed.",
+   "applies_to": "AI providers, chatbot and wellness apps",
+   "law": "Nevada AB 406 (2025)",
+   "article": "AB 406",
+   "status": "in force",
+   "source": "secondary",
+   "url": "https://theaicounsel.net/wp-content/uploads/2025/07/6_25_nevadahealth.pdf",
+   "quote": "AB 406 prohibits AI providers from making available in Nevada an AI system",
+   "read": "2026-12-29",
+   "note": "Wilson Sonsini alert, read as a copy on another site; official text not reached. Effective 1 July 2025."
+  },
+  {
+   "topic": "ai",
+   "rule": "Licensed mental health providers may not use AI in direct patient care; administrative support is allowed if they check the output.",
+   "applies_to": "Mental and behavioral health providers",
+   "law": "Nevada AB 406 (2025)",
+   "article": "AB 406",
+   "status": "in force",
+   "source": "secondary",
+   "url": "https://theaicounsel.net/wp-content/uploads/2025/07/6_25_nevadahealth.pdf",
+   "quote": "AB 406 also prohibits Nevada providers of mental and behavioral care from using AI systems in connection with providing care directly to a patient.",
+   "read": "2026-12-29",
+   "note": "Wilson Sonsini alert copy; official text not reached."
+  }
+ ],
+ "opinions": [
+  {
+   "topic": "sensitive-data",
+   "question": "Is Nevada consumer health data law as broad as Washington My Health My Data?",
+   "view": "No: it reaches only data an entity actually uses to identify health status, carves out shopping habits, covers fewer organisations and gives no private action.",
+   "author": "Felicity Slater",
+   "firm": "Future of Privacy Forum",
+   "title": "(Health) Data is What (Health) Data Does in Nevada",
+   "url": "https://fpf.org/blog/health-data-is-what-health-data-does-in-nevada/",
+   "date": "2023-06",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sensitive-data",
+   "question": "Does purchase or fitness-club data count as consumer health data in Nevada?",
+   "view": "Because the definition turns on actual use to determine health status, a supermarket or fitness club use of such data is effectively exempt, unlike under Washington law.",
+   "author": "Amy de La Lama",
+   "firm": "Bryan Cave Leighton Paisner",
+   "title": "A kinder, gentler consumer health data bill: Nevada SB 370",
+   "url": "https://www.bclplaw.com/print/v2/content/1532094/a-kinder-gentler-consumer-health-data-bill-nevadas-sb-370.pdf",
+   "date": "2023-07-26",
+   "read": "2026-12-29"
+  }
+ ],
+ "none_found": [
+  {
+   "topic": "biometrics",
+   "looked_in": [
+    "https://nevada.public.law/statutes/nrs_603a.040",
+    "https://openagreements.org/practice-guides/privacy/us/nevada"
+   ],
+   "note": "No Nevada biometric privacy statute found; biometric items are not in NRS 603A.040, and BCLP reports the biometric parts of SB 370 were deleted. Health use of biometrics may still be consumer health data."
+  },
+  {
+   "topic": "minors-privacy",
+   "looked_in": [
+    "https://openagreements.org/practice-guides/privacy/us/nevada"
+   ],
+   "note": "No Nevada statute specific to children personal data found in NRS 603A or the guide read; federal law applies."
+  },
+  {
+   "topic": "minors-online",
+   "looked_in": [
+    "https://openagreements.org/practice-guides/privacy/us/nevada"
+   ],
+   "note": "No enacted Nevada social media or app store age law found in the material read; 2025 session laws were not fully searched."
+  },
+  {
+   "topic": "opt-out-signals",
+   "looked_in": [
+    "https://nevada.public.law/statutes/nrs_603a.345",
+    "https://openagreements.org/practice-guides/privacy/us/nevada"
+   ],
+   "note": "The sale opt-out uses a designated request address; no universal opt-out signal requirement found."
+  },
+  {
+   "topic": "assessments-officer",
+   "looked_in": [
+    "https://openagreements.org/practice-guides/privacy/us/nevada",
+    "https://nevada.public.law/statutes/nrs_603a.210"
+   ],
+   "note": "No data protection assessment or privacy officer requirement found."
+  },
+  {
+   "topic": "data-brokers",
+   "looked_in": [
+    "https://nevada.public.law/statutes/nrs_603a.333",
+    "https://openagreements.org/practice-guides/privacy/us/nevada"
+   ],
+   "note": "No Nevada data broker registry found. The operator sale opt-out in NRS 603A.345 applies; a 603A.346 provision on data brokers was not reachable."
+  }
+ ],
+ "not_read": [
+  {
+   "topic": "consumer-act",
+   "tried": [
+    "https://www.leg.state.nv.us/"
+   ],
+   "why": "The legislature site refuses automated reading, so 2025 session laws and amendments, including to NRS 598 and 603A, were not checked against official text."
+  },
+  {
+   "topic": "data-brokers",
+   "tried": [
+    "https://nevada.public.law/statutes/nrs_603a.346"
+   ],
+   "why": "Section not on the consolidated site; its content on data brokers was not read."
+  }
+ ]
+}

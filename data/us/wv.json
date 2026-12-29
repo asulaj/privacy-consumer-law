@@ -1,0 +1,492 @@
+{
+ "id": "wv",
+ "name": "West Virginia",
+ "checked": "2026-12-29",
+ "authorities": [
+  {
+   "role": "attorney general (consumer protection)",
+   "name": "West Virginia Attorney General, Consumer Protection Division",
+   "url": "https://ago.wv.gov/"
+  }
+ ],
+ "summary": [
+  "No comprehensive privacy law; breach law is narrow (no health, biometric or login data) and notice depends on a fraud risk.",
+  "A consumer must send certified-mail notice and wait 45 days (cure offer) before suing under the consumer act.",
+  "The three-day home solicitation right covers only credit sales over $25.",
+  "Since June 2026 adult sites must verify age, with $10,000 per incident private claims."
+ ],
+ "entries": [
+  {
+   "topic": "enforcer",
+   "rule": "The attorney general enforces the consumer protection act and may sue for civil penalties.",
+   "applies_to": "Any business",
+   "law": "West Virginia Consumer Credit and Protection Act, W. Va. Code ch. 46A",
+   "article": "46A-7-111",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/46A-7-111/",
+   "quote": "The Attorney General may bring a civil action against a creditor or other person to recover a civil penalty for willfully violating this chapter",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Unfair methods of competition and unfair or deceptive acts in trade or commerce are unlawful; courts follow FTC Act interpretations.",
+   "applies_to": "All businesses",
+   "law": "West Virginia Consumer Credit and Protection Act, W. Va. Code ch. 46A",
+   "article": "46A-6-104",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/46A-6-104/",
+   "quote": "Unfair methods of competition and unfair or deceptive acts or practices in the conduct of any trade or commerce are hereby declared unlawful.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Deceptive practices include omitting or concealing a material fact with intent that others rely on it, whether or not anyone is misled.",
+   "applies_to": "All businesses",
+   "law": "West Virginia Consumer Credit and Protection Act, W. Va. Code ch. 46A",
+   "article": "46A-6-102(7)(M)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/46A-6-102/",
+   "quote": "the concealment, suppression or omission of any material fact with intent that others rely upon such concealment, suppression or omission, in connection with the sale or advertisement of any goods or services",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "A buyer or lessee who loses money may sue for actual damages or $200, whichever is greater, but only with proof of an actual out-of-pocket loss proximately caused.",
+   "applies_to": "Buyers and lessees of goods or services",
+   "law": "West Virginia Consumer Credit and Protection Act, W. Va. Code ch. 46A",
+   "article": "46A-6-106",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/46A-6-106/",
+   "quote": "to recover actual damages or $200, whichever is greater.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "No consumer action may be filed until 45 days after written notice by certified mail to the business's registered agent; the business may make a cure offer within that time.",
+   "applies_to": "Consumers suing under articles 2, 3, 4 and 6 of chapter 46A",
+   "law": "West Virginia Consumer Credit and Protection Act, W. Va. Code ch. 46A",
+   "article": "46A-5-108",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/46A-5-108/",
+   "quote": "may not be brought pursuant to this article and §46A-2-1 et seq.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "For repeated and wilful violations the court may assess up to $5,000 per violation, in an attorney general action.",
+   "applies_to": "All businesses",
+   "law": "West Virginia Consumer Credit and Protection Act, W. Va. Code ch. 46A",
+   "article": "46A-7-111(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/46A-7-111/",
+   "quote": "a course of repeated and willful violations of this chapter, it may assess a civil penalty of no more than $5,000 for each violation of this chapter.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Written consumer agreements for goods or services must be clear, with everyday words, readable type and organised captions; if a consumer asks and the business refuses, a court may reform the agreement.",
+   "applies_to": "Every written consumer purchase or lease agreement",
+   "law": "West Virginia Consumer Credit and Protection Act, W. Va. Code ch. 46A",
+   "article": "46A-6-109",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/46A-6-109/",
+   "quote": "Be written in a clear and coherent manner, using words with common and everyday meanings",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "No merchant may exclude or limit implied or express warranties or remedies on consumer goods.",
+   "applies_to": "Sellers of consumer goods",
+   "law": "West Virginia Consumer Credit and Protection Act, W. Va. Code ch. 46A",
+   "article": "46A-6-107",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/46A-6-107/",
+   "quote": "Exclude, modify, or otherwise attempt to limit any warranty, express, or implied, including the warranties of merchantability and fitness for a particular purpose",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "Notify residents without unreasonable delay when unencrypted, unredacted personal information is taken and the holder believes identity theft or fraud has been or will be caused.",
+   "applies_to": "Any individual or entity, profit or not, owning or licensing personal information in databases",
+   "law": "W. Va. Code ch. 46A art. 2A (breach notification)",
+   "article": "46A-2A-102(a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/46A-2A-102/",
+   "quote": "that causes, or the individual or entity reasonably believes has caused or will cause, identity theft or other fraud to any resident of this state.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "Personal information is name plus SSN, driver licence or state ID number, or financial account or card with access code. Health, biometric and login data are not covered.",
+   "applies_to": "Data holders",
+   "law": "W. Va. Code ch. 46A art. 2A (breach notification)",
+   "article": "46A-2A-101(6)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/46A-2A-101/",
+   "quote": "Financial account number, or credit card, or debit card number in combination with any required security code, access code or password that would permit access to a resident's financial accounts.",
+   "read": "2026-12-29",
+   "note": "The absence of health, biometric and login data follows from this closed list."
+  },
+  {
+   "topic": "breach",
+   "rule": "If more than 1,000 people must be notified, also tell nationwide consumer reporting agencies without unreasonable delay. No attorney general notice is required.",
+   "applies_to": "Entities not subject to GLBA Title V",
+   "law": "W. Va. Code ch. 46A art. 2A (breach notification)",
+   "article": "46A-2A-102(f)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/46A-2A-102/",
+   "quote": "If an entity is required to notify more than one thousand persons of a breach of security pursuant to this article",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "Only the attorney general enforces; civil penalty only for repeated and wilful violations, capped at $150,000 per breach.",
+   "applies_to": "Data holders",
+   "law": "W. Va. Code ch. 46A art. 2A (breach notification)",
+   "article": "46A-2A-104(b)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/46A-2A-104/",
+   "quote": "No civil penalty shall exceed $150,000 per breach of security of the system",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "A home solicitation sale may be cancelled by written notice until midnight of the third business day after signing.",
+   "applies_to": "Sellers on credit who solicit away from a fixed business place",
+   "law": "West Virginia Consumer Credit and Protection Act, W. Va. Code ch. 46A",
+   "article": "46A-2-132",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/46A-2-132/",
+   "quote": "a buyer shall have the right to cancel a home solicitation sale until midnight of the third business day after the day on which he has signed an agreement or offer to purchase.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "\"Home solicitation sale\" is a consumer CREDIT sale over $25 solicited and agreed away from the seller's fixed business place; cash sales are outside, except where a consumer loan subject to claims and defences pays.",
+   "applies_to": "Scope of the three-day rule",
+   "law": "West Virginia Consumer Credit and Protection Act, W. Va. Code ch. 46A",
+   "article": "46A-1-102(22)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/46A-1-102/",
+   "quote": "\"Home solicitation sale\" means a consumer credit sale in excess of $25 in which the buyer receives a solicitation of the sale at a place other than the seller's business establishment at a fixed location",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "The seller must give a written agreement with a \"BUYER'S RIGHT TO CANCEL\" statement; until it fully complies the buyer may cancel.",
+   "applies_to": "Home solicitation sellers",
+   "law": "West Virginia Consumer Credit and Protection Act, W. Va. Code ch. 46A",
+   "article": "46A-2-133",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/46A-2-133/",
+   "quote": "Until the seller has fully complied with this section, the buyer may cancel the home solicitation sale",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "Correspondence courses, private occupational or business school courses, and multiple magazine subscriptions may be cancelled at any time by first class mail, ending liability for what was not yet received.",
+   "applies_to": "Course providers and multi-magazine sellers; sellers cannot limit this",
+   "law": "West Virginia Consumer Credit and Protection Act, W. Va. Code ch. 46A",
+   "article": "46A-2-138(a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/46A-2-138/",
+   "quote": "the buyer may cancel and terminate such contract at any time by mailing a notice of cancellation by first class United States mail",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "From 18 no one lacks capacity by age to contract.",
+   "applies_to": "Everyone",
+   "law": "W. Va. Code ch. 2 art. 3",
+   "article": "2-3-1",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/2-3-1/",
+   "quote": "no person who is eighteen years of age or older shall lack legal capacity, by reason of his age, to enter into contracts",
+   "read": "2026-12-29",
+   "note": "No statute on a minor disaffirming a contract was found in the code sections opened; common law governs."
+  },
+  {
+   "topic": "pricing",
+   "rule": "In a declared emergency, essential goods and services may not be priced more than 10 percent above the price 10 days before (longer of the emergency or 30 days), unless costs rose.",
+   "applies_to": "Any seller in the affected area",
+   "law": "W. Va. Code ch. 46A art. 6J (price gouging)",
+   "article": "46A-6J-3(a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/46A-6J-3/",
+   "quote": "for a price greater than 10 percent above the price charged by that person for those goods or services on the 10th day immediately preceding the declaration",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "pricing",
+   "rule": "A false or misleading statement about the reason for, existence of or size of a price reduction is deceptive.",
+   "applies_to": "All advertisers",
+   "law": "West Virginia Consumer Credit and Protection Act, W. Va. Code ch. 46A",
+   "article": "46A-6-102(7)(K)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/46A-6-102/",
+   "quote": "Making false or misleading statements of fact concerning the reasons for, existence of or amounts of price reductions;",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Telemarketers must register with the Department of Tax and Revenue at least 60 days before selling, renew yearly and post security.",
+   "applies_to": "Telemarketers; many exemptions, e.g. permanent store where more than half of sales happen there",
+   "law": "W. Va. Code ch. 46A art. 6F (Telemarketing)",
+   "article": "46A-6F-301",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/46A-6F-301/",
+   "quote": "No person shall act as a telemarketer without first having registered with the secretary of the Department of Tax and Revenue.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "No telemarketing to a residence outside 8 a.m. to 9 p.m. local time, and no more calls to someone who said no.",
+   "applies_to": "Telemarketers",
+   "law": "W. Va. Code ch. 46A art. 6F (Telemarketing)",
+   "article": "46A-6F-601",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/46A-6F-601/",
+   "quote": "Engage in telemarketing to a person's residence at any time other than between eight a.m. and nine p.m. local time, Monday through Sunday, at the called person's location",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "A telemarketer must accept returns or cancellations for at least seven days after delivery and refund within 30 days.",
+   "applies_to": "Telemarketers",
+   "law": "W. Va. Code ch. 46A art. 6F (Telemarketing)",
+   "article": "46A-6F-402",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/46A-6F-402/",
+   "quote": "Accepting returns or canceling services for a period of not less than seven days after the date of delivery to the consumer and providing a cash refund",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "For abusive telemarketing a consumer may recover actual damages plus a $100 to $3,000 penalty, and the sale is void. Two-year limit.",
+   "applies_to": "Consumers",
+   "law": "W. Va. Code ch. 46A art. 6F (Telemarketing)",
+   "article": "46A-6F-701",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/46A-6F-701/",
+   "quote": "a right to recover from the violator a penalty in an amount, to be determined by the court, of not less than$100 nor more than $3,000.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Bulk or deceptive commercial email to residents may not forge the origin, mislead in the subject, or omit date, sender and reply address; recipients may recover at least $1,000.",
+   "applies_to": "Senders of bulk email",
+   "law": "W. Va. Code ch. 46A art. 6G (Electronic Mail Protection Act)",
+   "article": "46A-6G-5(b)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/46A-6G-5/",
+   "quote": "In lieu of actual damages, a minimum damage assessment of $1,000 may be recovered for violations of this article.",
+   "read": "2026-12-29",
+   "note": "Federal CAN-SPAM preempts much state spam law apart from falsity or deception."
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "Intercepting a wire, oral or electronic communication is a felony, but a party, or a person with one party's consent, may do it unless for a criminal or tortious purpose.",
+   "applies_to": "Anyone recording or capturing communications, including website tools",
+   "law": "W. Va. Code ch. 62 art. 1D (Wiretapping and Electronic Surveillance)",
+   "article": "62-1D-3(e)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/62-1D-3/",
+   "quote": "where the person is a party to the communication or where one of the parties to the communication has given prior consent to the interception",
+   "read": "2026-12-29",
+   "note": "No state duty to publish a privacy policy was found."
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "A person whose communication is unlawfully intercepted may sue for actual damages of at least $100 per day of violation, punitive damages and fees.",
+   "applies_to": "Private persons",
+   "law": "W. Va. Code ch. 62 art. 1D (Wiretapping and Electronic Surveillance)",
+   "article": "62-1D-12",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/62-1D-12/",
+   "quote": "Actual damages, but not less than $100 for each day of violation",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-online",
+   "rule": "A commercial site or app with over 33.33% sexual material harmful to minors must verify age 18+, by digital ID or a commercial or government system.",
+   "applies_to": "Publishers and distributors, with news organisations, ISPs, search engines, app stores excepted",
+   "law": "W. Va. Code ch. 49A (Child Online Protection and Liability, 2026 HB 4412)",
+   "article": "49A-1-104(a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/49A-1-104/",
+   "quote": "that contains a substantial portion of such sexual material harmful to minors shall be held liable if the entity fails to perform reasonable age verification methods",
+   "read": "2026-12-29",
+   "note": "In force from 12 June 2026 (90 days from passage). No court challenge was searched."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "The minor or parent may sue: $10,000 per incident plus actual damages and fees. Five-year limit.",
+   "applies_to": "Minors, parents, guardians",
+   "law": "W. Va. Code ch. 49A (Child Online Protection and Liability, 2026 HB 4412)",
+   "article": "49A-1-104",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/49A-1-104/",
+   "quote": "$10,000 per each incident of violation",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-online",
+   "rule": "The attorney general may recover $10,000 per day of operating without age checks, $10,000 per retention of ID data, and up to $250,000 more if minors got access.",
+   "applies_to": "Covered commercial entities",
+   "law": "W. Va. Code ch. 49A (Child Online Protection and Liability, 2026 HB 4412)",
+   "article": "49A-1-105(a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/49A-1-105/",
+   "quote": "an additional amount of not more than $250,000.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-privacy",
+   "rule": "Identifying information collected to verify age may not be kept after access is granted.",
+   "applies_to": "Sites and third-party age verifiers under chapter 49A",
+   "law": "W. Va. Code ch. 49A (Child Online Protection and Liability, 2026 HB 4412)",
+   "article": "49A-1-102(b)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/49A-1-102/",
+   "quote": "shall not retain any identifying information of the individual after access has been granted to the material",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "gift-cards",
+   "rule": "An unused gift certificate is abandoned three years after 31 December of the sale year; if redeemable only in goods, 60% of face value is due to the state. Loyalty cards and gift cards are excluded as defined.",
+   "applies_to": "Issuers of gift certificates",
+   "law": "W. Va. Code ch. 36 art. 8 (Uniform Unclaimed Property Act)",
+   "article": "36-8-2",
+   "status": "in force",
+   "source": "official",
+   "url": "https://code.wvlegislature.gov/36-8-2/",
+   "quote": "Gift certificate, three years after December 31, of the year in which the certificate was sold, but if redeemable in merchandise only, the amount abandoned is deemed to be 60 percent of the certificate",
+   "read": "2026-12-29",
+   "note": "The definition section excludes a \"loyalty card or gift card\" from property; no expiry or fee ban was found."
+  }
+ ],
+ "opinions": [
+  {
+   "topic": "comprehensive-privacy",
+   "question": "What would West Virginia's 2024 privacy bill (vetoed HB 5338) have done?",
+   "view": "The consumer privacy bill became a cybersecurity safe harbour; had it not been vetoed, companies could have chosen West Virginia law to gain sweeping immunity from privacy suits.",
+   "author": "Jena Martin",
+   "firm": "St. Mary's University School of Law (with Erin Kelley, West Virginia University)",
+   "title": "The Law of Unintended Consequences: Examining West Virginia's Data Privacy Legislation and What Could Have Been",
+   "url": "https://researchrepository.wvu.edu/wvlr-online/vol127/iss2/1/",
+   "date": "2025-01-14",
+   "read": "2026-12-29"
+  }
+ ],
+ "none_found": [
+  {
+   "topic": "comprehensive-privacy",
+   "looked_in": [
+    "https://code.wvlegislature.gov/46A/",
+    "https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2025&sessiontype=RS&btype=passedlegislature",
+    "https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2026&sessiontype=RS&btype=passedlegislature"
+   ],
+   "note": "No comprehensive consumer privacy act enacted: the signed bills of the 2025 and 2026 regular sessions were searched by title."
+  },
+  {
+   "topic": "sensitive-data",
+   "looked_in": [
+    "https://code.wvlegislature.gov/46A-2A-101/",
+    "https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2026&sessiontype=RS&btype=passedlegislature"
+   ],
+   "note": "No consumer health data or sensitive data consent law found in the 2025-2026 signed bills. Older health-sector confidentiality rules were not surveyed."
+  },
+  {
+   "topic": "biometrics",
+   "looked_in": [
+    "https://code.wvlegislature.gov/46A-2A-101/",
+    "https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2025&sessiontype=RS&btype=passedlegislature",
+    "https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2026&sessiontype=RS&btype=passedlegislature"
+   ],
+   "note": "No biometric privacy statute found; biometrics are not breach data."
+  },
+  {
+   "topic": "assessments-officer",
+   "looked_in": [
+    "https://code.wvlegislature.gov/46A-2A-102/",
+    "https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2026&sessiontype=RS&btype=passedlegislature"
+   ],
+   "note": "No assessment, privacy officer or security programme duty for private businesses found."
+  },
+  {
+   "topic": "opt-out-signals",
+   "looked_in": [
+    "https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2025&sessiontype=RS&btype=passedlegislature",
+    "https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2026&sessiontype=RS&btype=passedlegislature"
+   ],
+   "note": "No browser opt-out signal duty."
+  },
+  {
+   "topic": "data-brokers",
+   "looked_in": [
+    "https://code.wvlegislature.gov/46A/",
+    "https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2026&sessiontype=RS&btype=passedlegislature"
+   ],
+   "note": "No data broker registration found."
+  },
+  {
+   "topic": "auto-renewal",
+   "looked_in": [
+    "https://code.wvlegislature.gov/46A-6-102/",
+    "https://code.wvlegislature.gov/46A-2-138/",
+    "https://code.wvlegislature.gov/47/",
+    "https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2025&sessiontype=RS&btype=passedlegislature",
+    "https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2026&sessiontype=RS&btype=passedlegislature"
+   ],
+   "note": "No automatic renewal statute found; only the general deception rules, and 46A-2-138 for courses and multiple magazine subscriptions."
+  },
+  {
+   "topic": "memberships",
+   "looked_in": [
+    "https://code.wvlegislature.gov/46A/",
+    "https://code.wvlegislature.gov/47/",
+    "https://code.wvlegislature.gov/46A-2-138/"
+   ],
+   "note": "No health spa, health club or dance studio statute found among the chapter 46A and 47 article lists. Other chapters were not read."
+  },
+  {
+   "topic": "ai",
+   "looked_in": [
+    "https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2025&sessiontype=RS&btype=passedlegislature",
+    "https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2026&sessiontype=RS&btype=passedlegislature"
+   ],
+   "note": "No chatbot or automated decision law; HB 3187 (2025) only concerns a state AI task force."
+  }
+ ],
+ "not_read": []
+}

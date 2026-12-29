@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><title>Bad banner</title></head><body>
+<h1>Shop</h1><form action="http://127.0.0.1/x"><label><input type="checkbox" name="n" checked> Send me offers</label><input type="email" name="email" required><button>Sign up</button></form>
+<div id="cookie-banner"><p>We use cookies.</p><button id="yes" style="padding:20px 60px;background:green">Accept all</button> <a id="no" href="#">Reject</a></div>
+<script>
+const load=()=>{const s=document.createElement('script');s.src='https://www.google-analytics.com/analytics.js';document.head.append(s)};
+load(); localStorage.setItem('visitor','1');
+document.getElementById('no').onclick=(e)=>{e.preventDefault();document.cookie='choice=no;max-age=99999';document.getElementById('cookie-banner').remove()};
+if(document.cookie.includes('choice=no')) document.getElementById('cookie-banner').remove();
+</script></body></html>

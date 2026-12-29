@@ -1,0 +1,402 @@
+{
+ "id": "in",
+ "name": "Indiana",
+ "checked": "2026-12-29",
+ "authorities": [
+  {
+   "role": "Attorney general: privacy, breach, telemarketing and consumer protection",
+   "name": "Indiana Attorney General",
+   "url": "https://www.in.gov/attorneygeneral/consumers/dataprivacy-complaints/cdpa"
+  }
+ ],
+ "summary": [
+  "The Consumer Data Protection Act applies from 1 January 2026: 100,000 residents, or 25,000 with over half of revenue from selling data.",
+  "Breach notice to residents and the attorney general within 45 days.",
+  "Most consumer statutes could not be read because the official code site served no text."
+ ],
+ "entries": [
+  {
+   "topic": "enforcer",
+   "rule": "The attorney general enforces the privacy act and takes complaints; consumers must first use the business's appeal process.",
+   "applies_to": "controllers covered by the act",
+   "law": "Indiana Consumer Data Protection Act",
+   "article": "IC 24-15",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.in.gov/attorneygeneral/consumers/dataprivacy-complaints/cdpa",
+   "quote": "Our office will take action against the business if it is determined that there was a violation of the CDPA",
+   "read": "2026-12-29",
+   "note": "Attorney general guide, not the code text (the code site did not serve text on 2026-12-29)."
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "Indiana's comprehensive privacy act applies and is enforced from 1 January 2026.",
+   "applies_to": "controllers over the thresholds",
+   "law": "Indiana Consumer Data Protection Act",
+   "article": "IC 24-15",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.in.gov/attorneygeneral/resources/bills-rights/Bill%20of%20Rights%20-%20Consumer%20Data%20v2026.pdf",
+   "quote": "Starting January 1, 2026, we will enforce Indiana’s new Consumer Data Protection Act (CDPA).",
+   "read": "2026-12-29",
+   "note": "Attorney general guide, not the code text (the code site did not serve text on 2026-12-29)."
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "Applies to businesses that in a calendar year handle data of 100,000 or more residents, or 25,000 or more while earning over 50% of gross revenue from selling data.",
+   "applies_to": "businesses in Indiana or targeting residents",
+   "law": "Indiana Consumer Data Protection Act",
+   "article": "IC 24-15 (applicability)",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.in.gov/attorneygeneral/resources/bills-rights/Bill%20of%20Rights%20-%20Consumer%20Data%20v2026.pdf",
+   "quote": "(i) Control or process the personal data of 100,000 or more Indiana residents; or (ii) Control or process the personal data of at least 25,000 Indiana residents and derive more than 50% of their gross revenue from the sale of personal data.",
+   "read": "2026-12-29",
+   "note": "Attorney general guide, not the code text (the code site did not serve text on 2026-12-29)."
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "Generally exempt: government, financial institutions, HIPAA covered entities, nonprofits, higher education and public utilities.",
+   "applies_to": "exempt organisations",
+   "law": "Indiana Consumer Data Protection Act",
+   "article": "IC 24-15 (exemptions)",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.in.gov/attorneygeneral/resources/bills-rights/Bill%20of%20Rights%20-%20Consumer%20Data%20v2026.pdf",
+   "quote": "the CDPA generally does not apply to financial institutions, HIPAA covered entities, nonprofit organizations, higher education institutions, or public utilities.",
+   "read": "2026-12-29",
+   "note": "Attorney general guide, not the code text (the code site did not serve text on 2026-12-29)."
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "Residents may confirm, access, correct, delete, port, and opt out of targeted advertising, sale and profiling.",
+   "applies_to": "controllers covered by the act",
+   "law": "Indiana Consumer Data Protection Act",
+   "article": "IC 24-15 (rights)",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.in.gov/attorneygeneral/resources/bills-rights/Bill%20of%20Rights%20-%20Consumer%20Data%20v2026.pdf",
+   "quote": "You have the right to opt out of a controller processing your personal data for targeted advertising, the sale of your personal data, and profiling.",
+   "read": "2026-12-29",
+   "note": "Attorney general guide, not the code text (the code site did not serve text on 2026-12-29)."
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "Answer requests within 45 days; one 45-day extension is allowed if the consumer is told within the first 45.",
+   "applies_to": "controllers covered by the act",
+   "law": "Indiana Consumer Data Protection Act",
+   "article": "IC 24-15 (answer time)",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.in.gov/attorneygeneral/resources/bills-rights/Bill%20of%20Rights%20-%20Consumer%20Data%20v2026.pdf",
+   "quote": "the controller must respond without undue delay, but no later than within forty-five (45) days.",
+   "read": "2026-12-29",
+   "note": "Attorney general guide, not the code text (the code site did not serve text on 2026-12-29)."
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "Offer an easy appeal and decide it within 60 days; a denial must say how to complain to the attorney general.",
+   "applies_to": "controllers covered by the act",
+   "law": "Indiana Consumer Data Protection Act",
+   "article": "IC 24-15 (appeal)",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.in.gov/attorneygeneral/resources/bills-rights/Bill%20of%20Rights%20-%20Consumer%20Data%20v2026.pdf",
+   "quote": "The appeal process must be easy to access and should be similar to the process in which the consumer submitted their original request. Within sixty (60) days, consumers are entitled to receive a decision on their appeal.",
+   "read": "2026-12-29",
+   "note": "Attorney general guide, not the code text (the code site did not serve text on 2026-12-29)."
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "Post a clear privacy notice with data categories, purposes, data shared, recipient categories and how to use rights.",
+   "applies_to": "controllers covered by the act",
+   "law": "Indiana Consumer Data Protection Act",
+   "article": "IC 24-15 (notice)",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.in.gov/attorneygeneral/resources/bills-rights/Bill%20of%20Rights%20-%20Consumer%20Data%20v2026.pdf",
+   "quote": "The notice must include the categories of personal data processed, the categories of personal data shared with third parties, the reason for processing, and the categories of third parties that receive the personal data.",
+   "read": "2026-12-29",
+   "note": "Attorney general guide, not the code text (the code site did not serve text on 2026-12-29)."
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Sensitive data: race or ethnicity, religion, health diagnoses, sexual orientation, citizenship or immigration status, genetic or biometric identifiers, precise location, and all children's data.",
+   "applies_to": "controllers covered by the act",
+   "law": "Indiana Consumer Data Protection Act",
+   "article": "IC 24-15 (sensitive data)",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.in.gov/attorneygeneral/resources/bills-rights/Bill%20of%20Rights%20-%20Consumer%20Data%20v2026.pdf",
+   "quote": "Sensitive data includes information that reveals a person’s racial or ethnic origin, religious beliefs, mental or physical health diagnoses, sexual orientation, citizenship, immigration status, identifying genetic or biometric data, and precise geolocation data.",
+   "read": "2026-12-29",
+   "note": "Attorney general guide, not the code text (the code site did not serve text on 2026-12-29)."
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Sensitive data may be processed only with opt-in consent.",
+   "applies_to": "controllers covered by the act",
+   "law": "Indiana Consumer Data Protection Act",
+   "article": "IC 24-15 (consent)",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.in.gov/attorneygeneral/resources/bills-rights/Bill%20of%20Rights%20-%20Consumer%20Data%20v2026.pdf",
+   "quote": "Unlike the opt-out rights where a controller can process data in certain ways unless a consumer objects, sensitive data cannot be processed unless the consumer (or their parent or guardian) provides consent (opt-in).",
+   "read": "2026-12-29",
+   "note": "Attorney general guide, not the code text (the code site did not serve text on 2026-12-29)."
+  },
+  {
+   "topic": "biometrics",
+   "rule": "Identifying biometric data is sensitive data needing consent under the privacy act; no separate biometric statute was read.",
+   "applies_to": "controllers covered by the act",
+   "law": "Indiana Consumer Data Protection Act",
+   "article": "IC 24-15 (sensitive data)",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.in.gov/attorneygeneral/resources/bills-rights/Bill%20of%20Rights%20-%20Consumer%20Data%20v2026.pdf",
+   "quote": "You have the right to expect that your sensitive data will not be processed by a controller without your consent",
+   "read": "2026-12-29",
+   "note": "Attorney general guide, not the code text (the code site did not serve text on 2026-12-29)."
+  },
+  {
+   "topic": "minors-privacy",
+   "rule": "Data of a known child under 13 needs parental consent as required by federal COPPA; a child is someone under 13.",
+   "applies_to": "controllers covered by the act",
+   "law": "Indiana Consumer Data Protection Act",
+   "article": "IC 24-15 (children)",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.in.gov/attorneygeneral/resources/bills-rights/Bill%20of%20Rights%20-%20Consumer%20Data%20v2026.pdf",
+   "quote": "Controllers can process the personal data of a child that they know to be under the age of thirteen (13) only if they get consent from the child’s parent or guardian",
+   "read": "2026-12-29",
+   "note": "Attorney general guide, not the code text (the code site did not serve text on 2026-12-29)."
+  },
+  {
+   "topic": "minors-privacy",
+   "rule": "A parent or guardian may use a child's privacy rights for the child.",
+   "applies_to": "controllers covered by the act",
+   "law": "Indiana Consumer Data Protection Act",
+   "article": "IC 24-15 (parents)",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.in.gov/attorneygeneral/resources/bills-rights/Bill%20of%20Rights%20-%20Consumer%20Data%20v2026.pdf",
+   "quote": "a child’s parent or legal guardian can invoke their child’s privacy rights",
+   "read": "2026-12-29",
+   "note": "Attorney general guide, not the code text (the code site did not serve text on 2026-12-29)."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Adult websites must verify age; the attorney general takes reports under IC 24-4-23. Thresholds and methods were not read.",
+   "applies_to": "adult websites",
+   "law": "Indiana adult website age verification law",
+   "article": "IC 24-4-23",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.in.gov/attorneygeneral/consumers/consumer-complaints/age-verification",
+   "quote": "Report an adult website that may not be following Indiana’s age verification requirements.",
+   "read": "2026-12-29",
+   "note": "Attorney general guide, not the code text (the code site did not serve text on 2026-12-29). The page does not state the age limit."
+  },
+  {
+   "topic": "breach",
+   "rule": "Notify affected residents and the attorney general without unreasonable delay, at most 45 days after discovering a breach.",
+   "applies_to": "businesses owning or licensing residents' personal data",
+   "law": "Indiana breach notification law",
+   "article": "IC 24-4.9-3",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.in.gov/attorneygeneral/businesses/Submissions/data-breach",
+   "quote": "The business must notify affected Indiana residents and the Attorney General without unreasonable delay and no later than 45 days after discovering the breach.",
+   "read": "2026-12-29",
+   "note": "Attorney general guide, not the code text (the code site did not serve text on 2026-12-29)."
+  },
+  {
+   "topic": "breach",
+   "rule": "Reporting is triggered when data was or may have been obtained without permission and identity deception, theft or fraud has resulted or could.",
+   "applies_to": "businesses holding residents' data",
+   "law": "Indiana breach notification law",
+   "article": "IC 24-4.9-3",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.in.gov/attorneygeneral/businesses/Submissions/data-breach",
+   "quote": "A report is required when personal information was or may have been obtained without permission and the breach has caused or could cause identity deception, identity theft, or fraud.",
+   "read": "2026-12-29",
+   "note": "Attorney general guide, not the code text (the code site did not serve text on 2026-12-29)."
+  },
+  {
+   "topic": "breach",
+   "rule": "Over 1,000 people notified: also inform the nationwide consumer reporting agencies.",
+   "applies_to": "notifying businesses",
+   "law": "Indiana breach notification law",
+   "article": "IC 24-4.9-3",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.in.gov/attorneygeneral/businesses/Submissions/data-breach",
+   "quote": "If more than 1,000 people must be notified, the business must also give the nationwide consumer reporting agencies information needed to help prevent fraud.",
+   "read": "2026-12-29",
+   "note": "Attorney general guide, not the code text (the code site did not serve text on 2026-12-29)."
+  },
+  {
+   "topic": "breach",
+   "rule": "Substitute notice is allowed if regular notice would cost over $250,000 or over 500,000 people are affected.",
+   "applies_to": "notifying businesses",
+   "law": "Indiana breach notification law",
+   "article": "IC 24-4.9-3",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.in.gov/attorneygeneral/businesses/Submissions/data-breach",
+   "quote": "A business may use substitute notice when regular notice would cost more than $250,000 or the breach affects more than 500,000 people.",
+   "read": "2026-12-29",
+   "note": "Attorney general guide, not the code text (the code site did not serve text on 2026-12-29)."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Register with the attorney general before the first sales call into Indiana; renew by 1 August each year for $50.",
+   "applies_to": "telephone sellers",
+   "law": "Indiana telephone solicitation laws",
+   "article": "Telephone solicitor registration",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.in.gov/attorneygeneral/businesses/Registrations/telephone-solicitors",
+   "quote": "Sellers that make telephone sales calls in or into Indiana must register with the Office of the Indiana Attorney General. Registration is required before the first call is made and must be renewed each year.",
+   "read": "2026-12-29",
+   "note": "Attorney general guide, not the code text (the code site did not serve text on 2026-12-29)."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Sales texts count as sales calls; generally do not send them to numbers on the Indiana Do Not Call list.",
+   "applies_to": "telemarketers",
+   "law": "Indiana Do Not Call law",
+   "article": "Telephone Privacy",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.in.gov/attorneygeneral/consumers/dataprivacy-complaints/telephone-privacy",
+   "quote": "Yes. Indiana law includes certain text-message solicitations within the definition of a telephone sales call. Telemarketers generally may not send sales texts to registered wireless numbers.",
+   "read": "2026-12-29",
+   "note": "Attorney general guide, not the code text (the code site did not serve text on 2026-12-29)."
+  },
+  {
+   "topic": "marketing",
+   "rule": "An existing relationship (purchase within 18 months or inquiry within 3 months) can allow certain organisations to call registered numbers.",
+   "applies_to": "telemarketers",
+   "law": "Indiana Do Not Call law",
+   "article": "Existing business relationship",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.in.gov/attorneygeneral/consumers/dataprivacy-complaints/telephone-privacy",
+   "quote": "An existing business relationship generally means you completed a transaction with the organization within the previous 18 months or made an inquiry within the previous three months.",
+   "read": "2026-12-29",
+   "note": "Attorney general guide, not the code text (the code site did not serve text on 2026-12-29)."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Pre-recorded sales or political calls without a live operator first getting permission are reportable violations.",
+   "applies_to": "automated callers",
+   "law": "Indiana robocall law",
+   "article": "Telephone Privacy",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.in.gov/attorneygeneral/consumers/dataprivacy-complaints/telephone-privacy",
+   "quote": "pre-recorded sales or political calls where a live operator did not obtain your permission before playing the message",
+   "read": "2026-12-29",
+   "note": "Attorney general guide, not the code text (the code site did not serve text on 2026-12-29)."
+  }
+ ],
+ "opinions": [],
+ "none_found": [
+  {
+   "topic": "opt-out-signals",
+   "looked_in": [
+    "https://www.in.gov/attorneygeneral/resources/bills-rights/Bill%20of%20Rights%20-%20Consumer%20Data%20v2026.pdf"
+   ],
+   "note": "The attorney general's guide to the act describes opt-out rights but no duty to honour a browser or universal opt-out signal; the code text was not read."
+  }
+ ],
+ "not_read": [
+  {
+   "topic": "assessments-officer",
+   "tried": [
+    "https://www.in.gov/attorneygeneral/resources/bills-rights/Bill%20of%20Rights%20-%20Consumer%20Data%20v2026.pdf",
+    "https://iga.in.gov/ic/2026/Title_24/Article_4.9.pdf"
+   ],
+   "why": "Read IC 24-15 for data protection impact assessment duties and whether an officer is required. The code site returned an empty app page on 2026-12-29."
+  },
+  {
+   "topic": "contract-capacity",
+   "tried": [
+    "https://iga.in.gov/ic/2026/Title_24/Article_4.9.pdf"
+   ],
+   "why": "Read the age of majority and a minor's right to cancel contracts. The code site returned an empty app page on 2026-12-29."
+  },
+  {
+   "topic": "data-brokers",
+   "tried": [
+    "https://iga.in.gov/ic/2026/Title_24/Article_4.9.pdf"
+   ],
+   "why": "Look in Title 24 for any data broker registration or duties. The code site returned an empty app page on 2026-12-29."
+  },
+  {
+   "topic": "tracking-notice",
+   "tried": [
+    "https://iga.in.gov/ic/2026/Title_24/Article_4.9.pdf"
+   ],
+   "why": "Read the wiretap and interception statutes (IC 35-33.5 and 35-31.5) for one-party or all-party consent. The code site returned an empty app page on 2026-12-29."
+  },
+  {
+   "topic": "auto-renewal",
+   "tried": [
+    "https://www.in.gov/attorneygeneral/consumer-protection-division/",
+    "https://iga.in.gov/ic/2026/Title_24/Article_4.9.pdf"
+   ],
+   "why": "Look for an automatic renewal or free trial statute. The code site returned an empty app page on 2026-12-29."
+  },
+  {
+   "topic": "memberships",
+   "tried": [
+    "https://www.in.gov/attorneygeneral/consumer-protection-division/",
+    "https://iga.in.gov/ic/2026/Title_24/Article_4.9.pdf"
+   ],
+   "why": "Read the health spa services act (IC 24-5-7) for cancellation and contract length. The code site returned an empty app page on 2026-12-29."
+  },
+  {
+   "topic": "cooling-off",
+   "tried": [
+    "https://www.in.gov/attorneygeneral/consumer-protection-division/",
+    "https://iga.in.gov/ic/2026/Title_24/Article_4.9.pdf"
+   ],
+   "why": "Read home solicitation sales rules (IC 24-5-10). The code site returned an empty app page on 2026-12-29."
+  },
+  {
+   "topic": "pricing",
+   "tried": [
+    "https://www.in.gov/attorneygeneral/consumer-protection-division/",
+    "https://iga.in.gov/ic/2026/Title_24/Article_4.9.pdf"
+   ],
+   "why": "Read the deceptive consumer sales act (IC 24-5-0.5) for price and fee claims. The code site returned an empty app page on 2026-12-29."
+  },
+  {
+   "topic": "gift-cards",
+   "tried": [
+    "https://www.in.gov/attorneygeneral/consumer-protection-division/",
+    "https://iga.in.gov/ic/2026/Title_24/Article_4.9.pdf"
+   ],
+   "why": "Look for expiry and fee rules for gift cards. The code site returned an empty app page on 2026-12-29."
+  },
+  {
+   "topic": "consumer-act",
+   "tried": [
+    "https://www.in.gov/attorneygeneral/consumer-protection-division/",
+    "https://iga.in.gov/ic/2026/Title_24/Article_4.9.pdf"
+   ],
+   "why": "Read the Deceptive Consumer Sales Act (IC 24-5-0.5): remedies, deadlines, private actions. The code site returned an empty app page on 2026-12-29."
+  },
+  {
+   "topic": "ai",
+   "tried": [
+    "https://www.in.gov/attorneygeneral/consumer-protection-division/",
+    "https://iga.in.gov/ic/2026/Title_24/Article_4.9.pdf"
+   ],
+   "why": "Check 2025 and 2026 acts on AI and chatbots. The code site returned an empty app page on 2026-12-29."
+  }
+ ]
+}

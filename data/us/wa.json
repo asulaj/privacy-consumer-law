@@ -1,0 +1,738 @@
+{
+ "id": "wa",
+ "name": "Washington",
+ "checked": "2026-12-29",
+ "authorities": [
+  {
+   "role": "attorney general (privacy and consumer protection)",
+   "name": "Washington State Office of the Attorney General",
+   "url": "https://www.atg.wa.gov/consumer-protection"
+  }
+ ],
+ "summary": [
+  "No general privacy law, but the My Health My Data Act has no size threshold, a very wide idea of health data (biometrics, inferences) and a private right of action.",
+  "Health and fitness studios: 3 business days to cancel, no contract paid over more than 36 months, fees raised at most once a year, cancellation on 30 days' notice after year one.",
+  "Unsolicited commercial texts to Washington numbers need prior consent; $100 minimum damages per message.",
+  "Gift certificates may not expire or carry fees; balances under $5 must be paid in cash on demand.",
+  "From 1 January 2027 companion chatbots have disclosure, minor-protection and crisis duties, enforceable privately."
+ ],
+ "entries": [
+  {
+   "topic": "enforcer",
+   "rule": "The attorney general may sue to stop unfair or deceptive acts, in the state's name or for residents, and the court may order money restored to those affected.",
+   "applies_to": "Any person in trade or commerce",
+   "law": "Washington Consumer Protection Act, RCW 19.86",
+   "article": "19.86.080",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.86&full=true",
+   "quote": "The attorney general may bring an action in the name of the state, or as parens patriae on behalf of persons residing in the state, against any person to restrain and prevent the doing of any act herein prohibited",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Unfair or deceptive acts or practices in trade or commerce are unlawful.",
+   "applies_to": "All businesses",
+   "law": "Washington Consumer Protection Act, RCW 19.86",
+   "article": "19.86.020",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.86&full=true",
+   "quote": "Unfair methods of competition and unfair or deceptive acts or practices in the conduct of any trade or commerce are hereby declared unlawful.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Anyone injured in business or property may sue for actual damages, costs and attorney's fees; the court may treble damages, the increase for unfair or deceptive acts capped at $25,000.",
+   "applies_to": "Private claimants",
+   "law": "Washington Consumer Protection Act, RCW 19.86",
+   "article": "19.86.090",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.86&full=true",
+   "quote": "increase the award of damages up to an amount not to exceed three times the actual damages sustained: PROVIDED, That such increased damage award for violation of RCW 19.86.020 may not exceed twenty-five thousand dollars",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Civil penalty up to $7,500 for each violation of the unfair-practice ban.",
+   "applies_to": "All businesses",
+   "law": "Washington Consumer Protection Act, RCW 19.86",
+   "article": "19.86.140",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.86&full=true",
+   "quote": "Every person who violates RCW 19.86.020 shall forfeit and pay a civil penalty of not more than $7,500 for each violation",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "An extra $5,000 penalty applies to unlawful practices that target or impact people by demographic traits, including age.",
+   "applies_to": "All businesses",
+   "law": "Washington Consumer Protection Act, RCW 19.86",
+   "article": "19.86.140",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.86&full=true",
+   "quote": "that target or impact specific individuals or communities based on demographic characteristics including, but not limited to, age, race, national origin",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Consumer health data includes biometric data, bodily measurements and health status inferred from non-health data, and identifies past, present or future physical or mental health.",
+   "applies_to": "Any legal entity doing business in Washington or targeting its consumers",
+   "law": "Washington My Health My Data Act, RCW 19.373",
+   "article": "19.373.010(8)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true",
+   "quote": "Any information that a regulated entity or a small business, or their respective processor, processes to associate or identify a consumer with the data described in (b)(i) through (xii)",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Collect consumer health data only with opt-in consent for a stated purpose, or as far as needed to provide a product or service the consumer asked for.",
+   "applies_to": "Regulated entities and small businesses; no size exemption",
+   "law": "Washington My Health My Data Act, RCW 19.373",
+   "article": "19.373.030(1)(a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true",
+   "quote": "may not collect any consumer health data except: (i) With consent from the consumer for such collection for a specified purpose; or (ii) To the extent necessary to provide a product or service that the consumer",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Sharing health data needs its own consent, separate from the collection consent, unless needed to provide what the consumer asked for.",
+   "applies_to": "Regulated entities and small businesses",
+   "law": "Washington My Health My Data Act, RCW 19.373",
+   "article": "19.373.030(1)(b)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true",
+   "quote": "With consent from the consumer for such sharing that is separate and distinct from the consent obtained to collect consumer health data",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Accepting general terms of use, hovering or closing content, or agreement obtained through deceptive design is not consent.",
+   "applies_to": "Regulated entities and small businesses",
+   "law": "Washington My Health My Data Act, RCW 19.373",
+   "article": "19.373.010(6)(b)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true",
+   "quote": "A consumer's acceptance of a general or broad terms of use agreement or a similar document that contains descriptions of personal data processing along with other unrelated information",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Selling consumer health data needs a separate signed written authorization, valid one year; goods or services may not be conditioned on it; seller and buyer keep it six years.",
+   "applies_to": "Any person",
+   "law": "Washington My Health My Data Act, RCW 19.373",
+   "article": "19.373.070",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true",
+   "quote": "it is unlawful for any person to sell or offer to sell consumer health data concerning a consumer without first obtaining valid authorization from the consumer",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Keep a separate consumer health data privacy policy and link it prominently on the homepage, including an app's download page and settings.",
+   "applies_to": "Regulated entities and small businesses",
+   "law": "Washington My Health My Data Act, RCW 19.373",
+   "article": "19.373.020(1)(b)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true",
+   "quote": "A regulated entity and a small business shall prominently publish a link to its consumer health data privacy policy on its homepage.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Consumers may access, withdraw consent and delete their health data; answer within 45 days (one 45-day extension) and offer an appeal. Archived copies may wait up to six months.",
+   "applies_to": "Regulated entities and small businesses",
+   "law": "Washington My Health My Data Act, RCW 19.373",
+   "article": "19.373.040(1)(g)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true",
+   "quote": "shall comply with the consumer's requests under subsection (1)(a) through (c) of this section … without undue delay, but in all cases within 45 days of receipt of the request",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "No geofence may be set around an in-person health care provider to track, collect data from or message people seeking care.",
+   "applies_to": "Any person",
+   "law": "Washington My Health My Data Act, RCW 19.373",
+   "article": "19.373.080",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true",
+   "quote": "It is unlawful for any person to implement a geofence around an entity that provides in-person health care services",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "A violation is an unfair or deceptive act under the Consumer Protection Act, so the attorney general and injured consumers can sue.",
+   "applies_to": "All regulated entities",
+   "law": "Washington My Health My Data Act, RCW 19.373",
+   "article": "19.373.090",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true",
+   "quote": "is an unfair or deceptive act in trade or commerce and an unfair method of competition for the purpose of applying the consumer protection act, chapter 19.86 RCW.",
+   "read": "2026-12-29",
+   "note": "The attorney general's FAQ says enforcement is by the attorney general and by private action: https://www.atg.wa.gov/protecting-washingtonians-personal-health-data-and-privacy"
+  },
+  {
+   "topic": "biometrics",
+   "rule": "Do not enroll a biometric identifier in a database for a commercial purpose without first giving notice, obtaining consent, or offering a way to stop later commercial use.",
+   "applies_to": "Persons and companies (not government)",
+   "law": "Biometric identifiers, RCW 19.375",
+   "article": "19.375.020(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.375&full=true",
+   "quote": "A person may not enroll a biometric identifier in a database for a commercial purpose, without first providing notice, obtaining consent, or providing a mechanism to prevent the subsequent use",
+   "read": "2026-12-29",
+   "note": "\"Commercial purpose\" is narrow (sale or disclosure for unrelated marketing); photos, video and audio recordings are excluded. Health biometrics also fall under RCW 19.373."
+  },
+  {
+   "topic": "biometrics",
+   "rule": "Keep enrolled identifiers no longer than reasonably necessary for legal duties, fraud or liability protection, or the service, and guard them with reasonable care.",
+   "applies_to": "Persons holding identifiers enrolled for a commercial purpose",
+   "law": "Biometric identifiers, RCW 19.375",
+   "article": "19.375.020(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.375&full=true",
+   "quote": "May retain the biometric identifier no longer than is reasonably necessary to: (i) Comply with a court order, statute",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "biometrics",
+   "rule": "No notice or consent is needed to enroll biometrics for a security purpose such as fraud or theft prevention.",
+   "applies_to": "Persons and companies",
+   "law": "Biometric identifiers, RCW 19.375",
+   "article": "19.375.020(7)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.375&full=true",
+   "quote": "Nothing in this section requires an entity to provide notice and obtain consent to collect, capture, or enroll a biometric identifier and store it in a biometric system, or otherwise, in furtherance of a security purpose.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "biometrics",
+   "rule": "Only the attorney general enforces the biometric chapter.",
+   "applies_to": "All covered persons",
+   "law": "Biometric identifiers, RCW 19.375",
+   "article": "19.375.030(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.375&full=true",
+   "quote": "This chapter may be enforced solely by the attorney general under the consumer protection act, chapter 19.86 RCW.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-online",
+   "rule": "From 2027, where the operator knows the user is a minor or the chatbot is directed to minors: AI notice at start and at least hourly, and reasonable measures against sexually explicit or suggestive content.",
+   "applies_to": "Operators of AI companion chatbots; users under 18",
+   "law": "AI companion chatbots, RCW 19.440 (2026 c 168)",
+   "article": "19.440.040",
+   "status": "adopted, applies 2027-01-01",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440&full=true",
+   "quote": "If the operator knows that the user of an AI companion chatbot is a minor, or if the AI companion chatbot is directed to minors, the operator shall",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-online",
+   "rule": "From 2027, companion chatbots must not use manipulative engagement on minors, such as prompting them to return for emotional support, guilt when they leave, or purchases to keep the relationship.",
+   "applies_to": "Operators; users under 18",
+   "law": "AI companion chatbots, RCW 19.440 (2026 c 168)",
+   "article": "19.440.040(1)(c)",
+   "status": "adopted, applies 2027-01-01",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440&full=true",
+   "quote": "Soliciting gift-giving, in-app purchases, or other expenditures framed as necessary to maintain the relationship with the AI companion.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "Majority is 18 for all purposes unless another law says otherwise.",
+   "applies_to": "Everyone",
+   "law": "Age of majority, RCW 26.28",
+   "article": "26.28.010",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=26.28&full=true",
+   "quote": "all persons shall be deemed and taken to be of full age for all purposes at the age of eighteen years",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "A minor is bound by contracts unless they disaffirm within a reasonable time after turning 18 and restore money and property still in their control.",
+   "applies_to": "Minors under 18",
+   "law": "Contracts of minors, RCW 26.28",
+   "article": "26.28.030",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=26.28&full=true",
+   "quote": "A minor is bound, not only by contracts for necessaries, but also by his or her other contracts, unless he or she disaffirms them within a reasonable time after he or she attains his or her majority",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "No disaffirmance where the minor misrepresented their age, or ran a business as an adult, giving the other party good reason to believe they could contract.",
+   "applies_to": "Minors",
+   "law": "Contracts of minors, RCW 26.28",
+   "article": "26.28.040",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=26.28&full=true",
+   "quote": "No contract can be thus disaffirmed in cases where on account of the minor's own misrepresentations as to his or her majority",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "Tell affected residents without unreasonable delay and within 30 calendar days of discovery, unless notice is not reasonably likely to matter because there is no risk of harm.",
+   "applies_to": "Any person or business doing business in Washington",
+   "law": "Security breach notification, RCW 19.255",
+   "article": "19.255.010(8)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.255&full=true",
+   "quote": "Notification to affected consumers under this section must be made in the most expedient time possible, without unreasonable delay, and no more than thirty calendar days after the breach was discovered",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "Notify the attorney general within 30 days when more than 500 residents must be notified in one breach.",
+   "applies_to": "Same",
+   "law": "Security breach notification, RCW 19.255",
+   "article": "19.255.010(7)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.255&full=true",
+   "quote": "to more than five hundred Washington residents as a result of a single breach shall notify the attorney general of the breach no more than thirty days after the breach was discovered",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "Personal information includes name with full date of birth, medical information, biometric data or government or card numbers, and a username or email with password.",
+   "applies_to": "Same",
+   "law": "Security breach notification, RCW 19.255",
+   "article": "19.255.005(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.255&full=true",
+   "quote": "User name or email address in combination with a password or security questions and answers that would permit access to an online account",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "A service provider that holds data it does not own must tell the owner immediately after discovering a breach.",
+   "applies_to": "Processors and vendors",
+   "law": "Security breach notification, RCW 19.255",
+   "article": "19.255.010(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.255&full=true",
+   "quote": "shall notify the owner or licensee of the information of any breach of the security of the data immediately following discovery",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "Recording a private electronic communication or conversation needs the consent of all participants.",
+   "applies_to": "Any individual or company",
+   "law": "Washington privacy act, RCW 9.73",
+   "article": "9.73.030(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=9.73.030",
+   "quote": "it shall be unlawful for any individual, partnership, corporation, association … to intercept, or record any: (a) Private communication transmitted by telephone, telegraph, radio, or other device",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "Consent counts when one party announces, in a reasonably effective way, that the communication is about to be recorded or transmitted.",
+   "applies_to": "Same",
+   "law": "Washington privacy act, RCW 9.73",
+   "article": "9.73.030(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=9.73.030",
+   "quote": "consent shall be considered obtained whenever one party has announced to all other parties engaged in the communication or conversation, in any reasonably effective manner",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "A person injured by a violation may sue for actual damages or $100 a day up to $1,000, plus attorney's fees.",
+   "applies_to": "Claimants",
+   "law": "Washington privacy act, RCW 9.73",
+   "article": "9.73.060",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=9.73.060",
+   "quote": "or liquidated damages computed at the rate of one hundred dollars a day for each day of violation, not to exceed one thousand dollars, and a reasonable attorney's fee",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "assessments-officer",
+   "rule": "Health data needs access limits and reasonable security practices; no statute read requires an assessment or a privacy officer.",
+   "applies_to": "Regulated entities and small businesses",
+   "law": "Washington My Health My Data Act, RCW 19.373",
+   "article": "19.373.050(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true",
+   "quote": "Establish, implement, and maintain administrative, technical, and physical data security practices that, at a minimum, satisfy reasonable standard of care within the regulated entity's or the small business's industry",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Chapter covers any seller of instruction or facility use for exercise, body building, weight loss or martial arts.",
+   "applies_to": "Health studios: exercise, weight loss, martial arts and similar; excludes schools, licensed professionals and some nonprofits",
+   "law": "Health studio services act, RCW 19.142",
+   "article": "19.142.010(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.142&full=true",
+   "quote": "engaged in the sale of instruction, training, assistance or use of facilities which purport to assist patrons to improve their physical condition or appearance through physical exercise",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "The contract must be written and a copy given at signing.",
+   "applies_to": "Health studios: exercise, weight loss, martial arts and similar; excludes schools, licensed professionals and some nonprofits",
+   "law": "Health studio services act, RCW 19.142",
+   "article": "19.142.030",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.142&full=true",
+   "quote": "A contract for the sale of health studio services shall be in writing. A copy of the contract, as well as the rules of the health studio if not stated in the contract, shall be given to the buyer",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Cancel without penalty before midnight of the third business day after signing; refund within 30 days.",
+   "applies_to": "Health studios: exercise, weight loss, martial arts and similar; excludes schools, licensed professionals and some nonprofits",
+   "law": "Health studio services act, RCW 19.142",
+   "article": "19.142.040(9)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.142&full=true",
+   "quote": "you may cancel it by delivering or mailing a written notice to the health studio. The notice must say that you do not wish to be bound by the contract and must be delivered or mailed before midnight of the third business day",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "No payments or financing may run over more than 36 months, and no term may be measured by the buyer's life.",
+   "applies_to": "Health studios: exercise, weight loss, martial arts and similar; excludes schools, licensed professionals and some nonprofits",
+   "law": "Health studio services act, RCW 19.142",
+   "article": "19.142.040(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.142&full=true",
+   "quote": "No contract for health studio services may require payments or financing by the buyer over a period in excess of thirty-six months from the date of the contract",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Use fees or dues may not be raised more than once a calendar year.",
+   "applies_to": "Health studios: exercise, weight loss, martial arts and similar; excludes schools, licensed professionals and some nonprofits",
+   "law": "Health studio services act, RCW 19.142",
+   "article": "19.142.040(5)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.142&full=true",
+   "quote": "Use fees or dues may not be raised more than once in any calendar year",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "In contracts over one year the buyer may cancel for any reason on 30 days' written notice; also on death, disability, a move over 25 miles after year one, or closure without a comparable facility within 10 miles.",
+   "applies_to": "Health studios: exercise, weight loss, martial arts and similar; excludes schools, licensed professionals and some nonprofits",
+   "law": "Health studio services act, RCW 19.142",
+   "article": "19.142.040(7)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.142&full=true",
+   "quote": "If a contract extends for more than one year, the buyer may cancel the contract for any reason upon thirty days' written notice to the health studio",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Money paid before the facility opens must be deposited in a trust account for members.",
+   "applies_to": "Health studios: exercise, weight loss, martial arts and similar; excludes schools, licensed professionals and some nonprofits",
+   "law": "Health studio services act, RCW 19.142",
+   "article": "19.142.060(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.142&full=true",
+   "quote": "All moneys paid to a health studio prior to the opening of the facility shall immediately be deposited in a trust account of a federally insured financial institution located in this state.",
+   "read": "2026-12-29",
+   "note": "A $150,000 surety bond may replace the trust account (19.142.070); failing to do either is a class C felony (19.142.080)."
+  },
+  {
+   "topic": "memberships",
+   "rule": "A contract that breaks the chapter or waives rights is void; violations are per se Consumer Protection Act violations.",
+   "applies_to": "Health studios: exercise, weight loss, martial arts and similar; excludes schools, licensed professionals and some nonprofits",
+   "law": "Health studio services act, RCW 19.142",
+   "article": "19.142.090",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.142&full=true",
+   "quote": "Any contract for health studio services which does not comply with the provisions of this chapter or in which a buyer waives any provision of this chapter is void and unenforceable",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Give each prospect a written list of all membership plans with prices; sell only listed plans; discounts must be written and open to all prospects.",
+   "applies_to": "Health studios: exercise, weight loss, martial arts and similar; excludes schools, licensed professionals and some nonprofits",
+   "law": "Health studio services act, RCW 19.142",
+   "article": "19.142.020",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.142&full=true",
+   "quote": "Each health studio shall prepare and provide to each prospective buyer a written comprehensive list of all membership plans of health studio services offered for sale",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "A retail instalment sale solicited in person or by telemarketing away from the seller's address can be cancelled by certified mail posted within three days (not Sundays or holidays).",
+   "applies_to": "Retail instalment transactions, not motor vehicles",
+   "law": "Retail installment sales of goods and services, RCW 63.14",
+   "article": "63.14.154",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=63.14&full=true",
+   "quote": "the buyer shall have the right to cancel a retail installment transaction for other than the seller's breach by sending notice of such cancellation",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "gift-cards",
+   "rule": "Gift certificates and cards may not have an expiry date, any fee or an inactivity charge (loyalty, award and charity-donated ones may expire if clearly disclosed).",
+   "applies_to": "Issuers; not prepaid phone cards or financial-institution multi-merchant cards",
+   "law": "Gift certificates, RCW 19.240",
+   "article": "19.240.020(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.240&full=true",
+   "quote": "it is unlawful for any person or entity to issue, or to enforce against a bearer, a gift certificate that contains: (a) An expiration date; (b) Any fee, including a service fee; or (c) A dormancy or inactivity charge.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "gift-cards",
+   "rule": "A balance under $5 left after a purchase must be paid in cash on demand; a certificate stays valid until redeemed or replaced.",
+   "applies_to": "Issuers",
+   "law": "Gift certificates, RCW 19.240",
+   "article": "19.240.020(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.240&full=true",
+   "quote": "If after the purchase the remaining value of the gift certificate is less than five dollars, the gift certificate must be redeemable in cash for its remaining value on demand of the bearer.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Do not send or assist unsolicited commercial text messages to a Washington resident's number; prior clear affirmative consent is an exception.",
+   "applies_to": "Persons doing business in the state",
+   "law": "Commercial electronic mail, RCW 19.190",
+   "article": "19.190.060",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.190&full=true",
+   "quote": "No person conducting business in the state may initiate or assist in the transmission of an electronic commercial text message to a telephone number assigned to a Washington resident",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "A commercial text is lawful when the subscriber consented clearly and affirmatively in advance.",
+   "applies_to": "Senders",
+   "law": "Commercial electronic mail, RCW 19.190",
+   "article": "19.190.070(1)(b)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.190&full=true",
+   "quote": "the subscriber has clearly and affirmatively consented in advance to receive these text messages",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Commercial email to Washington residents may not use another's domain, hide its origin or path, or carry a false or misleading subject line.",
+   "applies_to": "Senders and assisters",
+   "law": "Commercial electronic mail, RCW 19.190",
+   "article": "19.190.020(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.190&full=true",
+   "quote": "Uses a subject line which, based on the person's actual knowledge or knowledge fairly implied on the basis of objective circumstances, contains false or misleading information in the subject line.",
+   "read": "2026-12-29",
+   "note": "2026 c 135 amended the section; it applies to actions commenced from 11 June 2026."
+  },
+  {
+   "topic": "marketing",
+   "rule": "A recipient of an unlawful commercial email or text gets $100 or actual damages, whichever is greater.",
+   "applies_to": "Recipients",
+   "law": "Commercial electronic mail, RCW 19.190",
+   "article": "19.190.040(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.190&full=true",
+   "quote": "Damages to the recipient of a commercial electronic mail message or a commercial electronic text message sent in violation of this chapter are $100, or actual damages, whichever is greater.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Automatic dialing and recorded or artificial voice calls may not be used for commercial solicitation; an injured person recovers at least $1,000 per violation.",
+   "applies_to": "Anyone calling Washington customers",
+   "law": "Automatic dialing devices, RCW 80.36.400",
+   "article": "80.36.400(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=80.36.400",
+   "quote": "No person may use an automatic dialing and announcing device for purposes of commercial solicitation.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Telephone solicitations must not go to numbers on the federal do-not-call registry, nor be received before 8 a.m. or after 8 p.m.",
+   "applies_to": "Commercial and nonprofit solicitors; not business-to-business or recent customers",
+   "law": "Telephone solicitation, RCW 80.36.390",
+   "article": "80.36.390(9)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=80.36.390",
+   "quote": "No person may initiate, or cause to be initiated, a telephone solicitation to a telephone number registered on the do not call registry maintained by the federal government",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Callers identify themselves, the company and purpose in the first 30 seconds, end the call within 10 seconds on request, and honour a removal request for at least a year.",
+   "applies_to": "Same",
+   "law": "Telephone solicitation, RCW 80.36.390",
+   "article": "80.36.390(3)-(7)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=80.36.390",
+   "quote": "must identify him or herself and the company or organization on whose behalf the solicitation is being made and the purpose of the call within the first 30 seconds of the telephone call",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Commercial telephone solicitors must register with the Department of Licensing before doing business in the state.",
+   "applies_to": "Telephone solicitors (many exemptions, such as calls only to past customers)",
+   "law": "Commercial telephone solicitation, RCW 19.158",
+   "article": "19.158.050(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.158&full=true",
+   "quote": "Prior to doing business in this state, a commercial telephone solicitor shall register with the department of licensing.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "ai",
+   "rule": "From 2027, companion chatbot operators must disclose clearly that it is AI and not human at the start and at least every three hours, and stop it claiming to be human.",
+   "applies_to": "Operators of companion chatbots; excludes customer-service, game and voice-assistant bots that sustain no emotional relationship",
+   "law": "AI companion chatbots, RCW 19.440 (2026 c 168)",
+   "article": "19.440.030",
+   "status": "adopted, applies 2027-01-01",
+   "source": "official",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440&full=true",
+   "quote": "At least every three hours during continued interaction.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "ai",
+   "rule": "From 2027, companion chatbots need a published protocol that detects suicidal ideation or self-harm, refers users to crisis resources and prevents encouraging content.",
+   "applies_to": "Operators",
+   "law": "AI companion chatbots, RCW 19.440 (2026 c 168)",
+   "article": "19.440 (2026 c 168 s 5)",
+   "status": "adopted, applies 2027-01-01",
+   "source": "official",
+   "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/House/2225-S.SL.pdf",
+   "quote": "Include reasonable methods for identifying expressions of",
+   "read": "2026-12-29",
+   "note": "The operator must also publish the number of crisis referrals of the previous calendar year."
+  },
+  {
+   "topic": "ai",
+   "rule": "From 1 February 2027, providers of generative image, video or audio systems with over 1,000,000 monthly users must embed provenance data in what their system creates or materially alters.",
+   "applies_to": "Covered providers; not video game or interactive-experience-only services, not business-to-business",
+   "law": "AI content provenance, RCW 19.435 (2026 c 167)",
+   "article": "19.435 (2026 c 167 s 2)",
+   "status": "adopted, applies 2027-02-01",
+   "source": "official",
+   "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/House/1170-S2.SL.pdf",
+   "quote": "a covered provider shall include provenance",
+   "read": "2026-12-29",
+   "note": "Only the attorney general enforces (s 4)."
+  }
+ ],
+ "opinions": [
+  {
+   "topic": "sensitive-data",
+   "question": "How far does \"consumer health data\" reach: only health records, or also ordinary data used to infer health?",
+   "view": "The definition is extremely broad and open-ended: its list is not exhaustive and it reaches inferences from non-health data, while employee and business-contact data fall outside.",
+   "author": "Mike Hintze",
+   "firm": "Hintze Law PLLC",
+   "title": "Washington My Health My Data Act - Part 2: The Scope of \"Consumer Health Data\"",
+   "url": "https://hintzelaw.com/blog/2023/4/12/wa-my-health-my-data-act-pt-2-scope-of-consumer-health-data/",
+   "date": "2023-04-12",
+   "read": "2026-12-29"
+  }
+ ],
+ "none_found": [
+  {
+   "topic": "comprehensive-privacy",
+   "looked_in": [
+    "https://app.leg.wa.gov/RCW/default.aspx?cite=19"
+   ],
+   "note": "Title 19 RCW chapter list read on 2026-12-29: no general consumer privacy act. Only sector laws (19.373 health data, 19.375 biometrics, 19.255 breach)."
+  },
+  {
+   "topic": "minors-privacy",
+   "looked_in": [
+    "https://app.leg.wa.gov/RCW/default.aspx?cite=19",
+    "https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true",
+    "https://app.leg.wa.gov/RCW/default.aspx?cite=19.375&full=true"
+   ],
+   "note": "No state children's privacy statute found in Title 19; the health data and biometric chapters set no special age of consent. Federal law applies to under-13s. Companion chatbot minor rules are under minors-online."
+  },
+  {
+   "topic": "opt-out-signals",
+   "looked_in": [
+    "https://app.leg.wa.gov/RCW/default.aspx?cite=19",
+    "https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true"
+   ],
+   "note": "No Washington law found that requires honouring browser opt-out signals."
+  },
+  {
+   "topic": "data-brokers",
+   "looked_in": [
+    "https://app.leg.wa.gov/RCW/default.aspx?cite=19"
+   ],
+   "note": "No data broker registration chapter in the Title 19 list."
+  },
+  {
+   "topic": "auto-renewal",
+   "looked_in": [
+    "https://app.leg.wa.gov/RCW/default.aspx?cite=19"
+   ],
+   "note": "No general automatic-renewal chapter in the Title 19 list on 2026-12-29. A 2027 session bill (HB 1127) is only filed. The general CPA and federal law apply; health studios have their own rules."
+  }
+ ],
+ "not_read": [
+  {
+   "topic": "pricing",
+   "tried": [
+    "https://app.leg.wa.gov/RCW/default.aspx?cite=19",
+    "https://app.leg.wa.gov/RCW/default.aspx?cite=19.86&full=true"
+   ],
+   "why": "No Washington all-in price, junk-fee or price-gouging statute was located in the Title 19 list; other titles and administrative rules (WAC) on advertising prices were not searched. Treat deceptive pricing under RCW 19.86.020."
+  }
+ ]
+}

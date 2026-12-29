@@ -1,0 +1,602 @@
+{
+ "id": "az",
+ "name": "Arizona",
+ "checked": "2026-12-29",
+ "authorities": [
+  {
+   "role": "attorney general (consumer fraud, breach, telemarketing)",
+   "name": "Arizona Attorney General",
+   "url": "https://www.azag.gov/consumer"
+  }
+ ],
+ "summary": [
+  "No comprehensive privacy law, no biometric consent law, no general auto-renewal statute.",
+  "Health spa contracts: 3 operating days to cancel, 3-year cap, cancellation by email or website, $2,500 punitive damages per wilful violation.",
+  "Dance studios have their own act: $4,500 cap, two-year maximum, 15-day cancellation.",
+  "Gift card money never expires and no fees are allowed.",
+  "Breach notice in 45 days; only the attorney general enforces, capped at $500,000."
+ ],
+ "entries": [
+  {
+   "topic": "enforcer",
+   "rule": "The attorney general may sue to stop deceptive or unfair practices, obtain restitution and disgorgement, and ban a violator from a trade.",
+   "applies_to": "Any person selling or advertising merchandise, including services",
+   "law": "Arizona Consumer Fraud Act, A.R.S. 44-1521 et seq.",
+   "article": "44-1528(A)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/01528.htm",
+   "quote": "the attorney general may seek and obtain in an action in a court of competent jurisdiction an injunction prohibiting the person from continuing the practices",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Any deception, deceptive or unfair act, fraud, misrepresentation or omission of a material fact in a sale or advertisement is unlawful, whether or not anyone was actually misled.",
+   "applies_to": "Every seller or advertiser of goods, services, intangibles or real estate",
+   "law": "Arizona Consumer Fraud Act, A.R.S. 44-1521 et seq.",
+   "article": "44-1522(A)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/01522.htm",
+   "quote": "deception, deceptive or unfair act or practice, fraud, false pretense, false promise, misrepresentation, or concealment, suppression or omission of any material fact",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Courts may use FTC and federal court readings of section 5 of the FTC Act as a guide.",
+   "applies_to": "All subject to the Consumer Fraud Act",
+   "law": "Arizona Consumer Fraud Act, A.R.S. 44-1521 et seq.",
+   "article": "44-1522(C)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/01522.htm",
+   "quote": "the courts may use as a guide interpretations given by the federal trade commission and the federal courts",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "A wilful violation (knew or should have known) costs up to $10,000 per violation, recovered by the attorney general.",
+   "applies_to": "Violators of 44-1522",
+   "law": "Arizona Consumer Fraud Act, A.R.S. 44-1521 et seq.",
+   "article": "44-1531",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/01531.htm",
+   "quote": "the attorney general upon petition to the court may recover from the person on behalf of the state a civil penalty of not more than ten thousand dollars per violation",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Consumers may sue for damages for a violation: Arizona courts recognise an implied private right of action under the Act.",
+   "applies_to": "People injured by a false promise or misrepresentation in a sale or advertisement",
+   "law": "Arizona Consumer Fraud Act, A.R.S. 44-1521 et seq.",
+   "article": "44-1522; Sellinger v. Freeway Mobile Home Sales",
+   "status": "in force",
+   "source": "court",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-azd-2_25-cv-00461/pdf/USCOURTS-azd-2_25-cv-00461-2.pdf",
+   "quote": "A private right of action under the ACFA was recognized in Sellinger v.",
+   "read": "2026-12-29",
+   "note": "Read in a federal district court order of 13 February 2026; the 1974 state supreme court opinion itself was not opened."
+  },
+  {
+   "topic": "breach",
+   "rule": "A business that determines a breach occurred must notify affected Arizona residents within 45 days.",
+   "applies_to": "Any person doing business in Arizona that owns or licenses computerized personal information",
+   "law": "Arizona data breach statute, A.R.S. 18-551 and 18-552",
+   "article": "18-552(A)-(B)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/18/00552.htm",
+   "quote": "the person that owns or licenses the computerized data, within forty-five days after the determination, shall",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "If more than 1,000 individuals must be notified, also notify the three nationwide consumer reporting agencies, the attorney general and the director of the Arizona department of homeland security.",
+   "applies_to": "Data owners and licensees",
+   "law": "Arizona data breach statute, A.R.S. 18-551 and 18-552",
+   "article": "18-552(B)(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/18/00552.htm",
+   "quote": "If the breach requires notification of more than one thousand individuals, notify both",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "Covered data includes name plus SSN, licence, private signing key, account or card with code, health insurance ID, medical information, passport, taxpayer ID or login biometrics; also a username or email with its password or security answer.",
+   "applies_to": "Data owners, licensees and maintainers",
+   "law": "Arizona data breach statute, A.R.S. 18-551 and 18-552",
+   "article": "18-551(7) and (11)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/18/00551.htm",
+   "quote": "Unique biometric data generated from a measurement or analysis of human body characteristics to authenticate an individual when the individual accesses an online account.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "A service provider that holds data it does not own must tell the owner as soon as practicable.",
+   "applies_to": "Vendors and processors",
+   "law": "Arizona data breach statute, A.R.S. 18-551 and 18-552",
+   "article": "18-552(C)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/18/00552.htm",
+   "quote": "shall notify, as soon as practicable, the owner or licensee of the information on discovering any security system breach",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "No notice is needed if a reasonable investigation finds the breach has not caused and is not reasonably likely to cause substantial economic loss.",
+   "applies_to": "Data owners and licensees",
+   "law": "Arizona data breach statute, A.R.S. 18-551 and 18-552",
+   "article": "18-552(J)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/18/00552.htm",
+   "quote": "has not resulted in or is not reasonably likely to result in substantial economic loss to affected individuals",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "Only the attorney general enforces knowing and wilful violations: up to $10,000 per affected individual or their loss if lower, capped at $500,000 per breach or series.",
+   "applies_to": "Violators",
+   "law": "Arizona data breach statute, A.R.S. 18-551 and 18-552",
+   "article": "18-552(L)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/18/00552.htm",
+   "quote": "not to exceed the lesser of $10,000 per affected individual or the total amount of economic loss sustained by affected individuals, but the maximum civil penalty from a breach or series of related breaches may not exceed $500,000",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "Intercepting a wire or electronic communication without the consent of a sender or receiver is a class 5 felony: one party's consent is enough.",
+   "applies_to": "Anyone, including website and call operators",
+   "law": "Arizona interception statute, A.R.S. 13-3005",
+   "article": "13-3005(A)(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/13/03005.htm",
+   "quote": "Intentionally intercepts a wire or electronic communication to which he is not a party, or aids, authorizes, employs, procures or permits another to so do, without the consent of either a sender or receiver thereof.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "Procuring a communication service record (including access logs and screen names) of a resident without the customer's authorization, or by deception, is prohibited.",
+   "applies_to": "Any person; the court of appeals held it does not reach retailers' email tracking pixels",
+   "law": "Arizona Telephone, Utility and Communication Service Records Act",
+   "article": "44-1376.01(A)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/01376-01.htm",
+   "quote": "Knowingly procure, attempt to procure, solicit or conspire with another to procure a public utility record, a telephone record or communication service record of any resident of this state without the authorization of the customer",
+   "read": "2026-12-29",
+   "note": "Smith v. Target Corp. (Ariz. Ct. App., 13 November 2025) rejected the tracking-pixel theory; the opinion itself was not opened here (see the opinion entry). Whether review was sought from the supreme court was not checked."
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "A direct-to-consumer genetic testing company must publish a privacy overview and notice and get express consent to collect, use or disclose genetic data, with separate consent for transfer, secondary use, sample retention and marketing.",
+   "applies_to": "Companies offering genetic testing directly to consumers",
+   "law": "Arizona genetic testing companies, A.R.S. 44-8001 et seq.",
+   "article": "44-8002(A)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/08002.htm",
+   "quote": "Obtain a consumer's consent for collecting, using or disclosing the consumer's genetic data, including",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "The attorney general enforces the genetic data rules: up to $2,500 per violation plus consumers' actual damages and fees.",
+   "applies_to": "Genetic testing companies",
+   "law": "Arizona genetic testing companies, A.R.S. 44-8001 et seq.",
+   "article": "44-8004",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/08004.htm",
+   "quote": "A civil penalty of up to $2,500 for each violation. 2. The payment of actual damages incurred by consumers",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-online",
+   "rule": "A commercial site where more than one third of the material is sexual material harmful to minors must verify that visitors are 18 or older.",
+   "applies_to": "Publishers and distributors, including social media platforms",
+   "law": "Arizona internet pornography age verification, A.R.S. 18-701",
+   "article": "18-701(A)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/18/00701.htm",
+   "quote": "of which more than one-third is sexual material that is harmful to minors shall use reasonable age verification methods to verify that an individual who attempts to access the material is eighteen years of age or older",
+   "read": "2026-12-29",
+   "note": "Added by Laws 2025 ch. 193 (HB 2112), effective 26 September 2025 according to secondary reports."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "The verifier may not keep identifying information or let it reach a government entity.",
+   "applies_to": "Sites and third-party age verifiers",
+   "law": "A.R.S. 18-701",
+   "article": "18-701(C)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/18/00701.htm",
+   "quote": "may not retain any identifying information of the individual and may not cause or allow any identifying information of the individual to be directly or indirectly transmitted to any federal, state or local government entity",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-online",
+   "rule": "A parent, or a person whose data was retained or sent, may sue: up to $10,000 per day of non-compliance or per retention, plus up to $250,000 if a minor accessed the material.",
+   "applies_to": "Violating entities",
+   "law": "A.R.S. 18-701",
+   "article": "18-701(F)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/18/00701.htm",
+   "quote": "For an additional amount of not more than $250,000 if, because of the entity's violation of the age verification requirements of this section, one or more minors accesses sexual material",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "An adult is a person who has attained 18; a minor is under 18.",
+   "applies_to": "All statutes unless context requires otherwise",
+   "law": "A.R.S. 1-215",
+   "article": "1-215(3) and (21)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/1/00215.htm",
+   "quote": "\"Adult\" means a person who has attained eighteen years of age.",
+   "read": "2026-12-29",
+   "note": "No statute on a minor's general right to disaffirm a contract was found in title 44 chapter 1; that rests on common law, which was not read."
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "A minor married to an adult can contract and cannot void the contract for minority.",
+   "applies_to": "Married minors",
+   "law": "A.R.S. 44-131",
+   "article": "44-131(B)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/00131.htm",
+   "quote": "A person who is married to an adult is not under legal disability because of that person's minority to make a contract",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "A health spa contract must be written and may be cancelled for any reason until midnight of the third operating day after the customer gets the copy, with a full refund within 30 days.",
+   "applies_to": "Businesses whose primary purpose is physical exercise, weight control or figure development that take prepayment beyond 31 days; member-owned clubs, government and many nonprofits are exempt",
+   "law": "Arizona health spa contracts, A.R.S. 44-1791 et seq.",
+   "article": "44-1793(D)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/01793.htm",
+   "quote": "may be canceled by the customer for any reason at any time before midnight of the third operating day after the customer received a copy of the contract",
+   "read": "2026-12-29",
+   "note": "The statutory notice text says refunds within thirty operating days, while the section body says thirty days: ambiguity."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Spa services under a contract may not extend more than three years from signing.",
+   "applies_to": "Health spas",
+   "law": "Arizona health spa contracts, A.R.S. 44-1791 et seq.",
+   "article": "44-1793(C)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/01793.htm",
+   "quote": "Services to be rendered to the customer under the contract shall not extend for more than three years from the date the contract is signed by the customer.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "The contract must allow cancellation on death, permanent disability, or a move more than 25 miles from the spa and its affiliates; the spa may keep the value used plus expenses up to 25% of the price.",
+   "applies_to": "Health spas",
+   "law": "Arizona health spa contracts, A.R.S. 44-1791 et seq.",
+   "article": "44-1793(E)-(H)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/01793.htm",
+   "quote": "the health spa may retain the portion of the total contract price representing the services used plus reimbursement for the expenses incurred in an amount not to exceed twenty-five percent of the total contract price",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Cancellation or suspension must be accepted by mail, in person, email, any cancellation option on the website, or any manner in the contract.",
+   "applies_to": "Health spas",
+   "law": "Arizona health spa contracts, A.R.S. 44-1791 et seq.",
+   "article": "44-1793(I)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/01793.htm",
+   "quote": "Using a cancellation option provided by the health spa's website.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Down payment may not exceed 20% of the price (5% before opening, with exceptions); the rest is paid in equal periodic instalments. Full prepayment only after two years in operation and on the customer's written request.",
+   "applies_to": "Health spas",
+   "law": "Arizona health spa contracts, A.R.S. 44-1791 et seq.",
+   "article": "44-1795",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/01795.htm",
+   "quote": "A health spa shall not charge or accept a down payment which exceeds twenty per cent of the total contract price.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "A contract that breaks the article or relies on misleading claims is voidable; an injured customer may sue for damages and fees, plus $2,500 punitive damages per wilful violation.",
+   "applies_to": "Health spas and their customers",
+   "law": "Arizona health spa contracts, A.R.S. 44-1791 et seq.",
+   "article": "44-1796",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/01796.htm",
+   "quote": "if the violation is wilful, punitive damages in the amount of two thousand five hundred dollars per violation",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "A dance studio contract may not exceed $4,500 (excluding interest) and must be written with the total on the first page.",
+   "applies_to": "Dance studios (any dance type)",
+   "law": "Arizona dance studio contracts, A.R.S. 44-1741 et seq.",
+   "article": "44-1742",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/01742.htm",
+   "quote": "No contract for dance studio lessons and other services shall require payment for the lessons and other services or the use of the facilities of a total amount in excess of four thousand five hundred dollars",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Dance contracts and payments may not run more than two years, and lifetime contracts are banned.",
+   "applies_to": "Dance studios",
+   "law": "Arizona dance studio contracts, A.R.S. 44-1741 et seq.",
+   "article": "44-1743(A)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/01743.htm",
+   "quote": "shall require payments or financing by the customer over a period in excess of two years from the date the contract is signed, nor shall the term of any such contract be measured by the life of the customer",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Customers may cancel new or increased dance services within 15 days of receiving the contract, by registered mail; refund within ten days, less lessons received.",
+   "applies_to": "Dance studios",
+   "law": "Arizona dance studio contracts, A.R.S. 44-1741 et seq.",
+   "article": "44-1744(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/01744.htm",
+   "quote": "may be canceled within fifteen days after the date of receipt by the customer of a copy of the contract by written notice to the other party by registered mail return receipt requested",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "On death or disability the customer is relieved of paying for untaken lessons and gets a prompt refund; a servicing fee of at most 10% of the balance may apply.",
+   "applies_to": "Dance studios",
+   "law": "Arizona dance studio contracts, A.R.S. 44-1741 et seq.",
+   "article": "44-1746(A)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/01746.htm",
+   "quote": "the customer or his estate shall be relieved from the obligation of making payment for lessons and other services other than those received prior to death or the onset of disability",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "A home solicitation sale (unsolicited visit, agreement made at a home) can be cancelled until midnight of the third business day after signing.",
+   "applies_to": "Door-to-door sellers of goods or services",
+   "law": "Arizona home solicitation sales, A.R.S. 44-5001 et seq.",
+   "article": "44-5002(A)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/05002.htm",
+   "quote": "the buyer may cancel a home solicitation sale until midnight of the third business day after the day on which the buyer signs an agreement",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "The home solicitation contract and cancellation notice must be in the language of the oral sales presentation; otherwise the agreement is not effective.",
+   "applies_to": "Door-to-door sellers",
+   "law": "A.R.S. 44-5004",
+   "article": "44-5004(A)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/05004.htm",
+   "quote": "all other documents pertaining to the contract are written in the same language used in the oral sales presentation",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "A dating services contract may be rescinded within three business days of signing, with refund within 30 days; a non-compliant contract is void.",
+   "applies_to": "Dating services sold to the public, including online",
+   "law": "Arizona dating services, A.R.S. 44-7151 et seq.",
+   "article": "44-7153",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/07153.htm",
+   "quote": "A customer may rescind a contract for dating referral services within three business days after the customer signs the contract",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "A telephone sale can be cancelled until midnight of the third business day after receipt of the goods or premium.",
+   "applies_to": "Telephone sellers not exempt under 44-1273",
+   "law": "Arizona telephone solicitations, A.R.S. 44-1271 et seq.",
+   "article": "44-1276(C)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/01276.htm",
+   "quote": "the consumer may cancel a telephone solicitation sale up to midnight of the third business day after the receipt of the merchandise or premium, whichever is later",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "No telephone solicitation call or text message to a number on the national do-not-call registry unless federal law would permit it; penalty up to $1,000 per violation.",
+   "applies_to": "Sellers and solicitors and those acting for them",
+   "law": "Arizona telephone solicitations, A.R.S. 44-1271 et seq.",
+   "article": "44-1282",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/01282.htm",
+   "quote": "shall not initiate an outbound telephone solicitation call or text message to any telephone number if the telephone number is entered in the national do-not-call registry",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "No unsolicited telephone sales calls to mobiles, no prerecorded calls to homes without prior express consent, no blocking caller ID; honour do-not-call requests and keep them at least ten years.",
+   "applies_to": "Sellers conducting telephone solicitations",
+   "law": "Arizona telephone solicitations, A.R.S. 44-1271 et seq.",
+   "article": "44-1278(B)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/01278.htm",
+   "quote": "Intentionally make or cause to be made any unsolicited telephone sales call to any mobile or telephone paging device.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "A telephone seller must register with the state before soliciting; unregistered selling is a class 5 felony. Retailers with a real shop and others are exempt under 44-1273.",
+   "applies_to": "Telephone sellers",
+   "law": "Arizona telephone solicitations, A.R.S. 44-1271 et seq.",
+   "article": "44-1277",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/01277.htm",
+   "quote": "it is unlawful for a seller to engage in a telephone solicitation unless the seller is registered pursuant to section 44-1272",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Unsolicited commercial email must start its subject with \"ADV:\", offer free opt-out honoured within three business days, and not use false headers or subjects.",
+   "applies_to": "Senders to Arizona residents or from Arizona",
+   "law": "Arizona commercial electronic mail, A.R.S. 44-1372 et seq.",
+   "article": "44-1372.01(B)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/01372-01.htm",
+   "quote": "Use the exact characters \"ADV:\" as the first four characters in the subject line of the unsolicited commercial electronic mail.",
+   "read": "2026-12-29",
+   "note": "Whether the federal CAN-SPAM Act preempts the label and opt-out rules was not analysed here; ask a lawyer before relying on or ignoring them."
+  },
+  {
+   "topic": "gift-cards",
+   "rule": "Gift card balances may not expire and may not be charged fees; a card or code may expire only if the card says the money does not expire and can be replaced.",
+   "applies_to": "Issuers of paid gift cards; free promotional cards and some others are excluded",
+   "law": "Arizona gift cards, A.R.S. 44-7401 and 44-7402",
+   "article": "44-7402(A)-(C)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/07402.htm",
+   "quote": "A gift card may not be subject to a fee. B. The underlying monies on a gift card may not be subject to an expiration date.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "gift-cards",
+   "rule": "The only penalty is up to $500 per card violation.",
+   "applies_to": "Gift card issuers",
+   "law": "A.R.S. 44-7402",
+   "article": "44-7402(E)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/07402.htm",
+   "quote": "the sole penalty for a violation of this section is a civil penalty of not more than five hundred dollars per card violation",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "pricing",
+   "rule": "Without one-cent coins, cash totals are rounded to the nearest five cents by the Swedish method, with a notice at the point of sale; card and app payments are not rounded.",
+   "applies_to": "Sellers taking cash",
+   "law": "Arizona cash rounding, A.R.S. 44-7952",
+   "article": "44-7952",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/44/07952.htm",
+   "quote": "the seller shall apply swedish rounding to a total transaction amount that rounds the total transaction amount to the nearest five-cent increment",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "biometrics",
+   "rule": "Login biometric data is breach-notification data; no Arizona statute on consent or retention of biometrics was found.",
+   "applies_to": "Data owners and licensees",
+   "law": "Arizona data breach statute, A.R.S. 18-551 and 18-552",
+   "article": "18-551(11)(i)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.azleg.gov/ars/18/00551.htm",
+   "quote": "Unique biometric data generated from a measurement or analysis of human body characteristics",
+   "read": "2026-12-29"
+  }
+ ],
+ "opinions": [
+  {
+   "topic": "tracking-notice",
+   "question": "Do marketing email tracking pixels violate Arizona's communication service records act?",
+   "view": "No: the court of appeals in Smith v. Target held the act reaches service providers' records, not retailers' engagement metrics; they expect remaining pixel cases to resolve, subject to further review.",
+   "author": "Patrick Emerson McCormick",
+   "firm": "Womble Bond Dickinson",
+   "title": "Arizona Court of Appeals Affirms Dismissal of Arizona “Spy Pixel” Class Action",
+   "url": "https://www.womblebonddickinson.com/us/insights/alerts/arizona-court-appeals-affirms-dismissal-arizona-spy-pixel-class-action",
+   "date": "2025-11-19",
+   "read": "2026-12-29"
+  }
+ ],
+ "none_found": [
+  {
+   "topic": "comprehensive-privacy",
+   "looked_in": [
+    "https://www.azleg.gov/arsDetail/?title=18",
+    "https://www.azleg.gov/arsDetail/?title=44"
+   ],
+   "note": "No comprehensive consumer privacy act in the indexes of titles 18 and 44."
+  },
+  {
+   "topic": "minors-privacy",
+   "looked_in": [
+    "https://www.azleg.gov/arsDetail/?title=18",
+    "https://www.azleg.gov/arsDetail/?title=44"
+   ],
+   "note": "No general children's or teens' data privacy law found in titles 18 and 44; only the age-check duty under minors-online. Education titles (student data) were not searched."
+  },
+  {
+   "topic": "assessments-officer",
+   "looked_in": [
+    "https://www.azleg.gov/arsDetail/?title=18",
+    "https://www.azleg.gov/arsDetail/?title=44"
+   ],
+   "note": "No duty to do impact assessments, appoint a privacy officer or keep a written security program found for private businesses; record disposal duties exist (44-7601)."
+  },
+  {
+   "topic": "opt-out-signals",
+   "looked_in": [
+    "https://www.azleg.gov/arsDetail/?title=18",
+    "https://www.azleg.gov/arsDetail/?title=44"
+   ],
+   "note": "No duty to honour browser opt-out signals."
+  },
+  {
+   "topic": "data-brokers",
+   "looked_in": [
+    "https://www.azleg.gov/arsDetail/?title=44",
+    "https://www.azleg.gov/arsDetail/?title=18"
+   ],
+   "note": "No data broker registration found."
+  },
+  {
+   "topic": "auto-renewal",
+   "looked_in": [
+    "https://www.azleg.gov/arsDetail/?title=44"
+   ],
+   "note": "No general automatic renewal statute found in the title 44 index; the Consumer Fraud Act and federal law apply."
+  },
+  {
+   "topic": "ai",
+   "looked_in": [
+    "https://www.azleg.gov/arsDetail/?title=18",
+    "https://www.azleg.gov/arsDetail/?title=44"
+   ],
+   "note": "No enacted consumer chatbot or automated-decision law found in titles 18 and 44."
+  }
+ ],
+ "not_read": []
+}

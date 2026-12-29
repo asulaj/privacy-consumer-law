@@ -1,0 +1,1772 @@
+{
+ "regions": {
+  "eu": "people in the 27 EU countries, Iceland, Liechtenstein or Norway",
+  "us": "people in the United States"
+ },
+ "tags": {
+  "always": "every product",
+  "personal-data": "any data about people is collected, stored or shown",
+  "consent": "something is based on consent",
+  "tracking": "cookies, device identifiers, SDKs, analytics, adverts",
+  "marketing": "email, SMS, push or calls that promote something",
+  "health": "health, body, injury, sleep, food, or other special-category data",
+  "minors": "people under 18 can use it, or their data is handled",
+  "employees": "staff or contractors use it or are measured by it",
+  "vendors": "any outside company receives or can see the data",
+  "sells": "consumers can order or pay for something",
+  "subscription": "payment renews by itself, or a trial turns into payment",
+  "marketplace": "consumers buy from other sellers through it",
+  "hosts-content": "users can publish text, photos, reviews or profiles",
+  "profiling": "scores, rankings, recommendations or automatic decisions about people",
+  "device": "software for a device, a wearable, or a downloadable app",
+  "b2b-platform": "businesses use it to reach consumers",
+  "ai": "a model writes, draws, answers, ranks or decides, yours or rented",
+  "biometrics": "face, fingerprint, voice or movement identifies or sorts people"
+ },
+ "checks": [
+  {
+   "id": "ROLE-1",
+   "region": "eu",
+   "tag": "personal-data",
+   "severity": "stop",
+   "ask": "For every flow of personal data, who decides why and how, and who only executes?",
+   "proof": "A written table: flow, controller, processor, joint controller, with the contract or terms that say so.",
+   "breach": "Two companies could each say «the other one is responsible», or the code sends data to a company the table does not name.",
+   "law": [
+    "acts/eu-privacy/GDPR/4(7)",
+    "acts/eu-privacy/GDPR/4(8)",
+    "acts/eu-privacy/GDPR/26(1)-(3)",
+    "acts/eu-privacy/GDPR/28(10)"
+   ]
+  },
+  {
+   "id": "ROLE-2",
+   "region": "eu",
+   "tag": "personal-data",
+   "severity": "fix",
+   "ask": "Is there a register of processing that matches the tables in the database today?",
+   "proof": "The register, plus every table with personal data found in the code listed in it. If an exemption is claimed: headcount and the reason it is not high risk.",
+   "breach": "No register and no reasoned exemption, or tables the register has never heard of.",
+   "law": [
+    "acts/eu-privacy/GDPR/30(1)",
+    "acts/eu-privacy/GDPR/30(5)-(current-text)",
+    "acts/eu-privacy/regulation-eu-2026-2835-amending/1(2)-new-GDPR-30(5)"
+   ],
+   "cases": [
+    "dpo"
+   ]
+  },
+  {
+   "id": "ROLE-3",
+   "region": "eu",
+   "tag": "personal-data",
+   "severity": "stop",
+   "ask": "Which legal basis covers each purpose, one by one?",
+   "proof": "Purpose by purpose, one basis each, written before the data was collected and the same as in the notice.",
+   "breach": "«Legitimate interest» for everything, a basis chosen afterwards, or consent and contract claimed together for the same purpose.",
+   "law": [
+    "acts/eu-privacy/GDPR/6(1)",
+    "acts/eu-privacy/GDPR/5(2)",
+    "acts/eu-privacy/C-394-23/operative-part-1"
+   ]
+  },
+  {
+   "id": "ROLE-4",
+   "region": "eu",
+   "tag": "personal-data",
+   "severity": "fix",
+   "ask": "Is every single field needed for a stated purpose?",
+   "proof": "For each field asked of a person: the code that uses it and the purpose it serves.",
+   "breach": "A field that is collected and never read, or «we may need it one day».",
+   "law": [
+    "acts/eu-privacy/GDPR/5(1)",
+    "acts/eu-privacy/GDPR/25(2)"
+   ],
+   "cases": [
+    "minimisation"
+   ]
+  },
+  {
+   "id": "ROLE-5",
+   "region": "eu",
+   "tag": "personal-data",
+   "severity": "stop",
+   "ask": "Is old data being used for something new?",
+   "proof": "The compatibility test, or a new consent, and the notice sent before the new use.",
+   "breach": "A new feature reads data collected for another purpose and nobody was told.",
+   "law": [
+    "acts/eu-privacy/GDPR/6(4)",
+    "acts/eu-privacy/GDPR/13(3)"
+   ]
+  },
+  {
+   "id": "ROLE-6",
+   "region": "eu",
+   "tag": "personal-data",
+   "severity": "fix",
+   "ask": "Is a data protection officer mandatory, and is the one appointed free of conflicts?",
+   "proof": "The written answer to: regular and systematic monitoring on a large scale? special data on a large scale? national rule? Then the name published and sent to the authority.",
+   "breach": "Nobody ever answered in writing, or the officer also decides how data is used (head of IT, marketing, owner).",
+   "law": [
+    "acts/eu-privacy/GDPR/37(1)(b)",
+    "acts/eu-privacy/GDPR/37(1)(c)",
+    "acts/eu-privacy/WP243/2.1.3",
+    "acts/eu-privacy/GDPR/37(7)",
+    "acts/eu-privacy/GDPR/38(6)"
+   ],
+   "topics": [
+    "dpo"
+   ],
+   "cases": [
+    "dpo"
+   ]
+  },
+  {
+   "id": "ROLE-7",
+   "region": "eu",
+   "tag": "personal-data",
+   "severity": "fix",
+   "ask": "If the company is outside the EU, is there a representative inside it?",
+   "proof": "Where the company is established; if outside, the written mandate and the name in the notice.",
+   "breach": "People in the EU are served or monitored from outside, with no representative.",
+   "law": [
+    "acts/eu-privacy/GDPR/3(2)",
+    "acts/eu-privacy/GDPR/27(1)",
+    "acts/eu-privacy/GDPR/27(2)"
+   ]
+  },
+  {
+   "id": "RISK-1",
+   "region": "eu",
+   "tag": "personal-data",
+   "severity": "stop",
+   "ask": "Was the impact assessment done before the risky processing started?",
+   "proof": "The dated assessment with description, necessity, risks and measures; or the written reason why none is needed, criterion by criterion.",
+   "breach": "Health data on a large scale, systematic evaluation, vulnerable people or new technology, and no assessment older than the feature.",
+   "law": [
+    "acts/eu-privacy/GDPR/35(1)",
+    "acts/eu-privacy/GDPR/35(3)",
+    "acts/eu-privacy/GDPR/35(7)",
+    "acts/eu-privacy/GDPR/36(1)"
+   ],
+   "topics": [
+    "dpia-list"
+   ],
+   "cases": [
+    "dpia"
+   ]
+  },
+  {
+   "id": "CONS-1",
+   "region": "eu",
+   "tag": "consent",
+   "severity": "stop",
+   "ask": "Is every consent an act of the person: nothing ticked, switched on or assumed?",
+   "proof": "The control in the code starts off, and the stored default is off.",
+   "breach": "A pre-ticked box, a switch that starts on, a column with default true, silence, scrolling or «by continuing you agree».",
+   "law": [
+    "acts/eu-privacy/GDPR/4(11)",
+    "acts/eu-privacy/GDPR-recitals/recital-32",
+    "acts/eu-privacy/C-673-17/operative-part-1"
+   ],
+   "topics": [
+    "cookies",
+    "marketing"
+   ],
+   "cases": [
+    "consent"
+   ]
+  },
+  {
+   "id": "CONS-2",
+   "region": "eu",
+   "tag": "consent",
+   "severity": "stop",
+   "ask": "One purpose, one choice?",
+   "proof": "Each purpose has its own control and its own stored value.",
+   "breach": "One tick covers terms and marketing, or two different purposes.",
+   "law": [
+    "acts/eu-privacy/GDPR/7(2)",
+    "acts/eu-privacy/GDPR-recitals/recital-43",
+    "acts/eu-privacy/GDPR/6(1)"
+   ],
+   "cases": [
+    "consent"
+   ]
+  },
+  {
+   "id": "CONS-3",
+   "region": "eu",
+   "tag": "consent",
+   "severity": "stop",
+   "ask": "Can the person say no and still get the service?",
+   "proof": "The path with consent refused, walked in the code to the end.",
+   "breach": "Refusing blocks something that does not need that data, or the page nags until the person gives in.",
+   "law": [
+    "acts/eu-privacy/GDPR/7(4)",
+    "acts/eu-privacy/C-252-21/para-150"
+   ],
+   "cases": [
+    "consent",
+    "cookies"
+   ]
+  },
+  {
+   "id": "CONS-4",
+   "region": "eu",
+   "tag": "consent",
+   "severity": "stop",
+   "ask": "Is withdrawing as easy as giving?",
+   "proof": "The screen to withdraw, the number of taps for both ways, and the code that stops the processing.",
+   "breach": "One tap to give, an email to support to take back; or the switch changes and the data keeps flowing.",
+   "law": [
+    "acts/eu-privacy/GDPR/7(3)"
+   ],
+   "cases": [
+    "consent"
+   ]
+  },
+  {
+   "id": "CONS-5",
+   "region": "eu",
+   "tag": "consent",
+   "severity": "fix",
+   "ask": "Can you prove who agreed to what, when, and to which words?",
+   "proof": "Stored: person, purpose, text version, time, channel, withdrawal time. And the old texts are kept.",
+   "breach": "A bare true or false.",
+   "law": [
+    "acts/eu-privacy/GDPR/7(1)",
+    "acts/eu-privacy/GDPR/5(2)"
+   ],
+   "cases": [
+    "consent"
+   ]
+  },
+  {
+   "id": "CONS-6",
+   "region": "eu",
+   "tag": "health",
+   "severity": "stop",
+   "ask": "Which condition of article 9 allows each piece of health or other special data?",
+   "proof": "The condition named for each field, and for explicit consent the exact words shown on the screen.",
+   "breach": "Only an article 6 basis, a generic consent, or data that reveals health without anybody noticing.",
+   "law": [
+    "acts/eu-privacy/GDPR/9(1)",
+    "acts/eu-privacy/GDPR/9(2)(a)",
+    "acts/eu-privacy/GDPR/4(15)",
+    "acts/eu-privacy/C-21-23/operative-part-2"
+   ],
+   "topics": [
+    "special-data"
+   ],
+   "cases": [
+    "special-data"
+   ]
+  },
+  {
+   "id": "CONS-7",
+   "region": "eu",
+   "tag": "minors",
+   "severity": "stop",
+   "ask": "Below which age must a parent consent, country by country, and does the code know it?",
+   "proof": "The age used for each country, the question that asks it without suggesting the answer, the way the parent is reached and checked.",
+   "breach": "One age for every country, a tick «I am over 16», or no question at all.",
+   "law": [
+    "acts/eu-privacy/GDPR/8(1)",
+    "acts/eu-privacy/GDPR/8(1)-second-subparagraph",
+    "acts/eu-privacy/GDPR/8(2)"
+   ],
+   "topics": [
+    "consent-age",
+    "minors-online"
+   ],
+   "cases": [
+    "minors"
+   ]
+  },
+  {
+   "id": "CONS-8",
+   "region": "eu",
+   "tag": "tracking",
+   "severity": "stop",
+   "ask": "What is read or written on the device before any choice?",
+   "proof": "The live scan with a clean browser: only what the service strictly needs.",
+   "breach": "One analytics, advertising or replay request before the person chose.",
+   "law": [
+    "acts/eu-privacy/ePrivacy/5(3)",
+    "acts/eu-privacy/ePrivacy/5(3)-second-sentence",
+    "acts/eu-privacy/C-673-17/operative-part-2",
+    "acts/eu-privacy/EDPB-2-2023/section-3.1"
+   ],
+   "topics": [
+    "cookies"
+   ],
+   "cases": [
+    "cookies",
+    "tracking"
+   ]
+  },
+  {
+   "id": "CONS-9",
+   "region": "eu",
+   "tag": "tracking",
+   "severity": "stop",
+   "ask": "After «reject», does it really stop?",
+   "proof": "The live scan after refusing and reloading: same as before any choice.",
+   "breach": "Trackers after refusal, or no way to refuse where accepting is offered.",
+   "law": [
+    "acts/eu-privacy/GDPR/7(3)",
+    "acts/eu-privacy/ePrivacy/5(3)",
+    "acts/eu-privacy/GDPR/4(11)"
+   ],
+   "topics": [
+    "cookies"
+   ],
+   "cases": [
+    "cookies",
+    "tracking"
+   ]
+  },
+  {
+   "id": "CONS-10",
+   "region": "eu",
+   "tag": "marketing",
+   "severity": "stop",
+   "ask": "On what ground does each promotional message go out, and does every one have a way out?",
+   "proof": "The query that selects the recipients shows the consent or the existing-customer rule; the message carries a working opt-out.",
+   "breach": "The list is «all users», the opt-out was not offered at collection, or the unsubscribe link does not reach the sender.",
+   "law": [
+    "acts/eu-privacy/ePrivacy/13(1)",
+    "acts/eu-privacy/ePrivacy/13(2)",
+    "acts/eu-privacy/ePrivacy/13(4)",
+    "acts/eu-privacy/GDPR/21(2)-(3)"
+   ],
+   "topics": [
+    "marketing"
+   ],
+   "cases": [
+    "marketing"
+   ]
+  },
+  {
+   "id": "INFO-1",
+   "region": "eu",
+   "tag": "personal-data",
+   "severity": "stop",
+   "ask": "Does the notice say everything, and is it there before the data is taken?",
+   "proof": "The notice, read line by line against article 13: controller, purposes, basis, recipients, transfers, retention, rights, complaint.",
+   "breach": "One missing item, a template with another company's name, or a link shown after the form.",
+   "law": [
+    "acts/eu-privacy/GDPR/13(1)",
+    "acts/eu-privacy/GDPR/13(2)",
+    "acts/eu-privacy/GDPR/12(1)"
+   ],
+   "topics": [
+    "language"
+   ],
+   "cases": [
+    "notice"
+   ]
+  },
+  {
+   "id": "INFO-2",
+   "region": "eu",
+   "tag": "personal-data",
+   "severity": "fix",
+   "ask": "Is data that came from somebody else (imports, coaches, employers, address books) explained to the person?",
+   "proof": "The message sent to them, and when.",
+   "breach": "People found out that they were in the database by receiving an email.",
+   "law": [
+    "acts/eu-privacy/GDPR/14(3)",
+    "acts/eu-privacy/GDPR/14(5)(b)"
+   ],
+   "cases": [
+    "notice"
+   ]
+  },
+  {
+   "id": "INFO-3",
+   "region": "eu",
+   "tag": "personal-data",
+   "severity": "fix",
+   "ask": "Is the notice information, not something people are made to «accept»?",
+   "proof": "The wording next to the link: it informs.",
+   "breach": "«I accept the privacy policy» used as if it were consent.",
+   "law": [
+    "acts/eu-privacy/GDPR/7(2)",
+    "acts/eu-privacy/GDPR/4(11)"
+   ],
+   "cases": [
+    "notice",
+    "consent"
+   ]
+  },
+  {
+   "id": "INFO-4",
+   "region": "eu",
+   "tag": "vendors",
+   "severity": "stop",
+   "ask": "Is every company found in the code named, at least by category, in the notice and in the processor list?",
+   "proof": "The scanner's vendor list next to the document, line by line.",
+   "breach": "One vendor in the code that no document mentions.",
+   "law": [
+    "acts/eu-privacy/GDPR/13(1)",
+    "acts/eu-privacy/GDPR/30(1)",
+    "acts/eu-privacy/C-413-23/para-112"
+   ],
+   "cases": [
+    "notice",
+    "vendors"
+   ]
+  },
+  {
+   "id": "RIGHT-1",
+   "region": "eu",
+   "tag": "personal-data",
+   "severity": "stop",
+   "ask": "Does deleting an account reach every table, file, search index, cache, queue, log and vendor?",
+   "proof": "The list of places with personal data, and next to each the line of code that deletes or anonymises it.",
+   "breach": "One table not reached, or «deleted» only means hidden.",
+   "law": [
+    "acts/eu-privacy/GDPR/17(1)",
+    "acts/eu-privacy/GDPR/17(2)",
+    "acts/eu-privacy/GDPR/19"
+   ],
+   "cases": [
+    "deletion"
+   ]
+  },
+  {
+   "id": "RIGHT-2",
+   "region": "eu",
+   "tag": "personal-data",
+   "severity": "fix",
+   "ask": "What stays after deletion, for how long, and under which law?",
+   "proof": "A list of what is kept, the law that asks for it, the date it ends.",
+   "breach": "«For legal reasons», without the law.",
+   "law": [
+    "acts/eu-privacy/GDPR/17(3)",
+    "acts/eu-privacy/GDPR/5(1)"
+   ],
+   "topics": [
+    "deceased"
+   ],
+   "cases": [
+    "deletion",
+    "retention"
+   ]
+  },
+  {
+   "id": "RIGHT-3",
+   "region": "eu",
+   "tag": "personal-data",
+   "severity": "fix",
+   "ask": "Can a person get a full copy within a month?",
+   "proof": "The export code covers every table with their data; the date of the request is stored and somebody is warned.",
+   "breach": "The export covers the profile only, or nobody would notice the deadline.",
+   "law": [
+    "acts/eu-privacy/GDPR/15(1)-(3)",
+    "acts/eu-privacy/GDPR/12(3)",
+    "acts/eu-privacy/GDPR/20(1)"
+   ],
+   "cases": [
+    "access"
+   ]
+  },
+  {
+   "id": "RIGHT-4",
+   "region": "eu",
+   "tag": "personal-data",
+   "severity": "fix",
+   "ask": "Can a person object, and does the processing stop?",
+   "proof": "Where they object and the code that obeys. For direct marketing it stops always.",
+   "breach": "The objection lands in an inbox and nothing in the system changes.",
+   "law": [
+    "acts/eu-privacy/GDPR/21(1)",
+    "acts/eu-privacy/GDPR/21(2)-(3)",
+    "acts/eu-privacy/GDPR/21(4)"
+   ],
+   "cases": [
+    "marketing"
+   ]
+  },
+  {
+   "id": "RIGHT-5",
+   "region": "eu",
+   "tag": "profiling",
+   "severity": "stop",
+   "ask": "Does software alone decide something that matters to a person?",
+   "proof": "Each decision listed: who can overrule it, how a person asks for a human, how the logic is explained.",
+   "breach": "A score that others follow blindly counts too.",
+   "law": [
+    "acts/eu-privacy/GDPR/22(1)",
+    "acts/eu-privacy/GDPR/22(2)-(3)",
+    "acts/eu-privacy/C-634-21/operative-part"
+   ],
+   "cases": [
+    "decisions"
+   ]
+  },
+  {
+   "id": "KEEP-1",
+   "region": "eu",
+   "tag": "personal-data",
+   "severity": "stop",
+   "ask": "Does every table with personal data have an end date that a job enforces?",
+   "proof": "Table, period, the job, its schedule, its last run.",
+   "breach": "No period, a period in a document that no code applies, or a job that never ran.",
+   "law": [
+    "acts/eu-privacy/GDPR/5(1)",
+    "acts/eu-privacy/GDPR/13(2)",
+    "acts/eu-privacy/GDPR/30(1)"
+   ],
+   "cases": [
+    "retention"
+   ]
+  },
+  {
+   "id": "SAFE-1",
+   "region": "eu",
+   "tag": "personal-data",
+   "severity": "stop",
+   "ask": "Is data encrypted on the way, and secrets kept out of the code?",
+   "proof": "No clear-text endpoint, certificate checks on, no key in the repository or in its history.",
+   "breach": "One http endpoint with personal data, one disabled check, one live key.",
+   "law": [
+    "acts/eu-privacy/GDPR/32(1)",
+    "acts/eu-privacy/GDPR/32(2)"
+   ],
+   "cases": [
+    "security"
+   ]
+  },
+  {
+   "id": "SAFE-2",
+   "region": "eu",
+   "tag": "personal-data",
+   "severity": "stop",
+   "ask": "Can a person, a coach or an employee see data that is not theirs to see?",
+   "proof": "For each route that returns personal data: the line that checks whose it is.",
+   "breach": "Changing an id in the request returns somebody else.",
+   "law": [
+    "acts/eu-privacy/GDPR/32(1)",
+    "acts/eu-privacy/GDPR/32(4)",
+    "acts/eu-privacy/GDPR/25(2)"
+   ],
+   "cases": [
+    "security"
+   ]
+  },
+  {
+   "id": "SAFE-3",
+   "region": "eu",
+   "tag": "personal-data",
+   "severity": "fix",
+   "ask": "Is personal data absent from logs, URLs, analytics events, push texts and error reports?",
+   "proof": "The scanner's list, each line explained or fixed.",
+   "breach": "An email in a log line, a health value in a push, a name in a query string.",
+   "law": [
+    "acts/eu-privacy/GDPR/5(1)",
+    "acts/eu-privacy/GDPR/32(1)"
+   ],
+   "cases": [
+    "security"
+   ]
+  },
+  {
+   "id": "SAFE-4",
+   "region": "eu",
+   "tag": "personal-data",
+   "severity": "stop",
+   "ask": "Is there real people's data in tests, seeds, fixtures, dumps or screenshots?",
+   "proof": "The scanner finds none, or shows that they are invented.",
+   "breach": "One real customer in a fixture. Testing is processing too.",
+   "law": [
+    "acts/eu-privacy/C-683-21/operative-part-3",
+    "acts/eu-privacy/GDPR/5(1)"
+   ],
+   "cases": [
+    "security"
+   ]
+  },
+  {
+   "id": "SAFE-5",
+   "region": "eu",
+   "tag": "personal-data",
+   "severity": "fix",
+   "ask": "If data leaks tonight, who does what within 72 hours?",
+   "proof": "The plan with names, the breach register, how people are told, how a processor tells the controller.",
+   "breach": "«We would write to the lawyer».",
+   "law": [
+    "acts/eu-privacy/GDPR/33(1)",
+    "acts/eu-privacy/GDPR/33(2)",
+    "acts/eu-privacy/GDPR/33(5)",
+    "acts/eu-privacy/GDPR/34(1)"
+   ],
+   "topics": [
+    "authorities",
+    "privacy-sanctions"
+   ],
+   "cases": [
+    "breach"
+   ]
+  },
+  {
+   "id": "SAFE-6",
+   "region": "eu",
+   "tag": "personal-data",
+   "severity": "fix",
+   "ask": "Is the most private setting the default?",
+   "proof": "The default of each visibility setting in the code.",
+   "breach": "A profile, photo, position or activity is public until the person finds the switch.",
+   "law": [
+    "acts/eu-privacy/GDPR/25(2)",
+    "acts/eu-privacy/GDPR/25(1)"
+   ],
+   "cases": [
+    "minimisation",
+    "minors"
+   ]
+  },
+  {
+   "id": "SAFE-7",
+   "region": "eu",
+   "tag": "device",
+   "severity": "ask",
+   "ask": "Is the product under the Cyber Resilience Act, and who reports an exploited flaw in 24 hours?",
+   "proof": "The written answer, and the name of who reports.",
+   "breach": "Nobody knows whether the app and its remote part are covered.",
+   "law": [
+    "acts/eu-platforms-ai-health/CRA/2(1)",
+    "acts/eu-platforms-ai-health/CRA/3(1)"
+   ]
+  },
+  {
+   "id": "VEND-1",
+   "region": "eu",
+   "tag": "vendors",
+   "severity": "stop",
+   "ask": "Is there a signed article 28 agreement with every processor?",
+   "proof": "Vendor by vendor: the agreement, its date, instructions, security, audit, return of the data.",
+   "breach": "One vendor without it.",
+   "law": [
+    "acts/eu-privacy/GDPR/28(3)",
+    "acts/eu-privacy/GDPR/28(9)",
+    "acts/eu-privacy/GDPR/28(1)"
+   ],
+   "cases": [
+    "vendors"
+   ]
+  },
+  {
+   "id": "VEND-2",
+   "region": "eu",
+   "tag": "vendors",
+   "severity": "fix",
+   "ask": "Who are the vendors' vendors, and who approved them?",
+   "proof": "The sub-processor list and the authorisation, general or specific.",
+   "breach": "The list is unknown or changed without notice to anyone.",
+   "law": [
+    "acts/eu-privacy/GDPR/28(2)",
+    "acts/eu-privacy/GDPR/28(4)"
+   ],
+   "cases": [
+    "vendors"
+   ]
+  },
+  {
+   "id": "VEND-3",
+   "region": "eu",
+   "tag": "vendors",
+   "severity": "stop",
+   "ask": "Does data leave the EEA, and on what ground?",
+   "proof": "Vendor, country, adequacy decision or standard clauses, and the assessment behind the clauses.",
+   "breach": "«The server is in Frankfurt» while support reads it from elsewhere.",
+   "law": [
+    "acts/eu-privacy/GDPR/44",
+    "acts/eu-privacy/GDPR/45(1)",
+    "acts/eu-privacy/GDPR/46(1)-(2)",
+    "acts/eu-privacy/C-311-18/operative-part-2"
+   ],
+   "cases": [
+    "transfers"
+   ]
+  },
+  {
+   "id": "VEND-4",
+   "region": "eu",
+   "tag": "vendors",
+   "severity": "stop",
+   "ask": "Does a vendor use the data for itself: advertising, product improvement, training models?",
+   "proof": "The clause that forbids it, or the legal basis and the notice that cover it.",
+   "breach": "The vendor's terms allow it and nobody read them.",
+   "law": [
+    "acts/eu-privacy/GDPR/28(10)",
+    "acts/eu-privacy/GDPR/28(3)(a)"
+   ],
+   "cases": [
+    "vendors",
+    "ai"
+   ]
+  },
+  {
+   "id": "SHOP-1",
+   "region": "eu",
+   "tag": "sells",
+   "severity": "stop",
+   "ask": "Before paying, does the buyer see what it is, the total price, the length and how to leave?",
+   "proof": "The checkout screen, item by item, next to the button.",
+   "breach": "A fee that appears later, or terms behind a link only.",
+   "law": [
+    "acts/eu-consumer/CRD/6(1)(a)-(c)",
+    "acts/eu-consumer/CRD/6(1)(e)",
+    "acts/eu-consumer/CRD/6(1)(o)",
+    "acts/eu-consumer/CRD/6(6)",
+    "acts/eu-consumer/C-49-11/Operative-part"
+   ],
+   "topics": [
+    "precontract",
+    "language"
+   ],
+   "cases": [
+    "precontract",
+    "price"
+   ]
+  },
+  {
+   "id": "SHOP-2",
+   "region": "eu",
+   "tag": "sells",
+   "severity": "stop",
+   "ask": "Do the words on the order button say that it costs money?",
+   "proof": "The exact label, in every language.",
+   "breach": "«Continue», «Confirm», «Sign up», «Start». The buyer is not bound.",
+   "law": [
+    "acts/eu-consumer/CRD/8(2)",
+    "acts/eu-consumer/C-249-21/Operative-part",
+    "acts/eu-consumer/C-400-22/Operative-part"
+   ],
+   "topics": [
+    "precontract"
+   ],
+   "cases": [
+    "order"
+   ]
+  },
+  {
+   "id": "SHOP-3",
+   "region": "eu",
+   "tag": "sells",
+   "severity": "stop",
+   "ask": "Is the right to withdraw explained, with the form, or the exception named?",
+   "proof": "The text, the exact exception, and why it applies to this product.",
+   "breach": "Silence: the period grows by up to 12 months. Or «no refunds» in the terms.",
+   "law": [
+    "acts/eu-consumer/CRD/6(1)(h)",
+    "acts/eu-consumer/CRD/6(1)(k)",
+    "acts/eu-consumer/CRD/9(1)",
+    "acts/eu-consumer/CRD/10(1)"
+   ],
+   "topics": [
+    "withdrawal"
+   ],
+   "cases": [
+    "withdrawal"
+   ]
+  },
+  {
+   "id": "SHOP-4",
+   "region": "eu",
+   "tag": "sells",
+   "severity": "stop",
+   "ask": "Is there an online withdrawal function, with its confirmation step and receipt?",
+   "proof": "The visible function, its label, the confirmation, the receipt on a durable medium with date and time.",
+   "breach": "A contract with a right of withdrawal was made online, and leaving takes an email.",
+   "law": [
+    "acts/eu-consumer/CRD/11a(1)",
+    "acts/eu-consumer/CRD/11a(2)",
+    "acts/eu-consumer/CRD/11a(3)",
+    "acts/eu-consumer/CRD/11a(4)"
+   ],
+   "topics": [
+    "withdrawal"
+   ],
+   "cases": [
+    "withdrawal"
+   ]
+  },
+  {
+   "id": "SHOP-5",
+   "region": "eu",
+   "tag": "sells",
+   "severity": "stop",
+   "ask": "If the service starts at once, did the buyer ask for it and acknowledge what they lose?",
+   "proof": "The separate request and acknowledgement, stored, and repeated in the confirmation.",
+   "breach": "A line in the terms. The buyer keeps the right and may pay nothing.",
+   "law": [
+    "acts/eu-consumer/CRD/8(8)",
+    "acts/eu-consumer/CRD/16(a)",
+    "acts/eu-consumer/CRD/16(m)",
+    "acts/eu-consumer/CRD/14(3)",
+    "acts/eu-consumer/CRD/14(4)(a)",
+    "acts/eu-consumer/CRD/14(4)(b)"
+   ],
+   "topics": [
+    "withdrawal"
+   ],
+   "cases": [
+    "withdrawal"
+   ]
+  },
+  {
+   "id": "SHOP-6",
+   "region": "eu",
+   "tag": "sells",
+   "severity": "fix",
+   "ask": "Does the buyer receive the contract on something they can keep?",
+   "proof": "The email or file with all the information, sent before the service starts.",
+   "breach": "A «thank you» page or a link to an area that can change.",
+   "law": [
+    "acts/eu-consumer/CRD/8(7)",
+    "acts/eu-consumer/C-49-11/Operative-part"
+   ]
+  },
+  {
+   "id": "SHOP-7",
+   "region": "eu",
+   "tag": "sells",
+   "severity": "stop",
+   "ask": "Is any extra already chosen for the buyer?",
+   "proof": "Every optional cost starts off.",
+   "breach": "A pre-selected insurance, donation, add-on or longer plan. It must be paid back.",
+   "law": [
+    "acts/eu-consumer/CRD/22"
+   ],
+   "cases": [
+    "order"
+   ]
+  },
+  {
+   "id": "SHOP-8",
+   "region": "eu",
+   "tag": "sells",
+   "severity": "fix",
+   "ask": "Does refunding work, in 14 days, with the same means of payment?",
+   "proof": "The code, the deadline, who watches it.",
+   "breach": "Credit instead of money, a fee kept, or a promise with no job behind it.",
+   "law": [
+    "acts/eu-consumer/CRD/13(1)"
+   ],
+   "topics": [
+    "withdrawal"
+   ],
+   "cases": [
+    "refund"
+   ]
+  },
+  {
+   "id": "SHOP-9",
+   "region": "eu",
+   "tag": "sells",
+   "severity": "stop",
+   "ask": "Is every crossed-out price true, and for goods the lowest of the last 30 days?",
+   "proof": "For goods: the query that computes it from the price history. For services and digital plans, where the 30-day rule is only national: the period in which that price was really charged.",
+   "breach": "A number typed by hand, or «instead of» a price nobody paid.",
+   "law": [
+    "acts/eu-consumer/PID/6a(1)",
+    "acts/eu-consumer/PID/6a(2)",
+    "acts/eu-consumer/C-330-23/Operative-part",
+    "acts/eu-consumer/UCPD/6(1)"
+   ],
+   "topics": [
+    "price-reduction"
+   ],
+   "cases": [
+    "price"
+   ]
+  },
+  {
+   "id": "SHOP-10",
+   "region": "eu",
+   "tag": "sells",
+   "severity": "stop",
+   "ask": "Is every pressure true: timers, «last places», «12 people are looking»?",
+   "proof": "The real data behind each one.",
+   "breach": "A timer that starts again.",
+   "law": [
+    "acts/eu-consumer/UCPD/Annex-I-point-7"
+   ],
+   "topics": [
+    "unfair-practices"
+   ],
+   "cases": [
+    "dark-patterns",
+    "unfair-practices"
+   ]
+  },
+  {
+   "id": "SHOP-11",
+   "region": "eu",
+   "tag": "sells",
+   "severity": "fix",
+   "ask": "Are reviews real, and does the page say how that is checked?",
+   "proof": "Who can write one, how it is checked, what is hidden and why.",
+   "breach": "Invented, bought or filtered reviews.",
+   "law": [
+    "acts/eu-consumer/UCPD/7(6)",
+    "acts/eu-consumer/UCPD/Annex-I-point-23b",
+    "acts/eu-consumer/UCPD/Annex-I-point-23c"
+   ],
+   "topics": [
+    "unfair-practices"
+   ],
+   "cases": [
+    "reviews"
+   ]
+  },
+  {
+   "id": "SHOP-12",
+   "region": "eu",
+   "tag": "sells",
+   "severity": "fix",
+   "ask": "Would the terms survive a judge?",
+   "proof": "Each clause on liability, price changes, changes to the service, cancellation and courts, read against the list of unfair terms.",
+   "breach": "«We may change anything at any time». It does not bind the consumer, whatever they ticked.",
+   "law": [
+    "acts/eu-consumer/UTD/3(1)",
+    "acts/eu-consumer/UTD/5",
+    "acts/eu-consumer/UTD/6(1)",
+    "acts/eu-consumer/UTD/Annex-point-1(j)",
+    "acts/eu-consumer/UTD/Annex-point-1(l)"
+   ],
+   "topics": [
+    "unfair-terms",
+    "complaints"
+   ],
+   "cases": [
+    "unfair-terms"
+   ]
+  },
+  {
+   "id": "SHOP-13",
+   "region": "eu",
+   "tag": "sells",
+   "severity": "fix",
+   "ask": "Does the site or app say who the company is?",
+   "proof": "Name, address, email, register, VAT number, easy to find.",
+   "breach": "A contact form and a logo.",
+   "law": [
+    "acts/eu-consumer/ECD/5(1)(a)-(c)",
+    "acts/eu-consumer/ECD/5(1)(d)-(g)"
+   ],
+   "topics": [
+    "imprint"
+   ],
+   "cases": [
+    "precontract"
+   ]
+  },
+  {
+   "id": "SHOP-14",
+   "region": "eu",
+   "tag": "sells",
+   "severity": "fix",
+   "ask": "If the price is adapted to the person, are they told?",
+   "proof": "Either no such code, or the sentence next to the price.",
+   "breach": "Segments, scores or location change the price silently.",
+   "law": [
+    "acts/eu-consumer/CRD/6(1)(ea)"
+   ],
+   "cases": [
+    "price"
+   ]
+  },
+  {
+   "id": "SHOP-15",
+   "region": "eu",
+   "tag": "sells",
+   "severity": "fix",
+   "ask": "Can people with disabilities buy, pay and leave?",
+   "proof": "The purchase path tried with keyboard and screen reader, and the accessibility statement; or the micro-enterprise exemption with its numbers.",
+   "breach": "«We will do it later», with more than 10 staff.",
+   "law": [
+    "acts/eu-consumer/EAA/3(30)",
+    "acts/eu-consumer/EAA/4(5)",
+    "acts/eu-consumer/EAA/13(2)"
+   ],
+   "topics": [
+    "accessibility"
+   ],
+   "cases": [
+    "accessibility"
+   ]
+  },
+  {
+   "id": "SHOP-16",
+   "region": "eu",
+   "tag": "sells",
+   "severity": "fix",
+   "ask": "Is the link to the EU online dispute platform gone?",
+   "proof": "No text or link to it anywhere.",
+   "breach": "It still points to a platform that was closed.",
+   "law": [
+    "acts/eu-consumer/regulation-eu-2024-3228/1"
+   ],
+   "topics": [
+    "complaints"
+   ]
+  },
+  {
+   "id": "SUBS-1",
+   "region": "eu",
+   "tag": "subscription",
+   "severity": "stop",
+   "ask": "Is leaving as easy as joining?",
+   "proof": "The two paths side by side: screens, taps, channel.",
+   "breach": "Join online, leave by phone, by letter, at the desk, or through five screens of «are you sure».",
+   "law": [
+    "acts/eu-consumer/UCPD/9(d)"
+   ],
+   "topics": [
+    "cancellation",
+    "memberships"
+   ],
+   "cases": [
+    "cancellation",
+    "dark-patterns"
+   ]
+  },
+  {
+   "id": "SUBS-2",
+   "region": "eu",
+   "tag": "subscription",
+   "severity": "stop",
+   "ask": "Before the trial starts, is it clear when it becomes paid and how much it costs?",
+   "proof": "The sentence next to the button, with date and price.",
+   "breach": "«Free» big, the price small or after.",
+   "law": [
+    "acts/eu-consumer/CRD/6(1)(e)",
+    "acts/eu-consumer/CRD/6(1)(o)",
+    "acts/eu-consumer/C-565-22/Operative-part"
+   ],
+   "topics": [
+    "renewal"
+   ],
+   "cases": [
+    "renewal"
+   ]
+  },
+  {
+   "id": "SUBS-3",
+   "region": "eu",
+   "tag": "subscription",
+   "severity": "ask",
+   "ask": "Is the notice before renewal sent where national law asks for it?",
+   "proof": "Country by country: the rule from the comparison page, the job that sends it.",
+   "breach": "One rule for every country, or no job.",
+   "law": [
+    "acts/eu-consumer/CRD/6(1)(o)"
+   ],
+   "topics": [
+    "renewal"
+   ],
+   "cases": [
+    "renewal"
+   ]
+  },
+  {
+   "id": "SUBS-4",
+   "region": "eu",
+   "tag": "subscription",
+   "severity": "fix",
+   "ask": "When the price or the service changes, can people leave for free, and are they told in time?",
+   "proof": "The clause, the notice, the free way out.",
+   "breach": "The new price is simply charged.",
+   "law": [
+    "acts/eu-consumer/DCD/19(1)",
+    "acts/eu-consumer/DCD/19(2)",
+    "acts/eu-consumer/UTD/Annex-point-1(l)"
+   ],
+   "topics": [
+    "price-change"
+   ],
+   "cases": [
+    "unfair-terms"
+   ]
+  },
+  {
+   "id": "SUBS-5",
+   "region": "eu",
+   "tag": "subscription",
+   "severity": "fix",
+   "ask": "Is the first payment authenticated, and does the mandate cover the later ones?",
+   "proof": "The strong authentication at the first payment, and the terms of the later charges.",
+   "breach": "A card kept «just in case» and charged later.",
+   "law": [
+    "acts/eu-platforms-ai-health/PSD2/97(1)",
+    "acts/eu-platforms-ai-health/PSD2/64(3)"
+   ]
+  },
+  {
+   "id": "KIDS-1",
+   "region": "eu",
+   "tag": "minors",
+   "severity": "stop",
+   "ask": "Are minors profiled, or shown adverts chosen by profiling?",
+   "proof": "The code path of profiling and advertising with a user under 18: off. Platforms are banned from it by name; everybody else must show why it would be lawful.",
+   "breach": "The age is known and the advertising does not look at it.",
+   "law": [
+    "acts/eu-platforms-ai-health/DSA/28(2)",
+    "acts/eu-platforms-ai-health/DSA/28(1)",
+    "acts/eu-privacy/GDPR-recitals/recital-38",
+    "acts/eu-privacy/EDPB-1-2024/section-on-children"
+   ],
+   "topics": [
+    "minors-online"
+   ],
+   "cases": [
+    "minors"
+   ]
+  },
+  {
+   "id": "KIDS-2",
+   "region": "eu",
+   "tag": "minors",
+   "severity": "stop",
+   "ask": "Is anything telling a child to buy, or to ask a parent to buy?",
+   "proof": "Every message and screen a minor can see.",
+   "breach": "«Ask mum and dad for the full version».",
+   "law": [
+    "acts/eu-consumer/UCPD/Annex-I-point-28",
+    "acts/eu-consumer/UCPD/5(3)"
+   ],
+   "topics": [
+    "minors-online"
+   ],
+   "cases": [
+    "minors"
+   ]
+  },
+  {
+   "id": "KIDS-3",
+   "region": "eu",
+   "tag": "minors",
+   "severity": "fix",
+   "ask": "Is the text for young people written so that they understand it?",
+   "proof": "The version for them.",
+   "breach": "The same twelve pages adults do not read.",
+   "law": [
+    "acts/eu-privacy/GDPR/12(1)",
+    "acts/eu-platforms-ai-health/DSA/14(3)"
+   ],
+   "topics": [
+    "minors-online"
+   ],
+   "cases": [
+    "minors"
+   ]
+  },
+  {
+   "id": "HOST-1",
+   "region": "eu",
+   "tag": "hosts-content",
+   "severity": "stop",
+   "ask": "Can anyone report content, and do they get an answer?",
+   "proof": "The report function, the receipt, the decision, who takes it.",
+   "breach": "No button, or reports that nobody reads.",
+   "law": [
+    "acts/eu-platforms-ai-health/DSA/16(1)",
+    "acts/eu-platforms-ai-health/DSA/16(4)-(5)"
+   ],
+   "cases": [
+    "moderation"
+   ]
+  },
+  {
+   "id": "HOST-2",
+   "region": "eu",
+   "tag": "hosts-content",
+   "severity": "fix",
+   "ask": "When content or an account is blocked, is the person told why and how to object?",
+   "proof": "The message with its reason.",
+   "breach": "The account just stops working.",
+   "law": [
+    "acts/eu-platforms-ai-health/DSA/17(1)",
+    "acts/eu-platforms-ai-health/DSA/17(3)"
+   ],
+   "cases": [
+    "moderation"
+   ]
+  },
+  {
+   "id": "HOST-3",
+   "region": "eu",
+   "tag": "hosts-content",
+   "severity": "fix",
+   "ask": "Are there contact points for authorities and for users, and rules on moderation in the terms?",
+   "proof": "The page and the clause.",
+   "breach": "Only a chatbot.",
+   "law": [
+    "acts/eu-platforms-ai-health/DSA/11(1)-(3)",
+    "acts/eu-platforms-ai-health/DSA/12(1)",
+    "acts/eu-platforms-ai-health/DSA/14(1)"
+   ],
+   "cases": [
+    "moderation"
+   ]
+  },
+  {
+   "id": "HOST-4",
+   "region": "eu",
+   "tag": "always",
+   "severity": "stop",
+   "ask": "Does any screen push, shame, hide or tire people into a choice?",
+   "proof": "Each choice screen: same size, same words, same number of taps.",
+   "breach": "A grey «no» under a bright «yes», or «No, I prefer to stay unfit».",
+   "law": [
+    "acts/eu-consumer/UCPD/8",
+    "acts/eu-consumer/Commission-2005-29/Section-4.2.7",
+    "acts/eu-privacy/EDPB-03-2022/executive-summary",
+    "acts/eu-platforms-ai-health/DSA/25(1)"
+   ],
+   "topics": [
+    "unfair-practices"
+   ],
+   "cases": [
+    "dark-patterns"
+   ]
+  },
+  {
+   "id": "MARK-1",
+   "region": "eu",
+   "tag": "marketplace",
+   "severity": "stop",
+   "ask": "Does the buyer know who the seller is, and whether it is a business, before paying?",
+   "proof": "The checkout screen, and the stored identity of each seller.",
+   "breach": "The platform's name everywhere, the seller's only on the invoice.",
+   "law": [
+    "acts/eu-consumer/CRD/6a(1)(b)(d)",
+    "acts/eu-platforms-ai-health/DSA/30(1)",
+    "acts/eu-platforms-ai-health/DSA/30(2)"
+   ],
+   "topics": [
+    "sector-duties"
+   ],
+   "cases": [
+    "marketplace"
+   ]
+  },
+  {
+   "id": "MARK-2",
+   "region": "eu",
+   "tag": "marketplace",
+   "severity": "fix",
+   "ask": "Is the order of the results explained, and are paid places marked?",
+   "proof": "The page with the main criteria, the label on paid results.",
+   "breach": "Whoever pays comes first, and nobody says it.",
+   "law": [
+    "acts/eu-consumer/CRD/6a(1)(a)",
+    "acts/eu-consumer/UCPD/Annex-I-point-11a"
+   ],
+   "cases": [
+    "marketplace"
+   ]
+  },
+  {
+   "id": "MARK-3",
+   "region": "eu",
+   "tag": "b2b-platform",
+   "severity": "fix",
+   "ask": "Do the businesses on the platform have fair terms: notice of changes, reasons for suspension?",
+   "proof": "The clauses and the code that sends the notice.",
+   "breach": "Suspended first, explained never.",
+   "law": [
+    "acts/eu-platforms-ai-health/P2B/3(1)",
+    "acts/eu-platforms-ai-health/P2B/3(2)",
+    "acts/eu-platforms-ai-health/P2B/4(1)"
+   ]
+  },
+  {
+   "id": "STAFF-1",
+   "region": "eu",
+   "tag": "employees",
+   "severity": "stop",
+   "ask": "Does the product watch workers, and does national law allow it?",
+   "proof": "What is recorded about staff, the national rule, the agreement or authorisation it asks for.",
+   "breach": "Consent of the employee used as the way out.",
+   "law": [
+    "acts/eu-privacy/GDPR/88(1)-(2)",
+    "acts/eu-privacy/GDPR-recitals/recital-43"
+   ],
+   "topics": [
+    "employees"
+   ],
+   "cases": [
+    "staff"
+   ]
+  },
+  {
+   "id": "HEALTH-1",
+   "region": "eu",
+   "tag": "health",
+   "severity": "ask",
+   "ask": "Is it a medical device?",
+   "proof": "What the product claims to do, read against the definition. Every claim, store page included.",
+   "breach": "The app says it diagnoses, treats or monitors a disease.",
+   "law": [
+    "acts/eu-platforms-ai-health/MDR/2(1)",
+    "acts/eu-platforms-ai-health/MDR/2(12)"
+   ],
+   "topics": [
+    "sector-duties"
+   ],
+   "cases": [
+    "special-data"
+   ]
+  },
+  {
+   "id": "CONS-11",
+   "region": "eu",
+   "tag": "consent",
+   "severity": "fix",
+   "ask": "Is each yes asked in the right form: a tick where a tick is enough, a signature where a law wants one, a code only as proof?",
+   "proof": "The list of every acceptance: what it is, its form, the rule that asks for that form, what is stored.",
+   "breach": "A code by SMS sold as a «qualified signature», a tick for something the law wants signed, or a signature demanded where a tick is enough.",
+   "law": [
+    "acts/forms-signatures/GDPR/7(2)",
+    "acts/forms-signatures/EDPB-05-2020/para-94",
+    "acts/forms-signatures/eIDAS/25(1)",
+    "acts/forms-signatures/eIDAS/25(2)",
+    "acts/forms-signatures/eIDAS/2(3)"
+   ],
+   "topics": [
+    "precontract",
+    "memberships"
+   ],
+   "cases": [
+    "consent"
+   ]
+  },
+  {
+   "id": "KIDS-4",
+   "region": "eu",
+   "tag": "minors",
+   "severity": "stop",
+   "ask": "Who makes the contract when the buyer is a minor?",
+   "proof": "The step that finds out the age, the adult who accepts and pays, the national rule on what a minor can buy alone, and the refund when nobody checked.",
+   "breach": "A subscription sold to a child. In many countries the parents can undo it, and the age for data consent does not change that.",
+   "law": [
+    "acts/eu-privacy/GDPR/8(3)"
+   ],
+   "topics": [
+    "contract-capacity"
+   ],
+   "cases": [
+    "minors"
+   ]
+  },
+  {
+   "id": "SHOP-17",
+   "region": "eu",
+   "tag": "sells",
+   "severity": "ask",
+   "ask": "Is something sold that needs a licence or has a law of its own: insurance, credit, payments, travel packages, medicines, supplements, gambling, tickets?",
+   "proof": "The list of what is sold, item by item, with who is authorised to sell it.",
+   "breach": "An insurance box in the checkout and nobody asked who may sell insurance.",
+   "law": [
+    "acts/eu-consumer/UCPD/Annex-I-point-9"
+   ],
+   "topics": [
+    "sector-duties"
+   ]
+  },
+  {
+   "id": "SHOP-18",
+   "region": "eu",
+   "tag": "sells",
+   "severity": "fix",
+   "ask": "Do the notice, the terms and the order screens speak the language of the people who buy?",
+   "proof": "One version per country served, with the national language rule next to it.",
+   "breach": "English only, sold in Italy and Germany.",
+   "law": [
+    "acts/eu-privacy/GDPR/12(1)",
+    "acts/eu-consumer/UTD/5"
+   ],
+   "topics": [
+    "language"
+   ]
+  },
+  {
+   "id": "AI-1",
+   "region": "eu",
+   "tag": "ai",
+   "severity": "stop",
+   "ask": "Is any use of AI on the banned list?",
+   "proof": "Every AI feature read against article 5: manipulation, weak people, social scoring, emotions at work or school, faces scraped from the web, intimate images.",
+   "breach": "A camera that reads the mood of employees or students, or an image tool with no filter for undressing people.",
+   "law": [
+    "acts/eu-ai-act/AIAct/5(1)(a)",
+    "acts/eu-ai-act/AIAct/5(1)(b)",
+    "acts/eu-ai-act/AIAct/5(1)(ba)",
+    "acts/eu-ai-act/AIAct/5(1)(c)",
+    "acts/eu-ai-act/AIAct/5(1)(f)"
+   ],
+   "topics": [
+    "ai"
+   ],
+   "cases": [
+    "ai"
+   ]
+  },
+  {
+   "id": "AI-2",
+   "region": "eu",
+   "tag": "ai",
+   "severity": "fix",
+   "ask": "Is any use of AI high-risk, and who wrote down why not?",
+   "proof": "One line per AI feature: what it is for, provider or deployer, the point of Annex III it could fall under, the answer, the date.",
+   "breach": "AI that ranks candidates, assigns shifts by behaviour, scores credit or grades students, and nobody opened Annex III.",
+   "law": [
+    "acts/eu-ai-act/AIAct/6(2)",
+    "acts/eu-ai-act/AIAct/6(3)(a)-to-(d)",
+    "acts/eu-ai-act/AIAct/6(3)-last-subparagraph",
+    "acts/eu-ai-act/AIAct/6(4)"
+   ],
+   "topics": [
+    "ai"
+   ],
+   "cases": [
+    "ai",
+    "decisions"
+   ]
+  },
+  {
+   "id": "AI-3",
+   "region": "eu",
+   "tag": "ai",
+   "severity": "stop",
+   "ask": "Do people know that they are talking to a machine, or looking at something it made?",
+   "proof": "The notice at the first message, the visible label on made or altered images, voices and texts, the machine-readable mark or the reason why none is due.",
+   "breach": "A bot called «Anna» with a photo. A line in the terms is not a notice.",
+   "law": [
+    "acts/eu-ai-act/AIAct/50(1)",
+    "acts/eu-ai-act/AIAct/50(2)",
+    "acts/eu-ai-act/AIAct/50(4)-first-subparagraph",
+    "acts/eu-ai-act/AIAct/50(5)"
+   ],
+   "topics": [
+    "ai"
+   ],
+   "cases": [
+    "ai"
+   ]
+  },
+  {
+   "id": "AI-4",
+   "region": "eu",
+   "tag": "ai",
+   "severity": "fix",
+   "ask": "Do the people who use AI at work know how, and what they must never paste into it?",
+   "proof": "A written policy: allowed tools, forbidden data, who checks the output, who to ask; and what was done to teach it.",
+   "breach": "Staff paste customer data into a free account.",
+   "law": [
+    "acts/eu-ai-act/AIAct/4(1)",
+    "acts/eu-privacy/GDPR/32(4)",
+    "acts/eu-privacy/GDPR/28(3)"
+   ],
+   "topics": [
+    "ai",
+    "employees"
+   ],
+   "cases": [
+    "ai"
+   ]
+  },
+  {
+   "id": "AI-5",
+   "region": "eu",
+   "tag": "ai",
+   "severity": "stop",
+   "ask": "Which personal data reaches the model, on what basis, and does anyone learn from it?",
+   "proof": "The prompt as it is really sent, the setting or clause that excludes training, the retention at the provider, the line in the privacy notice.",
+   "breach": "The whole profile, injuries included, is sent to write a greeting.",
+   "law": [
+    "acts/eu-privacy/GDPR/5(1)",
+    "acts/eu-privacy/GDPR/28(3)(a)",
+    "acts/eu-privacy/GDPR/9(1)",
+    "acts/eu-ai-act/EDPB-28-2024/executive-summary-and-paragraph-129"
+   ],
+   "cases": [
+    "ai"
+   ]
+  },
+  {
+   "id": "BIO-1",
+   "region": "eu",
+   "tag": "biometrics",
+   "severity": "stop",
+   "ask": "If a body part opens the door or the account, is there another way in, and an explicit yes?",
+   "proof": "The alternative that costs the same effort, the consent, the assessment, the national rule, where the template is stored.",
+   "breach": "Face or fingerprint as the only way in.",
+   "law": [
+    "acts/eu-privacy/GDPR/4(14)",
+    "acts/eu-privacy/GDPR/9(1)",
+    "acts/eu-privacy/GDPR/9(2)(a)",
+    "acts/eu-privacy/WP248/III.B.a-criterion-8"
+   ],
+   "topics": [
+    "special-data"
+   ],
+   "cases": [
+    "biometrics"
+   ]
+  },
+  {
+   "id": "US-1",
+   "region": "us",
+   "tag": "personal-data",
+   "severity": "fix",
+   "ask": "Which state privacy laws apply, by number of residents, revenue and share of data sales?",
+   "proof": "A table: state, residents in the database, threshold, exemption, answer. Texas and Nebraska do not work with the usual numbers.",
+   "breach": "«We are too small», without the count.",
+   "law": [
+    "acts/us-federal/ftc-act/15-U.S.C.-45(a)(1)"
+   ],
+   "topics": [
+    "comprehensive-privacy",
+    "consumer-act"
+   ]
+  },
+  {
+   "id": "US-2",
+   "region": "us",
+   "tag": "personal-data",
+   "severity": "stop",
+   "ask": "Does the product do with the data exactly what its words say?",
+   "proof": "Each promise in the notice, the store page and the screens, next to the code that keeps it.",
+   "breach": "«We never share your data», and an advertising SDK in the build.",
+   "law": [
+    "acts/us-federal/ftc-act/15-U.S.C.-45(a)(2)",
+    "acts/us-federal/ftc-act/FTC-press-release-13-January-2021-(Flo)"
+   ],
+   "topics": [
+    "consumer-act",
+    "tracking-notice"
+   ],
+   "cases": [
+    "unfair-practices",
+    "sale-of-data"
+   ]
+  },
+  {
+   "id": "US-3",
+   "region": "us",
+   "tag": "tracking",
+   "severity": "stop",
+   "ask": "Can people stop the sale, the sharing and targeted adverts, and is the browser signal obeyed?",
+   "proof": "The link, the request without an account, and a test with Global Privacy Control on: nothing leaves.",
+   "breach": "The signal is read and ignored, or the link asks to create an account.",
+   "law": [
+    "acts/us-federal/ftc-act/15-U.S.C.-45(a)(1)"
+   ],
+   "topics": [
+    "opt-out-signals",
+    "comprehensive-privacy"
+   ],
+   "cases": [
+    "sale-of-data",
+    "tracking"
+   ]
+  },
+  {
+   "id": "US-4",
+   "region": "us",
+   "tag": "minors",
+   "severity": "stop",
+   "ask": "Can a child under 13 use it, and does a parent say yes before anything is collected?",
+   "proof": "A neutral age question, the parent's verified consent, the children's notice, the written security and retention programme.",
+   "breach": "An age box that already says 18, or «not for children» on a product full of cartoons.",
+   "law": [
+    "acts/us-federal/coppa-rule/16-CFR-312.2-(directed-to-children)",
+    "acts/us-federal/coppa-rule/16-CFR-312.5(a)(1)",
+    "acts/us-federal/coppa-rule/16-CFR-312.4(d)",
+    "acts/us-federal/coppa-rule/16-CFR-312.8(b)",
+    "acts/us-federal/coppa-rule/16-CFR-312.10"
+   ],
+   "topics": [
+    "minors-privacy",
+    "minors-online",
+    "contract-capacity"
+   ],
+   "cases": [
+    "minors"
+   ]
+  },
+  {
+   "id": "US-5",
+   "region": "us",
+   "tag": "subscription",
+   "severity": "stop",
+   "ask": "Before the card is asked: the terms, a clear yes to the renewal, and an easy way out online?",
+   "proof": "The screen with the terms next to the button, the stored consent, the cancellation in the same place, the reminders of each state.",
+   "breach": "The renewal is in the terms only, or cancelling takes a call.",
+   "law": [
+    "acts/us-federal/restore-online-shoppers/15-U.S.C.-8403(1)",
+    "acts/us-federal/restore-online-shoppers/15-U.S.C.-8403(2)",
+    "acts/us-federal/restore-online-shoppers/15-U.S.C.-8403(3)"
+   ],
+   "topics": [
+    "auto-renewal"
+   ],
+   "cases": [
+    "renewal",
+    "cancellation"
+   ]
+  },
+  {
+   "id": "US-6",
+   "region": "us",
+   "tag": "marketing",
+   "severity": "stop",
+   "ask": "Did the person agree in writing to texts and calls, and does every email have an address and a way out?",
+   "proof": "The signed or ticked agreement that names the company, STOP that works at once, the unsubscribe that works within ten business days, the postal address.",
+   "breach": "A phone number taken at checkout and used for promotions.",
+   "law": [
+    "acts/us-federal/fcc-tcpa-rules/47-CFR-64.1200(f)(9)",
+    "acts/us-federal/fcc-tcpa-rules/47-CFR-64.1200(a)(10)",
+    "acts/us-federal/can-spam-act/15-U.S.C.-7704(a)(3)(A)",
+    "acts/us-federal/can-spam-act/15-U.S.C.-7704(a)(4)(A)(i)",
+    "acts/us-federal/can-spam-act/15-U.S.C.-7704(a)(5)"
+   ],
+   "topics": [
+    "marketing"
+   ],
+   "cases": [
+    "marketing"
+   ]
+  },
+  {
+   "id": "US-7",
+   "region": "us",
+   "tag": "health",
+   "severity": "stop",
+   "ask": "If it touches health, sleep, body or fitness: is there consent for each sharing, and who sends the breach notice?",
+   "proof": "The list of who receives health data, the consent for each, the separate notice that Washington asks for, the breach plan of the FTC rule.",
+   "breach": "A pixel on the page where people write their injuries. For the FTC that is a breach to notify, not a marketing choice.",
+   "law": [
+    "acts/us-federal/ftc-health-breach-notification/16-CFR-318.2",
+    "acts/us-federal/ftc-health-breach-notification/16-CFR-318.2-(breach-of-security)",
+    "acts/us-federal/ftc-health-breach-notification/16-CFR-318.3(a)",
+    "acts/us-federal/ftc-health-breach-notification/16-CFR-318.4(a)"
+   ],
+   "topics": [
+    "sensitive-data"
+   ],
+   "cases": [
+    "special-data"
+   ]
+  },
+  {
+   "id": "US-8",
+   "region": "us",
+   "tag": "tracking",
+   "severity": "ask",
+   "ask": "Does a chat, a session replay or a pixel let another company listen to what people do?",
+   "proof": "What each tool captures, before and after consent, and the states where everybody must agree.",
+   "breach": "Session replay on the forms, with no consent, for people in California or Florida.",
+   "law": [
+    "acts/us-federal/federal-wiretap-act-ecpa/18-U.S.C.-2511(1)(a)",
+    "acts/us-federal/federal-wiretap-act-ecpa/18-U.S.C.-2511(2)(d)",
+    "acts/us-federal/video-privacy-protection-act/18-U.S.C.-2710(b)(1)-(a)(3)"
+   ],
+   "topics": [
+    "tracking-notice"
+   ],
+   "cases": [
+    "tracking"
+   ]
+  },
+  {
+   "id": "US-9",
+   "region": "us",
+   "tag": "personal-data",
+   "severity": "fix",
+   "ask": "Is there a breach plan by state, and a written security programme?",
+   "proof": "The table of deadlines and authorities, and the programme with the name of who runs it.",
+   "breach": "One plan for Europe, copied.",
+   "law": [
+    "acts/us-federal/ftc-act/15-U.S.C.-45(n)"
+   ],
+   "topics": [
+    "breach",
+    "assessments-officer"
+   ],
+   "cases": [
+    "security",
+    "breach"
+   ]
+  },
+  {
+   "id": "US-10",
+   "region": "us",
+   "tag": "sells",
+   "severity": "stop",
+   "ask": "Are prices whole, discounts real, reviews honest, refunds on time?",
+   "proof": "The first price shown against the last one paid; the history of the old price; how reviews are asked for; the refund clock.",
+   "breach": "A compulsory fee that appears at the end, or a discount for five stars.",
+   "law": [
+    "acts/us-federal/rule-on-unfair-or-deceptive-fees/16-CFR-464.2(a)-(b)",
+    "acts/us-federal/guides-against-deceptive-pricing/16-CFR-233.1(a)",
+    "acts/us-federal/consumer-reviews-and/16-CFR-465.2(a)",
+    "acts/us-federal/consumer-reviews-and/16-CFR-465.4",
+    "acts/us-federal/mail-internet-or-telephone-order/16-CFR-435.1(b)"
+   ],
+   "topics": [
+    "pricing",
+    "gift-cards",
+    "cooling-off"
+   ],
+   "cases": [
+    "price",
+    "reviews"
+   ]
+  },
+  {
+   "id": "US-11",
+   "region": "us",
+   "tag": "subscription",
+   "severity": "ask",
+   "ask": "Is it a membership with its own state law: gym, health club, dance or martial arts studio?",
+   "proof": "The state's page: cooling-off days, longest term, refund for moving or illness, bond or registration, words the contract must carry.",
+   "breach": "One membership contract for fifty states.",
+   "law": [
+    "acts/us-federal/cooling-off-rule/16-CFR-429.0(a)(4)"
+   ],
+   "topics": [
+    "memberships",
+    "cooling-off"
+   ],
+   "cases": [
+    "memberships"
+   ]
+  },
+  {
+   "id": "US-12",
+   "region": "us",
+   "tag": "biometrics",
+   "severity": "stop",
+   "ask": "Face, finger or voice: was a written release signed first, and is there a public retention policy?",
+   "proof": "The release, the policy, the date of destruction, for Illinois, Texas and Washington at least.",
+   "breach": "Face check-in in Illinois with a tick on the terms: every person can sue.",
+   "law": [
+    "acts/us-federal/ftc-act/15-U.S.C.-45(a)(1)"
+   ],
+   "topics": [
+    "biometrics"
+   ],
+   "cases": [
+    "biometrics"
+   ]
+  }
+ ]
+}

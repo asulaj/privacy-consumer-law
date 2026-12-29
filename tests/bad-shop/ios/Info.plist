@@ -1,0 +1,4 @@
+<plist><dict>
+<key>NSCameraUsageDescription</key><string>Camera</string>
+<key>NSLocationWhenInUseUsageDescription</key><string>Shows the courses closest to where you are now.</string>
+</dict></plist>

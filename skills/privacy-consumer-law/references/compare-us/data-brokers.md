@@ -1,0 +1,65 @@
+# data-brokers
+
+Data broker registration.
+
+Generated from the data files: do not edit. Open the place's own page for the quote and the link.
+
+| Place | Rule | Who | Article |
+|---|---|---|---|
+| [Alabama](../us/al.md) | no national rule found | | |
+| [Alaska](../us/ak.md) | no national rule found | | |
+| [Arizona](../us/az.md) | no national rule found | | |
+| [California](../us/ca.md) | A data broker is a business that knowingly collects and sells data about people it has no direct relationship with. Activity covered by the federal credit reporting or bank privacy laws, the insurance privacy law or health privacy laws is left out. | Data brokers | Civ. Code 1798.99.80 |
+| [California](../us/ca.md) | Register with the privacy agency by 31 January after each year in which you were a broker, pay the fee and declare what you collect, including minors' data, location and reproductive health data. Not registering costs $200 a day. | Data brokers | Civ. Code 1798.99.82 |
+| [California](../us/ca.md) | Since 1 August 2026, check the state deletion platform (DROP) at least every 45 days, delete matching data, tell your vendors, and never sell new data on those people. A request you cannot match is an opt-out of sale. Not deleting costs $200 per request per day. **[in force, changes 2027-01-01]** | Data brokers | Civ. Code 1798.99.86(c)-(d), 1798.99.82 |
+| [California](../us/ca.md) | From 2027 brokers must check the deletion platform, act on each request, and delete again any new data, every 30 days instead of 45. **[adopted, applies 2027-01-01]** | Data brokers | Civ. Code 1798.99.86 |
+| [California](../us/ca.md) | From 1 January 2028, and every three years, an independent auditor checks the broker. Keep the report six years and give it to the agency within five business days if asked. **[adopted, applies 2028-01-01]** | Data brokers | Civ. Code 1798.99.86(e) |
+| [California](../us/ca.md) | From 1 July 2027 elected officials and judges can ask brokers to delete their data through the state platform and may sue a broker that does not. **[adopted, applies 2027-07-01]** | Data brokers | Civ. Code 1798.99.86.5 |
+| [Colorado](../us/co.md) | no national rule found | | |
+| [Connecticut](../us/ct.md) | From 1 January 2027 no sale or licence of brokered data without registration with the Department of Consumer Protection; initial and renewal fee $2,500 each year. Businesses dealing with their own customers' data are exempt (s.7). **[adopted, applies 2027-01-01]** | Data brokers: businesses selling or licensing brokered personal data | s.2(a)-(b) |
+| [Connecticut](../us/ct.md) | The Commissioner must set up, by 1 July 2028, a single deletion mechanism reaching all registered data brokers. **[adopted, applies 2028-07-01]** | Registered data brokers | s.5(a) |
+| [Delaware](../us/de.md) | no national rule found | | |
+| [District of Columbia](../us/dc.md) | no national rule found | | |
+| [Florida](../us/fl.md) | no national rule found | | |
+| [Georgia](../us/ga.md) | no national rule found | | |
+| [Idaho](../us/id.md) | no national rule found | | |
+| [Illinois](../us/il.md) | **not read** | | |
+| [Indiana](../us/in.md) | **not read** | | |
+| [Iowa](../us/ia.md) | no national rule found | | |
+| [Kansas](../us/ks.md) | no national rule found | | |
+| [Kentucky](../us/ky.md) | no national rule found | | |
+| [Louisiana](../us/la.md) | no national rule found | | |
+| [Maine](../us/me.md) | no national rule found | | |
+| [Maryland](../us/md.md) | no national rule found | | |
+| [Michigan](../us/mi.md) | **not read** | | |
+| [Minnesota](../us/mn.md) | no national rule found | | |
+| [Missouri](../us/mo.md) | no national rule found | | |
+| [Montana](../us/mt.md) | no national rule found | | |
+| [Nevada](../us/nv.md) | **not read** | | |
+| [New Hampshire](../us/nh.md) | **not read** | | |
+| [New Jersey](../us/nj.md) | Annual registration with the Division, fees $5,000 to $1,500,000 by number of consumers; registration duties apply from 27 March 2027. **[adopted, applies 2027-03-27]** | Data brokers and data collectors (businesses selling their own customers' data to brokers) | registration |
+| [New Jersey](../us/nj.md) | Would set a flat lower fee regime, let collectors sell sensitive data with consent, drop the ban for other controllers and cut the penalty to $500 per record. Awaits the Governor. **[proposal]** | Data brokers, collectors and sellers of sensitive data | passed 17 December 2026 |
+| [New Mexico](../us/nm.md) | no national rule found | | |
+| [New York](../us/ny.md) | no national rule found | | |
+| [North Carolina](../us/nc.md) | no national rule found | | |
+| [North Dakota](../us/nd.md) | no national rule found | | |
+| [Ohio](../us/oh.md) | **not read** | | |
+| [Oklahoma](../us/ok.md) | no national rule found | | |
+| [Oregon](../us/or.md) | Data brokers register with the state before collecting, selling or licensing brokered data; first-party relationships are excluded. | Data brokers | ORS 646A.593(2) |
+| [Oregon](../us/or.md) | Penalty up to $500 per violation or per day, capped at $10,000 a year. | Data brokers | ORS 646A.593(7) |
+| [Pennsylvania](../us/pa.md) | no national rule found | | |
+| [Rhode Island](../us/ri.md) | **not read** | | |
+| [South Carolina](../us/sc.md) | no national rule found | | |
+| [South Dakota](../us/sd.md) | no national rule found | | |
+| [Tennessee](../us/tn.md) | **not read** | | |
+| [Texas](../us/tx.md) | Covers a broker that in 12 months earns more than 50% of revenue from data not collected from the individual, or earns revenue from such data of more than 50,000 individuals. | Data brokers | 510.003(a) |
+| [Texas](../us/tx.md) | Register with the secretary of state ($300, renewed yearly), and post a data-broker notice on website or app (510.004). | Covered data brokers | 510.005(a), (d) |
+| [Texas](../us/tx.md) | Maintain a written comprehensive information security program with a designated responsible employee and yearly review. | Covered data brokers | 510.007(b) |
+| [Utah](../us/ut.md) | no national rule found | | |
+| [Vermont](../us/vt.md) | Data brokers register with the Secretary of State by January 31 each year and pay $100. | Data brokers | 9 V.S.A. 2446(a) (until 2027) |
+| [Vermont](../us/vt.md) | From 2027, register within 30 days of qualifying and by July 1 yearly, pay $900 and keep a $20,000 bond. **[adopted, applies 2027-01-01]** | Data brokers | 9 V.S.A. 2446(a) (from 2027) |
+| [Vermont](../us/vt.md) | From 2027, brokers must vet users' identity and purpose before disclosing and refuse suspected unlawful use. **[adopted, applies 2027-01-01]** | Data brokers | 9 V.S.A. 2431(b) (from 2027) |
+| [Virginia](../us/va.md) | no national rule found | | |
+| [Washington](../us/wa.md) | no national rule found | | |
+| [West Virginia](../us/wv.md) | no national rule found | | |
+| [Wyoming](../us/wy.md) | no national rule found | | |

@@ -1,0 +1,342 @@
+{
+ "source": "Source: directive 2011/83/EU, consolidated text of 27 September 2026, <http://publications.europa.eu/resource/celex/02011L0083-20260927>, read 2026-12-29. © European Union, reuse allowed with the source (decision 2011/833/EU).",
+ "words": {
+  "bg": {
+   "order": "поръчка със задължение за плащане",
+   "withdraw": "откажете се от договора тук",
+   "confirm": "потвърждавам отказа",
+   "form": [
+    "До [името на търговеца, географски адрес и адрес на електронната поща се попълват от търговеца]:",
+    "С настоящото уведомявам/уведомяваме, че се отказвам/отказваме от сключения от мен/нас договор за покупка на следните стоки /за предоставяне на следната услуга",
+    "Поръчано на /получено на",
+    "Име на потребителя(ите)",
+    "Адрес на потребителя(ите)",
+    "Подпис на потребителя(ите) (само в случай че настоящият формуляр е на хартия)",
+    "Дата"
+   ]
+  },
+  "cs": {
+   "order": "objednávka zavazující k platbě",
+   "withdraw": "zde odstoupit od smlouvy",
+   "confirm": "potvrdit odstoupení od smlouvy",
+   "form": [
+    "Adresát [zde obchodník vloží jméno/název, zeměpisnou adresu a e-mailovou adresu]:",
+    "Oznamuji/oznamujeme, že tímto odstupuji/odstupujeme od smlouvy o nákupu tohoto zboží /o poskytnutí těchto služeb",
+    "Datum objednání /datum obdržení",
+    "Jméno spotřebitele/spotřebitelů",
+    "Adresa spotřebitele/spotřebitelů",
+    "Podpis spotřebitele/spotřebitelů (pouze pokud je tento formulář zasílán v papírové podobě)",
+    "Datum"
+   ]
+  },
+  "da": {
+   "order": "ordre med betalingsforpligtelse",
+   "withdraw": "Fortryd aftale",
+   "confirm": "Bekræft fortrydelse",
+   "form": [
+    "Til [her indsættes den erhvervsdrivendes navn, fysiske adresse og e-mailadresse af den erhvervsdrivende]:",
+    "Jeg/vi meddeler herved, at jeg/vi ønsker at gøre fortrydelsesretten gældende i forbindelse med min/vores købsaftale om følgende varer /levering af følgende tjenesteydelser",
+    "Bestilt den /modtaget den",
+    "Forbrugerens navn (Forbrugernes navne)",
+    "Forbrugerens adresse (Forbrugernes adresse)",
+    "Forbrugerens underskrift (Forbrugernes underskrifter) (kun hvis formularens indhold meddeles på papir)",
+    "Dato"
+   ]
+  },
+  "de": {
+   "order": "zahlungspflichtig bestellen",
+   "withdraw": "Vertrag widerrufen",
+   "confirm": "Widerruf bestätigen",
+   "form": [
+    "An [hier ist der Name, die Anschrift und die E-Mail-Adresse des Unternehmers durch den Unternehmer einzufügen]:",
+    "Hiermit widerrufe(n) ich/wir den von mir/uns abgeschlossenen Vertrag über den Kauf der folgenden Waren /die Erbringung der folgenden Dienstleistung",
+    "Bestellt am /erhalten am",
+    "Name des/der Verbraucher(s)",
+    "Anschrift des/der Verbraucher(s)",
+    "Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier)",
+    "Datum"
+   ]
+  },
+  "el": {
+   "order": "παραγγελία με υποχρέωση πληρωμής",
+   "withdraw": "Πατήστε εδώ για υπαναχώρηση",
+   "confirm": "επιβεβαίωση υπαναχώρησης",
+   "form": [
+    "Προς [ο έμπορος οφείλει να αναγράψει εδώ το όνομά του, τη γεωγραφική του διεύθυνση και τη διεύθυνση του ηλεκτρονικού ταχυδρομείου του]:",
+    "Γνωστοποιώ/Γνωστοποιούμε με την παρούσα ότι υπαναχωρώ/υπαναχωρούμε από τη σύμβασή μου/μας πώλησης των ακόλουθων αγαθών /παροχής της ακόλουθης υπηρεσίας",
+    "Που παραγγέλθηκε(-αν) στις /που παρελήφθη(-σαν) στις",
+    "Όνομα καταναλωτή(-ών)",
+    "Διεύθυνση καταναλωτή(-ών)",
+    "Υπογραφή καταναλωτή(-ών) (μόνο εάν το παρόν έντυπο κοινοποιηθεί σε χαρτί)",
+    "Ημερομηνία"
+   ]
+  },
+  "en": {
+   "order": "order with obligation to pay",
+   "withdraw": "withdraw from contract here",
+   "confirm": "confirm withdrawal",
+   "form": [
+    "To [here the trader’s name, geographical address and email address are to be inserted by the trader]:",
+    "I/We hereby give notice that I/We withdraw from my/our contract of sale of the following goods /for the provision of the following service,",
+    "Ordered on /received on,",
+    "Name of consumer(s),",
+    "Address of consumer(s),",
+    "Signature of consumer(s) (only if this form is notified on paper),",
+    "Date"
+   ]
+  },
+  "es": {
+   "order": "pedido con obligación de pago",
+   "withdraw": "desistir del contrato aquí",
+   "confirm": "confirmar desistimiento",
+   "form": [
+    "A la atención de [aquí el comerciante deberá insertar el nombre del comerciante, su dirección geográfica y su dirección de correo electrónico]:",
+    "Por la presente le comunico/comunicamos que desisto de mi/desistimos de nuestro contrato de venta del siguiente bien/prestación del siguiente servicio",
+    "Pedido el/recibido el",
+    "Nombre del consumidor o de los consumidores",
+    "Dirección del consumidor o de los consumidores",
+    "Firma del consumidor o de los consumidores (solo si el presente formulario se presenta en papel)",
+    "Fecha"
+   ]
+  },
+  "et": {
+   "order": "tellimus koos maksekohustusega",
+   "withdraw": "Taganen lepingust",
+   "confirm": "Kinnitan taganemise",
+   "form": [
+    "Kellele: [kaupleja märgib siia oma nime, aadressi ning e-posti aadressi]:",
+    "Käesolevaga soovin/soovime taganeda lepingust, millega on ostetud järgmine kaup / on tellitud järgmine teenus",
+    "Tellimuse esitamise kuupäev / kättesaamise kuupäev",
+    "Tarbija nimi / tarbijate nimed",
+    "Tarbija(te) aadress(id)",
+    "Tarbija allkiri / tarbijate allkirjad (ainult juhul, kui käesolev vorm esitatakse paberkandjal)",
+    "Kuupäev"
+   ]
+  },
+  "fi": {
+   "order": "tilaukseen liittyy maksuvelvollisuus",
+   "withdraw": "Peruuta sopimus tästä",
+   "confirm": "Vahvista peruuttaminen",
+   "form": [
+    "Vastaanottaja [elinkeinonharjoittajan on lisättävä tähän nimensä, maantieteellinen osoitteensa ja sähköpostiosoitteensa]:",
+    "Ilmoitan/Ilmoitamme, että haluan/haluamme peruuttaa tekemäni/tekemämme sopimuksen, joka koskee seuraavien tavaroiden toimittamista / seuraavan palvelun suorittamista:",
+    "Tilauspäivä /Vastaanottopäivä",
+    "Kuluttajan nimi / Kuluttajien nimet",
+    "Kuluttajan osoite / Kuluttajien osoitteet",
+    "Kuluttajan allekirjoitus / Kuluttajien allekirjoitukset (vain jos lomake täytetään paperimuodossa)",
+    "Päiväys"
+   ]
+  },
+  "fr": {
+   "order": "commande avec obligation de paiement",
+   "withdraw": "renoncer au contrat ici",
+   "confirm": "confirmer la rétractation",
+   "form": [
+    "À l’attention de [le professionnel insère ici son nom, son adresse géographique et son adresse électronique]:",
+    "Je/Nous vous notifie/notifions par la présente ma/notre rétractation du contrat portant sur la vente du bien /pour la prestation de service ci-dessous",
+    "Commandé le /reçu le",
+    "Nom du (des) consommateur(s)",
+    "Adresse du (des) consommateur(s)",
+    "Signature du (des) consommateur(s) (uniquement en cas de notification du présent formulaire sur papier)",
+    "Date"
+   ]
+  },
+  "ga": {
+   "order": "order with obligation to pay",
+   "withdraw": "tarraing siar ón gconradh anseo",
+   "confirm": "dearbhaigh an tarraingt siar",
+   "form": [
+    "Chuig [cuirfidh an trádálaí isteach anseo a ainm, a sheoladh geografach agus a sheoladh ríomhphoist]:",
+    "B",
+    "I/We hereby give notice that I/We withdraw from my/our contract of sale of the following goods /for the provision of the following service,",
+    "Ordered on /received on,",
+    "Name of consumer(s),",
+    "Address of consumer(s),",
+    "Signature of consumer(s) (only if this form is notified on paper),",
+    "Date"
+   ]
+  },
+  "hr": {
+   "order": "narudžba s obvezom plaćanja",
+   "withdraw": "odustati od ugovora",
+   "confirm": "potvrditi odustajanje",
+   "form": [
+    "Prima [ovdje trgovac umeće svoje ime, geografsku adresu te adresu e-pošte]:",
+    "ja/mi ovim izjavljujem/izjavljujemo da odustajem/odustajemo od svojeg ugovora za prodaju sljedeće robe /za pružanje sljedeće usluge,",
+    "naručene dana /primljene dana,",
+    "naziv potrošača,",
+    "adresa potrošača,",
+    "potpis potrošača (samo ako se ovaj obrazac ispunjava na papiru),",
+    "datum."
+   ]
+  },
+  "hu": {
+   "order": "fizetési kötelezettséggel járó megrendelés",
+   "withdraw": "elállás a szerződéstől",
+   "confirm": "elállás megerősítése",
+   "form": [
+    "Címzett: [ide a kereskedőnek saját nevét, postai címét és e-mail-címét kell beillesztenie]:",
+    "Alulírott/ak kijelenti/k, hogy alulírott/ak eláll/nak az alábbi áruk adásvételétől /az alábbi szolgáltatás igénybevételétől",
+    "Megrendelés időpontja /átvétel időpontja",
+    "Fogyasztó(k) neve",
+    "Fogyasztó(k) címe",
+    "A fogyasztó(k) aláírása (kizárólag írásban történő értesítés esetén)",
+    "Kelt"
+   ]
+  },
+  "it": {
+   "order": "ordine con obbligo di pagare",
+   "withdraw": "recedere dal contratto qui",
+   "confirm": "conferma recesso",
+   "form": [
+    "Destinatario [il nome, l’indirizzo geografico e l’indirizzo di posta elettronica devono essere inseriti dal professionista]:",
+    "Con la presente io/noi notifichiamo il recesso dal mio/nostro contratto di vendita dei seguenti beni/servizi",
+    "Ordinato il /ricevuto il",
+    "Nome del/dei consumatore(i)",
+    "Indirizzo del/dei consumatore(i)",
+    "Firma del/dei consumatore(i) (solo se il presente modulo è notificato in versione cartacea)",
+    "Data"
+   ]
+  },
+  "lt": {
+   "order": "užsakymas su mokėjimo pareiga",
+   "withdraw": "atsisakyti sutarties čia",
+   "confirm": "patvirtinti sutarties atsisakymą",
+   "form": [
+    "Kam [čia prekiautojas įrašo savo vardą ir pavardę, geografinį adresą ir elektroninio pašto adresą]:",
+    "Aš/Mes pranešu (-ame), kad atsisakau (-ome) toliau išvardytų prekių pardavimo /toliau nurodytos paslaugos teikimo sutarties",
+    "Užsakytos /gautos",
+    "Vartotojo (-ų) vardas, pavardė",
+    "Vartotojo (-ų) adresas",
+    "Vartotojo (-ų) parašas (-ai) (tik jei forma pateikiama popieriuje)",
+    "Data"
+   ]
+  },
+  "lv": {
+   "order": "pasūtījums ar pienākumu maksāt",
+   "withdraw": "Atteikties no līguma",
+   "confirm": "Apstiprināt atteikumu",
+   "form": [
+    "Adresāts: [šeit tirgotājam jāievieto tirgotāja nosaukums, fiziskā adrese un e-pasta adrese]:",
+    "Es/mēs paziņoju/paziņojam, ka es/mēs vēlos/vēlamies atteikties no manis/mūsu noslēgtā pārdošanas līguma par šādu preču iegādi /pakalpojumu sniegšanu",
+    "Pasūtīšanas datums /saņemšanas datums",
+    "Patērētāja(-u) vārds(-i) un uzvārds(-i)",
+    "Patērētāja(-u) adrese",
+    "Patērētāja(-u) paraksts (tikai tad, ja šo veidlapu nosūta uz papīra)",
+    "Datums"
+   ]
+  },
+  "mt": {
+   "order": "ordni b'obbligu ta’ pagament",
+   "withdraw": "irtira mill-kuntratt hawnhekk",
+   "confirm": "ikkonferma r-reċess",
+   "form": [
+    "Lil [hawnhekk, l-isem tal-kummerċjant, l-indirizz ġeografiku u l-indirizz tal-posta elettronika tal-kummerċjant jiddaħħlu mill-kummerċjant]:",
+    "Jien/Aħna bil-preżenti ninnotifika(w) li nirreċedi/u mill-kuntratt ta’ bejgħ tiegħi/tagħna tal-oġġetti li ġejjin /għall-forniment tas-servizz li ġej",
+    "Ordnat(i) fi /li wasal/waslu fi",
+    "Isem il-konsumatur(i)",
+    "Indirizz tal-konsumatur(i)",
+    "Firma tal-konsumatur(i) (fil-każ biss li din il-formola hija notifikata fuq il-karta)",
+    "Data"
+   ]
+  },
+  "nl": {
+   "order": "bestelling met betalingsverplichting",
+   "withdraw": "hier de overeenkomst herroepen",
+   "confirm": "herroeping bevestigen",
+   "form": [
+    "Aan [hier moet de handelaar zijn naam, adres en e-mailadres invullen]:",
+    "Ik/Wij deel/delen u hierbij mede dat ik/wij onze overeenkomst betreffende de verkoop van de volgende goederen/levering van de volgende dienst herroep/herroepen",
+    "Besteld op /Ontvangen op",
+    "Naam/Namen consument(en)",
+    "Adres consument(en)",
+    "Handtekening van consument(en) (alleen wanneer dit formulier op papier wordt ingediend)",
+    "Datum"
+   ]
+  },
+  "pl": {
+   "order": "zamówienie z obowiązkiem zapłaty",
+   "withdraw": "odstąp od umowy tutaj",
+   "confirm": "potwierdź odstąpienie od umowy",
+   "form": [
+    "Adresat [w tym miejscu przedsiębiorca powinien wpisać nazwę przedsiębiorcy, pełny adres pocztowy oraz adres e-mail]:",
+    "Ja/My niniejszym informuję/informujemy o moim/naszym odstąpieniu od umowy sprzedaży następujących towarów /o świadczenie następującej usługi",
+    "Data zamówienia /odbioru",
+    "Imię i nazwisko/Nazwa/nazwisko konsumenta(-ów)",
+    "Adres konsumenta(-ów)",
+    "Podpis konsumenta(-ów) (tylko jeżeli formularz jest przesyłany w wersji papierowej)",
+    "Data"
+   ]
+  },
+  "pt": {
+   "order": "encomenda com obrigação de pagar",
+   "withdraw": "retrate-se do contrato aqui",
+   "confirm": "confirmar retratação",
+   "form": [
+    "Para [o profissional deve inserir aqui o nome, o endereço geográfico e o endereço de correio eletrónico do profissional]:",
+    "Pela presente comunico/comunicamos que me retracto/nos retractamos do meu/nosso contrato de compra e venda relativo ao seguinte bem/para a prestação do seguinte serviço",
+    "Solicitado em /recebido em",
+    "Nome do(s) consumidor(es)",
+    "Endereço do(s) consumidor(es)",
+    "Assinatura do(s) consumidor(es) (só no caso de o presente formulário ser notificado em papel)",
+    "Data"
+   ]
+  },
+  "ro": {
+   "order": "comandă ce implică o obligație de plată",
+   "withdraw": "retrageți-vă din contract aici",
+   "confirm": "confirmați retragerea",
+   "form": [
+    "Către [aici comerciantul își introduce numele, adresa fizică și adresa de e-mail]:",
+    "Vă informez/vă informăm prin prezenta cu privire la retragerea mea/noastră din contractul referitor la vânzarea următoarelor bunuri /prestarea următoarelor servicii",
+    "Comandate la data /primite la data",
+    "Numele consumatorului (consumatorilor)",
+    "Adresa consumatorului (consumatorilor)",
+    "Semnătura consumatorului (consumatorilor) (doar în cazul în care acest formular este notificat pe hârtie)",
+    "Data"
+   ]
+  },
+  "sk": {
+   "order": "objednávka s povinnosťou platby",
+   "withdraw": "odstúpiť od zmluvy tu",
+   "confirm": "potvrdiť odstúpenie od zmluvy",
+   "form": [
+    "Komu [Obchodník doplní svoje meno/názov, poštovú adresu a e-mailovú adresu]:",
+    "Týmto oznamujem/oznamujeme, že odstupujem/odstupujeme od kúpnej zmluvy na tento tovar/od zmluvy o poskytnutí tejto služby",
+    "Dátum objednania/dátum prijatia",
+    "Meno spotrebiteľa/spotrebiteľov",
+    "Adresa spotrebiteľa/spotrebiteľov",
+    "Podpis spotrebiteľa/spotrebiteľov (iba ak sa tento formulár podáva na papieri)",
+    "Dátum"
+   ]
+  },
+  "sl": {
+   "order": "naročilo z obveznostjo plačila",
+   "withdraw": "kliknite tukaj za odstop od pogodbe",
+   "confirm": "potrdi odstop od pogodbe",
+   "form": [
+    "[tukaj trgovec vstavi svoje ime, fizični naslov ter elektronski naslov]:",
+    "Obveščam/Obveščamo vas, da odstopam/odstopamo od pogodbe za prodajo naslednjega blaga /za zagotovitev naslednje storitve",
+    "Naročeno dne /prejeto dne",
+    "Ime potrošnika(-ov)",
+    "Naslov potrošnika(-ov)",
+    "Podpis potrošnika(-ov) (samo če se obrazec pošlje na papirju)",
+    "Datum"
+   ]
+  },
+  "sv": {
+   "order": "beställning förenad med betalningsskyldighet",
+   "withdraw": "ångra avtalet här",
+   "confirm": "bekräfta frånträde",
+   "form": [
+    "Till [här ska näringsidkaren skriva in sitt namn, sin geografiska adress och sin e-postadress]:",
+    "Jag/Vi meddelar härmed att jag/vi frånträder mitt/vårt köpeavtal avseende följande varor /tjänster",
+    "Beställdes den /mottogs den",
+    "Konsumentens/konsumenternas namn:",
+    "Konsumentens/konsumenternas adress:",
+    "Konsumentens/konsumenternas underskrift (endast om denna blankett meddelas på papper)",
+    "Datum:"
+   ]
+  }
+ }
+}

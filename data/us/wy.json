@@ -1,0 +1,442 @@
+{
+ "id": "wy",
+ "name": "Wyoming",
+ "checked": "2026-12-29",
+ "authorities": [
+  {
+   "role": "attorney general (consumer protection)",
+   "name": "Wyoming Attorney General, Consumer Protection",
+   "url": "https://ag.wyo.gov/"
+  }
+ ],
+ "summary": [
+  "No comprehensive privacy law; breach, genetic data, telemarketing and age verification rules apply.",
+  "Private consumer-act suits need prior notice and a chance to cure.",
+  "Age verification is enforced only by private suits.",
+  "Gift cards without expiry or fees stay out of unclaimed property.",
+  "No expert opinion signed by a named lawyer or academic on a Wyoming point could be found."
+ ],
+ "entries": [
+  {
+   "topic": "enforcer",
+   "rule": "The attorney general enforces; a willful violation costs up to $10,000 each, injunction breaches up to $5,000.",
+   "applies_to": "Every business",
+   "law": "Wyoming Consumer Protection Act, W.S. 40-12-101 to 114",
+   "article": "40-12-113",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title40.pdf",
+   "quote": "is liable for a civil penalty of not more than ten thousand dollars ($10,000.00) for each violation",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Knowingly engaging in unfair or deceptive acts in consumer transactions is unlawful.",
+   "applies_to": "Every business selling to individuals",
+   "law": "Wyoming Consumer Protection Act, W.S. 40-12-101 to 114",
+   "article": "40-12-105(a)(xv)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title40.pdf",
+   "quote": "Engages in unfair or deceptive acts or practices;",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Private damages need written notice within one year of discovery (two of the sale), a failed cure (15 days to offer), and suit within a year of the notice.",
+   "applies_to": "Consumers",
+   "law": "Wyoming Consumer Protection Act, W.S. 40-12-101 to 114",
+   "article": "40-12-102(a)(ix), 40-12-108 and 109",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title40.pdf",
+   "quote": "within one (1) year after the initial discovery of the unlawful deceptive trade practice",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Willful violations against people over 60 or with disabilities add restitution and up to $15,000 each.",
+   "applies_to": "Every business",
+   "law": "Wyoming Consumer Protection Act, W.S. 40-12-101 to 114",
+   "article": "40-12-111(b)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title40.pdf",
+   "quote": "is liable for a civil penalty of up to fifteen thousand dollars ($15,000.00) for each violation",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "pricing",
+   "rule": "No knowingly false statements about price or about the reason, existence or size of a price reduction.",
+   "applies_to": "Every business",
+   "law": "Wyoming Consumer Protection Act, W.S. 40-12-101 to 114",
+   "article": "40-12-105(a)(vii)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title40.pdf",
+   "quote": "Makes false or misleading statements of fact concerning the price of merchandise or the reason for, existence of, or amounts of a price reduction",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "A sale over $25 solicited at the buyer's home, in person or by phone, may be cancelled until midnight of the third business day; the period waits for the contract and notice.",
+   "applies_to": "Home solicitation sellers",
+   "law": "Wyoming Consumer Protection Act, W.S. 40-12-101 to 114",
+   "article": "40-12-104(a)-(d)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title40.pdf",
+   "quote": "cancel a home solicitation sale until midnight of the third business day after the day on which the buyer signs an agreement",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "The seller may keep a cancellation fee of 5% of the cash price, up to the down payment, only if it complied.",
+   "applies_to": "Home solicitation sellers",
+   "law": "Wyoming Consumer Protection Act, W.S. 40-12-101 to 114",
+   "article": "40-12-104(e)(iii)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title40.pdf",
+   "quote": "The seller may retain as a cancellation fee five percent (5%) of the cash price",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "A phone sale is outside the rule only if a full refund and cancellation for 10 days after receipt is offered and shown with the goods.",
+   "applies_to": "Telephone sellers",
+   "law": "Wyoming Consumer Protection Act, W.S. 40-12-101 to 114",
+   "article": "40-12-104(a)(iii)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title40.pdf",
+   "quote": "when the seller offers a full refund and right of cancellation for at least ten (10) days after receipt of the merchandise",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "Credit sales of $25 or more solicited away from the seller's place of business carry the same three-day cancellation under the credit code.",
+   "applies_to": "Credit sellers",
+   "law": "Wyoming Uniform Consumer Credit Code",
+   "article": "40-14-251 and 252",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title40.pdf",
+   "quote": "means a consumer credit sale of goods or services with a purchase price of twenty-five dollars ($25.00) or more",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "gift-cards",
+   "rule": "Balances over $100 unused for five years are unclaimed property, unless the card never expires and carries no fee.",
+   "applies_to": "Issuers of gift certificates and stored value cards",
+   "law": "Wyoming Uniform Unclaimed Property Act",
+   "article": "34-24-114(a) and (e)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title34.pdf",
+   "quote": "is deemed abandoned if the balance remaining is greater than one hundred dollars ($100.00)",
+   "read": "2026-12-29",
+   "note": "No statute on expiry or fees for buyers was found; federal law applies."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Unsolicited sales calls must open with caller, company, contact details, sales purpose and product; only between 8 a.m. and 8 p.m.",
+   "applies_to": "Telephone solicitors (exempt: under 225 unsolicited calls a year, and existing relationships)",
+   "law": "W.S. 40-12-301 to 305 (telephone solicitation)",
+   "article": "40-12-302(a) and (d)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title40.pdf",
+   "quote": "before the hour of 8 a.m. or after 8 p.m. local time at the consumer's location",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "No unsolicited calls to numbers on the national do-not-call list for over 60 days, or to unpublished mobile numbers.",
+   "applies_to": "Telephone solicitors",
+   "law": "W.S. 40-12-301 to 305 (telephone solicitation)",
+   "article": "40-12-302(b) and (e)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title40.pdf",
+   "quote": "make or cause to be made any unsolicited telephonic sales call to any unpublished cellular telephone number",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Sales calls may not use automated dialing or recorded messages; live automated dialing only in listed cases.",
+   "applies_to": "Telephone solicitors and merchants",
+   "law": "W.S. 40-12-301 to 305 (telephone solicitation)",
+   "article": "40-12-303",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title40.pdf",
+   "quote": "involves an automated system for the selection or dialing of telephone numbers or the playing of a recorded message",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Commercial email may not disguise its origin or carry a misleading subject line; penalties $500 to $5,000.",
+   "applies_to": "Senders to Wyoming residents",
+   "law": "W.S. 40-12-401 to 404 (commercial email)",
+   "article": "40-12-402(a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title40.pdf",
+   "quote": "Contains false or misleading information in the subject line.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "After a breach, investigate promptly and, if misuse has happened or is reasonably likely, tell residents as soon as possible.",
+   "applies_to": "Anyone doing business in Wyoming who owns or licenses the data",
+   "law": "W.S. 40-12-501 and 502 (breach notice)",
+   "article": "40-12-502(a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title40.pdf",
+   "quote": "If the investigation determines that the misuse of personal identifying information about a Wyoming resident has occurred or is reasonably likely to occur",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "A breach needs acquisition that materially compromises data and causes, or likely causes, loss or injury to a resident.",
+   "applies_to": "Same",
+   "law": "W.S. 40-12-501 and 502 (breach notice)",
+   "article": "40-12-501(a)(i)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title40.pdf",
+   "quote": "and causes or is reasonably believed to cause loss or injury to a resident of this state",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "Covered data with a name includes address, phone, SSN, licence, account, login, medical, insurance, biometric and tax ID data.",
+   "applies_to": "Same",
+   "law": "W.S. 40-12-501(a)(vii) and 6-3-901(b)",
+   "article": "6-3-901(b)(iii)-(xiv)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title06.pdf",
+   "quote": "A username or email address, in combination with a password or security question and answer that would permit access to an online account",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "The notice must give a toll-free number, data types, description, date, steps taken, vigilance advice and any law-enforcement delay.",
+   "applies_to": "Same",
+   "law": "W.S. 40-12-501 and 502 (breach notice)",
+   "article": "40-12-502(e)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title40.pdf",
+   "quote": "Advice that directs the person to remain vigilant by reviewing account statements and monitoring credit reports",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "The attorney general may sue to force compliance and recover damages. No attorney general notice is required.",
+   "applies_to": "Same",
+   "law": "W.S. 40-12-501 and 502 (breach notice)",
+   "article": "40-12-502(f)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title40.pdf",
+   "quote": "The attorney general may bring an action in law or equity to address any violation of this section",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Direct-to-consumer genetic companies need initial express consent and separate consent for transfer, sample retention and marketing, plus privacy notices and a security programme.",
+   "applies_to": "Genetic testing companies and others using consumers' genetic data",
+   "law": "Wyoming Genetic Data Privacy Act, W.S. 35-32-101 et seq.",
+   "article": "35-32-102(c)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title35.pdf",
+   "quote": "Separate express consent for the retention of any biological sample provided by the consumer",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Anyone doing genetic testing needs informed consent to obtain, test, keep or disclose genetic data.",
+   "applies_to": "Persons conducting genetic testing",
+   "law": "Wyoming Genetic Data Privacy Act, W.S. 35-32-101 et seq.",
+   "article": "35-32-102(a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title35.pdf",
+   "quote": "no person conducting genetic testing shall do any of the following without the informed consent of the individual",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Individuals may sue after 60 days' notice to cure; the attorney general gets $2,500 per violation.",
+   "applies_to": "Violators of the genetic data law",
+   "law": "Wyoming Genetic Data Privacy Act, W.S. 35-32-101 et seq.",
+   "article": "35-32-104",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title35.pdf",
+   "quote": "The alleged violator shall have not more than sixty (60) days from the date notice is provided to cure any violation.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "biometrics",
+   "rule": "Biometric data used for authentication is breach data; no law requiring biometric consent was found.",
+   "applies_to": "Holders of computerized data",
+   "law": "W.S. 6-3-901(b)(xiii) with 40-12-501",
+   "article": "6-3-901(b)(xiii)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title06.pdf",
+   "quote": "Unique biometric data, meaning data generated from measurements or analysis of human body characteristics for authentication purposes",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "The age of majority is 18.",
+   "applies_to": "All persons",
+   "law": "W.S. 14-1-101",
+   "article": "14-1-101(a) and (d)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title14.pdf",
+   "quote": "Upon becoming eighteen (18) years of age, an individual reaches the age of majority",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "Only homeless unemancipated minors of 16 or more, with an affidavit, can bind themselves for listed contracts such as housing, work, a car or a bank account.",
+   "applies_to": "Those contracting with such minors",
+   "law": "W.S. 14-1-102",
+   "article": "14-1-102(a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title14.pdf",
+   "quote": "may enter into a legally binding contract for housing, employment, purchase of a motor vehicle",
+   "read": "2026-12-29",
+   "note": "No general statute on a minor's right to cancel was found; common law applies and was not researched."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Sites that host obscene or child sexual material for profit must verify users are 18 and not keep identifying data.",
+   "applies_to": "Covered websites",
+   "law": "W.S. 14-3-501 et seq. (age verification)",
+   "article": "14-3-502",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title14.pdf",
+   "quote": "covered platform shall perform reasonable age verification methods to verify the age of all persons accessing or attempting to access the material",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Parents may sue for $5,000 per failed verification plus damages and fees; only private suits enforce it, not the state.",
+   "applies_to": "Covered websites",
+   "law": "W.S. 14-3-501 et seq. (age verification)",
+   "article": "14-3-503(e) and (h)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title14.pdf",
+   "quote": "damages in an amount of five thousand dollars ($5,000.00) for each instance that the covered platform failed to perform",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "Intercepting communications is a felony, lawful where one party is involved or consents, unless for a crime or tort.",
+   "applies_to": "Anyone, including website operators",
+   "law": "W.S. 7-3-702",
+   "article": "7-3-702(b)(iv)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title07.pdf",
+   "quote": "where one (1) of the parties to the communication has given prior consent to the interception unless the communication is intercepted for the purpose of committing",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "ai",
+   "rule": "AI developers are not liable when another person uses the system to do harm, unless it was built mainly for unlawful use.",
+   "applies_to": "AI developers",
+   "law": "W.S. 1-1-143",
+   "article": "1-1-143",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title01.pdf",
+   "quote": "the developer of an artificial intelligence system shall not be liable for damages arising from the use of an artificial intelligence system",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "ai",
+   "rule": "Knowingly distributing realistic synthetic sexual material of an identifiable person without consent, causing or meant to cause harm, is a crime; promoting it on a platform too.",
+   "applies_to": "Anyone",
+   "law": "W.S. 6-4-307",
+   "article": "6-4-307(a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://wyoleg.gov/statutes/compress/title06.pdf",
+   "quote": "Knowingly, distributes, transmits or otherwise makes available synthetic sexual material that realistically depicts another identifiable person",
+   "read": "2026-12-29"
+  }
+ ],
+ "opinions": [],
+ "none_found": [
+  {
+   "topic": "comprehensive-privacy",
+   "looked_in": [
+    "https://wyoleg.gov/statutes/compress/title40.pdf",
+    "https://wyoleg.gov/statutes/compress/title14.pdf",
+    "https://wyoleg.gov/statutes/compress/title35.pdf"
+   ],
+   "note": "No comprehensive consumer privacy law found in titles 40, 14 or 35."
+  },
+  {
+   "topic": "minors-privacy",
+   "looked_in": [
+    "https://wyoleg.gov/statutes/compress/title40.pdf",
+    "https://wyoleg.gov/statutes/compress/title14.pdf",
+    "https://wyoleg.gov/statutes/compress/title35.pdf"
+   ],
+   "note": "No rule on processing or selling minors' data found in titles 14 and 40."
+  },
+  {
+   "topic": "assessments-officer",
+   "looked_in": [
+    "https://wyoleg.gov/statutes/compress/title40.pdf",
+    "https://wyoleg.gov/statutes/compress/title14.pdf",
+    "https://wyoleg.gov/statutes/compress/title35.pdf"
+   ],
+   "note": "No duty of privacy assessment, officer or written security programme found for ordinary businesses (genetic companies excepted)."
+  },
+  {
+   "topic": "opt-out-signals",
+   "looked_in": [
+    "https://wyoleg.gov/statutes/compress/title40.pdf"
+   ],
+   "note": "No browser opt-out signal duty found."
+  },
+  {
+   "topic": "data-brokers",
+   "looked_in": [
+    "https://wyoleg.gov/statutes/compress/title40.pdf"
+   ],
+   "note": "No data broker registration found in title 40."
+  },
+  {
+   "topic": "auto-renewal",
+   "looked_in": [
+    "https://wyoleg.gov/statutes/compress/title40.pdf"
+   ],
+   "note": "No automatic renewal statute found in title 40."
+  },
+  {
+   "topic": "memberships",
+   "looked_in": [
+    "https://wyoleg.gov/statutes/compress/title40.pdf"
+   ],
+   "note": "No health club or studio contract law found in title 40; home solicitation rules may apply."
+  }
+ ],
+ "not_read": []
+}

@@ -1,24 +1,48 @@
 # privacy-consumer-law
 
-An agent skill that checks privacy and consumer law of the **EU (with Italy)** and the **United States** while you design or build software. It works with
+> **Work in progress, 29 December 2026.** Do not rely on it yet. What is done and what is missing is in [Where we are](#where-we-are).
+
+An agent skill about privacy, consumer and AI law in the **27 EU countries, Iceland, Liechtenstein, Norway** and the **United States** (federal law, 50 states, DC).
+It finds the rules that apply, says what the software must do, writes the documents and checks the result strictly. It works with
 Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and any agent that reads [`SKILL.md`](https://agentskills.io) folders.
 
-**This is not legal advice.** It was not written or reviewed by a lawyer. It helps you find the rule, read the official text and ask better questions.
-Have a licensed professional review what you sign, publish or launch.
+**This is not legal advice.** No lawyer wrote it or reviewed it. It prepares the work of a lawyer, and always tells you to ask one.
 
-## What it does
+## What to look at
 
-- Asks where the person is, who sells, who controls the data, and which size thresholds apply.
-- Turns the law into checks for a screen or a piece of code: consent, minors, health data, checkout, withdrawal, renewals, discounts, marketing, deletion.
-- **Reads the article at the official source before citing it**, with a small script. If it cannot open the text, it says so.
-- Separates what is in force from what is only proposed.
-
-| Covered | Not covered |
+| Page | What it is |
 |---|---|
-| GDPR, ePrivacy, consumer rights and withdrawal, digital content, unfair practices and clauses, price reductions, parts of the DSA and the AI Act | National law of member states other than Italy |
-| FTC Act, ROSCA, COPPA, Health Breach Notification Rule, CAN-SPAM, TCPA, Washington health data, CCPA thresholds, California and New York renewal rules | Most US state laws in detail, UK, Switzerland, tax, employment and company law |
+| [SKILL.md](skills/privacy-consumer-law/SKILL.md) | what the agent reads first |
+| [Index](skills/privacy-consumer-law/references/index.md) | every act, country and state |
+| [Germany](skills/privacy-consumer-law/references/europe/de.md), [Italy](skills/privacy-consumer-law/references/europe/it.md), [California](skills/privacy-consumer-law/references/us/ca.md) | three examples of a country or state page |
+| [What do I need?](skills/privacy-consumer-law/references/guides/what-do-i-need.md) | does the law apply, do you need a DPO, by type of business |
+| [One box or many?](skills/privacy-consumer-law/references/guides/consents.md) | what can share a checkbox, what cannot, when a code or a signature is needed |
+| [Young people](skills/privacy-consumer-law/references/guides/ages.md) | which age counts for what |
+| [Software](skills/privacy-consumer-law/references/software.md) | what the software must do, how to build it, when it is done |
+| [Documents](skills/privacy-consumer-law/references/documents.md) | how it writes a notice, terms or an AI policy, and the checker that reads them |
+| [The DPO](skills/privacy-consumer-law/references/dpo.md) | a strict auditor: scans the code and the site, asks 94 questions, blocks what is wrong |
+| [What is coming](skills/privacy-consumer-law/references/coming.md) | what changes, by date |
 
-The maps were checked on **29 December 2026**. Entries that could not be read at the source are marked «not opened».
+## Where we are
+
+Every rule carries its article, a word-for-word quote, the official link and the day it was read. A script opens the link and checks that the words are there.
+A second reader then plays the opposing lawyer and tries to prove the rule wrong. Both readers are AI agents, not lawyers.
+
+| Part | Written | Second reading |
+|---|---|---|
+| EU privacy acts | yes | done |
+| AI Act | yes | done; the start date of a few articles is unclear, and the page says so |
+| EU consumer acts | yes | in progress |
+| Platforms, health, other EU acts | yes | not started |
+| US federal law | yes | not started |
+| Consent forms, codes and signatures | in progress | not started |
+| 30 European countries | yes | Austria, Ireland, Netherlands done; Italy, Germany, France, Belgium, Luxembourg, Spain, Portugal in progress; others not started |
+| 50 US states and DC | 45 of 51; missing Arkansas, Hawaii, Massachusetts, Mississippi, Nebraska, Wisconsin | California, Washington, Colorado in progress; others not started |
+| Software duties, documents, guides | yes, except the AI guide | not started |
+| DPO, document checker | yes, with tests | |
+| Real cases: answers of authorities, fines, good examples | in progress | not started |
+
+Not covered: the United Kingdom, Switzerland, the rest of the world, tax, employment and company law.
 
 ## Install
 
@@ -100,7 +124,7 @@ Before changing anything about personal data, consent, minors, marketing, checko
 read `<path>/privacy-consumer-law/SKILL.md` and follow it.
 ```
 
-For a chat with no access to files, paste `SKILL.md` and the reference for your region. It cannot open the law there, so treat every article as unread.
+For a chat with no access to files, paste `SKILL.md` and the page of your country or state. It cannot open the law there, so check the articles yourself.
 
 ## Use
 
@@ -136,7 +160,7 @@ python3 skills/privacy-consumer-law/scripts/law.py cfr 16 318.2
 
 | Command | Source |
 |---|---|
-| `eu <CELEX> <article>` (`--lang it` for Italian) | Publications Office of the EU |
+| `eu <CELEX> <article>` (`--lang de`, in any of the 24 official languages) | Publications Office of the EU |
 | `versions <CELEX>` | consolidated versions, newest first |
 | `it "<act>" <article>` | Normattiva |
 | `usc <title> <section>` | govinfo.gov |

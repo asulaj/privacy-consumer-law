@@ -1,0 +1,573 @@
+{
+ "id": "sd",
+ "name": "South Dakota",
+ "checked": "2026-12-29",
+ "authorities": [
+  {
+   "role": "attorney general (consumer protection)",
+   "name": "South Dakota Attorney General",
+   "url": "https://atg.sd.gov/"
+  }
+ ],
+ "summary": [
+  "No comprehensive privacy law; 2026 added only genetic-testing privacy and large-platform data portability (from 1 July 2027).",
+  "Contracts of 16 and 17 year olds can be undone only by giving back what was received, with interest; under 16 the rule is looser.",
+  "A \"was/now\" price needs a stated basis or 7 business days at the higher price in the previous 60.",
+  "Unsolicited commercial email needs \"ADV:\" in the subject, with $1,000 per message damages.",
+  "Breach notice within 60 days; attorney general above 250 residents."
+ ],
+ "entries": [
+  {
+   "topic": "enforcer",
+   "rule": "The attorney general handles consumer complaints and may file injunction actions in any consumer protection case.",
+   "applies_to": "Any business",
+   "law": "SDCL ch. 37-23 (Consumer Affairs)",
+   "article": "37-23-6",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/37-23-6.html",
+   "quote": "The attorney general of the State of South Dakota is hereby authorized to file injunctive procedures in any cases dealing with the protection of the consumer.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Knowingly using deception, fraud, false promises or misrepresentation, or omitting a material fact, in selling or advertising merchandise (goods, services, courses, intangibles) is deceptive, even if nobody was misled.",
+   "applies_to": "All businesses",
+   "law": "South Dakota Deceptive Trade Practices and Consumer Protection Act, SDCL ch. 37-24",
+   "article": "37-24-6(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/37-24-6.html",
+   "quote": "Knowingly act, use, or employ any deceptive act or practice, fraud, false pretense, false promises, or misrepresentation or to conceal, suppress, or omit any material fact in connection with the sale or advertisement of any merchandise",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Violating 37-24-6 is also a crime: misdemeanor below $1,000 per act, felony above $1,000, higher felony above $100,000.",
+   "applies_to": "All businesses",
+   "law": "South Dakota Deceptive Trade Practices and Consumer Protection Act, SDCL ch. 37-24",
+   "article": "37-24-6",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/37-24-6.html",
+   "quote": "Each act in violation of this section under one thousand dollars is a Class 1 misdemeanor. Each act in violation of this statute over one thousand dollars but under one hundred thousand dollars is a Class 6 felony.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "In an injunction action the attorney general may recover up to $2,000 per intentional violation; intentional includes should have known.",
+   "applies_to": "All businesses",
+   "law": "South Dakota Deceptive Trade Practices and Consumer Protection Act, SDCL ch. 37-24",
+   "article": "37-24-27",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/37-24-27.html",
+   "quote": "recover, on behalf of the state, a civil penalty of not more than two thousand dollars per violation.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Anyone adversely affected by a practice unlawful under 37-24-6 may sue for actual damages. The limit is four years from the conduct or its discovery.",
+   "applies_to": "Private persons",
+   "law": "South Dakota Deceptive Trade Practices and Consumer Protection Act, SDCL ch. 37-24",
+   "article": "37-24-31",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/37-24-31.html",
+   "quote": "shall be permitted to bring a civil action for the recovery of actual damages suffered as a result of such act or practice.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Actions under chapter 37-24 must be brought within four years after the occurrence or discovery of the conduct.",
+   "applies_to": "All claimants",
+   "law": "South Dakota Deceptive Trade Practices and Consumer Protection Act, SDCL ch. 37-24",
+   "article": "37-24-33",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/37-24-33.html",
+   "quote": "No action under this chapter may be brought more than four years after the occurrence or discovery of the conduct which is the subject of the action.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "A door-to-door sale of $25 or more may be cancelled until midnight of the third business day. The seller must give a dated contract or receipt with a bold 10-point statement of the right and also say it aloud.",
+   "applies_to": "Sellers soliciting in person away from their place of business",
+   "law": "South Dakota Deceptive Trade Practices and Consumer Protection Act, SDCL ch. 37-24",
+   "article": "37-24-5.3",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/37-24-5.3.html",
+   "quote": "YOU, THE BUYER, MAY CANCEL THIS TRANSACTION AT ANY TIME PRIOR TO MIDNIGHT OF THE THIRD BUSINESS DAY AFTER THE DATE OF THIS TRANSACTION.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "Door-to-door sale means goods or services of $25 or more, personally solicited, with the buyer agreeing somewhere other than the seller's place of business, even after the buyer invited the visit.",
+   "applies_to": "Sellers, including gyms or course sellers signing people up off premises",
+   "law": "South Dakota Deceptive Trade Practices and Consumer Protection Act, SDCL ch. 37-24",
+   "article": "37-24-5.1",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/37-24-5.1.html",
+   "quote": "any sale, lease, or rental of goods or services with a purchase price of twenty - five dollars or more, whether under single or multiple contracts, in which the seller or his representative personally solicits the sale",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "After a valid cancellation the door-to-door seller must within ten business days refund all payments, return trade-ins and end any security interest.",
+   "applies_to": "Door-to-door sellers",
+   "law": "South Dakota Deceptive Trade Practices and Consumer Protection Act, SDCL ch. 37-24",
+   "article": "37-24-5.6",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/37-24-5.6.html",
+   "quote": "Fail or refuse to honor any valid notice of cancellation by a buyer and within ten business days after the receipt of such notice, to refund all payments made under the contract or sale",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "pricing",
+   "rule": "Advertising a price reduction requires either stating the specific basis of the claim, or having offered the item at the higher price for at least 7 consecutive business days within the 60 days before. Records backing savings claims are kept two years.",
+   "applies_to": "All advertisers of consumer goods or services",
+   "law": "South Dakota Deceptive Trade Practices and Consumer Protection Act, SDCL ch. 37-24",
+   "article": "37-24-6(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/37-24-6.html",
+   "quote": "Offering the merchandise for sale at the higher price from which the reduction is taken for at least seven consecutive business days during the sixty-day period prior to the advertisement.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "pricing",
+   "rule": "Lodging businesses that knowingly fail to disclose a mandatory fee (resort or parking fee) when a reservation is made commit a deceptive act.",
+   "applies_to": "Hotels, motels, campsites, other lodging",
+   "law": "South Dakota Deceptive Trade Practices and Consumer Protection Act, SDCL ch. 37-24",
+   "article": "37-24-6(15)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/37-24-6.html",
+   "quote": "Knowingly fail to disclose the amount of any mandatory fee when reservations are made by a future guest at a hotel, motel, campsite, or other lodging accommodations.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "gift-cards",
+   "rule": "A gift certificate or credit memo unclaimed more than three years is presumed abandoned property (for certificates, the price paid).",
+   "applies_to": "Issuers of gift certificates and credit memos",
+   "law": "South Dakota Uniform Unclaimed Property Act, SDCL ch. 43-41B",
+   "article": "43-41B-15",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/43-41B-15.html",
+   "quote": "A gift certificate or a credit memo issued in the ordinary course of an issuer's business which remains unclaimed by the owner for more than three years after becoming payable or distributable is presumed abandoned.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "gift-cards",
+   "rule": "A gift certificate or closed-loop card with no expiry date and no dormancy, inactivity or service fee is outside the unclaimed property act, so it is not escheated.",
+   "applies_to": "Issuers of gift certificates and closed-loop cards",
+   "law": "South Dakota Uniform Unclaimed Property Act, SDCL ch. 43-41B",
+   "article": "43-41B-43",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/43-41B-43.html",
+   "quote": "The provisions of this chapter do not apply to any gift certificate or closed-loop prepaid card that has no expiration date and that is not subject to a dormancy, inactivity, or service fee.",
+   "read": "2026-12-29",
+   "note": "No state ban on expiry or fees and no cash-back rule was found; federal law applies."
+  },
+  {
+   "topic": "memberships",
+   "rule": "A buying club must keep a $100,000 cash or surety bond, unless it files a declaration that it takes no prepayment.",
+   "applies_to": "Buying clubs (cooperative purchase of goods or services); not ordinary gyms",
+   "law": "SDCL ch. 37-26 (Buying Clubs)",
+   "article": "37-26-3",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/37-26-3.html",
+   "quote": "Every buying club shall maintain a cash bond or a bond issued by a surety company licensed to do business in this state in the penal sum of one hundred thousand dollars.",
+   "read": "2026-12-29",
+   "note": "No health club or studio statute was found in title 37."
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "Minority ends at 18.",
+   "applies_to": "Everyone",
+   "law": "SDCL ch. 26-1",
+   "article": "26-1-1",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/26-1-1.html",
+   "quote": "Minors are natural male persons and natural female persons under eighteen years of age.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "A contract made under age 16 may be disaffirmed before majority or within one year after. One made at 16 or 17 may be disaffirmed the same way only by returning the consideration or paying its value with interest.",
+   "applies_to": "Contracts with minors, except necessaries and statutory contracts",
+   "law": "SDCL ch. 26-2",
+   "article": "26-2-6",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/26-2-6.html",
+   "quote": "if made while he is under the age of sixteen, may be disaffirmed by the minor himself, either before his majority or within one year's time afterwards",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "A minor may not make a contract on real property or on personal property not in their immediate possession or control.",
+   "applies_to": "Minors under 18",
+   "law": "SDCL ch. 26-2",
+   "article": "26-2-1",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/26-2-1.html",
+   "quote": "No minor may give a delegation of power, nor make a contract relating to real property, or any interest therein, or relating to any personal property not in his immediate possession or control.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "A minor cannot disaffirm a contract for the reasonable value of necessaries if no parent, guardian or conservator able to provide them has the minor in care.",
+   "applies_to": "Sellers of necessaries to minors",
+   "law": "SDCL ch. 26-2",
+   "article": "26-2-4",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/26-2-4.html",
+   "quote": "A minor cannot disaffirm a contract, otherwise valid, to pay the reasonable value of things necessary for his support",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "Notify affected residents within 60 days of discovery, unless law enforcement needs delay, or unless after investigation and notice to the attorney general harm is unlikely (document that and keep it three years).",
+   "applies_to": "Any business in the state holding computerized personal or protected information of residents",
+   "law": "SDCL 22-40-19 to 22-40-26 (breach of system security)",
+   "article": "22-40-20",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/22-40-20.html",
+   "quote": "A disclosure under this section shall be made not later than sixty days from the discovery or notification of the breach of system security",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "Also tell the attorney general by mail or email of any breach affecting more than 250 residents.",
+   "applies_to": "Information holders",
+   "law": "SDCL 22-40-19 to 22-40-26 (breach of system security)",
+   "article": "22-40-20",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/22-40-20.html",
+   "quote": "shall disclose to the attorney general by mail or electronic mail any breach of system security that exceeds two hundred fifty residents of this state.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "Personal information covers name plus SSN, government ID, financial account with access code, HIPAA health information, or employer ID with password or biometric data. A username or email with password is separately protected.",
+   "applies_to": "Information holders",
+   "law": "SDCL 22-40-19 to 22-40-26 (breach of system security)",
+   "article": "22-40-19",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/22-40-19.html",
+   "quote": "A user name or email address, in combination with a password, security question answer, or other information that permits access to an online account",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "When notice is required, also notify all nationwide consumer reporting agencies without unreasonable delay.",
+   "applies_to": "Information holders",
+   "law": "SDCL 22-40-19 to 22-40-26 (breach of system security)",
+   "article": "22-40-24",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/22-40-24.html",
+   "quote": "the information holder shall also notify, without unreasonable delay, all consumer reporting agencies",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "The attorney general may treat a failure to disclose as a deceptive practice and recover up to $10,000 per day per violation plus fees.",
+   "applies_to": "Information holders",
+   "law": "SDCL 22-40-19 to 22-40-26 (breach of system security)",
+   "article": "22-40-25",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/22-40-25.html",
+   "quote": "the attorney general may bring an action to recover on behalf of the state a civil penalty of not more than ten thousand dollars per day per violation.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Direct-to-consumer genetic testing companies need express consent to collect, use or disclose genetic data, with separate consent for transfers, further uses, sample retention and marketing.",
+   "applies_to": "Direct-to-consumer genetic testing companies; HIPAA data and medical testing excluded",
+   "law": "SDCL 37-24-59 to 37-24-64 (genetic material protection)",
+   "article": "37-24-60(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/37-24-60.html",
+   "quote": "Obtain the consumer's express consent to collect, disclose, or use the consumer's genetic data",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Revoked consent must be honoured, and the biological sample destroyed, within 30 days.",
+   "applies_to": "Direct-to-consumer genetic testing companies",
+   "law": "SDCL 37-24-59 to 37-24-64 (genetic material protection)",
+   "article": "37-24-61",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/37-24-61.html",
+   "quote": "If a consumer revokes consent pursuant to § 37-24-60 , the company must honor the consumer's revocation of consent within thirty days.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "The attorney general may impose up to $5,000 per violation of the genetic data rules.",
+   "applies_to": "Direct-to-consumer genetic testing companies and others",
+   "law": "SDCL 37-24-59 to 37-24-64 (genetic material protection)",
+   "article": "37-24-63",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/37-24-63.html",
+   "quote": "The amount of the civil penalty may not exceed five thousand dollars per violation.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-online",
+   "rule": "A website that in the regular course of business creates, hosts or offers material harmful to minors must verify that visitors are 18 or over and block minors. Violation is a misdemeanor, a repeat a felony.",
+   "applies_to": "Covered platforms; not search engines, ISPs or cloud providers",
+   "law": "SDCL ch. 22-24 (age verification, 2025 HB 1053)",
+   "article": "22-24-69",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/22-24-69.html",
+   "quote": "A covered platform must implement reasonable age verification on the platform to verify the age of any individual who attempts to access material that is harmful to minors",
+   "read": "2026-12-29",
+   "note": "In force from 2025 (HB 1053). No injunction search beyond the code was run for this state."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Whoever performs that age check may not sell or keep identifying information collected for it.",
+   "applies_to": "Covered platforms and their age-verification vendors",
+   "law": "SDCL ch. 22-24 (age verification, 2025 HB 1053)",
+   "article": "22-24-70",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/22-24-70.html",
+   "quote": "may not sell or retain any identifying information of an individual collected by the covered platform or third party for the age verification.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Before suing, the attorney general gives written notice; implementing the measures and swearing to it within 90 days removes liability for the cured violation. Civil penalty up to $5,000 per failure. No private right of action.",
+   "applies_to": "Covered platforms",
+   "law": "SDCL ch. 22-24 (age verification, 2025 HB 1053)",
+   "article": "22-24-72",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/22-24-72.html",
+   "quote": "liable for a civil penalty of not more than five thousand dollars for each separate instance that the covered platform fails to perform reasonable age verification.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-privacy",
+   "rule": "From 1 July 2027 a social media service with over 100 million monthly active users must give residents, on request, a portable copy of their personal data and offer an interoperability interface. No age-specific rule.",
+   "applies_to": "Social media services above 100 million monthly active users, excluding religious or charity-focused ones",
+   "law": "SDCL ch. 53-12 as amended by 2026 SB 111 (social media data portability)",
+   "article": "53-12 (new sections, SB 111 §§ 3-4, 9)",
+   "status": "adopted, applies 2027-07-01",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Documents/305609.html",
+   "quote": "the social media service must provide the personal data in a format that: (1) Is portable to the extent technically feasible",
+   "read": "2026-12-29",
+   "note": "A general portability rule, not limited to minors; listed here because it is the only new social media data duty. No state children's privacy act was found; HB 1309 (2026, data of people 16 or under) was tabled."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Telemarketers making unsolicited calls must show their true caller ID, identify themselves and the business, ask within 30 seconds whether to continue, and hang up on disinterest.",
+   "applies_to": "Telemarketers (not 501(c)(3) charities); established businesses and existing relationships excluded by 37-30A-8 and 37-30A-1(5)",
+   "law": "SDCL ch. 37-30A (Telemarketing)",
+   "article": "37-30A-2",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/37-30A-2.html",
+   "quote": "Within thirty seconds after beginning the conversation, inquire whether the person being solicited is interested in listening to a sales presentation",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "No unsolicited consumer calls to a residence before 9 a.m., after 9 p.m. local time, or on Sunday.",
+   "applies_to": "Telemarketers",
+   "law": "SDCL ch. 37-30A (Telemarketing)",
+   "article": "37-30A-3(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/37-30A-3.html",
+   "quote": "which will be received before 9 a.m. or after 9 p.m. at the consumer's local time or place any unsolicited consumer telephone communications on Sunday",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "A verbal telemarketing purchase binds the consumer only after a signed written confirmation is returned; no charge to card or account before that.",
+   "applies_to": "Telemarketers, unless a 10-day full refund or other exclusion applies",
+   "law": "SDCL ch. 37-30A (Telemarketing)",
+   "article": "37-30A-6",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/37-30A-6.html",
+   "quote": "A telemarketer may not make or submit any charge to the consumer's credit card or bank account until the telemarketer has received from the consumer an original copy of the written confirmation",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "For a wilful telemarketing violation the consumer may sue for twice actual damages or $500, whichever is greater, plus costs and fees.",
+   "applies_to": "Consumers",
+   "law": "SDCL ch. 37-30A (Telemarketing)",
+   "article": "37-30A-14",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/37-30A-14.html",
+   "quote": "the recovery of twice the actual damages suffered or five hundred dollars, whichever is greater, as a result of a willful act or practice.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Automatic dialers that deliver recorded sales messages must register with the Public Utilities Commission 10 business days before use.",
+   "applies_to": "Users of automatic dialing systems",
+   "law": "SDCL ch. 37-30 (Telephone Solicitation)",
+   "article": "37-30-25",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/37-30-25.html",
+   "quote": "at least ten business days prior to using the system, register with the public utilities commission",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Automatic dialers may not solicit emergency numbers, paging or cellular phones, or unlisted numbers; calls only on weekdays 9 a.m. to 9 p.m.",
+   "applies_to": "Users of automatic dialing systems",
+   "law": "SDCL ch. 37-30 (Telephone Solicitation)",
+   "article": "37-30-27",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/37-30-27.html",
+   "quote": "Any paging or cellular phone within the state",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Unsolicited commercial email to or from South Dakota must start the subject line with \"ADV:\" (\"ADV:ADLT\" for adult material); no forged headers or misleading subjects. Existing relationships and requested messages are excluded.",
+   "applies_to": "Senders and advertisers of commercial email",
+   "law": "South Dakota Deceptive Trade Practices and Consumer Protection Act, SDCL ch. 37-24",
+   "article": "37-24-6(13)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/37-24-6.html",
+   "quote": "does not include in the subject line of such message \"ADV:\" as the first four characters.",
+   "read": "2026-12-29",
+   "note": "The federal CAN-SPAM Act preempts much state spam law apart from falsity or deception; check before relying on the labelling duty."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Recipients, mail providers or the attorney general may recover actual damages or $1,000 per unlawful email, up to $1,000,000 per incident, reduced to $100 with due-care procedures.",
+   "applies_to": "Email advertisers",
+   "law": "South Dakota Deceptive Trade Practices and Consumer Protection Act, SDCL ch. 37-24",
+   "article": "37-24-48",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/37-24-48.html",
+   "quote": "Liquidated damages of one thousand dollars for each unsolicited commercial e-mail advertisement transmitted in violation of such section, up to one million dollars per incident.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "Recording a communication with a device is a felony only without the consent of either the sender or a receiver (one-party consent).",
+   "applies_to": "Anyone recording calls or messages",
+   "law": "SDCL ch. 23A-35A (Interception)",
+   "article": "23A-35A-20",
+   "status": "in force",
+   "source": "official",
+   "url": "https://sdlegislature.gov/api/Statutes/23A-35A-20.html",
+   "quote": "overhears or records a communication, or aids, authorizes, employs, procures, or permits another to overhear or record, without the consent of either a sender or receiver of the communication",
+   "read": "2026-12-29",
+   "note": "No state statute requiring a website privacy policy was found."
+  }
+ ],
+ "opinions": [
+  {
+   "topic": "marketing",
+   "question": "Does federal CAN-SPAM leave state spam rules such as subject-line labels enforceable?",
+   "view": "CAN-SPAM preempts most broader state spam laws; what survives are falsity and deception bans, read broadly, and state enforcement methods. A bare labelling duty should not be assumed enforceable.",
+   "author": "Roger A. Ford",
+   "firm": "University of New Hampshire School of Law (faculty; written as a student Comment)",
+   "title": "Preemption of State Spam Laws by the Federal CAN-SPAM Act",
+   "url": "https://scholars.unh.edu/law_facpub/133/",
+   "date": "2005-01-01",
+   "read": "2026-12-29"
+  }
+ ],
+ "none_found": [
+  {
+   "topic": "comprehensive-privacy",
+   "looked_in": [
+    "https://sdlegislature.gov/api/Statutes/37-24.html",
+    "https://sdlegislature.gov/api/Bills/Session/70",
+    "https://sdlegislature.gov/api/Bills/Session/71"
+   ],
+   "note": "No comprehensive consumer privacy act: title 37 chapter list and all 2025 and 2026 bill titles were searched; only genetic data (SB 49) and social media portability (SB 111) passed; HB 1309 was tabled."
+  },
+  {
+   "topic": "biometrics",
+   "looked_in": [
+    "https://sdlegislature.gov/api/Statutes/22-40.html",
+    "https://sdlegislature.gov/api/Bills/Session/70",
+    "https://sdlegislature.gov/api/Bills/Session/71"
+   ],
+   "note": "No biometric consent or retention law. Biometric data appears only in the identity theft and breach definitions."
+  },
+  {
+   "topic": "assessments-officer",
+   "looked_in": [
+    "https://sdlegislature.gov/api/Statutes/22-40.html",
+    "https://sdlegislature.gov/api/Statutes/37-24.html"
+   ],
+   "note": "No data protection assessment, privacy officer or general written security programme duty; only genetic testing companies must keep a security programme (37-24-60(4))."
+  },
+  {
+   "topic": "opt-out-signals",
+   "looked_in": [
+    "https://sdlegislature.gov/api/Bills/Session/70",
+    "https://sdlegislature.gov/api/Bills/Session/71"
+   ],
+   "note": "No duty to honour browser opt-out signals."
+  },
+  {
+   "topic": "data-brokers",
+   "looked_in": [
+    "https://sdlegislature.gov/api/Statutes/37.html",
+    "https://sdlegislature.gov/api/Bills/Session/70",
+    "https://sdlegislature.gov/api/Bills/Session/71"
+   ],
+   "note": "No data broker registration."
+  },
+  {
+   "topic": "auto-renewal",
+   "looked_in": [
+    "https://sdlegislature.gov/api/Statutes/37.html",
+    "https://sdlegislature.gov/api/Statutes/37-24.html",
+    "https://sdlegislature.gov/api/Bills/Session/70",
+    "https://sdlegislature.gov/api/Bills/Session/71"
+   ],
+   "note": "No automatic renewal statute found in title 37 or in 2025-2026 bill titles. 37-24-1(14) only refers to the old FTC negative option rule for unordered goods. Other titles were not searched."
+  },
+  {
+   "topic": "ai",
+   "looked_in": [
+    "https://sdlegislature.gov/api/Bills/Session/70",
+    "https://sdlegislature.gov/api/Bills/Session/71",
+    "https://sdlegislature.gov/api/Bills/ActionLog/26551"
+   ],
+   "note": "No chatbot or automated decision law for consumers: SB 168 (chatbots and minors) deferred, SB 170 (chatbot notice) tabled, HB 1144 (AI therapy) withdrawn. SB 41 (2026) added a crime on digitally fabricated images of people."
+  }
+ ],
+ "not_read": []
+}

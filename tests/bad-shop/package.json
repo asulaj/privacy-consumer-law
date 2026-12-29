@@ -1,0 +1,1 @@
+{"name":"bad-shop","dependencies":{"stripe":"1.0.0","@sendgrid/mail":"8.0.0","openai":"5.0.0","@sentry/node":"9.0.0","mixpanel-browser":"2.0.0"}}
