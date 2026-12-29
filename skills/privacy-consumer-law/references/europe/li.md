@@ -81,6 +81,11 @@ Authorities: [Datenschutzstelle](https://www.datenschutzstelle.li) (data protect
   - Who: Private bodies with a mandatory DPO
   - Law: Datenschutzgesetz (DSG), LGBl. 2018 Nr. 272, Art. 38(1) · [official text](https://www.gesetze.li/konso/html/2018272000?version=4), read 2026-12-29
   - «Ist die Benennung eines Datenschutzbeauftragten bei nicht-öffentlichen Stellen zwingend vorgeschrieben, so ist die Abberufung des Datenschutzbeauftragten nur unter den Voraussetzungen der arbeitsrechtlichen Bestimmungen über die fristlose Auflösung»
+- The 2026 change to the GDPR (2026/2835), which lightens the register of processing in the EU from 18 January 2027, was made for the EEA too, but is not yet in the EEA Agreement as far as we could see. Keep the register under the older art. 30(5). `europe/li/GDPR-2026-2835/EEA-Lex-status`
+  - Who: Organisations under 1 000 persons
+  - Law: Regulation (EU) 2026/2835, EEA-Lex status · [official text](http://publications.europa.eu/resource/cellar/1e3b13e8-0328-11f2-ac06-01aa75ed71a1.0006.03/DOC_1), read 2026-12-30
+  - «as regards the extension of certain mitigating measures available for small and medium-sized enterprises to small mid-cap enterprises and further simplification measures (Text with EEA relevance)»
+  - Note: https://www.efta.int/eea-lex/32026R2835 had no page on 30 December 2026, the day after publication.
 
 ## special-data
 
@@ -154,6 +159,10 @@ Authorities: [Datenschutzstelle](https://www.datenschutzstelle.li) (data protect
   - Who: Shops, gyms, any operator of cameras
   - Law: Datenschutzgesetz (DSG), LGBl. 2018 Nr. 272, Art. 5(7)-(8) · [official text](https://www.gesetze.li/konso/html/2018272000?version=4), read 2026-12-29
   - «Der Einsatz einer Videoüberwachung muss vor der Inbetriebnahme bei der Datenschutzstelle gemeldet werden.»
+- The EU's new procedure for cross-border GDPR cases (2025/2518) is not yet in the EEA Agreement: a draft decision is under consideration. `europe/li/GDPR-procedure/EEA-Lex-status`
+  - Who: Cross-border cases
+  - Law: Regulation (EU) 2025/2518, EEA-Lex status · [official text](https://www.efta.int/eea-lex/32025R2518), read 2026-12-30
+  - «Draft Joint Committee Decision (JCD) under consideration by the EU (European Commission) and the EFTA States (Iceland, Liechtenstein and Norway).»
 
 ## cookies
 

@@ -101,6 +101,11 @@ Authorities: [Datatilsynet (Norwegian Data Protection Authority)](https://www.da
   - Who: data protection officers
   - Law: Personopplysningsloven (Personal Data Act), LOV-2018-06-15-38, § 18 · [official text](https://lovdata.no/dokument/NL/lov/2018-06-15-38/KAPITTEL_5), read 2026-12-29
   - «Personvernombud plikter å hindre at andre får adgang eller kjennskap til det de i forbindelse med utførelsen av sine oppgaver får vite om»
+- The 2026 change to the GDPR (2026/2835), which lightens the register of processing in the EU from 18 January 2027, was made for the EEA too, but is not yet in the EEA Agreement as far as we could see. Keep the register under the older art. 30(5). `europe/no/eea-agreement-status-official/32026R2835`
+  - Who: Organisations under 1 000 persons
+  - Law: EEA Agreement status (Official Journal of the EU), 32026R2835 · [official text](http://publications.europa.eu/resource/cellar/1e3b13e8-0328-11f2-ac06-01aa75ed71a1.0006.03/DOC_1), read 2026-12-30
+  - «as regards the extension of certain mitigating measures available for small and medium-sized enterprises to small mid-cap enterprises and further simplification measures (Text with EEA relevance)»
+  - Note: https://www.efta.int/eea-lex/32026R2835 had no page on 30 December 2026, the day after publication.
 
 ## special-data
 
@@ -214,6 +219,10 @@ Authorities: [Datatilsynet (Norwegian Data Protection Authority)](https://www.da
   - Who: all controllers and processors
   - Law: Personopplysningsloven (Personal Data Act), LOV-2018-06-15-38, § 30 · [official text](https://lovdata.no/dokument/NL/lov/2018-06-15-38/KAPITTEL_7), read 2026-12-29
   - «kan også pålegges å betale slik erstatning for skade av ikke-økonomisk art (oppreisning) som synes rimelig.»
+- The EU's new procedure for cross-border GDPR cases (2025/2518) is not yet in the EEA Agreement: a draft decision is under consideration. `europe/no/eea-agreement-status-efta-eea/32025R2518`
+  - Who: Cross-border cases
+  - Law: EEA Agreement status (EFTA EEA-Lex factsheet), 32025R2518 · [official text](https://www.efta.int/eea-lex/32025R2518), read 2026-12-30
+  - «Draft Joint Committee Decision (JCD) under consideration by the EU (European Commission) and the EFTA States (Iceland, Liechtenstein and Norway).»
 
 ## cookies
 

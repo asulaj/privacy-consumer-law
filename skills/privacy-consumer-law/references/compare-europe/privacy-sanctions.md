@@ -91,6 +91,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Iceland](../europe/is.md) | Grossly serious violations by individuals (intentional, for profit, many people's confidential data exposed) carry up to three years' imprisonment. | individuals, company representatives | 48. gr. |
 | [Iceland](../europe/is.md) | Controllers and processors owe compensation for financial loss caused by unlawful processing unless they prove it was not due to their error or neglect. GDPR article 82, also law in Iceland, covers non-material damage as well. | controllers and processors | 51. gr. |
 | [Iceland](../europe/is.md) | A government bill amending the Data Protection Act (various changes) is in the legislative programme for March 2027. Its content is not known; it is not law. **[proposal]** | all controllers | persónuverndarfrumvarp |
+| [Iceland](../europe/is.md) | The EU's new procedure for cross-border GDPR cases (2025/2518) is not yet in the EEA Agreement: a draft decision is under consideration. | Cross-border cases | EEA-Lex |
 | [Ireland](../europe/ie.md) | Administrative fines on a public authority or public body that is not acting as an undertaking are capped at €1,000,000. | Public authorities and bodies | 141(4) |
 | [Ireland](../europe/ie.md) | A data subject may bring a data protection action, founded on tort, for an injunction, declaration or compensation for material or non-material damage. | Anyone processing personal data | 117(1), (4) |
 | [Ireland](../europe/ie.md) | A not-for-profit body under Art. 80(1) may bring the action if the data subject mandates it. | Representative bodies | 117(7) |
@@ -112,6 +113,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Liechtenstein](../europe/li.md) | GDPR fines are set in francs: up to CHF 11 million or 2% of worldwide turnover, and up to CHF 22 million or 4%, whichever is higher. Negligence is enough. Authorities and public bodies are not fined. | Private controllers and processors | Art. 40(2) |
 | [Liechtenstein](../europe/li.md) | Unlawfully obtaining non-public personal data from processing is a criminal offence, prosecuted on the victim's request: up to six months or 360 daily rates. | Natural persons | Art. 41 |
 | [Liechtenstein](../europe/li.md) | Video surveillance of publicly accessible areas must be reported to the DSS before it starts, except pure live view without recording; intentional failure is fined up to CHF 5,000. | Shops, gyms, any operator of cameras | Art. 5(7)-(8) |
+| [Liechtenstein](../europe/li.md) | The EU's new procedure for cross-border GDPR cases (2025/2518) is not yet in the EEA Agreement: a draft decision is under consideration. | Cross-border cases | EEA-Lex status |
 | [Lithuania](../europe/lt.md) | A fine decision may be taken only within 3 years of the infringement (for continuing ones, of its discovery). | all controllers | 32 str. 4 d. |
 | [Lithuania](../europe/lt.md) | Fines for public authorities: up to 0.5% of budget (max EUR 30,000) or 1% (max EUR 60,000); those acting commercially face full GDPR fines. | public bodies | 33 str. 1 ir 2 d. |
 | [Lithuania](../europe/lt.md) | Unlawfully collecting information about a person private life is a crime, up to 3 years; legal persons liable too. | any person or company | 167 str. |
@@ -132,6 +134,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Norway](../europe/no.md) | Fines under GDPR art. 83(4) also apply to breaches of arts. 10 and 24, and public authorities can be fined. | all controllers, including public bodies | § 26 |
 | [Norway](../europe/no.md) | The power to impose a data protection fine lapses five years after the breach has ended. | all controllers | § 28 |
 | [Norway](../europe/no.md) | Whoever is liable under GDPR art. 82 can also be ordered to pay reasonable compensation for non-financial harm. | all controllers and processors | § 30 |
+| [Norway](../europe/no.md) | The EU's new procedure for cross-border GDPR cases (2025/2518) is not yet in the EEA Agreement: a draft decision is under consideration. | Cross-border cases | 32025R2518 |
 | [Poland](../europe/pl.md) | Processing personal data without being allowed or authorised to is a crime: fine, restriction of liberty or prison up to 2 years; up to 3 years for sensitive data (art. 107(2)). | Anyone. | 107(1) |
 | [Poland](../europe/pl.md) | Obstructing a UODO inspection is a crime punishable with up to 2 years. | Anyone inspected. | 108(1) |
 | [Poland](../europe/pl.md) | Public sector bodies face fines capped at PLN 100,000 (PLN 10,000 for public cultural institutions). | Public sector only. | 102(1) |

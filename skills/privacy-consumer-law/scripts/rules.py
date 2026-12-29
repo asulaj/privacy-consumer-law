@@ -26,7 +26,7 @@ EEA = {"is": "Iceland", "li": "Liechtenstein", "no": "Norway"}
 # Acts that reached the EEA Agreement late, or not yet: the pages of the three countries say how each one stands, by its CELEX number.
 LATE_ACTS = {
     "AIAct": "32024R1689", "AIAct-recitals": "32024R1689", "DSA": "32022R2065", "DMA": "32022R1925", "DataAct": "32023R2854", "EAA": "32019L0882", "NIS2": "32022L2555",
-    "GPSR": "32023R0988", "EHDS": "32025R0327", "RAD": "32020L1828", "Repair": "32024L1799", "CRA": "32024R2847", "PLD": "32024L2853", "CCD2": "32023L2225", "P2B": "32019R1150",
+    "GPSR": "32023R0988", "EHDS": "32025R0327", "RAD": "32020L1828", "Repair": "32024L1799", "CRA": "32024R2847", "PLD": "32024L2853", "CCD2": "32023L2225", "P2B": "32019R1150", "GDPR-2026-2835": "32026R2835", "GDPR-procedure": "32025R2518",
 }
 # Articles that a later directive added to an act that already applies there, as the consolidated texts mark them.
 LATE_ARTICLES = (
