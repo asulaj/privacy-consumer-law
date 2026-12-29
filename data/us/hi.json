@@ -15,10 +15,10 @@
   }
  ],
  "summary": [
-  "No comprehensive privacy law; none appears among the 2026 Acts screened. 2026 did add AI companion, AI likeness, social media deletion, smart camera and ticket/lodging price rules.",
-  "Health clubs: five-business-day cancellation, 36-month cap, no auto-renewal, at most 20% up front.",
-  "Auto-renewals need disclosure, consent and a reminder 30-60 days before for yearly terms.",
-  "Consumer act: greater of $1,000 or treble damages. Majority at 18; one-party recording consent.",
+  "No comprehensive privacy law found. 2026 added AI companion, AI likeness, social media deletion, smart camera, ticket/lodging total price and cash rounding rules.",
+  "Health clubs: five-business-day cancellation, 36-month cap, no auto-renewal, at most 20% up front, death or disability exit.",
+  "Auto-renewals: disclosure, consent, a way to cancel, notice of changes, and a reminder 30-60 days before the deadline for terms of 12 months or more.",
+  "Consumer act: $1,000 or treble damages for consumers, state fines of $500-$10,000 per violation. Majority at 18; one-party recording consent.",
   "Text read on the legislature's data host (statutes current through 2025) and on 2026 governor's messages."
  ],
  "entries": [
@@ -71,9 +71,45 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "consumer-act",
+   "rule": "The state may seek a civil fine of $500 to $10,000 for each violation of § 480-2; each day counts separately.",
+   "applies_to": "all businesses",
+   "law": "HRS ch. 480 (unfair and deceptive practices)",
+   "article": "§ 480-3.1",
+   "status": "in force",
+   "source": "official",
+   "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0480/HRS_0480-0003_0001.htm",
+   "quote": "shall be fined a sum of not less than $500 nor more than $10,000 for each violation",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "An unfair or deceptive act aimed at or injuring a person aged 62 or over may carry an extra civil penalty of up to $10,000 per violation.",
+   "applies_to": "all businesses",
+   "law": "HRS ch. 480 (unfair and deceptive practices)",
+   "article": "§ 480-13.5",
+   "status": "in force",
+   "source": "official",
+   "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0480/HRS_0480-0013_0005.htm",
+   "quote": "may impose a civil penalty not to exceed $10,000 for each violation.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Unsolicited goods sent as part of an offer to sell count as an unconditional gift: the recipient owes nothing.",
+   "applies_to": "sellers",
+   "law": "HRS ch. 481B (unfair and deceptive practices)",
+   "article": "§ 481B-1",
+   "status": "in force",
+   "source": "official",
+   "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0481B/HRS_0481B-0001.htm",
+   "quote": "shall for all purposes be deemed an unconditional gift to the recipient",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "memberships",
-   "rule": "Health club buyers may cancel within five business days; refund within 30 days less value used. The contract must carry the notice in bold 10-point near the signature.",
-   "applies_to": "health clubs run for profit (contracts over 7 days); excludes nonprofits, self-defense or dance schools, member-owned clubs and incidental fitness space",
+   "rule": "Health club buyers may cancel within five business days (weekends and holidays not counted) by written notice; refund within 30 days less the value of what was used. The contract must carry the notice in bold 10-point near the signature.",
+   "applies_to": "health clubs run for profit (contracts over 7 days); excludes nonprofits, schools mainly teaching self-defense or dance, member-owned clubs, doctors’ medical services, government, clubs selling contracts before 31 December 1969, and clubs where fitness space is incidental and under 35%",
    "law": "HRS ch. 486N (health clubs)",
    "article": "§ 486N-6",
    "status": "in force",
@@ -84,8 +120,8 @@
   },
   {
    "topic": "memberships",
-   "rule": "Contracts may be cancelled for death or disability over 30 days, verified by a doctor, with a pro rata refund; the buyer may instead extend for the disability period.",
-   "applies_to": "health clubs run for profit (contracts over 7 days); excludes nonprofits, self-defense or dance schools, member-owned clubs and incidental fitness space",
+   "rule": "Death, or a disability lasting over 30 days and verified by a doctor, lets the contract be cancelled with an immediate pro rata refund; a disabled buyer may instead extend it for the length of the disability.",
+   "applies_to": "health clubs run for profit (contracts over 7 days); excludes nonprofits, schools mainly teaching self-defense or dance, member-owned clubs, doctors’ medical services, government, clubs selling contracts before 31 December 1969, and clubs where fitness space is incidental and under 35%",
    "law": "HRS ch. 486N (health clubs)",
    "article": "§ 486N-7",
    "status": "in force",
@@ -97,7 +133,7 @@
   {
    "topic": "memberships",
    "rule": "Aggregate term, including renewals, may not exceed 36 months; no lifetime contracts and no automatic renewal clause.",
-   "applies_to": "health clubs run for profit (contracts over 7 days); excludes nonprofits, self-defense or dance schools, member-owned clubs and incidental fitness space",
+   "applies_to": "health clubs run for profit (contracts over 7 days); excludes nonprofits, schools mainly teaching self-defense or dance, member-owned clubs, doctors’ medical services, government, clubs selling contracts before 31 December 1969, and clubs where fitness space is incidental and under 35%",
    "law": "HRS ch. 486N (health clubs)",
    "article": "§ 486N-8",
    "status": "in force",
@@ -109,7 +145,7 @@
   {
    "topic": "memberships",
    "rule": "Contracts over one year must be paid by installments: at most 20% up front, the rest in equal monthly amounts.",
-   "applies_to": "health clubs run for profit (contracts over 7 days); excludes nonprofits, self-defense or dance schools, member-owned clubs and incidental fitness space",
+   "applies_to": "health clubs run for profit (contracts over 7 days); excludes nonprofits, schools mainly teaching self-defense or dance, member-owned clubs, doctors’ medical services, government, clubs selling contracts before 31 December 1969, and clubs where fitness space is incidental and under 35%",
    "law": "HRS ch. 486N (health clubs)",
    "article": "§ 486N-8.5",
    "status": "in force",
@@ -120,8 +156,8 @@
   },
   {
    "topic": "memberships",
-   "rule": "Service members deployed outside the state may cancel or suspend; on cancellation the club keeps value used plus expenses up to 25% of the price; no reinstatement fee.",
-   "applies_to": "health clubs run for profit (contracts over 7 days); excludes nonprofits, self-defense or dance schools, member-owned clubs and incidental fitness space",
+   "rule": "Service members deployed outside Hawaii on federal duty may cancel or suspend, asking within 90 days of notice. On cancellation the club keeps value used plus expenses up to 25% of the price; no reinstatement fee after suspension.",
+   "applies_to": "health clubs run for profit (contracts over 7 days); excludes nonprofits, schools mainly teaching self-defense or dance, member-owned clubs, doctors’ medical services, government, clubs selling contracts before 31 December 1969, and clubs where fitness space is incidental and under 35%",
    "law": "HRS ch. 486N (health clubs)",
    "article": "§ 486N-7.5",
    "status": "in force",
@@ -132,8 +168,8 @@
   },
   {
    "topic": "memberships",
-   "rule": "Money paid before a club is fully operative goes into escrow; the club must be operative within one year.",
-   "applies_to": "health clubs run for profit (contracts over 7 days); excludes nonprofits, self-defense or dance schools, member-owned clubs and incidental fitness space",
+   "rule": "A club must be fully operative within one year of signing and hold earlier payments in escrow. A buyer who signed before opening may cancel within five business days of the mailed notice that it is fully open.",
+   "applies_to": "health clubs run for profit (contracts over 7 days); excludes nonprofits, schools mainly teaching self-defense or dance, member-owned clubs, doctors’ medical services, government, clubs selling contracts before 31 December 1969, and clubs where fitness space is incidental and under 35%",
    "law": "HRS ch. 486N (health clubs)",
    "article": "§ 486N-10",
    "status": "in force",
@@ -145,7 +181,7 @@
   {
    "topic": "memberships",
    "rule": "Violations are unfair or deceptive acts; a noncompliant contract cannot be enforced against the buyer.",
-   "applies_to": "health clubs run for profit (contracts over 7 days); excludes nonprofits, self-defense or dance schools, member-owned clubs and incidental fitness space",
+   "applies_to": "health clubs run for profit (contracts over 7 days); excludes nonprofits, schools mainly teaching self-defense or dance, member-owned clubs, doctors’ medical services, government, clubs selling contracts before 31 December 1969, and clubs where fitness space is incidental and under 35%",
    "law": "HRS ch. 486N (health clubs)",
    "article": "§ 486N-11",
    "status": "in force",
@@ -155,16 +191,29 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "memberships",
+   "rule": "Every health club contract must be in writing, a copy given at signing, and before signing the buyer must get a written list of the equipment and services, with any limits on them.",
+   "applies_to": "health clubs run for profit (contracts over 7 days); excludes nonprofits, schools mainly teaching self-defense or dance, member-owned clubs, doctors’ medical services, government, clubs selling contracts before 31 December 1969, and clubs where fitness space is incidental and under 35%",
+   "law": "HRS ch. 486N (health clubs)",
+   "article": "§§ 486N-3, 486N-4, 486N-9",
+   "status": "in force",
+   "source": "official",
+   "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0486N/HRS_0486N-0009.htm",
+   "quote": "shall provide to each buyer prior to the time the buyer signs the contract, a written list of equipment or services",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "cooling-off",
-   "rule": "Door-to-door sales can be cancelled until midnight of the third business day, with printed notice and oral disclosure; refunds within ten business days. “Door-to-door” also covers mail or phone solicitations and prize-lure visits.",
-   "applies_to": "sellers of goods or services of $5 or more ($25 if deliverable at once)",
+   "rule": "Door-to-door sales can be cancelled until midnight of the third business day, with printed notice and oral disclosure; refunds within ten business days. Mail or phone solicitations and prize-lure visits count, but not sales made entirely by mail or phone with no other contact before delivery.",
+   "applies_to": "sellers of goods or services of $5 or more ($25 if deliverable at once); excluded: in-shop negotiated sales, buyer-requested emergencies with a handwritten waiver and requested repair visits",
    "law": "HRS ch. 481C (door-to-door sales)",
    "article": "§§ 481C-1, 481C-2",
    "status": "in force",
    "source": "official",
    "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0481C/HRS_0481C-0002.htm",
    "quote": "YOU, THE BUYER, MAY CANCEL THIS TRANSACTION AT ANY TIME PRIOR TO MIDNIGHT OF THE THIRD BUSINESS DAY AFTER THE DATE OF THIS TRANSACTION.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Exclusions are in § 481C-1."
   },
   {
    "topic": "cooling-off",
@@ -192,8 +241,8 @@
   },
   {
    "topic": "auto-renewal",
-   "rule": "Contracts with a term over one month that renew automatically must clearly and conspicuously disclose the clause and how to cancel.",
-   "applies_to": "sellers to consumers; financial, insurance, telecom and cable providers excluded as to regulated activity",
+   "rule": "A contract over one month that renews automatically for more than one month must clearly and conspicuously disclose the renewal clause and how to cancel it.",
+   "applies_to": "sellers to consumers; banks, insurers, telecom providers and cable operators excluded as to their regulated activity",
    "law": "HRS § 481-9.5 (automatic renewal)",
    "article": "§ 481-9.5(a), (j)",
    "status": "in force",
@@ -239,6 +288,42 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "auto-renewal",
+   "rule": "Contracts with a continuous service clause must clearly and conspicuously disclose the clause and how to cancel.",
+   "applies_to": "sellers to consumers; regulated banking, insurance, telecom and cable activity excluded",
+   "law": "HRS § 481-9.5 (automatic renewal)",
+   "article": "§ 481-9.5(d)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0481/HRS_0481-0009_0005.htm",
+   "quote": "shall clearly and conspicuously disclose the continuous service clause and the procedure by which the consumer can cancel the contract.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "auto-renewal",
+   "rule": "Offer a way to cancel: a toll-free number, email address, postal address if the seller bills directly, or another clearly described, cheap, timely and easy method.",
+   "applies_to": "sellers to consumers; regulated banking, insurance, telecom and cable activity excluded",
+   "law": "HRS § 481-9.5 (automatic renewal)",
+   "article": "§ 481-9.5(g)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0481/HRS_0481-0009_0005.htm",
+   "quote": "shall include a toll-free telephone number, electronic-mail address, postal address if the seller directly bills the consumer",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "auto-renewal",
+   "rule": "Before a material change to accepted renewal or continuous service terms takes effect, give a clear notice the consumer can keep, with how to cancel.",
+   "applies_to": "sellers to consumers; regulated banking, insurance, telecom and cable activity excluded",
+   "law": "HRS § 481-9.5 (automatic renewal)",
+   "article": "§ 481-9.5(h)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0481/HRS_0481-0009_0005.htm",
+   "quote": "shall clearly and conspicuously provide the consumer with a notice of the material change and provide information regarding how to cancel",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "gift-cards",
    "rule": "Gift certificates may not carry service or dormancy fees; activation fee at most the lesser of 10% or $5.",
    "applies_to": "retailers, restaurants and service businesses; loyalty, reloadable non-gift and venue-admission cards excluded",
@@ -264,7 +349,7 @@
   },
   {
    "topic": "pricing",
-   "rule": "From approval on 14 July 2026, ads for live-event tickets and short-term lodging must show the total price more prominently than other price information; government, shipping and optional charges may be excluded.",
+   "rule": "Since 14 July 2026, ads and offers for live-event tickets and short-term lodging must show the total price, more prominently than other price information, and must not misrepresent fees. Government, shipping and optional charges may be excluded; following the FTC fee rule counts as compliance.",
    "applies_to": "sellers of live-event tickets and short-term lodging, online and offline",
    "law": "Act 254 (2026), HRS ch. 481B",
    "article": "§ 2",
@@ -288,7 +373,7 @@
   },
   {
    "topic": "pricing",
-   "rule": "Retailers must accept returns unless they post a conspicuous sign limiting refunds, credits or exchanges.",
+   "rule": "Retailers must accept returns for refund, store credit or exchange under the statutory terms unless a conspicuous sign, posted so it is seen before buying, limits them.",
    "applies_to": "retail merchants of goods",
    "law": "HRS § 481B-5.5",
    "article": "§ 481B-5.5(b)",
@@ -299,9 +384,33 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "pricing",
+   "rule": "During a declared state or county emergency or severe weather warning, sellers in the affected area may not raise prices (documented extra costs may be passed on); each item is a violation.",
+   "applies_to": "all merchants and landlords",
+   "law": "HRS ch. 127A (emergency management)",
+   "article": "§ 127A-30",
+   "status": "in force",
+   "source": "official",
+   "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol03_Ch0121-0200D/HRS0127A/HRS_0127A-0030.htm",
+   "quote": "There shall be prohibited any increase in the selling price of any commodity, whether at the retail or wholesale level",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "pricing",
+   "rule": "Since 1 July 2026 a seller may round cash payments to the nearest five cents (not card or electronic payments); no private lawsuit.",
+   "applies_to": "sellers taking cash",
+   "law": "Act 159 of 2026 (cash transaction rounding)",
+   "article": "§ 481B- (cash rounding)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://data.capitol.hawaii.gov/sessions/session2026/Bills/GM1260_.PDF",
+   "quote": "total transaction amount\" includes fees, surcharges, and taxes.",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "marketing",
-   "rule": "In the first minute disclose purpose, caller identity and goods; no calls to numbers on the national Do-Not-Call registry; payment needs express written authorisation unless a seven-day review and refund policy applies.",
-   "applies_to": "telemarketers calling to or from Hawaii; banks, insurers, colleges and others exempt",
+   "rule": "Telemarketers must begin, within the first minute, and finish within three, the call purpose, caller identity and goods; must not call numbers on the national Do-Not-Call registry; and need express written authorisation to take payment unless a seven-day review and refund policy applies.",
+   "applies_to": "sellers and telephone solicitors running campaigns of more than one call to or from Hawaii; banks, insurers, accredited colleges, registered travel agencies and others exempt (§ 481P-5)",
    "law": "HRS ch. 481P (telemarketing fraud prevention)",
    "article": "§§ 481P-2, 481P-5",
    "status": "in force",
@@ -324,7 +433,7 @@
   },
   {
    "topic": "marketing",
-   "rule": "Unsolicited mail or email implying affiliation with another entity and asking for payment (warranties, licence renewals) is restricted; a bold 14-point non-affiliation statement is required or the contract is voidable.",
+   "rule": "Unsolicited mail or email that uses high pressure or is likely to suggest a false affiliation, and asks for payment, is banned unless it carries a bold 14-point non-affiliation statement; without it the contract is voidable with a full refund.",
    "applies_to": "senders of such solicitations",
    "law": "Act 88 (2026), HRS ch. 481B",
    "article": "§ 1",
@@ -332,6 +441,30 @@
    "source": "official",
    "url": "https://data.capitol.hawaii.gov/sessions/session2026/Bills/GM1188_.PDF",
    "quote": "No entity shall distribute unsolicited mail or electronic mail to a consumer that employs high pressure tactics",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "A contract made through telemarketing that breaks ch. 481P is voidable by the consumer at any time, cannot be enforced, and the debt cannot be reported to a credit bureau.",
+   "applies_to": "telemarketers and sellers",
+   "law": "HRS ch. 481P (telemarketing fraud prevention)",
+   "article": "§ 481P-8",
+   "status": "in force",
+   "source": "official",
+   "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0481P/HRS_0481P-0008.htm",
+   "quote": "is voidable by the consumer for any reason at any time and shall not be enforced against the consumer",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Keep telemarketing records, including scripts, consents, payment authorisations and do-not-call procedures, for two years after each call.",
+   "applies_to": "telephone solicitors",
+   "law": "HRS ch. 481P (telemarketing fraud prevention)",
+   "article": "§ 481P-4",
+   "status": "in force",
+   "source": "official",
+   "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0481P/HRS_0481P-0004.htm",
+   "quote": "These records shall be retained for a period of two years after the date of any outbound telephone call",
    "read": "2026-12-29"
   },
   {
@@ -348,8 +481,8 @@
   },
   {
    "topic": "breach",
-   "rule": "Notify affected persons without unreasonable delay after a security breach: unauthorized access and acquisition with illegal use occurred or reasonably likely and a risk of harm. Paper records count.",
-   "applies_to": "businesses owning or licensing residents' personal information, any size",
+   "rule": "Notify affected persons without unreasonable delay after unauthorized access and acquisition of unencrypted or unredacted data (or encrypted data with its key) where misuse has occurred or is reasonably likely and there is a risk of harm. Paper records count.",
+   "applies_to": "businesses owning or licensing residents’ personal information, any size; HIPAA-compliant health entities and banks under federal breach guidance are deemed compliant",
    "law": "HRS ch. 487N (security breach)",
    "article": "§§ 487N-1, 487N-2(a)",
    "status": "in force",
@@ -372,7 +505,7 @@
   },
   {
    "topic": "breach",
-   "rule": "When notifying more than 1,000 persons, also notify the office of consumer protection and nationwide consumer reporting agencies. Notices must describe the incident, data, actions, phone number and vigilance advice.",
+   "rule": "A notice must describe the incident, data, actions taken, a phone number and vigilance advice. When notifying more than 1,000 persons at once, also tell the Office of Consumer Protection and the nationwide credit bureaus.",
    "applies_to": "businesses",
    "law": "HRS ch. 487N (security breach)",
    "article": "§ 487N-2(d), (f)",
@@ -407,6 +540,18 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "breach",
+   "rule": "A business holding personal data it does not own or license must tell the owner of a security breach immediately after discovering it.",
+   "applies_to": "service providers and vendors",
+   "law": "HRS ch. 487N (security breach)",
+   "article": "§ 487N-2(b)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0487N/HRS_0487N-0002.htm",
+   "quote": "shall notify the owner or licensee of the information of any security breach immediately following discovery of the breach",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "sensitive-data",
    "rule": "Do not publish full Social Security numbers, print them on access cards or mailings, or require them over unsecured connections or as sole website login.",
    "applies_to": "businesses and government",
@@ -416,6 +561,30 @@
    "source": "official",
    "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0487J/HRS_0487J-0002.htm",
    "quote": "Require an individual to use the individual's entire social security number to access an internet website, unless a password",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Scan a driver’s license or ID only for listed purposes, such as verifying identity or age or setting up a contract; do not keep or sell the data except as the law allows.",
+   "applies_to": "businesses (gyms, shops, apps with ID scanning)",
+   "law": "HRS ch. 487J (personal information protection)",
+   "article": "§ 487J-6",
+   "status": "in force",
+   "source": "official",
+   "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0487J/HRS_0487J-0006.htm",
+   "quote": "No business shall retain any information obtained pursuant to subsection (a), except as permitted",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Violations of ch. 487J carry up to $2,500 each (attorney general or consumer protection office) plus actual damages to the injured.",
+   "applies_to": "businesses",
+   "law": "HRS ch. 487J (personal information protection)",
+   "article": "§ 487J-3",
+   "status": "in force",
+   "source": "official",
+   "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0487J/HRS_0487J-0003.htm",
+   "quote": "Any business that violates any provision of this chapter shall be subject to penalties of not more than $2,500 for each violation.",
    "read": "2026-12-29"
   },
   {
@@ -492,7 +661,7 @@
   },
   {
    "topic": "ai",
-   "rule": "Publishing a realistic AI imitation of an identifiable person without written consent in ads, to cause harm or to defraud is unlawful; up to $25,000 per advertisement or actual damages. In force since 14 July 2026.",
+   "rule": "Since 14 July 2026 it is unlawful to publish, without written consent, a realistic AI imitation of an identifiable person in advertising, or one that causes harm or is used for fraud or harassment. Up to $25,000 per advertisement or actual damages, fees, and punitive damages for malice.",
    "applies_to": "anyone publishing; media carriers exempt for carrying third-party content; satire and news exempt",
    "law": "Act 247 (2026), AI digital imitation chapter",
    "article": "§§ -2 to -5",
@@ -504,7 +673,7 @@
   },
   {
    "topic": "minors-privacy",
-   "rule": "From 1 July 2027 covered platforms must offer easy account deletion, delete personal data no later than 90 days (not before 45) and avoid obstructive design. Applies to users of every age.",
+   "rule": "From 1 July 2027 covered platforms must offer easy account deletion without obstructive design; keep the data unpublished for at least 45 days and delete it within 90. Protects Hawaii residents of every age.",
    "applies_to": "social media platforms with 1 million monthly active users nationwide or $25 million annual revenue",
    "law": "Act 252 (2026), Hawaii Social Media Data Deletion Act",
    "article": "§§ -11, -12",
@@ -512,6 +681,30 @@
    "source": "official",
    "url": "https://data.capitol.hawaii.gov/sessions/session2026/Bills/GM1354_.PDF",
    "quote": "Delete the user's personal information and sensitive personal information no later than ninety days",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-privacy",
+   "rule": "Operators of K-12 school apps and sites must not run targeted ads, build non-school student profiles or sell student data.",
+   "applies_to": "operators who know their service is used mainly for public K-12 school purposes and was designed and marketed for them; general-audience services excluded",
+   "law": "HRS ch. 302A (Student Online Personal Information Protection)",
+   "article": "§ 302A-500(a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol05_Ch0261-0319/HRS0302A/HRS_0302A-0500.htm",
+   "quote": "Sell or rent a student's information, including covered information.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-privacy",
+   "rule": "School-service operators must keep reasonable security and delete student data within a reasonable time when the school asks, unless the student or parent consents to keeping it.",
+   "applies_to": "K-12 school service operators",
+   "law": "HRS ch. 302A (Student Online Personal Information Protection)",
+   "article": "§ 302A-500(b)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol05_Ch0261-0319/HRS0302A/HRS_0302A-0500.htm",
+   "quote": "Delete within a reasonable time period a student's covered information if the K-12 school or complex requests deletion",
    "read": "2026-12-29"
   },
   {

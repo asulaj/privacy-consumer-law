@@ -6,10 +6,10 @@ Authorities: [South Dakota Attorney General](https://atg.sd.gov/) (attorney gene
 
 **What surprises here**
 
-- No comprehensive privacy law; 2026 added only genetic-testing privacy and large-platform data portability (from 1 July 2027).
+- No comprehensive privacy law; 2026 added genetic-testing privacy, large social media data portability (from 1 July 2027) and a crime on sexual deepfakes. Sites with material harmful to minors must check age.
 - Contracts of 16 and 17 year olds can be undone only by giving back what was received, with interest; under 16 the rule is looser.
 - A "was/now" price needs a stated basis or 7 business days at the higher price in the previous 60.
-- Unsolicited commercial email needs "ADV:" in the subject, with $1,000 per message damages.
+- Calls: none before 9 a.m., after 9 p.m. or on Sunday; state do-not-call rules. Unsolicited email needs "ADV:" (federal law may preempt).
 - Breach notice within 60 days; attorney general above 250 residents.
 
 ## enforcer
@@ -21,7 +21,11 @@ Authorities: [South Dakota Attorney General](https://atg.sd.gov/) (attorney gene
 
 ## comprehensive-privacy
 
-- No national rule found. No comprehensive consumer privacy act: title 37 chapter list and all 2025 and 2026 bill titles were searched; only genetic data (SB 49) and social media portability (SB 111) passed; HB 1309 was tabled. Looked in: [1](https://sdlegislature.gov/api/Statutes/37-24.html), [2](https://sdlegislature.gov/api/Bills/Session/70), [3](https://sdlegislature.gov/api/Bills/Session/71)
+- From 1 July 2027 a social media service with over 100 million monthly active users must give residents, on request, a portable copy of their personal data and offer an interoperability interface. No age-specific rule. **[adopted, applies 2027-07-01]** `us/sd/sdcl-ch-53-12-as-amended-by-2026/53-12-(new-sections-SB-111-§§-3-4-9)`
+  - Who: social media services above 100 million monthly active users whose main focus is not charity or religion; tax-exempt religious operators excluded
+  - Law: SDCL ch. 53-12 as amended by 2026 SB 111 (social media data portability), 53-12 (new sections, SB 111 §§ 3-4, 9) · [official text](https://sdlegislature.gov/api/Documents/305609.html), read 2026-12-29
+  - «the social media service must provide the personal data in a format that: (1) Is portable to the extent technically feasible»
+  - Note: Not a general privacy act; a data portability right only. No children’s privacy act was found; HB 1309 (2026, data of people 16 or under) was tabled. App store age bills (SB 180 of 2025, HB 1237 and HB 1275 of 2026) did not pass.
 
 ## sensitive-data
 
@@ -37,18 +41,18 @@ Authorities: [South Dakota Attorney General](https://atg.sd.gov/) (attorney gene
   - Who: Direct-to-consumer genetic testing companies and others
   - Law: SDCL 37-24-59 to 37-24-64 (genetic material protection), 37-24-63 · [official text](https://sdlegislature.gov/api/Statutes/37-24-63.html), read 2026-12-29
   - «The amount of the civil penalty may not exceed five thousand dollars per violation.»
+- Direct-to-consumer genetic testing companies must publish a privacy policy and notice, keep a security programme, and let consumers access and delete data, destroy samples and revoke consent easily. `us/sd/genetic-material-protection-sdcl/37-24-60(1)-(4)-(6)`
+  - Who: direct-to-consumer genetic testing companies; HIPAA data, medical testing, research and hospitals excluded
+  - Law: Genetic material protection (SDCL 37-24-59 to 64), 37-24-60(1), (4)-(6) · [official text](https://sdlegislature.gov/api/Statutes/37-24-60.html), read 2026-12-29
+  - «Provide mechanisms, without any unnecessary steps, for the consumer to revoke any consent of the consumer»
 
 ## minors-privacy
 
-- From 1 July 2027 a social media service with over 100 million monthly active users must give residents, on request, a portable copy of their personal data and offer an interoperability interface. No age-specific rule. **[adopted, applies 2027-07-01]** `us/sd/sdcl-ch-53-12-as-amended-by-2026/53-12-(new-sections-SB-111-§§-3-4-9)`
-  - Who: Social media services above 100 million monthly active users, excluding religious or charity-focused ones
-  - Law: SDCL ch. 53-12 as amended by 2026 SB 111 (social media data portability), 53-12 (new sections, SB 111 §§ 3-4, 9) · [official text](https://sdlegislature.gov/api/Documents/305609.html), read 2026-12-29
-  - «the social media service must provide the personal data in a format that: (1) Is portable to the extent technically feasible»
-  - Note: A general portability rule, not limited to minors; listed here because it is the only new social media data duty. No state children's privacy act was found; HB 1309 (2026, data of people 16 or under) was tabled.
+- No national rule found. No children’s or teen data privacy law; HB 1309 was tabled. Looked in: [1](https://sdlegislature.gov/api/Bills/Session/70), [2](https://sdlegislature.gov/api/Bills/Session/71), [3](https://sdlegislature.gov/api/Bills/ActionLog/26602)
 
 ## minors-online
 
-- A website that in the regular course of business creates, hosts or offers material harmful to minors must verify that visitors are 18 or over and block minors. Violation is a misdemeanor, a repeat a felony. `us/sd/sdcl-ch-22-24-age-verification/22-24-69`
+- A website whose regular business includes material harmful to minors must verify that anyone accessing it is 18 or over (ID, bank or card data, or another reliable method) and block minors. Violation is a misdemeanor, a repeat a felony. `us/sd/sdcl-ch-22-24-age-verification/22-24-69`
   - Who: Covered platforms; not search engines, ISPs or cloud providers
   - Law: SDCL ch. 22-24 (age verification, 2025 HB 1053), 22-24-69 · [official text](https://sdlegislature.gov/api/Statutes/22-24-69.html), read 2026-12-29
   - «A covered platform must implement reasonable age verification on the platform to verify the age of any individual who attempts to access material that is harmful to minors»
@@ -96,7 +100,7 @@ Authorities: [South Dakota Attorney General](https://atg.sd.gov/) (attorney gene
 ## breach
 
 - Notify affected residents within 60 days of discovery, unless law enforcement needs delay, or unless after investigation and notice to the attorney general harm is unlikely (document that and keep it three years). `us/sd/sdcl-22-40-19-to-22-40-26-breach/22-40-20`
-  - Who: Any business in the state holding computerized personal or protected information of residents
+  - Who: businesses that own or license computerized personal data of residents; HIPAA and GLBA entities following their federal breach rules are deemed compliant (22-40-26)
   - Law: SDCL 22-40-19 to 22-40-26 (breach of system security), 22-40-20 · [official text](https://sdlegislature.gov/api/Statutes/22-40-20.html), read 2026-12-29
   - «A disclosure under this section shall be made not later than sixty days from the discovery or notification of the breach of system security»
 - Also tell the attorney general by mail or email of any breach affecting more than 250 residents. `us/sd/sdcl-22-40-19-to-22-40-26-breach/22-40-20#2`
@@ -115,6 +119,10 @@ Authorities: [South Dakota Attorney General](https://atg.sd.gov/) (attorney gene
   - Who: Information holders
   - Law: SDCL 22-40-19 to 22-40-26 (breach of system security), 22-40-25 · [official text](https://sdlegislature.gov/api/Statutes/22-40-25.html), read 2026-12-29
   - «the attorney general may bring an action to recover on behalf of the state a civil penalty of not more than ten thousand dollars per day per violation.»
+- Substitute notice (email, website, statewide media) is allowed if cost exceeds $250,000, more than 500,000 people are affected, or contacts are insufficient. `us/sd/data-breach-notification-sdcl-22/22-40-22`
+  - Who: information holders
+  - Law: Data breach notification (SDCL 22-40), 22-40-22 · [official text](https://sdlegislature.gov/api/Statutes/22-40-22.html), read 2026-12-29
+  - «the cost of providing notice would exceed two hundred fifty thousand dollars, that the affected class of persons to be notified exceeds five hundred thousand persons»
 
 ## tracking-notice
 
@@ -122,7 +130,7 @@ Authorities: [South Dakota Attorney General](https://atg.sd.gov/) (attorney gene
   - Who: Anyone recording calls or messages
   - Law: SDCL ch. 23A-35A (Interception), 23A-35A-20 · [official text](https://sdlegislature.gov/api/Statutes/23A-35A-20.html), read 2026-12-29
   - «overhears or records a communication, or aids, authorizes, employs, procures, or permits another to overhear or record, without the consent of either a sender or receiver of the communication»
-  - Note: No state statute requiring a website privacy policy was found.
+  - Note: No general state duty to publish a website privacy policy was found; genetic testing companies must publish one (37-24-60(1)).
 
 ## data-brokers
 
@@ -130,7 +138,11 @@ Authorities: [South Dakota Attorney General](https://atg.sd.gov/) (attorney gene
 
 ## auto-renewal
 
-- No national rule found. No automatic renewal statute found in title 37 or in 2025-2026 bill titles. 37-24-1(14) only refers to the old FTC negative option rule for unordered goods. Other titles were not searched. Looked in: [1](https://sdlegislature.gov/api/Statutes/37.html), [2](https://sdlegislature.gov/api/Statutes/37-24.html), [3](https://sdlegislature.gov/api/Bills/Session/70), [4](https://sdlegislature.gov/api/Bills/Session/71)
+- Telecom contracts of a year or more that renew for more than 60 days need a renewal notice 30 to 60 days before the action date; without it the renewal cannot be enforced. `us/sd/telecommunications-contract/49-31-116`
+  - Who: telecommunications companies only
+  - Law: Telecommunications contract renewal notice (SDCL 49-31-116), 49-31-116 · [official text](https://sdlegislature.gov/api/Statutes/49-31-116.html), read 2026-12-29
+  - «shall give prior written notice to the subscriber of the action that the subscriber must take to avoid automatic renewal»
+  - Note: No general automatic renewal statute was found in title 37 or in 2025-2026 bill titles.
 
 ## memberships
 
@@ -143,11 +155,11 @@ Authorities: [South Dakota Attorney General](https://atg.sd.gov/) (attorney gene
 ## cooling-off
 
 - A door-to-door sale of $25 or more may be cancelled until midnight of the third business day. The seller must give a dated contract or receipt with a bold 10-point statement of the right and also say it aloud. `us/sd/south-dakota-deceptive-trade/37-24-5.3`
-  - Who: Sellers soliciting in person away from their place of business
+  - Who: sellers soliciting in person away from their place of business; excluded: in-shop negotiated sales, written emergency waivers, deals done entirely by mail or phone, requested repair visits, real estate, insurance, securities, and dealer sales of vehicles and farm equipment
   - Law: South Dakota Deceptive Trade Practices and Consumer Protection Act, SDCL ch. 37-24, 37-24-5.3 · [official text](https://sdlegislature.gov/api/Statutes/37-24-5.3.html), read 2026-12-29
   - «YOU, THE BUYER, MAY CANCEL THIS TRANSACTION AT ANY TIME PRIOR TO MIDNIGHT OF THE THIRD BUSINESS DAY AFTER THE DATE OF THIS TRANSACTION.»
 - Door-to-door sale means goods or services of $25 or more, personally solicited, with the buyer agreeing somewhere other than the seller's place of business, even after the buyer invited the visit. `us/sd/south-dakota-deceptive-trade/37-24-5.1`
-  - Who: Sellers, including gyms or course sellers signing people up off premises
+  - Who: sellers, including gyms or course sellers signing people up off premises; excluded: in-shop negotiated sales, written emergency waivers, deals done entirely by mail or phone, requested repair visits, real estate, insurance, securities, and dealer sales of vehicles and farm equipment
   - Law: South Dakota Deceptive Trade Practices and Consumer Protection Act, SDCL ch. 37-24, 37-24-5.1 · [official text](https://sdlegislature.gov/api/Statutes/37-24-5.1.html), read 2026-12-29
   - «any sale, lease, or rental of goods or services with a purchase price of twenty - five dollars or more, whether under single or multiple contracts, in which the seller or his representative personally solicits the sale»
 - After a valid cancellation the door-to-door seller must within ten business days refund all payments, return trade-ins and end any security interest. `us/sd/south-dakota-deceptive-trade/37-24-5.6`
@@ -197,10 +209,10 @@ Authorities: [South Dakota Attorney General](https://atg.sd.gov/) (attorney gene
   - Law: SDCL ch. 37-30A (Telemarketing), 37-30A-14 · [official text](https://sdlegislature.gov/api/Statutes/37-30A-14.html), read 2026-12-29
   - «the recovery of twice the actual damages suffered or five hundred dollars, whichever is greater, as a result of a willful act or practice.»
 - Automatic dialers that deliver recorded sales messages must register with the Public Utilities Commission 10 business days before use. `us/sd/sdcl-ch-37-30-telephone/37-30-25`
-  - Who: Users of automatic dialing systems
+  - Who: users of dialers that call random or sequential numbers with a recorded message; calls requested by the person, to own members and some others are not solicitations
   - Law: SDCL ch. 37-30 (Telephone Solicitation), 37-30-25 · [official text](https://sdlegislature.gov/api/Statutes/37-30-25.html), read 2026-12-29
   - «at least ten business days prior to using the system, register with the public utilities commission»
-- Automatic dialers may not solicit emergency numbers, paging or cellular phones, or unlisted numbers; calls only on weekdays 9 a.m. to 9 p.m. `us/sd/sdcl-ch-37-30-telephone/37-30-27`
+- Automatic dialers may not solicit emergency numbers, paging or cellular phones, or unlisted, unpublished, toll-free or direct inward dial numbers. `us/sd/sdcl-ch-37-30-telephone/37-30-27`
   - Who: Users of automatic dialing systems
   - Law: SDCL ch. 37-30 (Telephone Solicitation), 37-30-27 · [official text](https://sdlegislature.gov/api/Statutes/37-30-27.html), read 2026-12-29
   - «Any paging or cellular phone within the state»
@@ -209,10 +221,26 @@ Authorities: [South Dakota Attorney General](https://atg.sd.gov/) (attorney gene
   - Law: South Dakota Deceptive Trade Practices and Consumer Protection Act, SDCL ch. 37-24, 37-24-6(13) · [official text](https://sdlegislature.gov/api/Statutes/37-24-6.html), read 2026-12-29
   - «does not include in the subject line of such message "ADV:" as the first four characters.»
   - Note: The federal CAN-SPAM Act preempts much state spam law apart from falsity or deception; check before relying on the labelling duty.
-- Recipients, mail providers or the attorney general may recover actual damages or $1,000 per unlawful email, up to $1,000,000 per incident, reduced to $100 with due-care procedures. `us/sd/south-dakota-deceptive-trade/37-24-48`
+- Recipients, mail providers or the attorney general may recover actual damages or $1,000 per unlawful email, up to $1,000,000 per incident; with due-care procedures at most $100 per message and $100,000 per incident. `us/sd/south-dakota-deceptive-trade/37-24-48`
   - Who: Email advertisers
   - Law: South Dakota Deceptive Trade Practices and Consumer Protection Act, SDCL ch. 37-24, 37-24-48 · [official text](https://sdlegislature.gov/api/Statutes/37-24-48.html), read 2026-12-29
   - «Liquidated damages of one thousand dollars for each unsolicited commercial e-mail advertisement transmitted in violation of such section, up to one million dollars per incident.»
+- Misleading caller ID or hiding the origin of a sales call is a deceptive act. `us/sd/deceptive-trade-practices-and/37-24-6(16)`
+  - Who: telephone solicitors
+  - Law: Deceptive Trade Practices and Consumer Protection (SDCL 37-24), 37-24-6(16) · [official text](https://sdlegislature.gov/api/Statutes/37-24-6.html), read 2026-12-29
+  - «Cause misleading information to be transmitted to users of caller identification technologies»
+- Telephone solicitors must obtain the do-not-call register (the national registry may serve as it) and not make unsolicited calls to listed numbers; fines up to $5,000 per offense. `us/sd/telephone-solicitation-do-not/49-31-99`
+  - Who: telephone solicitors calling residential subscribers
+  - Law: Telephone solicitation do-not-call register (SDCL 49-31), 49-31-99 · [official text](https://sdlegislature.gov/api/Statutes/49-31-99.html), read 2026-12-29
+  - «No telephone solicitor may make an unsolicited telephone call to any number listed on the register.»
+- The fine for breaking the do-not-call rules is up to $5,000 per offense; a call within 30 days of receiving a register that newly lists the number is excused. `us/sd/telephone-solicitation-do-not/49-31-108`
+  - Who: telephone solicitors
+  - Law: Telephone solicitation do-not-call register (SDCL 49-31), 49-31-108 · [official text](https://sdlegislature.gov/api/Statutes/49-31-108.html), read 2026-12-29
+  - «civil fine of not more than five thousand dollars for each offense»
+- Automatic dialers may solicit only on weekdays from 9 a.m. to 9 p.m. South Dakota time and must hang up within 20 seconds after the other side does. `us/sd/automatic-telephone-dialing-sdcl/37-30-28`
+  - Who: users of automatic dialing systems
+  - Law: Automatic telephone dialing (SDCL 37-30), 37-30-28 · [official text](https://sdlegislature.gov/api/Statutes/37-30-28.html), read 2026-12-29
+  - «except weekdays between 9 a.m. and 9 p.m., according to the time in this state»
 - *Opinion, not law.* Does federal CAN-SPAM leave state spam rules such as subject-line labels enforceable? Roger A. Ford (University of New Hampshire School of Law (faculty; written as a student Comment), 2005-01-01): CAN-SPAM preempts most broader state spam laws; what survives are falsity and deception bans, read broadly, and state enforcement methods. A bare labelling duty should not be assumed enforceable. [Preemption of State Spam Laws by the Federal CAN-SPAM Act](https://scholars.unh.edu/law_facpub/133/)
 
 ## consumer-act
@@ -237,7 +265,19 @@ Authorities: [South Dakota Attorney General](https://atg.sd.gov/) (attorney gene
   - Who: All claimants
   - Law: South Dakota Deceptive Trade Practices and Consumer Protection Act, SDCL ch. 37-24, 37-24-33 · [official text](https://sdlegislature.gov/api/Statutes/37-24-33.html), read 2026-12-29
   - «No action under this chapter may be brought more than four years after the occurrence or discovery of the conduct which is the subject of the action.»
+- Unordered goods delivered to someone are an unconditional gift; no payment or return is due. `us/sd/deceptive-trade-practices-and/37-24-2`
+  - Who: senders of merchandise; misdeliveries and good-faith substitutions excluded
+  - Law: Deceptive Trade Practices and Consumer Protection (SDCL 37-24), 37-24-2 · [official text](https://sdlegislature.gov/api/Statutes/37-24-2.html), read 2026-12-29
+  - «Such unordered merchandise shall be deemed an unconditional gift to the recipient»
+- Billing or invoicing for property or services that were not ordered is a deceptive act. `us/sd/deceptive-trade-practices-and/37-24-6(6)`
+  - Who: all businesses
+  - Law: Deceptive Trade Practices and Consumer Protection (SDCL 37-24), 37-24-6(6) · [official text](https://sdlegislature.gov/api/Statutes/37-24-6.html), read 2026-12-29
+  - «mailed any bill or invoice for unordered property or unordered service provided»
 
 ## ai
 
-- No national rule found. No chatbot or automated decision law for consumers: SB 168 (chatbots and minors) deferred, SB 170 (chatbot notice) tabled, HB 1144 (AI therapy) withdrawn. SB 41 (2026) added a crime on digitally fabricated images of people. Looked in: [1](https://sdlegislature.gov/api/Bills/Session/70), [2](https://sdlegislature.gov/api/Bills/Session/71), [3](https://sdlegislature.gov/api/Bills/ActionLog/26551)
+- Since 1 July 2026 it is a felony to create or distribute, without consent and to harm or for self-gratification, fabricated images or video showing an identifiable person nude or in sexual conduct. `us/sd/sb-41-2026-invasion-of-privacy/22-21-4(3)`
+  - Who: anyone, including users of image generators
+  - Law: SB 41 (2026), invasion of privacy, 22-21-4(3) · [official text](https://sdlegislature.gov/api/Documents/306427.html), read 2026-12-29
+  - «Knowingly and intentionally create, disclose, disseminate, distribute, or sell, by any means, digitally fabricated material»
+  - Note: No chatbot or automated decision law for consumers passed: SB 168 (chatbots and minors) deferred, SB 170 (chatbot notice) tabled, HB 1144 (AI therapy) did not pass.

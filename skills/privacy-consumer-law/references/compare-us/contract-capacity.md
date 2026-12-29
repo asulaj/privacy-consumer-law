@@ -10,6 +10,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Alabama](../us/al.md) | An unemancipated 18-year-old of sound mind can make a binding contract and cannot undo it for minority. | Anyone contracting with 18-year-olds | Ala. Code 26-1-1(f) |
 | [Alaska](../us/ak.md) | Majority is at 18, unless statute says otherwise. | Everyone | 25.20.010 |
 | [Alaska](../us/ak.md) | A person also arrives at majority on lawful marriage. | Married minors | 25.20.020 |
+| [Alaska](../us/ak.md) | A minor living apart and managing their own money may consent to medical and dental care; some other medical consents by minors are also valid. | health and telehealth providers | 25.20.025 |
 | [Arizona](../us/az.md) | An adult is a person who has attained 18; a minor is under 18. | All statutes unless context requires otherwise | 1-215(3) and (21) |
 | [Arizona](../us/az.md) | A minor married to an adult can contract and cannot void the contract for minority. | Married minors | 44-131(B) |
 | [Arkansas](../us/ar.md) | Eighteen is the age of majority for all purposes; alcohol, tobacco and vapor products stay at 21. | everyone | Ark. Code § 9-25-101 |
@@ -72,6 +73,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Oklahoma](../us/ok.md) | Minors are persons under 18. | everyone | 15 O.S. § 13 |
 | [Oklahoma](../us/ok.md) | A minor may disaffirm a contract before majority or within one year after. Motor vehicle repair or equipment paid for by a 16-17 year old requires restoring the consideration. | contracts with minors | 15 O.S. § 19 |
 | [Oklahoma](../us/ok.md) | A minor cannot disaffirm a contract to pay the reasonable value of necessaries when not under the care of a parent or guardian able to provide them. | contracts with minors | 15 O.S. § 20 |
+| [Oklahoma](../us/ok.md) | A minor cannot make a contract about real property, or about personal property not in their immediate possession or control, and cannot delegate power, unless a law specially allows it. | contracts with minors under 18 | 15 O.S. § 17 |
 | [Oregon](../us/or.md) | Age of majority is 18; a married person is also treated as of age. | Contracts with individuals | ORS 109.621, 109.625 |
 | [Oregon](../us/or.md) | A court may emancipate a minor of 16 or older, who then counts as an adult for contracting. | Minors aged 16 or older with a court judgment of emancipation | ORS 419B.552(1)(a) |
 | [Pennsylvania](../us/pa.md) | At 18 a person may make binding contracts and cannot use minority as a defence. | Individuals 18 and older | 5101(a) |

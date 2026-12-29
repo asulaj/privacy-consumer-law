@@ -6,10 +6,11 @@ Authorities: [Alaska Department of Law, Consumer Protection Unit](https://law.al
 
 **What surprises here**
 
-- No comprehensive privacy law, but breach duties reach paper records and genetic data carries a $5,000 or $100,000 private claim.
-- Consumer act: treble damages or $500 per act, and a losing plaintiff owes the defendant fees even without frivolity.
-- Free trials and opt-out plans need express verifiable consent; 30 days after a trial to get money back.
-- Door-to-door sales (including by phone) from $10 can be revoked within five business days.
+- No comprehensive privacy law. Breach duties reach paper records; genetic data carries a $5,000 or $100,000 private claim; Social Security numbers and card receipts are restricted.
+- Consumer act: treble damages or $500 per act; a losing plaintiff owes the defendant fees even if the suit was not frivolous; waivers are void.
+- Free trials and opt-out plans need express verifiable consent; 30 days after a trial to get money back. No general auto-renewal law.
+- Door-to-door sales, including by phone, from $10 can be revoked within five business days. Telephone sellers register 30 days ahead.
+- No 2025-2026 social media, app store, chatbot or privacy act passed.
 
 ## enforcer
 
@@ -24,15 +25,31 @@ Authorities: [Alaska Department of Law, Consumer Protection Unit](https://law.al
 
 ## sensitive-data
 
+- Businesses may not request or collect a social security number unless an exception applies (e.g. authorised by law). `us/ak/alaska-personal-information/45.48.410`
+  - Who: Anyone doing business in the state
+  - Law: Alaska Personal Information Protection Act, AS 45.48, 45.48.410 · [official text](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.48&secEnd=45.48), read 2026-12-29
+  - «A person who does business in the state, including the business of government, may not request or collect from an individual the individual's social security number.»
 - Collecting a DNA sample, analysing, retaining or disclosing results needs prior informed written consent; sample and results belong to the person. `us/ak/as-18-13-genetic-privacy/18.13.010`
   - Who: Any person; law enforcement, paternity, newborn screening and emergencies excepted
   - Law: AS 18.13 (Genetic Privacy), 18.13.010 · [official text](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=18.13&secEnd=18.13), read 2026-12-29
   - «unless the person has first obtained the informed and written consent of the person, or the person's legal guardian or authorized representative, for the collection, analysis, retention, or disclosure»
-- Genetic privacy violations give a private action: actual damages plus $5,000, or $100,000 if the violator profited. `us/ak/as-18-13-genetic-privacy/18.13.020`
+- A person whose DNA is collected, analysed, kept or disclosed unlawfully may sue for actual damages plus $5,000, or $100,000 if the violator profited. Knowing violations are also a class A misdemeanor. `us/ak/as-18-13-genetic-privacy/18.13.020`
   - Who: Private persons
   - Law: AS 18.13 (Genetic Privacy), 18.13.020 · [official text](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=18.13&secEnd=18.13), read 2026-12-29
   - «liable to the person for damages in the amount of $5,000 or, if the violation resulted in profit or monetary gain to the violator, $100,000.»
-- *Opinion, not law.* Does Alaska's property interest in genetic information give people a real, enforceable right? Jessica L. Roberts (law professor, 2018-01-01): Alaska is one of five states making genetic data the person's property; in Cole v. Gene by Gene that interest supported standing. She argues for limited exclusion, access and commercialisation entitlements rather than full ownership. [Progressive Genetic Ownership (93 Notre Dame L. Rev. 1105)](https://ndlawreview.org/wp-content/uploads/2018/03/Roberts-05.pdf)
+- Do not publish Social Security numbers, print them on access cards or mail, or require them over unsecured connections or as sole website login; do not sell or disclose them outside the listed exceptions. `us/ak/alaska-personal-information/45.48.400-45.48.430`
+  - Who: anyone, with exceptions for legal requirements, GLBA, FCRA, fraud checks and employment
+  - Law: Alaska Personal Information Protection Act, 45.48.400-45.48.430 · [official text](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.48&secEnd=45.48), read 2026-12-29
+  - «intentionally communicate or otherwise make available to the general public an individual's social security number»
+- Knowing violations of the Social Security number rules cost up to $3,000 to the state, and the individual can sue for actual economic damages and full attorney fees. `us/ak/alaska-personal-information/45.48.480`
+  - Who: anyone
+  - Law: Alaska Personal Information Protection Act, 45.48.480 · [official text](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.48&secEnd=45.48), read 2026-12-29
+  - «A person who knowingly violates AS 45.48.400»
+- Electronically printed card receipts may show only the last four digits and no expiry date; knowing violations carry up to $3,000 and private damages. `us/ak/alaska-personal-information/45.48.750`
+  - Who: businesses accepting cards
+  - Law: Alaska Personal Information Protection Act, 45.48.750 · [official text](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.48&secEnd=45.48), read 2026-12-29
+  - «may not print more than the last four digits of the card number or the expiration date on any receipt»
+- *Opinion, not law.* Does Alaska's property interest in genetic information give people a real, enforceable right? Jessica L. Roberts (law professor, 2018-01-01): As of 2018 she counted Alaska among five states treating genetic data as the person’s property, noted that in Cole v. Gene by Gene that interest supported standing, and argued for limited rights such as exclusion and access rather than full ownership. [Progressive Genetic Ownership (93 Notre Dame L. Rev. 1105)](https://ndlawreview.org/wp-content/uploads/2018/03/Roberts-05.pdf)
 
 ## minors-privacy
 
@@ -40,7 +57,7 @@ Authorities: [Alaska Department of Law, Consumer Protection Unit](https://law.al
 
 ## minors-online
 
-- No national rule found. No social media, app store, age verification or design code law in the passed list; HJR 28 only supports a federal bill. Looked in: [1](https://www.akleg.gov/basis/Bill/Passed/34)
+- No national rule found. No social media, app store, age verification or design code law passed. HB 47 (age checks for minors on social media) passed the House and stayed in Senate Judiciary; HJR 28 only supports a federal bill. Looked in: [1](https://www.akleg.gov/basis/Bill/Passed/34)
 
 ## contract-capacity
 
@@ -53,6 +70,10 @@ Authorities: [Alaska Department of Law, Consumer Protection Unit](https://law.al
   - Law: AS 25.20.020, 25.20.020 · [official text](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=25.20&secEnd=25.20), read 2026-12-29
   - «A person arrives at the age of majority upon being married according to law.»
   - Note: No statute on cancellation of a minor's contract was found in the chapter read; common law governs.
+- A minor living apart and managing their own money may consent to medical and dental care; some other medical consents by minors are also valid. `us/ak/examination-and-treatment-of/25.20.025`
+  - Who: health and telehealth providers
+  - Law: Examination and treatment of minors (AS 25.20.025), 25.20.025 · [official text](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=25.20&secEnd=25.20), read 2026-12-29
+  - «a minor who is living apart from the minor's parents or legal guardian and who is managing the minor's own financial affairs»
 
 ## biometrics
 
@@ -60,10 +81,7 @@ Authorities: [Alaska Department of Law, Consumer Protection Unit](https://law.al
 
 ## assessments-officer
 
-- Businesses must adopt written policies for destroying records with personal information and take reasonable measures on disposal. `us/ak/alaska-personal-information/45.48.530`
-  - Who: Businesses and government agencies
-  - Law: Alaska Personal Information Protection Act, AS 45.48, 45.48.530 · [official text](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.48&secEnd=45.48), read 2026-12-29
-  - «A business or governmental agency shall adopt written policies and procedures that relate to the adequate destruction and proper disposal of records containing personal information»
+- No national rule found. No duty to appoint a privacy officer or run privacy assessments found. Looked in: [1](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.48&secEnd=45.48), [2](https://www.akleg.gov/basis/Bill/Passed/34)
 
 ## opt-out-signals
 
@@ -96,19 +114,27 @@ Authorities: [Alaska Department of Law, Consumer Protection Unit](https://law.al
   - Who: Information collectors
   - Law: Alaska Personal Information Protection Act, AS 45.48, 45.48.080(b) · [official text](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.48&secEnd=45.48), read 2026-12-29
   - «a civil penalty of up to $500 for each state resident who was not notified under AS 45.48.010 — 45.48.090, except that the total civil penalty may not exceed $50,000»
+- Businesses must take reasonable measures when disposing of records with personal information and have written disposal policies. GLBA-compliant businesses and FCRA-covered disposal are exempt. `us/ak/alaska-personal-information/45.48.530`
+  - Who: Businesses and government agencies
+  - Law: Alaska Personal Information Protection Act, AS 45.48, 45.48.530 · [official text](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.48&secEnd=45.48), read 2026-12-29
+  - «A business or governmental agency shall adopt written policies and procedures that relate to the adequate destruction and proper disposal of records containing personal information»
+- A business that only holds data for another must tell the data owner immediately after discovering a breach, and cooperate. `us/ak/alaska-personal-information/45.48.070`
+  - Who: vendors and service providers
+  - Law: Alaska Personal Information Protection Act, 45.48.070 · [official text](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.48&secEnd=45.48), read 2026-12-29
+  - «immediately after the information recipient discovers the breach, the information recipient shall notify the information distributor»
+- Notice goes by mail, or electronically where that is the main way of communicating. Substitute notice is allowed if cost exceeds $150,000, more than 300,000 residents are affected, or contacts are insufficient. `us/ak/alaska-personal-information/45.48.030`
+  - Who: information collectors
+  - Law: Alaska Personal Information Protection Act, 45.48.030 · [official text](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.48&secEnd=45.48), read 2026-12-29
+  - «the cost of providing notice would exceed $150,000, that the affected class of state residents to be notified exceeds 300,000»
 
 ## tracking-notice
 
-- Businesses may not request or collect a social security number unless an exception applies (e.g. authorised by law). `us/ak/alaska-personal-information/45.48.410`
-  - Who: Anyone doing business in the state
-  - Law: Alaska Personal Information Protection Act, AS 45.48, 45.48.410 · [official text](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.48&secEnd=45.48), read 2026-12-29
-  - «A person who does business in the state, including the business of government, may not request or collect from an individual the individual's social security number.»
 - Recording an oral conversation with a device without the consent of one party is eavesdropping (one-party consent); using or publishing what was so obtained is also barred. `us/ak/as-42-20-eavesdropping-and/42.20.310`
   - Who: Anyone recording conversations
   - Law: AS 42.20 (eavesdropping and communications), 42.20.310 · [official text](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=42.20&secEnd=42.20), read 2026-12-29
   - «use an eavesdropping device to hear or record all or any part of an oral conversation without the consent of a party to the conversation;»
   - Note: 42.20.300(b) covers interception of communications without a party's authority. No state duty to publish a website privacy policy was found.
-- Spyware that reads which site an Alaska user views to pop up ads over it is a deceptive practice; cookies and the site's own software are excluded. `us/ak/as-45-45-trade-practices/45.45.792`
+- Using spyware to show pop-up ads triggered by another business’s brand or website, bought by someone other than the brand owner or its licensees, is a deceptive practice. Cookies are not spyware. `us/ak/as-45-45-trade-practices/45.45.792`
   - Who: Anyone not owner of the computer using pop-up spyware
   - Law: AS 45.45 (trade practices), 45.45.792 · [official text](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.45&secEnd=45.45), read 2026-12-29
   - «It is unlawful for a person who is not the owner or authorized user of a computer to engage in deceptive acts or practices described in this subsection using spyware.»
@@ -129,7 +155,7 @@ Authorities: [Alaska Department of Law, Consumer Protection Unit](https://law.al
   - Law: AS 45.45 (trade practices), 45.45.920(d) · [official text](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.45&secEnd=45.45), read 2026-12-29
   - «within 30 days after the free trial period ends, return the goods or cancel the services for a full refund of the charges, if any, or a partial refund for the unused portion»
 - Opt-out marketing (charge unless the buyer says no) needs express verifiable consent after disclosing terms, charge date and how to avoid it; the seller bears the burden of proof. `us/ak/as-45-45-trade-practices/45.45.930(b)-(c)`
-  - Who: Sellers using opt-out plans; not FTC-compliant prenotification plans
+  - Who: sellers using opt-out plans; excludes registered telephone sellers that comply with AS 45.63 and FTC-compliant prenotification plans
   - Law: AS 45.45 (trade practices), 45.45.930(b)-(c) · [official text](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.45&secEnd=45.45), read 2026-12-29
   - «A seller who charges a buyer for goods or services under an opt-out marketing plan has the burden of proving that the buyer provided the express verifiable consent»
 
@@ -140,7 +166,7 @@ Authorities: [Alaska Department of Law, Consumer Protection Unit](https://law.al
 ## cooling-off
 
 - A door-to-door sale of $10 or more can be revoked within five business days; the seller must give written notice of that right at the sale. "Personally" solicited includes by telephone. `us/ak/as-45-02-350-sale-by-door-to/45.02.350(a)-(d)`
-  - Who: Door-to-door and telephone solicitors
+  - Who: door-to-door and telephone solicitors; excluded: in-shop negotiated sales, buyer-initiated emergencies, sales entirely by mail, requested repair visits, sales at the buyer’s business
   - Law: AS 45.02.350 (sale by door-to-door solicitation), 45.02.350(a), (d) · [official text](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.02.350&secEnd=45.02.350), read 2026-12-29
   - «the purchaser may revoke the offer to buy within five business days of entering into the contract, and that the seller, at the time of the sale, give the purchaser written notice of the right to revoke.»
 - Buyers from telephone sellers may return goods, or cancel unprovided services, within seven days for refund, credit or replacement. `us/ak/as-45-63-solicitations-by/45.63.030(a)`
@@ -177,6 +203,14 @@ Authorities: [Alaska Department of Law, Consumer Protection Unit](https://law.al
   - Who: Senders of such email
   - Law: Alaska Unfair Trade Practices and Consumer Protection Act, AS 45.50.471-45.50.561, 45.50.479 · [official text](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.50&secEnd=45.50), read 2026-12-29
   - «unless the subject line of the advertisement contains “ADV:ADLT” as the first eight characters.»
+- Anyone making substantially the same telephone offer to two or more people must register with the Department of Law 30 days before the campaign. `us/ak/telephonic-solicitations-as-45-63/45.63.010(a)`
+  - Who: telephone sellers (many exemptions in AS 45.63.080); “telephonic means” includes electronic messages and mailers asking people to contact the seller
+  - Law: Telephonic Solicitations (AS 45.63), 45.63.010(a) · [official text](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.63&secEnd=45.63), read 2026-12-29
+  - «unless the telephone seller is registered with the Department of Law at least 30 days before the solicitation campaign»
+- Registered telephone sellers must say name, number, who they represent and that it is a sales call within 15 seconds, and hang up if the person is not interested. `us/ak/telephonic-solicitations-as-45-63/45.63.045(a)-(b)`
+  - Who: telephone sellers
+  - Law: Telephonic Solicitations (AS 45.63), 45.63.045(a)-(b) · [official text](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.63&secEnd=45.63), read 2026-12-29
+  - «within the first 15 seconds of a call and in a clear and conspicuous manner, disclose the registered seller»
 
 ## consumer-act
 
@@ -204,6 +238,22 @@ Authorities: [Alaska Department of Law, Consumer Protection Unit](https://law.al
   - Who: All businesses
   - Law: Alaska Unfair Trade Practices and Consumer Protection Act, AS 45.50.471-45.50.561, 45.50.551(b) · [official text](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.50&secEnd=45.50), read 2026-12-29
   - «a civil penalty of not less than $1,000 and not more than $25,000 for each violation.»
+- Omitting or concealing a material fact, intending others to rely on it, in a sale or advertisement is unlawful even if nobody was actually misled. `us/ak/alaska-unfair-trade-practices/45.50.471(b)(12)`
+  - Who: all businesses
+  - Law: Alaska Unfair Trade Practices and Consumer Protection Act, 45.50.471(b)(12) · [official text](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.50&secEnd=45.50), read 2026-12-29
+  - «with intent that others rely upon the concealment, suppression, or omission»
+- A consumer cannot waive the protections of the consumer protection act; any waiver is void. `us/ak/alaska-unfair-trade-practices/45.50.542`
+  - Who: all businesses
+  - Law: Alaska Unfair Trade Practices and Consumer Protection Act, 45.50.542 · [official text](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.50&secEnd=45.50), read 2026-12-29
+  - «is contrary to public policy and is unenforceable and void»
+- The act does not reach insurance-code and certain banking-code conduct (except between a bank and its customers), or media that publish an ad without knowing it is false. Other state-regulated conduct is exempt only in limited cases. `us/ak/alaska-unfair-trade-practices/45.50.481`
+  - Who: regulated industries and publishers
+  - Law: Alaska Unfair Trade Practices and Consumer Protection Act, 45.50.481 · [official text](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.50&secEnd=45.50), read 2026-12-29
+  - «an act or transaction regulated under AS 21.36 or AS 06.05»
+- Sending unordered merchandise as part of a sales offer is banned; the recipient may keep it as a gift. `us/ak/unsolicited-merchandise-as-45-45/45.45.105`
+  - Who: sellers
+  - Law: Unsolicited merchandise (AS 45.45.105), 45.45.105 · [official text](https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.45&secEnd=45.45), read 2026-12-29
+  - «Unsolicited merchandise received shall be considered an unconditional gift to the recipient»
 
 ## ai
 

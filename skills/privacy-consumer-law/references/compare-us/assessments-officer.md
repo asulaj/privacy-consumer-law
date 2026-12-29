@@ -7,7 +7,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | Place | Rule | Who | Article |
 |---|---|---|---|
 | [Alabama](../us/al.md) | no national rule found | | |
-| [Alaska](../us/ak.md) | Businesses must adopt written policies for destroying records with personal information and take reasonable measures on disposal. | Businesses and government agencies | 45.48.530 |
+| [Alaska](../us/ak.md) | no national rule found | | |
 | [Arizona](../us/az.md) | no national rule found | | |
 | [Arkansas](../us/ar.md) | no national rule found | | |
 | [California](../us/ca.md) | Businesses that buy, receive, sell or share data of 10,000,000+ consumers in a year must publish, by 1 July each year, how many requests they got, granted and refused, and how fast they answered. | CCPA businesses | 11 CCR 7102 |

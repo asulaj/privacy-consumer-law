@@ -15,11 +15,11 @@
   }
  ],
  "summary": [
-  "Comprehensive privacy law (SB 546) adopted 20 March 2026, applies from 1 January 2027: 100,000 consumers, or 25,000 plus over 50% revenue from data sales; AG only, 30-day cure with no sunset.",
-  "No universal opt-out signal duty, no data broker registry, no general chatbot or minors social media law located.",
+  "Comprehensive privacy law (SB 546), signed 20 March 2026, applies from 1 January 2027: 100,000 consumers, or 25,000 plus over 50% revenue from data sales; AG only, 30-day cure with no sunset.",
+  "No opt-out signal duty, data broker registry, app store age law, or chatbot or minors social media law located.",
   "Gyms (health spas) must register, bond, give a 3-day cancellation right and cap contracts at 36 months.",
-  "Gift cards: 60 months minimum. Card surcharges capped at 2%. Sales calls/texts with automation need written consent.",
-  "Adulthood at 18; minors may disaffirm up to one year after."
+  "Gift cards: 60 months minimum. Card surcharges capped at 2%. Automated sales calls and texts need written consent, with many exemptions.",
+  "Adulthood at 18; minors may disaffirm up to one year after, and cannot contract about property not in their hands."
  ],
  "entries": [
   {
@@ -71,6 +71,18 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "enforcer",
+   "rule": "A violator found liable in a civil action, or who wilfully breaks a court order under the Act, pays a civil penalty of up to $10,000 per violation. A criminal conviction is a felony, with prison, a fine up to $5,000, or both.",
+   "applies_to": "any business in a consumer transaction",
+   "law": "Oklahoma Consumer Protection Act",
+   "article": "15 O.S. § 761.1(C), (E)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os15.pdf",
+   "quote": "shall forfeit and pay a civil penalty of not more than Ten Thousand Dollars ($10,000.00) per violation",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "comprehensive-privacy",
    "rule": "Applies from January 1, 2027 to businesses that in a calendar year control or process data of 100,000 consumers, or 25,000 consumers and get over 50% of gross revenue from selling personal data.",
    "applies_to": "businesses in or targeting Oklahoma",
@@ -84,10 +96,10 @@
   },
   {
    "topic": "comprehensive-privacy",
-   "rule": "Exempt: state agencies and political subdivisions, GLBA financial institutions and data, HIPAA covered entities and business associates, nonprofits and higher education.",
+   "rule": "Exempt: state bodies, GLBA institutions and data, HIPAA covered entities and business associates, nonprofits and higher education. Also exempt as data: protected health information and health records, FCRA and FERPA data, and data about job applicants, employees and contractors used in that role.",
    "applies_to": "exempt entities",
    "law": "SB 546 (2026), Oklahoma data privacy act (75A O.S. §§ 300-320)",
-   "article": "§ 314(B)",
+   "article": "§§ 314(B), 315",
    "status": "adopted, applies 2027-01-01",
    "source": "official",
    "url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB546%20ENR.PDF",
@@ -191,6 +203,42 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "comprehensive-privacy",
+   "rule": "“Sale” means exchange of personal data for money only. Sharing with processors or affiliates, to provide a requested service, at the consumer’s direction, or in a merger is not a sale.",
+   "applies_to": "controllers and processors over the thresholds",
+   "law": "SB 546 (2026), Oklahoma data privacy act (75A O.S. §§ 300-320)",
+   "article": "§ 300(28)",
+   "status": "adopted, applies 2027-01-01",
+   "source": "official",
+   "url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB546%20ENR.PDF",
+   "quote": "“Sale of personal data” means the exchange of personal data for monetary consideration by the controller to a third party.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "Do not deny service or change price or quality because someone used a right. Different prices stay allowed for opt-outs and for voluntary loyalty, rewards, premium, discount or club card programmes.",
+   "applies_to": "controllers and processors over the thresholds",
+   "law": "SB 546 (2026), Oklahoma data privacy act (75A O.S. §§ 300-320)",
+   "article": "§ 306(B)(3), (D)",
+   "status": "adopted, applies 2027-01-01",
+   "source": "official",
+   "url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB546%20ENR.PDF",
+   "quote": "a consumer’s voluntary participation in a bona fide loyalty, rewards, premium features, discounts, or club card program",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "A contract term that waives or limits the consumer’s rights to access, correct, delete, port, opt out or appeal is void.",
+   "applies_to": "controllers and processors over the thresholds",
+   "law": "SB 546 (2026), Oklahoma data privacy act (75A O.S. §§ 300-320)",
+   "article": "§ 304",
+   "status": "adopted, applies 2027-01-01",
+   "source": "official",
+   "url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB546%20ENR.PDF",
+   "quote": "Any provision of a contract or agreement that waives or limits a consumer right described by Section 2, 3, or 4 of this act",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "sensitive-data",
    "rule": "Sensitive data: racial or ethnic origin, religion, health diagnosis, sexual orientation, citizenship or immigration status, genetic or biometric data for identification, known child data, precise geolocation.",
    "applies_to": "controllers and processors over the thresholds",
@@ -227,6 +275,19 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "sensitive-data",
+   "rule": "Employers must not publicly display employees’ Social Security numbers, print them on access cards or mailed material, or require sending them online without a secure connection or encryption.",
+   "applies_to": "private employers in Oklahoma",
+   "law": "Employer Social Security number law",
+   "article": "40 O.S. § 173.1",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os40.pdf",
+   "quote": "require an employee to transmit their social security number over the Internet, unless the connection is secure or the social security number is encrypted",
+   "read": "2026-12-29",
+   "note": "Uses required by state or federal law, internal administration, and uses the employee allows in writing remain possible."
+  },
+  {
    "topic": "minors-privacy",
    "rule": "A child is under 13. Known child data is sensitive data processed under COPPA; COPPA verifiable parental consent satisfies parental consent. The act gives teens no extra protection.",
    "applies_to": "controllers and processors over the thresholds",
@@ -240,15 +301,16 @@
   },
   {
    "topic": "minors-online",
-   "rule": "Commercial sites with a substantial portion of material harmful to minors are liable to minors unless they use reasonable age verification; they must also let internet subscribers ask to block access.",
-   "applies_to": "commercial entities publishing material harmful to minors",
+   "rule": "A commercial site where over a third of material is harmful to minors must let internet or mobile subscribers ask to have it blocked. A minor can sue if it does not, or lets a minor in after the request. Age verification (18+) protects against liability for allowing access.",
+   "applies_to": "commercial entities publishing material harmful to minors; news organisations and mere internet, search and cloud providers excepted",
    "law": "15 O.S. §§ 791-791.4",
    "article": "15 O.S. § 791.2",
    "status": "in force",
    "source": "official",
    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os15.pdf",
    "quote": "A commercial entity shall not be held liable for allowing access to its website if the entity performs reasonable age verification methods",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "§ 791.2(H)-(I): identifying data from age checks must not be kept. The Attorney General may seek an injunction (§ 791.3). The section states no stand-alone duty to verify age."
   },
   {
    "topic": "minors-online",
@@ -299,6 +361,18 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "contract-capacity",
+   "rule": "A minor cannot make a contract about real property, or about personal property not in their immediate possession or control, and cannot delegate power, unless a law specially allows it.",
+   "applies_to": "contracts with minors under 18",
+   "law": "Oklahoma contract law",
+   "article": "15 O.S. § 17",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os15.pdf",
+   "quote": "nor make a contract relating to real property, or any interest therein, or relating to any personal property not in his immediate possession or control",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "biometrics",
    "rule": "Biometric data is generated by automatic measurements and used to identify; photos, audio and video are excluded unless used to identify someone. No separate biometric statute for private businesses was located.",
    "applies_to": "controllers and processors over the thresholds",
@@ -336,7 +410,7 @@
   },
   {
    "topic": "tracking-notice",
-   "rule": "Interception is lawful when one party consents, unless for a criminal act; willful interception otherwise is a felony.",
+   "rule": "A party to a conversation, or one with a party’s prior consent, may record it, unless the purpose is a criminal act. Otherwise wilful interception is a felony, fined at least $5,000 or prison.",
    "applies_to": "everyone recording or intercepting communications",
    "law": "Security of Communications Act",
    "article": "13 O.S. §§ 176.3, 176.4(5)",
@@ -344,6 +418,18 @@
    "source": "official",
    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os13.pdf",
    "quote": "when such person is a party to the communication or when one of the parties to the communication has given prior consent to such interception",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "Employers may not demand passwords to, or make staff or applicants open, their personal private social media, or punish refusal (work systems and investigations excepted). The person may sue within 6 months for an injunction and $500 per violation.",
+   "applies_to": "employers in Oklahoma",
+   "law": "Employee social media law",
+   "article": "40 O.S. § 173.2",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os40.pdf",
+   "quote": "Require an employee or prospective employee to disclose a user name and password or other means of authentication for accessing a personal online social media account",
    "read": "2026-12-29"
   },
   {
@@ -372,7 +458,7 @@
   },
   {
    "topic": "breach",
-   "rule": "Personal information includes name plus SSN, government ID, account or card data with codes, unique electronic identifier with codes, or unique biometric data used to authenticate. Amendments apply from January 1, 2026.",
+   "rule": "Personal information is first name or initial and last name plus: SSN; government ID number; account or card number with its code or password; electronic identifier with codes giving account access; or unique biometric data. Applies to breaches from January 1, 2026.",
    "applies_to": "any entity",
    "law": "Security Breach Notification Act",
    "article": "24 O.S. § 162(6)",
@@ -380,11 +466,12 @@
    "source": "official",
    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os24.pdf",
    "quote": "unique biometric data such as a fingerprint, retina or iris image",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Health or medical data, and a username with password alone, are not listed. Publicly available information is excluded."
   },
   {
    "topic": "breach",
-   "rule": "Reasonable safeguards plus notice bar civil penalties; without safeguards but with notice, actual damages plus $75,000; otherwise up to $150,000 per breach. Only AG or district attorney sue.",
+   "rule": "Reasonable safeguards plus notice: no civil penalty. Notice without safeguards: actual damages plus a $75,000 civil penalty. Otherwise actual damages and up to $150,000 per breach. Only the AG or district attorney sue (state financial institutions: their regulator).",
    "applies_to": "any entity",
    "law": "Security Breach Notification Act",
    "article": "24 O.S. § 165",
@@ -392,6 +479,30 @@
    "source": "official",
    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os24.pdf",
    "quote": "An individual or entity that uses reasonable safeguards and provides notice as required by Section 163 or 164 of this title shall not be subject to civil penalties",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "A provider that keeps personal data it does not own must tell the owner or licensee as soon as practicable after determining a breach.",
+   "applies_to": "any service provider holding others’ data",
+   "law": "Security Breach Notification Act",
+   "article": "24 O.S. § 163(C)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os24.pdf",
+   "quote": "shall provide notice to the owner or licensee of the information of any breach of the security of the system as soon as practicable following determination",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "Entities that notify under HIPAA, GLBA, the Oklahoma Hospital Cybersecurity Protection Act or their federal regulator’s rules count as compliant for residents, but must still notify the Attorney General.",
+   "applies_to": "HIPAA, GLBA and federally regulated entities",
+   "law": "Security Breach Notification Act",
+   "article": "24 O.S. § 164(B)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os24.pdf",
+   "quote": "shall be deemed to be in compliance with the notification requirements of subsection A or B of Section 163 of this title if such entities provide notice to the Attorney General",
    "read": "2026-12-29"
   },
   {
@@ -420,8 +531,8 @@
   },
   {
    "topic": "memberships",
-   "rule": "Health spas must register each location with the Administrator of Consumer Credit and post a bond or letter of credit ($30,000 to $70,000) before taking initiation or prepaid fees over $50.",
-   "applies_to": "health spas (gyms); excludes nonprofits, member-owned clubs, self-defense, aerobics/toning-only and fee-free month-to-month-only facilities",
+   "rule": "Register each location with the Administrator of Consumer Credit before offering or advertising. Before signing membership contracts, or taking initiation or prepaid fees over $50, file a bond or letter of credit: $30,000 up to 500 contracts over six months, rising to $70,000.",
+   "applies_to": "health spas (gyms, fitness clubs); excludes nonprofits, member-owned clubs, self-defence schools, government and nonprofit school facilities, aerobics or toning only, and month-to-month only with no sign-up, processing, cancellation or service fees",
    "law": "Oklahoma Health Spa Act",
    "article": "59 O.S. §§ 2002, 2007",
    "status": "in force",
@@ -432,20 +543,21 @@
   },
   {
    "topic": "memberships",
-   "rule": "Contracts must allow cancellation within 3 business days with full refund, and on relocation or closure without facilities within 8 miles, death, or disability of 30 days or more; refunds within 30 days.",
-   "applies_to": "health spas (gyms); excludes nonprofits, member-owned clubs, self-defense, aerobics/toning-only and fee-free month-to-month-only facilities",
+   "rule": "Prepaid or instalment contracts must allow: cancel within 3 business days (full refund); pro-rata refund if the gym moves or closes with no facility within 8 miles, or on death or inability to use it 30 days; cancel if a new owner relocates without required notice or debit authorisation. Refunds within 30 days.",
+   "applies_to": "health spas (gyms, fitness clubs); excludes nonprofits, member-owned clubs, self-defence schools, government and nonprofit school facilities, aerobics or toning only, and month-to-month only with no sign-up, processing, cancellation or service fees",
    "law": "Oklahoma Health Spa Act",
    "article": "59 O.S. § 2004",
    "status": "in force",
    "source": "official",
    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os59.pdf",
    "quote": "A provision for the penalty-free cancellation of the contract or membership agreement within three (3) business days of its making",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Cancel by certified mail or in person. The gym may require a medical exam, at its cost, for disability claims. Business day excludes Sundays and legal holidays."
   },
   {
    "topic": "memberships",
    "rule": "Contracts must be written, signed, dated, carry the “BUYER'S RIGHT TO CANCEL” text, and last no more than 36 months (renewal allowed). Noncompliant contracts are voidable by the buyer; waivers are void.",
-   "applies_to": "health spas (gyms); excludes nonprofits, member-owned clubs, self-defense, aerobics/toning-only and fee-free month-to-month-only facilities",
+   "applies_to": "health spas (gyms, fitness clubs); excludes nonprofits, member-owned clubs, self-defence schools, government and nonprofit school facilities, aerobics or toning only, and month-to-month only with no sign-up, processing, cancellation or service fees",
    "law": "Oklahoma Health Spa Act",
    "article": "59 O.S. § 2005",
    "status": "in force",
@@ -456,8 +568,8 @@
   },
   {
    "topic": "memberships",
-   "rule": "Presale funds go into a restricted account until the spa has been open 60 days; buyers can get refunds if not opened within 6 months. Larger or bonded established spas are exempt.",
-   "applies_to": "health spas (gyms); excludes nonprofits, member-owned clubs, self-defense, aerobics/toning-only and fee-free month-to-month-only facilities",
+   "rule": "Presale money goes into a restricted account until the gym has been open 60 days; refund if not open within 6 months. Exempt: registered gyms with net worth over $1,000,000 or assets over $5,000,000, or with a $70,000 bond and 18 months’ operation.",
+   "applies_to": "health spas (gyms, fitness clubs); excludes nonprofits, member-owned clubs, self-defence schools, government and nonprofit school facilities, aerobics or toning only, and month-to-month only with no sign-up, processing, cancellation or service fees",
    "law": "Oklahoma Health Spa Act",
    "article": "59 O.S. § 2003",
    "status": "in force",
@@ -479,8 +591,20 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "memberships",
+   "rule": "Operating without registration or breaking the Act is a misdemeanor (fine up to $5,000, up to a year in jail); unregistered operators also face a civil penalty up to $5,000. Breaking the Act also violates the Consumer Protection Act (15 O.S. § 753(17)).",
+   "applies_to": "health spas (gyms, fitness clubs); excludes nonprofits, member-owned clubs, self-defence schools, government and nonprofit school facilities, aerobics or toning only, and month-to-month only with no sign-up, processing, cancellation or service fees",
+   "law": "Oklahoma Health Spa Act",
+   "article": "59 O.S. § 2009(A), (F)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os59.pdf",
+   "quote": "shall be guilty of a misdemeanor and shall be punished by the imposition of a fine not to exceed Five Thousand Dollars ($5,000.00)",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "cooling-off",
-   "rule": "Home solicitation credit sales can be cancelled until midnight of the third business day; written notice, “BUYER'S RIGHT TO CANCEL” statement. Seller may keep up to 5% of cash price from the down payment.",
+   "rule": "A credit sale of goods or services solicited and signed at the buyer’s home can be cancelled until midnight of the third business day; until the seller gives the written “BUYER’S RIGHT TO CANCEL” notice, at any time. Refund within 10 days; seller may keep up to 5% of the price from the down payment.",
    "applies_to": "consumer credit sales solicited at the buyer's residence",
    "law": "Oklahoma Consumer Credit Code",
    "article": "14A O.S. §§ 2-501 to 2-504",
@@ -488,12 +612,13 @@
    "source": "official",
    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os14A.pdf",
    "quote": "the buyer has the right to cancel a home solicitation sale until midnight of the third business day after the day on which the buyer signs",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Cash sales are not covered here. No cancellation if the buyer asked for urgent emergency performance that has substantially begun and goods cannot be returned."
   },
   {
    "topic": "cooling-off",
-   "rule": "Telephone sales by commercial telephone sellers may be cancelled until three business days after the buyer receives the goods or services; the seller must disclose the right and refund within 30 days.",
-   "applies_to": "commercial telephone sellers (statutory exemptions apply)",
+   "rule": "Commercial telephone sellers must tell buyers, and allow them, to cancel in writing within three business days after receipt of goods or services, and refund within 30 days. Not required if the seller gives full refund or cancellation on request within 7 days of receipt and discloses that.",
+   "applies_to": "commercial telephone sellers; many exemptions in § 775A.2 (e.g. 3-year Oklahoma retail stores, opted-in text senders)",
    "law": "Commercial telephone solicitation law",
    "article": "15 O.S. § 775A.4(A)(2)-(4)",
    "status": "in force",
@@ -504,7 +629,7 @@
   },
   {
    "topic": "pricing",
-   "rule": "Card surcharges are allowed only with posted notice at entrance, point of sale and online pages, capped at the lower of 2% or processing cost.",
+   "rule": "A credit card surcharge is allowed only if its amount is posted at the entrance and point of sale, on the home page and payment page online, or said on phone sales; maximum 2% or the processing cost, whichever is less. No surcharge where only cards are accepted.",
    "applies_to": "all sellers",
    "law": "Oklahoma Consumer Credit Code",
    "article": "14A O.S. § 2-211(B)",
@@ -527,16 +652,30 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "pricing",
+   "rule": "During a declared state or federal emergency and 30 days after, do not raise prices of goods, services, housing or storage in the affected and neighbouring counties more than 10% above the earlier price, unless due to fuel markets or unrelated costs with no extra profit.",
+   "applies_to": "any seller or landlord delivering in the emergency area",
+   "law": "Emergency Price Stabilization Act",
+   "article": "15 O.S. § 777.4(A)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os15.pdf",
+   "quote": "which is more than ten percent (10%) above the rate or price charged by the person for the same or similar goods, services, dwelling units, or storage spaces immediately prior to the declaration of emergency",
+   "read": "2026-12-29",
+   "note": "For 180 days more, the 10% cap stays for rents and repair or building goods. A breach violates the Consumer Protection Act (§ 777.5)."
+  },
+  {
    "topic": "gift-cards",
    "rule": "Gift cards and certificates may not expire in under 60 months or carry service fees; dormancy fees only on balances of $5 or less, max $1 a month, after 24 months inactivity, reloadable, disclosed.",
-   "applies_to": "single-merchant or affiliated-group gift cards; promotional, discounted fundraising and food product cards excepted",
+   "applies_to": "gift cards and certificates usable at one merchant or affiliated group; excluded: prepaid service arrangements (§ 798.1), phone cards, and (with printed expiry) free promotional, discounted fundraising and food product cards",
    "law": "Gift Certificate and Gift Card Disclosure Act",
    "article": "15 O.S. § 797",
    "status": "in force",
    "source": "official",
    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os15.pdf",
    "quote": "An expiration date that expires less than sixty (60) months from the date of purchase",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Prepaid purchases of specific services accessed by a code are not gift cards under this Act."
   },
   {
    "topic": "gift-cards",
@@ -552,7 +691,7 @@
   },
   {
    "topic": "marketing",
-   "rule": "Automated-dialed or recorded sales calls, texts and voicemails require prior express written consent; caller ID must be accurate.",
+   "rule": "Do not make sales calls, texts or voicemails using automated selection or dialling, or recorded messages, without the person’s prior signed written consent; do not require it to buy. Show a real callback number. Oklahoma area codes are presumed Oklahoma calls.",
    "applies_to": "commercial telephonic sales calls to Oklahoma",
    "law": "Telephone Solicitation Act of 2022",
    "article": "15 O.S. § 775C.3",
@@ -560,12 +699,13 @@
    "source": "official",
    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os15.pdf",
    "quote": "without the prior express written consent of the called party",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "§ 775C.5 exempts many callers, e.g. people calling prior or existing customers, businesses with a one-year retail location, isolated calls, nonprofits. Its item 13 literally lists “A commercial telephone seller”, which leaves the Act’s reach unclear."
   },
   {
    "topic": "marketing",
    "rule": "No sales calls before 8 a.m. or after 8 p.m. local time, and no more than three calls in 24 hours on the same subject.",
-   "applies_to": "commercial telephone sellers",
+   "applies_to": "commercial telephone sellers and salespersons; exemptions in § 775C.5",
    "law": "Telephone Solicitation Act of 2022",
    "article": "15 O.S. § 775C.4",
    "status": "in force",
@@ -588,7 +728,7 @@
   },
   {
    "topic": "marketing",
-   "rule": "No unsolicited telemarketing calls or texts to numbers on the state registry for more than 30 days; established business relationships excepted.",
+   "rule": "Do not make unsolicited sales calls or texts to a number on the Oklahoma do-not-call registry for more than 30 days. Wilful violations breach the Consumer Protection Act. Calls within an established business relationship (last 24 months, or ongoing) are allowed.",
    "applies_to": "telemarketers",
    "law": "Telemarketer Restriction Act",
    "article": "15 O.S. § 775B.6",
@@ -596,6 +736,56 @@
    "source": "official",
    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os15.pdf",
    "quote": "No telemarketer shall make or cause to be made any unsolicited telemarketing sales call or message, including, but not limited to, a cellular telephone text message",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Commercial telephone sellers must register with the Attorney General at least 10 days before calling or texting Oklahoma prospects, and file a $10,000 bond.",
+   "applies_to": "commercial telephone sellers not exempt under § 775A.2",
+   "law": "Commercial telephone solicitation law",
+   "article": "15 O.S. §§ 775A.3, 775A.5",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os15.pdf",
+   "quote": "No commercial telephone seller shall conduct business in this state without having registered with the Attorney General at least ten (10) days prior to the conduct of such business.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Automatic dialling devices playing recorded messages: no calls to Oklahoma before 9 a.m. or after 9 p.m., disconnect within 20 seconds of hang-up, and use only for invited calls, prior orders, creditors, or after a live operator offers to disconnect.",
+   "applies_to": "anyone using automatic dial announcing devices",
+   "law": "Oklahoma Consumer Protection Act",
+   "article": "15 O.S. § 755.1",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os15.pdf",
+   "quote": "the device is not used to make a call: a. before 9 a.m. or after 9 p.m.",
+   "read": "2026-12-29",
+   "note": "The 8 a.m.-8 p.m. window of § 775C.4 also applies to commercial telephone sellers. A contract made through an unlawful robocall with no live operator is voidable unless signed in writing (§ 755.2)."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Unsolicited commercial email (no consent, no business relationship) must start the subject with “ADV:” (“ADV-ADULT:” if sexual), offer free opt-out, and not fake routing, sender domain or subject. Violations are felonies and can be sued.",
+   "applies_to": "anyone sending commercial email",
+   "law": "Oklahoma email law",
+   "article": "15 O.S. §§ 776.5-776.6",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os15.pdf",
+   "quote": "to fail to use the exact characters “ADV:” as the first four characters in the subject line of an unsolicited commercial electronic mail message",
+   "read": "2026-12-29",
+   "note": "Federal CAN-SPAM (15 U.S.C. § 7707(b)) supersedes state email rules except as far as they ban falsity or deception, so the label and opt-out duties may be unenforceable."
+  },
+  {
+   "topic": "marketing",
+   "rule": "A recipient injured by unlawful unsolicited email may recover, instead of actual damages, the lesser of $10 per message or $25,000 per day, plus fees; email providers get the greater of those.",
+   "applies_to": "senders of unsolicited commercial email",
+   "law": "Oklahoma email law",
+   "article": "15 O.S. § 776.7",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os15.pdf",
+   "quote": "elect, in lieu of actual damages, to recover the lesser of Ten Dollars ($10.00) for each and every unsolicited commercial electronic mail message",
    "read": "2026-12-29"
   },
   {
@@ -635,8 +825,21 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "consumer-act",
+   "rule": "Online marketplaces must collect from high-volume third-party sellers (200+ sales and $5,000+ in 12 of the last 24 months) bank, contact and tax ID details within 10 days, verify them, re-certify yearly, and suspend sellers who do not comply.",
+   "applies_to": "online marketplaces",
+   "law": "Oklahoma INFORM Act",
+   "article": "15 O.S. §§ 799A.2-799A.3",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os15.pdf",
+   "quote": "Online marketplaces shall require that any high-volume third-party seller on the online marketplace's platform provide the online marketplace with the following information no later than ten (10) calendar days",
+   "read": "2026-12-29",
+   "note": "Sellers over $20,000 a year must also be disclosed to buyers (§ 799A.4). Federal INFORM Consumers Act applies too."
+  },
+  {
    "topic": "ai",
-   "rule": "From July 1, 2026 school AI tools need educator direction and human review and may not be the primary basis for high-stakes decisions; districts must disclose tools and vendors yearly and allow opt-out of student-facing tools.",
+   "rule": "Since 1 July 2026 AI tools in public schools work under an educator who reviews the output, never as the main basis for grades, discipline or placement. Every year districts tell parents which tools and vendors they use and which student data they collect and share. Parents can opt out of student-facing tools at any time.",
    "applies_to": "public school districts and their AI vendors",
    "law": "SB 1734 (2026), Oklahoma Responsible Technology in Schools Act (70 O.S. § 11-120)",
    "article": "§ 1(E)-(G)",
@@ -644,7 +847,8 @@
    "source": "official",
    "url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB1734%20ENR.PDF",
    "quote": "Artificial intelligence tools shall not be used as the primary basis for student grading, discipline, placement, promotion, retention",
-   "read": "2026-12-29"
+   "read": "2026-12-30",
+   "note": "Approved by the Governor on 12 May 2026 (official bill page). Subsection I: each district needs an AI policy before the 2027-2028 school year. Subsection E(5): the tools must respect FERPA and recognised security standards, and share as little student data as possible."
   },
   {
    "topic": "ai",

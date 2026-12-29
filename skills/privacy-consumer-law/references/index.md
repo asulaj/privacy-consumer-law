@@ -80,7 +80,7 @@ Compare all by question (EU and EEA countries):
 ## US states
 
 - [Alabama](us/al.md): 60 rules, 1 opinions, 0 not read. Checked 2026-12-29
-- [Alaska](us/ak.md): 31 rules, 1 opinions, 0 not read. Checked 2026-12-29
+- [Alaska](us/ak.md): 43 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Arizona](us/az.md): 49 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Arkansas](us/ar.md): 57 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [California](us/ca.md): 232 rules, 3 opinions, 1 not read. Checked 2026-12-29
@@ -90,7 +90,7 @@ Compare all by question (EU and EEA countries):
 - [District of Columbia](us/dc.md): 39 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Florida](us/fl.md): 74 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Georgia](us/ga.md): 62 rules, 0 opinions, 0 not read. Checked 2026-12-29
-- [Hawaii](us/hi.md): 42 rules, 1 opinions, 0 not read. Checked 2026-12-29
+- [Hawaii](us/hi.md): 58 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Idaho](us/id.md): 40 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Illinois](us/il.md): 62 rules, 2 opinions, 5 not read. Checked 2026-12-29
 - [Indiana](us/in.md): 22 rules, 0 opinions, 11 not read. Checked 2026-12-29
@@ -115,19 +115,19 @@ Compare all by question (EU and EEA countries):
 - [North Carolina](us/nc.md): 44 rules, 0 opinions, 2 not read. Checked 2026-12-29
 - [North Dakota](us/nd.md): 35 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Ohio](us/oh.md): 31 rules, 0 opinions, 9 not read. Checked 2026-12-29
-- [Oklahoma](us/ok.md): 53 rules, 1 opinions, 0 not read. Checked 2026-12-29
+- [Oklahoma](us/ok.md): 69 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Oregon](us/or.md): 63 rules, 1 opinions, 1 not read. Checked 2026-12-29
 - [Pennsylvania](us/pa.md): 58 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Rhode Island](us/ri.md): 36 rules, 1 opinions, 1 not read. Checked 2026-12-29
 - [South Carolina](us/sc.md): 59 rules, 2 opinions, 0 not read. Checked 2026-12-29
-- [South Dakota](us/sd.md): 39 rules, 1 opinions, 0 not read. Checked 2026-12-29
+- [South Dakota](us/sd.md): 49 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Tennessee](us/tn.md): 37 rules, 2 opinions, 8 not read. Checked 2026-12-29
 - [Texas](us/tx.md): 95 rules, 2 opinions, 0 not read. Checked 2026-12-29
 - [Utah](us/ut.md): 76 rules, 1 opinions, 1 not read. Checked 2026-12-29
 - [Vermont](us/vt.md): 44 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Virginia](us/va.md): 62 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Washington](us/wa.md): 85 rules, 2 opinions, 1 not read. Checked 2026-12-29
-- [West Virginia](us/wv.md): 31 rules, 1 opinions, 0 not read. Checked 2026-12-29
+- [West Virginia](us/wv.md): 47 rules, 1 opinions, 1 not read. Checked 2026-12-29
 - [Wisconsin](us/wi.md): 42 rules, 2 opinions, 2 not read. Checked 2026-12-30
 - [Wyoming](us/wy.md): 36 rules, 0 opinions, 0 not read. Checked 2026-12-29
 
