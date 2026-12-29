@@ -22,7 +22,7 @@ Generated from the data files: do not edit.
 - [Denmark](europe/dk.md): 106 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Estonia](europe/ee.md): 80 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Finland](europe/fi.md): 101 rules, 1 opinions, 0 not read. Checked 2026-12-29
-- [France](europe/fr.md): 251 rules, 5 opinions, 4 not read. Checked 2026-12-29
+- [France](europe/fr.md): 252 rules, 5 opinions, 4 not read. Checked 2026-12-29
 - [Germany](europe/de.md): 262 rules, 2 opinions, 6 not read. Checked 2026-12-29
 - [Greece](europe/gr.md): 94 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Hungary](europe/hu.md): 103 rules, 2 opinions, 0 not read. Checked 2026-12-29

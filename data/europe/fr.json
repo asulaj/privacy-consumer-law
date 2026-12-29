@@ -3257,6 +3257,18 @@
    "quote": "Le contrat conclu à la suite d'une pratique commerciale agressive mentionnée aux articles L. 121-6 et L. 121-7 est nul et de nul effet",
    "read": "2026-12-29",
    "note": "Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026."
+  },
+  {
+   "topic": "authorities",
+   "rule": "The CNIL, an independent public body, is the national supervisory authority for the GDPR.",
+   "applies_to": "Everyone who processes personal data",
+   "law": "Loi n° 78-17 Informatique et Libertés",
+   "article": "8 I",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes",
+   "quote": "Elle est l'autorité de contrôle nationale au sens et pour l'application du règlement (UE) 2016/679 du 27 avril 2016.",
+   "read": "2026-12-29"
   }
  ],
  "opinions": [
@@ -3317,17 +3329,7 @@
    "disagrees_with": "Commission des clauses abusives, recommandation n° 24-01, for which the exception never covers a gym membership"
   }
  ],
- "none_found": [
-  {
-   "topic": "authorities",
-   "looked_in": [
-    "https://www.cnil.fr",
-    "https://www.economie.gouv.fr/dgccrf",
-    "https://www.arcom.fr"
-   ],
-   "note": "Not a rule of conduct: the authorities, what each one is in charge of and their sites are in this file's `authorities` list."
-  }
- ],
+ "none_found": [],
  "not_read": [
   {
    "topic": "minors-online",

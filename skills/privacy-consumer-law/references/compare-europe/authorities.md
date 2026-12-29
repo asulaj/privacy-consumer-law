@@ -23,7 +23,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Finland](../europe/fi.md) | The GDPR supervisory authority is the Data Protection Ombudsman (tietosuojavaltuutettu). | All controllers and processors. | 8 § |
 | [Finland](../europe/fi.md) | The Consumer Ombudsman (kuluttaja-asiamies) supervises contract terms for consumer protection. | Businesses selling or marketing to consumers. | 3 luku 4 § |
 | [Finland](../europe/fi.md) | The Data Protection Ombudsman supervises the direct marketing rules (sections 200 and 202 to 204) and location data processing under the electronic communications act. | Any business. | 305 § |
-| [France](../europe/fr.md) | no national rule found | | |
+| [France](../europe/fr.md) | The CNIL, an independent public body, is the national supervisory authority for the GDPR. | Everyone who processes personal data | 8 I |
 | [Germany](../europe/de.md) | Private businesses are supervised for data protection by the authority competent under state (Land) law, not as a rule by the federal commissioner. | Private sector controllers | 40(1) |
 | [Germany](../europe/de.md) | The Federal Network Agency (Bundesnetzagentur) fines unsolicited advertising calls and missing consent records; the Federal Office of Justice fines the other UWG offences listed there. | Businesses doing telephone marketing | 20(3) |
 | [Germany](../europe/de.md) | The Federal Network Agency (Bundesnetzagentur) supervises the EU AI Act by default and takes complaints from anyone. The financial regulator BaFin supervises AI directly tied to regulated financial services; the existing product authorities supervise AI in products listed in annex I, section A, of the AI Act. | Providers and deployers of AI systems | 2 |

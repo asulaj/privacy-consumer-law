@@ -15,7 +15,10 @@ Authorities: [Commission nationale de l'informatique et des libertés (CNIL)](ht
 
 ## authorities
 
-- No national rule found. Not a rule of conduct: the authorities, what each one is in charge of and their sites are in this file's `authorities` list. Looked in: [1](https://www.cnil.fr), [2](https://www.economie.gouv.fr/dgccrf), [3](https://www.arcom.fr)
+- The CNIL, an independent public body, is the national supervisory authority for the GDPR. `europe/fr/loi-n-78-17-informatique-et/8-I`
+  - Who: Everyone who processes personal data
+  - Law: Loi n° 78-17 Informatique et Libertés, 8 I · [authority](https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes), read 2026-12-29
+  - «Elle est l'autorité de contrôle nationale au sens et pour l'application du règlement (UE) 2016/679 du 27 avril 2016.»
 
 ## consent-age
 
