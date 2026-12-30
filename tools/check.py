@@ -164,6 +164,8 @@ def structure(data, group):
             problems.append(f"{where}: bad source «{item.get('source')}»")
         if len(words(item.get("quote", ""))) < 25:
             problems.append(f"{where}: quote too short to prove anything")
+        if "web.archive.org" in item.get("url", "") and item.get("source") == "official":
+            problems.append(f"{where}: an archived copy is not the official page, use private-consolidated")
         if len(item.get("quote", "")) > 500:
             problems.append(f"{where}: quote longer than 500 characters")
         if item.get("read", "") > today:

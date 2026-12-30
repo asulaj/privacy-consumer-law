@@ -1011,6 +1011,6 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU gu
 
 - <a id="bipa-14-15-b-3-14-10"></a>Illinois: before taking a fingerprint, a face or hand scan or a voiceprint, inform in writing about what, why and how long, and get a written release. An electronic signature counts. `acts/forms-signatures/BIPA/14/15(b)(3)-14/10`
   - Who: Private entities collecting biometrics in Illinois
-  - Law: Biometric Information Privacy Act, 740 ILCS 14 (Illinois), 14/15(b)(3), 14/10 · [official text](https://web.archive.org/web/2025id_/https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=074000140K15), read 2026-12-29
+  - Law: Biometric Information Privacy Act, 740 ILCS 14 (Illinois), 14/15(b)(3), 14/10 · [archived copy of the official page](https://web.archive.org/web/2025id_/https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=074000140K15), read 2026-12-29
   - «receives a written release executed by the subject of the biometric identifier or biometric information»
   - Note: Section 10 defines written release as «informed written consent, electronic signature», or a release signed as a condition of employment. Text of the official site, read in the web archive.

@@ -16,17 +16,17 @@ Authorities: [Indiana Attorney General](https://www.in.gov/attorneygeneral/consu
 
 - Only the attorney general enforces the privacy act, and it gives no private right of action. `us/in/indiana-consumer-data-protection/IC-24-15-10-1`
   - Who: controllers covered by the act
-  - Law: Indiana Consumer Data Protection Act, IC 24-15-10-1 · [private copy of the text](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
+  - Law: Indiana Consumer Data Protection Act, IC 24-15-10-1 · [archived copy of the official page](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
   - «The attorney general has exclusive authority to enforce the provisions of this article.»
   - Note: Internet Archive copy of the official Indiana Code 2026 PDF, captured 2026-08-03; iga.in.gov itself serves no text to scripts. No private action: 24-15-10-4.
 - Before suing, the attorney general gives 30 days' written notice; fix it and state so in writing and no suit follows. Otherwise: up to $7,500 per violation, injunction and costs. `us/in/indiana-consumer-data-protection/IC-24-15-10-2-10-3`
   - Who: controllers and processors
-  - Law: Indiana Consumer Data Protection Act, IC 24-15-10-2, 10-3 · [private copy of the text](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
+  - Law: Indiana Consumer Data Protection Act, IC 24-15-10-2, 10-3 · [archived copy of the official page](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
   - «a civil penalty not to exceed seven thousand five hundred dollars ($7,500) for each violation under this article.»
   - Note: Internet Archive copy of the official Indiana Code 2026 PDF, captured 2026-08-03; iga.in.gov itself serves no text to scripts.
 - A breach of the promotion rules lets the person claim twice actual damages, or $500 plus fees, if greater; it is also a deceptive act, and a knowing breach is a felony. `us/in/promotional-gifts-and-contests/IC-24-8-6-1-to-6-3`
   - Who: promoters and sponsors
-  - Law: Promotional gifts and contests law, IC 24-8-6-1 to 6-3 · [private copy of the text](https://web.archive.org/web/20261222113641id_/https://iga.in.gov/ic/2026/Title_24/Article_8/Chapter_6.pdf), read 2026-12-30
+  - Law: Promotional gifts and contests law, IC 24-8-6-1 to 6-3 · [archived copy of the official page](https://web.archive.org/web/20261222113641id_/https://iga.in.gov/ic/2026/Title_24/Article_8/Chapter_6.pdf), read 2026-12-30
   - «two (2) times the actual damages sustained by the person»
   - Note: Internet Archive copy of the official Indiana Code 2026 PDF, captured 2026-12-22; iga.in.gov itself serves no text to scripts.
 
@@ -34,72 +34,72 @@ Authorities: [Indiana Attorney General](https://www.in.gov/attorneygeneral/consu
 
 - Indiana's privacy act is in force (from 1 January 2026); impact assessments apply only to processing created or generated after 31 December 2025. `us/in/indiana-consumer-data-protection/IC-24-15-6-1(a)`
   - Who: controllers over the thresholds
-  - Law: Indiana Consumer Data Protection Act, IC 24-15-6-1(a) · [private copy of the text](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
+  - Law: Indiana Consumer Data Protection Act, IC 24-15-6-1(a) · [archived copy of the official page](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
   - «apply to processing activities created or generated after December 31, 2025, and are not retroactive»
   - Note: Internet Archive copy of the official Indiana Code 2026 PDF, captured 2026-08-03; iga.in.gov itself serves no text to scripts.
 - Applies to anyone doing business in Indiana or targeting residents that in a calendar year handles data of 100,000 or more residents, or 25,000 or more while earning over 50% of gross revenue from selling data. `us/in/indiana-consumer-data-protection/IC-24-15-1-1(a)`
   - Who: businesses in Indiana or targeting residents
-  - Law: Indiana Consumer Data Protection Act, IC 24-15-1-1(a) · [private copy of the text](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
+  - Law: Indiana Consumer Data Protection Act, IC 24-15-1-1(a) · [archived copy of the official page](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
   - «controls or processes personal data of at least one hundred thousand (100,000) consumers who are Indiana residents»
   - Note: Internet Archive copy of the official Indiana Code 2026 PDF, captured 2026-08-03; iga.in.gov itself serves no text to scripts.
 - Outside the act: government and its contractors, GLBA institutions and data, HIPAA covered entities and associates, 501(c)(3), (6), (12) and some (c)(4) nonprofits, higher education, utilities; also HIPAA, FCRA, FERPA and employment data. `us/in/indiana-consumer-data-protection/IC-24-15-1-1(b)-1-2`
   - Who: exempt organisations
-  - Law: Indiana Consumer Data Protection Act, IC 24-15-1-1(b), 1-2 · [private copy of the text](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
+  - Law: Indiana Consumer Data Protection Act, IC 24-15-1-1(b), 1-2 · [archived copy of the official page](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
   - «Any financial institutions and affiliates, or data subject to Title V of the federal Gramm-Leach-Bliley Act»
   - Note: Internet Archive copy of the official Indiana Code 2026 PDF, captured 2026-08-03; iga.in.gov itself serves no text to scripts.
 - Residents may confirm and access; correct data they provided; delete data provided by or obtained about them; get a portable copy or summary (once a year) of data they provided; opt out of targeted ads, sale and significant profiling. `us/in/indiana-consumer-data-protection/IC-24-15-3-1(b)`
   - Who: controllers covered by the act
-  - Law: Indiana Consumer Data Protection Act, IC 24-15-3-1(b) · [private copy of the text](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
+  - Law: Indiana Consumer Data Protection Act, IC 24-15-3-1(b) · [archived copy of the official page](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
   - «To delete personal data provided by or obtained about the consumer.»
   - Note: Internet Archive copy of the official Indiana Code 2026 PDF, captured 2026-08-03; iga.in.gov itself serves no text to scripts.
 - Answer within 45 days, extendable once by 45 with notice and reason. Free once a year. If you cannot authenticate the person with reasonable effort, you need not act. `us/in/indiana-consumer-data-protection/IC-24-15-3-1(c)`
   - Who: controllers covered by the act
-  - Law: Indiana Consumer Data Protection Act, IC 24-15-3-1(c) · [private copy of the text](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
+  - Law: Indiana Consumer Data Protection Act, IC 24-15-3-1(c) · [archived copy of the official page](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
   - «shall respond to the consumer without undue delay, but in any case not later than forty-five (45) days»
   - Note: Internet Archive copy of the official Indiana Code 2026 PDF, captured 2026-08-03; iga.in.gov itself serves no text to scripts.
 - Offer a conspicuous appeal like the request process and decide it in writing within 60 days; a denial must give a way to complain to the attorney general. `us/in/indiana-consumer-data-protection/IC-24-15-3-1(d)`
   - Who: controllers covered by the act
-  - Law: Indiana Consumer Data Protection Act, IC 24-15-3-1(d) · [private copy of the text](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
+  - Law: Indiana Consumer Data Protection Act, IC 24-15-3-1(d) · [archived copy of the official page](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
   - «Not later than sixty (60) days after receipt of an appeal, a controller shall inform the consumer in writing»
   - Note: Internet Archive copy of the official Indiana Code 2026 PDF, captured 2026-08-03; iga.in.gov itself serves no text to scripts.
 - Post a clear privacy notice: data categories, purposes, how to use rights and appeal, data shared with third parties and categories of those third parties. `us/in/indiana-consumer-data-protection/IC-24-15-4-3`
   - Who: controllers covered by the act
-  - Law: Indiana Consumer Data Protection Act, IC 24-15-4-3 · [private copy of the text](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
+  - Law: Indiana Consumer Data Protection Act, IC 24-15-4-3 · [archived copy of the official page](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
   - «A controller shall provide consumers with a reasonably accessible, clear, and meaningful privacy notice»
   - Note: Internet Archive copy of the official Indiana Code 2026 PDF, captured 2026-08-03; iga.in.gov itself serves no text to scripts.
 - "Consumer" means an Indiana resident acting personally or for the household; people acting as employees or in business are not covered. `us/in/indiana-consumer-data-protection/IC-24-15-2-8`
   - Who: controllers covered by the act
-  - Law: Indiana Consumer Data Protection Act, IC 24-15-2-8 · [private copy of the text](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
+  - Law: Indiana Consumer Data Protection Act, IC 24-15-2-8 · [archived copy of the official page](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
   - «The term does not include an individual acting in a commercial or employment context.»
   - Note: Internet Archive copy of the official Indiana Code 2026 PDF, captured 2026-08-03; iga.in.gov itself serves no text to scripts.
 - Do not refuse service or charge more because someone used their rights; different prices are allowed for loyalty or club programmes and for people who opted out. `us/in/indiana-consumer-data-protection/IC-24-15-4-1(4)`
   - Who: controllers covered by the act
-  - Law: Indiana Consumer Data Protection Act, IC 24-15-4-1(4) · [private copy of the text](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
+  - Law: Indiana Consumer Data Protection Act, IC 24-15-4-1(4) · [archived copy of the official page](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
   - «A controller shall not discriminate against a consumer for exercising any of the consumer rights»
   - Note: Internet Archive copy of the official Indiana Code 2026 PDF, captured 2026-08-03; iga.in.gov itself serves no text to scripts.
 - "Sale" means exchange for money only; not disclosures to processors, affiliates, to deliver a requested service, of data the person made public by mass media, or in a merger. `us/in/indiana-consumer-data-protection/IC-24-15-2-27`
   - Who: controllers covered by the act
-  - Law: Indiana Consumer Data Protection Act, IC 24-15-2-27 · [private copy of the text](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
+  - Law: Indiana Consumer Data Protection Act, IC 24-15-2-27 · [archived copy of the official page](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
   - «means the exchange of personal data for monetary consideration by a controller to a third party.»
   - Note: Internet Archive copy of the official Indiana Code 2026 PDF, captured 2026-08-03; iga.in.gov itself serves no text to scripts.
 - Collect only what is adequate and needed for the disclosed purposes; new incompatible uses need consent. Keep reasonable security suited to the data. `us/in/indiana-consumer-data-protection/IC-24-15-4-1(1)-(3)`
   - Who: controllers
-  - Law: Indiana Consumer Data Protection Act, IC 24-15-4-1(1)-(3) · [private copy of the text](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
+  - Law: Indiana Consumer Data Protection Act, IC 24-15-4-1(1)-(3) · [archived copy of the official page](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
   - «A controller shall limit the collection of personal data to what is adequate, relevant, and reasonably necessary»
   - Note: Internet Archive copy of the official Indiana Code 2026 PDF, captured 2026-08-03; iga.in.gov itself serves no text to scripts.
 - If you sell data or use it for targeted advertising, disclose it clearly and say how to opt out. `us/in/indiana-consumer-data-protection/IC-24-15-4-4`
   - Who: controllers
-  - Law: Indiana Consumer Data Protection Act, IC 24-15-4-4 · [private copy of the text](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
+  - Law: Indiana Consumer Data Protection Act, IC 24-15-4-4 · [archived copy of the official page](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
   - «the controller shall clearly and conspicuously disclose such activity, as well as the manner in which a consumer may exercise the right to opt out»
   - Note: Internet Archive copy of the official Indiana Code 2026 PDF, captured 2026-08-03; iga.in.gov itself serves no text to scripts.
 - Give secure request methods described in the notice. Do not force people to create a new account; you may require an existing one. Contracts cannot waive rights. `us/in/indiana-consumer-data-protection/IC-24-15-4-5-4-2`
   - Who: controllers
-  - Law: Indiana Consumer Data Protection Act, IC 24-15-4-5, 4-2 · [private copy of the text](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
+  - Law: Indiana Consumer Data Protection Act, IC 24-15-4-5, 4-2 · [archived copy of the official page](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
   - «A controller may not require a consumer to create a new account in order to exercise the consumer's rights»
   - Note: Internet Archive copy of the official Indiana Code 2026 PDF, captured 2026-08-03; iga.in.gov itself serves no text to scripts.
 - A processor needs a binding contract: instructions, purpose, data types, duration, confidentiality, deletion or return, proof of compliance, assessments and flow-down to subcontractors. `us/in/indiana-consumer-data-protection/IC-24-15-5-2`
   - Who: controllers and processors
-  - Law: Indiana Consumer Data Protection Act, IC 24-15-5-2 · [private copy of the text](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
+  - Law: Indiana Consumer Data Protection Act, IC 24-15-5-2 · [archived copy of the official page](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
   - «A contract between a controller and a processor shall govern the processor's data processing procedures»
   - Note: Internet Archive copy of the official Indiana Code 2026 PDF, captured 2026-08-03; iga.in.gov itself serves no text to scripts.
 - *Opinion, not law.* What does the Indiana privacy act mean for businesses already complying elsewhere? Zachary Heck (Taft, 2025-12-30): It largely follows the Virginia model, with nuances; he reads it as one more sign that broad privacy duties are now normal, and advises updating notices, vendor contracts and impact assessments. [HOO- HOO- HOO- HOOSIERS Brace for Indiana Consumer Data Protection Act](https://www.privacyanddatasecurityinsight.com/2025/12/hoo-hoo-hoo-hoosiers-brace-for-indiana-consumer-data-protection-act/)
@@ -108,12 +108,12 @@ Authorities: [Indiana Attorney General](https://www.in.gov/attorneygeneral/consu
 
 - Sensitive data: race or ethnicity, religion, a health diagnosis made by a health care provider, sexual orientation, citizenship or immigration status; genetic or biometric data used to identify; a known child's data; location within 1,750 feet. `us/in/indiana-consumer-data-protection/IC-24-15-2-28`
   - Who: controllers covered by the act
-  - Law: Indiana Consumer Data Protection Act, IC 24-15-2-28 · [private copy of the text](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
+  - Law: Indiana Consumer Data Protection Act, IC 24-15-2-28 · [archived copy of the official page](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
   - «a mental or physical health diagnosis made by a health care provider, sexual orientation, or citizenship or immigration status.»
   - Note: Internet Archive copy of the official Indiana Code 2026 PDF, captured 2026-08-03; iga.in.gov itself serves no text to scripts.
 - Process sensitive data only with consent; for a known child, follow COPPA. `us/in/indiana-consumer-data-protection/IC-24-15-4-1(5)`
   - Who: controllers covered by the act
-  - Law: Indiana Consumer Data Protection Act, IC 24-15-4-1(5) · [private copy of the text](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
+  - Law: Indiana Consumer Data Protection Act, IC 24-15-4-1(5) · [archived copy of the official page](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
   - «A controller shall not process sensitive data concerning a consumer without obtaining the consumer's consent»
   - Note: Internet Archive copy of the official Indiana Code 2026 PDF, captured 2026-08-03; iga.in.gov itself serves no text to scripts.
 
@@ -121,12 +121,12 @@ Authorities: [Indiana Attorney General](https://www.in.gov/attorneygeneral/consu
 
 - A child is under 13; process a known child's data only as COPPA requires. Complying with COPPA satisfies any parental consent duty under the act. `us/in/indiana-consumer-data-protection/IC-24-15-1-3-2-6`
   - Who: controllers covered by the act
-  - Law: Indiana Consumer Data Protection Act, IC 24-15-1-3, 2-6 · [private copy of the text](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
+  - Law: Indiana Consumer Data Protection Act, IC 24-15-1-3, 2-6 · [archived copy of the official page](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
   - «satisfies any obligation to obtain parental consent under this article.»
   - Note: Internet Archive copy of the official Indiana Code 2026 PDF, captured 2026-08-03; iga.in.gov itself serves no text to scripts.
 - A parent or guardian may use a known child's privacy rights for the child. `us/in/indiana-consumer-data-protection/IC-24-15-3-1(a)`
   - Who: controllers covered by the act
-  - Law: Indiana Consumer Data Protection Act, IC 24-15-3-1(a) · [private copy of the text](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
+  - Law: Indiana Consumer Data Protection Act, IC 24-15-3-1(a) · [archived copy of the official page](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
   - «A known child's parent or legal guardian may invoke on behalf of the child one (1) or more rights»
   - Note: Internet Archive copy of the official Indiana Code 2026 PDF, captured 2026-08-03; iga.in.gov itself serves no text to scripts.
 
@@ -171,7 +171,7 @@ Authorities: [Indiana Attorney General](https://www.in.gov/attorneygeneral/consu
 
 - Biometric data means automatic measurements used to identify someone (fingerprint, voiceprint, retina, iris); photos, video, audio and data made from them are excluded. Identifying use needs consent under the privacy act. `us/in/indiana-consumer-data-protection/IC-24-15-2-4`
   - Who: controllers covered by the act
-  - Law: Indiana Consumer Data Protection Act, IC 24-15-2-4 · [private copy of the text](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
+  - Law: Indiana Consumer Data Protection Act, IC 24-15-2-4 · [archived copy of the official page](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
   - «data generated from a physical or digital photograph»
   - Note: Internet Archive copy of the official Indiana Code 2026 PDF, captured 2026-08-03; iga.in.gov itself serves no text to scripts. No separate biometric statute was found.
 
@@ -184,7 +184,7 @@ Authorities: [Indiana Attorney General](https://www.in.gov/attorneygeneral/consu
   - Note: Private copy (amp.legal) of IC 24-4.9 retrieved 2023-02-27; the official code site serves no text. Confirm on iga.in.gov.
 - Document an impact assessment for targeted advertising, sale, risky profiling, sensitive data and other heightened-risk processing; give it to the attorney general on demand. The act does not require a privacy officer. `us/in/indiana-consumer-data-protection/IC-24-15-6-1(b)-6-2`
   - Who: controllers
-  - Law: Indiana Consumer Data Protection Act, IC 24-15-6-1(b), 6-2 · [private copy of the text](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
+  - Law: Indiana Consumer Data Protection Act, IC 24-15-6-1(b), 6-2 · [archived copy of the official page](https://web.archive.org/web/20260803194938id_/https://iga.in.gov/ic/2026/Title_24/Article_15.pdf), read 2026-12-30
   - «A controller shall conduct and document a data protection impact assessment of each of the following processing activities»
   - Note: Internet Archive copy of the official Indiana Code 2026 PDF, captured 2026-08-03; iga.in.gov itself serves no text to scripts.
 
@@ -281,12 +281,12 @@ Authorities: [Indiana Attorney General](https://www.in.gov/attorneygeneral/consu
 
 - Prize or gift promotions must name promoter and sponsor, state each prize's value and, if chance is involved, the odds, next to the prize and in the same type size. `us/in/promotional-gifts-and-contests/IC-24-8-3-2-to-3-5`
   - Who: anyone sending a promotion offer to people in Indiana
-  - Law: Promotional gifts and contests law, IC 24-8-3-2 to 3-5 · [private copy of the text](https://web.archive.org/web/20261222113630id_/https://iga.in.gov/ic/2026/Title_24/Article_8/Chapter_3.pdf), read 2026-12-30
+  - Law: Promotional gifts and contests law, IC 24-8-3-2 to 3-5 · [archived copy of the official page](https://web.archive.org/web/20261222113630id_/https://iga.in.gov/ic/2026/Title_24/Article_8/Chapter_3.pdf), read 2026-12-30
   - «The verifiable retail value and odds for each prize must be stated in immediate proximity with each listing of the prize»
   - Note: Internet Archive copy of the official Indiana Code 2026 PDF, captured 2026-12-22; iga.in.gov itself serves no text to scripts.
 - Any payment needed to get a prize, sales presentation attendance and eligibility limits must be disclosed in at least 10-point bold. `us/in/promotional-gifts-and-contests/IC-24-8-3-6-to-3-8`
   - Who: promoters and sponsors
-  - Law: Promotional gifts and contests law, IC 24-8-3-6 to 3-8 · [private copy of the text](https://web.archive.org/web/20261222113630id_/https://iga.in.gov/ic/2026/Title_24/Article_8/Chapter_3.pdf), read 2026-12-30
+  - Law: Promotional gifts and contests law, IC 24-8-3-6 to 3-8 · [archived copy of the official page](https://web.archive.org/web/20261222113630id_/https://iga.in.gov/ic/2026/Title_24/Article_8/Chapter_3.pdf), read 2026-12-30
   - «the requirement and additional cost to the person must be clearly disclosed on the first page of the notice.»
   - Note: Internet Archive copy of the official Indiana Code 2026 PDF, captured 2026-12-22; iga.in.gov itself serves no text to scripts.
 
@@ -308,7 +308,7 @@ Authorities: [Indiana Attorney General](https://www.in.gov/attorneygeneral/consu
   - Note: Added 2024 (P.L.148-2024). Private guide (tcpa.com) quoting the code; the official code site serves no text. Confirm on iga.in.gov.
 - The calling rules do not apply to calls the person expressly asked for or calls mainly about an unfinished contract or debt. The existing-customer exemption in this section is only for broadband providers and financial institutions. `us/in/indiana-do-not-call-law/IC-24-4.7-1-1`
   - Who: telephone solicitors
-  - Law: Indiana Do Not Call law, IC 24-4.7-1-1 · [private copy of the text](https://web.archive.org/web/20260706185138id_/https://iga.in.gov/ic/2026/Title_24/Article_4.7/Chapter_1.pdf), read 2026-12-30
+  - Law: Indiana Do Not Call law, IC 24-4.7-1-1 · [archived copy of the official page](https://web.archive.org/web/20260706185138id_/https://iga.in.gov/ic/2026/Title_24/Article_4.7/Chapter_1.pdf), read 2026-12-30
   - «A telephone call made primarily in connection with an existing debt or contract for which payment or performance has not been completed at the time of the call.»
   - Note: Internet Archive copy of the official Indiana Code 2026 PDF, captured 2026-07-06; iga.in.gov itself serves no text to scripts. Amended by P.L.115-2026. The attorney general's page speaks more broadly of an existing relationship; do not rely on it for a shop or gym.
 - No autodialled recorded or synthetic-voice message unless the person consented, or a live operator gets consent first. Not for current business or personal relationships, school or work-schedule messages. Covers non-sales calls too. `us/in/indiana-telephone-solicitation/IC-24-5-14-5`

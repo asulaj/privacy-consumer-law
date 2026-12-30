@@ -57,12 +57,12 @@ Authorities: [New Jersey Office of the Attorney General](https://www.njoag.gov/)
   - Note: Read in the State Library's copy of the session law; later amendments not checked.
 - Collect only what is relevant and necessary for the disclosed purposes; other purposes need consent. `us/nj/data-privacy-act-p-l-2023-c-266/s-9(a)(1)-(2)`
   - Who: Controllers
-  - Law: Data privacy act (P.L.2023, c.266), s 9(a)(1)-(2) · [private copy of the text](https://web.archive.org/web/20261012105319/https://pub.njleg.gov/bills/2026/PL26/25_.PDF), read 2026-12-29
+  - Law: Data privacy act (P.L.2023, c.266), s 9(a)(1)-(2) · [archived copy of the official page](https://web.archive.org/web/20261012105319/https://pub.njleg.gov/bills/2026/PL26/25_.PDF), read 2026-12-29
   - «limit the collection of personal data to what is adequate, relevant, and reasonably necessary»
   - Note: Official chapter text read in the Internet Archive copy (the legislature site did not answer).
 - Give a way to withdraw consent as easy as giving it, and stop processing no later than 15 days after the request. `us/nj/data-privacy-act-p-l-2023-c-266/s-9(a)(7)#2`
   - Who: Controllers relying on consent
-  - Law: Data privacy act (P.L.2023, c.266), s 9(a)(7) · [private copy of the text](https://web.archive.org/web/20261012105319/https://pub.njleg.gov/bills/2026/PL26/25_.PDF), read 2026-12-29
+  - Law: Data privacy act (P.L.2023, c.266), s 9(a)(7) · [archived copy of the official page](https://web.archive.org/web/20261012105319/https://pub.njleg.gov/bills/2026/PL26/25_.PDF), read 2026-12-29
   - «effective mechanism for a consumer to revoke the consumer»
   - Note: Official chapter text read in the Internet Archive copy (the legislature site did not answer).
 
@@ -75,7 +75,7 @@ Authorities: [New Jersey Office of the Attorney General](https://www.njoag.gov/)
   - Note: Read in the State Library's copy of the session law; later amendments not checked.
 - Since 30 June 2026 no one acting as a controller may sell sensitive data, consent or not, whatever the number of consumers. Sensitive data includes health, financial account, sex life, sexual orientation, immigration, transgender status, biometrics, children's data and precise location. `us/nj/data-broker-act-p-l-2026-c-25/s-1-(C.56:8-166.12(a)(6))`
   - Who: Every controller, including those below the privacy act thresholds
-  - Law: Data broker act (P.L.2026, c.25) amending the privacy act, s 1 (C.56:8-166.12(a)(6)) · [private copy of the text](https://web.archive.org/web/20261012105319/https://pub.njleg.gov/bills/2026/PL26/25_.PDF), read 2026-12-29
+  - Law: Data broker act (P.L.2026, c.25) amending the privacy act, s 1 (C.56:8-166.12(a)(6)) · [archived copy of the official page](https://web.archive.org/web/20261012105319/https://pub.njleg.gov/bills/2026/PL26/25_.PDF), read 2026-12-29
   - «not sell sensitive data, which shall apply to all individuals or legal entities regardless of the number of consumers»
   - Note: A5828, passed on 17 December 2026 and awaiting the Governor, would strike this ban. Official chapter text read in the Internet Archive copy (the legislature site did not answer).
 - Obtaining genetic information from a person or their DNA sample needs informed consent, with limited exceptions. `us/nj/genetic-privacy-act-p-l-1996-c/s-6`
@@ -96,27 +96,27 @@ Authorities: [New Jersey Office of the Attorney General](https://www.njoag.gov/)
 
 - Set all privacy settings of known under-18s to the highest level: adults who are not parents cannot see their content or message them unless the young person chooses; location, contact list, indexing and like/comment counts are off. **[adopted, applies 2027-09-01]** `us/nj/new-jersey-kids-code-act-p-l/ss-3-4`
   - Who: Online services reasonably likely to be used by under-18s, doing business in New Jersey, with over $25M revenue or data of 25,000+ consumers or households a year (and affiliates with shared branding); not services that only offer direct messaging
-  - Law: New Jersey Kids Code Act (P.L.2026, c.73, A4015), ss 3, 4 · [private copy of the text](https://web.archive.org/web/20260929211653/https://pub.njleg.state.nj.us/Bills/2026/A4500/4015_R3.PDF), read 2026-12-29
+  - Law: New Jersey Kids Code Act (P.L.2026, c.73, A4015), ss 3, 4 · [archived copy of the official page](https://web.archive.org/web/20260929211653/https://pub.njleg.state.nj.us/Bills/2026/A4500/4015_R3.PDF), read 2026-12-29
   - «default privacy settings for a covered child and covered minor to … the highest level of privacy»
   - Note: Child: under 13; minor: 13 to 17. "Actual knowledge" includes inferences such as ad or product profiles. Read in the third reprint (as passed 30 June 2026), Internet Archive copy of the legislature's file; the chapter law itself was not opened.
 - No notifications to under-18s by default; none 10 p.m. to 6 a.m., and none 8 a.m. to 4 p.m. on weekdays between Labor Day and Memorial Day. No ads to them for drugs, tobacco, gambling or alcohol, and no dark patterns. **[adopted, applies 2027-09-01]** `us/nj/new-jersey-kids-code-act-p-l/s-6`
   - Who: Covered providers
-  - Law: New Jersey Kids Code Act (P.L.2026, c.73, A4015), s 6 · [private copy of the text](https://web.archive.org/web/20260929211653/https://pub.njleg.state.nj.us/Bills/2026/A4500/4015_R3.PDF), read 2026-12-29
+  - Law: New Jersey Kids Code Act (P.L.2026, c.73, A4015), s 6 · [archived copy of the official page](https://web.archive.org/web/20260929211653/https://pub.njleg.state.nj.us/Bills/2026/A4500/4015_R3.PDF), read 2026-12-29
   - «send notifications to a covered child or covered minor … between 10:00 p.m. and 6:00 a.m.»
   - Note: Read in the third reprint (as passed 30 June 2026), Internet Archive copy of the legislature's file; the chapter law itself was not opened.
 - Use a young person's data only for the purpose collected, keep only the minimum, and recommend content only from their choices, searches, age or settings. Act reasonably against compulsive use. **[adopted, applies 2027-09-01]** `us/nj/new-jersey-kids-code-act-p-l/ss-7-12`
   - Who: Covered providers
-  - Law: New Jersey Kids Code Act (P.L.2026, c.73, A4015), ss 7, 12 · [private copy of the text](https://web.archive.org/web/20260929211653/https://pub.njleg.state.nj.us/Bills/2026/A4500/4015_R3.PDF), read 2026-12-29
+  - Law: New Jersey Kids Code Act (P.L.2026, c.73, A4015), ss 7, 12 · [archived copy of the official page](https://web.archive.org/web/20260929211653/https://pub.njleg.state.nj.us/Bills/2026/A4500/4015_R3.PDF), read 2026-12-29
   - «provider shall only process or … retain the minimum amount of a covered child»
   - Note: Read in the third reprint (as passed 30 June 2026), Internet Archive copy of the legislature's file; the chapter law itself was not opened.
 - Offer deletion in no more steps than sign-up (unpublish within 10 business days, delete within 45 days), a harm reporting tool and a live signal when location is used or activity monitored. Delete age-check data within 15 days. **[adopted, applies 2027-09-01]** `us/nj/new-jersey-kids-code-act-p-l/ss-5-8-9-11`
   - Who: Covered providers
-  - Law: New Jersey Kids Code Act (P.L.2026, c.73, A4015), ss 5, 8, 9, 11 · [private copy of the text](https://web.archive.org/web/20260929211653/https://pub.njleg.state.nj.us/Bills/2026/A4500/4015_R3.PDF), read 2026-12-29
+  - Law: New Jersey Kids Code Act (P.L.2026, c.73, A4015), ss 5, 8, 9, 11 · [archived copy of the official page](https://web.archive.org/web/20260929211653/https://pub.njleg.state.nj.us/Bills/2026/A4500/4015_R3.PDF), read 2026-12-29
   - «the same number or fewer steps than required for a covered child or»
   - Note: Read in the third reprint (as passed 30 June 2026), Internet Archive copy of the legislature's file; the chapter law itself was not opened.
 - An injured child, or a parent or the Attorney General for them, can sue: for negligent or worse violations the court may award $5,000 per violation or triple damages (whichever is more), punitive damages and fees. **[adopted, applies 2027-09-01]** `us/nj/new-jersey-kids-code-act-p-l/s-14`
   - Who: Covered providers
-  - Law: New Jersey Kids Code Act (P.L.2026, c.73, A4015), s 14 · [private copy of the text](https://web.archive.org/web/20260929211653/https://pub.njleg.state.nj.us/Bills/2026/A4500/4015_R3.PDF), read 2026-12-29
+  - Law: New Jersey Kids Code Act (P.L.2026, c.73, A4015), s 14 · [archived copy of the official page](https://web.archive.org/web/20260929211653/https://pub.njleg.state.nj.us/Bills/2026/A4500/4015_R3.PDF), read 2026-12-29
   - «$5,000 per violation or treble damages, whichever»
   - Note: No court challenge found on 29 December 2026 (one search). Read in the third reprint (as passed 30 June 2026), Internet Archive copy of the legislature's file; the chapter law itself was not opened.
 - Signed 11 August 2026: covered services must set children's privacy to the highest level and restrict engagement features. **[adopted, applies 2027-09-01]** `us/nj/new-jersey-kids-code-act/A4015/S3413`
@@ -212,7 +212,7 @@ Authorities: [New Jersey Office of the Attorney General](https://www.njoag.gov/)
 
 - Data brokers (selling data of people they have no direct relationship with) and data collectors (selling their own customers' data to brokers) register every year and pay $5,000 to $1,500,000 by number of consumers; $2,500 a day for failing. `us/nj/data-broker-act-p-l-2026-c-25/ss-2(c)-4`
   - Who: Data brokers and data collectors; exemptions for some regulated data and incidental activities
-  - Law: Data broker act (P.L.2026, c.25), ss 2(c), 4 · [private copy of the text](https://web.archive.org/web/20261012105319/https://pub.njleg.gov/bills/2026/PL26/25_.PDF), read 2026-12-29
+  - Law: Data broker act (P.L.2026, c.25), ss 2(c), 4 · [archived copy of the official page](https://web.archive.org/web/20261012105319/https://pub.njleg.gov/bills/2026/PL26/25_.PDF), read 2026-12-29
   - «shall annually register with the division and pay to the division a registration fee»
   - Note: The act took effect on 30 June 2026; only the Division's public registry (s 2(b)) waits 270 days. A law firm reads registration as due from 27 March 2027. A5828, awaiting the Governor, would set a flat $5,000 fee. Official chapter text read in the Internet Archive copy (the legislature site did not answer).
 - Would, retroactively to 30 June 2026, replace the fee scale with a flat $5,000, remove the ban on controllers selling sensitive data, let data collectors sell it with opt-in consent from 1 July 2027 and cut the penalty to $500 per record. **[proposal]** `us/nj/a5828-s5045-rewrite-of-p-l-2026/passed-17-December-2026`
@@ -296,22 +296,22 @@ Authorities: [New Jersey Office of the Attorney General](https://www.njoag.gov/)
   - Note: Guidance, not a new statute: it says the practice may be deceptive.
 - Using personal data to set or vary the sale price of groceries, by surveillance pricing or any other strategy, is a consumer fraud violation. "Groceries" includes household, paper, health, beauty and pet items; restaurant food is excluded. **[adopted, applies 2027-08-01]** `us/nj/fair-price-protection-act-a4085/s.2-s.3(a)-s.6`
   - Who: Any person pricing groceries and other foodstuffs
-  - Law: Fair Price Protection Act (A4085/A4523, third reprint), s.2, s.3(a), s.6 · [private copy of the text](http://web.archive.org/web/20261002190150/https://pub.njleg.state.nj.us/Bills/2026/A4500/4085_R3.HTM), read 2026-12-30
+  - Law: Fair Price Protection Act (A4085/A4523, third reprint), s.2, s.3(a), s.6 · [archived copy of the official page](http://web.archive.org/web/20261002190150/https://pub.njleg.state.nj.us/Bills/2026/A4500/4085_R3.HTM), read 2026-12-30
   - «pricing strategy that determines or varies the sale price of groceries and other foodstuffs based, in whole or in part, on personal data.»
   - Note: Read from the Third Reprint of A4085/A4523 (Internet Archive capture of the legislature's page, 2 October 2026), not from the session law P.L.2026 c.65, which was not opened; later changes cannot be excluded. Signature date from the Governor's release.
 - Allowed: cost-based differences (at most one change in 24 hours), disclosed and uniform discounts, and opt-in loyalty programmes with uniform terms and disclosed benefits and data practices. That data may not be used otherwise without consent. **[adopted, applies 2027-08-01]** `us/nj/fair-price-protection-act-a4085/s.3(b)-(c)`
   - Who: Grocery sellers offering different prices
-  - Law: Fair Price Protection Act (A4085/A4523, third reprint), s.3(b)-(c) · [private copy of the text](http://web.archive.org/web/20261002190150/https://pub.njleg.state.nj.us/Bills/2026/A4500/4085_R3.HTM), read 2026-12-30
+  - Law: Fair Price Protection Act (A4085/A4523, third reprint), s.3(b)-(c) · [archived copy of the official page](http://web.archive.org/web/20261002190150/https://pub.njleg.state.nj.us/Bills/2026/A4500/4085_R3.HTM), read 2026-12-30
   - «a price shall not be changed more than once in a 24-hour period»
   - Note: Read from the Third Reprint of A4085/A4523 (Internet Archive capture of the legislature's page, 2 October 2026), not from the session law P.L.2026 c.65, which was not opened; later changes cannot be excluded. Signature date from the Governor's release.
 - One-year moratorium on new electronic shelf labels, starting on the first day of the seventh month after signature (February 2027); replacing labels already in operation is allowed. **[adopted, applies 2027-02-01]** `us/nj/fair-price-protection-act-a4085/s.4-s.9`
   - Who: Stores
-  - Law: Fair Price Protection Act (A4085/A4523, third reprint), s.4, s.9 · [private copy of the text](http://web.archive.org/web/20261002190150/https://pub.njleg.state.nj.us/Bills/2026/A4500/4085_R3.HTM), read 2026-12-30
+  - Law: Fair Price Protection Act (A4085/A4523, third reprint), s.4, s.9 · [archived copy of the official page](http://web.archive.org/web/20261002190150/https://pub.njleg.state.nj.us/Bills/2026/A4500/4085_R3.HTM), read 2026-12-30
   - «there shall be a one-year moratorium on the new use of electronic shelf labels in this State»
   - Note: Read from the Third Reprint of A4085/A4523 (Internet Archive capture of the legislature's page, 2 October 2026), not from the session law P.L.2026 c.65, which was not opened; later changes cannot be excluded. Signature date from the Governor's release.
 - The Attorney General may sue for an injunction, actual damages for each negligent or worse violation, and other penalties or restitution, in addition to other consumer fraud remedies. **[adopted, applies 2027-08-01]** `us/nj/fair-price-protection-act-a4085/s.7`
   - Who: Violators of the act
-  - Law: Fair Price Protection Act (A4085/A4523, third reprint), s.7 · [private copy of the text](http://web.archive.org/web/20261002190150/https://pub.njleg.state.nj.us/Bills/2026/A4500/4085_R3.HTM), read 2026-12-30
+  - Law: Fair Price Protection Act (A4085/A4523, third reprint), s.7 · [archived copy of the official page](http://web.archive.org/web/20261002190150/https://pub.njleg.state.nj.us/Bills/2026/A4500/4085_R3.HTM), read 2026-12-30
   - «bring a civil action on behalf of the residents of this State in any court of competent jurisdiction»
   - Note: Read from the Third Reprint of A4085/A4523 (Internet Archive capture of the legislature's page, 2 October 2026), not from the session law P.L.2026 c.65, which was not opened; later changes cannot be excluded. Signature date from the Governor's release.
 - **Not read.** The session law P.L.2026 c.65 was not opened; the Fair Price Protection Act entries rest on the third reprint of the bill. Tried: [1](https://pub.njleg.state.nj.us/Bills/2026/PL26/65_.PDF); [2](https://pub.njleg.gov/Bills/2026/PL26/65_.PDF); Internet Archive (no capture of either).
@@ -379,11 +379,11 @@ Authorities: [New Jersey Office of the Attorney General](https://www.njoag.gov/)
   - Note: Read in the State Library's copy of the session law; later amendments not checked.
 - Hiring and employment tools that automate or assist decisions can break anti-discrimination law by disparate impact, without intent. Check advertising, screening, interviewing, hiring and pay tools for it. `us/nj/n-j-a-c-13-16-disparate-impact/13:16-3.2(c)`
   - Who: Employers, labour organisations and employment agencies using automated employment decision tools
-  - Law: N.J.A.C. 13:16, Disparate Impact Discrimination (Division on Civil Rights, R.2025 d.150), 13:16-3.2(c) · [private copy of the text](https://web.archive.org/web/20261223164928id_/https://www.njoag.gov/wp-content/uploads/2025/12/N.J.A.C.-13-16-Disparate-Impact-Discrimination.pdf), read 2026-12-29
+  - Law: N.J.A.C. 13:16, Disparate Impact Discrimination (Division on Civil Rights, R.2025 d.150), 13:16-3.2(c) · [archived copy of the official page](https://web.archive.org/web/20261223164928id_/https://www.njoag.gov/wp-content/uploads/2025/12/N.J.A.C.-13-16-Disparate-Impact-Discrimination.pdf), read 2026-12-29
   - «may have a disparate impact on applicants and employees based on their race, national origin, gender, disability, religion, and other protected characteristics»
   - Note: In force since 15 December 2025. The Attorney General's site answered 403; read in the Internet Archive capture of 23 December 2026. Not found: a court order against it (not searched in court dockets).
 - Once a disparate impact is shown, the business must prove the practice is necessary for a substantial, legitimate, nondiscriminatory interest. This applies in employment, public accommodations and contracting. `us/nj/n-j-a-c-13-16-disparate-impact/13:16-2.2(a)-(b)`
   - Who: Employers, public accommodations and contractors, including those using automated tools
-  - Law: N.J.A.C. 13:16, Disparate Impact Discrimination (Division on Civil Rights, R.2025 d.150), 13:16-2.2(a)-(b) · [private copy of the text](https://web.archive.org/web/20261223164928id_/https://www.njoag.gov/wp-content/uploads/2025/12/N.J.A.C.-13-16-Disparate-Impact-Discrimination.pdf), read 2026-12-29
+  - Law: N.J.A.C. 13:16, Disparate Impact Discrimination (Division on Civil Rights, R.2025 d.150), 13:16-2.2(a)-(b) · [archived copy of the official page](https://web.archive.org/web/20261223164928id_/https://www.njoag.gov/wp-content/uploads/2025/12/N.J.A.C.-13-16-Disparate-Impact-Discrimination.pdf), read 2026-12-29
   - «the respondent has the burden of showing that the challenged practice or policy is necessary to achieve a substantial, legitimate, nondiscriminatory interest»
   - Note: In force since 15 December 2025. The Attorney General's site answered 403; read in the Internet Archive capture of 23 December 2026. Not found: a court order against it (not searched in court dockets).

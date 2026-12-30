@@ -340,7 +340,8 @@ Authorities: [Tennessee Attorney General](https://www.tn.gov/attorneygeneral/wor
   - Who: Sales made away from the seller's place of business
   - Law: Tennessee Home Solicitation Sales Act of 1974, Tenn. Code 47-18-701 et seq., 47-18-701 et seq. · [authority](https://www.tn.gov/attorneygeneral/working-for-tennessee/consumer/resources/laws.html), read 2026-12-29
   - «If the sale is more than $25, you can cancel within three days and still get a full refund. The salesperson is required to tell you about your three-day right to cancel»
-  - Note: Attorney General summary; the statute text was not read.
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
+  - Note: Attorney General summary; the statute text was not read. The words were proven on this page on 29 December 2026; since 30 December it refuses scripts, so open it yourself.
 
 ## pricing
 
@@ -348,7 +349,8 @@ Authorities: [Tennessee Attorney General](https://www.tn.gov/attorneygeneral/wor
   - Who: Anyone selling essential goods or services
   - Law: Tennessee Price-Gouging Act of 2002, Tenn. Code 47-18-5101 et seq., 47-18-5101 et seq. · [authority](https://www.tn.gov/attorneygeneral/working-for-tennessee/consumer/resources/laws.html), read 2026-12-29
   - «The price gouging law makes it unlawful to charge a price that is grossly in excess of the price charged prior to the emergency.»
-  - Note: Attorney General summary; the statute text was not read.
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
+  - Note: Attorney General summary; the statute text was not read. The words were proven on this page on 29 December 2026; since 30 December it refuses scripts, so open it yourself.
 
 ## gift-cards
 
@@ -403,7 +405,8 @@ Authorities: [Tennessee Attorney General](https://www.tn.gov/attorneygeneral/wor
   - Who: Businesses breaking the consumer protection act
   - Law: Tennessee Consumer Protection Act of 1977, Tenn. Code 47-18-101 et seq., 47-18-125 · [authority](https://www.tn.gov/attorneygeneral/working-for-tennessee/consumer/resources/laws.html), read 2026-12-29
   - «civil penalties up to $10,000 for each violation may be assessed, rather than the typical $1,000 per violation.»
-  - Note: Attorney General summary; the statute text was not read.
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
+  - Note: Attorney General summary; the statute text was not read. The words were proven on this page on 29 December 2026; since 30 December it refuses scripts, so open it yourself.
 - **Not read.** The full list of 47-18-104(b) practices, the private remedies and limitation period of 47-18-109 and 47-18-110 were not read (codified Code needs a script; Secretary of State refused with 403). Tried: [1](https://www.lexisnexis.com/hottopics/tncode/); [2](https://publications.tnsosfiles.com/acts/113/pub/pc0835.pdf).
 
 ## ai

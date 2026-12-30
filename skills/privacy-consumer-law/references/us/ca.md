@@ -40,19 +40,19 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - Who: CCPA-size businesses with online services likely used by children
   - Law: Age-Appropriate Design Code, new text (AB 2246, 2026), Civ. Code 1798.99.32 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.99.32.), read 2026-12-29
   - «not more than fifteen thousand dollars ($15,000) per affected child for each intentional violation»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - From 2027: up to $50,000 per affected minor if knowing, $25,000 if negligent. Only the Attorney General or a local public prosecutor can sue. **[adopted, applies 2027-01-01]** `us/ca/addictive-features-law-ab-1709/B&P-22686`
   - Who: Sites and apps with a personalised feed or autoplay as a significant part of the service; not shops, review sites or cloud storage
   - Law: Addictive features law (AB 1709, 2026), B&P 22686 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22686.), read 2026-12-29
   - «Up to fifty thousand dollars ($50,000) per affected minor for a knowing violation.»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - Up to $2,500 per affected child if negligent, $7,500 if intentional; Attorney General only. Whoever makes a good faith effort is not liable for a wrong age signal. **[adopted, applies 2027-01-01]** `us/ca/digital-age-assurance-act-ab/Civ.-Code-1798.503`
   - Who: App developers, app stores, operating systems
   - Law: Digital Age Assurance Act (AB 1043, amended by AB 1856), Civ. Code 1798.503 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.503.), read 2026-12-29
   - «not more than seven thousand five hundred dollars ($7,500) per affected child for each intentional violation»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Text as amended by AB 1856 (2026). No suit against this act found on 29 December 2026. Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - A person actually harmed by a breach of this law may sue: actual loss or $1,000 per violation, whichever is higher, plus lawyers' fees. `us/ca/california-companion-chatbots/B&P-22605`
   - Who: Operators of companion chatbots: AI that chats like a person and can keep up a relationship. Not customer service bots, work tools, narrow game bots or simple voice speakers
@@ -63,7 +63,7 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - Who: Operators of companion chatbots: AI that chats like a person and can keep up a relationship. Not customer service bots, work tools, narrow game bots or simple voice speakers
   - Law: Companion chatbots and children law (SB 1119, 2026), B&P 21816 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=21816.), read 2026-12-29
   - «A civil penalty of not more than fifteen thousand dollars ($15,000) per affected child for each intentional violation.»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - Breaking the renewal law is not a crime, but civil remedies apply (injunction, refunds, penalties under unfair competition law). A business that complies in good faith is protected. The 2025 changes cover contracts signed, changed or extended since 1 July 2025. `us/ca/automatic-renewal-law/B&P-17602(j)-17604`
   - Who: Any business selling subscriptions to consumers for personal, family or household use
@@ -210,7 +210,7 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - Who: Any app or operating system that handles personal data and has privacy settings
   - Law: Privacy settings law (AB 2561, 2026), B&P 22710-22711 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22711.), read 2026-12-29
   - «shall not undo a user’s affirmative configuration of a privacy setting without the user’s consent»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 
 ## sensitive-data
@@ -232,7 +232,7 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - Who: Health chatbots
   - Law: Confidentiality of Medical Information Act as amended by AB 1979 (2026), Civ. Code 56.06(f) · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=56.06.), read 2026-12-29
   - «Any business that offers a health care chatbot to a consumer for the purpose of allowing the individual to manage the individual’s information, or for the diagnosis, treatment, or management of a medical condition»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - Mental health digital services and reproductive or sexual health digital services are also health care providers under the CMIA. **[in force, changes 2027-01-01]** `us/ca/confidentiality-of-medical/Civ.-Code-56.06(d)-(e)`
   - Who: Mental and sexual health apps
@@ -302,25 +302,25 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - Who: CCPA-size businesses with online services likely used by children
   - Law: Age-Appropriate Design Code, new text (AB 2246, 2026), Civ. Code 1798.99.29(b) · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.99.29.), read 2026-12-29
   - «Profiling is necessary to provide the online service, product, or feature with which the child is actively and knowingly engaged.»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - A developer that gets the signal is treated as knowing the user's age bracket, in the app and on its website, even if it ignores the signal. If you hold clear and convincing information of a different age, use that instead. **[adopted, applies 2027-01-01]** `us/ca/digital-age-assurance-act-ab/Civ.-Code-1798.501(d)(2)-(3)`
   - Who: App developers
   - Law: Digital Age Assurance Act (AB 1043, amended by AB 1856), Civ. Code 1798.501(d)(2)-(3) · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.501.), read 2026-12-29
   - «shall be deemed to have actual knowledge of the age range of the user to whom that signal pertains»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Text as amended by AB 1856 (2026). No suit against this act found on 29 December 2026. Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - Use the age signal to follow the law, but do not pass it to third parties for other purposes and do not ask for more data than needed. **[adopted, applies 2027-01-01]** `us/ca/digital-age-assurance-act-ab/Civ.-Code-1798.501(d)(4)`
   - Who: App developers
   - Law: Digital Age Assurance Act (AB 1043, amended by AB 1856), Civ. Code 1798.501(d)(4) · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.501.), read 2026-12-29
   - «Share the signal with a third party for a purpose not required by this title.»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - From 1 July 2027 do not sell data children give the chatbot, do not use it beyond the service, safety and legal duties, and show children no ads based on their data or behaviour; only labelled ads tied to the current chat, age, device or rough area. **[adopted, applies 2027-07-01]** `us/ca/companion-chatbots-and-children/B&P-21813`
   - Who: Operators of companion chatbots: AI that chats like a person and can keep up a relationship. Not customer service bots, work tools, narrow game bots or simple voice speakers
   - Law: Companion chatbots and children law (SB 1119, 2026), B&P 21813 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=21813.), read 2026-12-29
   - «Sell the personal information of a child user gathered through the companion chatbot.»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - Let registered users under 18 remove, or ask you to remove, what they posted, tell them how, and say removal may not be complete. Not for posts by others, anonymised content, or content they were paid for. You need not collect age for this. `us/ca/privacy-rights-for-california/B&P-22581`
   - Who: Services directed to minors or knowing a user is a minor
@@ -336,13 +336,13 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - Who: Ed-tech for K-12
   - Law: Student Online Personal Information Protection Act, as amended by AB 1159 (2026), B&P 22584-22585 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22585.), read 2026-12-29
   - «The greater of actual damages or five hundred dollars ($500) per plaintiff, per violation.»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - From 2027 an adult who appeared as a child in a relative's paid videos can ask for deletion or editing. Social networks must offer a way to ask and pass the request on in three business days; the creator has ten business days, then $3,000 a day. **[adopted, applies 2027-01-01]** `us/ca/child-influencer-law-sb-1247-2026/Fam.-Code-6665-6667`
   - Who: Social networks and family video creators
   - Law: Child influencer law (SB 1247, 2026), Fam. Code 6665-6667 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=6666.), read 2026-12-29
   - «Within 10 business days of receiving a notice or direct request pursuant to this section, a vlogger shall delete the paid content»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 
 ## minors-online
@@ -366,13 +366,13 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - Who: CCPA-size businesses with online services likely used by children
   - Law: Age-Appropriate Design Code, new text (AB 2246, 2026), Civ. Code 1798.99.29(a) · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.99.29.), read 2026-12-29
   - «Estimate the age of child users with a reasonable level of certainty appropriate to the risks that arise from the data management practices of the business»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Parts of the older version of these duties are under a preliminary injunction; whether it reaches the new sections is not decided. No separate suit found on 29 December 2026. Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - From 2027 take reasonable steps to prevent four harms to under-18s: foreseeable physical or financial harm, severe psychological harm, highly offensive privacy intrusion, unlawful discrimination. No duty to screen or remove other people's content. **[adopted, applies 2027-01-01]** `us/ca/age-appropriate-design-code-new/Civ.-Code-1798.99.30`
   - Who: CCPA-size businesses with online services likely used by children
   - Law: Age-Appropriate Design Code, new text (AB 2246, 2026), Civ. Code 1798.99.30 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.99.30.), read 2026-12-29
   - «shall take reasonable steps to prevent the following risks of harm to children»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - No personalised "addictive" feed to someone you know is a minor without a parent's verified consent. From 2027 you must have reasonably determined that the user is not a minor before showing it. **[in force, changes 2027-01-01]** `us/ca/protecting-our-kids-from-social/HSC-27001`
   - Who: Services with a personalised, addictive feed; not shops, review sites or cloud storage
@@ -407,31 +407,31 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - Who: Sites and apps with a personalised feed or autoplay as a significant part of the service; not shops, review sites or cloud storage
   - Law: Addictive features law (AB 1709, 2026), B&P 22682-22684 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22683.), read 2026-12-29
   - «A covered platform shall not provide an addictive feature to a user who is under 16 years of age.»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Three platforms sued on 4 November 2026 (N.D. Cal., Nos. 5:26-cv-13201, 13204, 14588); argued 17 December, no ruling found on 29 December 2026, so not blocked (litigation tracker of 26 December 2026). Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - From 2027 check a user's age before giving an addictive feed or autoplay: first the signal from the operating system or app store, otherwise the age check required by the social media addiction act. **[adopted, applies 2027-01-01]** `us/ca/addictive-features-law-ab-1709/B&P-22684(a)`
   - Who: Sites and apps with a personalised feed or autoplay as a significant part of the service; not shops, review sites or cloud storage
   - Law: Addictive features law (AB 1709, 2026), B&P 22684(a) · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22684.), read 2026-12-29
   - «Before providing an addictive feature to a user, a covered platform shall verify the age of a user pursuant to the Digital Age Assurance Act»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - From 2027 an operating system with account setup must ask the main user's birth date or age and pass apps one of four brackets: under 13, 13 to 15, 16 to 17, 18 or over. **[adopted, applies 2027-01-01]** `us/ca/digital-age-assurance-act-ab/Civ.-Code-1798.501(a)`
   - Who: Operating system providers
   - Law: Digital Age Assurance Act (AB 1043, amended by AB 1856), Civ. Code 1798.501(a) · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.501.), read 2026-12-29
   - «Provide an accessible interface, at account setup, that requires an account holder to indicate the birth date, age, or both, of the primary user of that device»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Text as amended by AB 1856 (2026). No suit against this act found on 29 December 2026. Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - From 2027 a developer must ask the operating system or app store for the age signal when the app is downloaded and opened, and must not ask the user to change the age given. **[adopted, applies 2027-01-01]** `us/ca/digital-age-assurance-act-ab/Civ.-Code-1798.501(d)(1)`
   - Who: App developers
   - Law: Digital Age Assurance Act (AB 1043, amended by AB 1856), Civ. Code 1798.501(d)(1) · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.501.), read 2026-12-29
   - «A developer shall request a signal with respect to a particular user from an operating system provider or a covered application store when the application is downloaded onto, and launched from, a particular device.»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Text as amended by AB 1856 (2026). No suit against this act found on 29 December 2026. Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - Before 1 July 2027: ask for the signal for users who downloaded your app before 2027, if the app was updated since 1 January 2026. Operating systems must by then let owners of devices already set up enter the age. **[adopted, applies 2027-01-01]** `us/ca/digital-age-assurance-act-ab/Civ.-Code-1798.502`
   - Who: App developers, app stores, operating systems
   - Law: Digital Age Assurance Act (AB 1043, amended by AB 1856), Civ. Code 1798.502 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.502.), read 2026-12-29
   - «the developer shall request a signal from a covered application store or an operating system provider with respect to that user before July 1, 2027.»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Text as amended by AB 1856 (2026). No suit against this act found on 29 December 2026. Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - For users you know are minors: say it is AI, remind them at least every three hours to take a break and that it is not human, and prevent sexually explicit images or prompts. This paragraph ends on 1 January 2027; stricter rules start on 1 July 2027. **[in force, changes 2027-01-01]** `us/ca/california-companion-chatbots/B&P-22602(c)`
   - Who: Operators of companion chatbots: AI that chats like a person and can keep up a relationship. Not customer service bots, work tools, narrow game bots or simple voice speakers
@@ -442,7 +442,7 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - Who: Operators of companion chatbots: AI that chats like a person and can keep up a relationship. Not customer service bots, work tools, narrow game bots or simple voice speakers
   - Law: Companion chatbots and children law (SB 1119, 2026), B&P 21811 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=21811.), read 2026-12-29
   - «Apply the protections afforded to children under subdivision (d) of Section 21812 and Section 21813 to all users»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - From 2027 services with addictive feeds must show a mental health warning the first time a user opens them each day (10 seconds, a quarter of the screen) and, after three hours of use, a full one of 30 seconds, then every hour. Not for users you have determined are over 17. **[adopted, applies 2027-01-01]** `us/ca/social-media-warning-law-ab-56/HSC-28001-28002`
   - Who: Services with a personalised, addictive feed; not shops, email, direct messaging or cloud storage
@@ -453,13 +453,13 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - Who: Large social networks
   - Law: Social media liability law (AB 2, 2026), Civ. Code 1714.02 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1714.02.), read 2026-12-29
   - «Five thousand dollars ($5,000) per violation up to a maximum, per child, of one million dollars ($1,000,000).»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - If you sell online something on the legal list of things banned for minors (tobacco, e-cigarettes, guns, fireworks, spray paint, tanning, nitrous oxide and others), take reasonable steps to check age at sale or delivery. $7,500 per violation. **[in force, changes 2027-01-01]** `us/ca/parent-s-accountability-and/Civ.-Code-1798.99.1`
   - Who: Online sellers of age-restricted products
   - Law: Parent's Accountability and Child Protection Act, as amended by AB 2076 (2026), Civ. Code 1798.99.1 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.99.1.), read 2026-12-29
   - «take reasonable steps to ensure that the purchaser is of legal age at the time of purchase or delivery»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - **Not read.** The district court orders themselves (SB 976 of 31 December 2024 and August 2026, AB 56 of 21 December 2026) were not opened; their content comes from the Ninth Circuit opinion and a litigation tracker. The Attorney General's SB 976 rules were still proposed. Tried: [1](https://cdn.ca9.uscourts.gov/datastore/opinions/2025/09/09/25-146.pdf); [2](https://www.isaaccalvo.com/child-privacy-laws/california).
 - *Opinion, not law.* Which parts of the Design Code can be enforced after the March 2026 ruling? Duane C. Pozza (Wiley, 2026-03-24): Age estimation, high-privacy defaults, child-suited notices, monitoring signals and rights tools took effect; data use limits and dark pattern ban stay enjoined. [Injunction on California AADC Partially Vacated](https://www.wiley.law/alert-Injunction-on-California-AADC-Partially-Vacated-Key-Provisions-May-Take-Effect-on-April-2)
@@ -470,7 +470,7 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - Who: CCPA-size businesses with online services likely used by children
   - Law: Age-Appropriate Design Code, new text (AB 2246, 2026), Civ. Code 1798.99.31 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.99.31.), read 2026-12-29
   - «is voidable at the child’s election if the contract was entered into as a result of a design feature of an online service»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - A minor is anyone under 18. `us/ca/family-code/Fam.-Code-6500`
   - Who: Anyone contracting
@@ -544,7 +544,7 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - Who: Operators of companion chatbots: AI that chats like a person and can keep up a relationship. Not customer service bots, work tools, narrow game bots or simple voice speakers
   - Law: Companion chatbots and children law (SB 1119, 2026), B&P 21814 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=21814.), read 2026-12-29
   - «On or before January 1, 2029, or before an operator first makes a companion chatbot publicly available, whichever is later, an operator shall ensure the performance of a child safety audit.»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - No national rule found. No duty to appoint a data protection officer found in the CCPA or regulations; assessments and audits are listed as entries. Looked in: [1](https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf); [2](https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf).
 
@@ -663,7 +663,7 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - Who: Sites and apps
   - Law: California Invasion of Privacy Act as amended by SB 690 (2026), Penal Code 637.2(d) · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=637.2.), read 2026-12-29
   - «alleged to arise from conduct occurring on an internet website, online application, or mobile application may be brought under this section only by the Attorney General»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - *Opinion, not law.* Does SB 690 end website tracking litigation under CIPA? Lindsey Tonsager (Covington, 2026-10-05): Only the pen register theory: private wiretap and confidential recording claims remain, and the Governor asked for more reform, so further change may come. [California Governor Signs SB 690, Eliminating Private Website-Based CIPA Pen Register Claims](https://www.insideprivacy.com/state-privacy/california-governor-signs-sb-690-eliminating-private-website-based-cipa-pen-register-claims-and-calling-for-broader-cipa-reform/)
 - *Opinion, not law.* Are pending private pen register suits really over because SB 690 applies backwards? Kristin Bryan (Squire Patton Boggs, 2026-11-10): Probably, and one federal court already said so, but expect plaintiffs to attack the retroactive part; the law has a severability clause in case it falls. Against: Lindsey Tonsager. [California Shuts the Door on Private CIPA Pen Register Suits Over Websites, Leaving the Closely Watched Variety Media Appeal in Limbo](https://www.privacyworld.blog/2026/11/california-shuts-the-door-on-private-cipa-pen-register-suits-over-websites-leaving-the-closely-watched-variety-media-appeal-in-limbo/)
@@ -708,7 +708,7 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - Who: Data brokers
   - Law: Delete Act as amended by AB 883 (2026), Civ. Code 1798.99.86.5 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.99.86.5.), read 2026-12-29
   - «may submit a request to delete that person’s personal information pursuant to Section 1798.99.86 through the accessible deletion mechanism»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 
 ## auto-renewal
@@ -898,7 +898,7 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - Who: Private postsecondary schools
   - Law: Private Postsecondary Education Act, Educ. Code 94874, 94920 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=94920.), read 2026-12-29
   - «if notice of cancellation is made through attendance at the first class session, or the seventh day after enrollment, whichever is later»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: AB 2771 (2026) changes other parts of this act from 1 January 2027. Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 
 ## pricing
@@ -936,7 +936,7 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - Who: Any seller in the affected area
   - Law: Price gouging law, Penal Code 396 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=396.), read 2026-12-29
   - «for a price of more than 10 percent greater than the price charged by that person for those goods or services immediately prior to the proclamation or declaration of emergency»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 
 ## gift-cards
@@ -968,7 +968,7 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - Who: Any advertiser or seller
   - Law: Right of publicity, as amended by SB 1111 (2026), Civ. Code 3344 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3344.), read 2026-12-29
   - «without that person’s prior consent, or, in the case of a minor, the prior consent of their parent or legal guardian, shall be liable for any damages»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - Do not advertise alcohol, tobacco, cannabis, weapons, gambling, tattoos, tanning, some supplements and similar listed products on a service directed to minors, or to a user you know is a minor by using their own data. Reasonable good faith steps protect you. `us/ca/privacy-rights-for-california/B&P-22580(a)-(b)-(i)`
   - Who: Websites and apps
@@ -994,7 +994,7 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - Who: Ad-funded streaming services
   - Law: Commercial loudness law (SB 576, SB 96), B&P 22775-22777 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22776.), read 2026-12-29
   - «shall not transmit the audio of commercial advertisements louder than the content the advertisements accompany»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 
 ## consumer-act
@@ -1013,7 +1013,7 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - Who: Businesses with over $500 million gross revenue in the US a year, selling to people in California
   - Law: Customer service chatbot law (AB 1609, 2026), B&P 22627-22628 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22627.), read 2026-12-29
   - «Connection to a customer service agent within 15 minutes of the request.»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - Makers and managers of connected devices must cut an abuser's access to a device or account within two business days of a documented request from the victim, free, and without needing the abuser's consent. `us/ca/connected-devices-and-abuse-law/B&P-22948.30-22948.32`
   - Who: Smart home, car and connected device services
@@ -1113,13 +1113,13 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - Who: Operators of companion chatbots: AI that chats like a person and can keep up a relationship. Not customer service bots, work tools, narrow game bots or simple voice speakers
   - Law: Companion chatbots and children law (SB 1119, 2026), B&P 21812 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=21812.), read 2026-12-29
   - «Limit the total time per day a child user can spend chatting with companion chatbots under the operator’s control to two hours.»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: With guardrails, memory may be on for users aged 16 and 17. Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - From 1 January 2027 to 1 January 2031 nobody may make or sell toys that include a companion chatbot. **[adopted, applies 2027-01-01]** `us/ca/companion-chatbot-toys-law-sb/B&P-22604.5`
   - Who: Toy makers and sellers
   - Law: Companion chatbot toys law (SB 867, 2026), B&P 22604.5 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22604.5.), read 2026-12-29
   - «any toy that includes a companion chatbot»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - No bot may talk to a Californian online while hiding that it is a bot, in order to deceive them into buying something or voting a certain way. Clear disclosure that it is a bot removes liability. `us/ca/bot-disclosure-law/B&P-17941`
   - Who: Any person using bots online
@@ -1130,19 +1130,19 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - Who: Producers of public generative AI systems
   - Law: California AI Transparency Act (as amended by SB 1000, 2026), B&P 22757.2, 22757.3, 22757.4, 22757.6 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22757.3.), read 2026-12-29
   - «a covered provider shall include a latent disclosure that meets all of the following criteria in any image, video, or audio content»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - If you license your generative AI to others, tell them these duties; if you learn a licensee removed the hidden data, within 72 hours end the licence or warn them. A site that offers AI models for download may not, from 2027, knowingly offer one without the disclosures. **[in force, changes 2027-01-01]** `us/ca/california-ai-transparency-act/B&P-22757.3(b)-22757.3.2`
   - Who: AI makers, their licensees, model hosting sites
   - Law: California AI Transparency Act (as amended by SB 1000, 2026), B&P 22757.3(b), 22757.3.2 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22757.3.), read 2026-12-29
   - «the covered provider shall, when it provides the license, notify the licensee of the licensee’s obligations under this chapter»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - From 2027 social networks, file sharing, mass messaging and search services with over 2,000,000 monthly users must detect origin data in content, show users whether it is AI-made or camera-captured, and not strip it. **[adopted, applies 2027-01-01]** `us/ca/california-ai-transparency-act/B&P-22757.3.1`
   - Who: Large online platforms
   - Law: California AI Transparency Act (as amended by SB 1000, 2026), B&P 22757.3.1 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22757.3.1.), read 2026-12-29
   - «A large online platform shall do all of the following: (1)Detect whether any provenance data is embedded into, attached to, or otherwise associated with content distributed on the large online platform.»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - Developers must post a summary of the data used to train any generative AI offered to Californians, free or paid, and released or substantially changed since 1 January 2022. Exempt: systems only for security, for aircraft, or for national defence. `us/ca/training-data-transparency-ab/Civ.-Code-3111`
   - Who: Generative AI developers
@@ -1173,7 +1173,7 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - Who: Businesses with over $500 million gross revenue in the US a year, selling to people in California
   - Law: Customer service chatbot law (AB 1609, 2026), B&P 22625-22626 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22626.), read 2026-12-29
   - «A large private business shall not represent that a customer service chatbot is a human.»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - If your AI causes harm, you cannot defend yourself by saying that the AI acted on its own. Other defences stay open. `us/ca/ai-liability-law-ab-316/Civ.-Code-1714.46`
   - Who: Anyone who develops, modifies or uses AI
@@ -1184,7 +1184,7 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - Who: Anyone who creates and publishes audio or video ads
   - Law: Synthetic performers in ads law (SB 1050, 2026), B&P 17610 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=17610.), read 2026-12-29
   - «It is unlawful for any person to create and cause to be published in an advertising medium an advertisement that prominently includes a synthetic performer without a clear and conspicuous disclosure»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - Since 1 October 2025 using software to help choose, rate or promote people breaks anti-discrimination law if it harms a protected group, even without intent; tests that reveal a disability can be an unlawful medical inquiry. Keep the related data four years. `us/ca/civil-rights-council-employment/2-CCR-11008.1-11009-11013`
   - Who: Employers with five or more employees, and their agents
@@ -1195,23 +1195,23 @@ Authorities: [California Privacy Protection Agency](https://cppa.ca.gov/) (Priva
   - Who: Employers of any size
   - Law: No Robo Bosses Act (SB 947, 2026), Labor Code 1522-1526.7 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1522.), read 2026-12-29
   - «An employer shall not rely solely on an ADS when making a disciplinary or termination decision.»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - From 2027 employers may not use AI workplace monitoring to guess emotions or to collect neural data. Monitoring for safety that does neither stays allowed. **[adopted, applies 2027-01-01]** `us/ca/workplace-ai-surveillance-law-ab/Labor-Code-1581`
   - Who: Employers of any size
   - Law: Workplace AI surveillance law (AB 1883, 2026), Labor Code 1581 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1581.), read 2026-12-29
   - «Recognizing, or making inferences or predictions about, an individual’s emotional state.»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - From 1 January 2027, when AI or other automation is the whole or a substantial cause of a mass layoff, closure or relocation, the 60-day notice must say so at the top and give the jobs lost, the tasks automated and the type of technology. **[adopted, applies 2027-01-01]** `us/ca/cal-warn-act-as-amended-by-sb/Labor-Code-1400.5-1401(d)`
   - Who: Employers with a site of 75 or more workers in the last 12 months; a mass layoff is 50 or more in 30 days
   - Law: Cal-WARN Act as amended by SB 951 (2026), Labor Code 1400.5, 1401(d) · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1401.), read 2026-12-29
   - «The job functions performed by those replaced workers that will be automated by AI or other automated technology.»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Seasonal workers and some film, broadcast, construction and mining projects are excluded. Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.
 - From 1 January 2027 makers and users of AI that supports diagnosis or treatment must look for foreseeable unfair effects on protected groups and reduce them. Makers give clinics documents on uses, training data, tests and risks; clinics monitor the tool regularly. **[adopted, applies 2027-01-01]** `us/ca/clinical-decision-support-ai-sb/B&P-22758`
   - Who: Developers of such AI; health facilities, clinics and doctors' offices using it. Booking, reminders, patient information and payment tools are excluded
   - Law: Clinical decision support AI (SB 503, 2026), B&P 22758 · [official text](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22758.), read 2026-12-29
   - «Developers shall make reasonable efforts to mitigate the known or reasonably foreseeable risk of biased impacts resulting from the use of the clinical decision support systems»
-  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare
+  - The script cannot check this page: the site refuses it. Open the link and compare the words
   - Note: Read in the Legislature's own data file of 27 December 2026 (downloads.leginfo.legislature.ca.gov); the linked official page refuses automated reading.

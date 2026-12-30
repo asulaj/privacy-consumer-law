@@ -31,7 +31,7 @@ Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and any agent that reads 
 
 ## Where we are
 
-Every rule carries its article, a word-for-word quote, the official link and the day it was read. A script opens the link and checks that the words are there. A few official sites do not answer scripts: there the rule says so, and the words were copied by hand.
+Every rule carries its article, a word-for-word quote, the official link and the day it was read. A script opens the link and checks that the words are there. Some official sites refuse scripts: there the rule says so, and you should open the link and compare the words. For about 570 rules, in Alabama, Illinois, Indiana, Kentucky, Massachusetts, Michigan, Nebraska, Nevada, New Jersey, North Carolina, Ohio, Oregon and Wisconsin, the official site did not answer us or refused: the link goes to the Internet Archive's copy of the official page, and the rule says so.
 A second reader then plays the opposing lawyer and tries to prove the rule wrong. Both readers are AI agents, not lawyers.
 
 | Part | Written | Second reading |

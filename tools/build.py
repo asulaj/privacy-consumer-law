@@ -283,13 +283,19 @@ def agent_files():
     return pages
 
 
+def trust(item):
+    if "web.archive.org" in item["url"] and item["source"] == "private-consolidated":
+        return "archived copy of the official page"
+    return TRUST[item["source"]]
+
+
 def entry(item):
     mark = f'<a id="{anchor(item["id"])}"></a>' if item["id"] in CITED else ""
     lines = [f"- {mark}{cell(item['rule'])}{state(item)} `{item['id']}`", f"  - Who: {cell(item['applies_to'])}",
-             f"  - Law: {cell(item['law'])}, {cell(item['article'])} · [{TRUST[item['source']]}]({item['url']}), read {item['read']}",
+             f"  - Law: {cell(item['law'])}, {cell(item['article'])} · [{trust(item)}]({item['url']}), read {item['read']}",
              f"  - «{cell(item['quote'])}»"]
     if item.get("manual_read"):
-        lines.append("  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare")
+        lines.append("  - The script cannot check this page: the site refuses it. Open the link and compare the words")
     if item.get("note"):
         lines.append(f"  - Note: {cell(item['note'])}")
     return lines

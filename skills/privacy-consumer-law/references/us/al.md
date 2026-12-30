@@ -25,7 +25,7 @@ Authorities: [Alabama Attorney General](https://www.alabamaag.gov/) (attorney ge
   - «If the controller fails to correct the violation within 45 days after receipt of the notice of violation»
 - Breach notice violations are unlawful trade practices enforced only by the attorney general: up to $5,000 per day of failing to comply; for knowing violations, penalties capped at $500,000 per breach. The act gives no private action. `us/al/alabama-data-breach-notification/Ala.-Code-8-38-9`
   - Who: Covered entities
-  - Law: Alabama Data Breach Notification Act of 2018, Ala. Code 8-38-9 · [official text](https://web.archive.org/web/20230420003801/http://alisondb.legislature.state.al.us/alison/CodeOfAlabama/1975/8-38-9.htm), read 2026-12-29
+  - Law: Alabama Data Breach Notification Act of 2018, Ala. Code 8-38-9 · [archived copy of the official page](https://web.archive.org/web/20230420003801/http://alisondb.legislature.state.al.us/alison/CodeOfAlabama/1975/8-38-9.htm), read 2026-12-29
   - «A violation of this chapter does not establish a private cause of action»
   - Note: Read in an Internet Archive capture of 20 April 2023 of the Legislature's old code page; not confirmed as current, later amendments were not checked.
 
@@ -154,12 +154,12 @@ Authorities: [Alabama Attorney General](https://www.alabamaag.gov/) (attorney ge
 
 - Majority is at 19. `us/al/age-of-majority-statute/Ala.-Code-26-1-1(a)`
   - Who: Everyone
-  - Law: Age of majority statute, Ala. Code 26-1-1(a) · [official text](https://web.archive.org/web/20220810020402/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/26-1-1.htm), read 2026-12-29
+  - Law: Age of majority statute, Ala. Code 26-1-1(a) · [archived copy of the official page](https://web.archive.org/web/20220810020402/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/26-1-1.htm), read 2026-12-29
   - «Any person in this state, at the arrival at the age of 19 years, shall be relieved of his or her disabilities of minority»
   - Note: Read in an Internet Archive capture of 10 August 2022 of the Legislature's old code page; not confirmed as current, later amendments were not checked. The page history ends with Act 2019-447.
 - An unemancipated 18-year-old of sound mind can make a binding contract and cannot undo it for minority. `us/al/age-of-majority-statute/Ala.-Code-26-1-1(f)`
   - Who: Anyone contracting with 18-year-olds
-  - Law: Age of majority statute, Ala. Code 26-1-1(f) · [official text](https://web.archive.org/web/20220810020402/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/26-1-1.htm), read 2026-12-29
+  - Law: Age of majority statute, Ala. Code 26-1-1(f) · [archived copy of the official page](https://web.archive.org/web/20220810020402/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/26-1-1.htm), read 2026-12-29
   - «The minor, by reason of his or her minority, may not rescind, avoid, or repudiate the contract»
   - Note: Read in an Internet Archive capture of 10 August 2022 of the Legislature's old code page; not confirmed as current, later amendments were not checked. The page history ends with Act 2019-447.
 
@@ -186,32 +186,32 @@ Authorities: [Alabama Attorney General](https://www.alabamaag.gov/) (attorney ge
 
 - Sensitive data includes name plus SSN, ID numbers, account or card with code, medical data, health insurance ID, or online credentials. `us/al/alabama-data-breach-notification/Ala.-Code-8-38-2(6)`
   - Who: Any business, nonprofit or public body holding such data
-  - Law: Alabama Data Breach Notification Act of 2018, Ala. Code 8-38-2(6) · [official text](https://web.archive.org/web/20230523175617/http://alisondb.legislature.state.al.us/alison/CodeOfAlabama/1975/8-38-2.htm), read 2026-12-29
+  - Law: Alabama Data Breach Notification Act of 2018, Ala. Code 8-38-2(6) · [archived copy of the official page](https://web.archive.org/web/20230523175617/http://alisondb.legislature.state.al.us/alison/CodeOfAlabama/1975/8-38-2.htm), read 2026-12-29
   - «A user name or email address, in combination with a password or security question and answer»
   - Note: Read in an Internet Archive capture of 23 May 2023 of the Legislature's old code page; not confirmed as current, later amendments were not checked.
 - After a breach likely to cause substantial harm, investigate and notify residents as fast as possible, within 45 days of determining it. `us/al/alabama-data-breach-notification/Ala.-Code-8-38-4-8-38-5`
   - Who: Covered entities
-  - Law: Alabama Data Breach Notification Act of 2018, Ala. Code 8-38-4, 8-38-5 · [official text](https://web.archive.org/web/20230420003753/http://alisondb.legislature.state.al.us/alison/CodeOfAlabama/1975/8-38-5.htm), read 2026-12-29
+  - Law: Alabama Data Breach Notification Act of 2018, Ala. Code 8-38-4, 8-38-5 · [archived copy of the official page](https://web.archive.org/web/20230420003753/http://alisondb.legislature.state.al.us/alison/CodeOfAlabama/1975/8-38-5.htm), read 2026-12-29
   - «the covered entity shall provide notice within 45 days»
   - Note: Read in an Internet Archive capture of 20 April 2023 of the Legislature's old code page; not confirmed as current, later amendments were not checked.
 - If more than 1,000 people must be notified, also tell the attorney general within 45 days and consumer reporting agencies. `us/al/alabama-data-breach-notification/Ala.-Code-8-38-6-8-38-7`
   - Who: Covered entities
-  - Law: Alabama Data Breach Notification Act of 2018, Ala. Code 8-38-6, 8-38-7 · [official text](https://web.archive.org/web/20230420003755/http://alisondb.legislature.state.al.us/alison/CodeOfAlabama/1975/8-38-6.htm), read 2026-12-29
+  - Law: Alabama Data Breach Notification Act of 2018, Ala. Code 8-38-6, 8-38-7 · [archived copy of the official page](https://web.archive.org/web/20230420003755/http://alisondb.legislature.state.al.us/alison/CodeOfAlabama/1975/8-38-6.htm), read 2026-12-29
   - «exceeds 1,000, the entity shall provide written notice of the breach to the Attorney General»
   - Note: Read in an Internet Archive capture of 20 April 2023 of the Legislature's old code page; not confirmed as current, later amendments were not checked. The consumer reporting agency duty is in 8-38-7 (same capture date).
 - Destroy or make unreadable records with sensitive data when no longer retained. `us/al/alabama-data-breach-notification/Ala.-Code-8-38-10`
   - Who: Covered entities
-  - Law: Alabama Data Breach Notification Act of 2018, Ala. Code 8-38-10 · [official text](https://web.archive.org/web/20230420003803/http://alisondb.legislature.state.al.us/alison/CodeOfAlabama/1975/8-38-10.htm), read 2026-12-29
+  - Law: Alabama Data Breach Notification Act of 2018, Ala. Code 8-38-10 · [archived copy of the official page](https://web.archive.org/web/20230420003803/http://alisondb.legislature.state.al.us/alison/CodeOfAlabama/1975/8-38-10.htm), read 2026-12-29
   - «shall take reasonable measures to dispose, or arrange for the disposal, of records containing sensitive personally identifying information»
   - Note: Read in an Internet Archive capture of 20 April 2023 of the Legislature's old code page; not confirmed as current, later amendments were not checked.
 - Keep reasonable security for sensitive data: someone in charge, risk review, safeguards, contracts with service providers, updates and management reporting, scaled to size and cost. `us/al/alabama-data-breach-notification/Ala.-Code-8-38-3`
   - Who: Covered entities and their vendors
-  - Law: Alabama Data Breach Notification Act, Ala. Code 8-38-3 · [official text](https://web.archive.org/web/20230420003748/http://alisondb.legislature.state.al.us/alison/CodeOfAlabama/1975/8-38-3.htm), read 2026-12-29
+  - Law: Alabama Data Breach Notification Act, Ala. Code 8-38-3 · [archived copy of the official page](https://web.archive.org/web/20230420003748/http://alisondb.legislature.state.al.us/alison/CodeOfAlabama/1975/8-38-3.htm), read 2026-12-29
   - «Each covered entity and third-party agent shall implement and maintain reasonable security measures to protect sensitive personally identifying information»
   - Note: Read in an Internet Archive capture of 20 April 2023 of the Legislature's old code page; not confirmed as current, later amendments were not checked.
 - A vendor holding your data must tell you of its breach within 10 days; you then give the required notices unless the contract has the vendor do it. `us/al/alabama-data-breach-notification/Ala.-Code-8-38-8`
   - Who: Third-party agents and covered entities
-  - Law: Alabama Data Breach Notification Act, Ala. Code 8-38-8 · [official text](https://web.archive.org/web/20230420003759/http://alisondb.legislature.state.al.us/alison/CodeOfAlabama/1975/8-38-8.htm), read 2026-12-29
+  - Law: Alabama Data Breach Notification Act, Ala. Code 8-38-8 · [archived copy of the official page](https://web.archive.org/web/20230420003759/http://alisondb.legislature.state.al.us/alison/CodeOfAlabama/1975/8-38-8.htm), read 2026-12-29
   - «but no later than 10 days following the determination of the breach of security or reason to believe the breach occurred»
   - Note: Read in an Internet Archive capture of 20 April 2023 of the Legislature's old code page; not confirmed as current, later amendments were not checked.
 
@@ -223,7 +223,7 @@ Authorities: [Alabama Attorney General](https://www.alabamaag.gov/) (attorney ge
   - «A controller must allow a consumer to opt-out by»
 - Eavesdropping is recording or listening to a private communication without the consent of at least one participant: one-party consent. `us/al/criminal-code-eavesdropping/Ala.-Code-13A-11-30-13A-11-31`
   - Who: Anyone recording calls or conversations
-  - Law: Criminal Code, eavesdropping, Ala. Code 13A-11-30, 13A-11-31 · [official text](https://web.archive.org/web/20211028083930/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/13A-11-30.htm), read 2026-12-29
+  - Law: Criminal Code, eavesdropping, Ala. Code 13A-11-30, 13A-11-31 · [archived copy of the official page](https://web.archive.org/web/20211028083930/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/13A-11-30.htm), read 2026-12-29
   - «without the consent of at least one of the persons engaged in the communication»
   - Note: Read in an Internet Archive capture of 28 October 2021 of the Legislature's old code page; not confirmed as current, later amendments were not checked.
 
@@ -267,7 +267,7 @@ Authorities: [Alabama Attorney General](https://www.alabamaag.gov/) (attorney ge
 
 - A home solicitation sale on credit, agreed away from the seller's place of business, may be cancelled until midnight of the third business day; without the written notice, for up to one year. `us/al/alabama-consumer-credit-act/Ala.-Code-5-19-12`
   - Who: Consumer credit sales solicited in person away from the seller's business; not cash sales, open-end credit, or deals first negotiated at the store
-  - Law: Alabama Consumer Credit Act, Ala. Code 5-19-12 · [official text](https://web.archive.org/web/20230529131052/http://alisondb.legislature.state.al.us/alison/CodeOfAlabama/1975/5-19-12.htm), read 2026-12-29
+  - Law: Alabama Consumer Credit Act, Ala. Code 5-19-12 · [archived copy of the official page](https://web.archive.org/web/20230529131052/http://alisondb.legislature.state.al.us/alison/CodeOfAlabama/1975/5-19-12.htm), read 2026-12-29
   - «Until the seller has complied with this section the buyer may cancel the home solicitation sale within one year after the date of the sale»
   - Note: Read in an Internet Archive capture of 29 May 2023 of the Legislature's old code page; not confirmed as current, later amendments were not checked. The definition is in 5-19-1 (capture of 27 March 2023).
 - A phone-sale contract must be written and signed before the card is charged; the buyer may cancel within 3 business days after receiving the confirmation. `us/al/alabama-telemarketing-act/Ala.-Code-8-19A-14`
@@ -280,12 +280,12 @@ Authorities: [Alabama Attorney General](https://www.alabamaag.gov/) (attorney ge
 
 - False statements about reasons, existence or amounts of price reductions are unlawful. `us/al/alabama-deceptive-trade/Ala.-Code-8-19-5(11)`
   - Who: Sellers
-  - Law: Alabama Deceptive Trade Practices Act, Ala. Code 8-19-5(11) · [official text](https://web.archive.org/web/20230728214124/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-19-5.htm), read 2026-12-29
+  - Law: Alabama Deceptive Trade Practices Act, Ala. Code 8-19-5(11) · [archived copy of the official page](https://web.archive.org/web/20230728214124/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-19-5.htm), read 2026-12-29
   - «Making a false or misleading statement of fact concerning the reasons for, existence of, or amounts of, price reductions.»
   - Note: Read in an Internet Archive capture of 28 July 2023 of the Legislature's old code page; not confirmed as current, later amendments were not checked.
 - Ship goods or provide services when promised, or within 30 days, or offer refund or a new date. `us/al/alabama-deceptive-trade/Ala.-Code-8-19-5(17)`
   - Who: Sellers taking payment
-  - Law: Alabama Deceptive Trade Practices Act, Ala. Code 8-19-5(17) · [official text](https://web.archive.org/web/20230728214124/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-19-5.htm), read 2026-12-29
+  - Law: Alabama Deceptive Trade Practices Act, Ala. Code 8-19-5(17) · [archived copy of the official page](https://web.archive.org/web/20230728214124/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-19-5.htm), read 2026-12-29
   - «failing to ship the goods or furnish such services within 30 days»
   - Note: Read in an Internet Archive capture of 28 July 2023 of the Legislature's old code page; not confirmed as current, later amendments were not checked.
 - In a declared emergency, unconscionable prices for selling or renting goods, renting facilities or providing services are unlawful, in the areas and periods the proclamation names. `us/al/hb-528-2025-amending-ala-code-8/Ala.-Code-8-31-3`
@@ -326,7 +326,7 @@ Authorities: [Alabama Attorney General](https://www.alabamaag.gov/) (attorney ge
   - Note: Attorney General's copy of the chapter (posted 2026). The chapter does not apply to many sellers, including those calling existing customers under the same business name and businesses with a store open at least a year where most sales happen there (8-19A-4).
 - No sales calls to residential numbers on the state do-not-call database. The telemarketing definitions exclude calls by exempt sellers, such as to their existing customers. `us/al/do-not-call-law/Ala.-Code-8-19C-2`
   - Who: Telephone solicitors
-  - Law: Do-not-call law, Ala. Code 8-19C-2 · [official text](https://web.archive.org/web/20230729175818/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-19C-2.htm), read 2026-12-29
+  - Law: Do-not-call law, Ala. Code 8-19C-2 · [archived copy of the official page](https://web.archive.org/web/20230729175818/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-19C-2.htm), read 2026-12-29
   - «to the telephone line of any residential subscriber in this state who has given notice to the commission of his or her objection»
   - Note: Read in an Internet Archive capture of 29 July 2023 of the Legislature's old code page; not confirmed as current, later amendments were not checked. The exclusion follows from the definitions in 8-19A-3(17) and 8-19A-4(21), which also govern chapter 19C. A 2026 bill to change these chapters (HB 427) has no enrolled version found.
 
@@ -334,17 +334,17 @@ Authorities: [Alabama Attorney General](https://www.alabamaag.gov/) (attorney ge
 
 - A broad list of deceptive practices is unlawful, ending with any unconscionable, false, misleading or deceptive act. `us/al/alabama-deceptive-trade/Ala.-Code-8-19-5`
   - Who: Anyone in trade or commerce; some regulated sectors exempt
-  - Law: Alabama Deceptive Trade Practices Act, Ala. Code 8-19-5 · [official text](https://web.archive.org/web/20230728214124/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-19-5.htm), read 2026-12-29
+  - Law: Alabama Deceptive Trade Practices Act, Ala. Code 8-19-5 · [archived copy of the official page](https://web.archive.org/web/20230728214124/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-19-5.htm), read 2026-12-29
   - «Engaging in any other unconscionable, false, misleading, or deceptive act or practice in the conduct of trade or commerce.»
   - Note: Read in an Internet Archive capture of 28 July 2023 of the Legislature's old code page; not confirmed as current, later amendments were not checked.
 - A harmed consumer may recover actual damages or $100, whichever is greater, up to triple, with fees. A written demand 15 days before suing is needed, but not against businesses with no place of business or assets in Alabama. No private class actions. `us/al/alabama-deceptive-trade/Ala.-Code-8-19-10`
   - Who: Consumers
-  - Law: Alabama Deceptive Trade Practices Act, Ala. Code 8-19-10 · [official text](https://web.archive.org/web/20230728214141/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-19-10.htm), read 2026-12-29
+  - Law: Alabama Deceptive Trade Practices Act, Ala. Code 8-19-10 · [archived copy of the official page](https://web.archive.org/web/20230728214141/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-19-10.htm), read 2026-12-29
   - «may not bring an action on behalf of a class»
   - Note: Read in an Internet Archive capture of 28 July 2023 of the Legislature's old code page; not confirmed as current, later amendments were not checked.
 - Knowing violations carry civil penalties up to $2,000 each; breach of an injunction up to $25,000. `us/al/alabama-deceptive-trade/Ala.-Code-8-19-11`
   - Who: Violators
-  - Law: Alabama Deceptive Trade Practices Act, Ala. Code 8-19-11 · [official text](https://web.archive.org/web/20230728214144/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-19-11.htm), read 2026-12-29
+  - Law: Alabama Deceptive Trade Practices Act, Ala. Code 8-19-11 · [archived copy of the official page](https://web.archive.org/web/20230728214144/http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/8-19-11.htm), read 2026-12-29
   - «shall forfeit and pay a civil penalty of not more than $2,000 per violation»
   - Note: Read in an Internet Archive capture of 28 July 2023 of the Legislature's old code page; not confirmed as current, later amendments were not checked. Penalties are sought by the attorney general or a district attorney; reasonable compliance procedures are a defence.
 
