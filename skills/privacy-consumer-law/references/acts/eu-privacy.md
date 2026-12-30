@@ -1416,12 +1416,12 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU co
   - Who: All employers, public and private, and recruiting software they use
   - Law: Pay Transparency Directive (EU) 2023/970, 5(1)-(2) · [official text](http://publications.europa.eu/resource/cellar/5bbb9daf-f470-11ed-a05c-01aa75ed71a1.0006.03/DOC_1), read 2026-12-30
   - «An employer shall not ask applicants about their pay history during their current or previous employment relationships.»
-  - Note: Countries had to put it into national law by 7 June 2026: check the country's act, some are late.
+  - Note: Countries had to put it into national law by 7 June 2026: check the country's own act.
 - Staff may ask in writing for their own pay level and the average pay, by sex, of people doing the same work or work of equal value: answer within two months and remind all staff of this right every year. No clause may forbid them to tell others their own pay. `acts/eu-privacy/Pay-transparency/7(1)-(3)-(5)`
   - Who: All employers, public and private
   - Law: Pay Transparency Directive (EU) 2023/970, 7(1), (3)-(5) · [official text](http://publications.europa.eu/resource/cellar/5bbb9daf-f470-11ed-a05c-01aa75ed71a1.0006.03/DOC_1), read 2026-12-30
   - «Workers shall not be prevented from disclosing their pay for the purpose of the enforcement of the principle of equal pay.»
-  - Note: Countries had to put it into national law by 7 June 2026: check the country's act, some are late.
+  - Note: Countries had to put it into national law by 7 June 2026: check the country's own act.
 
 ## cookies
 
