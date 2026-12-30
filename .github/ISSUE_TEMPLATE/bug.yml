@@ -1,0 +1,19 @@
+name: A script or the DPO got it wrong
+description: A false alarm, something it missed, a crash.
+labels: [bug]
+body:
+  - type: textarea
+    id: did
+    attributes:
+      label: What you ran, and what it printed
+      description: Remove personal data, keys and names of customers first. Issues are public.
+    validations: {required: true}
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations: {required: true}
+  - type: input
+    id: system
+    attributes:
+      label: System, Python version, agent

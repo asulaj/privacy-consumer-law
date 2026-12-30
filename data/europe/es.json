@@ -1,7 +1,7 @@
 {
  "id": "es",
  "name": "Spain",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "authorities": [
   {
    "role": "data protection",
@@ -2268,6 +2268,218 @@
    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-20555",
    "quote": "las infracciones cometidas a través de internet se considerarán cometidas en el lugar en el que el consumidor o usuario tenga su residencia habitual",
    "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Valencia: practising a regulated sport job needs civil liability insurance; an employee needs none if the employer's insurance covers it. The job also needs the qualification the law sets (art. 12).",
+   "applies_to": "Professionals of the regulated sport jobs and the businesses that employ them",
+   "law": "Ley 2/2022 de profesiones del deporte (Comunitat Valenciana)",
+   "article": "23(1), (3); 12(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-13726",
+   "quote": "El ejercicio de las profesiones reguladas en la presente Ley, precisa del oportuno seguro de responsabilidad civil",
+   "read": "2026-12-30",
+   "note": "Other exceptions: equivalent cover from another EU state, some registered sport-science graduates and public administration staff. Instructors already working without the qualification when the act took effect (26 January 2023) have five years to get recognition (transitional provision 1)."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Valencia: every facility where sport services are given must display the users' rights in a visible place.",
+   "applies_to": "Gyms and other sport facilities in Valencia",
+   "law": "Ley 2/2022 de profesiones del deporte (Comunitat Valenciana)",
+   "article": "3(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-13726",
+   "quote": "será de obligado cumplimiento la exposición al público, en un lugar visible, de los derechos indicados en el punto 1 de este artículo",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Basque Country: the regulated sport jobs need professional civil liability insurance or an equivalent financial guarantee; exclusive employees are exempt where the employer's cover includes them.",
+   "applies_to": "Professionals of the regulated sport jobs and the businesses that employ them",
+   "law": "Ley 8/2022 de profesiones de la actividad física y del deporte (País Vasco)",
+   "article": "15(1)-(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-14085",
+   "quote": "El ejercicio de las profesiones reguladas en la presente ley precisará el oportuno seguro de responsabilidad civil profesional o garantía financiera equivalente",
+   "read": "2026-12-30",
+   "note": "Professional companies must insure too (art. 15(3)). Public-school PE teachers are exempt. Minimum cover is left to regulations, not read. In force since July 2022; the qualification duties apply from 1 January 2026."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Navarre: take out civil liability insurance before practising a regulated sport job; not needed when working only for someone who already insures that risk, only for a public administration, or for registered sport-science graduates under their college's group policy.",
+   "applies_to": "Professionals of the regulated sport jobs and the businesses that employ them",
+   "law": "Ley Foral 18/2019 de profesiones del deporte (Navarra)",
+   "article": "15(1)-(3); transitional 7",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-6778",
+   "quote": "precisa la previa suscripción del oportuno seguro de responsabilidad civil que cubra la indemnización por los daños",
+   "read": "2026-12-30",
+   "note": "Until regulations set it, the insured sum is free."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Murcia: the regulated sport jobs need professional liability insurance or an equivalent guarantee (exclusive employees covered by the employer are exempt), and facilities must display the users' rights.",
+   "applies_to": "Professionals of the regulated sport jobs and the businesses that employ them",
+   "law": "Ley 3/2018 de profesiones del deporte (Región de Murcia)",
+   "article": "25(1)-(2), (4); 3(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-8850",
+   "quote": "será de obligado cumplimiento la exposición al público, en un lugar visible, los derechos indicados en este artículo",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Extremadura: sport professionals need civil liability insurance (not needed if working only for an insured employer) and, to practise, must file a notice with the regional sport directorate (not if already established in another region or EU state, meeting its rules). Facilities must display users' rights.",
+   "applies_to": "Professionals of the regulated sport jobs and the businesses that employ them",
+   "law": "Ley 15/2015 de profesiones del deporte (Extremadura)",
+   "article": "24(1)-(2); 13(3); 23(1), (6); 3(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5489",
+   "quote": "los profesionales que ejerzan cualquiera de las profesiones reguladas en la presente Ley estarán obligados a contar con un seguro de responsabilidad civil",
+   "read": "2026-12-30",
+   "note": "Public-school physical education teachers need no insurance (art. 24(1)); public administration staff working only as such teachers file no notice (art. 23(5))."
+  },
+  {
+   "topic": "memberships",
+   "rule": "La Rioja: practising a sport job, and providing services as a sport body or agent under the law, needs civil liability insurance taken out beforehand.",
+   "applies_to": "Sport professionals and sport service providers",
+   "law": "Ley 1/2015 del ejercicio físico y del deporte de La Rioja",
+   "article": "additional provision 2(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-4028",
+   "quote": "El ejercicio de cualquiera de las profesiones, y la prestación de servicios por los colectivos y agentes del deporte descritos en esta ley, precisa de la suscripción previa del oportuno seguro",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Aragón: anyone working professionally in physical activity and sport must hold the matching official qualification or proof of professional competence.",
+   "applies_to": "Coaches, instructors and sport managers in Aragón",
+   "law": "Ley 16/2018 de la actividad física y el deporte de Aragón",
+   "article": "81(2); final provision 3",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-993",
+   "quote": "todas las personas que ejerzan la actividad profesional en el ámbito de la actividad y el deporte tendrán que contar obligatoriamente con la titulación oficial o acreditación de profesionalidad correspondiente",
+   "read": "2026-12-30",
+   "note": "Effective three years after the act came into force, so since December 2021."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Balearics: professional sport activity needs prior civil liability insurance; not needed when working only for someone who already insures that risk, or for registered sport-science graduates covered by their college's group policy.",
+   "applies_to": "Professionals of the regulated sport jobs and the businesses that employ them",
+   "law": "Ley 2/2023 de la actividad física y el deporte de las Illes Balears",
+   "article": "152(1)-(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-13669",
+   "quote": "El ejercicio profesional de la actividad física y el deporte precisa la suscripción previa de un seguro de responsabilidad civil",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "complaints",
+   "rule": "Balearics: users of sport facilities open to the public have the right to complaint sheets there, as regulations set out.",
+   "applies_to": "Sport facilities open to the public in the Balearics",
+   "law": "Ley 2/2023 de la actividad física y el deporte de las Illes Balears",
+   "article": "145(1)(e)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-13669",
+   "quote": "Tener a su disposición, en todas las instalaciones deportivas abiertas al público, las hojas de reclamaciones y de denuncias pertinentes",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Canary Islands: before opening a gym or sport school, show the town hall it meets the requirements, set by regulation, on premises, teachers' qualifications, hygiene, risk cover, safety and medical care.",
+   "applies_to": "Anyone opening a gym or sport school in the Canary Islands",
+   "law": "Ley 1/2019 de la Actividad Física y el Deporte de Canarias",
+   "article": "48",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-2713",
+   "quote": "titulación del personal docente, higiene, cobertura de los riesgos derivados de la práctica de la actividad física y deportiva",
+   "read": "2026-12-30",
+   "note": "The implementing regulation was not read."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Galicia: running a sport centre, organising sport competitions or events, or providing sport services requires civil liability insurance for harm to users, participants and others.",
+   "applies_to": "Sport centres, event organisers and sport service providers in Galicia",
+   "law": "Ley 3/2012 del deporte de Galicia",
+   "article": "23",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5596",
+   "quote": "La explotación de centros deportivos, la organización de competiciones y eventos deportivos, así como la prestación de servicios deportivos estarán sujetas a la obligatoria suscripción",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Cantabria: whoever runs a commercial sport establishment must hold civil liability insurance covering the business, its staff and users.",
+   "applies_to": "Commercial gyms and sport establishments in Cantabria",
+   "law": "Ley 2/2000 del Deporte (Cantabria)",
+   "article": "12",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-14000",
+   "quote": "La explotación de un establecimiento deportivo de carácter mercantil estará sujeta a la obligatoria suscripción por parte del empresario titular",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Castile and León: services of the regulated sport jobs need civil liability insurance for harm to others.",
+   "applies_to": "Professionals of the regulated sport jobs and the businesses that employ them",
+   "law": "Ley 3/2019 de la Actividad Físico-Deportiva de Castilla y León",
+   "article": "83(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-4455",
+   "quote": "La prestación de servicios físico-deportivos de las profesiones reguladas en la presente ley precisa el oportuno seguro de responsabilidad civil",
+   "read": "2026-12-30",
+   "note": "Minimum cover is left to regulations."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Asturias: professional services in physical activity or sport need prior civil liability insurance or an equivalent guarantee (not if already covered as the law lists). Sport facilities must have liability and accident insurance or an equivalent guarantee.",
+   "applies_to": "Sport professionals and sport facilities in Asturias",
+   "law": "Ley 5/2022 de Actividad Física y Deporte (Asturias)",
+   "article": "69(1), (3); 98(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-11961",
+   "quote": "Las instalaciones, equipamientos o establecimientos deportivos deberán contar con un seguro obligatorio de responsabilidad civil y accidentes",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "complaints",
+   "rule": "Castilla-La Mancha: premises open to the public need complaint sheets and a sign; home-service providers carry sheets too. After a consumer has tried to settle, give a sheet on request; it must also be available online. With no premises, give at least a postal or email address for complaints.",
+   "applies_to": "Businesses selling to consumers in Castilla-La Mancha",
+   "law": "Ley 3/2019 del Estatuto de las Personas Consumidoras en Castilla-La Mancha",
+   "article": "125(1), (3)-(5)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-6772",
+   "quote": "deberá disponer de las hojas de reclamaciones establecidas reglamentariamente y del cartel anunciador de la existencia de las mismas",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Castilla-La Mancha: it is a serious offence to force consumers to carry out procedures in person at the business when it has other means, or to suspend a continuing service after a related complaint before answering it.",
+   "applies_to": "Businesses selling to consumers in Castilla-La Mancha, such as gyms with monthly fees",
+   "law": "Ley 3/2019 del Estatuto de las Personas Consumidoras en Castilla-La Mancha",
+   "article": "141(9)-(10)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-6772",
+   "quote": "La imposición a las personas consumidoras de trámites presenciales en la sede de la empresa cuando esta dispone de otros medios para su realización",
+   "read": "2026-12-30",
+   "note": "Article as reworded by Ley 3/2026, in force since 12 August 2026."
   }
  ],
  "opinions": [
@@ -2322,9 +2534,10 @@
   {
    "topic": "memberships",
    "tried": [
-    "Laws on sport professions, complaint sheets and child protection of the regions other than Catalonia, Madrid and Andalusia"
+    "Laws on complaint sheets and child protection of the regions other than Catalonia, Madrid, Andalusia and (complaint sheets only) Castilla-La Mancha",
+    "Decrees implementing the regional sport laws"
    ],
-   "why": "Not opened: each region has its own rules (for example Castilla-La Mancha, Ley 3/2026, changed its consumer law in 2026)."
+   "why": "Not opened: each region has its own rules, and insurance sums and complaint-sheet forms are set by decrees. Of Castilla-La Mancha's Ley 5/2015 on sport no general duty of qualification or insurance for gym staff was found in the parts searched, so it has no entry."
   }
  ]
 }

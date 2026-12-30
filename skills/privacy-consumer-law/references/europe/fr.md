@@ -142,7 +142,7 @@ Authorities: [Commission nationale de l'informatique et des libertés (CNIL)](ht
   - Law: Code pénal, 227-24 · [private copy of the text](https://codes.droit.org/PDF/Code%20p%C3%A9nal.pdf), read 2026-12-29
   - «y compris si l'accès d'un mineur aux messages mentionnés au premier alinéa résulte d'une simple déclaration de celui-ci indiquant qu'il est âgé d'au moins dix-huit ans»
   - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
-- **Not read.** Articles 10 and 10-1 of the LCEN (age checks on pornographic sites: formal notice, fines, blocking) are missing from the consolidated copy that can be opened; Légifrance answers 403.
+- **Not read.** Articles 10 and 10-1 of the LCEN (age checks on pornographic sites: formal notice, fines, blocking) are missing from the consolidated copy that can be opened; Légifrance answers 403. Tried: [1](https://www.laamrani-law.com/bibliotheque/france/loi/2004/2004-575/); [2](https://www.arcom.fr/sites/default/files/2024-10/Arcom-Referentiel-technique-sur-la-verification-de-age-pour-la-protection-des-mineurs-contre-la-pornographie-en-ligne.pdf).
 - *Opinion, not law.* Does the 14 August 2026 censure of the under-15 social media ban leave room for a new restriction? Marina Carrier (Avocat, 2026-08-17): It ties social network access to freedom of communication, so any future restriction must be justified precisely; age checks raise a separate privacy problem for all users, adults included. [Accès aux réseaux sociaux et liberté constitutionnelle de communication : quelles conséquences après la décision du 14 août 2026 ?](https://www.village-justice.com/articles/acces-aux-reseaux-sociaux-liberte-constitutionnelle-communication-quelles,58665.html)
 
 ## dpo
@@ -509,7 +509,7 @@ Authorities: [Commission nationale de l'informatique et des libertés (CNIL)](ht
   - Law: Code de la consommation, L. 221-17 and L. 242-14 · [private copy of the text](https://codes.droit.org/PDF/Code%20de%20la%20consommation.pdf), read 2026-12-29
   - «l'utilisation d'un numéro masqué est interdite»
   - Note: Légifrance refuses automated access; read in the consolidated code published by codes.droit.org (built from Légifrance data), edition December 2026.
-- **Not read.** The DGCCRF guidance on phone consent answers 403 to automated access; it reportedly says a trader may not phone to ask for consent.
+- **Not read.** The DGCCRF guidance on phone consent answers 403 to automated access; it reportedly says a trader may not phone to ask for consent. Tried: [1](https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/les-regles-du-demarchage-telephonique-simposant-aux-entreprises).
 - *Opinion, not law.* Does consent to be phoned by unnamed partners satisfy the opt-in rule for phone marketing? Guillaume Leclerc (Avocat au Barreau de Paris, 2026-12-08): In his view consent given to partners without naming them does not meet the requirements; an unanswered or dropped call also counts toward the four-per-30-days cap. [Démarchage téléphonique : tentatives, contrat en cours, demande d'information, les zones grises](https://www.village-justice.com/articles/demarchage-telephonique-tentatives-contrat-cours-demande-information-les-zones,60383.html)
 
 ## consumer-definition
@@ -998,8 +998,8 @@ Authorities: [Commission nationale de l'informatique et des libertés (CNIL)](ht
   - Law: Loi n° 2026-602 of 8 July 2026 (textile industry), ban on advertising (government page) · [authority](https://www.ecologie.gouv.fr/politiques-publiques/reduire-limpact-environnemental-lindustrie-textile-loi-du-8-juillet-2026), read 2026-12-29
   - «toute forme de publicité pour les marques et produits d'ultra fast-fashion sera interdite, y compris via les influenceurs»
   - Note: The text of the law was not opened. Decrees must still set the thresholds that define ultra-fast fashion.
-- **Not read.** Decree 2025-1137 (threshold above which an influencer contract must be written) was seen only through law firms: 1 000 € before tax.
-- **Not read.** The text of loi 2026-602 on fast fashion was read only on the ministry page; its implementing decrees were not found.
+- **Not read.** Decree 2025-1137 (threshold above which an influencer contract must be written) was seen only through law firms: 1 000 € before tax. Tried: [1](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052950561); [2](https://www.sandowski-avocat.com/decret-contrats-influenceurs-2026/).
+- **Not read.** The text of loi 2026-602 on fast fashion was read only on the ministry page; its implementing decrees were not found. Tried: [1](https://www.ecologie.gouv.fr/politiques-publiques/reduire-limpact-environnemental-lindustrie-textile-loi-du-8-juillet-2026).
 
 ## complaints
 

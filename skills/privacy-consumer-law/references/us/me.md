@@ -21,7 +21,7 @@ Authorities: [Office of the Maine Attorney General](https://www.maine.gov/ag/) (
 
 ## comprehensive-privacy
 
-- No national rule found. LD 1822, the Maine Online Data Privacy Act, failed passage (April 2026). Only broadband providers have a data privacy statute (35-A M.R.S. 9301). Looked in: [1](T), [2](i), [3](t), [4](l), [5](e), [6]( ), [7](1), [8](0), [9]( ), [10](c), [11](h), [12](a), [13](p), [14](t), [15](e), [16](r), [17]( ), [18](l), [19](i), [20](s), [21](t), [22](;), [23]( ), [24](L), [25](D), [26]( ), [27](1), [28](8), [29](2), [30](2), [31]( ), [32](s), [33](t), [34](a), [35](t), [36](u), [37](s), [38]( ), [39](p), [40](a), [41](g), [42](e), [43]( ), [44]((), [45](l), [46](e), [47](g), [48](i), [49](s), [50](l), [51](a), [52](t), [53](u), [54](r), [55](e), [56](.), [57](m), [58](a), [59](i), [60](n), [61](e), [62](.), [63](g), [64](o), [65](v), [66](/), [67](L), [68](a), [69](w), [70](M), [71](a), [72](k), [73](e), [74](r), [75](W), [76](e), [77](b), [78]())
+- No national rule found. LD 1822, the Maine Online Data Privacy Act, failed passage (April 2026). Only broadband providers have a data privacy statute (35-A M.R.S. 9301). Looked in: Title 10 chapter list; LD 1822 status page (legislature.maine.gov/LawMakerWeb).
 
 ## sensitive-data
 
@@ -43,7 +43,7 @@ Authorities: [Office of the Maine Attorney General](https://www.maine.gov/ag/) (
 
 ## minors-online
 
-- No national rule found. No age verification, app store, social media or design code law found. LD 2162 (minors and AI chatbots) died at adjournment in April 2026 according to bill trackers (secondary), not checked on the legislature site. Looked in: [1](T), [2](i), [3](t), [4](l), [5](e), [6]( ), [7](1), [8](0), [9]( ), [10](c), [11](h), [12](a), [13](p), [14](t), [15](e), [16](r), [17]( ), [18](l), [19](i), [20](s), [21](t), [22]( ), [23]((), [24](c), [25](h), [26](.), [27]( ), [28](1), [29](0), [30](5), [31](5), [32]( ), [33](m), [34](i), [35](n), [36](o), [37](r), [38](s), [39]( ), [40](m), [41](a), [42](r), [43](k), [44](e), [45](t), [46](i), [47](n), [48](g), [49]( ), [50](r), [51](e), [52](p), [53](e), [54](a), [55](l), [56](e), [57](d), [58]()), [59](;), [60]( ), [61](w), [62](e), [63](b), [64]( ), [65](s), [66](e), [67](a), [68](r), [69](c), [70](h), [71]( ), [72](o), [73](f), [74]( ), [75](2), [76](0), [77](2), [78](6), [79]( ), [80](a), [81](c), [82](t), [83](s)
+- No national rule found. No age verification, app store, social media or design code law found. LD 2162 (minors and AI chatbots) died at adjournment in April 2026 according to bill trackers (secondary), not checked on the legislature site. Looked in: Title 10 chapter list (ch. 1055 minors marketing repealed); web search of 2026 acts.
 
 ## contract-capacity
 
@@ -54,15 +54,15 @@ Authorities: [Office of the Maine Attorney General](https://www.maine.gov/ag/) (
 
 ## biometrics
 
-- No national rule found. No Maine biometric statute found; search, not a full code review. Looked in: [1](T), [2](i), [3](t), [4](l), [5](e), [6]( ), [7](1), [8](0), [9]( ), [10](c), [11](h), [12](a), [13](p), [14](t), [15](e), [16](r), [17]( ), [18](l), [19](i), [20](s), [21](t), [22](;), [23]( ), [24](w), [25](e), [26](b), [27]( ), [28](s), [29](e), [30](a), [31](r), [32](c), [33](h)
+- No national rule found. No Maine biometric statute found; search, not a full code review. Looked in: Title 10 chapter list; web search.
 
 ## assessments-officer
 
-- No national rule found. No duty to run data assessments or name a privacy officer found, as no comprehensive law passed. Looked in: [1](T), [2](i), [3](t), [4](l), [5](e), [6]( ), [7](1), [8](0), [9]( ), [10](c), [11](h), [12](a), [13](p), [14](t), [15](e), [16](r), [17]( ), [18](l), [19](i), [20](s), [21](t), [22](;), [23]( ), [24](L), [25](D), [26]( ), [27](1), [28](8), [29](2), [30](2), [31]( ), [32](s), [33](t), [34](a), [35](t), [36](u), [37](s)
+- No national rule found. No duty to run data assessments or name a privacy officer found, as no comprehensive law passed. Looked in: Title 10 chapter list; LD 1822 status.
 
 ## opt-out-signals
 
-- No national rule found. No law requiring businesses to honour browser opt-out signals. Looked in: [1](L), [2](D), [3]( ), [4](1), [5](8), [6](2), [7](2), [8]( ), [9](s), [10](t), [11](a), [12](t), [13](u), [14](s), [15]( ), [16](p), [17](a), [18](g), [19](e)
+- No national rule found. No law requiring businesses to honour browser opt-out signals. Looked in: LD 1822 status page.
 
 ## breach
 
@@ -116,7 +116,7 @@ Authorities: [Office of the Maine Attorney General](https://www.maine.gov/ag/) (
 
 ## data-brokers
 
-- No national rule found. No data broker registry found; 'information broker' matters only in the breach law. Looked in: [1](T), [2](i), [3](t), [4](l), [5](e), [6]( ), [7](1), [8](0), [9]( ), [10](c), [11](h), [12](a), [13](p), [14](t), [15](e), [16](r), [17]( ), [18](l), [19](i), [20](s), [21](t), [22]( ), [23](a), [24](n), [25](d), [26]( ), [27](c), [28](h), [29](.), [30]( ), [31](2), [32](1), [33](0), [34](-), [35](B)
+- No national rule found. No data broker registry found; 'information broker' matters only in the breach law. Looked in: Title 10 chapter list and ch. 210-B.
 
 ## auto-renewal
 

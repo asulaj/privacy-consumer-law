@@ -11,11 +11,11 @@
  ],
  "summary": [
   "Privacy act thresholds are low (25,000 consumers) and cover nonprofits; duties to under-18s apply to any size of business.",
-  "13 to 15 year olds: no targeted ads or sale without consent; under-18s: no engagement-extending design without consent.",
+  "Minors: no targeted ads, sale or engagement-extending design without consent; 13 to 15 year olds are also protected from ads and sale under the general rules.",
   "Every breach notice goes to the attorney general, whatever the size.",
   "Gift cards never expire; under $5 is paid in cash.",
-  "Intercepting electronic communications without warning is an offence: take care with session recording tools.",
-  "The TikTok ban is void."
+  "Genetic, neural and related biometric data may leave the United States only with consent.",
+  "Intercepting electronic communications without warning is an offence: take care with session recording tools."
  ],
  "entries": [
   {
@@ -130,15 +130,16 @@
   },
   {
    "topic": "sensitive-data",
-   "rule": "Consumer genetic or neural (neurotechnology) data needs initial express consent and separate consent for transfer, secondary use, sample retention, marketing and sale, with a public privacy notice.",
-   "applies_to": "Entities offering genetic testing or collecting genetic data",
+   "rule": "Consumer genetic or neural data needs express consent, separate consent for transfer, secondary use, sample retention, marketing and sale, a public privacy notice, a security program, and ways to access, delete, revoke consent and destroy samples.",
+   "applies_to": "Anyone offering genetic testing to consumers or collecting, using or analyzing genetic data; HIPAA and research exceptions apply",
    "law": "Montana Genetic Information Privacy Act, MCA 30-23-101 et seq.",
    "article": "30-23-104",
    "status": "in force",
    "source": "official",
    "url": "https://leg.mt.gov/bills/mca/title_0300/chapter_0230/part_0010/section_0040/0300-0230-0010-0040.html",
    "quote": "sale or other valuable consideration of the consumer's genetic or neurotechnology data",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Self-reported health information counts as genetic data when used for research or product development and analysed with raw sequence data."
   },
   {
    "topic": "sensitive-data",
@@ -150,6 +151,18 @@
    "source": "official",
    "url": "https://leg.mt.gov/bills/mca/title_0300/chapter_0230/part_0010/section_0060/0300-0230-0010-0060.html",
    "quote": "$2,500 for each violation of 30-23-104",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Do not store Montana residents' genetic, neural or biometric data in OFAC-sanctioned or foreign-adversary countries, and transfer or store it outside the United States only with the resident's consent.",
+   "applies_to": "Entities under the genetic information privacy act, including non-US ones",
+   "law": "Montana Genetic Information Privacy Act",
+   "article": "30-23-104(10)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://leg.mt.gov/bills/mca/title_0300/chapter_0230/part_0010/section_0040/0300-0230-0010-0040.html",
+   "quote": "may only be transferred or stored outside the United States with the consent of the resident",
    "read": "2026-12-29"
   },
   {
@@ -166,8 +179,8 @@
   },
   {
    "topic": "minors-privacy",
-   "rule": "For under-18s: no targeted ads, sale, significant profiling, extra purposes, over-retention or design features extending use without the minor's consent (a parent's if under 13).",
-   "applies_to": "Anyone offering an online service to a known minor; no size threshold",
+   "rule": "Without consent (the minor's, or a parent's if under 13), no targeted ads, sale or significant profiling with a minor's data, no new purposes or over-retention, and no design features that significantly extend use. Consent screens must not use manipulative design.",
+   "applies_to": "Anyone offering an online service to someone known, or wilfully disregarded, to be under 18; no size threshold. The ad, sale, use and design limits do not apply to services run under an educational entity",
    "law": "Montana Consumer Data Privacy Act, MCA 30-14-2801 et seq.",
    "article": "30-14-2811(2)-(3)",
    "status": "in force",
@@ -214,7 +227,7 @@
   },
   {
    "topic": "minors-online",
-   "rule": "Sites with more than one third material harmful to minors must verify age and not retain identifying data; only individuals can sue for damages.",
+   "rule": "A commercial site where more than one third of the material is harmful to minors must verify visitors are 18 and keep no identifying data; it is liable to individuals for damages and costs. Only individuals can enforce it.",
    "applies_to": "Commercial publishers",
    "law": "MCA 30-14-159 (age verification)",
    "article": "30-14-159",
@@ -222,7 +235,8 @@
    "source": "official",
    "url": "https://leg.mt.gov/bills/mca/title_0300/chapter_0140/part_0010/section_0590/0300-0140-0010-0590.html",
    "quote": "This section may only be enforced by individuals claiming damages pursuant to subsection (3).",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Amended by Ch. 199, L. 2025. A federal challenge by an adult-industry group was reported dismissed for lack of standing in August 2025 (web search; no ruling opened), so no block is known."
   },
   {
    "topic": "minors-online",
@@ -239,7 +253,7 @@
   },
   {
    "topic": "minors-privacy",
-   "rule": "Parents earning from videos featuring their minor child (at least 30% of compensated content, with view or pay thresholds) must put 10% to 50% of gross earnings in trust; adults may then demand deletion from platforms.",
+   "rule": "Adults who appeared as minors in their parents' paid videos may ask the platform that paid to delete them, and it must take all reasonable steps. Parents over the view and pay thresholds with at least 30% child content must put 10% to 50% of gross earnings in trust (30-25-304).",
    "applies_to": "Content creators and platforms",
    "law": "Montana Child Digital Protection Act, MCA 30-25-301 et seq.",
    "article": "30-25-305(1)",
@@ -247,7 +261,21 @@
    "source": "official",
    "url": "https://leg.mt.gov/bills/mca/title_0300/chapter_0250/part_0030/section_0050/0300-0250-0030-0050.html",
    "quote": "may request the permanent deletion of a video segment that includes the likeness, name, or photograph of the individual from an online platform or network",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Creators: content performed in Montana, minor resident there. Harmed persons may sue: the greater of $1,500 or actual damages, plus profits (30-25-306)."
+  },
+  {
+   "topic": "minors-privacy",
+   "rule": "Collect a minor's precise location only if reasonably necessary for the service, only as long as necessary, and with a signal shown to the minor the whole time, unless consent is obtained.",
+   "applies_to": "Online services with known minors; no size threshold",
+   "law": "Montana Consumer Data Privacy Act",
+   "article": "30-14-2811(2)(c)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://leg.mt.gov/bills/mca/title_0300/chapter_0140/part_0280/section_0110/0300-0140-0280-0110.html",
+   "quote": "collect a minor's precise geolocation data unless:",
+   "read": "2026-12-29",
+   "note": "Precise means within 1,750 feet. The signal duty does not apply to ski area services."
   },
   {
    "topic": "contract-capacity",
@@ -371,7 +399,7 @@
   },
   {
    "topic": "breach",
-   "rule": "Tell affected residents without unreasonable delay; no fixed number of days.",
+   "rule": "Tell affected residents without unreasonable delay; no fixed number of days. A vendor holding data it does not own must tell the owner immediately on discovery.",
    "applies_to": "Anyone doing business in Montana with computerized personal information",
    "law": "Montana Impediment of Identity Theft, MCA 30-14-1704",
    "article": "30-14-1704(1)",
@@ -420,7 +448,7 @@
   },
   {
    "topic": "consumer-act",
-   "rule": "A consumer with an ascertainable loss may sue individually (no class action) for the loss or $500, whichever is greater, up to triple if loss is $100,000 or less; fees capped at $250 an hour.",
+   "rule": "A consumer with an ascertainable loss may sue individually (no class action) for the loss or $500, whichever is greater; the court may award up to triple if actual damages are $100,000 or less. Fees may go to either winner, at most $250 an hour.",
    "applies_to": "Consumers",
    "law": "Montana Consumer Protection Act, MCA 30-14-101 et seq.",
    "article": "30-14-133(1) and (3)",
@@ -428,7 +456,8 @@
    "source": "official",
    "url": "https://leg.mt.gov/bills/mca/title_0300/chapter_0140/part_0010/section_0330/0300-0140-0010-0330.html",
    "quote": "may bring an individual action but not a class action",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "No fee award if the consumer recovers $100,000 or more. No punitive damages. Time limit is set by 27-2-211 (Ch. 199, L. 2025; that section was not read). The state has five years from discovery to sue (30-14-111(1))."
   },
   {
    "topic": "consumer-act",
@@ -440,6 +469,18 @@
    "source": "official",
    "url": "https://leg.mt.gov/bills/mca/title_0300/chapter_0140/part_0010/section_0420/0300-0140-0010-0420.html",
    "quote": "may recover on behalf of the state a civil fine of not more than $10,000 for each violation",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "The consumer protection part does not reach transactions permitted under laws run by the public service commission or state auditor, or publishers and retailers that unknowingly spread a deceptive advertisement.",
+   "applies_to": "Regulated businesses, publishers and retail merchants",
+   "law": "Montana Consumer Protection Act, MCA 30-14-101 et seq.",
+   "article": "30-14-105",
+   "status": "in force",
+   "source": "official",
+   "url": "https://leg.mt.gov/bills/mca/title_0300/chapter_0140/part_0010/section_0050/0300-0140-0010-0050.html",
+   "quote": "actions or transactions permitted under laws administered by the Montana public service commission or the state auditor",
    "read": "2026-12-29"
   },
   {
@@ -468,8 +509,8 @@
   },
   {
    "topic": "cooling-off",
-   "rule": "A sale over $25 after an in-person or telephone solicitation away from the seller's premises may be cancelled until midnight of the third business day; not if the buyer initiated the contact.",
-   "applies_to": "Sellers of goods or services",
+   "rule": "A sale over $25 after the seller contacts the buyer by phone or in person away from the seller's premises may be cancelled until midnight of the third business day after signing (by phone: any time before signing).",
+   "applies_to": "Sellers of goods or services. Not if the buyer made the contact or already knew the seller, business and offer, nor goods that cannot be returned in the same condition",
    "law": "Montana Personal Solicitation Sales, MCA 30-14-501 et seq.",
    "article": "30-14-504(1)",
    "status": "in force",
@@ -491,9 +532,21 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "cooling-off",
+   "rule": "A telephone sale is not final until the buyer gets a written notice; the buyer may cancel until midnight of the third business day after it. A seller with a disclosed refund policy of at least 7 days need not apply this.",
+   "applies_to": "Telemarketing campaigns (more than one call) to sell to Montana consumers",
+   "law": "Montana Telemarketing Registration and Fraud Prevention Act",
+   "article": "30-14-1410(4)-(6)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://leg.mt.gov/bills/mca/title_0300/chapter_0140/part_0140/section_0100/0300-0140-0140-0100.html",
+   "quote": "a telemarketing sale may not be considered final until the purchaser receives the notice required by subsection (5)(b)",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "marketing",
    "rule": "Telemarketers (campaigns with more than one call) must register, with a $50,000 bond, before selling; sales by an unregistered seller that must register are void.",
-   "applies_to": "Sellers and telemarketers calling Montana consumers",
+   "applies_to": "Sellers and telemarketers calling Montana consumers. Exempt from registration among others: business-to-business, existing customers, and retail businesses mainly serving people on site (30-14-1405)",
    "law": "Montana Telemarketing Registration and Fraud Prevention Act, MCA 30-14-1401 et seq.",
    "article": "30-14-1413(1)",
    "status": "in force",
@@ -539,6 +592,18 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "marketing",
+   "rule": "Someone harmed by an unfair or prohibited telemarketing practice may recover actual damages or $500, whichever is greater, plus fees and costs.",
+   "applies_to": "Sellers and telemarketers",
+   "law": "Montana Telemarketing Registration and Fraud Prevention Act",
+   "article": "30-14-1413(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://leg.mt.gov/bills/mca/title_0300/chapter_0140/part_0140/section_0130/0300-0140-0140-0130.html",
+   "quote": "is entitled to recover actual damages or $500, whichever is greater, attorney fees, court costs",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "ai",
    "rule": "A resident owns rights in name, voice and likeness; knowingly publishing an unauthorised digital replica commercially, or offering a tool mainly to make replicas of a specific person, creates liability.",
    "applies_to": "Publishers and tool providers",
@@ -561,8 +626,7 @@
    "title": "Amendments to the Montana Consumer Data Privacy Act Bring Big Changes to Big Sky Country",
    "url": "https://fpf.org/blog/amendments-to-the-montana-consumer-data-privacy-act-bring-big-changes-to-big-sky-country/",
    "date": "2025-05-12",
-   "read": "2026-12-29",
-   "disagrees_with": "The text of 30-14-2820(2) still mentions a 30-day period."
+   "read": "2026-12-29"
   }
  ],
  "none_found": [

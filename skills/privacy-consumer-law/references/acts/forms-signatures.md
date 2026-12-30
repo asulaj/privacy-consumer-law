@@ -117,7 +117,7 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU gu
   - Who: Whoever writes standard terms under the law of Luxembourg
   - Law: Code civil (Luxembourg), 1135-1 · [official text](https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20261201/fr/pdf/eli-etat-leg-code-civil-20261201-fr-pdf.pdf), read 2026-12-29
   - «Les conditions générales d'un contrat préétablies par l'une des parties ne s'imposent à l'autre partie que si celle-ci a été en mesure de les connaître lors de la signature du contrat»
-- No national rule found. No text was found that demands a checkbox to accept ordinary terms. A clear sentence tied to the button can do it; a box is stronger proof. Practice, not law. Looked in: [1](Directive 2011/83/EU art. 8), [2](Directive 2000/31/EC arts 9-10), [3](BGB § 305), [4](Codice civile art. 1341), [5](Code civil art. 1119)
+- No national rule found. No text was found that demands a checkbox to accept ordinary terms. A clear sentence tied to the button can do it; a box is stronger proof. Practice, not law. Looked in: Directive 2011/83/EU art. 8; Directive 2000/31/EC arts 9-10; BGB § 305; Codice civile art. 1341; Code civil art. 1119.
 
 ## granularity
 
@@ -205,7 +205,7 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU gu
   - Who: Private businesses offering advanced signatures in Italy
   - Law: DPCM 22 February 2013, technical rules on advanced signatures (Italy), 60 · [official text](https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=5&art.flagTipoArticolo=0&art.codiceRedazionale=13A04284&art.idArticolo=60&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2013-05-21&art.progressivo=0), read 2026-12-29
   - «e' utilizzabile limitatamente ai rapporti giuridici intercorrenti tra il sottoscrittore e il soggetto di cui all'art. 55, comma 2, lettera a)»
-- No national rule found. No EU text was found that makes a one-time code mandatory for terms, consent or a direct debit mandate given to the merchant. Looked in: [1](eIDAS), [2](EDPB Guidelines 05/2020), [3](EPC and EBA papers)
+- No national rule found. No EU text was found that makes a one-time code mandatory for terms, consent or a direct debit mandate given to the merchant. Looked in: eIDAS; EDPB Guidelines 05/2020; EPC and EBA papers.
 - *Opinion, not law.* What should the business keep to prove an OTP approval? Nicola Ferraro (Studio legale de Tilla, 29 Luglio 2026): A simple signature with an OTP can suffice for harsh clauses. Keep the signed text, proof of its integrity, date and time, authentication logs, proof that the code was sent and used, and the version of the screen shown. [Contratto telematico e clausole vessatorie: cosa dice la Cassazione](https://www.studiodetilla.com/blog/contratto-firmato-digitalmente-ordinanza-cassazione/)
 
 ## profiling-consent
@@ -254,7 +254,7 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU gu
   - Law: Hessian data protection commissioner, page on the most frequent Article 13 mistakes, section III · [authority](https://datenschutz.hessen.de/datenschutz/gesundheitswesen/die-haeufigsten-fehler-bei-der-anwendung-des-art-13-ds-gvo-im-gesundheitsbereich), read 2026-12-29
   - «eine Annahmepflicht besteht für den Betroffenen nicht»
   - Note: «I accept the privacy policy» is wrong twice: nothing is accepted, and it looks like a consent.
-- No national rule found. No text was found that demands a tick, a signature or an «I accept» for the privacy notice. Looked in: [1](GDPR arts 12-14), [2](WP260 rev.01 transparency guidelines), [3](Hessian authority)
+- No national rule found. No text was found that demands a tick, a signature or an «I accept» for the privacy notice. Looked in: GDPR arts 12-14; WP260 rev.01 transparency guidelines; Hessian authority.
 - *Opinion, not law.* Must people sign or tick the privacy notice? Claudio Calvello (Studio Legale Calvello, undated): No general rule says the notice must be signed. A signature can document that it was delivered, where that suits the case, but must never be confused with consent. Against: Ernesto Belisario. [Informative privacy: cosa devono contenere per essere conformi al GDPR](https://www.studiolegalecalvello.it/informative-privacy-cosa-devono-contenere/)
 - *Opinion, not law.* Must people sign or tick the privacy notice? Ernesto Belisario (Formez PA training slides, 17 maggio 2021): Acceptance is not needed when the basis is not consent, but an acknowledgement («presa visione») is necessary, because it lets the controller show that the information was given. Against: Claudio Calvello; the Hessian data protection commissioner. [L’informativa sul trattamento dei dati personali](https://eventipa.formez.it/sites/default/files/allegati_eventi/Belisario_presentazione_sessione_3.pdf)
 
@@ -348,7 +348,7 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU gu
   - Law: Telemarketing Sales Rule, 16 CFR 310, 310.5(a)(8) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=310), read 2026-12-29
   - «A copy of the request for Consent in the same manner and format in which it was presented to the person providing Consent»
   - Note: The most concrete official list found of what to log; useful as a model elsewhere.
-- No national rule found. No authority was found that says how long an IP address may stay in a consent log. Practice, not law: keep it only if it helps link the person to the act, for less time than the rest, and never as the only proof. Looked in: [1](EDPB Guidelines 05/2020), [2](CJEU consent cases), [3](web search)
+- No national rule found. No authority was found that says how long an IP address may stay in a consent log. Practice, not law: keep it only if it helps link the person to the act, for less time than the rest, and never as the only proof. Looked in: EDPB Guidelines 05/2020; CJEU consent cases; web search.
 
 ## retention-of-proof
 
@@ -565,7 +565,7 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU gu
   - Law: Court of Justice of the EU, C-102/20 StWL, 25 November 2021, para 38-39 · [court](http://publications.europa.eu/resource/cellar/28a7836c-4dec-11ec-91ac-01aa75ed71a1.0006.05/DOC_1), read 2026-12-29
   - «it is necessary to adopt an interpretation that is broad, and evolving from a technological perspective, of the types of communication covered by that directive»
   - Note: The judgment is about a mailbox, not about push messages. It supports the Danish reading; it does not settle it.
-- No national rule found. Outside Denmark no authority was found that says whether a marketing push message is «electronic mail», and no EU court has decided it. Practice, not law: ask for consent with a switch of its own in the app, off by default, on top of the phone’s permission. Looked in: [1](ePrivacy Directive arts 2(h), 13), [2](EU Court case law on Article 13), [3](EDPB guidelines), [4](CNIL mobile applications recommendation), [5](Garante, AEPD, DSK, ACM, Swedish and Norwegian authorities)
+- No national rule found. Outside Denmark no authority was found that says whether a marketing push message is «electronic mail», and no EU court has decided it. Practice, not law: ask for consent with a switch of its own in the app, off by default, on top of the phone’s permission. Looked in: ePrivacy Directive arts 2(h), 13; EU Court case law on Article 13; EDPB guidelines; CNIL mobile applications recommendation; Garante, AEPD, DSK, ACM, Swedish and Norwegian authorities.
 - *Opinion, not law.* Is a marketing push notification «electronic mail» that needs prior consent under ePrivacy art. 13(1)? Tristan Radtke (Technical University of Munich, in JIPITEC, 2025): No: electronic mail supposes an inbox, and push alerts are shown only for a short time. So art. 13(3) applies: each country chooses between prior consent and respecting a refusal, which app settings can express. Against: Danish Consumer Ombudsman (case 18/05121). [Push Notifications under E-Privacy Law: A Review and Outlook on the Interplay between Data Protection Law, E-Privacy Law and other Legal Acts](https://www.jipitec.eu/jipitec/article/download/423/426/2178)
 
 ## cookies-banner
@@ -620,7 +620,7 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU gu
   - Law: Regulation (EU) No 910/2014, eIDAS (consolidated 18 October 2024), 5a(5)(g) · [official text](http://publications.europa.eu/resource/cellar/6a1e14d9-907e-11ef-a130-01aa75ed71a1.0007.02/DOC_2), read 2026-12-29
   - «offer all natural persons the ability to sign by means of qualified electronic signatures by default and free of charge»
   - Note: We did not check which countries already offer a wallet. Larger private services that must use strong login have to accept it 36 months after the implementing acts (5f(2)).
-- No national rule found. No implementing act was found that lists standards presumed to make a signature «advanced». So whether an SMS code reaches that level is still decided case by case. Looked in: [1](EUR-Lex and web search on eIDAS art. 26(2), December 2026)
+- No national rule found. No implementing act was found that lists standards presumed to make a signature «advanced». So whether an SMS code reaches that level is still decided case by case. Looked in: EUR-Lex and web search on eIDAS art. 26(2), December 2026.
 - *Opinion, not law.* Can a click or a tick be an electronic signature at all? Giusella Finocchiaro, Laura Greco (Studio Legale Finocchiaro, in NT+ Diritto, 30 giugno 2026): The Court says no, but the eIDAS definition is deliberately neutral and broad. Whether the act can be traced to the person may depend on the whole process, such as earlier registration and identification, not only on the click. Against: Giulio Coraggio. [Contratto telematico e approvazione delle clausole vessatorie, sul Point&click la Cassazione frena](https://ntplusdiritto.ilsole24ore.com/art/contratto-telematico-e-approvazione-clausole-vessatorie-pointclick-cassazione-frena-AI3YvQwD)
 
 ## national-signature
@@ -822,10 +822,10 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU gu
   - Law: Aftaleloven, LBK nr 193 af 02/03/2016 (Denmark), 1 · [official text](https://www.retsinformation.dk/eli/lta/2016/193/xml), read 2026-12-29
   - «Tilbud og svar på tilbud er bindende for afgiveren.»
   - Note: That silence on form means freedom of form is our reading.
-- No national rule found. No general written-form rule for ordinary contracts was found in Sweden or Denmark; only sector rules are listed. Looked in: [1](Swedish and Danish statutes and official databases)
-- **Not read.** The site refused the request (403). The Civil Code was read in another consolidated copy.
-- **Not read.** The official PDF is encrypted and the public prosecutor’s consolidated collection did not show this act; a private copy was read. Later amendments not checked.
-- **Not read.** The first two were read as published. The Icelandic parliament’s site refused the request (403).
+- No national rule found. No general written-form rule for ordinary contracts was found in Sweden or Denmark; only sector rules are listed. Looked in: Swedish and Danish statutes and official databases.
+- **Not read.** The site refused the request (403). The Civil Code was read in another consolidated copy. Tried: Légifrance, including décret 2017-1416 on the reliability presumption of electronic signatures.
+- **Not read.** The official PDF is encrypted and the public prosecutor’s consolidated collection did not show this act; a private copy was read. Later amendments not checked. Tried: Diário da República PDF of Decreto-Lei 12/2021 (Portugal).
+- **Not read.** The first two were read as published. The Icelandic parliament’s site refused the request (403). Tried: Amendments after publication: Cyprus Law 55(I)/2018, Greece Law 4727/2020, Iceland act 30/2002.
 
 ## sepa-mandate
 
@@ -854,7 +854,7 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU gu
   - Law: SEPA Direct Debit Core Scheme Rulebook 2025 v1.1 (European Payments Council, EPC016-06), section 4.3 · [authority](https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2025-10/EPC016-06%202025%20SDD%20Core%20Rulebook%20version%201.1.pdf), read 2026-12-29
   - «must be sent by the Creditor at the latest 14 Calendar Days before the Due Date unless another time-line is agreed between the Debtor and the Creditor»
   - Note: Scheme rulebook: a contract rule, not a statute. Where to write the shorter time is practice.
-- **Not read.** The page refused the request (403); version 1.1 was read. Check the mandate and pre-notification rules in the newer one.
+- **Not read.** The page refused the request (403); version 1.1 was read. Check the mandate and pre-notification rules in the newer one. Tried: SEPA Direct Debit Core rulebook 2025, version 1.2 of 30 September 2026.
 - *Opinion, not law.* Does an online SEPA direct debit mandate need strong customer authentication? Susanne Grohé (PayTechLaw, 13. June 2019): No, if the payer’s bank takes no part in setting it up. The banking authority’s later answer corrected an earlier one that had alarmed online shops. [EBA clarification: Setting up a SEPA direct debit mandate does not require strong customer authentication](https://paytechlaw.com/en/eba-clarification-sca/)
 
 ## card-on-file
@@ -872,7 +872,7 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU gu
   - Who: Businesses debiting US consumers’ bank accounts on a schedule
   - Law: Regulation E, 12 CFR 1005, 1005.10(b) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-12.xml?part=1005&section=1005.10), read 2026-12-29
   - «may be authorized only by a writing signed or similarly authenticated by the consumer»
-- **Not read.** Agreed in 2026 but not found in the Official Journal when read. They will change strong authentication and mandates: check again.
+- **Not read.** Agreed in 2026 but not found in the Official Journal when read. They will change strong authentication and mandates: check again. Tried: Payment Services Regulation and PSD3.
 
 ## onerous-clauses
 
@@ -923,7 +923,7 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU gu
   - Law: Godun v. JustAnswer, No. 24-2095 (9th Cir. 15 April 2025), discussion · [court](https://cdn.ca9.uscourts.gov/datastore/opinions/2025/04/15/24-2095.pdf), read 2026-12-29
   - «But we have not created a checklist for website designers.»
   - Note: A box or button that the user is asked to press as a sign of agreement would have led to a different analysis (footnote 6).
-- **Not read.** The page came back empty; other named lawyers were used.
+- **Not read.** The page came back empty; other named lawyers were used. Tried: blog.ericgoldman.org on Chabolla and Meyer.
 - *Opinion, not law.* US: is a box to tick needed for terms? Michele Floyd (Kilpatrick Townsend, September 26, 2025): Not strictly, but a sign-in notice must say that by clicking the user agrees, sit above the button, and stand out. If there is an «I agree» box, leave it unticked and tie its words to the button. [One Test, Competing Outcomes: The Ninth Circuit’s Latest Guidance on Online Assent](https://ktslaw.com/Blog/classaction/2025/9/one%20test)
 - *Opinion, not law.* US: is a box to tick needed for terms? Gina Gerhardt (Frankfurt Kurnit Klein & Selz, undated): Prefer an unticked box where the user expressly acknowledges and agrees to the terms, rather than the sign-up button alone, above all when there is no lasting subscription. [Circuit Courts Provide Contrasting Perspectives on the Enforceability of Sign-In Wrap Agreements](https://ipandmedialaw.fkks.com/post/102katf/circuit-courts-provide-contrasting-perspectives-on-the-enforceability-of-sign-in)
 
@@ -958,7 +958,7 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU gu
   - Law: Uniform Law Commission, 2026 Guide to Uniform and Model Acts, page 17 · [**secondary source, law not read**](https://www.uniformlaws.org/HigherLogic/System/DownloadDocumentFile.ashx?DocumentFileKey=5f9eaef3-f7a5-d9a6-d8dd-cab9c54f32b6&forceDialog=0), read 2026-12-29
   - «UNIFORM ELECTRONIC TRANSACTIONS ACT (1999) Enactments .......51»
   - Note: The guide gives the number and not the list, and the state laws themselves were not read. The text read as a model is the Washington one (RCW 1.80).
-- **Not read.** All refused the request (403).
+- **Not read.** All refused the request (403). Tried: nysenate.gov, its.ny.gov and nycourts.gov on New York State Technology Law 304.
 
 ## us-negative-option
 
@@ -976,8 +976,8 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU gu
   - Law: California Business and Professions Code, 17602(a)(4), (a)(6) · [private copy of the text](https://california.public.law/codes/ca_bus_and_prof_code_section_17602), read 2026-12-29
   - «Fail to maintain verification of the consumer’s affirmative consent for at least three years, or one year after the contract is terminated, whichever period is longer.»
   - Note: The renewal terms must also stand close to the request for consent (17602(a)(1)), and nothing in the contract may contradict or weaken that consent (17602(a)(5)). The official site refused the request (403): private copy.
-- No national rule found. No federal text was found that demands a separate checkbox for automatic renewal. It asks for express informed consent. Looked in: [1](15 U.S.C. 8403), [2](16 CFR 425), [3](16 CFR 310)
-- **Not read.** The official site refused the request (403); a private consolidated copy was read. Other states’ renewal laws were not read here.
+- No national rule found. No federal text was found that demands a separate checkbox for automatic renewal. It asks for express informed consent. Looked in: 15 U.S.C. 8403; 16 CFR 425; 16 CFR 310.
+- **Not read.** The official site refused the request (403); a private consolidated copy was read. Other states’ renewal laws were not read here. Tried: leginfo.legislature.ca.gov, section 17602.
 
 ## us-sms-consent
 
@@ -1011,6 +1011,6 @@ Authorities: [European Data Protection Board](https://www.edpb.europa.eu) (EU gu
 
 - <a id="bipa-14-15-b-3-14-10"></a>Illinois: before taking a fingerprint, a face or hand scan or a voiceprint, inform in writing about what, why and how long, and get a written release. An electronic signature counts. `acts/forms-signatures/BIPA/14/15(b)(3)-14/10`
   - Who: Private entities collecting biometrics in Illinois
-  - Law: Biometric Information Privacy Act, 740 ILCS 14 (Illinois), 14/15(b)(3), 14/10 · [official text](https://web.archive.org/web/2025id_/https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=074000140K15), read 2026-12-29
+  - Law: Biometric Information Privacy Act, 740 ILCS 14 (Illinois), 14/15(b)(3), 14/10 · [archived copy of the official page](https://web.archive.org/web/2025id_/https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=074000140K15), read 2026-12-29
   - «receives a written release executed by the subject of the biometric identifier or biometric information»
   - Note: Section 10 defines written release as «informed written consent, electronic signature», or a release signed as a condition of employment. Text of the official site, read in the web archive.

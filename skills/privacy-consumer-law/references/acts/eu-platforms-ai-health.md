@@ -80,7 +80,7 @@ Authorities: [European Commission, Digital Services Act](https://digital-strateg
   - Who: Any service connecting businesses with consumers
   - Law: Regulation (EU) 2019/1150 (P2B), Art. 2(2) · [official text](http://publications.europa.eu/resource/cellar/6c6c2c06-a3b4-11e9-9d01-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «online intermediation services’ means services which meet all of the following requirements … between the provider of those services and business users which offer goods or services to consumers»
-- **Not read.** Not read: they concern very large platforms.
+- **Not read.** Not read: they concern very large platforms. Tried: DSA delegated acts on independent audits and on data access for researchers.
 - *Opinion, not law.* When is an interactive feature only a minor, ancillary feature that does not make a service an online platform (e.g. in games)? Martin Sas (KU Leuven Centre for IT and IP Law (doctoral researcher), with Simone van der Hof, professor at Leiden, 2025-07-14): The DSA gives no workable criteria; whether public chat or similar features are central to a game is debatable, so authorities may diverge. [Digital games, a missed target of the Digital Services Act?](https://lirias.kuleuven.be/retrieve/3848e9f9-11b1-46a8-a2df-4ba30e4f0443)
 
 ## trader-traceability
@@ -512,7 +512,7 @@ Authorities: [European Commission, Digital Services Act](https://digital-strateg
   - Who: All in scope
   - Law: Regulation (EU) 2024/900 (political advertising), Art. 30(2) · [official text](http://publications.europa.eu/resource/cellar/825b8717-e65c-11ee-8b2b-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «It shall apply from 10 October 2025»
-- **Not read.** Read only for the duties of platforms, advertisers and app publishers cited here.
+- **Not read.** Read only for the duties of platforms, advertisers and app publishers cited here. Tried: Political advertising Regulation (EU) 2024/900 and European Media Freedom Act (EU) 2024/1083.
 
 ## recommender
 
@@ -595,7 +595,7 @@ Authorities: [European Commission, Digital Services Act](https://digital-strateg
   - Law: Commission Recommendation (EU) 2026/1035 (age verification), Recommendation on availability · [authority](http://publications.europa.eu/resource/cellar/658ea796-4a76-11f1-8095-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «the Commission recommends that Member States make available, by 31 December 2026, an EU age verification solution»
   - Note: Recommendation addressed to Member States; not binding on businesses.
-- No national rule found. No single EU statute in force found that sets one minimum age for social media accounts; the KIDS Act is only a proposal. Looked in: [1](R), [2](e), [3](g), [4](u), [5](l), [6](a), [7](t), [8](i), [9](o), [10](n), [11]( ), [12]((), [13](E), [14](U), [15]()), [16]( ), [17](2), [18](0), [19](2), [20](2), [21](/), [22](2), [23](0), [24](6), [25](5), [26]( ), [27](A), [28](r), [29](t), [30](.), [31]( ), [32](2), [33](8), [34](;), [35]( ), [36](C), [37](o), [38](m), [39](m), [40](i), [41](s), [42](s), [43](i), [44](o), [45](n), [46]( ), [47](g), [48](u), [49](i), [50](d), [51](e), [52](l), [53](i), [54](n), [55](e), [56](s), [57]( ), [58](2), [59](0), [60](2), [61](5), [62](;), [63]( ), [64](R), [65](e), [66](c), [67](o), [68](m), [69](m), [70](e), [71](n), [72](d), [73](a), [74](t), [75](i), [76](o), [77](n), [78]( ), [79]((), [80](E), [81](U), [82]()), [83]( ), [84](2), [85](0), [86](2), [87](6), [88](/), [89](1), [90](0), [91](3), [92](5)
+- No national rule found. No single EU statute in force found that sets one minimum age for social media accounts; the KIDS Act is only a proposal. Looked in: Regulation (EU) 2022/2065 Art. 28; Commission guidelines 2025; Recommendation (EU) 2026/1035.
 - *Opinion, not law.* Does the free Commission age verification app change what platforms must do? Raphaël Fleischer (King & Spalding (senior associate), with Helleputte, Otaola and Vermynck, 2026-04-24): Using the Commission's app is not mandatory, but anyone choosing another method will have to show that it protects privacy and checks age equally well; asking users to state their age is no longer enough. [When Regulators Build the Age Verification App](https://www.jdsupra.com/legalnews/when-regulators-build-the-age-8852426/)
 
 ## fines
@@ -1159,7 +1159,7 @@ Authorities: [European Commission, Digital Services Act](https://digital-strateg
   - Law: MDCG 2019-11 rev.1 (guidance on qualification of software), Section 3.2 · [authority](https://health.ec.europa.eu/document/download/b45335c5-1679-4c71-a91c-fc7a4d37f12b_en?filename=mdcg_2019_11_en.pdf), read 2026-12-29
   - «MDSW intended to assess, monitor, and manage depression»
   - Note: Guidance, not binding law.
-- **Not read.** No web search was available during the review, so none was looked for beyond the pages cited.
+- **Not read.** No web search was available during the review, so none was looked for beyond the pages cited. Tried: Opposite views of named lawyers on the questions under opinions.
 - *Opinion, not law.* Which heart-rate or health functions turn an app into a medical device? Theo Funk (Kanzlei Theo Funk (Rechtsanwalt), 2026-10-29): Supporting detection of atrial fibrillation is a medical purpose, merely showing the pulse generally is not; leaving the function out of marketing does not help if other documents describe it. [Software-Qualifizierung nach MDCG 2019-11 und Regel 11](https://www.kanzlei-theofunk.de/software-qualifizierung-mdcg-2019-11.html)
 - *Opinion, not law.* Would the Commission's proposal to change MDR Rule 11 move most software to a lower class? Vaisakh Shaji (Timelex (attorney-at-law), with Marta Wilińska, 2026-06-26): It is not a general down-classification, and its wording is unclear because key terms are not defined. [Software Classification Under the MDR and IVDR](https://www.timelex.eu/en/blog/software-classification-under-mdr-and-ivdr-what-european-commissions-simplification-proposal)
 
@@ -1347,7 +1347,7 @@ Authorities: [European Commission, Digital Services Act](https://digital-strateg
   - Law: Commission guidance on the Cyber Resilience Act, C/2026/6013 (17 November 2026), Para. 217 · [authority](http://publications.europa.eu/resource/cellar/dcbc848b-e227-11f1-aefc-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «does not require the retroactive reporting of such vulnerabilities»
   - Note: Guidance, not binding law.
-- **Not read.** Read around the points on apps, web apps, wearables, updates and reporting, not end to end.
+- **Not read.** Read around the points on apps, web apps, wearables, updates and reporting, not end to end. Tried: Commission guidance on the Cyber Resilience Act, C/2026/6013, and Commission FAQ on the Data Act.
 
 ## nis2
 
@@ -1452,7 +1452,7 @@ Authorities: [European Commission, Digital Services Act](https://digital-strateg
   - Who: Cloud and SaaS, data centre, managed service, marketplace, search, social network, DNS and trust service providers covered by NIS2
   - Law: Commission Implementing Regulation (EU) 2024/2690 (NIS2 for digital providers), Art. 4 · [official text](http://publications.europa.eu/resource/cellar/28f15de8-8ce9-11ef-a130-01aa75ed71a1.0006.03/DOC_1), read 2026-12-29
   - «they have occurred at least twice within 6 months»
-- **Not read.** Not read for this file; thresholds, exemptions and sanctions can differ by country, and some countries may be late.
+- **Not read.** Not read for this file; thresholds, exemptions and sanctions can differ by country, and some countries may be late. Tried: National laws transposing NIS2, PSD2, consumer credit, AVMSD, accessibility and product liability; national penalties under the Data Act.
 
 ## recurring-payments
 
@@ -1530,7 +1530,7 @@ Authorities: [European Commission, Digital Services Act](https://digital-strateg
   - Law: Payment Services Regulation (PE-CONS 73/26, adopted text), Art. 59 · [official text](https://data.consilium.europa.eu/doc/document/PE-73-2026-INIT/en/pdf), read 2026-12-29
   - «shall be liable for direct financial damage caused to the payee, or to the payee’s or payer’s payment service provider»
   - Note: Signed on 16 December 2026, not yet published in the Official Journal: until it applies, PSD2 and national law stay.
-- **Not read.** Not found by 29 December 2026: application dates cannot be computed. Of the directive only the final dates were read.
+- **Not read.** Not found by 29 December 2026: application dates cannot be computed. Of the directive only the final dates were read. Tried: Official Journal publication of the Payment Services Regulation and of the third Payment Services Directive (PE-CONS 73/26 and 72/26).
 
 ## instalments-credit
 
@@ -1825,8 +1825,8 @@ Authorities: [European Commission, Digital Services Act](https://digital-strateg
   - Law: Proposal for an EU KIDS Act, COM(2026) 681, Art. 16(1) · [official text](http://publications.europa.eu/resource/cellar/a9ea9e22-b271-11f1-b9e5-01aa75ed71a1.0001.03/DOC_1), read 2026-12-29
   - «shall put in place an age-rating system to allow to establish the age-appropriateness of software applications»
   - Note: Proposal of 17 September 2026; not law, text may change.
-- No national rule found. No in-force EU rule found requiring every app store to verify users' ages; the KIDS Act proposes age rules for stores. Looked in: [1](R), [2](e), [3](g), [4](u), [5](l), [6](a), [7](t), [8](i), [9](o), [10](n), [11]( ), [12]((), [13](E), [14](U), [15]()), [16]( ), [17](2), [18](0), [19](2), [20](2), [21](/), [22](2), [23](0), [24](6), [25](5), [26](,), [27]( ), [28]((), [29](E), [30](U), [31]()), [32]( ), [33](2), [34](0), [35](1), [36](9), [37](/), [38](1), [39](1), [40](5), [41](0), [42](,), [43]( ), [44]((), [45](E), [46](U), [47]()), [48]( ), [49](2), [50](0), [51](2), [52](2), [53](/), [54](1), [55](9), [56](2), [57](5), [58]( ), [59](a), [60](s), [61]( ), [62](r), [63](e), [64](a), [65](d), [66](;), [67]( ), [68](C), [69](o), [70](m), [71](m), [72](i), [73](s), [74](s), [75](i), [76](o), [77](n), [78]( ), [79](g), [80](u), [81](i), [82](d), [83](e), [84](l), [85](i), [86](n), [87](e), [88](s), [89]( ), [90](2), [91](0), [92](2), [93](5), [94](;), [95]( ), [96](R), [97](e), [98](c), [99](o), [100](m), [101](m), [102](e), [103](n), [104](d), [105](a), [106](t), [107](i), [108](o), [109](n), [110]( ), [111]((), [112](E), [113](U), [114]()), [115]( ), [116](2), [117](0), [118](2), [119](6), [120](/), [121](1), [122](0), [123](3), [124](5)
-- **Not read.** Only the official summaries were read.
+- No national rule found. No in-force EU rule found requiring every app store to verify users' ages; the KIDS Act proposes age rules for stores. Looked in: Regulation (EU) 2022/2065, (EU) 2019/1150, (EU) 2022/1925 as read; Commission guidelines 2025; Recommendation (EU) 2026/1035.
+- **Not read.** Only the official summaries were read. Tried: Full texts of the Digital Markets Act decisions on app stores, search and AI features; store terms in force today; appeals against the July 2026 decisions.
 
 ## product-liability
 
@@ -1963,7 +1963,7 @@ Authorities: [European Commission, Digital Services Act](https://digital-strateg
   - Law: Directive 2010/13/EU (Audiovisual Media Services), Art. 28b(3)(d)-(e) and (i) · [official text](http://publications.europa.eu/resource/cellar/f5e5072d-e2ff-11ef-be2a-01aa75ed71a1.0006.02/DOC_1), read 2026-12-29
   - «establishing and operating transparent and user-friendly mechanisms for users of a video-sharing platform to report or flag»
   - Note: Directive: applies through national law; only video-sharing platforms under a Member State's jurisdiction. Measures must be practicable and proportionate; no general upload filtering against the e-commerce rules (Art. 28b(3)).
-- **Not read.** Only the definition and video-sharing platform duties were used.
+- **Not read.** Only the definition and video-sharing platform duties were used. Tried: Directive 2010/13/EU beyond Articles 1 and 28b.
 
 ## proposals
 

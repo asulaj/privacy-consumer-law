@@ -6,11 +6,11 @@ Authorities: [Datu valsts inspekcija](https://www.dvi.gov.lv/lv) (data protectio
 
 **What surprises here**
 
-- Children can consent to online services from 13; full contractual age is 18.
-- No national DPO duty beyond GDPR; DPO exam list is optional.
-- Cookies need consent, analytics included (DVI).
-- Online withdrawal function mandatory since 25 September 2026.
-- Apps, sites and call centres must offer Latvian by 30 June 2027.
+- Children can consent to online services from 13; full contractual age is 18; no social media age limit yet.
+- Cookies need consent, analytics included (DVI); marketing by e-mail, SMS or call needs prior consent, with an e-mail soft opt-in.
+- Online withdrawal function mandatory; green-claim, repair and new consumer-credit rules are transposed.
+- Unfair-practice fines up to 4 % of turnover, capped at EUR 300,000 when the practice is only in Latvia.
+- Apps, sites and call centres must offer Latvian by 30 June 2027; no DPO duty beyond the GDPR.
 
 ## authorities
 
@@ -18,6 +18,14 @@ Authorities: [Datu valsts inspekcija](https://www.dvi.gov.lv/lv) (data protectio
   - Who: all controllers
   - Law: Fizisko personu datu apstrādes likums, 3. panta 1. daļa · [official text](https://likumi.lv/ta/id/300099), read 2026-12-29
   - «3. pants. Datu valsts inspekcija (1) Datu valsts inspekcija (turpmāk — inspekcija) ir Ministru kabineta pārraudzībā esoša tiešās pārvaldes iestāde, kas ir datu uzraudzības iestāde datu regulas izpratnē un pilda datu regulā»
+- The Consumer Rights Protection Centre (PTAC) is the Digital Services Act competent authority and Digital Services Coordinator, and may fine up to 6 % of worldwide turnover. `europe/lv/informacijas-sabiedribas/19.1-pants-19.6-panta-1.-daļa`
+  - Who: Intermediary services and platforms.
+  - Law: Informācijas sabiedrības pakalpojumu likums, 19.1 pants, 19.6 panta 1. daļa · [official text](https://likumi.lv/ta/id/96619), read 2026-12-29
+  - «Patērētāju tiesību aizsardzības centrs ir kompetentā iestāde Digitālo pakalpojumu akta 49. panta 1. punkta izpratnē un digitālo pakalpojumu koordinators»
+- Consumer credit and financial-services supervision moves from PTAC to the Bank of Latvia: PTAC hands over its files by 31 December 2026. **[adopted, applies 2027-01-01]** `europe/lv/pateretaju-tiesibu-aizsardzibas/pārejas-noteikumu-64.-punkts`
+  - Who: Lenders, credit intermediaries, deferred-payment providers.
+  - Law: Patērētāju tiesību aizsardzības likums, pārejas noteikumu 64. punkts · [official text](https://likumi.lv/ta/id/23309), read 2026-12-29
+  - «Patērētāju tiesību aizsardzības centrs līdz 2026. gada 31. decembrim nodod Latvijas Bankai dokumentus, informāciju, datubāzes un reģistrus»
 
 ## consent-age
 
@@ -51,10 +59,10 @@ Authorities: [Datu valsts inspekcija](https://www.dvi.gov.lv/lv) (data protectio
   - Who: shops, subscriptions, in-app purchases
   - Law: Civillikums, 197. pants · [official text](https://likumi.lv/ta/id/225418), read 2026-12-29
   - «Par saistībām, ko noslēguši vecāku aizgādībā esošie nepilngadīgie bez vecāku ziņas un piekrišanas, vecāki neatbild, ja viņi paši nav no tā ieguvuši kādu labumu. Tāpat vecāki neatbild ar savu mantu arī par piedziņām par»
-- In May 2026 the Health Ministry said it had started a bill on a minimum age for social media; no national law found adopted. **[proposal]** `europe/lv/lsm-lv-latvija-plano-ierobezot/Veselības-ministrijas-likumprojekts`
+- The Health Ministry is working on a bill setting a minimum age for social media. On 28 December 2026 no national age limit had been adopted. **[proposal]** `europe/lv/veselibas-ministrijas/Veselības-ministrijas-likumprojekts`
   - Who: social media platforms
-  - Law: LSM.lv: Latvija plāno ierobežot bērnu piekļuvi sociālajiem medijiem, Veselības ministrijas likumprojekts · [**secondary source, law not read**](https://www.lsm.lv/raksts/zinas/latvija/24.05.2026-ari-latvija-plano-ierobezot-bernu-piekluvi-socialajiem-medijiem.a648515/), read 2026-12-29
-  - «Austrālija, Francija, vēl citas Eiropas valstis un tagad arī Latvija. Paralēli Eiropas Savienības (ES) plāniem ierobežot sociālo mediju lietošanu bērniem to grasās darīt arī Veselības ministrija (VM) Latvijā. Tā vēlas noteikt vecuma ierobežojumu, no kura sociālo mediju drīkstētu lietot un regulēt,»
+  - Law: Veselības ministrijas likumprojekts (LSM.lv, 28.12.2026), Veselības ministrijas likumprojekts · [**secondary source, law not read**](https://www.lsm.lv/raksts/zinas/latvija/28.12.2026-gruti-nolikt-telefonu-mala-socialo-mediju-lietosana-var-ietekmet-miegu-un-attiecibas.a677829/), read 2026-12-29
+  - «Veselības ministrija ir sākusi darbu pie likumprojekta, lai noteiktu vecuma ierobežojumu»
 - Online services offered directly to children require a DPIA. `europe/lv/datu-valsts-inspekcijas-saraksts/saraksta-10)-punkts#2`
   - Who: apps for children
   - Law: Datu valsts inspekcijas saraksts (rīkojums Nr. 1-2.1/125), GDPR 35(4), saraksta 10) punkts · [authority](https://www.dvi.gov.lv/lv/media/92/download), read 2026-12-29
@@ -92,6 +100,10 @@ Authorities: [Datu valsts inspekcija](https://www.dvi.gov.lv/lv) (data protectio
   - Who: profiling at large scale
   - Law: Datu valsts inspekcijas saraksts (rīkojums Nr. 1-2.1/125), GDPR 35(4), saraksta 11) punkts · [authority](https://www.dvi.gov.lv/lv/media/92/download), read 2026-12-29
   - «11) Automātiska personas datu apstrāde plašā mērogā un datu apstrāde, kā pamatā ir profilēšana. 12) Datu apstrāde veids ar mērķi apvienot»
+- A DPIA is also mandatory for monitoring that is large-scale, at work or of vulnerable people, and for innovative technology or location data combined with another risk criterion. `europe/lv/datu-valsts-inspekcijas-saraksts/saraksta-5)-6)-un-9)-punkts`
+  - Who: Controllers established in Latvia.
+  - Law: Datu valsts inspekcijas saraksts (rīkojums Nr. 1-2.1/125), GDPR 35(4), saraksta 5), 6) un 9) punkts · [authority](https://www.dvi.gov.lv/lv/media/92/download), read 2026-12-29
+  - «Datu subjekta atrašanās vietas datu izmantošana, kopā ar vismaz vienu no Kritērijiem.»
 
 ## employees
 
@@ -107,6 +119,10 @@ Authorities: [Datu valsts inspekcija](https://www.dvi.gov.lv/lv) (data protectio
   - Who: employers
   - Law: Datu valsts inspekcijas saraksts (rīkojums Nr. 1-2.1/125), GDPR 35(4), 7) Darbinieku novērošana · [authority](https://www.dvi.gov.lv/lv/media/92/download), read 2026-12-29
   - «Darbinieku novērošana. 8) Plaša mēroga»
+- A job advertisement must state the gross monthly or annual pay or the hourly rate range, and may not set age limits (save where a law does). `europe/lv/darba-likums/32.-panta-2.-un-3.-daļa`
+  - Who: Employers and recruiters.
+  - Law: Darba likums, 32. panta 2. un 3. daļa · [official text](https://likumi.lv/ta/id/26019), read 2026-12-29
+  - «attiecīgā amata darba algas kopējās mēneša vai gada summas bruto vai paredzēto stundas tarifa likmes samaksas amplitūdu»
 
 ## deceased
 
@@ -117,7 +133,7 @@ Authorities: [Datu valsts inspekcija](https://www.dvi.gov.lv/lv) (data protectio
 
 ## privacy-sanctions
 
-- A civil claim for damage from a GDPR infringement must be brought within five years of the infringement. `europe/lv/fizisko-personu-datu-apstrades/26.-panta-2.-daļa`
+- A civil claim to stop or remedy a breach caused by breaking the GDPR must be brought within five years of the breach arising; if it is continuing, five years from when it ends. `europe/lv/fizisko-personu-datu-apstrades/26.-panta-2.-daļa`
   - Who: all controllers
   - Law: Fizisko personu datu apstrādes likums, 26. panta 2. daļa · [official text](https://likumi.lv/ta/id/300099), read 2026-12-29
   - «ceļama ne vēlāk kā piecus gadus pēc aizskāruma rašanās dienas, bet, ja»
@@ -136,7 +152,7 @@ Authorities: [Datu valsts inspekcija](https://www.dvi.gov.lv/lv) (data protectio
   - Who: websites and apps
   - Law: Informācijas sabiedrības pakalpojumu likums, 7.1 panta 1. daļa · [official text](https://likumi.lv/ta/id/96619), read 2026-12-29
   - «Informācijas uzglabāšana abonenta vai lietotāja galiekārtā vai piekļuves iegūšana galiekārtā uzglabātajai informācijai ir atļauta, ja attiecīgais abonents vai lietotājs ir devis savu piekrišanu pēc tam, kad saņēmis skaidru un visaptverošu informāciju par iepriekšminētās apstrādes mērķi saskaņā ar»
-- Exceptions only for transmission of communications, or what a service provider needs to deliver a service the user asked for; there is no analytics exemption. `europe/lv/informacijas-sabiedribas/7.1-panta-2.-daļa`
+- No consent is needed only where storing or reading is necessary to carry information over an electronic communications network, or for an intermediary service provider to provide the service the user asked for. There is no analytics exemption. `europe/lv/informacijas-sabiedribas/7.1-panta-2.-daļa`
   - Who: websites and apps
   - Law: Informācijas sabiedrības pakalpojumu likums, 7.1 panta 2. daļa · [official text](https://likumi.lv/ta/id/96619), read 2026-12-29
   - «(2) Šā panta pirmajā daļā minētā piekrišana nav nepieciešama, ja informācijas uzglabāšana galiekārtā vai piekļuves iegūšana galiekārtā uzglabātajai informācijai ir nepieciešama informācijas aprites nodrošināšanai elektronisko sakaru tīklā vai starpniecības pakalpojumu sniedzējam, lai sniegtu»
@@ -167,6 +183,14 @@ Authorities: [Datu valsts inspekcija](https://www.dvi.gov.lv/lv) (data protectio
   - Who: all senders
   - Law: Informācijas sabiedrības pakalpojumu likums, 13. panta 6. daļa · [official text](https://likumi.lv/ta/id/96619), read 2026-12-29
   - «(6) Uzraudzības iestādei ir pienākums veikt pārbaudi par šā likuma 9.panta ievērošanu, ja viena gada laikā viens pakalpojuma saņēmējs ir saņēmis vismaz 10 komerciālus paziņojumus no viena pakalpojuma sniedzēja un ja pakalpojuma saņēmējs ir iesniedzis uzraudzības iestādei par to sūdzību.»
+- Phone calls, SMS and other messages over public electronic communications services also need the person’s prior free and clear consent, except automated calls, e-mail and fax covered separately and the e-mail soft opt-in. `europe/lv/informacijas-sabiedribas/9.-panta-3.-daļa`
+  - Who: Marketing to natural persons.
+  - Law: Informācijas sabiedrības pakalpojumu likums, 9. panta 3. daļa · [official text](https://likumi.lv/ta/id/96619), read 2026-12-29
+  - «Cita veida komunikācija, izmantojot komerciāla paziņojuma sūtīšanai publiski pieejamus elektronisko sakaru pakalpojumus, var notikt, ja pakalpojuma saņēmējs iepriekš ir devis brīvu un nepārprotamu piekrišanu»
+- A commercial message must be recognisable as such, show on whose behalf it is sent, state the offer and its conditions clearly and let the recipient refuse further messages. `europe/lv/informacijas-sabiedribas/8.-panta-1.-daļa`
+  - Who: All electronic commercial communications.
+  - Law: Informācijas sabiedrības pakalpojumu likums, 8. panta 1. daļa · [official text](https://likumi.lv/ta/id/96619), read 2026-12-29
+  - «pakalpojuma saņēmējam ir dota iespēja atteikties no turpmāku komerciālu paziņojumu saņemšanas.»
 
 ## consumer-definition
 
@@ -197,6 +221,23 @@ Authorities: [Datu valsts inspekcija](https://www.dvi.gov.lv/lv) (data protectio
   - Who: traders
   - Law: Patērētāju tiesību aizsardzības likums, 19.1 pants · [official text](https://likumi.lv/ta/id/23309), read 2026-12-29
   - «19. 1 pants. Informācija par ārpustiesas strīdu risināšanu (1) Pārdevējs vai pakalpojuma sniedzējs informē patērētāju par vienu vai vairākiem Patērētāju tiesību aizsardzības centra mājaslapā internetā publicētajā ārpustiesas strīdu risinātāju sarakstā iekļautiem strīdu risinātājiem, kuri risina strīdus attiecīgajā jomā, norādot»
+- Online, let the user find and correct input errors before ordering, acknowledge the order electronically, and make the contract terms available so they can be saved. `europe/lv/informacijas-sabiedribas/6.-panta-1.-2.-daļa-7.-panta-1.-daļa`
+  - Who: Online services and shops.
+  - Law: Informācijas sabiedrības pakalpojumu likums, 6. panta 1.-2. daļa, 7. panta 1. daļa · [official text](https://likumi.lv/ta/id/96619), read 2026-12-29
+  - «Pakalpojuma sniedzēja pienākums ir nodrošināt pakalpojuma saņēmējam iespēju noteikt un izlabot informācijas ievadkļūdas pirms pasūtījuma izdarīšanas.»
+- Before a distance contract, also give the harmonised two-year guarantee notice, any producer durability label, the software-update period and the repairability score or spare-part and repair information. `europe/lv/ministru-kabineta-noteikumi-nr/5.14-5.15.1-5.15.2-5.23-5.24`
+  - Who: Distance sellers of goods and digital content or services.
+  - Law: Ministru kabineta noteikumi Nr. 255 "Noteikumi par distances līgumu", 5.14, 5.15.1, 5.15.2, 5.23, 5.24 · [official text](https://likumi.lv/ta/id/266462), read 2026-12-29
+  - «informatīvs atgādinājums, izmantojot saskaņoto paziņojumu, par patērētāja likumīgajām tiesībām divu gadu laikā no preces piegādes dienas»
+  - Note: Green-transition items apply from 27 September 2026.
+- In-person and other non-distance sales: before the consumer is bound, state clearly the main features, trader identity, final price, delivery, the harmonised guarantee notice, term or ending conditions, and repair information. `europe/lv/pateretaju-tiesibu-aizsardzibas/17.-panta-1.-un-4.-daļa`
+  - Who: Sales other than distance, off-premises and instant everyday deals.
+  - Law: Patērētāju tiesību aizsardzības likums, 17. panta 1. un 4. daļa · [official text](https://likumi.lv/ta/id/23309), read 2026-12-29
+  - «informatīvs atgādinājums, izmantojot Eiropas Savienībā noteikto saskaņoto paziņojumu, par patērētāja likumīgajām tiesībām»
+- Online marketplaces must say on an easily reachable page how offers are ranked, whether the third party is a trader, that consumer law does not apply if it is not, and how duties are split. `europe/lv/ministru-kabineta-noteikumi-nr/5.1-punkts`
+  - Who: Online marketplaces.
+  - Law: Ministru kabineta noteikumi Nr. 255 "Noteikumi par distances līgumu", 5.1 punkts · [official text](https://likumi.lv/ta/id/266462), read 2026-12-29
+  - «atsevišķā tiešsaistes saskarnes sadaļā, kas ir tieši un viegli pieejama no lapas, kurā izvietoti piedāvājumi»
 
 ## withdrawal
 
@@ -220,7 +261,19 @@ Authorities: [Datu valsts inspekcija](https://www.dvi.gov.lv/lv) (data protectio
   - Who: web shops and apps
   - Law: Ministru kabineta noteikumi Nr. 255 "Noteikumi par distances līgumu", 25.5 un 25.6 punkts · [official text](https://likumi.lv/ta/id/266462), read 2026-12-29
   - «25. 5 Apstiprināšanas funkciju apzīmē ar vārdiem "Apstiprināt atteikumu" vai ar citu nepārprotamu formulējumu viegli salasāmā veidā. 34 (MK 22.09.2026. noteikumu Nr. 562 redakcijā) 25. 6 Pēc tam kad patērētājs apstiprinājis atteikumu, izmantojot apstiprināšanas funkciju, pārdevējs vai pakalpojumu sniedzējs bez nepamatotas kavēšanās pastāvīgā informācijas nesējā sniedz patērētājam apstiprinājumu par atteikuma saņemšanu, tostarp norādot atteikuma»
-- *Opinion, not law.* What fines could follow missing the online withdrawal function in Latvia? Linda Sarāne-Reneslāce (Sorainen, 2026-06-19): Sorainen lawyers say non-compliance could be fined under consumer law up to EUR 1,400 for legal persons, and possibly as an unfair practice up to 4% of turnover. [Businesses concluding online consumer contracts will need to introduce a withdrawal function](https://www.sorainen.com/publications/businesses-concluding-online-consumer-contracts-will-need-to-introduce-a-withdrawal-function/)
+- To start a paid service within the 14 days, get the consumer’s express request. On withdrawal they pay proportionally, but nothing if you did not inform them or they never asked. `europe/lv/ministru-kabineta-noteikumi-nr/18.-23.-un-24.-punkts`
+  - Who: Services, including courses and memberships.
+  - Law: Ministru kabineta noteikumi Nr. 255 "Noteikumi par distances līgumu", 18., 23. un 24. punkts · [official text](https://likumi.lv/ta/id/266462), read 2026-12-29
+  - «Patērētājs nesedz izmaksas par atteikuma tiesību termiņa laikā pilnībā vai daļēji sniegtu pakalpojumu, ja»
+- No withdrawal once a service is fully performed after express consent and acknowledgement, or for digital content supplied without a tangible medium with prior consent, acknowledgement and confirmation. `europe/lv/ministru-kabineta-noteikumi-nr/22.1-un-22.13-punkts`
+  - Who: Services and digital content.
+  - Law: Ministru kabineta noteikumi Nr. 255 "Noteikumi par distances līgumu", 22.1 un 22.13 punkts · [official text](https://likumi.lv/ta/id/266462), read 2026-12-29
+  - «pilnībā ir pabeigta pakalpojuma sniegšana, kura tika uzsākta pirms atteikuma tiesību termiņa beigām, ja patērētājs ir skaidri piekritis»
+- If you did not inform the consumer of the right to withdraw, the period is extended by one year; informing them within that year restarts 14 days. `europe/lv/ministru-kabineta-noteikumi-nr/20.-un-21.-punkts`
+  - Who: Distance contracts.
+  - Law: Ministru kabineta noteikumi Nr. 255 "Noteikumi par distances līgumu", 20. un 21. punkts · [official text](https://likumi.lv/ta/id/266462), read 2026-12-29
+  - «patērētājs ir tiesīgs izmantot atteikuma tiesības un vienpusēji atkāpties no līguma viena gada laikā no sākotnējā atteikuma termiņa beigām»
+- *Opinion, not law.* What fines could follow missing the online withdrawal function in Latvia? Linda Sarāne-Reneslāce (Sorainen, 2026-06-19): Sorainen lawyers say a missing withdrawal function can be fined under consumer law up to EUR 1,400 for a company and also treated as an unfair practice: up to 4 % of turnover, or EUR 300,000 without turnover data. [Businesses concluding online consumer contracts will need to introduce a withdrawal function](https://www.sorainen.com/publications/businesses-concluding-online-consumer-contracts-will-need-to-introduce-a-withdrawal-function/)
 
 ## renewal
 
@@ -244,6 +297,14 @@ Authorities: [Datu valsts inspekcija](https://www.dvi.gov.lv/lv) (data protectio
   - Who: all services
   - Law: Patērētāju tiesību aizsardzības likums, 6. panta 3. daļas 14. punkts · [official text](https://likumi.lv/ta/id/23309), read 2026-12-29
   - «14) atļauj pārdevējam vai pakalpojuma sniedzējam paturēt patērētāja samaksāto naudas summu par vēl nesniegtu pakalpojumu, ja no līguma atkāpjas pārdevējs vai pakalpojuma sniedzējs;»
+- Unfair: a term letting the trader withdraw unilaterally from the contract unless the consumer has the same right. `europe/lv/pateretaju-tiesibu-aizsardzibas/6.-panta-3.-daļas-8.-punkts`
+  - Who: Standard terms.
+  - Law: Patērētāju tiesību aizsardzības likums, 6. panta 3. daļas 8. punkts · [official text](https://likumi.lv/ta/id/23309), read 2026-12-29
+  - «atļauj ražotājam, pārdevējam vai pakalpojuma sniedzējam vienpusēji atkāpties no līguma, izņemot gadījumu, kad šāda iespēja ir nodrošināta arī patērētājam»
+- A paying consumer may end a digital content or service contract on fault only if it is not minor; the trader must prove it is minor. `europe/lv/pateretaju-tiesibu-aizsardzibas/29.1-panta-6.-daļa`
+  - Who: Paid apps and digital services.
+  - Law: Patērētāju tiesību aizsardzības likums, 29.1 panta 6. daļa · [official text](https://likumi.lv/ta/id/23309), read 2026-12-29
+  - «Ja digitālo saturu vai digitālo pakalpojumu piegādā par maksu, patērētājs ir tiesīgs prasīt līguma atcelšanu tikai tad, ja neatbilstība ir nozīmīga.»
 
 ## price-change
 
@@ -255,6 +316,10 @@ Authorities: [Datu valsts inspekcija](https://www.dvi.gov.lv/lv) (data protectio
   - Who: subscriptions, all traders
   - Law: Patērētāju tiesību aizsardzības likums, 6. panta 3. daļas 12. punkts · [official text](https://likumi.lv/ta/id/23309), read 2026-12-29
   - «12) atļauj ražotājam, pārdevējam vai pakalpojuma sniedzējam vienpusēji grozīt līguma noteikumus, izņemot gadījumu, kad tam ir līgumā paredzēts pamatots iemesls; 13) atļauj ražotājam, pārdevējam vai pakalpojuma sniedzējam bez pamatota»
+- Continuing digital content or services may be changed beyond conformity only if the contract allows it with a justified reason, free and with clear notice; a change more than slightly harmful lets the consumer withdraw. `europe/lv/pateretaju-tiesibu-aizsardzibas/16.5-panta-1.-un-2.-daļa`
+  - Who: Apps and digital services.
+  - Law: Patērētāju tiesību aizsardzības likums, 16.5 panta 1. un 2. daļa · [official text](https://likumi.lv/ta/id/23309), read 2026-12-29
+  - «Patērētājs ir tiesīgs vienpusēji atkāpties no līguma gadījumā, kad modifikācija negatīvi ietekmē patērētāja piekļuvi digitālajam saturam vai digitālajam pakalpojumam»
 
 ## price-reduction
 
@@ -286,6 +351,10 @@ Authorities: [Datu valsts inspekcija](https://www.dvi.gov.lv/lv) (data protectio
   - Who: all traders
   - Law: Patērētāju tiesību aizsardzības likums, 6. panta 3. daļas 4. punkts · [official text](https://likumi.lv/ta/id/23309), read 2026-12-29
   - «4) uzliek patērētājam, kurš neizpilda vai nepienācīgi izpilda līgumsaistības, neproporcionāli lielu līgumsodu vai citu kompensāciju par līgumsaistību neizpildi vai nepienācīgu izpildi salīdzinājumā»
+- Also unfair: a term binding the consumer to conditions they had no real chance to read before contracting. Unclear written terms are read in the consumer’s favour. `europe/lv/pateretaju-tiesibu-aizsardzibas/6.-panta-2.1-daļa-un-3.-daļas-16.-punkts`
+  - Who: Consumer contracts.
+  - Law: Patērētāju tiesību aizsardzības likums, 6. panta 2.1 daļa un 3. daļas 16. punkts · [official text](https://likumi.lv/ta/id/23309), read 2026-12-29
+  - «padara patērētājam saistošu tādu līguma noteikumu, ar kuru patērētājam nav bijusi reāla iespēja iepazīties pirms līguma noslēgšanas»
 
 ## guarantee
 
@@ -298,6 +367,15 @@ Authorities: [Datu valsts inspekcija](https://www.dvi.gov.lv/lv) (data protectio
   - Law: Patērētāju tiesību aizsardzības likums, 28. panta 2.1 daļa · [official text](https://likumi.lv/ta/id/23309), read 2026-12-29
   - «(2 1 ) Ja saskaņā ar šā panta pirmo un otro daļu tiek veikts remonts, lai nodrošinātu preces atbilstību līguma noteikumiem, atbilstības laikposmu pagarina vienu reizi par vienu gadu.»
   - Note: In force since 25.11.2026; transitional point 69.
+- Before giving a remedy for faulty goods, tell the consumer they may choose repair or replacement and that a repair extends liability by one year. `europe/lv/pateretaju-tiesibu-aizsardzibas/21.9-pants`
+  - Who: Sellers of goods; contracts after 31 July 2026.
+  - Law: Patērētāju tiesību aizsardzības likums, 21.9 pants · [official text](https://likumi.lv/ta/id/23309), read 2026-12-29
+  - «patērētājs tiek informēts par tā tiesībām izvēlēties preces remontu vai nomaiņu»
+- Producers of goods with EU repairability requirements (e.g. phones, tablets) must repair them on request, free or at a reasonable price, and must not block repair by contract, hardware or software without objective reasons. `europe/lv/pateretaju-tiesibu-aizsardzibas/21.8-pants`
+  - Who: Producers, their representatives, importers or distributors.
+  - Law: Patērētāju tiesību aizsardzības likums, 21.8 pants · [official text](https://likumi.lv/ta/id/23309), read 2026-12-29
+  - «Pēc patērētāja pieprasījuma ražotājs nodrošina tādu preču remontu, kurām ir paredzētas remontējamības prasības.»
+  - Note: Transposes Directive 2024/1799.
 
 ## unfair-practices
 
@@ -313,10 +391,15 @@ Authorities: [Datu valsts inspekcija](https://www.dvi.gov.lv/lv) (data protectio
   - Who: advertisers
   - Law: Reklāmas likums, 5. panta 2. daļa · [official text](https://likumi.lv/ta/id/163), read 2026-12-29
   - «(2) Reklāmā aizliegts izmantot bērnu dabisko paļāvību vai pieredzes trūkumu. (3) Aizliegts izmantot»
+- Banned: fake or commissioned consumer reviews and manipulating reviews; undisclosed paid search results; generic green claims without proven excellent performance; offset-based climate-neutral claims. `europe/lv/negodigas-komercprakses/11.-panta-4.1-4.3-24.-un-27.-punkts`
+  - Who: All traders.
+  - Law: Negodīgas komercprakses aizlieguma likums, 11. panta 4.1, 4.3, 24. un 27. punkts · [official text](https://likumi.lv/ta/id/167759), read 2026-12-29
+  - «sniedz nepatiesas patērētāju atsauksmes vai ieteikumus vai algo citu fizisko vai juridisko personu to darīt»
+  - Note: Green-claim points apply from 27 September 2026.
 
 ## complaints
 
-- The trader answers a written complaint within 15 working days. `europe/lv/pateretaju-tiesibu-aizsardzibas/26.1-panta-5.-daļa`
+- The trader answers a written complaint in writing within 15 working days, or says at once when it will. No answer in time counts as refusal. `europe/lv/pateretaju-tiesibu-aizsardzibas/26.1-panta-5.-daļa`
   - Who: all traders
   - Law: Patērētāju tiesību aizsardzības likums, 26.1 panta 5. daļa · [official text](https://likumi.lv/ta/id/23309), read 2026-12-29
   - «(5) Pārdevējs vai pakalpojuma sniedzējs 15 darbdienu laikā no iesnieguma saņemšanas dienas sniedz patērētājam rakstveida atbildi uz iesniegumu un informē par iespējamo prasījuma izpildes veidu vai strīda risinājumu, ja minētajā laikposmā nav panākta vienošanās par patērētāja prasījuma izpildi vai»
@@ -377,7 +460,7 @@ Authorities: [Datu valsts inspekcija](https://www.dvi.gov.lv/lv) (data protectio
 
 ## memberships
 
-- No national rule found. No statute specific to gym or club memberships found; general consumer law and unfair-terms rules apply. Looked in: [1](https://likumi.lv/ta/id/23309), [2](https://likumi.lv/ta/id/266462), [3](https://www.ptac.gov.lv/lv/jaunums/ptac-aicina-pateretajus-ieverot-padomus-sledzot-ligumu-vai-iegadajoties-abonementu-sporta-kluba-pakalpojumu-sanemsanai)
+- No national rule found. No statute specific to gym or club memberships found; general consumer law and unfair-terms rules apply. Looked in: [1](https://likumi.lv/ta/id/23309); [2](https://likumi.lv/ta/id/266462); [3](https://www.ptac.gov.lv/lv/jaunums/ptac-aicina-pateretajus-ieverot-padomus-sledzot-ligumu-vai-iegadajoties-abonementu-sporta-kluba-pakalpojumu-sanemsanai).
 
 ## sector-duties
 
@@ -385,6 +468,14 @@ Authorities: [Datu valsts inspekcija](https://www.dvi.gov.lv/lv) (data protectio
   - Who: health services and health apps
   - Law: Pacientu tiesību likums, 13. pants · [official text](https://likumi.lv/ta/id/203008), read 2026-12-29
   - «13.pants. Nepilngadīga pacienta tiesības (1) Nepilngadīga pacienta (līdz 14 gadu vecuma sasniegšanai) ārstniecība pieļaujama, ja tas ir viņa labākajās interesēs un viņa likumiskais pārstāvis par to ir informēts un devis savu piekrišanu, izņemot šā likuma 7. panta astotajā un devītajā daļā minētos gadījumus. (2) Nepilngadīga pacienta (no 14 gadu vecuma) ārstniecība ir pieļaujama, ja saņemta viņa piekrišana, izņemot šā likuma»
+- Before granting consumer credit, including many deferred-payment deals, assess in the consumer’s interest their ability to repay; without it you lose interest above the statutory rate. `europe/lv/pateretaju-tiesibu-aizsardzibas/8.-panta-4.1-un-4.5-daļa`
+  - Who: Lenders and sellers giving credit; narrow short-term deferred-payment exception.
+  - Law: Patērētāju tiesību aizsardzības likums, 8. panta 4.1 un 4.5 daļa · [official text](https://likumi.lv/ta/id/23309), read 2026-12-29
+  - «Pirms patērētāja kreditēšanas līguma noslēgšanas kredīta devējs izvērtē patērētāja spēju atmaksāt kredītu.»
+- From 20 November 2026 a large company offering deferred payment to consumers must be registered with the Bank of Latvia, except for the narrow exempt short-term type. `europe/lv/pateretaju-tiesibu-aizsardzibas/8.6-panta-1.-daļa`
+  - Who: Large sellers and buy-now-pay-later providers.
+  - Law: Patērētāju tiesību aizsardzības likums, 8.6 panta 1. daļa · [official text](https://likumi.lv/ta/id/23309), read 2026-12-29
+  - «Atlikto maksājumu pakalpojumu, ko sniedz liels uzņēmums, patērētājam drīkst sniegt Atlikto maksājumu pakalpojuma sniedzēju reģistrā reģistrēts atlikto maksājumu pakalpojuma sniedzējs.»
 
 ## ai
 
@@ -399,7 +490,7 @@ Authorities: [Datu valsts inspekcija](https://www.dvi.gov.lv/lv) (data protectio
 
 ## consumer-sanctions
 
-- Unfair commercial practice fines up to 4% of annual turnover. `europe/lv/negodigas-komercprakses/15.2-panta-1.-daļa`
+- Unfair commercial practice: up to 4 % of turnover; if the practice is only in Latvia, never more than EUR 300,000. If turnover is unknown, up to EUR 2 million (lower cap if only in Latvia). `europe/lv/negodigas-komercprakses/15.2-panta-1.-daļa`
   - Who: all traders
   - Law: Negodīgas komercprakses aizlieguma likums, 15.2 panta 1. daļa · [official text](https://likumi.lv/ta/id/167759), read 2026-12-29
   - «15. 2 pants. Soda naudas piemērošana un piespiedu izpildes noteikumi (1) Uzraudzības iestāde ir tiesīga par negodīgu komercpraksi uzlikt soda naudu līdz četriem procentiem no komercprakses īstenotāja gada apgrozījuma (ieņēmumiem) no saimnieciskajiem darījumiem: 1) iepriekšējā pārskata vai saimnieciskajā gadā pirms lēmuma pieņemšanas par soda naudas uzlikšanu; 2) pārskata vai saimnieciskajā gadā,»
@@ -407,3 +498,4 @@ Authorities: [Datu valsts inspekcija](https://www.dvi.gov.lv/lv) (data protectio
   - Who: all traders
   - Law: Patērētāju tiesību aizsardzības likums, 37. panta 6. daļa · [official text](https://likumi.lv/ta/id/23309), read 2026-12-29
   - «(6) Par tirdzniecības vai pakalpojumu sniegšanas noteikumu pārkāpšanu piemēro naudas sodu fiziskajai personai līdz septiņdesmit naudas soda vienībām, bet juridiskajai personai — no trim līdz divsimt astoņdesmit naudas soda vienībām.»
+- **Not read.** No fine for sending unlawful marketing was found in the Information Society Services Act; where the penalty, if any, sits was not established. Tried: [1](https://likumi.lv/ta/id/96619).

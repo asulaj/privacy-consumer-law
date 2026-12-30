@@ -5,7 +5,7 @@ Answer the questions in order. Each yes adds duties, and each answer has the rul
 ## 1. Does this law reach me?
 
 - **Company in the EU, product offered to people in the EU, or their behaviour there followed**: the GDPR applies, also to a company outside. One without an office in the EU usually has to name a representative there. {{P|3(2)}} {{P|27(1)}} {{P|27(2)}} European consumer law protects whoever you direct your business to. {{C|593/2008|6(1)}}
-- **Customers in the United States**: federal law for nearly everybody, and state laws one by one, many with thresholds of people or revenue. {{U|FTC Act|15 U.S.C. 45(a)(1)}} Read `scope` in [the comparison of the states](../compare-us/scope.md).
+- **Customers in the United States**: federal law for nearly everybody, and state laws one by one, many with thresholds of people or revenue. {{U|FTC Act|15 U.S.C. 45(a)(1)}} Read the thresholds of each state in [the comparison of the states](../compare-us/comprehensive-privacy.md).
 - **I only sell to companies**: consumer law mostly stays out {{C|2(1)}}, data protection does not: the people who work there are people. If your platform links businesses with consumers, you have duties to the businesses. {{X|2019/1150|1(2)}}
 - **I only run the software for a customer**: you are a processor. A contract, instructions, security, help, deletion at the end. {{P|28(3)}} You are a controller for what you decide yourself, statistics and marketing included. {{P|28(10)}}
 

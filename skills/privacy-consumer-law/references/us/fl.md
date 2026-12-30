@@ -125,7 +125,7 @@ Authorities: [Florida Attorney General](https://www.myfloridalegal.com/) (Attorn
   - Who: Age-verification providers
   - Law: Anonymous age verification, Fla. Stat. § 501.1738, 501.1738(2) · [official text](https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All), read 2026-12-29
   - «May not retain personal identifying information used to verify age once the age of an account holder or a person seeking an account has been verified.»
-- No national rule found. No Florida law on age checks by app stores was found in chapter 501 or among the sections changed in 2026. Looked in: [1](https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All), [2](https://www.leg.state.fl.us/Statutes/SecChangesTab26.pdf)
+- No national rule found. No Florida law on age checks by app stores was found in chapter 501 or among the sections changed in 2026. Looked in: [1](https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All); [2](https://www.leg.state.fl.us/Statutes/SecChangesTab26.pdf).
 - *Opinion, not law.* Does Florida's under-16 social media law survive First Amendment scrutiny, and at what level? Clay Calvert (American Enterprise Institute (professor emeritus, University of Florida), 2026-01-13): Judges disagree on the basic test: if the law targets how platforms work, a lighter review applies and it likely stands; if it targets speech, strict review applies and it likely falls. He wrote before the October 2026 ruling, which chose the lighter review. [Restricting Minors’ Access to Social Media: Divided Ruling over Florida Law Reveals First Amendment Rifts](https://www.aei.org/domestic-policy/technology-and-innovation/restricting-minors-access-to-social-media-divided-ruling-over-florida-law-reveals-first-amendment-rifts/)
 
 ## contract-capacity
@@ -162,7 +162,7 @@ Authorities: [Florida Attorney General](https://www.myfloridalegal.com/) (Attorn
 
 ## opt-out-signals
 
-- No national rule found. Digital Bill of Rights (501.701-501.722) and its rules (ch. 2-3) read: two request methods are required, but no duty to honour a browser or universal opt-out signal was found. Looked in: [1](https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All)
+- No national rule found. Digital Bill of Rights (501.701-501.722) and its rules (ch. 2-3) read: two request methods are required, but no duty to honour a browser or universal opt-out signal was found. Looked in: [1](https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All).
 
 ## breach
 
@@ -214,7 +214,7 @@ Authorities: [Florida Attorney General](https://www.myfloridalegal.com/) (Attorn
 
 ## data-brokers
 
-- No national rule found. Chapter 501 section list read: no data broker registry or broker law. Looked in: [1](https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All)
+- No national rule found. Chapter 501 section list read: no data broker registry or broker law. Looked in: [1](https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All).
 
 ## auto-renewal
 
@@ -409,4 +409,4 @@ Authorities: [Florida Attorney General](https://www.myfloridalegal.com/) (Attorn
 
 ## ai
 
-- No national rule found. No consumer AI or chatbot statute found in chapter 501 or in the table of sections changed in 2026. The 2026 AI Bill of Rights (SB 482) passed the Senate and died in the House, and a new version in a special session (SB 2-D) also failed, according to secondary reports. Looked in: [1](https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All), [2](https://www.flsenate.gov/Session/Bill/2026/482), [3](https://www.leg.state.fl.us/Statutes/SecChangesTab26.pdf)
+- No national rule found. No consumer AI or chatbot statute found in chapter 501 or in the table of sections changed in 2026. The 2026 AI Bill of Rights (SB 482) passed the Senate and died in the House, and a new version in a special session (SB 2-D) also failed, according to secondary reports. Looked in: [1](https://www.flsenate.gov/Laws/Statutes/2026/Chapter501/All); [2](https://www.flsenate.gov/Session/Bill/2026/482); [3](https://www.leg.state.fl.us/Statutes/SecChangesTab26.pdf).

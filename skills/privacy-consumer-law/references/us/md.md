@@ -1,6 +1,6 @@
 # Maryland
 
-Checked on 2026-12-29. Generated from the data files: do not edit.
+Checked on 2026-12-30. Generated from the data files: do not edit.
 
 Authorities: [Maryland Attorney General](https://www.marylandattorneygeneral.gov/Pages/CPD/default.aspx) (Consumer Protection Division, Office of the Attorney General)
 
@@ -101,7 +101,18 @@ Authorities: [Maryland Attorney General](https://www.marylandattorneygeneral.gov
   - Who: Covered online product providers
   - Law: Maryland Age-Appropriate Design Code Act (Kids Code), Md. Com. Law §§ 14-4801 to 14-4813, 14-4808(b), 14-4810(1) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4808&enactments=false), read 2026-12-29
   - «$2,500 per affected child for each negligent violation»
-- **Not read.** Student data privacy rules for operators of school services (Md. Educ. § 4-131) were not read in this review; anyone building for schools should read them.
+- No targeted advertising based on what the school service learned, no student profile except for a school purpose, no sale of student information, and no disclosure except in the listed cases, such as a service provider bound by contract. `us/md/md-educ-4-131-student/4-131(d)(1)-(e)`
+  - Who: Operators under a contract with a Maryland public school or school system whose site, service or app processes student information; not general audience services
+  - Law: Md. Educ. § 4-131 (student information held by school services), 4-131(d)(1), (e) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=4-131&enactments=false), read 2026-12-30
+  - «Engage in targeted advertising if the advertising is based on information, including covered information and persistent unique identifiers, that the operator has acquired because of the use of the operator’s site, service, or application»
+- Protect student information with reasonable security and delete it within a reasonable time when the school or the school system asks. `us/md/md-educ-4-131-student/4-131(c)`
+  - Who: Operators under a contract with a Maryland public school or school system whose site, service or app processes student information; not general audience services
+  - Law: Md. Educ. § 4-131 (student information held by school services), 4-131(c) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=4-131&enactments=false), read 2026-12-30
+  - «delete within a reasonable time the covered information if the public school or local school system requests deletion of the covered information»
+- Another use or disclosure, never a sale, needs a clear notice and the consent of the parent or guardian, or of the student from 18. `us/md/md-educ-4-131-student/4-131(h)`
+  - Who: Operators under a contract with a Maryland public school or school system whose site, service or app processes student information; not general audience services
+  - Law: Md. Educ. § 4-131 (student information held by school services), 4-131(h) · [official text](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=4-131&enactments=false), read 2026-12-30
+  - «Obtained the affirmative consent of the student, if the student is at least 18 years old, or the student’s parent or guardian to use or disclose the student’s covered information»
 
 ## minors-online
 
@@ -193,7 +204,7 @@ Authorities: [Maryland Attorney General](https://www.marylandattorneygeneral.gov
 
 ## data-brokers
 
-- No national rule found. Commercial Law Title 14 subtitles around data privacy read; no data broker registry found. Looked in: [1](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4701&enactments=false)
+- No national rule found. Commercial Law Title 14 subtitles around data privacy read; no data broker registry found. Looked in: [1](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4701&enactments=false).
 
 ## auto-renewal
 
@@ -316,4 +327,4 @@ Authorities: [Maryland Attorney General](https://www.marylandattorneygeneral.gov
 
 ## ai
 
-- No national rule found. Companion chatbot bill HB 952 passed the House and did not pass the Senate in 2026; no consumer chatbot statute found. Looked in: [1](https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0952?ys=2026rs)
+- No national rule found. Companion chatbot bill HB 952 passed the House and did not pass the Senate in 2026; no consumer chatbot statute found. Looked in: [1](https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0952?ys=2026rs).

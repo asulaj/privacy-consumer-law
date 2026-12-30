@@ -18,10 +18,16 @@ import pathlib
 import re
 import subprocess
 import sys
+import threading
+import time
 import unicodedata
+import urllib.parse
 
 HERE = pathlib.Path(__file__).parent
 TOPICS = json.loads((HERE / "topics.json").read_text())
+# One page at a time from each site: they are public offices, not a load test.
+ONE_BY_ONE = threading.Lock()
+TURNS = {}
 CACHE = pathlib.Path(os.environ.get("LAW_CACHE", HERE / ".cache"))
 SOURCES = {"official", "official-translation", "regulator", "court", "private-consolidated", "secondary"}
 STATUS = re.compile(r"^(in force|in force, changes \d{4}-\d{2}-\d{2}|adopted, applies \d{4}-\d{2}-\d{2}|adopted, start date not set|proposal|blocked by court|no longer in force)$")
@@ -41,15 +47,26 @@ def words(text):
 def page(url):
     CACHE.mkdir(parents=True, exist_ok=True)
     stored = CACHE / hashlib.sha256(url.encode()).hexdigest()
-    if not stored.exists():
-        temporary = stored.with_suffix("." + str(os.getpid()))
-        got = subprocess.run(
-            ["curl", "-sL", "--compressed", "--max-time", "45", "-A", "privacy-consumer-law-check/1.0", "-H", "Accept-Language: en;q=0.5",
-             "-o", str(temporary), "-w", "%{http_code}", url.split("#")[0]], capture_output=True, text=True)
-        if got.stdout != "200" or not temporary.exists():
+    host = urllib.parse.urlsplit(url).netloc
+    with ONE_BY_ONE:
+        turn = TURNS.setdefault(host, threading.Lock())
+    with turn:
+        for wait in (0, 15, 45):
+            if stored.exists():
+                break
+            time.sleep(wait)
+            temporary = stored.with_suffix("." + str(os.getpid()))
+            got = subprocess.run(
+                ["curl", "-sL", "--compressed", "--max-time", "90", "-A", "privacy-consumer-law-check/1.0", "-H", "Accept-Language: en;q=0.5",
+                 "-o", str(temporary), "-w", "%{http_code}", url.split("#")[0]], capture_output=True, text=True)
+            if got.returncode == 0 and got.stdout == "200" and temporary.exists():
+                temporary.replace(stored)
+                break
             temporary.unlink(missing_ok=True)
-            return None, "HTTP " + (got.stdout or "000")
-        temporary.replace(stored)
+            if got.returncode == 0 and got.stdout not in ("429", "502", "503", "504", "522"):
+                break
+    if not stored.exists():
+        return None, "HTTP " + (got.stdout or "000")
     body = stored.read_bytes()
     if body[:5] == b"%PDF-":
         import pypdf
@@ -147,6 +164,8 @@ def structure(data, group):
             problems.append(f"{where}: bad source «{item.get('source')}»")
         if len(words(item.get("quote", ""))) < 25:
             problems.append(f"{where}: quote too short to prove anything")
+        if "web.archive.org" in item.get("url", "") and item.get("source") == "official":
+            problems.append(f"{where}: an archived copy is not the official page, use private-consolidated")
         if len(item.get("quote", "")) > 500:
             problems.append(f"{where}: quote longer than 500 characters")
         if item.get("read", "") > today:
@@ -157,6 +176,8 @@ def structure(data, group):
     for key, fields in (("none_found", ("topic", "looked_in", "note")), ("not_read", ("topic", "tried", "why"))):
         for number, item in enumerate(data.get(key, [])):
             problems += [f"{key}[{number}]: missing {field}" for field in fields if not item.get(field)]
+            if not isinstance(item.get(fields[1]), list):
+                problems.append(f"{key}[{number}]: {fields[1]} must be a list, one place each")
             seen.add(item.get("topic"))
     if group in TOPICS:
         problems += [f"topic not covered: {topic}" for topic in TOPICS[group] if topic not in seen]

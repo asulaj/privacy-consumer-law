@@ -1,0 +1,20 @@
+name: A rule is missing
+description: A country, a state or an act has a duty that is not here.
+labels: [law]
+body:
+  - type: input
+    id: place
+    attributes:
+      label: Country, state or act
+    validations: {required: true}
+  - type: textarea
+    id: duty
+    attributes:
+      label: What the law asks, and of whom
+    validations: {required: true}
+  - type: textarea
+    id: source
+    attributes:
+      label: Official source
+      description: The link, the article and the exact words.
+    validations: {required: true}

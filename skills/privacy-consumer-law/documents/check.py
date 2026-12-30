@@ -249,7 +249,7 @@ def about(paper, facts, scan):
     language = paper.head.get("language", "")[:2].lower()
     for place in [one for one in facts.get("countries", []) if one in SPOKEN and spec["for_public"]]:
         if language and language not in SPOKEN[place].split():
-            out.append(("READ", f"The text is in «{language}», and in {place} people read {' or '.join(SPOKEN[place].split())}. Translate it before publishing: `rules.py language --in {place.lower()}` says where the law asks for it."))
+            out.append(("READ", f"The text is in «{language}», and in {place} people read {' or '.join('«' + one + '»' for one in SPOKEN[place].split())}. Translate it before publishing: `rules.py language --in {place.lower()}` says where the law asks for it."))
     for section in [one for one in spec["sections"] if one.get("official")]:
         body, _ = paper.section(section["id"])
         if body is not None and language in OFFICIAL:

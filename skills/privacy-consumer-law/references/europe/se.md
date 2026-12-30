@@ -146,7 +146,7 @@ Authorities: [Integritetsskyddsmyndigheten (IMY)](https://www.imy.se/) (data pro
 
 ## deceased
 
-- No national rule found. Neither the act nor the ordinance gives rules on data of the dead; GDPR recital 27 leaves them outside. Looked in: [1](https://data.riksdagen.se/dokument/sfs-2018-218.text), [2](https://data.riksdagen.se/dokument/sfs-2018-219.text)
+- No national rule found. Neither the act nor the ordinance gives rules on data of the dead; GDPR recital 27 leaves them outside. Looked in: [1](https://data.riksdagen.se/dokument/sfs-2018-218.text); [2](https://data.riksdagen.se/dokument/sfs-2018-219.text).
 
 ## privacy-sanctions
 
@@ -403,7 +403,7 @@ Authorities: [Integritetsskyddsmyndigheten (IMY)](https://www.imy.se/) (data pro
 
 ## language
 
-- No national rule found. No general rule found requiring Swedish for consumer terms or information in the distance, marketing or price acts; information must be clear and comprehensible. Product-specific labelling rules not surveyed. Språklagen not read. Looked in: [1](https://data.riksdagen.se/dokument/sfs-2005-59.text), [2](https://data.riksdagen.se/dokument/sfs-2008-486.text)
+- No national rule found. No general rule found requiring Swedish for consumer terms or information in the distance, marketing or price acts; information must be clear and comprehensible. Product-specific labelling rules not surveyed. Språklagen not read. Looked in: [1](https://data.riksdagen.se/dokument/sfs-2005-59.text); [2](https://data.riksdagen.se/dokument/sfs-2008-486.text).
 
 ## imprint
 

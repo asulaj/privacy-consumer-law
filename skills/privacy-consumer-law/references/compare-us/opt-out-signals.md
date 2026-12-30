@@ -6,7 +6,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 
 | Place | Rule | Who | Article |
 |---|---|---|---|
-| [Alabama](../us/al.md) | The opt-out section says that where a preference signal conflicts with a program or setting, the signal wins, though the business may ask the consumer to confirm. **[adopted, applies 2027-05-01]** | Controllers | Sec. 6(c)(1) |
+| [Alabama](../us/al.md) | The privacy act has no clear duty to honour browser signals such as Global Privacy Control. It only says that if an opt-out signal sent under the section conflicts with a setting or loyalty program, the signal wins, and the business may ask the consumer to confirm. **[adopted, applies 2027-05-01]** | Controllers | Sec. 6(c)(1) |
 | [Alaska](../us/ak.md) | no national rule found | | |
 | [Arizona](../us/az.md) | no national rule found | | |
 | [Arkansas](../us/ar.md) | no national rule found | | |
@@ -42,12 +42,12 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Mississippi](../us/ms.md) | no national rule found | | |
 | [Missouri](../us/mo.md) | no national rule found | | |
 | [Montana](../us/mt.md) | Since 1 January 2025, honour browser or device opt-out preference signals for targeted advertising and sale. | Controllers within the thresholds | 30-14-2809(3)(b) |
-| [Nebraska](../us/ne.md) | Honour an opt-out sent by a browser setting, extension or device setting acting as authorised agent, if identity and authority can be verified; exceptions include not processing similar requests for other states' laws. | controllers | 87-1111(5) |
+| [Nebraska](../us/ne.md) | Honour a browser or device signal opting out of targeted ads or sale if identity and agent authority can be verified. Not required if the request is unclear, residence cannot be verified, you cannot process it, or you process no such requests for other states' laws. | controllers | 87-1111(5) |
 | [Nebraska](../us/ne.md) | The signal technology must need the consumer's own affirmative choice, not a default. | controllers | 87-1111(6) |
 | [Nevada](../us/nv.md) | no national rule found | | |
 | [New Hampshire](../us/nh.md) | If you sell data or target ads: put a clear opt-out link on the website, and since 1 January 2025 honour browser or device opt-out preference signals. | controllers over the 507-H:2 thresholds | 507-H:6 V(a) |
 | [New Hampshire](../us/nh.md) | A signal overrides a conflicting loyalty or privacy setting; you may tell the consumer and ask them to confirm participation. | controllers over the 507-H:2 thresholds | 507-H:6 V(a)(2) |
-| [New Jersey](../us/nj.md) | Since six months after the start date, honour a user-chosen universal opt-out mechanism. | Controllers doing targeted ads or sales | s 8(b)(1) |
+| [New Jersey](../us/nj.md) | Since 15 July 2025, honour a user-chosen universal opt-out mechanism for targeted advertising and sale. | Controllers doing targeted ads or sales | s 8(b)(1) |
 | [New Mexico](../us/nm.md) | no national rule found | | |
 | [New York](../us/ny.md) | A clear device signal that the user is a minor, or that consent is refused, must be honoured. Unclear signals are not followed; ask for informed consent instead. | Services with minor users | s 899-ii |
 | [North Carolina](../us/nc.md) | no national rule found | | |

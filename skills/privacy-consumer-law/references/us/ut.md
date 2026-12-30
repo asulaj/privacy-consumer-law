@@ -140,7 +140,7 @@ Authorities: [Utah Division of Consumer Protection](https://dcp.utah.gov/) (cons
   - Law: App Store Accountability Act, 13-76, 13-76-401, 13-76-402 · [official text](https://le.utah.gov/xcode/Title13/Chapter76/C13-76_2025050720250507.xml), read 2026-12-29
   - «the court shall award a prevailing parent: the greater of: actual damages; or $1,000 for each violation»
   - Note: 2026 c 157 removed attorney general enforcement and moved the date from 2026 to 2027.
-- **Not read.** Court status of 78B-3 (algorithmic harm, adult-content age checks) and of the Digital Choice Act was not checked; the CourtListener search refused (401).
+- **Not read.** Court status of 78B-3 (algorithmic harm, adult-content age checks) and of the Digital Choice Act was not checked; the CourtListener search refused (401). Tried: [1](https://www.courtlistener.com/api/rest/v4/search/); WebSearch.
 - *Opinion, not law.* With attorney general enforcement removed, does the App Store Accountability Act still matter to developers? Maki DePalo (Alston & Bird, 2026-04-27): Yes: the constitutional suit was dropped as moot, the start moved to May 2027, and the private right of action remains a significant exposure for app stores and developers. [Challenge to Utah's App Store Accountability Act Voluntarily Dismissed Following Statutory Amendments](https://www.alstonprivacy.com/challenge-to-utahs-app-store-accountability-act-voluntarily-dismissed-following-statutory-amendments/)
 
 ## contract-capacity
@@ -178,7 +178,7 @@ Authorities: [Utah Division of Consumer Protection](https://dcp.utah.gov/) (cons
 
 ## opt-out-signals
 
-- No national rule found. The privacy act read in full: no duty to honour a universal opt-out signal such as Global Privacy Control. Looked in: [1](https://le.utah.gov/xcode/Title13/Chapter61/C13-61_2022050420231231.xml)
+- No national rule found. The privacy act read in full: no duty to honour a universal opt-out signal such as Global Privacy Control. Looked in: [1](https://le.utah.gov/xcode/Title13/Chapter61/C13-61_2022050420231231.xml).
 
 ## breach
 
@@ -217,7 +217,7 @@ Authorities: [Utah Division of Consumer Protection](https://dcp.utah.gov/) (cons
 
 ## data-brokers
 
-- No national rule found. No data broker registration chapter in the Title 13 chapter list on 2026-12-29. Looked in: [1](https://le.utah.gov/xcode/Title13/C13_1800010118000101.html)
+- No national rule found. No data broker registration chapter in the Title 13 chapter list on 2026-12-29. Looked in: [1](https://le.utah.gov/xcode/Title13/C13_1800010118000101.html).
 
 ## auto-renewal
 

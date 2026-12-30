@@ -326,7 +326,7 @@ Authorities: [Office of the Attorney General of Texas, Consumer Protection Divis
 
 ## auto-renewal
 
-- No national rule found. No general consumer automatic-renewal statute found: S.B. 838 (2025), which would have created one, is shown only as introduced, and ch. 17 has no renewal rule. Health spa and other sector contracts have their own rules; federal ROSCA applies. Looked in: [1](https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00838I.htm), [2](https://tcss.legis.texas.gov/resources/BC/htm/BC.17.htm)
+- No national rule found. No general consumer automatic-renewal statute found: S.B. 838 (2025), which would have created one, is shown only as introduced, and ch. 17 has no renewal rule. Health spa and other sector contracts have their own rules; federal ROSCA applies. Looked in: [1](https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00838I.htm); [2](https://tcss.legis.texas.gov/resources/BC/htm/BC.17.htm).
 
 ## memberships
 

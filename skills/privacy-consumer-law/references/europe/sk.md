@@ -101,7 +101,7 @@ Authorities: [Úrad na ochranu osobných údajov Slovenskej republiky](https://d
 
 ## dpia-list
 
-- **Not read.** The Office's page shows only an introduction; no list items or file are linked, and the EDPB opinion link it gives returns 404. Decree 158/2018 is a procedure decree, repealed from 2027.
+- **Not read.** The Office's page shows only an introduction; no list items or file are linked, and the EDPB opinion link it gives returns 404. Decree 158/2018 is a procedure decree, repealed from 2027. Tried: [1](https://dataprotection.gov.sk/sk/aktuality/zoznam-spracovatelskych-operacii-ktore-podliehaju-poziadavke-posudenie-vplyvu.html); [2](https://static.slov-lex.sk/static/SK/ZZ/2018/158/20180615.html); [3](https://edpb.europa.eu/our-work-tools/our-documents/opinion-board-art-64/opinion-212018-slovakia-sas-dpia-list_en).
 
 ## employees
 
@@ -469,7 +469,7 @@ Authorities: [Úrad na ochranu osobných údajov Slovenskej republiky](https://d
 
 ## memberships
 
-- No national rule found. No gym, sport-club or course-specific statute found in the consumer act or Civil Code; the general consumer and unfair-term rules apply. Looked in: [1](https://static.slov-lex.sk/static/SK/ZZ/2024/108/20260927.html), [2](https://static.slov-lex.sk/static/SK/ZZ/1964/40/20260731.html)
+- No national rule found. No gym, sport-club or course-specific statute found in the consumer act or Civil Code; the general consumer and unfair-term rules apply. Looked in: [1](https://static.slov-lex.sk/static/SK/ZZ/2024/108/20260927.html); [2](https://static.slov-lex.sk/static/SK/ZZ/1964/40/20260731.html).
 
 ## sector-duties
 

@@ -165,8 +165,8 @@ class Documents(unittest.TestCase):
         self.assertTrue(any(level == "FILL" and "nobody knows country" in words for level, words in check.about_facts(facts, None)))
 
     def test_the_wrong_language(self):
-        self.assertTrue(any("people read it" in words for level, words in self.judge(paper()) if level == "READ"))
-        self.assertFalse(any("people read it" in words for level, words in self.judge(paper(head={"language": "it"})) if level == "READ"))
+        self.assertTrue(any("people read «it»" in words for level, words in self.judge(paper()) if level == "READ"))
+        self.assertFalse(any("people read «it»" in words for level, words in self.judge(paper(head={"language": "it"})) if level == "READ"))
 
     def test_the_official_form_is_not_rewritten(self):
         for language in ("en", "it", "bg"):

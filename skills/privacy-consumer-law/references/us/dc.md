@@ -22,11 +22,11 @@ Authorities: [Office of the Attorney General for the District of Columbia](https
 
 ## comprehensive-privacy
 
-- No national rule found. No comprehensive privacy chapter in Title 28 or 28A. A secondary search showed health data bills pending but not enacted. Looked in: [1](https://code.dccouncil.gov/us/dc/council/code/titles/28), [2](https://code.dccouncil.gov/us/dc/council/code/titles/28A)
+- No national rule found. No comprehensive privacy chapter in Title 28 or 28A. A secondary search showed health data bills pending but not enacted. Looked in: [1](https://code.dccouncil.gov/us/dc/council/code/titles/28); [2](https://code.dccouncil.gov/us/dc/council/code/titles/28A).
 
 ## sensitive-data
 
-- No national rule found. No consent statute for sensitive or consumer health data found; medical and biometric data are covered by the breach and security law. Looked in: [1](https://code.dccouncil.gov/us/dc/council/code/titles/28), [2](https://code.dccouncil.gov/us/dc/council/code/titles/28/chapters/38/index.full.html)
+- No national rule found. No consent statute for sensitive or consumer health data found; medical and biometric data are covered by the breach and security law. Looked in: [1](https://code.dccouncil.gov/us/dc/council/code/titles/28); [2](https://code.dccouncil.gov/us/dc/council/code/titles/28/chapters/38/index.full.html).
 
 ## minors-privacy
 
@@ -41,7 +41,7 @@ Authorities: [Office of the Attorney General for the District of Columbia](https
 
 ## minors-online
 
-- No national rule found. No social media, app store, age verification or design code law found in the titles read or in a web search for 2026 acts. Looked in: [1](https://code.dccouncil.gov/us/dc/council/code/titles/28), [2](https://code.dccouncil.gov/us/dc/council/code/titles/38/chapters/8B/index.full.html)
+- No national rule found. No social media, app store, age verification or design code law found in the titles read or in a web search for 2026 acts. Looked in: [1](https://code.dccouncil.gov/us/dc/council/code/titles/28); [2](https://code.dccouncil.gov/us/dc/council/code/titles/38/chapters/8B/index.full.html).
 
 ## contract-capacity
 
@@ -53,7 +53,7 @@ Authorities: [Office of the Attorney General for the District of Columbia](https
 
 ## biometrics
 
-- No national rule found. No biometric consent or retention law; biometric data appears only in breach and security rules. Looked in: [1](https://code.dccouncil.gov/us/dc/council/code/titles/28), [2](https://code.dccouncil.gov/us/dc/council/code/titles/28/chapters/38/index.full.html)
+- No national rule found. No biometric consent or retention law; biometric data appears only in breach and security rules. Looked in: [1](https://code.dccouncil.gov/us/dc/council/code/titles/28); [2](https://code.dccouncil.gov/us/dc/council/code/titles/28/chapters/38/index.full.html).
 
 ## assessments-officer
 
@@ -64,7 +64,7 @@ Authorities: [Office of the Attorney General for the District of Columbia](https
 
 ## opt-out-signals
 
-- No national rule found. No duty to honour browser opt-out signals. Looked in: [1](https://code.dccouncil.gov/us/dc/council/code/titles/28), [2](https://code.dccouncil.gov/us/dc/council/code/titles/28/chapters/39/index.full.html)
+- No national rule found. No duty to honour browser opt-out signals. Looked in: [1](https://code.dccouncil.gov/us/dc/council/code/titles/28); [2](https://code.dccouncil.gov/us/dc/council/code/titles/28/chapters/39/index.full.html).
 
 ## breach
 
@@ -110,7 +110,7 @@ Authorities: [Office of the Attorney General for the District of Columbia](https
 
 ## data-brokers
 
-- No national rule found. No data broker registration chapter. Looked in: [1](https://code.dccouncil.gov/us/dc/council/code/titles/28), [2](https://code.dccouncil.gov/us/dc/council/code/titles/28/chapters/38/index.full.html)
+- No national rule found. No data broker registration chapter. Looked in: [1](https://code.dccouncil.gov/us/dc/council/code/titles/28); [2](https://code.dccouncil.gov/us/dc/council/code/titles/28/chapters/38/index.full.html).
 
 ## auto-renewal
 
@@ -238,4 +238,4 @@ Authorities: [Office of the Attorney General for the District of Columbia](https
 
 ## ai
 
-- No national rule found. No AI or chatbot statute found. The 2027 ticket law bans surveillance-based pricing for tickets (see pricing). Looked in: [1](https://code.dccouncil.gov/us/dc/council/code/titles/28), [2](https://code.dccouncil.gov/us/dc/council/laws/26-181)
+- No national rule found. No AI or chatbot statute found. The 2027 ticket law bans surveillance-based pricing for tickets (see pricing). Looked in: [1](https://code.dccouncil.gov/us/dc/council/code/titles/28); [2](https://code.dccouncil.gov/us/dc/council/laws/26-181).

@@ -11,10 +11,10 @@
  ],
  "summary": [
   "The privacy act reaches only large businesses: over $25 million revenue and 175,000 residents (or 25,000 plus majority revenue from selling data).",
-  "A NIST Privacy Framework programme is an affirmative defence; the 60-day cure never expires.",
-  "Under-18s need parental consent for a new social media account.",
-  "Breach notice within 45 days.",
-  "The ELVIS Act protects voice and likeness, including AI-simulated voice."
+  "Gyms: 3-day cancellation (7 if financed), $25,000 bond per club; class-based studios such as yoga and dance fall outside the health club act.",
+  "Renewals: affirmative consent, online cancellation, refund within 7 days if consent was missing.",
+  "Under-18s need parental consent for a new social media account; the court challenge has not blocked it.",
+  "Breach notice within 45 days; texts count for do-not-call."
  ],
  "entries": [
   {
@@ -288,7 +288,7 @@
    "url": "https://www.capitol.tn.gov/Bills/113/Amend/SA0929.pdf",
    "quote": "A social media company shall prohibit a minor from becoming an account holder unless the social media company has the express consent of the minor's parent",
    "read": "2026-12-29",
-   "note": "NetChoice v. Skrmetti: on 28 August 2026 the Sixth Circuit (No. 25-5660) vacated the denial of a preliminary injunction and sent the motion back to the district court; no order blocking the Act was opened. Read in the legislature's enacted bill or adopted amendment text; the free codified Code (Lexis) needs a script and accepted terms, so later amendments were not checked."
+   "note": "NetChoice v. Skrmetti: the Sixth Circuit vacated the denial of a preliminary injunction on 28 August 2026; on 27 October 2026 the district court denied that motion as moot, without prejudice to a new one. No order blocking the Act was found (docket not followed after that date). Effective 1 January 2025. Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
   },
   {
    "topic": "minors-online",
@@ -301,7 +301,7 @@
    "url": "https://www.capitol.tn.gov/Bills/113/Amend/SA0929.pdf",
    "quote": "Known or reasonably believed by a social media platform to be under eighteen (18) years of age;",
    "read": "2026-12-29",
-   "note": "NetChoice v. Skrmetti: on 28 August 2026 the Sixth Circuit (No. 25-5660) vacated the denial of a preliminary injunction and sent the motion back to the district court; no order blocking the Act was opened. Read in the legislature's enacted bill or adopted amendment text; the free codified Code (Lexis) needs a script and accepted terms, so later amendments were not checked."
+   "note": "NetChoice v. Skrmetti: the Sixth Circuit vacated the denial of a preliminary injunction on 28 August 2026; on 27 October 2026 the district court denied that motion as moot, without prejudice to a new one. No order blocking the Act was found (docket not followed after that date). Effective 1 January 2025. Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
   },
   {
    "topic": "minors-online",
@@ -314,7 +314,7 @@
    "url": "https://www.capitol.tn.gov/Bills/113/Amend/HA0668.pdf",
    "quote": "Such means must include options for the parent to view privacy settings on the account, set daily time restrictions, and implement breaks",
    "read": "2026-12-29",
-   "note": "NetChoice v. Skrmetti: on 28 August 2026 the Sixth Circuit (No. 25-5660) vacated the denial of a preliminary injunction and sent the motion back to the district court; no order blocking the Act was opened. Read in the legislature's enacted bill or adopted amendment text; the free codified Code (Lexis) needs a script and accepted terms, so later amendments were not checked."
+   "note": "NetChoice v. Skrmetti: the Sixth Circuit vacated the denial of a preliminary injunction on 28 August 2026; on 27 October 2026 the district court denied that motion as moot, without prejudice to a new one. No order blocking the Act was found (docket not followed after that date). Effective 1 January 2025. Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
   },
   {
    "topic": "minors-privacy",
@@ -327,7 +327,7 @@
    "url": "https://www.capitol.tn.gov/Bills/113/Amend/HA0668.pdf",
    "quote": "A social media company or third party shall not retain personally identifying information that was used to verify age or parental consent.",
    "read": "2026-12-29",
-   "note": "NetChoice v. Skrmetti: on 28 August 2026 the Sixth Circuit (No. 25-5660) vacated the denial of a preliminary injunction and sent the motion back to the district court; no order blocking the Act was opened. Read in the legislature's enacted bill or adopted amendment text; the free codified Code (Lexis) needs a script and accepted terms, so later amendments were not checked."
+   "note": "NetChoice v. Skrmetti: the Sixth Circuit vacated the denial of a preliminary injunction on 28 August 2026; on 27 October 2026 the district court denied that motion as moot, without prejudice to a new one. No order blocking the Act was found (docket not followed after that date). Effective 1 January 2025. Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
   },
   {
    "topic": "minors-online",
@@ -340,111 +340,111 @@
    "url": "https://www.capitol.tn.gov/Bills/113/Amend/HA0668.pdf",
    "quote": "the attorney general and reporter may recover the penalties and other relief authorized under § 47-18-108.",
    "read": "2026-12-29",
-   "note": "NetChoice v. Skrmetti: on 28 August 2026 the Sixth Circuit (No. 25-5660) vacated the denial of a preliminary injunction and sent the motion back to the district court; no order blocking the Act was opened. Read in the legislature's enacted bill or adopted amendment text; the free codified Code (Lexis) needs a script and accepted terms, so later amendments were not checked."
+   "note": "NetChoice v. Skrmetti: the Sixth Circuit vacated the denial of a preliminary injunction on 28 August 2026; on 27 October 2026 the district court denied that motion as moot, without prejudice to a new one. No order blocking the Act was found (docket not followed after that date). Effective 1 January 2025. Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
   },
   {
    "topic": "minors-online",
    "rule": "Sites with one third or more content harmful to minors must age-verify (18) each visit, re-verify after sessions of at most 60 minutes; violation is a Class C felony plus damages.",
    "applies_to": "Commercial and individual publishers of such sites",
-   "law": "Protect Tennessee Minors Act (Public Chapter 1021 of 2024), Tenn. Code Title 39, Chapter 17, Part 9",
-   "article": "Section 1(c)",
+   "law": "Protect Tennessee Minors Act (Public Chapter 1021 of 2024, amended by Public Chapter 405 of 2025), Tenn. Code 39-17-912",
+   "article": "39-17-912(c)",
    "status": "in force",
    "source": "official",
    "url": "https://www.capitol.tn.gov/Bills/113/Amend/SA0935.pdf",
    "quote": "Verify, using a reasonable age-verification method, the age of each active user attempting to access its website",
    "read": "2026-12-29",
-   "note": "Effective 1 January 2025. Challenges in court were not checked. Read in the legislature's enacted bill or adopted amendment text; the free codified Code (Lexis) needs a script and accepted terms, so later amendments were not checked."
+   "note": "Effective 1 January 2025; Public Chapter 405 of 2025 (effective 8 May 2025) deleted the act's own definition of \"content harmful to minors\" (39-17-912(b)(5)). Free Speech Coalition v. Skrmetti is pending; secondary trackers report the 2024 injunction was stayed in January 2025 and later vacated (not checked on the docket). Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
   },
   {
    "topic": "minors-privacy",
    "rule": "Keep seven years of anonymised verification data but no identifying data after access.",
    "applies_to": "Sites and age-check vendors",
-   "law": "Protect Tennessee Minors Act (Public Chapter 1021 of 2024)",
-   "article": "Section 1(d)",
+   "law": "Protect Tennessee Minors Act (Public Chapter 1021 of 2024, amended by Public Chapter 405 of 2025), Tenn. Code 39-17-912",
+   "article": "39-17-912(d)",
    "status": "in force",
    "source": "official",
    "url": "https://www.capitol.tn.gov/Bills/113/Amend/SA0935.pdf",
    "quote": "Not retain any personally identifying information of the active user after access to the content harmful to minors has been granted.",
    "read": "2026-12-29",
-   "note": "Read in the legislature's enacted bill or adopted amendment text; the free codified Code (Lexis) needs a script and accepted terms, so later amendments were not checked."
+   "note": "Effective 1 January 2025; Public Chapter 405 of 2025 (effective 8 May 2025) deleted the act's own definition of \"content harmful to minors\" (39-17-912(b)(5)). Free Speech Coalition v. Skrmetti is pending; secondary trackers report the 2024 injunction was stayed in January 2025 and later vacated (not checked on the docket). Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
   },
   {
    "topic": "auto-renewal",
    "rule": "Show renewal terms clearly next to the consent request before fulfilment; for free trials state the later price.",
    "applies_to": "Businesses offering renewals to Tennessee consumers",
-   "law": "Automatic renewal and continuous service, Tenn. Code 47-18-133 (Public Chapter 803 of 2022)",
+   "law": "Automatic renewal and continuous service, Tenn. Code 47-18-133 (Public Chapters 803 of 2022, 58 of 2023, 835 of 2024)",
    "article": "47-18-133(a)(1)",
    "status": "in force",
    "source": "official",
    "url": "https://capitol.tn.gov/Bills/112/Bill/SB2279.pdf",
    "quote": "Present the automatic renewal offer terms or continuous service offer terms in a clear and conspicuous manner before the subscription or purchasing agreement is fulfilled",
    "read": "2026-12-29",
-   "note": "Effective 1 January 2023. Later amendments (reported as Public Chapter 58 of 2023 and 835 of 2024, which may change consent and reminder rules) could not be opened: the Secretary of State's site refused (403). Check the current text. Read in the legislature's enacted bill or adopted amendment text; the free codified Code (Lexis) needs a script and accepted terms, so later amendments were not checked."
+   "note": "Effective 1 January 2023; applies to offers made or agreements entered into or renewed from then. Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
   },
   {
    "topic": "auto-renewal",
-   "rule": "Get affirmative consent to the renewal terms before charging.",
+   "rule": "Get the consumer's affirmative consent (a clear, freely given, specific, informed, unambiguous act) to the renewal terms, including promotional-price terms, before charging.",
    "applies_to": "Same",
-   "law": "Automatic renewal and continuous service, Tenn. Code 47-18-133 (Public Chapter 803 of 2022)",
-   "article": "47-18-133(a)(2)",
+   "law": "Automatic renewal and continuous service, Tenn. Code 47-18-133 (Public Chapters 803 of 2022, 58 of 2023, 835 of 2024)",
+   "article": "47-18-133(a)(2)(A)",
    "status": "in force",
    "source": "official",
-   "url": "https://capitol.tn.gov/Bills/112/Bill/SB2279.pdf",
-   "quote": "before charging the consumer's credit or debit card, or the consumer's account with a third party, for an automatic renewal offer or continuous service offer",
+   "url": "https://www.capitol.tn.gov/Bills/113/Bill/SB1894.pdf",
+   "quote": "Obtain the consumer's affirmative consent to the agreement containing the automatic renewal offer terms or continuous service offer terms, including the terms of an automatic renewal offer or continuous service offer that is made at a promotional",
    "read": "2026-12-29",
-   "note": "Effective 1 January 2023. Later amendments (reported as Public Chapter 58 of 2023 and 835 of 2024, which may change consent and reminder rules) could not be opened: the Secretary of State's site refused (403). Check the current text. Read in the legislature's enacted bill or adopted amendment text; the free codified Code (Lexis) needs a script and accepted terms, so later amendments were not checked."
+   "note": "Public Chapter 835 of 2024, effective 1 July 2024, agreements entered into, renewed or modified from then. Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
   },
   {
    "topic": "auto-renewal",
    "rule": "Send a retainable acknowledgment with terms and cancellation method; with a free trial or gift allow cancellation before payment.",
    "applies_to": "Same",
-   "law": "Automatic renewal and continuous service, Tenn. Code 47-18-133 (Public Chapter 803 of 2022)",
+   "law": "Automatic renewal and continuous service, Tenn. Code 47-18-133 (Public Chapters 803 of 2022, 58 of 2023, 835 of 2024)",
    "article": "47-18-133(a)(3)",
    "status": "in force",
    "source": "official",
    "url": "https://capitol.tn.gov/Bills/112/Bill/SB2279.pdf",
    "quote": "the business shall also disclose in the acknowledgment how to cancel, and allow the consumer to cancel, the automatic renewal or continuous service before the consumer pays for the goods or services.",
    "read": "2026-12-29",
-   "note": "Effective 1 January 2023. Later amendments (reported as Public Chapter 58 of 2023 and 835 of 2024, which may change consent and reminder rules) could not be opened: the Secretary of State's site refused (403). Check the current text. Read in the legislature's enacted bill or adopted amendment text; the free codified Code (Lexis) needs a script and accepted terms, so later amendments were not checked."
+   "note": "Effective 1 January 2023; applies to offers made or agreements entered into or renewed from then. Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
   },
   {
    "topic": "auto-renewal",
    "rule": "Online sign-up must allow cancellation entirely online.",
    "applies_to": "Online sellers",
-   "law": "Automatic renewal and continuous service, Tenn. Code 47-18-133 (Public Chapter 803 of 2022)",
+   "law": "Automatic renewal and continuous service, Tenn. Code 47-18-133 (Public Chapters 803 of 2022, 58 of 2023, 835 of 2024)",
    "article": "47-18-133(c)",
    "status": "in force",
    "source": "official",
    "url": "https://capitol.tn.gov/Bills/112/Bill/SB2279.pdf",
    "quote": "shall allow the consumer to terminate the automatic renewal or continuous service exclusively online, which may include a termination email formatted and provided by the business",
    "read": "2026-12-29",
-   "note": "Effective 1 January 2023. Later amendments (reported as Public Chapter 58 of 2023 and 835 of 2024, which may change consent and reminder rules) could not be opened: the Secretary of State's site refused (403). Check the current text. Read in the legislature's enacted bill or adopted amendment text; the free codified Code (Lexis) needs a script and accepted terms, so later amendments were not checked."
+   "note": "Effective 1 January 2023; applies to offers made or agreements entered into or renewed from then. Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
   },
   {
    "topic": "auto-renewal",
    "rule": "Give clear notice of material changes with how to cancel.",
    "applies_to": "Same",
-   "law": "Automatic renewal and continuous service, Tenn. Code 47-18-133 (Public Chapter 803 of 2022)",
+   "law": "Automatic renewal and continuous service, Tenn. Code 47-18-133 (Public Chapters 803 of 2022, 58 of 2023, 835 of 2024)",
    "article": "47-18-133(d)",
    "status": "in force",
    "source": "official",
    "url": "https://capitol.tn.gov/Bills/112/Bill/SB2279.pdf",
    "quote": "In the event of a material change in the terms of the automatic renewal or continuous service that has been accepted by a consumer in this state",
    "read": "2026-12-29",
-   "note": "Effective 1 January 2023. Later amendments (reported as Public Chapter 58 of 2023 and 835 of 2024, which may change consent and reminder rules) could not be opened: the Secretary of State's site refused (403). Check the current text. Read in the legislature's enacted bill or adopted amendment text; the free codified Code (Lexis) needs a script and accepted terms, so later amendments were not checked."
+   "note": "Effective 1 January 2023; applies to offers made or agreements entered into or renewed from then. Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
   },
   {
    "topic": "auto-renewal",
-   "rule": "Exempt: insured banks and credit unions, financial licensees, franchised or utility-commission services, FCC or FERC regulated businesses, insurance licensees.",
+   "rule": "Exempt: insured banks and credit unions, financial-institution licensees, franchised or utility-commission services, FCC or FERC regulated businesses, insurance licensees and their affiliates, and service contract providers.",
    "applies_to": "Listed businesses",
-   "law": "Automatic renewal and continuous service, Tenn. Code 47-18-133 (Public Chapter 803 of 2022)",
-   "article": "47-18-133(e) (added by amendment HA0512)",
+   "law": "Automatic renewal and continuous service, Tenn. Code 47-18-133 (Public Chapters 803 of 2022, 58 of 2023, 835 of 2024)",
+   "article": "47-18-133(e)",
    "status": "in force",
    "source": "official",
-   "url": "https://www.capitol.tn.gov/Bills/112/Amend/HA0512.pdf",
-   "quote": "An individual or business, or an affiliate of the individual or business, regulated by the Tennessee public utilities commission, the federal communications commission, or the federal energy regulatory commission;",
+   "url": "https://www.capitol.tn.gov/Bills/113/Bill/HB0136.pdf",
+   "quote": "(6) A business licensed under title 56 or an affiliate of the business; or (7) A person or entity providing service contracts as defined in § 56-2-126",
    "read": "2026-12-29",
-   "note": "Effective 1 January 2023. Later amendments (reported as Public Chapter 58 of 2023 and 835 of 2024, which may change consent and reminder rules) could not be opened: the Secretary of State's site refused (403). Check the current text. Read in the legislature's enacted bill or adopted amendment text; the free codified Code (Lexis) needs a script and accepted terms, so later amendments were not checked."
+   "note": "Items (1)-(5) come from amendment HA0512 (2022); (6)-(7) from Public Chapter 58 of 2023, effective 1 January 2024."
   },
   {
    "topic": "ai",
@@ -497,6 +497,412 @@
    "quote": "without such individual's prior consent, or, in the case of a minor, the prior consent of such minor's parent or legal guardian",
    "read": "2026-12-29",
    "note": "Read in the legislature's enacted bill or adopted amendment text; the free codified Code (Lexis) needs a script and accepted terms, so later amendments were not checked."
+  },
+  {
+   "topic": "auto-renewal",
+   "rule": "If the renewal charge falls more than 60 days after consent, the company with the direct billing relationship must give a clear notice of when it will charge.",
+   "applies_to": "The entity that bills the consumer",
+   "law": "Automatic renewal and continuous service, Tenn. Code 47-18-133 (Public Chapters 803 of 2022, 58 of 2023, 835 of 2024)",
+   "article": "47-18-133(a)(2)(B)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.capitol.tn.gov/Bills/113/Amend/HA1028.pdf",
+   "quote": "If the automatic renewal will occur more than sixty (60) days after affirmative consent is obtained in accordance with subdivision (a)(2)(A), the entity with the direct billing relationship with the consumer must provide a clear and conspicuous notice",
+   "read": "2026-12-29",
+   "note": "Effective 1 July 2024. Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
+  },
+  {
+   "topic": "auto-renewal",
+   "rule": "Charge without that affirmative consent and you must refund it if the consumer asks within 7 days of the charge.",
+   "applies_to": "Businesses offering renewals",
+   "law": "Automatic renewal and continuous service, Tenn. Code 47-18-133 (Public Chapters 803 of 2022, 58 of 2023, 835 of 2024)",
+   "article": "47-18-133 (refund subsection added by Public Chapter 835)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.capitol.tn.gov/Bills/113/Bill/SB1894.pdf",
+   "quote": "then the business shall refund the charge to the consumer, upon request by the consumer submitted within seven (7) days",
+   "read": "2026-12-29",
+   "note": "Effective 1 July 2024. Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
+  },
+  {
+   "topic": "auto-renewal",
+   "rule": "Offer an easy, timely, cost-effective way to cancel (toll-free number, email, postal address if you bill directly, or similar) and describe it in the acknowledgment.",
+   "applies_to": "Businesses offering renewals",
+   "law": "Automatic renewal and continuous service, Tenn. Code 47-18-133 (Public Chapters 803 of 2022, 58 of 2023, 835 of 2024)",
+   "article": "47-18-133(b)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://capitol.tn.gov/Bills/112/Bill/SB2279.pdf",
+   "quote": "or another cost-effective, timely, and easy-to-use mechanism for cancellation that must be described in the acknowledgment",
+   "read": "2026-12-29",
+   "note": "Effective 1 January 2023. Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
+  },
+  {
+   "topic": "auto-renewal",
+   "rule": "Breaking the renewal rules is an unfair or deceptive practice listed under the consumer protection act.",
+   "applies_to": "Businesses offering renewals",
+   "law": "Automatic renewal and continuous service, Tenn. Code 47-18-133 (Public Chapters 803 of 2022, 58 of 2023, 835 of 2024)",
+   "article": "47-18-104(b) (item added by Public Chapter 803)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://capitol.tn.gov/Bills/112/Bill/SB2279.pdf",
+   "quote": "is amended by adding the following as a new subdivision: ( ) Violating § 47-18-133.",
+   "read": "2026-12-29",
+   "note": "Effective 1 January 2023. Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
+  },
+  {
+   "topic": "memberships",
+   "rule": "A health club agreement must let the buyer cancel until midnight of the 3rd day after signing (weekends and legal holidays not counted), or the 7th day if it carries a finance charge.",
+   "applies_to": "Health clubs",
+   "law": "Tennessee health club act, Tenn. Code 47-18-301 et seq.",
+   "article": "47-18-305(a)(4)",
+   "status": "in force",
+   "source": "secondary",
+   "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB3407&ga=105",
+   "quote": "Under present law, a health club agreement must inform a buyer of the buyer's right to cancel the agreement by sending notice to the health club by midnight of the third day, excluding Saturdays, Sundays, and legal holidays, after the day the agreement was signed.",
+   "read": "2026-12-29",
+   "note": "The 3-day wording is the legislature's own bill summary (2008), not the statute text; amendment HA1253 (Public Chapter 926) added the 7th day for financed agreements. Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Financed health club agreement: the buyer may also cancel until the 7th business day after the first service is available, by any written expression, delivered in person or by certified mail with return receipt.",
+   "applies_to": "Health clubs",
+   "law": "Tennessee health club act, Tenn. Code 47-18-301 et seq.",
+   "article": "47-18-306(b)(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.capitol.tn.gov/Bills/105/Amend/HA1253.pdf",
+   "quote": "A buyer shall have until midnight of the seventh business day after the date on which the first service under the health club agreement is available to cancel if the health club agreement is subject to a finance charge.",
+   "read": "2026-12-29",
+   "note": "Effective 1 January 2009 (Public Chapter 926 of 2008). Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Personal training contracts and sales of products are not \"health club agreements\", so the health club protections do not cover them.",
+   "applies_to": "Health clubs",
+   "law": "Tennessee health club act, Tenn. Code 47-18-301 et seq.",
+   "article": "47-18-301(5)(B)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.capitol.tn.gov/Bills/105/Amend/HA1253.pdf",
+   "quote": "“Health club agreement” does not include the following: (i) Any agreement for personal training services; or (ii) Any agreement for tangible products sold by the health club.",
+   "read": "2026-12-29",
+   "note": "Effective 1 January 2009 (Public Chapter 926 of 2008). Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Not a \"health club\": businesses run mainly on scheduled lessons or hourly to teach or enjoy physical activity (gymnastics, yoga, dance, aerobics, HIIT and similar), even with weights or machines.",
+   "applies_to": "Studios and class-based businesses",
+   "law": "Tennessee health club act, Tenn. Code 47-18-301 et seq.",
+   "article": "47-18-301(4)(B)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.capitol.tn.gov/Bills/109/Bill/HB2037.pdf",
+   "quote": "primarily operating on a scheduled lesson or hourly basis for the purpose of teaching or enjoying physical skills, physical activities, or sports, such as gymnastics, yoga, dance, aerobics",
+   "read": "2026-12-29",
+   "note": "Effective 1 July 2016 (Public Chapter 858 of 2016). Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Do not sell memberships before the facility is open unless the buyer gets a separate written disclosure; if it is not open within 30 days, the buyer may cancel and get all money back.",
+   "applies_to": "Health clubs",
+   "law": "Tennessee health club act, Tenn. Code 47-18-301 et seq.",
+   "article": "47-18-305(b)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.capitol.tn.gov/Bills/109/Bill/HB2037.pdf",
+   "quote": "is not operational and available for use within thirty (30) days of entering into the health club agreement, then the prospective buyer shall have the right to cancel",
+   "read": "2026-12-29",
+   "note": "Effective 1 July 2016 (Public Chapter 858 of 2016). Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Post a $25,000 surety bond per location, kept 2 years after closing. Exempt: 7 years under the same ownership, or audited net worth of $10 million.",
+   "applies_to": "Health clubs",
+   "law": "Tennessee health club act, Tenn. Code 47-18-301 et seq.",
+   "article": "47-18-318",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.capitol.tn.gov/Bills/109/Bill/HB2037.pdf",
+   "quote": "each health club shall post a bond in an amount of twenty-five thousand dollars ($25,000) for each location doing business in this state.",
+   "read": "2026-12-29",
+   "note": "Effective 1 July 2016 (Public Chapter 858 of 2016). Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Taking a down payment over 30% of the agreement total is an offence unless the club has over $250,000 net worth per location and 5 years under the same ownership.",
+   "applies_to": "Health clubs",
+   "law": "Tennessee health club act, Tenn. Code 47-18-301 et seq.",
+   "article": "47-18-314",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.capitol.tn.gov/Bills/109/Bill/HB2037.pdf",
+   "quote": "It is an offense to accept a down payment for a health club agreement in excess of thirty percent (30%) of the total cost of the agreement",
+   "read": "2026-12-29",
+   "note": "Effective 1 July 2016 (Public Chapter 858 of 2016). Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "Home solicitation sales over $25: the buyer may cancel in writing until midnight of the 3rd business day; the seller must tell them and give a form. Emergency waivers in writing are possible. Online sales are not covered by this page.",
+   "applies_to": "Sales made away from the seller's place of business",
+   "law": "Tennessee Home Solicitation Sales Act of 1974, Tenn. Code 47-18-701 et seq.",
+   "article": "47-18-701 et seq.",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.tn.gov/attorneygeneral/working-for-tennessee/consumer/resources/laws.html",
+   "quote": "If the sale is more than $25, you can cancel within three days and still get a full refund. The salesperson is required to tell you about your three-day right to cancel",
+   "read": "2026-12-29",
+   "note": "Attorney General summary; the statute text was not read. The words were proven on this page on 29 December 2026; since 30 December it refuses scripts, so open it yourself.",
+   "manual_read": true
+  },
+  {
+   "topic": "pricing",
+   "rule": "After a disaster or emergency, do not charge grossly more for essential goods and services than before it (wherever the emergency happened).",
+   "applies_to": "Anyone selling essential goods or services",
+   "law": "Tennessee Price-Gouging Act of 2002, Tenn. Code 47-18-5101 et seq.",
+   "article": "47-18-5101 et seq.",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.tn.gov/attorneygeneral/working-for-tennessee/consumer/resources/laws.html",
+   "quote": "The price gouging law makes it unlawful to charge a price that is grossly in excess of the price charged prior to the emergency.",
+   "read": "2026-12-29",
+   "note": "Attorney General summary; the statute text was not read. The words were proven on this page on 29 December 2026; since 30 December it refuses scripts, so open it yourself.",
+   "manual_read": true
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Private lawsuits under the consumer protection act lie only for the practices listed in 47-18-104(b), not the general \"unfair or deceptive\" clause.",
+   "applies_to": "Private plaintiffs",
+   "law": "Tennessee Consumer Protection Act of 1977, Tenn. Code 47-18-101 et seq.",
+   "article": "47-18-109(a)(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.capitol.tn.gov/Bills/107/Amend/HA0272.pdf",
+   "quote": "is amended by inserting the language \"described in § 47-18-104(b) and\" before the language \"declared to be unlawful by this part\".",
+   "read": "2026-12-29",
+   "note": "Tennessee Civil Justice Act of 2011 (Public Chapter 510), effective 1 October 2011. Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "No class actions for damages under the consumer protection act.",
+   "applies_to": "Private plaintiffs",
+   "law": "Tennessee Consumer Protection Act of 1977, Tenn. Code 47-18-101 et seq.",
+   "article": "47-18-109(g)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.capitol.tn.gov/Bills/107/Amend/HA0272.pdf",
+   "quote": "No class action lawsuit may be brought to recover damages for an unfair or deceptive act or practice declared to be unlawful by this part.",
+   "read": "2026-12-29",
+   "note": "Effective 1 October 2011. Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Civil penalties are typically $1,000 per violation, up to $10,000 when the consumer is 60 or older.",
+   "applies_to": "Businesses breaking the consumer protection act",
+   "law": "Tennessee Consumer Protection Act of 1977, Tenn. Code 47-18-101 et seq.",
+   "article": "47-18-125",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.tn.gov/attorneygeneral/working-for-tennessee/consumer/resources/laws.html",
+   "quote": "civil penalties up to $10,000 for each violation may be assessed, rather than the typical $1,000 per violation.",
+   "read": "2026-12-29",
+   "note": "Attorney General summary; the statute text was not read. The words were proven on this page on 29 December 2026; since 30 December it refuses scripts, so open it yourself.",
+   "manual_read": true
+  },
+  {
+   "topic": "gift-cards",
+   "rule": "A gift certificate may not expire in under 2 years or carry an issuance fee. The expiry/issue-fee rule does not apply to free loyalty or promotional certificates, discounted bulk or charity sales, or multi-merchant ones.",
+   "applies_to": "Sellers of gift certificates",
+   "law": "Gift certificates, Tenn. Code 47-18-127 (Public Chapter 622 of 2006)",
+   "article": "47-18-127(a), (d)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://capitol.tn.gov/bills/104/Amend/HA0845.pdf",
+   "quote": "no person or entity shall sell a gift certificate to a purchaser containing an expiration date that is less than two (2) years after the date the gift certificate is issued or shall charge a fee for the issuance of a gift certificate.",
+   "read": "2026-12-29",
+   "note": "Effective 1 July 2006; amended 2009 (Public Chapter 277) for multi-merchant prepaid cards. Other exceptions: employer gifts. Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
+  },
+  {
+   "topic": "gift-cards",
+   "rule": "For 2 years after issue, no dormancy, administrative or other fees that reduce a gift certificate's value.",
+   "applies_to": "Sellers of gift certificates",
+   "law": "Gift certificates, Tenn. Code 47-18-127",
+   "article": "47-18-127(b)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://capitol.tn.gov/bills/104/Amend/HA0845.pdf",
+   "quote": "within two (2) years after a gift certificate is issued, shall charge service charges or fees relative to such gift certificate, including dormancy fees",
+   "read": "2026-12-29",
+   "note": "Effective 1 July 2006. Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
+  },
+  {
+   "topic": "gift-cards",
+   "rule": "A gift certificate or prepaid card sold without an expiry date stays valid until redeemed or replaced.",
+   "applies_to": "Sellers of gift certificates and prepaid cards",
+   "law": "Gift certificates, Tenn. Code 47-18-127 (Public Chapter 277 of 2009)",
+   "article": "47-18-127(c)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://capitol.tn.gov/bills/106/Senate/Journals/05072009rd29.pdf",
+   "quote": "A gift certificate or prepaid card, as defined in subsection (e), sold without an expiration date is valid until redeemed or replaced",
+   "read": "2026-12-29",
+   "note": "Effective 21 May 2009. Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Do not call or text a resident on the Tennessee do-not-call/do-not-text register. Exceptions include prior express permission and existing customers of the last 12 months.",
+   "applies_to": "Telephone and text solicitors, inside or outside Tennessee",
+   "law": "Telephone and text solicitation, Tenn. Code 65-4-401 et seq. (Public Chapter 126 of 2023)",
+   "article": "65-4-404",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.capitol.tn.gov/Bills/113/Bill/HB0805.pdf",
+   "quote": "A person or entity shall not knowingly make or cause to be made a telephone or text message solicitation to a residential subscriber in this state who has given notice to the commission",
+   "read": "2026-12-29",
+   "note": "Effective 1 July 2023. Senate amendment SA0066 widened text solicitations to those originating \"in this state or elsewhere\". Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Calls and texts to residents: say who you are and whom you represent at the start; only 8 a.m. to 9 p.m. without permission; do not block caller ID.",
+   "applies_to": "Telephone and text solicitors",
+   "law": "Telephone and text solicitation, Tenn. Code 65-4-401 et seq. (Public Chapter 126 of 2023)",
+   "article": "65-4-402",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.capitol.tn.gov/Bills/113/Bill/HB0805.pdf",
+   "quote": "shall not call or text the subscriber at any time other than between the hours of eight o'clock a.m. (8:00 a.m.) to nine o'clock p.m. (9:00 p.m.), prevailing time.",
+   "read": "2026-12-29",
+   "note": "Effective 1 July 2023. Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Automated prerecorded sales calls to residents: at most 10,000 a month; keep monthly counts, and file them every 6 months from 1 October 2026 if you make 500 or more. Over the cap: at least $1,000 per violation.",
+   "applies_to": "Users of automated dialers",
+   "law": "Automated telephone solicitations (Public Chapter 1029 of 2026), Tenn. Code 65-4-411",
+   "article": "65-4-411",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.capitol.tn.gov/Bills/114/Amend/HA0854.pdf",
+   "quote": "shall not make more than ten thousand (10,000) telephone solicitations per month using",
+   "read": "2026-12-29",
+   "note": "Effective 1 July 2026. A cap breach is also a consumer protection act violation. Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "Do not discriminate against people who use their rights (no denial, price or quality change); bona fide loyalty, rewards and premium programmes and opt-out related offers are allowed.",
+   "applies_to": "Covered controllers",
+   "law": "Tennessee Information Protection Act (Public Chapter 408 of 2023), Tenn. Code 47-18-3201 et seq.",
+   "article": "47-18-3204(a)(5)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.capitol.tn.gov/Bills/113/Amend/HA0348.pdf",
+   "quote": "A controller shall not discriminate against a consumer for exercising the consumer rights contained in this part, including denying goods or services, charging different prices or rates",
+   "read": "2026-12-29",
+   "note": "Effective 1 July 2025. Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "Offer secure ways to submit rights requests and describe them in the privacy notice; do not require a new account (an existing one may be required).",
+   "applies_to": "Covered controllers",
+   "law": "Tennessee Information Protection Act (Public Chapter 408 of 2023), Tenn. Code 47-18-3201 et seq.",
+   "article": "47-18-3204(e)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.capitol.tn.gov/Bills/113/Amend/HA0348.pdf",
+   "quote": "A controller shall not require a consumer to create a new account in order to exercise consumer rights",
+   "read": "2026-12-29",
+   "note": "Effective 1 July 2025. Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "Processors need a binding contract with instructions, purpose, data type, duration, confidentiality, deletion or return, audits and flow-down to subcontractors.",
+   "applies_to": "Controllers and processors",
+   "law": "Tennessee Information Protection Act (Public Chapter 408 of 2023), Tenn. Code 47-18-3201 et seq.",
+   "article": "47-18-3205(b)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.capitol.tn.gov/Bills/113/Amend/HA0348.pdf",
+   "quote": "A contract between a controller and a processor governs the processor's data processing procedures with respect to processing performed on behalf of the controller.",
+   "read": "2026-12-29",
+   "note": "Effective 1 July 2025. Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "\"Consumer\" means a Tennessee resident acting personally; people acting in a business or employment role are not covered.",
+   "applies_to": "Covered controllers",
+   "law": "Tennessee Information Protection Act (Public Chapter 408 of 2023), Tenn. Code 47-18-3201 et seq.",
+   "article": "47-18-3201(7)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.capitol.tn.gov/Bills/113/Amend/HA0348.pdf",
+   "quote": "Does not include a natural person acting in a commercial or employment context;",
+   "read": "2026-12-29",
+   "note": "Effective 1 July 2025. Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
+  },
+  {
+   "topic": "breach",
+   "rule": "If you only maintain data for someone else, tell the owner or licensee of a breach within 45 days (longer only for law enforcement).",
+   "applies_to": "Vendors and other holders of data they do not own",
+   "law": "Tennessee breach notification, Tenn. Code 47-18-2107 (Public Chapter 91 of 2017)",
+   "article": "47-18-2107(c)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.capitol.tn.gov/Bills/110/Amend/SA0085.pdf",
+   "quote": "Any information holder that maintains computerized data that includes personal information that the information holder does not own shall notify the owner or licensee",
+   "read": "2026-12-29",
+   "note": "Effective 4 April 2017. Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Covered: sites or apps where people make accounts and talk through posts. Not covered: email, mainly provider-chosen content with incidental interaction, shopping, career, cloud storage, tech support and payment services (narrow terms).",
+   "applies_to": "Social media platforms",
+   "law": "Protecting Children from Social Media Act (Public Chapter 899 of 2024), Tenn. Code 47-18-5701 et seq.",
+   "article": "47-18-5702(9)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.capitol.tn.gov/Bills/113/Amend/HA0668.pdf",
+   "quote": "That consists primarily of content that is not generated by account holders, but rather is preselected by the service, application, or website provider",
+   "read": "2026-12-29",
+   "note": "Amendment SA0929 rewrote and extended items (iv)-(viii) of the exclusions; check them against your service. Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Waivers of the Act's protections are void, whatever the contract or choice-of-law clause says.",
+   "applies_to": "Social media companies",
+   "law": "Protecting Children from Social Media Act (Public Chapter 899 of 2024), Tenn. Code 47-18-5701 et seq.",
+   "article": "47-18-5706",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.capitol.tn.gov/Bills/113/Amend/HA0668.pdf",
+   "quote": "A court, arbitrator, or tribunal shall not enforce or give effect to a waiver or limitation described in subsection (a), notwithstanding a contract or choice of law provision",
+   "read": "2026-12-29",
+   "note": "NetChoice v. Skrmetti: the Sixth Circuit vacated the denial of a preliminary injunction on 28 August 2026; on 27 October 2026 the district court denied that motion as moot, without prejudice to a new one. No order blocking the Act was found (docket not followed after that date). Read in the enacted bill or amendment text on capitol.tn.gov; the codified Code was not readable, so a later amendment may be missed."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "On 27 October 2026 the district court denied the old injunction motion against the social media act as moot and let most claims go on; the plaintiff may move again. The act is not blocked.",
+   "applies_to": "Social media companies",
+   "law": "Protecting Children from Social Media Act (Public Chapter 899 of 2024), Tenn. Code 47-18-5701 et seq.",
+   "article": "NetChoice v. Skrmetti, M.D. Tenn. No. 3:24-cv-01191, Doc. 114",
+   "status": "in force",
+   "source": "court",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-tnmd-3_24-cv-01191/pdf/USCOURTS-tnmd-3_24-cv-01191-2.pdf",
+   "quote": "the Court will DENY the Preliminary Injunction Motion (Doc. No. 8) as moot. Such denial is, unsurprisingly, without prejudice to Plaintiff filing a renewed motion",
+   "read": "2026-12-29",
+   "note": "Filed 27 October 2026. Later docket entries were not checked."
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "If you refuse a request, offer a free, visible appeal and answer it in writing within 60 days; a refusal must say how to complain to the attorney general. Requests are free up to twice a year.",
+   "applies_to": "controllers covered by the privacy act",
+   "law": "Tennessee Information Protection Act (Public Chapter 408 of 2023), Tenn. Code 47-18-3201 et seq.",
+   "article": "47-18-3203(c)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.capitol.tn.gov/Bills/113/Amend/HA0348.pdf",
+   "quote": "Within sixty (60) days of receipt of an appeal, a controller shall inform the consumer in writing of action taken or not taken in response to the appeal",
+   "read": "2026-12-30",
+   "note": "Amendment text adopted for HB1181. Free twice annually: 47-18-3203(b)(3)."
   }
  ],
  "opinions": [
@@ -534,16 +940,6 @@
  ],
  "not_read": [
   {
-   "topic": "consumer-act",
-   "tried": [
-    "https://www.lexisnexis.com/hottopics/tncode/",
-    "https://law.justia.com/codes/tennessee/",
-    "https://publications.tnsosfiles.com/acts/113/pub/pc0835.pdf",
-    "https://www.tn.gov/attorneygeneral/working-for-tennessee/consumer/resources/laws.html"
-   ],
-   "why": "Codified Code not readable here (Lexis needs a script and accepted terms; Justia and Secretary of State refused with 403; Attorney General pages refused). Read Tenn. Code 47-18-104 (unfair acts), 47-18-108 (penalties) and 47-18-109 (private action)."
-  },
-  {
    "topic": "contract-capacity",
    "tried": [
     "https://www.lexisnexis.com/hottopics/tncode/",
@@ -551,57 +947,7 @@
     "https://publications.tnsosfiles.com/acts/113/pub/pc0835.pdf",
     "https://www.tn.gov/attorneygeneral/working-for-tennessee/consumer/resources/laws.html"
    ],
-   "why": "Codified Code not readable here (Lexis needs a script and accepted terms; Justia and Secretary of State refused with 403; Attorney General pages refused). Read Tenn. Code 1-3-105 and 1-3-113 (age of majority) and case law on minors' contracts."
-  },
-  {
-   "topic": "memberships",
-   "tried": [
-    "https://www.lexisnexis.com/hottopics/tncode/",
-    "https://law.justia.com/codes/tennessee/",
-    "https://publications.tnsosfiles.com/acts/113/pub/pc0835.pdf",
-    "https://www.tn.gov/attorneygeneral/working-for-tennessee/consumer/resources/laws.html"
-   ],
-   "why": "Codified Code not readable here (Lexis needs a script and accepted terms; Justia and Secretary of State refused with 403; Attorney General pages refused). Read the Health Club Act, Tenn. Code 47-18-301 et seq."
-  },
-  {
-   "topic": "cooling-off",
-   "tried": [
-    "https://www.lexisnexis.com/hottopics/tncode/",
-    "https://law.justia.com/codes/tennessee/",
-    "https://publications.tnsosfiles.com/acts/113/pub/pc0835.pdf",
-    "https://www.tn.gov/attorneygeneral/working-for-tennessee/consumer/resources/laws.html"
-   ],
-   "why": "Codified Code not readable here (Lexis needs a script and accepted terms; Justia and Secretary of State refused with 403; Attorney General pages refused). Read Tenn. Code 47-18-701 et seq. (home solicitation sales)."
-  },
-  {
-   "topic": "pricing",
-   "tried": [
-    "https://www.lexisnexis.com/hottopics/tncode/",
-    "https://law.justia.com/codes/tennessee/",
-    "https://publications.tnsosfiles.com/acts/113/pub/pc0835.pdf",
-    "https://www.tn.gov/attorneygeneral/working-for-tennessee/consumer/resources/laws.html"
-   ],
-   "why": "Codified Code not readable here (Lexis needs a script and accepted terms; Justia and Secretary of State refused with 403; Attorney General pages refused). Read Tenn. Code 47-18-104(b) and 47-18-5101 et seq. (price gouging) and recent fee-disclosure acts."
-  },
-  {
-   "topic": "gift-cards",
-   "tried": [
-    "https://www.lexisnexis.com/hottopics/tncode/",
-    "https://law.justia.com/codes/tennessee/",
-    "https://publications.tnsosfiles.com/acts/113/pub/pc0835.pdf",
-    "https://www.tn.gov/attorneygeneral/working-for-tennessee/consumer/resources/laws.html"
-   ],
-   "why": "Codified Code not readable here (Lexis needs a script and accepted terms; Justia and Secretary of State refused with 403; Attorney General pages refused). Read Tenn. Code 47-18-127."
-  },
-  {
-   "topic": "marketing",
-   "tried": [
-    "https://www.lexisnexis.com/hottopics/tncode/",
-    "https://law.justia.com/codes/tennessee/",
-    "https://publications.tnsosfiles.com/acts/113/pub/pc0835.pdf",
-    "https://www.tn.gov/attorneygeneral/working-for-tennessee/consumer/resources/laws.html"
-   ],
-   "why": "Codified Code not readable here (Lexis needs a script and accepted terms; Justia and Secretary of State refused with 403; Attorney General pages refused). Read Tenn. Code 65-4-401 et seq. (do not call), 47-18-1501 et seq. (telemarketing) and 47-18-2501 (email)."
+   "why": "Tenn. Code 1-3-113 (age of majority) and Dodson v. Shrader, 824 S.W.2d 545 (minors may undo contracts, with limits) could not be opened at a source that serves text (code site needs a script; Justia 403; CourtListener returned no page)."
   },
   {
    "topic": "data-brokers",
@@ -611,7 +957,22 @@
     "https://publications.tnsosfiles.com/acts/113/pub/pc0835.pdf",
     "https://www.tn.gov/attorneygeneral/working-for-tennessee/consumer/resources/laws.html"
    ],
-   "why": "Codified Code not readable here (Lexis needs a script and accepted terms; Justia and Secretary of State refused with 403; Attorney General pages refused). No data broker registration bill was found by search, which is not proof."
+   "why": "No data broker registration act was found by search, which is not proof; the codified Code could not be searched."
+  },
+  {
+   "topic": "consumer-act",
+   "tried": [
+    "https://www.lexisnexis.com/hottopics/tncode/",
+    "https://publications.tnsosfiles.com/acts/113/pub/pc0835.pdf"
+   ],
+   "why": "The full list of 47-18-104(b) practices, the private remedies and limitation period of 47-18-109 and 47-18-110 were not read (codified Code needs a script; Secretary of State refused with 403)."
+  },
+  {
+   "topic": "marketing",
+   "tried": [
+    "https://www.tn.gov/tpuc/tennessee-do-not-call-program/csd-tn-do-not-call-telemarketer-faqs.html"
+   ],
+   "why": "Do-not-call penalties (65-4-405; utility commission pages refused with 403) and the commercial email section 47-18-2501 were not read."
   }
  ]
 }

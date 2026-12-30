@@ -22,7 +22,7 @@ Authorities: [Washington State Office of the Attorney General](https://www.atg.w
 
 ## comprehensive-privacy
 
-- No national rule found. No general consumer privacy act: neither in the Title 19 chapter list nor among the titles of all 268 laws of 2026, checked one by one on 29 December 2026. Only sector laws (health data, biometrics, breach, students). Looked in: [1](https://app.leg.wa.gov/RCW/default.aspx?cite=19), [2](https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/)
+- No national rule found. No general consumer privacy act: neither in the Title 19 chapter list nor among the titles of all 268 laws of 2026, checked one by one on 29 December 2026. Only sector laws (health data, biometrics, breach, students). Looked in: [1](https://app.leg.wa.gov/RCW/default.aspx?cite=19); [2](https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/).
 
 ## sensitive-data
 
@@ -104,7 +104,7 @@ Authorities: [Washington State Office of the Attorney General](https://www.atg.w
   - Who: Employers
   - Law: Fair credit reporting act, RCW 19.182, 19.182.020 · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.182.020), read 2026-12-29
   - «a person may not procure a consumer report for employment purposes where any information contained in the report bears on the consumer's creditworthiness, credit standing, or credit capacity, unless»
-- **Not read.** Court files of the private suits under the My Health My Data Act could not be opened (bot wall). Only secondary pages describe them; no ruling on the merits was found.
+- **Not read.** Court files of the private suits under the My Health My Data Act could not be opened (bot wall). Only secondary pages describe them; no ruling on the merits was found. Tried: [1](https://www.courtlistener.com/?q=%22My+Health+My+Data+Act%22).
 - *Opinion, not law.* How far does "consumer health data" reach: only health records, or also ordinary data used to infer health? Mike Hintze (Hintze Law PLLC, 2023-04-12): The definition is extremely broad and open-ended: its list is not exhaustive and it reaches inferences from non-health data, while employee and business-contact data fall outside. [Washington My Health My Data Act - Part 2: The Scope of "Consumer Health Data"](https://hintzelaw.com/blog/2023/4/12/wa-my-health-my-data-act-pt-2-scope-of-consumer-health-data/)
 
 ## minors-privacy
@@ -114,7 +114,7 @@ Authorities: [Washington State Office of the Attorney General](https://www.atg.w
   - Law: Student user privacy in education rights act, RCW 28A.604, 28A.604.030; 28A.604.040 · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=28A.604&full=true), read 2026-12-29
   - «School service providers may not use or share any student personal information for purposes of targeted advertising to students.»
   - Note: General-audience products are not covered, even if a school uses them.
-- No national rule found. No general children's privacy law and no special age of consent for health or biometric data; only school services have a rule. Federal law applies under 13. Looked in: [1](https://app.leg.wa.gov/RCW/default.aspx?cite=19), [2](https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true)
+- No national rule found. No general children's privacy law and no special age of consent for health or biometric data; only school services have a rule. Federal law applies under 13. Looked in: [1](https://app.leg.wa.gov/RCW/default.aspx?cite=19); [2](https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true).
 
 ## minors-online
 
@@ -126,7 +126,7 @@ Authorities: [Washington State Office of the Attorney General](https://www.atg.w
   - Who: Operators; users under 18
   - Law: AI companion chatbots, RCW 19.440 (2026 c 168), 19.440.040(1)(c) · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.440&full=true), read 2026-12-29
   - «Soliciting gift-giving, in-app purchases, or other expenditures framed as necessary to maintain the relationship with the AI companion.»
-- No national rule found. No law on social media, addictive feeds, app stores or age checks among the 2026 laws; only the companion chatbot rules. Looked in: [1](https://app.leg.wa.gov/RCW/default.aspx?cite=19), [2](https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/)
+- No national rule found. No law on social media, addictive feeds, app stores or age checks among the 2026 laws; only the companion chatbot rules. Looked in: [1](https://app.leg.wa.gov/RCW/default.aspx?cite=19); [2](https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/).
 
 ## contract-capacity
 
@@ -178,11 +178,11 @@ Authorities: [Washington State Office of the Attorney General](https://www.atg.w
   - Who: Regulated entities and small businesses
   - Law: Washington My Health My Data Act, RCW 19.373, 19.373.050(1) · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true), read 2026-12-29
   - «Establish, implement, and maintain administrative, technical, and physical data security practices that, at a minimum, satisfy reasonable standard of care within the regulated entity's or the small business's industry»
-- No national rule found. No duty found to carry out a privacy assessment or appoint a privacy officer. Looked in: [1](https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true)
+- No national rule found. No duty found to carry out a privacy assessment or appoint a privacy officer. Looked in: [1](https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true).
 
 ## opt-out-signals
 
-- No national rule found. No Washington law found that requires honouring browser opt-out signals. Looked in: [1](https://app.leg.wa.gov/RCW/default.aspx?cite=19), [2](https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true)
+- No national rule found. No Washington law found that requires honouring browser opt-out signals. Looked in: [1](https://app.leg.wa.gov/RCW/default.aspx?cite=19); [2](https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true).
 
 ## breach
 
@@ -250,7 +250,7 @@ Authorities: [Washington State Office of the Attorney General](https://www.atg.w
   - Law: Wireless phone numbers in directories, RCW 19.250, 19.250.010; 19.250.020 · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.250&full=true), read 2026-12-29
   - «the directory provider shall not include the number in any directory of any form, or sell the contents of any directory database without first obtaining the subscriber's express, opt-in consent»
   - Note: This is not a general data broker law; none was found.
-- No national rule found. No data broker registration law. Looked in: [1](https://app.leg.wa.gov/RCW/default.aspx?cite=19), [2](https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/)
+- No national rule found. No data broker registration law. Looked in: [1](https://app.leg.wa.gov/RCW/default.aspx?cite=19); [2](https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/).
 
 ## auto-renewal
 
@@ -259,7 +259,7 @@ Authorities: [Washington State Office of the Attorney General](https://www.atg.w
   - Law: Unsolicited goods, RCW 19.56, 19.56.020; 19.56.030 · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=19.56&full=true), read 2026-12-29
   - «Goods or services are not considered to have been solicited unless the recipient specifically requested, in an affirmative manner, the receipt of the goods or services according to the terms under which they are being offered.»
   - Note: Washington has no general automatic-renewal law; this is the closest rule. How it applies to a renewal the customer once accepted is not settled in the text.
-- No national rule found. No general automatic-renewal law on 29 December 2026; bills for the 2027 session (HB 1123, HB 1127) are only filed. The Consumer Protection Act, the unsolicited goods rule and federal law apply; health studios have their own rules. Looked in: [1](https://app.leg.wa.gov/RCW/default.aspx?cite=19), [2](https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/)
+- No national rule found. No general automatic-renewal law on 29 December 2026; bills for the 2027 session (HB 1123, HB 1127) are only filed. The Consumer Protection Act, the unsolicited goods rule and federal law apply; health studios have their own rules. Looked in: [1](https://app.leg.wa.gov/RCW/default.aspx?cite=19); [2](https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/).
 
 ## memberships
 
@@ -346,7 +346,7 @@ Authorities: [Washington State Office of the Attorney General](https://www.atg.w
   - Who: Sellers taking cash in person
   - Law: Transaction rounding, RCW 1.100 and 19.450 (2026 c 138), 1.100.010 · [official text](https://app.leg.wa.gov/RCW/default.aspx?cite=1.100.010), read 2026-12-29
   - «the total price or change due of any in-person cash transaction may be rounded to the nearest five cent increment»
-- No national rule found. No all-in price, junk-fee or price-gouging law in the Title 19 list or among the 2026 laws. Administrative rules on prices of single trades were not searched. Looked in: [1](https://app.leg.wa.gov/RCW/default.aspx?cite=19), [2](https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/)
+- No national rule found. No all-in price, junk-fee or price-gouging law in the Title 19 list or among the 2026 laws. Administrative rules on prices of single trades were not searched. Looked in: [1](https://app.leg.wa.gov/RCW/default.aspx?cite=19); [2](https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/).
 
 ## gift-cards
 

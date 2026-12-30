@@ -14,7 +14,8 @@
   "Automatic renewals are capped at 12 months and need affirmative consent.",
   "Home solicitation cancellation covers courses and is 15 business days for buyers 65 and over.",
   "Minors may disaffirm for a year after turning 18.",
-  "Gift cards last at least six years, without service fees."
+  "Gift cards last at least six years, without service fees.",
+  "Fee-charging data processors may not disclose records without written consent."
  ],
  "entries": [
   {
@@ -31,7 +32,7 @@
   },
   {
    "topic": "consumer-act",
-   "rule": "Deceptive acts meant to be relied on, and unfair practices causing unavoidable substantial injury, are unlawful even if no one was misled.",
+   "rule": "Deception meant to be relied on, unconscionable acts, and acts likely to cause substantial injury that people cannot reasonably avoid, not outweighed by benefits, are unlawful in sales and advertising, even if no one was misled.",
    "applies_to": "Every seller or advertiser",
    "law": "N.D.C.C. ch. 51-15 (unlawful sales or advertising practices)",
    "article": "51-15-02",
@@ -43,7 +44,7 @@
   },
   {
    "topic": "consumer-act",
-   "rule": "Anyone harmed may sue; knowing conduct allows up to triple damages and mandatory fees. Four-year limit from discovery.",
+   "rule": "A claim lies against whoever acquired money or property by an unlawful practice. If the conduct was knowing, the court may award triple damages and must award fees and costs. Four years from discovery.",
    "applies_to": "Consumers and others",
    "law": "N.D.C.C. ch. 51-15 (unlawful sales or advertising practices)",
    "article": "51-15-09 and 12",
@@ -51,7 +52,8 @@
    "source": "official",
    "url": "https://ndlegis.gov/cencode/t51c15.pdf",
    "quote": "recover up to three times the actual damages proven",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Facilitating others is enforced by the attorney general only (51-15-02.3)."
   },
   {
    "topic": "breach",
@@ -102,6 +104,30 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "breach",
+   "rule": "If you hold personal data you do not own, notify the owner or licensee immediately after discovering a breach.",
+   "applies_to": "Service providers",
+   "law": "N.D.C.C. ch. 51-30 (security breach notice)",
+   "article": "51-30-03",
+   "status": "in force",
+   "source": "official",
+   "url": "https://ndlegis.gov/cencode/t51c30.pdf",
+   "quote": "shall notify the owner or licensee of the information of the breach of the security of the data immediately following the discovery",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "Federally regulated banks and credit unions meeting interagency guidance, and HIPAA covered entities, associates and subcontractors, count as complying.",
+   "applies_to": "Financial and health businesses",
+   "law": "N.D.C.C. ch. 51-30 (security breach notice)",
+   "article": "51-30-06",
+   "status": "in force",
+   "source": "official",
+   "url": "https://ndlegis.gov/cencode/t51c30.pdf",
+   "quote": "is considered to be in compliance with this chapter.",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "sensitive-data",
    "rule": "Medical and health insurance data are protected as breach data; no consent rule for sensitive data was found.",
    "applies_to": "Holders of computerized data",
@@ -114,8 +140,33 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "sensitive-data",
+   "rule": "A business charging for data processing (such as storage or bookkeeping) may not disclose records about a person or business without their express written consent, except under subpoena, court process or warrant. Victims get actual damages, at least $500; two-year limit.",
+   "applies_to": "Businesses in the state that charge for data processing; this may reach software and hosting providers",
+   "law": "North Dakota data processing information confidentiality, N.D.C.C. 51-22",
+   "article": "51-22-02 and 03",
+   "status": "in force",
+   "source": "official",
+   "url": "https://ndlegis.gov/cencode/t51c22.pdf",
+   "quote": "No business entity which charges a fee for data processing services performed may disclose in whole or in part the contents of any record",
+   "read": "2026-12-29",
+   "note": "Old statute; no court reading of its reach over modern software was searched."
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Banks, credit unions and other financial institutions need written, signed customer consent to disclose customer information outside listed exceptions; consent cannot be a condition of business. Intentional violations: at least $1,000.",
+   "applies_to": "Financial institutions, for North Dakota customers",
+   "law": "North Dakota disclosure of customer information, N.D.C.C. 6-08.1",
+   "article": "6-08.1-03, 04 and 08",
+   "status": "in force",
+   "source": "official",
+   "url": "https://ndlegis.gov/cencode/t06c08-1.pdf",
+   "quote": "No consent or waiver shall be required as a condition of doing business with any financial institution",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "assessments-officer",
-   "rule": "Financial corporations regulated by the state (not banks or credit unions) need a written information security programme with a qualified person, risk assessment and notice to the commissioner.",
+   "rule": "Financial corporations regulated by the state (not banks or credit unions) need a written security programme with a qualified person, risk assessment and incident plan; events affecting 500 or more consumers go to the commissioner within 45 days.",
    "applies_to": "Non-bank financial corporations",
    "law": "N.D.C.C. ch. 13-01.2",
    "article": "13-01.2-02 and 03",
@@ -123,12 +174,13 @@
    "source": "official",
    "url": "https://ndlegis.gov/cencode/t13c01-2.pdf",
    "quote": "A financial corporation shall develop, implement, and maintain a comprehensive information security program.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Some duties do not apply where fewer than 5,000 consumers are involved (13-01.2-04)."
   },
   {
    "topic": "auto-renewal",
    "rule": "Show renewal terms clearly near the offer, get affirmative consent before charging, send a retainable acknowledgment and offer simple cancellation.",
-   "applies_to": "Sellers with renewals over one month",
+   "applies_to": "Sellers whose subscriptions renew for more than one month. Excluded: insurance, regulated utilities and their services, banks and financial institutions (51-37-03)",
    "law": "N.D.C.C. ch. 51-37 (automatic renewals)",
    "article": "51-37-02(1) and (4)",
    "status": "in force",
@@ -174,6 +226,18 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "auto-renewal",
+   "rule": "Tell the buyer clearly, in a form they can keep, about any material change to renewal terms and how to cancel.",
+   "applies_to": "Sellers with automatic renewal",
+   "law": "N.D.C.C. ch. 51-37 (automatic renewals)",
+   "article": "51-37-02(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://ndlegis.gov/cencode/t51c37.pdf",
+   "quote": "If there is a material change in the terms of an agreement that contains a provision for automatic renewal",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "memberships",
    "rule": "A service contract with terms and conditions is enforceable only if the customer accepts it; liquidated damages need worked examples of the fees.",
    "applies_to": "Service contracts (studios, courses, subscriptions)",
@@ -188,7 +252,7 @@
   {
    "topic": "cooling-off",
    "rule": "Sales of $25 or more solicited by phone or in person away from the seller's premises may be cancelled for three business days, including courses; email cancellation counts.",
-   "applies_to": "Personal solicitation sellers",
+   "applies_to": "Sales solicited by phone or in person, made away from the seller's place of business. Excluded: under $25, insurance, newspapers, regulated cable, broadcast and telecom, prior negotiations at a shop, and sales with a disclosed 15-day full refund (51-18-08)",
    "law": "N.D.C.C. ch. 51-18 (home solicitation sales)",
    "article": "51-18-02(1)-(2)",
    "status": "in force",
@@ -219,6 +283,18 @@
    "source": "official",
    "url": "https://ndlegis.gov/cencode/t51c18.pdf",
    "quote": "No agreement of the buyer in a personal solicitation sale is enforceable unless it is in writing",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "In personal solicitation sales, do not offer a rebate or discount for referrals that depends on something happening after the buyer agrees; such a sale is voidable by the buyer.",
+   "applies_to": "Personal solicitation sellers",
+   "law": "N.D.C.C. ch. 51-18 (home solicitation sales)",
+   "article": "51-18-03",
+   "status": "in force",
+   "source": "official",
+   "url": "https://ndlegis.gov/cencode/t51c18.pdf",
+   "quote": "if the earning of the commission, rebate, or discount is contingent upon an event that is to happen subsequent to the time the buyer agrees to buy",
    "read": "2026-12-29"
   },
   {
@@ -294,6 +370,32 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "marketing",
+   "rule": "Commercial email may not disguise its origin or have a misleading subject line; recipients get $500 or actual damages. The chapter also asks \"ADV\" subjects, which federal CAN-SPAM overrides.",
+   "applies_to": "Senders from North Dakota or to its residents",
+   "law": "North Dakota commercial electronic mail, N.D.C.C. 51-27",
+   "article": "51-27-02, 03 and 06",
+   "status": "in force",
+   "source": "official",
+   "url": "https://ndlegis.gov/cencode/t51c27.pdf",
+   "quote": "Damages to the recipient of a commercial electronic mail message sent in violation of this chapter are five hundred dollars",
+   "read": "2026-12-29",
+   "note": "The chapter is marked \"contingent expiration date - see note\"; the note was not found, so whether it has expired is not established. Preemption: 15 U.S.C. 7707(b)(1)."
+  },
+  {
+   "topic": "marketing",
+   "rule": "No unsolicited advertising faxes, except to prior customers or contacts, or short ones sent between 9 p.m. and 6 a.m.; never after a written refusal. Liability $50 per month of receipt.",
+   "applies_to": "Fax senders",
+   "law": "North Dakota miscellaneous provisions, N.D.C.C. 51-07",
+   "article": "51-07-23",
+   "status": "in force",
+   "source": "official",
+   "url": "https://ndlegis.gov/cencode/t51c07.pdf",
+   "quote": "It is unlawful for any person to initiate the unsolicited transmission of a telefacsimile message promoting a good or service",
+   "read": "2026-12-29",
+   "note": "Federal fax law also applies."
+  },
+  {
    "topic": "contract-capacity",
    "rule": "Minors are under 18.",
    "applies_to": "All persons",
@@ -315,19 +417,21 @@
    "source": "official",
    "url": "https://ndlegis.gov/cencode/t14c10.pdf",
    "quote": "either before the minor's majority or within one year's time afterwards",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Necessaries (14-10-12) and contracts made under a statute (14-10-13) cannot be disaffirmed."
   },
   {
    "topic": "minors-online",
-   "rule": "Commercial sites with over one third sexual material harmful to minors must verify age 18 and keep no identifying data; parents and affected users may sue.",
-   "applies_to": "Commercial publishers",
+   "rule": "Commercial sites with over one third sexual material harmful to minors must verify age 18 and keep no identifying data. Parents, and people whose data was kept, may sue for injunction, compensatory and exemplary damages and fees.",
+   "applies_to": "Commercial publishers; news outlets, internet providers, search engines, cloud providers and app stores only giving access are excluded",
    "law": "N.D.C.C. 51-07-32 (2025, HB 1561)",
    "article": "51-07-32",
    "status": "in force",
    "source": "official",
    "url": "https://ndlegis.gov/cencode/t51c07.pdf",
    "quote": "A commercial entity or third party that performs the required age verification may not retain any identifying information",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Laws 2025, applying from 1 August 2025 (reported). Web search on 29 Dec 2026 found no court order; dockets were not searched."
   },
   {
    "topic": "tracking-notice",
@@ -372,7 +476,7 @@
     "https://ndlegis.gov/cencode/t14.html",
     "https://ndlegis.gov/sites/default/files/resource/69-2025/final-bill-status/2025finalbillstatus.pdf"
    ],
-   "note": "No minors' data rule found in the title 51 and 14 chapter lists or a keyword search of the 2025 bill status report."
+   "note": "No minors' data rule found in the title 51 and 14 chapter lists or a keyword search of the 2025 bill status report. Court orders: none found by web search for the age verification law."
   },
   {
    "topic": "biometrics",

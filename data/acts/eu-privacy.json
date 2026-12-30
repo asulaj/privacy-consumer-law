@@ -3308,6 +3308,32 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "employees",
+   "rule": "Hiring: never ask applicants what they earn or earned before. Tell them the starting pay or its range in time for the negotiation, for example in the job advert. A hiring form or software must have no field for past pay.",
+   "applies_to": "All employers, public and private, and recruiting software they use",
+   "law": "Pay Transparency Directive (EU) 2023/970",
+   "article": "5(1)-(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "http://publications.europa.eu/resource/cellar/5bbb9daf-f470-11ed-a05c-01aa75ed71a1.0006.03/DOC_1",
+   "quote": "An employer shall not ask applicants about their pay history during their current or previous employment relationships.",
+   "read": "2026-12-30",
+   "note": "Countries had to put it into national law by 7 June 2026: check the country's own act."
+  },
+  {
+   "topic": "employees",
+   "rule": "Staff may ask in writing for their own pay level and the average pay, by sex, of people doing the same work or work of equal value: answer within two months and remind all staff of this right every year. No clause may forbid them to tell others their own pay.",
+   "applies_to": "All employers, public and private",
+   "law": "Pay Transparency Directive (EU) 2023/970",
+   "article": "7(1), (3)-(5)",
+   "status": "in force",
+   "source": "official",
+   "url": "http://publications.europa.eu/resource/cellar/5bbb9daf-f470-11ed-a05c-01aa75ed71a1.0006.03/DOC_1",
+   "quote": "Workers shall not be prevented from disclosing their pay for the purpose of the enforcement of the principle of equal pay.",
+   "read": "2026-12-30",
+   "note": "Countries had to put it into national law by 7 June 2026: check the country's own act."
+  },
+  {
    "topic": "cookies",
    "rule": "Storing or reading information on a user's device needs consent after clear information about purposes.",
    "applies_to": "Websites, apps and service providers",

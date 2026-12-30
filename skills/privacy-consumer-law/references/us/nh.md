@@ -88,7 +88,7 @@ Authorities: [New Hampshire Department of Justice, Consumer Protection and Antit
 
 ## minors-online
 
-- No national rule found. No social media, app store, design code or adult-site age check law: HB 1658, HB 1650 and SB 648 failed in 2026. Secondary sources; see the AI chatbot and child-data entries. Looked in: [1](g), [2](c), [3](.), [4](n), [5](h), [6](.), [7](g), [8](o), [9](v), [10]( ), [11](R), [12](S), [13](A), [14]( ), [15](a), [16](n), [17](d), [18]( ), [19](b), [20](i), [21](l), [22](l), [23]( ), [24](p), [25](a), [26](g), [27](e), [28](s), [29]( ), [30]((), [31](r), [32](e), [33](f), [34](u), [35](s), [36](e), [37](d), [38]()), [39](;), [40]( ), [41](s), [42](e), [43](a), [44](r), [45](c), [46](h), [47](e), [48](s), [49]( ), [50](o), [51](f), [52]( ), [53](2), [54](0), [55](2), [56](6), [57]( ), [58](b), [59](i), [60](l), [61](l), [62](s), [63](;), [64]( ), [65](N), [66](C), [67](S), [68](L), [69]( ), [70](t), [71](r), [72](a), [73](c), [74](k), [75](e), [76](r), [77]( ), [78](r), [79](e), [80](s), [81](u), [82](l), [83](t), [84](s), [85](;), [86]( ), [87](H), [88](B), [89]( ), [90](1), [91](6), [92](5), [93](8), [94](,), [95]( ), [96](H), [97](B), [98]( ), [99](1), [100](6), [101](5), [102](0), [103](,), [104]( ), [105](S), [106](B), [107]( ), [108](6), [109](4), [110](8), [111]( ), [112](h), [113](i), [114](s), [115](t), [116](o), [117](r), [118](i), [119](e), [120](s)
+- No national rule found. No social media, app store, design code or adult-site age check law: HB 1658, HB 1650 and SB 648 failed in 2026. Secondary sources; see the AI chatbot and child-data entries. Looked in: gc.nh.gov RSA and bill pages (refused); searches of 2026 bills; NCSL tracker results; HB 1658, HB 1650, SB 648 histories.
 
 ## contract-capacity
 
@@ -175,7 +175,7 @@ Authorities: [New Hampshire Department of Justice, Consumer Protection and Antit
 
 ## data-brokers
 
-- No national rule found. No data broker registry: HB 1694 was voted inexpedient to legislate on 5 February 2026. Secondary sources. Looked in: [1](g), [2](c), [3](.), [4](n), [5](h), [6](.), [7](g), [8](o), [9](v), [10]( ), [11](R), [12](S), [13](A), [14]( ), [15](a), [16](n), [17](d), [18]( ), [19](b), [20](i), [21](l), [22](l), [23]( ), [24](p), [25](a), [26](g), [27](e), [28](s), [29]( ), [30]((), [31](r), [32](e), [33](f), [34](u), [35](s), [36](e), [37](d), [38]()), [39](;), [40]( ), [41](L), [42](e), [43](g), [44](i), [45](S), [46](c), [47](a), [48](n), [49]( ), [50](a), [51](n), [52](d), [53]( ), [54](V), [55](i), [56](t), [57](a), [58](l), [59](L), [60](a), [61](w), [62]( ), [63](r), [64](e), [65](s), [66](u), [67](l), [68](t), [69](s), [70]( ), [71](o), [72](n), [73]( ), [74](H), [75](B), [76]( ), [77](1), [78](6), [79](9), [80](4)
+- No national rule found. No data broker registry: HB 1694 was voted inexpedient to legislate on 5 February 2026. Secondary sources. Looked in: gc.nh.gov RSA and bill pages (refused); LegiScan and VitalLaw results on HB 1694.
 
 ## auto-renewal
 

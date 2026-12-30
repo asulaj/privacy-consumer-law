@@ -396,8 +396,8 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Law: FTC Act; COPPA, FTC press release, 22 December 2026 · [authority](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety), read 2026-12-29
   - «Roblox fails to provide notice or obtain parental consent, including for children under 13, before a user creates an account and instead relies on users to check a box to affirm their parents have consented—cutting parents out of the process to generate more sign-ups»
   - Note: Pending lawsuit; nothing has been decided.
-- No national rule found. No federal privacy statute specific to ages 13-17; COPPA stops at under 13. State laws are not checked here. Looked in: [1](https://www.govinfo.gov/link/uscode/15/6502?link-type=html), [2](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312), [3](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7757.xml), [4](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s836.xml)
-- **Not read.** State privacy, age-verification and social media laws are outside this federal file.
+- No national rule found. No federal privacy statute specific to ages 13-17; COPPA stops at under 13. State laws are not checked here. Looked in: [1](https://www.govinfo.gov/link/uscode/15/6502?link-type=html); [2](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312); [3](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7757.xml); [4](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s836.xml).
+- **Not read.** State privacy, age-verification and social media laws are outside this federal file. Tried: [1](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=312).
 
 ## ai
 
@@ -422,7 +422,7 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Anyone selling or advertising AI features.
   - Law: FTC Act, FTC press release, 25 September 2024 (AI claims) · [official text](https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-announces-crackdown-deceptive-ai-claims-schemes), read 2026-12-29
   - «The FTC’s enforcement actions make clear that there is no AI exemption from the laws on the books.»
-- No national rule found. No federal statute overriding state AI laws; executive orders and an FTC proposal do not do so by themselves. Looked in: [1](https://www.govinfo.gov/content/pkg/FR-2025-12-16/html/2025-23092.htm), [2](https://www.govinfo.gov/content/pkg/FR-2026-07-07/html/2026-13628.htm), [3](https://www.govinfo.gov/content/pkg/FR-2026-06-05/html/2026-11415.htm), [4](https://www.govinfo.gov/content/pkg/FR-2026-10-02/html/2026-20321.htm)
+- No national rule found. No federal statute overriding state AI laws; executive orders and an FTC proposal do not do so by themselves. Looked in: [1](https://www.govinfo.gov/content/pkg/FR-2025-12-16/html/2025-23092.htm); [2](https://www.govinfo.gov/content/pkg/FR-2026-07-07/html/2026-13628.htm); [3](https://www.govinfo.gov/content/pkg/FR-2026-06-05/html/2026-11415.htm); [4](https://www.govinfo.gov/content/pkg/FR-2026-10-02/html/2026-20321.htm).
 
 ## unfair-deceptive
 
@@ -461,7 +461,7 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Apps and SDKs collecting location data.
   - Law: FTC Act, FTC press release, 12 April 2024 (X-Mode) · [official text](https://www.ftc.gov/news-events/news/press-releases/2024/04/ftc-finalizes-order-x-mode-successor-outlogic-prohibiting-it-sharing-or-selling-sensitive-location), read 2026-12-29
   - «The Federal Trade Commission has finalized an order prohibiting data broker X-Mode and its successor Outlogic from sharing or selling any sensitive location data»
-- No national rule found. No enacted federal comprehensive privacy law; the bills of the 119th Congress were not law on 29 December 2026. Looked in: [1](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7757.xml), [2](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s836.xml), [3](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1748.xml), [4](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3149.xml), [5](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8413.xml)
+- No national rule found. No enacted federal comprehensive privacy law; the bills of the 119th Congress were not law on 29 December 2026. Looked in: [1](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7757.xml); [2](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s836.xml); [3](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1748.xml); [4](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3149.xml); [5](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8413.xml).
 
 ## health-privacy-enforcement
 
@@ -520,7 +520,7 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Law: Restore Online Shoppers' Confidence Act (ROSCA), FTC press release, 25 September 2025 (Amazon Prime) · [official text](https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-secures-historic-25-billion-settlement-against-amazon), read 2026-12-29
   - «The process cannot be difficult, costly, or time-consuming and must be available using the same method that consumers used to sign up;»
   - Note: The order binds that company; it shows what the FTC accepts as simple cancellation.
-- **Not read.** The court file of the FTC case against LA Fitness was not opened; the FTC page, last updated 26 January 2026, lists it as pending.
+- **Not read.** The court file of the FTC case against LA Fitness was not opened; the FTC page, last updated 26 January 2026, lists it as pending. Tried: [1](https://www.ftc.gov/legal-library/browse/cases-proceedings/la-fitness).
 
 ## click-to-cancel-status
 
@@ -725,7 +725,7 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Law: HIPAA, 91 FR 74848 (19 November 2026) · [official text](https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23429.htm), read 2026-12-29
   - «The final rule is effective on January 19, 2027. Compliance date: Persons subject to this regulation must comply with the applicable requirements of this final rule by July 19, 2027. … as soon as practicable, but no later than 15 calendar days after receipt of the request,»
   - Note: Being sent records by a patient does not by itself make the receiving app subject to HIPAA; the FTC breach rule may apply.
-- **Not read.** Only the HIPAA provisions listed above were read, not all of the Privacy and Security Rules.
+- **Not read.** Only the HIPAA provisions listed above were read, not all of the Privacy and Security Rules. Tried: [1](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-45.xml?part=164&section=164.306); [2](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-45.xml?part=164&section=164.508); [3](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-45.xml?part=164&section=164.524).
 
 ## sms-calls
 
@@ -811,7 +811,7 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Law: Telephone Consumer Protection Act (TCPA), King v. Bon Charge, No. 25-cv-00105 (D. Del. 30 April 2026) · [court](https://www.govinfo.gov/content/pkg/USCOURTS-ded-1_25-cv-00105/pdf/USCOURTS-ded-1_25-cv-00105-1.pdf), read 2026-12-29
   - «the quiet-hours provision does not require a person’s “prior express invitation or permission” to be “evidenced by a signed, written agreement” … So the texts Bon Charge sent were not “telephone solicitation[s],” and the quiet-hours provision does not apply.»
   - Note: One trial court, at an early stage. Sending between 8 a.m. and 9 p.m. local time stays the safe choice.
-- **Not read.** Later history of the Seventh Circuit ruling on texts (rehearing, Supreme Court petition) was searched but no docket was opened; other appeals courts' views on texts were not read.
+- **Not read.** Later history of the Seventh Circuit ruling on texts (rehearing, Supreme Court petition) was searched but no docket was opened; other appeals courts' views on texts were not read. Tried: [1](https://www.govinfo.gov/content/pkg/USCOURTS-ca7-25-02398/pdf/USCOURTS-ca7-25-02398-0.pdf).
 - *Opinion, not law.* Are marketing texts "calls" under the TCPA do-not-call private action? Daniel Levin (ZwillGen, 2026-03-27): Courts are split on whether texts are calls for the do-not-call claim, so that theory is no longer straightforward; FCC rules still matter and should not be ignored. [The Rest is Still Unwritten: TCPA Plaintiffs Are Pressure-Testing the FCC’s Rules and Courts Are Continuing to Split](https://www.zwillgen.com/privacy/tcpa-plaintiffs-pressure-testing-fcc-rules-courts-split/)
 - *Opinion, not law.* Is the Seventh Circuit ruling a safe harbour for marketing texts? Brian I. Hays (Troutman Pepper Locke, 2026-07-15): No: keep prior express written consent, honour STOP and keep do-not-call compliance, because FCC enforcement is unaffected and state laws expressly cover texts. [Seventh Circuit Rules Text Messages Are Not “Telephone Calls” Under TCPA § 227(c)(5) — A Circuit Split Emerges](https://www.troutman.com/insights/seventh-circuit-rules-text-messages-are-not-telephone-calls-under-tcpa-%C2%A7-227c5-a-circuit-split-emerges/)
 - *Opinion, not law.* Does a consumer's consent remove texts from federal quiet hours? Troy Lieberman (Nixon Peabody, 2026-05-13): A Delaware court said yes at the pleading stage, which helps businesses, but it is one data point and not the final word. [A loud decision on TCPA quiet hours](https://www.nixonpeabody.com/insights/alerts/2026/05/13/a-loud-decision-on-tcpa-quiet-hours)
@@ -1086,7 +1086,7 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Sellers soliciting sales away from their place of business (home, fairs, rented rooms, workplaces); $25+ at the home, $130+ elsewhere.
   - Law: Cooling-Off Rule, 16 CFR 429.0(a)(1)-(6), 429.3 · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=429), read 2026-12-29
   - «Made pursuant to prior negotiations in the course of a visit by the buyer to a retail business establishment having a fixed permanent location where the goods are exhibited or the services are offered for sale on a continuing basis;»
-- No national rule found. No general federal right to withdraw from an online purchase. Looked in: [1](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=429), [2](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=435), [3](https://consumer.ftc.gov/articles/buyers-remorse-ftcs-cooling-rule-may-help)
+- No national rule found. No general federal right to withdraw from an online purchase. Looked in: [1](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=429); [2](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=435); [3](https://consumer.ftc.gov/articles/buyers-remorse-ftcs-cooling-rule-may-help).
 
 ## shipping-refunds
 
@@ -1283,7 +1283,7 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Law: Stored Communications Act (ECPA), 18 U.S.C. 2702(a) · [official text](https://www.govinfo.gov/link/uscode/18/2702?link-type=html), read 2026-12-29
   - «a person or entity providing an electronic communication service to the public shall not knowingly divulge to any person or entity the contents of a communication while in electronic storage by that service;»
   - Note: Exceptions are in 2702(b) and (c).
-- **Not read.** Stein v. Edward-Elmhurst Health, said to be before the Seventh Circuit on the crime-tort exception, could not be opened (page not found; refused).
+- **Not read.** Stein v. Edward-Elmhurst Health, said to be before the Seventh Circuit on the crime-tort exception, could not be opened (page not found; refused). Tried: [1](https://www.govinfo.gov/content/pkg/USCOURTS-ilnd-1_23-cv-14515/pdf/USCOURTS-ilnd-1_23-cv-14515-0.pdf); [2](https://www.uschamber.com/cases/food-drug-and-healthcare/stein-v-edward-elmhurst-health).
 - *Opinion, not law.* Does the crime-tort exception expose website operators using trackers under the federal Wiretap Act? Julie Rubash (Sourcepoint, 2026-09-22): Courts reached opposite results on the same day; the federal statute needs one party's consent, but all-party-consent states give plaintiffs a route regardless. [Michigan Court Lets Patients’ Federal Wiretap Act Claim Over Website Tracking Proceed as Pennsylvania Court Reaches the Opposite Result](https://sourcepoint.com/blog/michigan-court-lets-patients-federal-wiretap-act-claim-over-website-tracking-proceed-as-pennsylvania-court-reaches-the-opposite-result/)
 - *Opinion, not law.* How should site operators react to the split over tracking and the federal wiretap law? Usama Kahf (Fisher Phillips, 2026-04-07): Treat it as unsettled: map data flows, disclose tracking accurately, use consent tools where needed, tighten vendor contracts and keep sensitive data away from trackers. [Multi-Court Split on Website Tracking Federal Wiretapping Claims Creates Compliance Confusion: 6 Strategies to Avoid Risk](https://www.fisherphillips.com/en/insights/insights/multi-court-split-on-website-tracking-federal-wiretapping-claims-creates-compliance-confusion)
 
@@ -1362,7 +1362,7 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Any business holding consumer-report information, including employers and landlords.
   - Law: FTC Disposal Rule, 16 CFR 682.3(a) · [official text](https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-16.xml?part=682), read 2026-12-29
   - «must properly dispose of such information by taking reasonable measures to protect against unauthorized access to or use of the information in connection with its disposal.»
-- **Not read.** The detailed privacy-notice regulations (12 CFR 1016) and the duties of credit-reporting agencies themselves were not read.
+- **Not read.** The detailed privacy-notice regulations (12 CFR 1016) and the duties of credit-reporting agencies themselves were not read. Tried: [1](https://www.govinfo.gov/link/uscode/15/6802?link-type=html); [2](https://www.govinfo.gov/link/uscode/15/1681b?link-type=html).
 
 ## accessibility
 
@@ -1416,7 +1416,7 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Law: Communications accessibility law (47 U.S.C. 617), 47 U.S.C. 617(b)(1) · [official text](https://www.govinfo.gov/link/uscode/47/617?link-type=html), read 2026-12-29
   - «a provider of advanced communications services shall ensure that such services offered by such provider in or affecting interstate commerce are accessible to and usable by individuals with disabilities, unless the requirements of this subsection are not achievable.»
   - Note: The FCC may waive this for services designed mainly for another purpose (617(h)(1)); without a waiver, assume it applies.
-- **Not read.** Appeals decisions outside the Ninth Circuit on sites with no physical place of business were not read at the courts' own sites; secondary sources describe a split.
+- **Not read.** Appeals decisions outside the Ninth Circuit on sites with no physical place of business were not read at the courts' own sites; secondary sources describe a split. Tried: [1](https://cdn.ca9.uscourts.gov/datastore/opinions/2019/01/15/17-55504.pdf).
 
 ## foreign-data-transfers
 
@@ -1522,7 +1522,7 @@ Authorities: [Federal Trade Commission](https://www.ftc.gov) (Consumer protectio
   - Who: Covered platforms.
   - Law: TAKE IT DOWN Act (Pub. L. 119-12), FTC press release, 19 May 2026 · [official text](https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-begins-enforcing-take-it-down-act), read 2026-12-29
   - «The Federal Trade Commission today began enforcing the TAKE IT DOWN Act (TIDA), a law requiring platforms, at the request of victims, to remove intimate photos or videos shared online without victims’ consent.»
-- **Not read.** The codified text returned an error (HTTP 400); the public law text was read instead.
+- **Not read.** The codified text returned an error (HTTP 400); the public law text was read instead. Tried: [1](https://www.govinfo.gov/link/uscode/47/223a?link-type=html).
 
 ## data-security
 

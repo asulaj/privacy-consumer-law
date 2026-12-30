@@ -1,7 +1,7 @@
 {
  "id": "md",
  "name": "Maryland",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "authorities": [
   {
    "role": "Consumer Protection Division, Office of the Attorney General",
@@ -307,6 +307,42 @@
    "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4808&enactments=false",
    "quote": "$2,500 per affected child for each negligent violation",
    "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-privacy",
+   "rule": "No targeted advertising based on what the school service learned, no student profile except for a school purpose, no sale of student information, and no disclosure except in the listed cases, such as a service provider bound by contract.",
+   "applies_to": "Operators under a contract with a Maryland public school or school system whose site, service or app processes student information; not general audience services",
+   "law": "Md. Educ. § 4-131 (student information held by school services)",
+   "article": "4-131(d)(1), (e)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=4-131&enactments=false",
+   "quote": "Engage in targeted advertising if the advertising is based on information, including covered information and persistent unique identifiers, that the operator has acquired because of the use of the operator’s site, service, or application",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "minors-privacy",
+   "rule": "Protect student information with reasonable security and delete it within a reasonable time when the school or the school system asks.",
+   "applies_to": "Operators under a contract with a Maryland public school or school system whose site, service or app processes student information; not general audience services",
+   "law": "Md. Educ. § 4-131 (student information held by school services)",
+   "article": "4-131(c)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=4-131&enactments=false",
+   "quote": "delete within a reasonable time the covered information if the public school or local school system requests deletion of the covered information",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "minors-privacy",
+   "rule": "Another use or disclosure, never a sale, needs a clear notice and the consent of the parent or guardian, or of the student from 18.",
+   "applies_to": "Operators under a contract with a Maryland public school or school system whose site, service or app processes student information; not general audience services",
+   "law": "Md. Educ. § 4-131 (student information held by school services)",
+   "article": "4-131(h)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=4-131&enactments=false",
+   "quote": "Obtained the affirmative consent of the student, if the student is at least 18 years old, or the student’s parent or guardian to use or disclose the student’s covered information",
+   "read": "2026-12-30"
   },
   {
    "topic": "minors-online",
@@ -765,13 +801,5 @@
    "note": "Companion chatbot bill HB 952 passed the House and did not pass the Senate in 2026; no consumer chatbot statute found."
   }
  ],
- "not_read": [
-  {
-   "topic": "minors-privacy",
-   "tried": [
-    "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=4-131&enactments=false"
-   ],
-   "why": "Student data privacy rules for operators of school services (Md. Educ. § 4-131) were not read in this review; anyone building for schools should read them."
-  }
- ]
+ "not_read": []
 }

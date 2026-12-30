@@ -1,10 +1,10 @@
 {
   "name": "privacy-consumer-law",
-  "version": "1.0.0",
-  "description": "EU and US privacy and consumer law, checked while you design or build, with the official text of each article",
+  "version": "2.0.0",
+  "description": "Privacy, consumer and AI law of the EU, the EEA and the United States: finds the rules that apply with quote and official link, writes the documents, and audits the software like a strict DPO",
   "author": { "name": "asulaj", "url": "https://github.com/asulaj" },
   "homepage": "https://github.com/asulaj/privacy-consumer-law",
   "repository": "https://github.com/asulaj/privacy-consumer-law",
   "license": "MIT",
-  "keywords": ["gdpr", "privacy", "consumer-law", "ccpa", "coppa", "compliance"]
+  "keywords": ["gdpr", "privacy", "consumer-law", "ccpa", "coppa", "ai-act", "eea", "dpo", "compliance"]
 }

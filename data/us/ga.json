@@ -1,7 +1,7 @@
 {
  "id": "ga",
  "name": "Georgia",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "authorities": [
   {
    "role": "attorney general (consumer protection and privacy)",
@@ -14,7 +14,7 @@
   "The breach notice law reaches only information brokers and government bodies, not ordinary private businesses.",
   "The online auto-renewal act skips plans of 31 days or less, so normal monthly subscriptions are outside it.",
   "Health spas: AG-approved contract forms, 7 business days to cancel, 36 months maximum, non-compliant contracts void.",
-  "Social media rules for under-16s are enforceable again since 15 October 2026; companion chatbot duties start 1 July 2027."
+  "Social media rules for under-16s were freed by the Eleventh Circuit (15 October 2026; mandate reported 10 December, order not opened); companion chatbot duties start 1 July 2027."
  ],
  "entries": [
   {
@@ -259,7 +259,7 @@
   },
   {
    "topic": "memberships",
-   "rule": "The member may cancel in writing within seven business days of signing, mailing or hand-delivering the notice before midnight of the seventh day.",
+   "rule": "The member may cancel in writing within seven business days of signing (notice mailed or hand-delivered by midnight of day seven, with contracts and cards returned); refund less services received, at most $100.",
    "applies_to": "Health spas and their members",
    "law": "Health spa contracts, O.C.G.A. 10-1-393.2",
    "article": "10-1-393.2(e)",
@@ -345,7 +345,7 @@
    "url": "https://law.onecle.com/georgia/title-10/10-1-6.html",
    "quote": "The buyer shall have a right to cancel a home solicitation sale agreement until 12:00 Midnight of the third business day after the day on which the buyer signs the agreement.",
    "read": "2026-12-29",
-   "note": "The seller may keep 5% of the price or $25, whichever is less. Private consolidated copy (the free official code at Lexis needs a script); the page is dated 2016, so later amendments were not checked."
+   "note": "The statute asks for certified mail notice in (b) but says in (f) that any expression of intent is effective. The seller may keep 5% of the price or $25, whichever is less. Private consolidated copy (the free official code at Lexis needs a script); the page is dated 2016, so later amendments were not checked."
   },
   {
    "topic": "cooling-off",
@@ -421,12 +421,12 @@
    "source": "official",
    "url": "https://gov.georgia.gov/document/2024-signed-legislation/sb-351/download",
    "quote": "The provider of a social media platform shall make commercially reasonable efforts … to verify the age of account holders with a level of certainty appropriate to the risks",
-   "read": "2026-12-29",
-   "note": "A district court preliminarily enjoined the Act on 26 June 2025; the Eleventh Circuit vacated that injunction on 15 October 2026 (NetChoice v. Attorney General, No. 25-12436) and remanded. The case continues; no rehearing or Supreme Court order was opened."
+   "read": "2026-12-30",
+   "note": "A district court enjoined the Act on 26 June 2025; the Eleventh Circuit vacated that on 15 October 2026 (No. 25-12436). NetChoice asked to hold the mandate for Supreme Court review; a law firm update seen only in search results says it issued on 10 December 2026. That order was not opened."
   },
   {
    "topic": "minors-online",
-   "rule": "No account for a child under 16 without the express consent of a parent or guardian.",
+   "rule": "No account for a child under 16 without the express consent of a parent or guardian: signed form, toll-free or video call, ID or payment card data deleted after checking, email plus identity check, or another commercially reasonable method.",
    "applies_to": "Social media platforms",
    "law": "Protecting Georgia's Children on Social Media Act of 2024 (SB 351)",
    "article": "O.C.G.A. 39-6-2(c)",
@@ -434,8 +434,21 @@
    "source": "official",
    "url": "https://gov.georgia.gov/document/2024-signed-legislation/sb-351/download",
    "quote": "shall permit a minor to be an account holder … unless such provider obtains the express consent of such minor's parent or guardian.",
-   "read": "2026-12-29",
-   "note": "A district court preliminarily enjoined the Act on 26 June 2025; the Eleventh Circuit vacated that injunction on 15 October 2026 (NetChoice v. Attorney General, No. 25-12436) and remanded. The case continues; no rehearing or Supreme Court order was opened."
+   "read": "2026-12-30",
+   "note": "A district court enjoined the Act on 26 June 2025; the Eleventh Circuit vacated that on 15 October 2026 (No. 25-12436). NetChoice asked to hold the mandate for Supreme Court review; a law firm update seen only in search results says it issued on 10 December 2026. That order was not opened."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "On a parent's request, list and describe the platform features for filtering or moderating content, including those the account holder can switch off or change.",
+   "applies_to": "Social media platforms",
+   "law": "Protecting Georgia's Children on Social Media Act of 2024 (SB 351)",
+   "article": "O.C.G.A. 39-6-2(e)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://gov.georgia.gov/document/2024-signed-legislation/sb-351/download",
+   "quote": "parent or guardian of a minor, a list and description of the",
+   "read": "2026-12-30",
+   "note": "A district court enjoined the Act on 26 June 2025; the Eleventh Circuit vacated that on 15 October 2026 (No. 25-12436). NetChoice asked to hold the mandate for Supreme Court review; a law firm update seen only in search results says it issued on 10 December 2026. That order was not opened."
   },
   {
    "topic": "minors-privacy",
@@ -447,8 +460,8 @@
    "source": "official",
    "url": "https://gov.georgia.gov/document/2024-signed-legislation/sb-351/download",
    "quote": "The display of any advertising in the minor account holder's account based on such … minor account holder's personal information, except age and location;",
-   "read": "2026-12-29",
-   "note": "A district court preliminarily enjoined the Act on 26 June 2025; the Eleventh Circuit vacated that injunction on 15 October 2026 (NetChoice v. Attorney General, No. 25-12436) and remanded. The case continues; no rehearing or Supreme Court order was opened."
+   "read": "2026-12-30",
+   "note": "A district court enjoined the Act on 26 June 2025; the Eleventh Circuit vacated that on 15 October 2026 (No. 25-12436). NetChoice asked to hold the mandate for Supreme Court review; a law firm update seen only in search results says it issued on 10 December 2026. That order was not opened."
   },
   {
    "topic": "minors-online",
@@ -460,12 +473,25 @@
    "source": "official",
    "url": "https://gov.georgia.gov/document/2024-signed-legislation/sb-351/download",
    "quote": "The Attorney General … shall not initiate an action if the person or entity cures the noticed violation within 90 days … of receiving notice",
-   "read": "2026-12-29",
-   "note": "A district court preliminarily enjoined the Act on 26 June 2025; the Eleventh Circuit vacated that injunction on 15 October 2026 (NetChoice v. Attorney General, No. 25-12436) and remanded. The case continues; no rehearing or Supreme Court order was opened."
+   "read": "2026-12-30",
+   "note": "A district court enjoined the Act on 26 June 2025; the Eleventh Circuit vacated that on 15 October 2026 (No. 25-12436). NetChoice asked to hold the mandate for Supreme Court review; a law firm update seen only in search results says it issued on 10 December 2026. That order was not opened."
   },
   {
    "topic": "minors-online",
-   "rule": "Websites where more than 33.33% of material is harmful to minors must verify that visitors are at least 18; fines up to $10,000 per violation and private damages.",
+   "rule": "Terms, waivers or choice-of-law clauses cannot avoid this chapter or stop anyone cooperating with or complaining to the Attorney General; such clauses are void.",
+   "applies_to": "Social media platforms",
+   "law": "Protecting Georgia's Children on Social Media Act of 2024 (SB 351)",
+   "article": "O.C.G.A. 39-6-5",
+   "status": "in force",
+   "source": "official",
+   "url": "https://gov.georgia.gov/document/2024-signed-legislation/sb-351/download",
+   "quote": "such provision shall be null and void and unenforceable as contrary to public policy",
+   "read": "2026-12-30",
+   "note": "A district court enjoined the Act on 26 June 2025; the Eleventh Circuit vacated that on 15 October 2026 (No. 25-12436). NetChoice asked to hold the mandate for Supreme Court review; a law firm update seen only in search results says it issued on 10 December 2026. That order was not opened."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Public websites where more than 33.33% of material is harmful to minors must verify visitors are 18: fines up to $10,000 per violation (sought within one year) and private damages. News reporting, cloud providers and neutral internet or search providers are excluded.",
    "applies_to": "Commercial sites with substantial adult material",
    "law": "Protecting Georgia's Children on Social Media Act of 2024 (SB 351)",
    "article": "O.C.G.A. 39-5-5(b)-(c)",
@@ -473,7 +499,7 @@
    "source": "official",
    "url": "https://gov.georgia.gov/document/2024-signed-legislation/sb-351/download",
    "quote": "a commercial entity shall use a reasonable age … verification method, which may include, but not be limited to:",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Effective 1 July 2025. NetChoice's challenge concerned the social media provisions; no order on this section was opened."
   },
   {
@@ -486,11 +512,11 @@
    "source": "official",
    "url": "https://gov.georgia.gov/document/2024-signed-legislation/sb-351/download",
    "quote": "the commercial entity shall not retain any identifying information after access to the … material has been granted.",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "minors-privacy",
-   "rule": "Operators of services designed and marketed for K-12 use may not, without explicit written consent of a parent (or student of 18), target ads with student data, profile students, sell their data or disclose it outside listed exceptions.",
+   "rule": "Operators of services designed and marketed for K-12 use may not target ads with student data, profile students, sell their data or disclose it outside listed exceptions without explicit written consent of a parent or eligible student (disclosure: student over 13 may consent).",
    "applies_to": "Ed-tech websites and apps used in K-12 schools",
    "law": "Student Data Privacy, Accessibility, and Transparency Act",
    "article": "20-2-666(a)",
@@ -524,7 +550,7 @@
    "source": "official",
    "url": "https://gov.georgia.gov/document/2026-signed-legislation/sb-540/download",
    "quote": "A customer-service chatbot that either does not sustain a relationship across … multiple interactions or is not designed to elicit emotional attachment;",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "ai",
@@ -536,19 +562,31 @@
    "source": "official",
    "url": "https://gov.georgia.gov/document/2026-signed-legislation/sb-540/download",
    "quote": "At least every three hours during continued interaction.",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "minors-online",
+   "rule": "For known or presumed minors, take reasonable measures to stop the bot leading them to believe it is a real person, including claiming to be sentient or denying the AI disclosure.",
+   "applies_to": "Companion chatbot operators",
+   "law": "SB 540 (2026), AI companion chatbots, O.C.G.A. 39-5-6",
+   "article": "39-5-6(c)",
+   "status": "adopted, applies 2027-07-01",
+   "source": "official",
+   "url": "https://gov.georgia.gov/document/2026-signed-legislation/sb-540/download",
+   "quote": "operator shall institute reasonable measures to prevent the AI companion chatbot from",
+   "read": "2026-12-30"
   },
   {
    "topic": "ai",
    "rule": "No companion chatbot without a protocol for suicide, self-harm and crises with referrals such as 988; publish a summary and the yearly number of crisis referrals.",
    "applies_to": "Companion chatbot operators",
    "law": "SB 540 (2026), AI companion chatbots, O.C.G.A. 39-5-6",
-   "article": "39-5-6(f)",
+   "article": "39-5-6(f)-(g)",
    "status": "adopted, applies 2027-07-01",
    "source": "official",
    "url": "https://gov.georgia.gov/document/2026-signed-legislation/sb-540/download",
    "quote": "An operator shall not make available an AI companion chatbot unless the operator … implements and maintains a protocol for detecting and addressing severe harm or related … emotional crises.",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "minors-online",
@@ -560,11 +598,11 @@
    "source": "official",
    "url": "https://gov.georgia.gov/document/2026-signed-legislation/sb-540/download",
    "quote": "Reminding or prompting the minor to return for companionship or emotional support;",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "minors-online",
-   "rule": "Before features that can generate sexually explicit content, use proportionate age assurance; minimise it, never sell the data or use it for anything else.",
+   "rule": "Before features that can generate sexually explicit content, use proportionate age assurance: minimise data, keep identity documents no longer than needed, never sell or reuse it, keep it at most 24 hours or a longer legally permitted time.",
    "applies_to": "Companion chatbot operators",
    "law": "SB 540 (2026), AI companion chatbots, O.C.G.A. 39-5-6",
    "article": "39-5-6(j)",
@@ -572,7 +610,7 @@
    "source": "official",
    "url": "https://gov.georgia.gov/document/2026-signed-legislation/sb-540/download",
    "quote": "an operator shall use a commercially reasonable age … assurance method proportionate to the risk of the feature.",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "ai",
@@ -584,7 +622,19 @@
    "source": "official",
    "url": "https://gov.georgia.gov/document/2026-signed-legislation/sb-540/download",
    "quote": "A civil penalty of up to $10,000.00 per knowing violation of this Code section;",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "ai",
+   "rule": "Hosting providers, app stores and search engines are not liable just for giving access to a companion chatbot they do not operate or control; a developer is not liable for a separate operator's public service.",
+   "applies_to": "hosting providers, app stores, search engines and model developers",
+   "law": "SB 540 (2026), AI companion chatbots, O.C.G.A. 39-5-6",
+   "article": "39-5-6(m)(2), (5)",
+   "status": "adopted, applies 2027-07-01",
+   "source": "official",
+   "url": "https://gov.georgia.gov/document/2026-signed-legislation/sb-540/download",
+   "quote": "Impose liability on a hosting provider, app store, or",
+   "read": "2026-12-30"
   },
   {
    "topic": "breach",
@@ -717,7 +767,7 @@
   },
   {
    "topic": "marketing",
-   "rule": "State at the start of a solicitation call who is calling; do not knowingly block caller ID.",
+   "rule": "State at the start of a solicitation call who is calling; do not use any method to block or get around caller ID (the 2024 Act removed the word knowingly).",
    "applies_to": "Telephone solicitors",
    "law": "Telephone solicitations, O.C.G.A. 46-5-27 (as amended by SB 73, 2024)",
    "article": "46-5-27(g)",
@@ -729,20 +779,20 @@
   },
   {
    "topic": "marketing",
-   "rule": "After more than one unlawful call in 12 months a person may sue caller and principal for actual loss or up to $2,000 per knowing violation, and may bring a class action without that cap.",
+   "rule": "After more than one unlawful call in 12 months a person may sue the caller and whoever it called for, for actual loss or $1,000 per violation, whichever is greater, plus fees; no knowledge needed; that limit does not apply in class actions.",
    "applies_to": "Consumers",
    "law": "Telephone solicitations, O.C.G.A. 46-5-27 (as amended by SB 73, 2024)",
    "article": "46-5-27(i)",
    "status": "in force",
    "source": "official",
    "url": "https://gov.georgia.gov/document/2024-signed-legislation/sb-73/download",
-   "quote": "$2,000.00 $1,000.00 in damages for each such knowing violation, whichever is … greater",
+   "quote": "$1,000.00 in damages for each such",
    "read": "2026-12-29",
-   "note": "In the Act as passed, $2,000 and the word knowing are struck through and $1,000 is inserted; the text layer shows both amounts. The same Act removed the 'did not know' defence; effective policies over third-party callers remain a defence. The Attorney General may impose up to $2,000 per knowing violation."
+   "note": "SB 73 strikes $2,000 and the word knowing and underlines $1,000 (seen in the PDF's drawn lines; the plain text layer shows both amounts). Sue within two years. A defence: enforced anti-violation policies over the third-party caller."
   },
   {
    "topic": "marketing",
-   "rule": "Automatic-dialer prerecorded sales or poll calls need prior consent (written for continuing consent), only 8 a.m. to 9 p.m., with caller name and number, and no random or sequential dialing.",
+   "rule": "Autodialed prerecorded sales or poll calls need prior consent (one call: to a live operator; repeated: written, valid two years), only 8 a.m. to 9 p.m., with caller name and number, no random or sequential dialing.",
    "applies_to": "Users of automatic dialers",
    "law": "Automatic dialing and recorded message equipment",
    "article": "46-5-23(a)(2)",
@@ -751,7 +801,7 @@
    "url": "https://law.onecle.com/georgia/title-46/46-5-23.html",
    "quote": "for the purpose of advertising or offering for sale, lease, rental, or as a gift any goods, services, or property",
    "read": "2026-12-29",
-   "note": "Private consolidated copy (the free official code at Lexis needs a script); the page is dated 2016, so later amendments were not checked."
+   "note": "Private consolidated copy (the free official code at Lexis needs a script); the page is dated 2016, so later amendments were not checked. Calls about payment, service or warranty of goods already bought, and debt collection, are exempt from the hours and equipment conditions in (a)(2)(B)-(G), not from consent."
   },
   {
    "topic": "pricing",
@@ -768,7 +818,7 @@
   },
   {
    "topic": "pricing",
-   "rule": "In-person cash sales: round the taxed total to the nearest five cents (1, 2, 6, 7 down; 3, 4, 8, 9 up); card and electronic payments are not rounded.",
+   "rule": "In-person cash sales: round the taxed total to the nearest five cents (1, 2, 6, 7 down; 3, 4, 8, 9 up); card and electronic payments are not rounded. While pennies are legal tender, accept exact cash.",
    "applies_to": "Merchants selling face to face",
    "law": "Rounding of cash totals (HB 1112, 2026), O.C.G.A. 10-1-970 to 971",
    "article": "10-1-971(a)",
@@ -781,7 +831,7 @@
   },
   {
    "topic": "gift-cards",
-   "rule": "Gift certificates and cards need their terms in the packaging and on request, and any expiry date and dormancy fee printed conspicuously. Georgia itself sets no minimum validity (federal law does).",
+   "rule": "Gift certificates and cards need their terms in the packaging and on request, and any expiry date and dormancy fee printed conspicuously; they stay valid according to those terms. This paragraph sets no minimum validity period.",
    "applies_to": "Issuers of gift cards and certificates",
    "law": "Fair Business Practices Act of 1975, O.C.G.A. 10-1-390 et seq.",
    "article": "10-1-393(b)(33)(A)",
@@ -803,9 +853,211 @@
    "url": "https://consumer.georgia.gov/consumer-topics/gift-cards",
    "quote": "Include the terms of the card in the accompanying packaging, make these available upon request, and honor the card in exchange for merchandise or services in accordance with those terms;",
    "read": "2026-12-29"
+  },
+  {
+   "topic": "enforcer",
+   "rule": "Since SB 73 the Attorney General may act on unlawful phone solicitations, with a civil penalty of up to $2,000 per violation; knowledge is no longer required.",
+   "applies_to": "Telephone solicitors and those they call for",
+   "law": "Telephone solicitations, O.C.G.A. 46-5-27 (as amended by SB 73, 2024)",
+   "article": "46-5-27(h)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://gov.georgia.gov/document/2024-signed-legislation/sb-73/download",
+   "quote": "to issue an order imposing a civil penalty up … to a maximum of $2,000.00 for each",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-online",
+   "rule": "For minors and child-directed companion bots, take reasonable measures against sexual content, simulated romance, encouraging secrets or isolation, guilt-tripping when the user leaves, and encouraging self-harm.",
+   "applies_to": "Companion chatbot operators",
+   "law": "SB 540 (2026), AI companion chatbots, O.C.G.A. 39-5-6",
+   "article": "39-5-6(d)",
+   "status": "adopted, applies 2027-07-01",
+   "source": "official",
+   "url": "https://gov.georgia.gov/document/2026-signed-legislation/sb-540/download",
+   "quote": "the AI companion chatbot is directed or marketed toward minor users, the operator shall … institute reasonable measures to prevent the AI companion chatbot from:",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "ai",
+   "rule": "An operator must not knowingly and intentionally make a companion chatbot claim to be licensed or authorised to give mental health, medical or counselling services, unless the operator is so authorised.",
+   "applies_to": "Companion chatbot operators",
+   "law": "SB 540 (2026), AI companion chatbots, O.C.G.A. 39-5-6",
+   "article": "39-5-6(h)",
+   "status": "adopted, applies 2027-07-01",
+   "source": "official",
+   "url": "https://gov.georgia.gov/document/2026-signed-legislation/sb-540/download",
+   "quote": "cause or program an AI companion … chatbot to make any representation that it is licensed, certified, or otherwise authorized to … provide professional mental health",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "minors-privacy",
+   "rule": "For known minor accounts, offer the minor or a parent tools for screen time, privacy settings, notification limits, safety settings and switching off relationship-simulation features.",
+   "applies_to": "Companion chatbot operators",
+   "law": "SB 540 (2026), AI companion chatbots, O.C.G.A. 39-5-6",
+   "article": "39-5-6(i)",
+   "status": "adopted, applies 2027-07-01",
+   "source": "official",
+   "url": "https://gov.georgia.gov/document/2026-signed-legislation/sb-540/download",
+   "quote": "For accounts known to belong to minor users, an operator shall offer reasonable tools … to a minor or parent",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Under SB 351 a minor is a Georgia resident known or reasonably believed by the platform to be under 16. Excluded: services mainly for email, streaming, news, shopping, gaming, education, professional networking and other listed uses, and those that bar minors and use age checks.",
+   "applies_to": "Anyone checking whether an app with profiles, posts and connections is covered",
+   "law": "Protecting Georgia's Children on Social Media Act of 2024 (SB 351)",
+   "article": "O.C.G.A. 39-6-1(3) and (6)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://gov.georgia.gov/document/2024-signed-legislation/sb-351/download",
+   "quote": "'Minor' means an individual who resides in this state and is actually known or … reasonably believed by a social media platform to be under the age of 16 years.",
+   "read": "2026-12-30",
+   "note": "A district court enjoined the Act on 26 June 2025; the Eleventh Circuit vacated that on 15 October 2026 (No. 25-12436). NetChoice asked to hold the mandate for Supreme Court review; a law firm update seen only in search results says it issued on 10 December 2026. That order was not opened."
+  },
+  {
+   "topic": "auto-renewal",
+   "rule": "Give an acknowledgment with the renewal terms, cancellation policy and how to cancel, in a form the consumer can easily keep; it may follow the initial order.",
+   "applies_to": "Online sellers of covered renewing plans",
+   "law": "Georgia Online Automatic Renewal Transparency Act (HB 528, 2023), O.C.G.A. 10-1-439.5 et seq.",
+   "article": "10-1-439.9(a)(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://gov.georgia.gov/document/2023-signed-legislation/hb-528/download",
+   "quote": "Fail to provide an acknowledgment that includes the automatic renewal offer terms … or continuous service offer terms.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "auto-renewal",
+   "rule": "Breaking the service contract renewal chapter makes the automatic renewal clause void and unenforceable.",
+   "applies_to": "Sellers of services under covered contracts",
+   "law": "O.C.G.A. 13-12 (automatic renewal of service contracts)",
+   "article": "13-12-5",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://law.onecle.com/georgia/title-13/13-12-5.html",
+   "quote": "A violation of this chapter renders the automatic renewal provision of a contract void and unenforceable.",
+   "read": "2026-12-29",
+   "note": "Private consolidated copy (the free official code at Lexis needs a script); the page is dated 2016, so later amendments were not checked."
+  },
+  {
+   "topic": "auto-renewal",
+   "rule": "Chapter 13-12 does not apply to banks and depository institutions and their affiliates, electric utilities, businesses regulated under Title 43 chapter 45, or local governments.",
+   "applies_to": "Listed entities",
+   "law": "O.C.G.A. 13-12 (automatic renewal of service contracts)",
+   "article": "13-12-4",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://law.onecle.com/georgia/title-13/13-12-4.html",
+   "quote": "This chapter shall not apply to: … (1) A financial institution as provided in Chapter 1 or 2 of Title 7",
+   "read": "2026-12-29",
+   "note": "Private consolidated copy (the free official code at Lexis needs a script); the page is dated 2016, so later amendments were not checked."
+  },
+  {
+   "topic": "memberships",
+   "rule": "A health spa is a business mainly offering exercise, weight or treatment services (gyms, studios, health clubs). Nonprofits, physician-owned practices and health care facility operations are excluded.",
+   "applies_to": "Health spas and gyms",
+   "law": "Health spa contracts, O.C.G.A. 10-1-393.2",
+   "article": "10-1-392(a)(16)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://law.onecle.com/georgia/title-10/10-1-392.html",
+   "quote": "\"Health spa\" means an establishment which provides, as one of its primary purposes, services or facilities which are purported to assist patrons to improve their physical condition",
+   "read": "2026-12-29",
+   "note": "Private consolidated copy (the free official code at Lexis needs a script); the page is dated 2016, so later amendments were not checked."
+  },
+  {
+   "topic": "memberships",
+   "rule": "If a substantial service is dropped, or a single-sex or mixed club switches, the member has 30 days from when they knew or should have known to cancel the rest and get a pro-rata refund; the contract must say so.",
+   "applies_to": "Health spas and gyms",
+   "law": "Health spa contracts, O.C.G.A. 10-1-393.2",
+   "article": "10-1-393.2(f)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://law.onecle.com/georgia/title-10/10-1-393.2.html",
+   "quote": "the member shall have 30 days from the time the member knew or should have known of the change to cancel the remainder of the membership and receive a refund",
+   "read": "2026-12-29",
+   "note": "Private consolidated copy (the free official code at Lexis needs a script); the page is dated 2016, so later amendments were not checked."
+  },
+  {
+   "topic": "memberships",
+   "rule": "The contract must say nothing more is owed if the club closes and offers no substantially similar location within ten miles.",
+   "applies_to": "Health spas and gyms",
+   "law": "Health spa contracts, O.C.G.A. 10-1-393.2",
+   "article": "10-1-393.2(i)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://law.onecle.com/georgia/title-10/10-1-393.2.html",
+   "quote": "no further payments shall be due to anyone, including any purchaser of any note associated with or contained in this contract, in the event the health spa",
+   "read": "2026-12-29",
+   "note": "Private consolidated copy (the free official code at Lexis needs a script); the page is dated 2016, so later amendments were not checked."
+  },
+  {
+   "topic": "memberships",
+   "rule": "The contract must let the estate of a member who dies cancel; the club may keep a predetermined fee plus the pro-rata amount for months already passed.",
+   "applies_to": "Health spas and gyms",
+   "law": "Health spa contracts, O.C.G.A. 10-1-393.2",
+   "article": "10-1-393.2(k)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://law.onecle.com/georgia/title-10/10-1-393.2.html",
+   "quote": "if the member dies during the membership term or any renewal term, his or her estate may cancel the contract",
+   "read": "2026-12-29",
+   "note": "Private consolidated copy (the free official code at Lexis needs a script); the page is dated 2016, so later amendments were not checked."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Connecting automatic dialing and recorded message equipment to call people in Georgia requires a permit from the Public Service Commission, renewed every two years.",
+   "applies_to": "Users of automatic dialers",
+   "law": "Automatic dialing and recorded message equipment",
+   "article": "46-5-23(c)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://law.onecle.com/georgia/title-46/46-5-23.html",
+   "quote": "unless a permit has been issued for such ADAD equipment by the commission",
+   "read": "2026-12-29",
+   "note": "Private consolidated copy (the free official code at Lexis needs a script); the page is dated 2016, so later amendments were not checked."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Sending commercial email that the sender knew or should have known is false or misleading, sent from, through or to a protected computer, is a crime.",
+   "applies_to": "Anyone sending commercial email",
+   "law": "Georgia Slam Spam E-mail Act, O.C.G.A. 16-9-100 et seq.",
+   "article": "16-9-101",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://law.onecle.com/georgia/title-16/16-9-101.html",
+   "quote": "Any person who initiates a commercial e-mail that the person knew or should have known to be false or misleading",
+   "read": "2026-12-29",
+   "note": "Private consolidated copy (the free official code at Lexis needs a script); the page is dated 2016, so later amendments were not checked."
+  },
+  {
+   "topic": "marketing",
+   "rule": "For deceptive commercial email, email service providers and domain owners (not every recipient) may sue for the greater of $5,000, $1,000 per email up to $2 million per incident, or actual damages, plus fees.",
+   "applies_to": "Senders of deceptive commercial email",
+   "law": "Georgia Slam Spam E-mail Act, O.C.G.A. 16-9-100 et seq.",
+   "article": "16-9-105",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://law.onecle.com/georgia/title-16/16-9-105.html",
+   "quote": "Liquidated damages of $1,000.00 for each offending commercial e-mail, up to a limit of $2 million per incident",
+   "read": "2026-12-29",
+   "note": "Private consolidated copy (the free official code at Lexis needs a script); the page is dated 2016, so later amendments were not checked."
   }
  ],
- "opinions": [],
+ "opinions": [
+  {
+   "topic": "marketing",
+   "question": "Does Georgia's 2024 telemarketing amendment raise class action risk?",
+   "view": "Yes: it reads SB 73 as making businesses liable for calls made by third parties, dropping the knowledge requirement and removing the $1,000 per-violation limit in class actions, leaving policy-based and wrong-number defences. Written with other colleagues.",
+   "author": "Sabrina Rose-Smith, Levi Swank, W. Kyle Tayman",
+   "firm": "Goodwin",
+   "title": "2024 Year in Review: Telephone Consumer Protection Act",
+   "url": "https://www.jdsupra.com/legalnews/2024-year-in-review-telephone-consumer-6164449/",
+   "date": "2025-03-17",
+   "read": "2026-12-29"
+  }
+ ],
  "none_found": [
   {
    "topic": "sensitive-data",

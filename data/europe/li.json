@@ -20,11 +20,11 @@
   }
  ],
  "summary": [
-  "EEA, not EU: GDPR applies; DSA, AI Act, accessibility act, representative actions and the online withdrawal button are not yet incorporated.",
-  "Digital consent age 16; majority 18; from 14 minors can spend own money (ABGB § 151).",
-  "Cookie rule (KomG Art. 61(4)) only since 1 February 2025; simple statistics exempt per the DSS.",
-  "New consumer warranty law since 1 March 2026; 30-day price reduction rule in the Preisbekanntgabeverordnung.",
-  "DPO: nothing beyond the GDPR for private bodies; all public bodies need one."
+  "EEA, not EU: GDPR applies; DSA, DMA, AI Act, Data Act, P2B, Cyber Resilience Act, Accessibility Act, product safety and liability, representative actions, consumer credit, repair, greenwashing rules and the withdrawal button are not in force there yet.",
+  "Digital consent age 16; majority 18; from 14 minors can spend own money within limits (ABGB § 151).",
+  "Cookie consent (KomG Art. 61(4)) since 1 February 2025; simple statistics exempt per the data protection authority. Marketing needs consent, also to companies.",
+  "Consumer warranty law for goods and digital services since 1 March 2026; NIS2 already applies as national law.",
+  "Monitoring meant only to watch staff behaviour is banned; no gym-specific contract law was found."
  ],
  "entries": [
   {
@@ -127,16 +127,28 @@
   },
   {
    "topic": "minors-online",
-   "rule": "PROPOSAL, not law: in April 2026 the Landtag referred a motion asking the government to draft a protection strategy for children's use of smartphones and social media. No social media age ban has been enacted.",
+   "rule": "Not law: on 1 April 2026 the Landtag passed to the government a motion asking for a protection strategy on children's use of smartphones and social media. No social media age limit has been enacted.",
    "applies_to": "Social media and apps for minors",
-   "law": "Landtag motion (DpL), April 2026",
+   "law": "Landtag motion of 2 March 2026 (smartphones and social media)",
    "article": "Motion",
    "status": "proposal",
-   "source": "secondary",
-   "url": "https://landesspiegel.li/2026/04/landtag-ueberweist-motion-fuer-schutzstrategie-bei-smartphones-und-social-media/",
-   "quote": "Die Motion fordert die Regierung auf, eine umfassende Schutzstrategie für die Smartphone-Benutzung und den Umgang mit sozialen Medien bei Kindern und Jugendlichen auszuarbeiten.",
+   "source": "official",
+   "url": "https://www.landtag.li/beschluesse.aspx?nid=4072&year=2026&id=30394",
+   "quote": "die Motion betreffend einer Schutzstrategie für die Smartphonenutzung",
    "read": "2026-12-29",
-   "note": "News report; the parliamentary record itself was not read."
+   "note": "Official record of the Landtag session of 1 April 2026."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Alcohol, tobacco and e-cigarette advertising aimed at children or young people, or using them to advertise, is banned. So is such advertising where mainly children gather and at events mainly attended by them.",
+   "applies_to": "Advertisers, sports and culture events, media",
+   "law": "Kinder- und Jugendgesetz (KJG), LGBl. 2009 Nr. 29",
+   "article": "Art. 70(1), (3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/2009029000?version=9",
+   "quote": "die sich speziell an Kinder und Jugendliche richtet, sowie der Einsatz von Kindern und Jugendlichen zur Bewerbung von alkoholhaltigen Getränken",
+   "read": "2026-12-29"
   },
   {
    "topic": "dpo",
@@ -199,6 +211,30 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "special-data",
+   "rule": "The national person number (PEID) may be used to identify people in dealings with authorities. Using it without authorisation is fined up to CHF 10,000 (half for negligence). Do not use it as your own customer or member number.",
+   "applies_to": "Businesses and employers",
+   "law": "Gesetz über das Zentrale Personenregister (ZPRG), LGBl. 2022 Nr. 219",
+   "article": "Art. 7(3), Art. 22",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/2022219000?version=1",
+   "quote": "Die PEID darf im Behördenverkehr zur eindeutigen Identifizierung von Betroffenen verwendet werden. … ohne Berechtigung die PEID verwendet.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "special-data",
+   "rule": "The European Health Data Space Regulation (2025/327) is not yet in force in Liechtenstein: it has not been incorporated into the EEA Agreement. It may still bind you for activity in the EU.",
+   "applies_to": "Health and wellness apps",
+   "law": "32025R0327 | EEA-Lex",
+   "article": "EEA-Lex status",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.efta.int/eea-lex/32025R0327",
+   "quote": "EU legal act marked as EEA relevant by the EU and under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "dpia-list",
    "rule": "The DSS list names eleven processing types needing a DPIA, including fitness and health wearables tracking, workplace monitoring, biometrics, and children's data for marketing, profiling or online services.",
    "applies_to": "All controllers",
@@ -248,6 +284,42 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "employees",
+   "rule": "The employer must respect and protect the employee's personality and health. This applies to any monitoring, on top of the data rules.",
+   "applies_to": "Employers",
+   "law": "Allgemeines bürgerliches Gesetzbuch (ABGB)",
+   "article": "§ 1173a Art. 27(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/1003001000?version=85",
+   "quote": "Der Arbeitgeber hat im Arbeitsverhältnis die Persönlichkeit des Arbeitnehmers zu achten und zu schützen, auf dessen Gesundheit gebührend Rücksicht zu nehmen",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "employees",
+   "rule": "Systems meant only to monitor employees' behaviour at work are forbidden. Systems used for other reasons must be designed, as far as possible, not to impair health, freedom of movement or personality.",
+   "applies_to": "Employers: cameras, tracking, software logging",
+   "law": "Verordnung III zum Arbeitsgesetz (ArGV III), LGBl. 1998 Nr. 111",
+   "article": "Art. 59",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/1998111000?version=3",
+   "quote": "Überwachungs- und Kontrollsysteme, die ausschliesslich das Verhalten am Arbeitsplatz überwachen sollen, dürfen nicht eingesetzt werden.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "employees",
+   "rule": "The Pay Transparency Directive (2023/970) is not in the EEA Agreement yet: it is under scrutiny.",
+   "applies_to": "Employers",
+   "law": "Directive (EU) 2023/970",
+   "article": "EEA-Lex status",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.efta.int/eea-lex/32023L0970",
+   "quote": "EU legal act marked as EEA relevant by the EU and under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway",
+   "read": "2026-12-30"
+  },
+  {
    "topic": "deceased",
    "rule": "Liechtenstein made no rules on data of deceased persons; data protection ends at death. Personality rights may still protect the deceased and relatives.",
    "applies_to": "All controllers",
@@ -261,7 +333,7 @@
   },
   {
    "topic": "privacy-sanctions",
-   "rule": "GDPR fines are set in francs: up to CHF 11 million or 2% of worldwide turnover, and up to CHF 22 million or 4%, whichever is higher. Negligence is enough.",
+   "rule": "GDPR fines are set in francs: up to CHF 11 million or 2% of worldwide turnover, and up to CHF 22 million or 4%, whichever is higher. Negligence is enough. Authorities and public bodies are not fined.",
    "applies_to": "Private controllers and processors",
    "law": "Datenschutzgesetz (DSG), LGBl. 2018 Nr. 272",
    "article": "Art. 40(2)",
@@ -297,10 +369,10 @@
   },
   {
    "topic": "sector-duties",
-   "rule": "Video surveillance of publicly accessible areas is allowed only if necessary and not outweighed by data subjects' interests; in large sports, assembly and leisure venues or shopping centres, safety counts as a particularly important interest.",
+   "rule": "Video surveillance of publicly accessible areas is allowed only if necessary and not outweighed by people's interests; in large sports, assembly and leisure venues or shopping centres, safety counts as particularly important. Show that filming happens and who is responsible, with contact details.",
    "applies_to": "Gyms, sports venues, shops",
    "law": "Datenschutzgesetz (DSG), LGBl. 2018 Nr. 272",
-   "article": "Art. 5(1)-(2)",
+   "article": "Art. 5(1)-(3)",
    "status": "in force",
    "source": "official",
    "url": "https://www.gesetze.li/konso/html/2018272000?version=4",
@@ -358,7 +430,7 @@
   },
   {
    "topic": "marketing",
-   "rule": "Direct marketing messages and calls are unlawful without prior express consent, unless the recipient is a customer who gave electronic contact details (Art. 13(2) Directive 2002/58) and has not refused. No business-to-business exception is stated.",
+   "rule": "Marketing messages and calls need prior express consent, also to companies. Exception: your customer gave you their electronic contact details under Art. 13(2) Directive 2002/58 (your own similar products, free opt-out at collection and in every message) and has not refused.",
    "applies_to": "All senders",
    "law": "Kommunikationsgesetz (KomG), LGBl. 2023 Nr. 216",
    "article": "Art. 63(1)",
@@ -366,7 +438,8 @@
    "source": "official",
    "url": "https://www.gesetze.li/konso/html/2023216000?version=1",
    "quote": "Der Versand von Nachrichten sowie Anrufe zum Zweck der Direktwerbung sind unzulässig, ausser wenn:a) der Empfänger den Versand oder der Angerufene den Anruf durch vorherige ausdrückliche Einwilligung gestattet hat",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "The Datenschutzstelle's direct marketing page confirms that Art. 63 also covers legal persons and business addresses."
   },
   {
    "topic": "marketing",
@@ -405,6 +478,30 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "marketing",
+   "rule": "A service contract negotiated in a call the trader started binds the consumer only after the trader confirms on a durable medium and the consumer then accepts in writing on a durable medium.",
+   "applies_to": "Telephone sales of services",
+   "law": "Fern- und Auswärtsgeschäfte-Gesetz (FAGG), LGBl. 2015 Nr. 276",
+   "article": "Art. 10(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/2015276000?version=4",
+   "quote": "ist der Konsument erst gebunden, wenn der Unternehmer dem Konsumenten eine Bestätigung seiner Vertragserklärung auf einem dauerhaften Datenträger zur Verfügung stellt",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Direct marketing is unlawful, even with consent or a customer relation, to randomly generated contacts, where a filter or refusal notice shows the recipient objects, or where it breaks other law.",
+   "applies_to": "All senders",
+   "law": "Kommunikationsgesetz (KomG), LGBl. 2023 Nr. 216",
+   "article": "Art. 63(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/2023216000?version=1",
+   "quote": "die Kontaktinformationen mittels Zufallsprinzips ermittelt wurden",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "consumer-definition",
    "rule": "A consumer is whoever is not acting for their business. A business is any lasting organisation of independent economic activity, even non-profit; public-law entities always count as traders.",
    "applies_to": "All contracts",
@@ -419,7 +516,7 @@
   {
    "topic": "precontract",
    "rule": "Before the consumer is bound, a trader must give clear information on main characteristics, identity, total price, performance terms, warranty, duration and termination, unless obvious from the circumstances.",
-   "applies_to": "On-premises contracts",
+   "applies_to": "On-premises contracts; not everyday purchases performed at once, health or social services, childcare and other listed cases",
    "law": "Konsumentenschutzgesetz (KSchG), LGBl. 2002 Nr. 164",
    "article": "Art. 7a(1)",
    "status": "in force",
@@ -465,6 +562,54 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "precontract",
+   "rule": "Distance and off-premises rules also cover digital content or services given in return for personal data, unless the data are used only to provide them or to meet legal duties.",
+   "applies_to": "Free apps and services paid with data",
+   "law": "Fern- und Auswärtsgeschäfte-Gesetz (FAGG), LGBl. 2015 Nr. 276",
+   "article": "Art. 1(1)(b)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/2015276000?version=4",
+   "quote": "Bereitstellung von digitalen Leistungen, die nicht auf einem körperlichen Datenträger geliefert werden sollen, gegen die Hingabe von personenbezogenen Daten",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "Immediately before a paid online order, point out clearly and prominently the main features, total price, contract length and termination terms. At the latest when ordering starts, show delivery restrictions and accepted payment methods.",
+   "applies_to": "Online sales and subscriptions",
+   "law": "Fern- und Auswärtsgeschäfte-Gesetz (FAGG), LGBl. 2015 Nr. 276",
+   "article": "Art. 9(1), (3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/2015276000?version=4",
+   "quote": "Auf Webseiten für den elektronischen Geschäftsverkehr ist spätestens bei Beginn des Bestellvorgangs klar und deutlich anzugeben, ob Lieferbeschränkungen bestehen",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "After a distance contract, give a confirmation with the required information on a durable medium (for example email) at the latest at delivery or before the service starts.",
+   "applies_to": "Distance sales",
+   "law": "Fern- und Auswärtsgeschäfte-Gesetz (FAGG), LGBl. 2015 Nr. 276",
+   "article": "Art. 8(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/2015276000?version=4",
+   "quote": "Der Unternehmer hat dem Konsumenten innerhalb einer angemessenen Frist nach dem Vertragsabschluss, spätestens jedoch mit der Lieferung der Waren oder vor dem Beginn der Dienstleistungserbringung",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "precontract",
+   "rule": "An online provider must let users find and correct input errors before ordering, confirm receipt of an electronic order at once, and make terms available so they can be saved.",
+   "applies_to": "Websites and apps taking orders",
+   "law": "E-Commerce-Gesetz (ECG), LGBl. 2003 Nr. 133",
+   "article": "Art. 10, 11",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/2003133000?version=4",
+   "quote": "Ein Diensteanbieter hat dem Nutzer den Zugang einer elektronischen Vertragserklärung unverzüglich elektronisch zu bestätigen.",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "withdrawal",
    "rule": "A consumer may withdraw from a distance or off-premises contract within 14 days without reasons.",
    "applies_to": "Distance and off-premises contracts",
@@ -490,7 +635,7 @@
   },
   {
    "topic": "withdrawal",
-   "rule": "No withdrawal for leisure services (and accommodation, transport, car rental, catering) where a specific date or period is agreed.",
+   "rule": "No withdrawal for leisure services (and non-residential accommodation, goods transport, car rental, food and drink supply) where a specific date or period is agreed.",
    "applies_to": "Events, classes with fixed dates",
    "law": "Fern- und Auswärtsgeschäfte-Gesetz (FAGG), LGBl. 2015 Nr. 276",
    "article": "Art. 19(1)(k)",
@@ -538,7 +683,7 @@
   },
   {
    "topic": "withdrawal",
-   "rule": "Outside the FAGG, a consumer approached off business premises may withdraw within 14 days; without the written notice the right lasts 12 months and 14 days.",
+   "rule": "Outside the FAGG, a consumer who signs away from business premises may withdraw within 14 days of receiving a written notice; without it, within 12 months and 14 days. Not if the consumer started the contact, no talks came first, or the trader was absent and did not push.",
    "applies_to": "Doorstep situations not covered by the FAGG",
    "law": "Konsumentenschutzgesetz (KSchG), LGBl. 2002 Nr. 164",
    "article": "Art. 4(1)",
@@ -546,6 +691,42 @@
    "source": "official",
    "url": "https://www.gesetze.li/konso/html/2002164000?version=12",
    "quote": "Ist die Ausfolgung einer solchen Urkunde unterblieben, so steht dem Konsumenten das Rücktrittsrecht für eine Frist von 12 Monaten und 14 Tagen ab Vertragsabschluss bzw. Warenlieferung zu",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "To start a paid service within the 14 days, the consumer must be asked to request this expressly (off-premises: on a durable medium) and to acknowledge that the right is lost once the service is fully performed.",
+   "applies_to": "Gyms, courses, service subscriptions bought at a distance",
+   "law": "Fern- und Auswärtsgeschäfte-Gesetz (FAGG), LGBl. 2015 Nr. 276",
+   "article": "Art. 11",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/2015276000?version=4",
+   "quote": "muss der Unternehmer den Konsumenten dazu auffordern, ihm ein ausdrücklich auf diese vorzeitige Vertragserfüllung gerichtetes Verlangen",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "A consumer who withdraws after asking for an early start pays in proportion to what was provided; nothing if the trader did not inform them of the right and of this cost.",
+   "applies_to": "Services",
+   "law": "Fern- und Auswärtsgeschäfte-Gesetz (FAGG), LGBl. 2015 Nr. 276",
+   "article": "Art. 17(1)-(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/2015276000?version=4",
+   "quote": "Die anteilige Zahlungspflicht nach Abs. 1 besteht nicht, wenn der Unternehmer seiner Informationspflicht nach Art. 5 Abs. 1 Bst. h und k nicht nachgekommen ist.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "After withdrawal the trader must refund all payments, including standard delivery, within 14 days of receiving the notice, using the same means of payment unless expressly agreed otherwise at no cost to the consumer.",
+   "applies_to": "Distance and off-premises contracts",
+   "law": "Fern- und Auswärtsgeschäfte-Gesetz (FAGG), LGBl. 2015 Nr. 276",
+   "article": "Art. 15(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/2015276000?version=4",
+   "quote": "Er hat für die Rückzahlung dasselbe Zahlungsmittel zu verwenden, dessen sich der Konsument für die Abwicklung seiner Zahlung bedient hat",
    "read": "2026-12-29"
   },
   {
@@ -562,7 +743,7 @@
   },
   {
    "topic": "cancellation",
-   "rule": "Contracts for repeated supply of goods or repeated works against repeated payment, open-ended or over one year, may be ended with two months' notice at the end of year one, then every six months.",
+   "rule": "Repeated supply of movable goods (including energy) or repeated works against repeated payment, open-ended or over one year: the consumer may cancel with two months' notice to the end of year one, then every half-year. Late notice takes effect at the next date.",
    "applies_to": "Subscriptions for goods or works",
    "law": "Konsumentenschutzgesetz (KSchG), LGBl. 2002 Nr. 164",
    "article": "Art. 20(1)",
@@ -570,6 +751,19 @@
    "source": "official",
    "url": "https://www.gesetze.li/konso/html/2002164000?version=12",
    "quote": "kann der Konsument unter Einhaltung einer zweimonatigen Frist zum Ablauf des ersten Jahres, nachher zum Ablauf jeweils eines halben Jahres kündigen.",
+   "read": "2026-12-29",
+   "note": "For an indivisible set with price and volume fixed at signing, the first date may be after year two (Art. 20(2))."
+  },
+  {
+   "topic": "cancellation",
+   "rule": "A consumer is not bound by a term requiring notices or declarations in a form stricter than writing, or special delivery conditions (for example registered post to cancel).",
+   "applies_to": "Cancellation clauses",
+   "law": "Konsumentenschutzgesetz (KSchG), LGBl. 2002 Nr. 164",
+   "article": "Art. 8(1)(d)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/2002164000?version=12",
+   "quote": "einer strengeren Form als der Schriftform oder besonderen Zugangserfordernissen zu genügen hat",
    "read": "2026-12-29"
   },
   {
@@ -586,8 +780,20 @@
    "note": "Art. 20 is worded for goods and 'Werkleistungen'; whether a pure gym service membership falls under it is not stated in the text."
   },
   {
+   "topic": "memberships",
+   "rule": "With instalment payments, the trader may demand the whole balance early only if it has performed, a payment is at least six weeks overdue, and it has sent a reminder warning of this with at least two more weeks.",
+   "applies_to": "Contracts paid in instalments, including memberships",
+   "law": "Konsumentenschutzgesetz (KSchG), LGBl. 2002 Nr. 164",
+   "article": "Art. 17",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/2002164000?version=12",
+   "quote": "der Unternehmer den Konsumenten unter Androhung des Terminsverlustes und unter Setzung einer Nachfrist von mindestens zwei Wochen erfolglos gemahnt hat",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "price-change",
-   "rule": "A price-increase clause is not binding unless it also allows reductions, states objectively justified factors, and their occurrence does not depend on the trader's will.",
+   "rule": "A price-increase clause does not bind unless it also provides for reductions, the contract describes the objectively justified factors that change the price, and their occurrence does not depend on the trader's will.",
    "applies_to": "All consumer contracts",
    "law": "Konsumentenschutzgesetz (KSchG), LGBl. 2002 Nr. 164",
    "article": "Art. 8(1)(e)",
@@ -599,7 +805,7 @@
   },
   {
    "topic": "price-change",
-   "rule": "A continuing digital service may be changed only if the contract allows it for a valid reason, at no extra cost, with clear information.",
+   "rule": "A continuing digital service may be changed only if the contract allows it for a valid reason, at no extra cost, with clear information; a change that is more than minor also needs advance notice on a durable medium and gives a right to end the contract.",
    "applies_to": "Digital services",
    "law": "Konsumentengewährleistungsgesetz (KonsGG), LGBl. 2026 Nr. 20",
    "article": "Art. 27(1)",
@@ -607,6 +813,18 @@
    "source": "official",
    "url": "https://www.gesetze.li/konso/html/2026020000?version=1",
    "quote": "im Vertrag eine solche Änderung sowie ein triftiger Grund dafür vorgesehen sind",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "price-change",
+   "rule": "Unless individually negotiated, a consumer is not bound by a term letting the trader change its performance unilaterally (unless minor, justified and reasonable) or raise the price of a performance due within two months.",
+   "applies_to": "Consumer contracts",
+   "law": "Konsumentenschutzgesetz (KSchG), LGBl. 2002 Nr. 164",
+   "article": "Art. 8(2)(c)-(d)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/2002164000?version=12",
+   "quote": "dem Unternehmer auf sein Verlangen für seine innerhalb von zwei Monaten nach der Vertragsschliessung zu erbringende Leistung ein höheres als das ursprünglich bestimmte Entgelt zusteht",
    "read": "2026-12-29"
   },
   {
@@ -659,6 +877,54 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "unfair-terms",
+   "rule": "An unusual clause in standard terms does not become part of the contract if it creates a serious imbalance and the other side had no reason to expect it, unless specifically pointed out.",
+   "applies_to": "All standard terms",
+   "law": "Allgemeines bürgerliches Gesetzbuch (ABGB)",
+   "article": "§ 864a",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/1003001000?version=85",
+   "quote": "Klauseln ungewöhnlichen Inhaltes in vorformulierten Geschäftsbedingungen, die ein Vertragsteil verwendet hat, werden nicht Vertragsbestandteil",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-terms",
+   "rule": "A consumer is not bound by terms excluding or limiting liability for personal injury, or for other damage caused intentionally or by gross negligence.",
+   "applies_to": "Consumer contracts, including gym waivers",
+   "law": "Konsumentenschutzgesetz (KSchG), LGBl. 2002 Nr. 164",
+   "article": "Art. 8(1)(i)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/2002164000?version=12",
+   "quote": "eine Pflicht des Unternehmers zum Ersatz eines Schadens an der Person ausgeschlossen oder eingeschränkt wird",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-terms",
+   "rule": "A consumer is not bound by late-payment interest more than 5 percentage points a year above the normal rate, or by collection costs that are not itemised in the agreement or not necessary.",
+   "applies_to": "Consumer contracts",
+   "law": "Konsumentenschutzgesetz (KSchG), LGBl. 2002 Nr. 164",
+   "article": "Art. 8(1)(n), (p)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/2002164000?version=12",
+   "quote": "die im Fall des Verzugs des Konsumenten zu zahlenden Zinsen den für den Fall vertragsgemässer Zahlung vereinbarten Zinssatz um mehr als 5 Prozentpunkte pro Jahr übersteigen",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-terms",
+   "rule": "Using standard terms that mislead to the other side's disadvantage, by departing considerably from statute or distributing rights contrary to the nature of the contract, is unfair competition, also between businesses.",
+   "applies_to": "All businesses",
+   "law": "Gesetz gegen den unlauteren Wettbewerb (UWG), LGBl. 1992 Nr. 121",
+   "article": "Art. 8(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/1992121000?version=13",
+   "quote": "eine der Vertragsnatur erheblich widersprechende Verteilung von Rechten und Pflichten vorsehen",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "guarantee",
    "rule": "The trader is liable for defects present at delivery that appear within two years. The KonsGG has applied since 1 March 2026.",
    "applies_to": "Sales of goods to consumers",
@@ -704,6 +970,30 @@
    "source": "official",
    "url": "https://www.efta.int/eea-lex/32024L1799",
    "quote": "EU legal act marked as EEA relevant by the EU and under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "guarantee",
+   "rule": "The consumer warranty law also covers digital content and services supplied for payment or for personal data used beyond providing them or legal duties. For continuing supply, the trader answers for defects for the whole supply period.",
+   "applies_to": "Apps and digital services",
+   "law": "Konsumentengewährleistungsgesetz (KonsGG), LGBl. 2026 Nr. 20",
+   "article": "Art. 1(1)(b), 18(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/2026020000?version=1",
+   "quote": "Wenn die digitale Leistung nach dem Vertrag fortlaufend über einen bestimmten oder unbestimmten Zeitraum bereitzustellen ist, leistet der Unternehmer Gewähr für jeden Mangel",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "guarantee",
+   "rule": "Unless agreed otherwise, goods must be handed over or delivered within 30 days of the contract.",
+   "applies_to": "Sales of goods",
+   "law": "Konsumentenschutzgesetz (KSchG), LGBl. 2002 Nr. 164",
+   "article": "Art. 9a",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/2002164000?version=12",
+   "quote": "jedenfalls aber nicht später als 30 Tage nach Vertragsabschluss bereitzustellen",
    "read": "2026-12-29"
   },
   {
@@ -755,6 +1045,42 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "unfair-practices",
+   "rule": "Always unfair: saying reviews come from real users without reasonable checks, and submitting, commissioning or misrepresenting fake consumer reviews or endorsements.",
+   "applies_to": "Shops, apps, marketplaces",
+   "law": "Gesetz gegen den unlauteren Wettbewerb (UWG), LGBl. 1992 Nr. 121",
+   "article": "Annex, nos. 23b, 23c",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/1992121000?version=13",
+   "quote": "Die Abgabe gefälschter Bewertungen oder Empfehlungen von Konsumenten oder die Erteilung des Auftrags an andere juristische oder natürliche Personen",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Always unfair: falsely claiming an offer is available only for a very limited time to force an immediate decision.",
+   "applies_to": "Online and offline offers",
+   "law": "Gesetz gegen den unlauteren Wettbewerb (UWG), LGBl. 1992 Nr. 121",
+   "article": "Annex, no. 7",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/1992121000?version=13",
+   "quote": "Die unrichtige Behauptung, dass Waren, Werke oder Leistungen nur eine sehr begrenzte Zeit",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Intentionally blocking access to a website or app, redirecting without consent, or otherwise breaching the EEA geo-blocking regulation (2018/302) is punishable with a fine up to CHF 100,000.",
+   "applies_to": "Traders selling online across the EEA",
+   "law": "Gesetz gegen den unlauteren Wettbewerb (UWG), LGBl. 1992 Nr. 121",
+   "article": "Art. 22a",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/1992121000?version=13",
+   "quote": "wer gegen die Verordnung (EU) 2018/302 verstösst",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "complaints",
    "rule": "A trader committed or obliged to use alternative dispute resolution bodies must tell consumers which bodies, with their website.",
    "applies_to": "Traders subject to ADR",
@@ -792,7 +1118,7 @@
   },
   {
    "topic": "complaints",
-   "rule": "The Representative Actions Directive (2020/1828) is not yet in the EEA Agreement: there is no EU-style collective redress action.",
+   "rule": "The Representative Actions Directive (2020/1828) is not yet in the EEA Agreement. The government consulted in November 2026 on a national law to implement it.",
    "applies_to": "Collective redress",
    "law": "Directive (EU) 2020/1828",
    "article": "EEA-Lex status",
@@ -801,6 +1127,32 @@
    "url": "https://www.efta.int/eea-lex/32020L1828",
    "quote": "EU legal act marked as EEA relevant by the EU and under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway",
    "read": "2026-12-29"
+  },
+  {
+   "topic": "complaints",
+   "rule": "The law still penalises traders who fail to give the online dispute resolution information under EU Regulation 524/2013 (fine up to CHF 5,000), although the EU has closed its ODR platform.",
+   "applies_to": "Online traders",
+   "law": "Alternative-Streitbeilegung-Gesetz (AStG), LGBl. 2016 Nr. 516",
+   "article": "Art. 28(a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/2016516000?version=3",
+   "quote": "in die nach Art. 18 dieses Gesetzes oder Art. 14 Abs. 1 und 2 der Verordnung (EU) Nr. 524/2013 … gebotenen Informationen",
+   "read": "2026-12-29",
+   "note": "Repeal of Regulation 524/2013 (Regulation 2024/3228) was not yet incorporated into the EEA when checked."
+  },
+  {
+   "topic": "complaints",
+   "rule": "Proposal: a law on qualified entities for collective redress (implementing Directive 2020/1828) was put out to consultation until 19 February 2027.",
+   "applies_to": "Businesses dealing with consumers",
+   "law": "Qualifizierte-Einrichtungen-Gesetz (QEG), consultation report of 17 November 2026",
+   "article": "Consultation",
+   "status": "proposal",
+   "source": "official",
+   "url": "https://www.presseportal.ch/de/pm/100000148/100943653",
+   "quote": "Die Vorlage dient der Umsetzung der Richtlinie (EU) 2020/1828 über Verbandsklagen zum Schutz der Kollektivinteressen der Verbraucher.",
+   "read": "2026-12-29",
+   "note": "Government press release distributed on presseportal.ch; the consultation report itself was not read."
   },
   {
    "topic": "language",
@@ -852,16 +1204,28 @@
   },
   {
    "topic": "accessibility",
-   "rule": "Liechtenstein has legal web and app accessibility duties for public bodies; for private companies the EAA would first need EEA incorporation and national implementation.",
-   "applies_to": "Public bodies; private businesses",
-   "law": "Behindertengleichstellungsgesetz (BGlG), as summarised",
-   "article": "Overview",
+   "rule": "Websites and mobile apps of public bodies must meet accessibility requirements (BGlG Art. 21a-21b). This web duty does not apply to private businesses as such.",
+   "applies_to": "Public bodies and bodies of general interest",
+   "law": "Behindertengleichstellungsgesetz (BGlG), LGBl. 2006 Nr. 243",
+   "article": "Art. 21a(1)",
    "status": "in force",
-   "source": "secondary",
-   "url": "https://waca.ch/wissen/rechtslage-digitale-barrierefreiheit/liechtenstein",
-   "quote": "Liechtenstein hat für Websites und mobile Anwendungen öffentlicher Stellen konkrete gesetzliche Anforderungen an digitale Barrierefreiheit eingeführt.",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/2006243000?version=7",
+   "quote": "Websites und mobile Anwendungen öffentlicher Stellen haben den Anforderungen an die Barrierefreiheit nach Art. 21b zu entsprechen.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "accessibility",
+   "rule": "Disability discrimination law also reaches private providers: a neutral practice or design feature that particularly disadvantages disabled people is indirect discrimination unless justified or removal would be a disproportionate burden. Whether a private website counts is not stated.",
+   "applies_to": "Private businesses, gyms, service providers",
+   "law": "Behindertengleichstellungsgesetz (BGlG), LGBl. 2006 Nr. 243",
+   "article": "Art. 2, 6(2), 7",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/2006243000?version=7",
+   "quote": "Merkmale gestalteter Lebensbereiche Menschen mit Behinderungen gegenüber anderen Personen in besonderer Weise benachteiligen können",
    "read": "2026-12-29",
-   "note": "Private overview; the BGlG itself was not read."
+   "note": "Damages claims are excluded where the discrimination is only a breach of the building and transport accessibility rules (Art. 23(5))."
   },
   {
    "topic": "ai",
@@ -876,7 +1240,7 @@
    "read": "2026-12-29"
   },
   {
-   "topic": "ai",
+   "topic": "sector-duties",
    "rule": "The Digital Services Act (2022/2065) is also not yet in the EEA Agreement.",
    "applies_to": "Online platforms and intermediaries",
    "law": "Regulation (EU) 2022/2065",
@@ -885,6 +1249,78 @@
    "source": "official",
    "url": "https://www.efta.int/eea-lex/32022R2065",
    "quote": "EU legal act marked as EEA relevant by the EU and under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "A score predicting a person's behaviour may be used to start, run or end a contract only if data law is followed, the data are provably relevant under a recognised statistical method and not address data alone; if addresses are used, tell the person first.",
+   "applies_to": "Instalments, credit checks, member risk scores",
+   "law": "Datenschutzgesetz (DSG), LGBl. 2018 Nr. 272",
+   "article": "Art. 31(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/2018272000?version=4",
+   "quote": "die zur Berechnung des Wahrscheinlichkeitswerts genutzten Daten unter Zugrundelegung eines wissenschaftlich anerkannten mathematisch-statistischen Verfahrens",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "Medium and large businesses in NIS2 sectors (including health providers, online marketplaces, search engines, social networks), and some of any size, must register, manage cyber risks and report significant incidents, with an early warning within 24 hours. This is national law already, ahead of EEA incorporation.",
+   "applies_to": "Essential and important entities",
+   "law": "Cyber-Sicherheitsgesetz (CSG), LGBl. 2025 Nr. 111",
+   "article": "Art. 1, 4, 6, 7, 28",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/2025111000?version=2",
+   "quote": "Bis zu ihrer Übernahme in das EWR-Abkommen gelten als nationale Rechtsvorschriften: a) die Richtlinie (EU) 2022/2555",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "Fitness studios, sports facilities and course providers (and hairdressers, entertainment and others listed) must tell consumers the price actually payable in Swiss francs, with compulsory charges included.",
+   "applies_to": "Gyms, sports venues, courses",
+   "law": "Preisbekanntgabeverordnung (PBV), LGBl. 1996 Nr. 142",
+   "article": "Art. 11a(1)-(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/1996142000?version=6",
+   "quote": "Für Dienstleistungen in den folgenden Bereichen sind die tatsächlich zu bezahlenden Preise in Schweizer Franken bekanntzugeben",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "The Digital Markets Act (2022/1925) is not yet in force in Liechtenstein: it has not been incorporated into the EEA Agreement. It may still bind you for activity in the EU.",
+   "applies_to": "Gatekeeper platforms and their business users",
+   "law": "32022R1925 | EEA-Lex",
+   "article": "EEA-Lex status",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.efta.int/eea-lex/32022R1925",
+   "quote": "EU legal act marked as EEA relevant by the EU and under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "The Data Act (2023/2854) is not yet in force in Liechtenstein: it has not been incorporated into the EEA Agreement. It may still bind you for activity in the EU.",
+   "applies_to": "Connected devices, related services, cloud providers",
+   "law": "32023R2854 | EEA-Lex",
+   "article": "EEA-Lex status",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.efta.int/eea-lex/32023R2854",
+   "quote": "Draft Joint Committee Decision (JCD) under consideration by the EU (European Commission) and the EFTA States (Iceland, Liechtenstein and Norway).",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "The General Product Safety Regulation (2023/988) is not yet in force in Liechtenstein: it has not been incorporated into the EEA Agreement. It may still bind you for activity in the EU.",
+   "applies_to": "Sellers of consumer goods and marketplaces",
+   "law": "32023R0988 | EEA-Lex",
+   "article": "EEA-Lex status",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.efta.int/eea-lex/32023R0988",
+   "quote": "Draft Joint Committee Decision (JCD) under consideration by the EU (European Commission) and the EFTA States (Iceland, Liechtenstein and Norway).",
    "read": "2026-12-29"
   },
   {
@@ -901,7 +1337,7 @@
   },
   {
    "topic": "consumer-sanctions",
-   "rule": "Intentional unfair competition under listed articles is punished on request of an entitled claimant with a fine up to CHF 100,000; negligence halves the maximum.",
+   "rule": "Intentional unfair competition under Arts. 2 to 5 and 8b to 8d is punished, on request of someone entitled to sue, with a fine up to CHF 100,000; negligence halves the maximum.",
    "applies_to": "All businesses",
    "law": "Gesetz gegen den unlauteren Wettbewerb (UWG), LGBl. 1992 Nr. 121",
    "article": "Art. 22(1)",
@@ -910,6 +1346,127 @@
    "url": "https://www.gesetze.li/konso/html/1992121000?version=13",
    "quote": "wegen Übertretung mit Busse bis zu 100 000 Franken, im Nichteinbringlichkeitsfalle mit Freiheitsstrafe bis zu drei Monaten bestraft.",
    "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-sanctions",
+   "rule": "Breaking the general pre-contract information duty or the 30-day delivery rule is fined up to CHF 5,000 (repeat CHF 20,000); in coordinated EEA enforcement up to 4% of turnover, or CHF 2 million if turnover is unknown.",
+   "applies_to": "Traders",
+   "law": "Konsumentenschutzgesetz (KSchG), LGBl. 2002 Nr. 164",
+   "article": "Art. 49(1), (5)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze.li/konso/html/2002164000?version=12",
+   "quote": "im Wiederholungsfalle bis 20 000 Franken vom Amt für Volkswirtschaft bestraft",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "The EU regulation on fairness for business users of platforms (P2B, 2019/1150) is not yet in the EEA Agreement: a draft decision is under consideration.",
+   "applies_to": "Marketplaces, app stores and search engines with business users",
+   "law": "Regulation (EU) 2019/1150",
+   "article": "EEA-Lex status",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.efta.int/eea-lex/32019R1150",
+   "quote": "Draft Joint Committee Decision (JCD) under consideration by the EU (European Commission) and the EFTA States (Iceland, Liechtenstein and Norway).",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "The Cyber Resilience Act (2024/2847) is not yet in the EEA Agreement.",
+   "applies_to": "Makers and sellers of software and connected products",
+   "law": "Regulation (EU) 2024/2847",
+   "article": "EEA-Lex status",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.efta.int/eea-lex/32024R2847",
+   "quote": "EU legal act marked as EEA relevant by the EU and under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "The new Product Liability Directive (2024/2853), which covers software, is not yet in the EEA Agreement.",
+   "applies_to": "Makers of products and software",
+   "law": "Directive (EU) 2024/2853",
+   "article": "EEA-Lex status",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.efta.int/eea-lex/32024L2853",
+   "quote": "EU legal act marked as EEA relevant by the EU and under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "The new Consumer Credit Directive (2023/2225) is in Joint Committee Decision 365/2026, which has not yet entered into force.",
+   "applies_to": "Anyone who lends to consumers or offers to pay later",
+   "law": "Directive (EU) 2023/2225",
+   "article": "EEA-Lex status",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.efta.int/eea-lex/32023L2225",
+   "quote": "EU legal act included in a Joint Committee Decision (JCD); entry into force of the Decision is pending fulfilment of constitutional requirements by Iceland, Liechtenstein and/or Norway",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "The European digital identity wallet (2024/1183) is not yet in the EEA Agreement.",
+   "applies_to": "Services that must accept the EU wallet",
+   "law": "Regulation (EU) 2024/1183",
+   "article": "EEA-Lex status",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.efta.int/eea-lex/32024R1183",
+   "quote": "EU legal act under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "The regulation on political advertising (2024/900) is not yet in the EEA Agreement.",
+   "applies_to": "Publishers and sellers of political advertising",
+   "law": "Regulation (EU) 2024/900",
+   "article": "EEA-Lex status",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.efta.int/eea-lex/32024R0900",
+   "quote": "EU legal act marked as EEA relevant by the EU and under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "The European Media Freedom Act (2024/1083) is not yet in the EEA Agreement.",
+   "applies_to": "Media services and very large platforms",
+   "law": "Regulation (EU) 2024/1083",
+   "article": "EEA-Lex status",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.efta.int/eea-lex/32024R1083",
+   "quote": "EU legal act marked as EEA relevant by the EU and under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "privacy-sanctions",
+   "rule": "The EU's new procedure for cross-border GDPR cases (2025/2518) is not yet in the EEA Agreement: a draft decision is under consideration.",
+   "applies_to": "Cross-border cases",
+   "law": "Regulation (EU) 2025/2518",
+   "article": "EEA-Lex status",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.efta.int/eea-lex/32025R2518",
+   "quote": "Draft Joint Committee Decision (JCD) under consideration by the EU (European Commission) and the EFTA States (Iceland, Liechtenstein and Norway).",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "dpo",
+   "rule": "The 2026 change to the GDPR (2026/2835), which lightens the register of processing in the EU from 18 January 2027, was made for the EEA too, but is not yet in the EEA Agreement as far as we could see. Keep the register under the older art. 30(5).",
+   "applies_to": "Organisations under 1 000 persons",
+   "law": "Regulation (EU) 2026/2835",
+   "article": "EEA-Lex status",
+   "status": "in force",
+   "source": "official",
+   "url": "http://publications.europa.eu/resource/cellar/1e3b13e8-0328-11f2-ac06-01aa75ed71a1.0006.03/DOC_1",
+   "quote": "as regards the extension of certain mitigating measures available for small and medium-sized enterprises to small mid-cap enterprises and further simplification measures (Text with EEA relevance)",
+   "read": "2026-12-30",
+   "note": "https://www.efta.int/eea-lex/32026R2835 had no page on 30 December 2026, the day after publication."
   }
  ],
  "opinions": [
@@ -921,7 +1478,7 @@
    "firm": "Bergt Law (Rechtsanwaltskanzlei Bergt und Partner AG)",
    "title": "Liechtenstein GDPR Update 2026: Why Employers Cannot Simply Blame Employees for Data Breaches and Why Private CCTV May Still Trigger the GDPR",
    "url": "https://www.bergt.law/en/publications/insights/liechtenstein-gdpr-update-2026-why-employers-cannot-simply-blame-employees-for-data-breaches-and-why-private-cctv-may-still-trigger-the-gdpr/",
-   "date": "2026-09-15",
+   "date": "2026",
    "read": "2026-12-29"
   }
  ],

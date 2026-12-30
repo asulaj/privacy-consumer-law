@@ -48,6 +48,20 @@ Authorities: [Louisiana Department of Justice, Office of the Attorney General](h
   - Who: Controllers
   - Law: Louisiana Data Privacy Act, R.S. 51:1780.11-1780.15, 51:1780.14(B)(1) · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=1487743), read 2026-12-29
   - «A controller shall provide consumers with a reasonably accessible and clear privacy notice that includes all of the following»
+- From 2027, collect only what is adequate and necessary for disclosed purposes, secure it, get consent for incompatible uses, and do not discriminate, including against people who use their rights. **[adopted, applies 2027-01-01]** `us/la/louisiana-data-privacy-act/51:1780.14(A)(1)-(2)`
+  - Who: Controllers within the privacy act
+  - Law: Louisiana Data Privacy Act, 51:1780.14(A)(1)-(2) · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=1487743), read 2026-12-29
+  - «Shall limit the collection of personal data to what is adequate, relevant, and reasonably necessary in relation to the purposes for which that personal data is processed»
+  - Note: Act 2026 No. 502. Different prices or levels are allowed for bona fide loyalty programs and opt-outs.
+- From 2027, a processor works under a contract with instructions, purpose, data type, duration, confidentiality, deletion or return, assessments and written subcontracts. **[adopted, applies 2027-01-01]** `us/la/louisiana-data-privacy-act/51:1780.14(D)(2)`
+  - Who: Controllers and processors
+  - Law: Louisiana Data Privacy Act, 51:1780.14(D)(2) · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=1487743), read 2026-12-29
+  - «A contract between a controller and a processor shall govern the processor's data processing procedures with respect to processing performed on behalf of the controller.»
+- From 2027, offer two or more secure ways to make requests, without forcing a new account; a business that works only online with a direct relationship may offer an email address only. **[adopted, applies 2027-01-01]** `us/la/louisiana-data-privacy-act/51:1780.13(E)(1)-(4)`
+  - Who: Controllers within the privacy act
+  - Law: Louisiana Data Privacy Act, 51:1780.13(E)(1)-(4) · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=1487742), read 2026-12-29
+  - «A controller shall establish two or more secure and reliable methods to enable consumers to submit a request to exercise their consumer rights under this Chapter.»
+  - Note: The email-only rule in (E)(4) refers to requests under (1)(c); read the text before relying on it.
 
 ## sensitive-data
 
@@ -83,22 +97,22 @@ Authorities: [Louisiana Department of Justice, Office of the Attorney General](h
   - Law: Civil Code Ancillaries, R.S. 9:2717.2, 9:2717.2(A)-(B), (E) · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=1335647), read 2026-12-29
   - «No interactive computer service shall enter into a contract, including the creation of an online account, with a minor without obtaining the consent of the legal representative of the minor.»
   - Note: In force since 1 August 2024 (Acts 2023 No. 440, 2024 No. 16). No challenge to this section was found.
-- Social media companies with at least five million accounts must verify age, or treat everyone as a minor, and need parental consent for under-16s. Permanently enjoined for NetChoice members' 12 covered services. **[blocked by court]** `us/la/act-456-of-2023-r-s-51-1751-1759/51:1752`
+- Social media companies with at least five million accounts must verify age, or treat everyone as a minor, and need parental consent for under-16s. A court permanently enjoined this for NetChoice members' 12 covered services. **[blocked by court]** `us/la/act-456-of-2023-r-s-51-1751-1759/51:1752`
   - Who: Social media companies with 5,000,000+ account holders; residents under 16
   - Law: Act 456 of 2023, R.S. 51:1751-1759, 51:1752 · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=1337818), read 2026-12-29
   - «A social media company shall not permit a Louisiana resident who is a minor to be an account holder on the social media company's social media platform unless the minor has the express consent of a parent or guardian.»
-  - Note: NetChoice v. Murrill (M.D. La., December 2025); appeal to the Fifth Circuit, No. 26-30016, pending. The order protects NetChoice members' covered services, per NetChoice's appellate brief; others should not assume they are covered. Fine up to $2,500 per violation.
+  - Note: NetChoice v. Murrill (M.D. La., December 2025); appeal to the Fifth Circuit, No. 26-30016, argued 1 September 2026, no decision found on 29 December 2026. The order protects NetChoice members' covered services, per NetChoice's appellate brief; other companies are bound. Fine up to $2,500 per violation.
 - No adult direct messages to unconnected minors, no ads based on a minor's personal information except age and location, and minimal data collection. Enjoined for NetChoice members' services. **[blocked by court]** `us/la/act-456-of-2023-r-s-51-1753/51:1753`
   - Who: Same, under-16s
   - Law: Act 456 of 2023, R.S. 51:1753, 51:1753 · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=1337819), read 2026-12-29
   - «The display of any advertising in the account based on the Louisiana minor account holder's personal information, except age and location.»
   - Note: Same case and limits as 51:1752.
-- From 1 January 2027, platforms, games, messaging and video services owe minors who contract with them a duty of care: adults cannot message unconnected minors, location is not shared, accounts are private; parents get tools. **[adopted, applies 2027-01-01]** `us/la/kids-online-protection-and-anti/9:2717.4(C)-(D)`
-  - Who: Covered platforms used by under-18s; nonprofits, schools, email and others excluded
+- From 1 January 2027, covered platforms give minors private-by-default accounts, hide precise location, block unconnected adults' messages, require parental consent for adult connections (or give parents the list), and give parents notices and limits on in-game purchases. **[adopted, applies 2027-01-01]** `us/la/kids-online-protection-and-anti/9:2717.4(C)-(D)`
+  - Who: Online platforms, online games, messaging and video streaming services used by under-18s that contract with them; excludes nonprofits, schools, email, business software, preselected streaming and others
   - Law: Kids Online Protection and Anti-Grooming Act, R.S. 9:2717.4, 9:2717.4(C)-(D) · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=1429255), read 2026-12-29
   - «Every owner or operator of a covered platform who contracts with a minor, including the creation of an online account, shall owe a duty of care to the minor.»
-  - Note: Acts 2025 No. 236 as amended by 2026 No. 552. A parent may consent to opt out. Under 18, per 9:2717.2.
-- From 1 July 2027, app stores verify age category, link minor accounts to a parent account, and get parental consent before downloads, purchases or in-app purchases. **[adopted, applies 2027-07-01]** `us/la/r-s-51-1771-1775-act-2026-no-185/51:1772(A)`
+  - Note: Acts 2025 No. 236 as amended by 2026 No. 552. A parent may opt out with express consent. Under 18, per 9:2717.2. Fine up to $10,000 per violation, after a 45-day cure.
+- From 1 July 2027, app stores verify age category, link minor accounts to a parent account, get parental consent before downloads, purchases, pre-loaded app access or in-app purchases, and get fresh consent after a significant app change. **[adopted, applies 2027-07-01]** `us/la/r-s-51-1771-1775-act-2026-no-185/51:1772(A)`
   - Who: Application store providers
   - Law: R.S. 51:1771-1775 (Act 2026 No. 185), 51:1772(A) · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=1428944), read 2026-12-29
   - «Obtain verifiable parental consent from the holder of the affiliated parent account before allowing the minor to do any of the following»
@@ -108,7 +122,7 @@ Authorities: [Louisiana Department of Justice, Office of the Attorney General](h
   - Law: R.S. 51:1771-1775, 51:1773 · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=1428945), read 2026-12-29
   - «Verify through the covered application store's data sharing methods»
   - Note: Civil fine up to $10,000 per violation, after a 45-day cure notice (51:1775). Good faith compliance is a defence (51:1774).
-- A commercial website with more than one third material harmful to minors must verify visitors are 18 or older. `us/la/r-s-51-2121/51:2121(A)`
+- A commercial website with more than one third material harmful to minors must verify visitors are 18 or older. Penalties: up to $5,000 per day, plus $10,000 per violation if knowing, after at least 30 days to comply. `us/la/r-s-51-2121/51:2121(A)`
   - Who: Publishers of adult material
   - Law: R.S. 51:2121, 51:2121(A) · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=1337821), read 2026-12-29
   - «shall be subject to civil penalties as provided in this Section if the entity fails to perform reasonable age verification methods to verify the age of individuals attempting to access the material.»
@@ -121,6 +135,15 @@ Authorities: [Louisiana Department of Justice, Office of the Attorney General](h
   - Who: Internet service providers
   - Law: Unfair Trade Practices Law, 51:1426 · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=631671), read 2026-12-29
   - «the provider shall make available to the subscriber a product or service which enables the subscriber to control a child's use of the Internet.»
+- A social media company gives a consenting parent supervision tools: view privacy settings, set daily time limits, schedule breaks and offer report notifications. `us/la/louisiana-secure-online-child/51:1754`
+  - Who: Social media companies covered by 51:1751 and following
+  - Law: Louisiana Secure Online Child Interaction and Age Limitation Act, 51:1754 · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=1337820), read 2026-12-29
+  - «The supervision shall include the ability for the parent to view privacy settings of the minor's account, set daily time limits for the service, schedule breaks»
+  - Note: Effective 1 July 2025. NetChoice's appellate brief does not list this section among the enjoined provisions; whether the court order covers it was not confirmed.
+- A commercial website with a substantial portion of material harmful to minors that fails to verify age owes damages to individuals for a minor's access; verifiers must not keep identifying data. `us/la/louisiana-r-s-9-2800-29/9:2800.29(B)`
+  - Who: Publishers of adult material
+  - Law: Louisiana R.S. 9:2800.29, 9:2800.29(B) · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=1293341), read 2026-12-29
+  - «shall be held liable if the entity fails to perform reasonable age verification methods to verify the age of individuals attempting to access the material.»
 
 ## contract-capacity
 
@@ -147,10 +170,6 @@ Authorities: [Louisiana Department of Justice, Office of the Attorney General](h
 
 ## assessments-officer
 
-- Implement reasonable security procedures for personal information and destroy records no longer needed. `us/la/database-security-breach/51:3074(A)-(B)`
-  - Who: Any person doing business in Louisiana or owning or licensing computerized personal information
-  - Law: Database Security Breach Notification Law, 51:3074(A)-(B) · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=322030), read 2026-12-29
-  - «shall implement and maintain reasonable security procedures and practices appropriate to the nature of the information to protect the personal information from unauthorized access»
 - Document a data protection assessment for targeted advertising, sale, risky profiling, sensitive data and other heightened-risk processing, from 1 January 2027; not retroactive. **[adopted, applies 2027-01-01]** `us/la/louisiana-data-privacy-act-r-s/51:1780.14(E)`
   - Who: Controllers within the privacy act
   - Law: Louisiana Data Privacy Act, R.S. 51:1780.11-1780.15, 51:1780.14(E) · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=1487743), read 2026-12-29
@@ -167,11 +186,15 @@ Authorities: [Louisiana Department of Justice, Office of the Attorney General](h
 
 ## breach
 
-- Notify affected residents as quickly as possible and no later than 60 days after discovery; if delayed, give the attorney general written reasons within the 60 days. `us/la/database-security-breach/51:3074(E)`
+- Keep reasonable security procedures for personal information, and take reasonable steps to destroy records no longer needed. `us/la/database-security-breach/51:3074(A)-(B)`
+  - Who: Any person doing business in Louisiana or owning or licensing computerized personal information
+  - Law: Database Security Breach Notification Law, 51:3074(A)-(B) · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=322030), read 2026-12-29
+  - «shall implement and maintain reasonable security procedures and practices appropriate to the nature of the information to protect the personal information from unauthorized access»
+- Notify affected residents as soon as possible and no later than 60 days after discovery; if delayed, give the attorney general written reasons in that time. A holder of data it does not own must notify the owner. `us/la/database-security-breach/51:3074(E)`
   - Who: Anyone owning or licensing computerized personal information
   - Law: Database Security Breach Notification Law, 51:3074(E) · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=322030), read 2026-12-29
   - «not later than sixty days from the discovery of the breach»
-  - Note: The Attorney General notice rule in the administrative code (LAC 16:III) was not opened.
+  - Note: The attorney general notice rule in the administrative code is a separate entry (LAC 16:III.701).
 - Personal information: a name with Social Security, driver's licence or state ID, account or card number with code, passport or biometric data, when unencrypted. `us/la/database-security-breach/51:3073(4)(a)`
   - Who: Same
   - Law: Database Security Breach Notification Law, 51:3073(4)(a) · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=322029), read 2026-12-29
@@ -184,10 +207,15 @@ Authorities: [Louisiana Department of Justice, Office of the Attorney General](h
   - Who: Same
   - Law: Database Security Breach Notification Law, 51:3074(J) and 3075 · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=322031), read 2026-12-29
   - «A civil action may be instituted to recover actual damages resulting from the failure to disclose in a timely manner to a person that there has been a breach of the security system»
+- Send the attorney general a written notice naming all affected residents within 10 days of notifying them; late notice can cost up to $5,000 per violation, each day separately. `us/la/louisiana-administrative-code/LAC-16:III.701`
+  - Who: Anyone who must notify residents of a breach
+  - Law: Louisiana Administrative Code, Title 16, Part III, LAC 16:III.701 · [private copy of the text](https://www.law.cornell.edu/regulations/louisiana/La-Admin-Code-tit-16-SS-III-701), read 2026-12-29
+  - «Notice to the attorney general shall be timely if received within 10 days of distribution of notice to Louisiana citizens.»
+  - Note: Read in a private copy (Cornell LII); the official attorney general sites did not answer, so later amendments were not checked.
 
 ## tracking-notice
 
-- It is unlawful to intercept a wire, electronic or oral communication without authority; a party, or one party's prior consent, makes it lawful (not for a criminal or tortious purpose). `us/la/electronic-surveillance-law/15:1303(C)(4)`
+- Intercepting a wire, electronic or oral communication without authority is unlawful; a party, or a person with one party's prior consent, may intercept, unless the purpose is a crime, a tort or another injurious act. `us/la/electronic-surveillance-law/15:1303(C)(4)`
   - Who: Anyone
   - Law: Electronic Surveillance Law, 15:1303(C)(4) · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=78938), read 2026-12-29
   - «party to the communication or one of the parties to the communication has given prior consent to such interception»
@@ -201,14 +229,18 @@ Authorities: [Louisiana Department of Justice, Office of the Attorney General](h
   - Law: R.S. 51:3231-3237, 51:3233 · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=1295812), read 2026-12-29
   - «shall clearly and conspicuously disclose his name, physical address, telephone number, and electronic mail address on his website or online service»
   - Note: Violations are unfair practices with private actions (51:3237).
+- From 2027, a business that sells personal data or uses it for targeted ads must clearly disclose this and how to opt out. **[adopted, applies 2027-01-01]** `us/la/louisiana-data-privacy-act/51:1780.14(C)`
+  - Who: Controllers within the privacy act
+  - Law: Louisiana Data Privacy Act, 51:1780.14(C) · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=1487743), read 2026-12-29
+  - «the controller shall clearly and conspicuously disclose that process and the manner in which a consumer may exercise the right to opt out of that process.»
 
 ## data-brokers
 
-- No national rule found. No data broker registration law found in the Title 51 section list. Looked in: [1](https://www.legis.la.gov/Legis/Laws_Toc.aspx?folder=125&level=Parent)
+- No national rule found. No data broker registration law found in the Title 51 section list. Looked in: [1](https://www.legis.la.gov/Legis/Laws_Toc.aspx?folder=125&level=Parent).
 
 ## auto-renewal
 
-- Automatic renewal terms must be clear and conspicuous; a consumer's consumer contract must also explain how to cancel. A violating renewal becomes a 30-day renewal. Contracts cancellable within 30 days after the first term are exempt. `us/la/r-s-9-2716/9:2716(A)-(E)`
+- Disclose automatic renewal clearly and conspicuously, and how to cancel. A violating renewal becomes a 30-day renewal. Exempt: banks, insurers, and contracts cancellable by written notice within 30 days after the first term. Written procedures, error and full refunds excuse. `us/la/r-s-9-2716/9:2716(A)-(E)`
   - Who: Sellers and lessors to consumers
   - Law: R.S. 9:2716, 9:2716(A)-(E) · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=725425), read 2026-12-29
   - «Any contract automatically renewed in violation of this Section shall revert to a thirty day renewal contract in accordance with the same terms.»
@@ -220,7 +252,7 @@ Authorities: [Louisiana Department of Justice, Office of the Attorney General](h
   - Who: Same
   - Law: R.S. 51:3323, 51:3323(A)(7) · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=1487755), read 2026-12-29
   - «The mechanism shall provide for cancellation online, or by email, telephone, or another commonly used communication method.»
-- From 1 January 2027, give notice at least 3 days before a renewal of 12 months or more, a material change or price increase, or a trial converting to paid. Firms under 50 employees or $5 million revenue are exempt from this notice. **[adopted, applies 2027-01-01]** `us/la/r-s-51-3323/51:3323(C)-and-(E)(5)`
+- From 1 January 2027, give notice at least 3 days before a renewal of 12 months or more, a material change or price increase, or a trial converting to paid. Firms under 50 employees or under $5 million revenue need not, if they meet the other duties. **[adopted, applies 2027-01-01]** `us/la/r-s-51-3323/51:3323(C)-and-(E)(5)`
   - Who: Same
   - Law: R.S. 51:3323, 51:3323(C) and (E)(5) · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=1487755), read 2026-12-29
   - «Notice given pursuant to Paragraph (1) of this Subsection shall be provided at least three days prior to the renewal or conversion»
@@ -229,10 +261,23 @@ Authorities: [Louisiana Department of Justice, Office of the Attorney General](h
   - Who: Wireless telephone providers
   - Law: R.S. 45:844.6, 45:844.6 · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=100153), read 2026-12-29
   - «shall be prohibited from automatically renewing a consumer's service contract.»
+- From 2027, after a material change to an accepted renewal contract, send a retainable clear notice with how to cancel. No small-business exemption from this. **[adopted, applies 2027-01-01]** `us/la/click-to-cancel-act/51:3323(B)`
+  - Who: Anyone offering automatic renewal to consumers in Louisiana; banks, insurers and others excluded
+  - Law: Click-to-Cancel Act, 51:3323(B) · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=1487755), read 2026-12-29
+  - «If a material change occurs in the terms of an automatic renewal contract accepted by a consumer in this state, the person who offered the contract shall provide the consumer with a clear and conspicuous notice»
+- From 2027, a renewal term may not exceed one year unless the consumer gives express written consent to a longer one. **[adopted, applies 2027-01-01]** `us/la/click-to-cancel-act/51:3322(2)(a)`
+  - Who: Same as 51:3323
+  - Law: Click-to-Cancel Act, 51:3322(2)(a) · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=1487754), read 2026-12-29
+  - «That the contract will automatically renew or extend following the initial period for a set term not to exceed one year unless the consumer provides express written consent to a longer renewal term.»
+  - Note: Stated as part of the required renewal offer terms.
+- From 2027, the attorney general may set penalties up to $500 per violation, after 30 days to cure (not for wilful or repeated breaches). Good faith covers harmless technical errors. **[adopted, applies 2027-01-01]** `us/la/click-to-cancel-act/51:3324-and-3323(D)-(F)`
+  - Who: Same as 51:3323
+  - Law: Click-to-Cancel Act, 51:3324 and 3323(D), (F) · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=1487756), read 2026-12-29
+  - «A person who violates the provisions of this Chapter shall be subject to a civil penalty set by the attorney general of no more than five hundred dollars per violation.»
 
 ## memberships
 
-- Fitness contracts over one month must be written, with a right to cancel before midnight of the third business day, by hand or registered mail, refunded within 15 days less fair use. `us/la/louisiana-physical-fitness/51:1577(A)`
+- Prepaid or credit fitness contracts longer than one month must be written, with a right to cancel before midnight of the third business day, by hand or registered mail, refunded within 15 days less fair use. `us/la/louisiana-physical-fitness/51:1577(A)`
   - Who: For-profit gyms, studios, spas, weight and sport clubs; physical therapy excluded
   - Law: Louisiana physical fitness services law, R.S. 51:1575-1579, 51:1577(A) · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=104090), read 2026-12-29
   - «You may cancel this contract by sending notice of your wish to cancel to the center before midnight of the third business day after you sign the contract.»
@@ -258,7 +303,7 @@ Authorities: [Louisiana Department of Justice, Office of the Attorney General](h
 
 ## pricing
 
-- During a declared emergency, prices for goods and services in the area may not exceed ordinary prices unless driven by commodity or market changes or costs; no private action. `us/la/price-gouging-law/29:732`
+- During a declared emergency, prices for goods and services in the area may not exceed ordinary prices unless driven by market changes or costs. It runs at most 30 days unless the governor renews it by name. No private action. `us/la/price-gouging-law/29:732`
   - Who: Sellers
   - Law: Price gouging law, 29:732 · [official text](https://www.legis.la.gov/Legis/Law.aspx?d=85680), read 2026-12-29
   - «may not exceed the prices ordinarily charged for comparable goods and services in the same market area at or immediately before the time of the state of emergency»
@@ -314,5 +359,5 @@ Authorities: [Louisiana Department of Justice, Office of the Attorney General](h
 
 ## ai
 
-- No national rule found. No enacted chatbot or automated decision statute found; the 2026 chatbot bills HB1188 and HB295 stayed in committee. The privacy act's profiling opt-out and assessments (2027) reach some AI uses. Looked in: [1](https://www.legis.la.gov/Legis/BillInfo.aspx?s=26RS&b=HB1188&sbi=y), [2](https://www.legis.la.gov/Legis/BillInfo.aspx?s=26RS&b=HB295&sbi=y), [3](https://www.legis.la.gov/Legis/Laws_Toc.aspx?folder=125&level=Parent)
-- *Opinion, not law.* Does Louisiana's 2026 privacy act regulate AI? Jason M. Loring (Jones Walker LLP, 2026-06-08): The explicit artificial intelligence wording was dropped before enactment, so AI is reached indirectly through the profiling opt-out and data protection assessment duties, not as a named object. [Louisiana Becomes the Twenty-Second Privacy State (and Almost the Second to Embed AI in Its Processor Duty)](https://www.joneswalker.com/en/insights/blogs/ai-law-blog/louisiana-becomes-the-twenty-second-privacy-state-and-almost-the-second-to-embed.html?id=102n12k)
+- No national rule found. No enacted chatbot or automated decision statute found; the 2026 chatbot bills HB1188 and HB295 stayed in committee. The privacy act's profiling opt-out and assessments (2027) reach some AI uses. Looked in: [1](https://www.legis.la.gov/Legis/BillInfo.aspx?s=26RS&b=HB1188&sbi=y); [2](https://www.legis.la.gov/Legis/BillInfo.aspx?s=26RS&b=HB295&sbi=y); [3](https://www.legis.la.gov/Legis/Laws_Toc.aspx?folder=125&level=Parent).
+- *Opinion, not law.* Does Louisiana's 2026 privacy act regulate AI? Andrew R. Lee, Jason M. Loring, Graham H. Ryan, Michelle Ramsden (Jones Walker LLP, 2026-06-08): The explicit artificial intelligence wording was dropped before enactment, so AI is reached indirectly through the profiling opt-out and data protection assessment duties, not as a named object. [Louisiana Becomes the Twenty-Second Privacy State (and Almost the Second to Embed AI in Its Processor Duty)](https://www.joneswalker.com/en/insights/blogs/ai-law-blog/louisiana-becomes-the-twenty-second-privacy-state-and-almost-the-second-to-embed.html?id=102n12k)

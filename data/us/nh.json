@@ -555,12 +555,16 @@
  "none_found": [
   {
    "topic": "minors-online",
-   "looked_in": "gc.nh.gov RSA and bill pages (refused); searches of 2026 bills; NCSL tracker results; HB 1658, HB 1650, SB 648 histories",
+   "looked_in": [
+    "gc.nh.gov RSA and bill pages (refused); searches of 2026 bills; NCSL tracker results; HB 1658, HB 1650, SB 648 histories"
+   ],
    "note": "No social media, app store, design code or adult-site age check law: HB 1658, HB 1650 and SB 648 failed in 2026. Secondary sources; see the AI chatbot and child-data entries."
   },
   {
    "topic": "data-brokers",
-   "looked_in": "gc.nh.gov RSA and bill pages (refused); LegiScan and VitalLaw results on HB 1694",
+   "looked_in": [
+    "gc.nh.gov RSA and bill pages (refused); LegiScan and VitalLaw results on HB 1694"
+   ],
    "note": "No data broker registry: HB 1694 was voted inexpedient to legislate on 5 February 2026. Secondary sources."
   }
  ],

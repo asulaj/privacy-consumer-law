@@ -6,14 +6,15 @@
   {
    "role": "Attorney general: consumer sales practices, breach, social media parental consent",
    "name": "Ohio Attorney General",
-   "url": "https://web.archive.org/web/20260317153557/https://codes.ohio.gov/ohio-revised-code/section-1345.07"
+   "url": "https://www.ohioattorneygeneral.gov/"
   }
  ],
  "summary": [
-  "Gym, dance, martial arts and social referral contracts: cancel up to 3 business days after first service, 3-year maximum, small deposits only before opening.",
+  "Gym, dance, martial arts and dating-style prepaid contracts: cancel up to 3 business days after first service, 3-year maximum, small deposit before opening.",
+  "Binding rules on \"free\", price comparisons, offer conditions and 8-week delivery; repeat offences can bring triple damages.",
   "Breach notice within 45 days; a recognised cybersecurity program gives a tort defence.",
-  "Gift cards: at least 2 years and no fees in the first 2 years.",
-  "Pages are Internet Archive copies of codes.ohio.gov."
+  "Parental consent for under-16 accounts is still blocked, but that may change in 2027.",
+  "Statute pages are Internet Archive copies of codes.ohio.gov."
  ],
  "entries": [
   {
@@ -31,7 +32,7 @@
   },
   {
    "topic": "consumer-act",
-   "rule": "Covers sales, leases and other transfers of goods, services or intangibles to individuals for personal purposes, and soliciting them; some sectors are excluded.",
+   "rule": "Covers sales, leases, soliciting and other transfers of goods, services or intangibles to individuals for personal use. Excluded: dealings of lawyers, physicians, dentists (and accountants) with clients or patients, and of banks, insurers and utilities with customers (with some mortgage and loan exceptions).",
    "applies_to": "consumer-facing businesses",
    "law": "Consumer Sales Practices Act",
    "article": "R.C. 1345.01(A)",
@@ -44,7 +45,7 @@
   },
   {
    "topic": "consumer-act",
-   "rule": "A consumer may rescind or recover economic damages plus up to $5,000 noneconomic damages.",
+   "rule": "For an unfair, deceptive or unconscionable act, a consumer suing alone may undo the transaction, or recover actual economic damages plus up to $5,000 noneconomic damages.",
    "applies_to": "suppliers",
    "law": "Consumer Sales Practices Act",
    "article": "R.C. 1345.09(A)",
@@ -57,7 +58,7 @@
   },
   {
    "topic": "consumer-act",
-   "rule": "Treble damages or $200, whichever is greater, where the practice was already declared deceptive by rule or published court decision.",
+   "rule": "If a rule or an earlier published court decision had already declared the practice deceptive or unconscionable: the consumer may get three times actual damages or $200 if greater (not in a class action), plus up to $5,000 noneconomic; class actions remain possible for damages.",
    "applies_to": "suppliers",
    "law": "Consumer Sales Practices Act",
    "article": "R.C. 1345.09(B)",
@@ -70,7 +71,7 @@
   },
   {
    "topic": "enforcer",
-   "rule": "The attorney general may sue to declare and stop violations; breaking an injunction can cost up to $5,000 a day.",
+   "rule": "The attorney general may sue to declare and stop violations. Breaking a court order stopping them can cost up to $5,000 per day.",
    "applies_to": "suppliers",
    "law": "Consumer Sales Practices Act",
    "article": "R.C. 1345.07(A)(2)",
@@ -95,8 +96,8 @@
    "note": "Internet Archive copy of codes.ohio.gov, snapshot 2026-11-25; the live site timed out on 2026-12-29."
   },
   {
-   "topic": "pricing",
-   "rule": "Courts read the act with great weight on FTC orders, rules and guides.",
+   "topic": "consumer-act",
+   "rule": "For the general ban, courts give great weight to FTC orders, trade rules and guides and to federal cases on the FTC Act.",
    "applies_to": "suppliers",
    "law": "Consumer Sales Practices Act",
    "article": "R.C. 1345.02(C)",
@@ -122,7 +123,7 @@
   },
   {
    "topic": "breach",
-   "rule": "Disclose as fast as possible and within 45 days.",
+   "rule": "Notify as fast as possible and at most 45 days after discovering the breach. Police needs and the time to find who is affected and restore the system are taken into account.",
    "applies_to": "businesses notifying",
    "law": "Breach notification law",
    "article": "R.C. 1349.19(B)(2)",
@@ -161,7 +162,7 @@
   },
   {
    "topic": "breach",
-   "rule": "The attorney general investigates and sues for failures; penalties are in R.C. 1349.192, not read here.",
+   "rule": "Only the attorney general investigates and sues for breach-notice failures.",
    "applies_to": "businesses notifying",
    "law": "Breach notification law",
    "article": "R.C. 1349.19(I)",
@@ -291,16 +292,16 @@
   },
   {
    "topic": "cooling-off",
-   "rule": "Covers consumer sales solicited at home or agreed away from the seller's place of business, of $25 or more.",
+   "rule": "Covers sales of $25 or more solicited at the buyer's home or agreed away from the seller's place of business. Excluded among others: deals done wholly by mail or phone that the buyer started, and buyer-started contacts with a seller that has a fixed business location in Ohio offering those goods.",
    "applies_to": "sellers",
    "law": "Home solicitation sales law",
    "article": "R.C. 1345.21(A)",
    "status": "in force",
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20260721045539/https://codes.ohio.gov/ohio-revised-code/section-1345.21",
-   "quote": "(1) The total purchase price to be paid by the buyer, whether under single or multiple contracts, is less than twenty-five dollars;",
+   "quote": "in which the buyer's agreement or offer to purchase is made at a place other than the seller's place of business. It does not include a transaction or transactions in which: (1) The total purchase price to be paid by the buyer, whether under single or multiple contracts, is less than twenty-five dollars;",
    "read": "2026-12-29",
-   "note": "Internet Archive copy of codes.ohio.gov, snapshot 2026-07-21; the live site timed out on 2026-12-29."
+   "note": "Internet Archive copy of codes.ohio.gov, snapshot 2026-07-21; the live site timed out on 2026-12-29. The text does not mention online sales; no Ohio court decision on websites was found."
   },
   {
    "topic": "cooling-off",
@@ -356,7 +357,7 @@
   },
   {
    "topic": "memberships",
-   "rule": "Contracts must allow pro rata termination for death, disability, or a move of 25 miles or more by buyer or facility.",
+   "rule": "Contracts must allow pro rata termination and refund for death or disability; for the buyer moving 25 miles or more from the facility (or a similar one that would take over), on written notice; and for the seller moving or closing 25 miles or more from the buyer with no similar facility within 25 miles.",
    "applies_to": "prepaid entertainment sellers",
    "law": "Prepaid entertainment contracts law",
    "article": "R.C. 1345.42(B)(5),(7),(8)",
@@ -382,7 +383,7 @@
   },
   {
    "topic": "cooling-off",
-   "rule": "Cancel until the third business day after first service is available (seventh if not available at signing); email cancellation counts.",
+   "rule": "Buyer may cancel until midnight of the third business day after the first service is available (seventh if the facility or service was not yet available at signing). Any written message works, including email.",
    "applies_to": "gyms, studios and other prepaid entertainment sellers",
    "law": "Prepaid entertainment contracts law",
    "article": "R.C. 1345.43",
@@ -395,7 +396,7 @@
   },
   {
    "topic": "memberships",
-   "rule": "After a valid cancellation refund within ten business days; only $10 may be kept if a first service was received.",
+   "rule": "After a valid cancellation, refund everything within ten business days; only $10 may be kept or billed if the buyer received the first service.",
    "applies_to": "prepaid entertainment sellers",
    "law": "Prepaid entertainment contracts law",
    "article": "R.C. 1345.44(D)(4)",
@@ -408,8 +409,8 @@
   },
   {
    "topic": "marketing",
-   "rule": "Within 60 seconds state true name, company, that it is a sales call and what is sold; disclose total cost and refund terms before asking for payment.",
-   "applies_to": "telephone solicitors",
+   "rule": "In the first 60 seconds say the true name, the company, that it is a sales call and what is sold. Before asking payment for a sale made on the call, give address, phone, total cost, conditions and refund policy.",
+   "applies_to": "telephone solicitors not exempt under R.C. 4719.01(B)",
    "law": "Telephone solicitors law",
    "article": "R.C. 4719.06",
    "status": "in force",
@@ -418,25 +419,283 @@
    "quote": "Within the first sixty seconds of a telephone call, and before requesting any financial information or conveying to the consumer any substantive information about a prize, product, or service",
    "read": "2026-12-29",
    "note": "Internet Archive copy of codes.ohio.gov, snapshot 2025-03-16; the live site timed out on 2026-12-29."
-  }
- ],
- "opinions": [],
- "none_found": [],
- "not_read": [
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Unconscionable acts are banned too, for example knowingly exploiting a consumer who cannot protect their interests, or requiring terms known to be substantially one-sided.",
+   "applies_to": "suppliers in consumer transactions",
+   "law": "Consumer Sales Practices Act",
+   "article": "R.C. 1345.03",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261125150020/https://codes.ohio.gov/ohio-revised-code/section-1345.03",
+   "quote": "No supplier shall commit an unconscionable act or practice in connection with a consumer transaction.",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of codes.ohio.gov, captured 2026-11-25; the live site did not answer on 2026-12-29."
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "A suit under the act must be brought within two years of the violation, or one year after the attorney general's proceedings end, whichever is later.",
+   "applies_to": "consumers",
+   "law": "Consumer Sales Practices Act",
+   "article": "R.C. 1345.10(C)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261212120642/https://codes.ohio.gov/ohio-revised-code/section-1345.10",
+   "quote": "may not be brought more than two years after the occurrence of the violation which is the subject of suit, or more than one year after the termination of proceedings by the attorney general",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of codes.ohio.gov, captured 2026-12-12; the live site did not answer on 2026-12-29."
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "The court may award attorney fees to the winner: to the consumer if the supplier knowingly violated the act, to the supplier if the consumer sued groundlessly and in bad faith.",
+   "applies_to": "suppliers and consumers",
+   "law": "Consumer Sales Practices Act",
+   "article": "R.C. 1345.09(F)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261027141730/https://codes.ohio.gov/ohio-revised-code/section-1345.09",
+   "quote": "(2) The supplier has knowingly committed an act or practice that violates this chapter.",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of codes.ohio.gov, captured 2026-10-27; the live site did not answer on 2026-12-29."
+  },
+  {
+   "topic": "enforcer",
+   "rule": "For a practice already declared unlawful by rule or published court decision, the attorney general may ask a civil penalty of up to $25,000, even without a prior court order.",
+   "applies_to": "suppliers",
+   "law": "Consumer Sales Practices Act",
+   "article": "R.C. 1345.07(D)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260317153557/https://codes.ohio.gov/ohio-revised-code/section-1345.07",
+   "quote": "the attorney general may request and the court may impose a civil penalty of not more than twenty-five thousand dollars against the supplier",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of codes.ohio.gov, captured 2026-03-17; the live site did not answer on 2026-12-29."
+  },
+  {
+   "topic": "pricing",
+   "rule": "In written and online offers, state every material condition or exclusion clearly, close to the offer, ideally on the same screen; a footnote behind an asterisk is not enough in an advertisement.",
+   "applies_to": "suppliers advertising to consumers",
+   "law": "Ohio Administrative Code, consumer sales practice rules",
+   "article": "OAC 109:4-3-02",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261204183117/https://codes.ohio.gov/ohio-administrative-code/rule-109:4-3-02",
+   "quote": "It is a deceptive act or practice in connection with an offer made through any online or digital medium, to make any offer without stating clearly and conspicuously, in close proximity to the words stating the offer",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of codes.ohio.gov, captured 2026-12-04; the live site did not answer on 2026-12-29."
+  },
+  {
+   "topic": "pricing",
+   "rule": "\"Free\" offers (also \"buy one get one\") must show all conditions up front next to the offer; the price of what must be bought may not be raised. A continuous or repeated \"free\" offer is deceptive.",
+   "applies_to": "suppliers advertising to consumers",
+   "law": "Ohio Administrative Code, consumer sales practice rules",
+   "article": "OAC 109:4-3-04(C),(D),(H)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260808071555/https://codes.ohio.gov/ohio-administrative-code/rule-109:4-3-04",
+   "quote": "Continuous or repeated \"free\" offers are deceptive acts or practices",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of codes.ohio.gov, captured 2026-08-08; the live site did not answer on 2026-12-29."
+  },
+  {
+   "topic": "pricing",
+   "rule": "Outside the store, including online, a \"was/now\" or \"% off\" claim must compare with your own regular price, unless you clearly say what other price it is. A sale announced as ending must end then.",
+   "applies_to": "suppliers advertising price comparisons",
+   "law": "Ohio Administrative Code, consumer sales practice rules",
+   "article": "OAC 109:4-3-12(D),(E)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260427185027/https://codes.ohio.gov/ohio-administrative-code/rule-109:4-3-12",
+   "quote": "It is deceptive for a supplier in its out-of-store advertising to make any price comparison by the use of such terms as",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of codes.ohio.gov, captured 2026-04-27; the live site did not answer on 2026-12-29. The rule also covers comparisons with other sellers' prices and future prices; read it whole."
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Do not take money for an order (including online) and let eight weeks pass without delivering, refunding, telling the delay with an offer of refund, or giving an agreed equal substitute.",
+   "applies_to": "suppliers taking orders",
+   "law": "Ohio Administrative Code, consumer sales practice rules",
+   "article": "OAC 109:4-3-09(A)(2)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260818153755/https://codes.ohio.gov/ohio-administrative-code/rule-109:4-3-09",
+   "quote": "To accept money from a consumer for goods or services ordered by mail, telephone, the internet, or otherwise and then permit eight weeks to elapse without",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of codes.ohio.gov, captured 2026-08-18; the live site did not answer on 2026-12-29."
+  },
+  {
+   "topic": "breach",
+   "rule": "Personal information here means a name (or first initial and last name) linked to a Social Security number, driver's licence or state ID number, or account or card number with its access code. Unreadable (encrypted or redacted) data do not count.",
+   "applies_to": "anyone applying the breach law",
+   "law": "Breach notification law",
+   "article": "R.C. 1349.19(A)(7)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261012070404/https://codes.ohio.gov/ohio-revised-code/section-1349.19",
+   "quote": "in combination with and linked to any one or more of the following data elements, when the data elements are not encrypted, redacted",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of codes.ohio.gov, captured 2026-10-12; the live site did not answer on 2026-12-29."
+  },
+  {
+   "topic": "breach",
+   "rule": "Whoever holds or stores the data for another must notify that other party quickly when a breach causes a material risk of fraud.",
+   "applies_to": "vendors, processors, hosting providers",
+   "law": "Breach notification law",
+   "article": "R.C. 1349.19(C)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261012070404/https://codes.ohio.gov/ohio-revised-code/section-1349.19",
+   "quote": "is the custodian of or stores computerized data that includes personal information shall notify that other person or governmental entity of any breach of the security of the system in an expeditious manner",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of codes.ohio.gov, captured 2026-10-12; the live site did not answer on 2026-12-29."
+  },
+  {
+   "topic": "breach",
+   "rule": "For intentional or reckless failure to notify, the court may impose up to $1,000 per day, up to $5,000 per day from day 61 and up to $10,000 per day from day 91.",
+   "applies_to": "persons failing to comply with R.C. 1349.19",
+   "law": "Breach notification law",
+   "article": "R.C. 1349.192(A)(1)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261012070544/https://codes.ohio.gov/ohio-revised-code/section-1349.192",
+   "quote": "a civil penalty of up to one thousand dollars for each day the agency or person fails to comply with the section",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of codes.ohio.gov, captured 2026-10-12; the live site did not answer on 2026-12-29."
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "A person whose communications are unlawfully intercepted may sue: $10,000 or $200 per day of violation if greater, or actual damages plus profits, plus punitive damages and legal fees; two years from discovery.",
+   "applies_to": "anyone intercepting communications",
+   "law": "Interception of communications law",
+   "article": "R.C. 2933.65",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260808154711/https://codes.ohio.gov/ohio-revised-code/section-2933.65",
+   "quote": "Liquidated damages computed at a rate of two hundred dollars per day for each day of violation or liquidated damages of ten thousand dollars, whichever is greater",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of codes.ohio.gov, captured 2026-08-08; the live site did not answer on 2026-12-29."
+  },
   {
    "topic": "minors-online",
-   "tried": [
-    "https://web.archive.org/web/20261218053846/https://codes.ohio.gov/ohio-revised-code/section-1349.09"
-   ],
-   "why": "R.C. 1349.09 requires parental consent for under-16s on online services aimed at or likely used by children; it has been challenged in court and the court's current orders were not opened. Read them before relying."
+   "rule": "Social, gaming or other services with profiles, friend lists and user content, aimed at or likely used by under-16s, would need a parent's verifiable consent before the child signs up. Not enforceable now: a court order still blocks it while Supreme Court review is sought.",
+   "applies_to": "operators of online sites and apps with social features; not mere product reviews or comments on news",
+   "law": "Parental consent law for children's online accounts",
+   "article": "R.C. 1349.09(B),(E)",
+   "status": "blocked by court",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261224105212/https://codes.ohio.gov/ohio-revised-code/section-1349.09",
+   "quote": "Obtain verifiable consent for any contract with a child, including terms of service, to register, sign up, or otherwise create a unique username",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of codes.ohio.gov, captured 2026-12-24; the live site did not answer on 2026-12-29. District court permanently enjoined it; the 6th Circuit reversed on 2026-06-18 (NetChoice v. Yost, 25-3371) but stayed its mandate. Time to petition the Supreme Court was extended to 2027-01-02 (docket 26A557). Check again in January 2027: the law can become enforceable. Penalties: up to $1,000 to $10,000 per day, attorney general only, with a 90-day cure for operators in substantial compliance."
   },
   {
-   "topic": "minors-privacy",
-   "tried": [
-    "https://web.archive.org/web/20261218053846/https://codes.ohio.gov/ohio-revised-code/section-1349.09"
-   ],
-   "why": "Parental consent rule under R.C. 1349.09 was not entered because its court status is unverified; no other children's data law was read."
+   "topic": "minors-online",
+   "rule": "The federal appeals court holds back its ruling for Ohio until the Supreme Court is done, if a petition is filed in time; until then the lower court block stays.",
+   "applies_to": "operators covered by R.C. 1349.09",
+   "law": "NetChoice v. Yost, No. 25-3371 (6th Cir.), order of 2026-08-17",
+   "article": "Order staying the mandate",
+   "status": "blocked by court",
+   "source": "court",
+   "url": "https://netchoice.org/wp-content/uploads/2026/08/25-3371_Stay-Granted.pdf",
+   "quote": "It is ORDERED that the mandate be stayed to allow NetChoice, LLC time to file a petition",
+   "read": "2026-12-29",
+   "note": "Copy of the court order published by the plaintiff. The stay ends if no petition was filed within the time allowed; the Supreme Court later extended that time to 2027-01-02."
   },
+  {
+   "topic": "minors-online",
+   "rule": "A business with a substantial part of its content or revenue in material obscene or harmful to juveniles must verify that users are 18+, block unverified people located in Ohio, and delete verification data.",
+   "applies_to": "commercial sites with adult content; news media and interactive computer services are excluded",
+   "law": "Age verification law",
+   "article": "R.C. 1349.10(B),(C)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261224095505/https://codes.ohio.gov/ohio-revised-code/section-1349.10",
+   "quote": "Verify that any person attempting to access the material or performance that is obscene or harmful to juveniles is eighteen years of age or older through reasonable age verification methods",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of codes.ohio.gov, captured 2026-12-24; the live site did not answer on 2026-12-29. Effective 2025-09-30. Some large sites argue they are excluded interactive computer services; not decided by a court as far as found."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Service must start within 180 days of the contract, and overlapping contracts with the same buyer count as one.",
+   "applies_to": "prepaid entertainment sellers",
+   "law": "Prepaid entertainment contracts law",
+   "article": "R.C. 1345.42(A),(B)(6)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260213010625/https://codes.ohio.gov/ohio-revised-code/section-1345.42",
+   "quote": "Provide that performance of the contract will begin no later than one hundred eighty days from the date the contract is entered into;",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of codes.ohio.gov, captured 2026-02-13; the live site did not answer on 2026-12-29."
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "Give a signed copy with a detachable cancellation notice and tell the buyer orally. Until this is done the buyer can still cancel, and the cancellation period has not started.",
+   "applies_to": "prepaid entertainment sellers",
+   "law": "Prepaid entertainment contracts law",
+   "article": "R.C. 1345.44(B),(C)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20250503204531/https://codes.ohio.gov/ohio-revised-code/section-1345.44",
+   "quote": "Until the seller has complied with this section, the buyer may cancel the contract",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of codes.ohio.gov, captured 2025-05-03; the live site did not answer on 2026-12-29."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Breaking these gym and lessons rules is a deceptive practice under the consumer act; a late or missing refund also costs an equal sum in damages plus attorney fees.",
+   "applies_to": "prepaid entertainment sellers",
+   "law": "Prepaid entertainment contracts law",
+   "article": "R.C. 1345.48",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260712121724/https://codes.ohio.gov/ohio-revised-code/section-1345.48",
+   "quote": "may recover damages in an amount equal to the amount of money due to him and reasonable attorney's fees.",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of codes.ohio.gov, captured 2026-07-12; the live site did not answer on 2026-12-29."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Register with the attorney general before soliciting by telephone. Many are exempt, for example a shop with a fixed location selling mostly on its premises, or a three-year-old business calling its own past buyers under the federal sales rule.",
+   "applies_to": "telephone solicitors calling from or into Ohio",
+   "law": "Telephone solicitors law",
+   "article": "R.C. 4719.02(A), 4719.01(B)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260812175938/https://codes.ohio.gov/ohio-revised-code/section-4719.02",
+   "quote": "No person shall act as a telephone solicitor without first having obtained a certificate of registration or registration renewal from the attorney general",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of codes.ohio.gov, captured 2026-08-12; the live site did not answer on 2026-12-29."
+  },
+  {
+   "topic": "marketing",
+   "rule": "A sale agreed on a solicitation call does not bind the buyer, and may not be charged, without a signed written confirmation; unless the seller follows the federal sales rule and gives an unconditional refund for at least seven days with written notice.",
+   "applies_to": "telephone solicitors not exempt under R.C. 4719.01(B)",
+   "law": "Telephone solicitors law",
+   "article": "R.C. 4719.07(A)-(C),(H)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260627234436/https://codes.ohio.gov/ohio-revised-code/section-4719.07",
+   "quote": "No telephone solicitor or salesperson shall make or submit a charge to a purchaser's account",
+   "read": "2026-12-29",
+   "note": "Internet Archive copy of codes.ohio.gov, captured 2026-06-27; the live site did not answer on 2026-12-29."
+  }
+ ],
+ "opinions": [
+  {
+   "topic": "minors-online",
+   "question": "Does the 2026 appeals ruling settle that Ohio's parental consent law is constitutional?",
+   "view": "Not really: three judges wrote three ways, only one found the law passes strict scrutiny, one found it fails and one did not decide, so the precedent says much less than the result suggests.",
+   "author": "Shams Hirji",
+   "firm": "Ashbrook Byrne Kresge Flowers LLC",
+   "title": "A Reversal in Search of a Rationale",
+   "url": "https://www.sixthcircuitmusings.com/a-reversal-in-search-of-a-rationale/",
+   "date": "2026-07-24",
+   "read": "2026-12-29"
+  }
+ ],
+ "none_found": [],
+ "not_read": [
   {
    "topic": "comprehensive-privacy",
    "tried": [
@@ -483,7 +742,7 @@
     "https://codes.ohio.gov/ohio-revised-code/chapter-1345",
     "https://www.ohioattorneygeneral.gov/"
    ],
-   "why": "Check R.C. 1345 and 1349 and recent acts for automatic renewal or cancellation rules. Ohio state sites timed out."
+   "why": "No general automatic renewal act was found in searches of secondary trackers; the code itself could not be searched (official site timed out). The federal ROSCA rules and the Ohio consumer act apply; prepaid gym and lessons contracts have their own rules."
   },
   {
    "topic": "ai",
@@ -491,7 +750,14 @@
     "https://codes.ohio.gov/ohio-revised-code/chapter-1345",
     "https://www.ohioattorneygeneral.gov/"
    ],
-   "why": "Check 2025-2026 AI and chatbot acts. Ohio state sites timed out."
+   "why": "Web searches found no enacted Ohio chatbot or consumer AI disclosure act, but the legislature's site did not answer. Lame-duck bills pending at the end of 2026 and school AI policy duties were not checked."
+  },
+  {
+   "topic": "minors-privacy",
+   "tried": [
+    "https://web.archive.org/web/20261224105212/https://codes.ohio.gov/ohio-revised-code/section-1349.09"
+   ],
+   "why": "No Ohio children's data statute beyond the blocked parental consent rule (see minors-online) was found; the code and session laws could not be searched. Check student data rules (R.C. 3319.325-327) if the app serves schools."
   }
  ]
 }

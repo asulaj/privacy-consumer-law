@@ -1,6 +1,6 @@
 # Spain
 
-Checked on 2026-12-29. Generated from the data files: do not edit.
+Checked on 2026-12-30. Generated from the data files: do not edit.
 
 Authorities: [Agencia Española de Protección de Datos (AEPD)](https://www.aepd.es) (data protection) · [Autoritat Catalana de Protecció de Dades; Basque and Andalusian authorities](https://apdcat.gencat.cat) (data protection (regional)) · [Dirección General de Consumo and regional consumer authorities](https://www.dsca.gob.es) (consumer) · [AESIA](https://aesia.digital.gob.es) (AI)
 
@@ -105,7 +105,7 @@ Authorities: [Agencia Española de Protección de Datos (AEPD)](https://www.aepd
   - Who: Sites and apps aimed at children
   - Law: AEPD, Guía sobre el uso de las cookies (updated May 2024), (AEPD cookie guide, 3.2.4) · [authority](https://www.aepd.es/guias/guia-cookies.pdf), read 2026-12-29
   - «Tratándose de menores de 14 años, el responsable del tratamiento hará esfuerzos razonables para verificar que el consentimiento para el tratamiento de datos personales fue dado por el titular de la patria potestad o tutela»
-- **Not read.** congreso.es answered 403. The lapse rests on art. 207 of the Congress rules and the dissolution decree, both read.
+- **Not read.** congreso.es answered 403. The lapse rests on art. 207 of the Congress rules and the dissolution decree, both read. Tried: https://www.congreso.es (bill 121/000052 on minors in digital environments); the Congress bulletin of 4 November 2026 listing the lapsed bills.
 
 ## dpo
 
@@ -176,7 +176,7 @@ Authorities: [Agencia Española de Protección de Datos (AEPD)](https://www.aepd
   - Who: Gyms, shops, clubs and offices with cameras
   - Law: LO 3/2018 de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD), 22(1)-(4) · [official text](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673), read 2026-12-29
   - «se entenderá cumplido mediante la colocación de un dispositivo informativo en lugar suficientemente visible identificando, al menos, la existencia del tratamiento, la identidad del responsable y la posibilidad de ejercitar los derechos»
-- **Not read.** The published copy is marked «EN REVISIÓN». No newer version was found, but web search was not available on the day of the review.
+- **Not read.** The published copy is marked «EN REVISIÓN». No newer version was found, but web search was not available on the day of the review. Tried: [1](https://www.aepd.es/guias/guia-control-presencia-biometrico.pdf).
 
 ## dpia-list
 
@@ -643,6 +643,11 @@ Authorities: [Agencia Española de Protección de Datos (AEPD)](https://www.aepd
   - Law: Texto refundido de la Ley General para la Defensa de los Consumidores (RDL 1/2007), 47(1)(ñ) · [official text](https://www.boe.es/buscar/act.php?id=BOE-A-2007-20555), read 2026-12-29
   - «La negativa a aceptar el pago en efectivo como medio de pago dentro de los límites establecidos por la normativa tributaria»
   - Note: The tax limits on cash payments are in other laws, not read here.
+- Castilla-La Mancha: it is a serious offence to force consumers to carry out procedures in person at the business when it has other means, or to suspend a continuing service after a related complaint before answering it. `europe/es/ley-3-2019-del-estatuto-de-las/141(9)-(10)`
+  - Who: Businesses selling to consumers in Castilla-La Mancha, such as gyms with monthly fees
+  - Law: Ley 3/2019 del Estatuto de las Personas Consumidoras en Castilla-La Mancha, 141(9)-(10) · [official text](https://www.boe.es/buscar/act.php?id=BOE-A-2019-6772), read 2026-12-30
+  - «La imposición a las personas consumidoras de trámites presenciales en la sede de la empresa cuando esta dispone de otros medios para su realización»
+  - Note: Article as reworded by Ley 3/2026, in force since 12 August 2026.
 
 ## complaints
 
@@ -705,6 +710,14 @@ Authorities: [Agencia Española de Protección de Datos (AEPD)](https://www.aepd
   - Who: Firms covered by Ley 10/2025
   - Law: Ley 10/2025 de servicios de atención a la clientela, 8(6) · [official text](https://www.boe.es/buscar/act.php?id=BOE-A-2025-26698), read 2026-12-29
   - «se asegurará la atención en el idioma oficial que se solicite, siempre y cuando la empresa preste servicios en aquellas comunidades autónomas que disponen de lengua oficial diferente al castellano»
+- Balearics: users of sport facilities open to the public have the right to complaint sheets there, as regulations set out. `europe/es/ley-2-2023-de-la-actividad/145(1)(e)`
+  - Who: Sport facilities open to the public in the Balearics
+  - Law: Ley 2/2023 de la actividad física y el deporte de las Illes Balears, 145(1)(e) · [official text](https://www.boe.es/buscar/act.php?id=BOE-A-2023-13669), read 2026-12-30
+  - «Tener a su disposición, en todas las instalaciones deportivas abiertas al público, las hojas de reclamaciones y de denuncias pertinentes»
+- Castilla-La Mancha: premises open to the public need complaint sheets and a sign; home-service providers carry sheets too. After a consumer has tried to settle, give a sheet on request; it must also be available online. With no premises, give at least a postal or email address for complaints. `europe/es/ley-3-2019-del-estatuto-de-las/125(1)-(3)-(5)`
+  - Who: Businesses selling to consumers in Castilla-La Mancha
+  - Law: Ley 3/2019 del Estatuto de las Personas Consumidoras en Castilla-La Mancha, 125(1), (3)-(5) · [official text](https://www.boe.es/buscar/act.php?id=BOE-A-2019-6772), read 2026-12-30
+  - «deberá disponer de las hojas de reclamaciones establecidas reglamentariamente y del cartel anunciador de la existencia de las mismas»
 
 ## language
 
@@ -807,7 +820,70 @@ Authorities: [Agencia Española de Protección de Datos (AEPD)](https://www.aepd
   - Who: Clubs, gyms, studios, camps with regular children's activities
   - Law: LO 8/2021 on protection of children against violence, 48(1) · [official text](https://www.boe.es/buscar/act.php?id=BOE-A-2021-9347), read 2026-12-29
   - «Designar la figura del Delegado o Delegada de protección al que las personas menores de edad puedan acudir para expresar sus inquietudes»
-- **Not read.** Not opened: each region has its own rules (for example Castilla-La Mancha, Ley 3/2026, changed its consumer law in 2026).
+- Valencia: practising a regulated sport job needs civil liability insurance; an employee needs none if the employer's insurance covers it. The job also needs the qualification the law sets (art. 12). `europe/es/ley-2-2022-de-profesiones-del/23(1)-(3);-12(1)`
+  - Who: Professionals of the regulated sport jobs and the businesses that employ them
+  - Law: Ley 2/2022 de profesiones del deporte (Comunitat Valenciana), 23(1), (3); 12(1) · [official text](https://www.boe.es/buscar/act.php?id=BOE-A-2022-13726), read 2026-12-30
+  - «El ejercicio de las profesiones reguladas en la presente Ley, precisa del oportuno seguro de responsabilidad civil»
+  - Note: Other exceptions: equivalent cover from another EU state, some registered sport-science graduates and public administration staff. Instructors already working without the qualification when the act took effect (26 January 2023) have five years to get recognition (transitional provision 1).
+- Valencia: every facility where sport services are given must display the users' rights in a visible place. `europe/es/ley-2-2022-de-profesiones-del/3(3)`
+  - Who: Gyms and other sport facilities in Valencia
+  - Law: Ley 2/2022 de profesiones del deporte (Comunitat Valenciana), 3(3) · [official text](https://www.boe.es/buscar/act.php?id=BOE-A-2022-13726), read 2026-12-30
+  - «será de obligado cumplimiento la exposición al público, en un lugar visible, de los derechos indicados en el punto 1 de este artículo»
+- Basque Country: the regulated sport jobs need professional civil liability insurance or an equivalent financial guarantee; exclusive employees are exempt where the employer's cover includes them. `europe/es/ley-8-2022-de-profesiones-de-la/15(1)-(2)`
+  - Who: Professionals of the regulated sport jobs and the businesses that employ them
+  - Law: Ley 8/2022 de profesiones de la actividad física y del deporte (País Vasco), 15(1)-(2) · [official text](https://www.boe.es/buscar/act.php?id=BOE-A-2022-14085), read 2026-12-30
+  - «El ejercicio de las profesiones reguladas en la presente ley precisará el oportuno seguro de responsabilidad civil profesional o garantía financiera equivalente»
+  - Note: Professional companies must insure too (art. 15(3)). Public-school PE teachers are exempt. Minimum cover is left to regulations, not read. In force since July 2022; the qualification duties apply from 1 January 2026.
+- Navarre: take out civil liability insurance before practising a regulated sport job; not needed when working only for someone who already insures that risk, only for a public administration, or for registered sport-science graduates under their college's group policy. `europe/es/ley-foral-18-2019-de-profesiones/15(1)-(3);-transitional-7`
+  - Who: Professionals of the regulated sport jobs and the businesses that employ them
+  - Law: Ley Foral 18/2019 de profesiones del deporte (Navarra), 15(1)-(3); transitional 7 · [official text](https://www.boe.es/buscar/act.php?id=BOE-A-2019-6778), read 2026-12-30
+  - «precisa la previa suscripción del oportuno seguro de responsabilidad civil que cubra la indemnización por los daños»
+  - Note: Until regulations set it, the insured sum is free.
+- Murcia: the regulated sport jobs need professional liability insurance or an equivalent guarantee (exclusive employees covered by the employer are exempt), and facilities must display the users' rights. `europe/es/ley-3-2018-de-profesiones-del/25(1)-(2)-(4);-3(2)`
+  - Who: Professionals of the regulated sport jobs and the businesses that employ them
+  - Law: Ley 3/2018 de profesiones del deporte (Región de Murcia), 25(1)-(2), (4); 3(2) · [official text](https://www.boe.es/buscar/act.php?id=BOE-A-2018-8850), read 2026-12-30
+  - «será de obligado cumplimiento la exposición al público, en un lugar visible, los derechos indicados en este artículo»
+- Extremadura: sport professionals need civil liability insurance (not needed if working only for an insured employer) and, to practise, must file a notice with the regional sport directorate (not if already established in another region or EU state, meeting its rules). Facilities must display users' rights. `europe/es/ley-15-2015-de-profesiones-del/24(1)-(2);-13(3);-23(1)-(6);-3(2)`
+  - Who: Professionals of the regulated sport jobs and the businesses that employ them
+  - Law: Ley 15/2015 de profesiones del deporte (Extremadura), 24(1)-(2); 13(3); 23(1), (6); 3(2) · [official text](https://www.boe.es/buscar/act.php?id=BOE-A-2015-5489), read 2026-12-30
+  - «los profesionales que ejerzan cualquiera de las profesiones reguladas en la presente Ley estarán obligados a contar con un seguro de responsabilidad civil»
+  - Note: Public-school physical education teachers need no insurance (art. 24(1)); public administration staff working only as such teachers file no notice (art. 23(5)).
+- La Rioja: practising a sport job, and providing services as a sport body or agent under the law, needs civil liability insurance taken out beforehand. `europe/es/ley-1-2015-del-ejercicio-fisico/additional-provision-2(1)`
+  - Who: Sport professionals and sport service providers
+  - Law: Ley 1/2015 del ejercicio físico y del deporte de La Rioja, additional provision 2(1) · [official text](https://www.boe.es/buscar/act.php?id=BOE-A-2015-4028), read 2026-12-30
+  - «El ejercicio de cualquiera de las profesiones, y la prestación de servicios por los colectivos y agentes del deporte descritos en esta ley, precisa de la suscripción previa del oportuno seguro»
+- Aragón: anyone working professionally in physical activity and sport must hold the matching official qualification or proof of professional competence. `europe/es/ley-16-2018-de-la-actividad/81(2);-final-provision-3`
+  - Who: Coaches, instructors and sport managers in Aragón
+  - Law: Ley 16/2018 de la actividad física y el deporte de Aragón, 81(2); final provision 3 · [official text](https://www.boe.es/buscar/act.php?id=BOE-A-2019-993), read 2026-12-30
+  - «todas las personas que ejerzan la actividad profesional en el ámbito de la actividad y el deporte tendrán que contar obligatoriamente con la titulación oficial o acreditación de profesionalidad correspondiente»
+  - Note: Effective three years after the act came into force, so since December 2021.
+- Balearics: professional sport activity needs prior civil liability insurance; not needed when working only for someone who already insures that risk, or for registered sport-science graduates covered by their college's group policy. `europe/es/ley-2-2023-de-la-actividad/152(1)-(3)`
+  - Who: Professionals of the regulated sport jobs and the businesses that employ them
+  - Law: Ley 2/2023 de la actividad física y el deporte de las Illes Balears, 152(1)-(3) · [official text](https://www.boe.es/buscar/act.php?id=BOE-A-2023-13669), read 2026-12-30
+  - «El ejercicio profesional de la actividad física y el deporte precisa la suscripción previa de un seguro de responsabilidad civil»
+- Canary Islands: before opening a gym or sport school, show the town hall it meets the requirements, set by regulation, on premises, teachers' qualifications, hygiene, risk cover, safety and medical care. `europe/es/ley-1-2019-de-la-actividad/48`
+  - Who: Anyone opening a gym or sport school in the Canary Islands
+  - Law: Ley 1/2019 de la Actividad Física y el Deporte de Canarias, 48 · [official text](https://www.boe.es/buscar/act.php?id=BOE-A-2019-2713), read 2026-12-30
+  - «titulación del personal docente, higiene, cobertura de los riesgos derivados de la práctica de la actividad física y deportiva»
+  - Note: The implementing regulation was not read.
+- Galicia: running a sport centre, organising sport competitions or events, or providing sport services requires civil liability insurance for harm to users, participants and others. `europe/es/ley-3-2012-del-deporte-de-galicia/23`
+  - Who: Sport centres, event organisers and sport service providers in Galicia
+  - Law: Ley 3/2012 del deporte de Galicia, 23 · [official text](https://www.boe.es/buscar/act.php?id=BOE-A-2012-5596), read 2026-12-30
+  - «La explotación de centros deportivos, la organización de competiciones y eventos deportivos, así como la prestación de servicios deportivos estarán sujetas a la obligatoria suscripción»
+- Cantabria: whoever runs a commercial sport establishment must hold civil liability insurance covering the business, its staff and users. `europe/es/ley-2-2000-del-deporte-cantabria/12`
+  - Who: Commercial gyms and sport establishments in Cantabria
+  - Law: Ley 2/2000 del Deporte (Cantabria), 12 · [official text](https://www.boe.es/buscar/act.php?id=BOE-A-2000-14000), read 2026-12-30
+  - «La explotación de un establecimiento deportivo de carácter mercantil estará sujeta a la obligatoria suscripción por parte del empresario titular»
+- Castile and León: services of the regulated sport jobs need civil liability insurance for harm to others. `europe/es/ley-3-2019-de-la-actividad/83(1)`
+  - Who: Professionals of the regulated sport jobs and the businesses that employ them
+  - Law: Ley 3/2019 de la Actividad Físico-Deportiva de Castilla y León, 83(1) · [official text](https://www.boe.es/buscar/act.php?id=BOE-A-2019-4455), read 2026-12-30
+  - «La prestación de servicios físico-deportivos de las profesiones reguladas en la presente ley precisa el oportuno seguro de responsabilidad civil»
+  - Note: Minimum cover is left to regulations.
+- Asturias: professional services in physical activity or sport need prior civil liability insurance or an equivalent guarantee (not if already covered as the law lists). Sport facilities must have liability and accident insurance or an equivalent guarantee. `europe/es/ley-5-2022-de-actividad-fisica-y/69(1)-(3);-98(1)`
+  - Who: Sport professionals and sport facilities in Asturias
+  - Law: Ley 5/2022 de Actividad Física y Deporte (Asturias), 69(1), (3); 98(1) · [official text](https://www.boe.es/buscar/act.php?id=BOE-A-2022-11961), read 2026-12-30
+  - «Las instalaciones, equipamientos o establecimientos deportivos deberán contar con un seguro obligatorio de responsabilidad civil y accidentes»
+- **Not read.** Not opened: each region has its own rules, and insurance sums and complaint-sheet forms are set by decrees. Of Castilla-La Mancha's Ley 5/2015 on sport no general duty of qualification or insurance for gym staff was found in the parts searched, so it has no entry. Tried: Laws on complaint sheets and child protection of the regions other than Catalonia, Madrid, Andalusia and (complaint sheets only) Castilla-La Mancha; Decrees implementing the regional sport laws.
 
 ## sector-duties
 
@@ -858,7 +934,7 @@ Authorities: [Agencia Española de Protección de Datos (AEPD)](https://www.aepd
   - Law: RDL 1/2013, general law on the rights of people with disabilities, DA 17(1)-(2) · [official text](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632), read 2026-12-29
   - «Las personas con discapacidad tienen derecho a la protección contra los efectos discriminatorios, incluida la denegación de ajustes razonables, generados por la falta de transparencia, los sesgos y la falta de supervisión humana de los sistemas de inteligencia artificial»
   - Note: Added by Ley 4/2026, in force since 23 October 2026.
-- **Not read.** congreso.es answered 403. Whether the new Parliament has already received a new bill could not be checked.
+- **Not read.** congreso.es answered 403. Whether the new Parliament has already received a new bill could not be checked. Tried: https://www.congreso.es (bill 121/000096 on AI governance).
 
 ## consumer-sanctions
 

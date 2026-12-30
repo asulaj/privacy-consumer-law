@@ -24,7 +24,7 @@ TRUST = {
 
 
 def cell(text):
-    return re.sub(r"\s+", " ", str(text)).replace("|", "\\|").strip()
+    return re.sub(r"\s+", " ", str(text)).replace("|", "\\|").replace("](", "]\\(").strip()
 
 
 def state(item):
@@ -43,7 +43,7 @@ SPOKEN = [
     ("market surveillance authorities under the AI", "AI-authorities"), ("2026/1744", "AI-Omnibus"), ("Payment Services Regulation", "PSR"), ("Digital Markets Act", "DMA"),
     ("Digital Fairness Act", "DFA-proposal"), ("EU KIDS Act", "EU-KIDS-proposal"), ("Council mandate 14756/26", "Omnibus-Council"), ("Digital Omnibus", "Omnibus-proposal"),
     ("on repair of goods", "Repair"), ("repair of goods", "Repair"), ("geo-blocking", "Geoblocking"), ("general product safety", "GPSR"), ("Product Liability", "PLD"), ("Audiovisual Media", "AVMSD"),
-    ("representative actions", "RAD"), ("2025/2647", "ADR-2025"), ("alternative dispute resolution", "ADR"), ("2023/2225", "CCD2"), ("2019/1152", "Working-conditions"),
+    ("representative actions", "RAD"), ("2025/2647", "ADR-2025"), ("alternative dispute resolution", "ADR"), ("2023/2225", "CCD2"), ("2019/1152", "Working-conditions"), ("2023/970", "Pay-transparency"),
     ("260/2012", "SEPA"), ("SEPA Direct Debit Core", "SDD-Core"), ("EPC Clarification Paper", "EPC132-17"), ("EBA Q&A", None),
     ("Berman v.", "Berman"), ("Chabolla v.", "Chabolla"), ("Oberstein v.", "Oberstein"), ("Meyer v. Uber", "Meyer"), ("Godun v.", "Godun"), ("Bradford v.", "Bradford"),
     ("Guidelines on Art. 28(4) DSA", "Guidelines-DSA28"), ("2026/2835", "GDPR-2026-2835"), ("2025/2518", "GDPR-procedure"),
@@ -283,13 +283,19 @@ def agent_files():
     return pages
 
 
+def trust(item):
+    if "web.archive.org" in item["url"] and item["source"] == "private-consolidated":
+        return "archived copy of the official page"
+    return TRUST[item["source"]]
+
+
 def entry(item):
     mark = f'<a id="{anchor(item["id"])}"></a>' if item["id"] in CITED else ""
     lines = [f"- {mark}{cell(item['rule'])}{state(item)} `{item['id']}`", f"  - Who: {cell(item['applies_to'])}",
-             f"  - Law: {cell(item['law'])}, {cell(item['article'])} · [{TRUST[item['source']]}]({item['url']}), read {item['read']}",
+             f"  - Law: {cell(item['law'])}, {cell(item['article'])} · [{trust(item)}]({item['url']}), read {item['read']}",
              f"  - «{cell(item['quote'])}»"]
     if item.get("manual_read"):
-        lines.append("  - Not proved by the script: this site does not answer it. The words were copied by hand: open the link and compare")
+        lines.append("  - The script cannot check this page: the site refuses it. Open the link and compare the words")
     if item.get("note"):
         lines.append(f"  - Note: {cell(item['note'])}")
     return lines
@@ -316,16 +322,19 @@ def place(data, group):
         for item in items:
             lines += entry(item)
         if topic in absent:
-            lines.append(f"- No national rule found. {cell(absent[topic]['note'])} Looked in: "
-                         + ", ".join(f"[{n}]({url})" for n, url in enumerate(absent[topic]["looked_in"], 1)))
+            lines.append(f"- No national rule found. {cell(absent[topic]['note'])} Looked in: " + searched(absent[topic]["looked_in"]))
         for item in unread.get(topic, []):
-            lines.append(f"- **Not read.** {cell(item['why'])}")
+            lines.append(f"- **Not read.** {cell(item['why'])} Tried: " + searched(item["tried"]))
         for item in views:
             against = f" Against: {cell(item['disagrees_with'])}." if item.get("disagrees_with") else ""
             lines.append(f"- *Opinion, not law.* {cell(item['question'])} {cell(item['author'])} ({cell(item['firm'])}, {item['date']}): "
                          f"{cell(item['view'])}{against} [{cell(item['title'])}]({item['url']})")
         lines.append("")
     return "\n".join(lines).rstrip() + "\n"
+
+
+def searched(places):
+    return "; ".join(f"[{number}]({place})" if re.fullmatch(r"https?://\S+", place) else cell(place) for number, place in enumerate(places, 1)) + "."
 
 
 def comparison(topic, question, places):

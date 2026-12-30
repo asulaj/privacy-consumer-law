@@ -5690,54 +5690,74 @@
  "none_found": [
   {
    "topic": "age-assurance",
-   "looked_in": "Regulation (EU) 2022/2065 Art. 28; Commission guidelines 2025; Recommendation (EU) 2026/1035",
+   "looked_in": [
+    "Regulation (EU) 2022/2065 Art. 28; Commission guidelines 2025; Recommendation (EU) 2026/1035"
+   ],
    "note": "No single EU statute in force found that sets one minimum age for social media accounts; the KIDS Act is only a proposal."
   },
   {
    "topic": "app-stores",
-   "looked_in": "Regulation (EU) 2022/2065, (EU) 2019/1150, (EU) 2022/1925 as read; Commission guidelines 2025; Recommendation (EU) 2026/1035",
+   "looked_in": [
+    "Regulation (EU) 2022/2065, (EU) 2019/1150, (EU) 2022/1925 as read; Commission guidelines 2025; Recommendation (EU) 2026/1035"
+   ],
    "note": "No in-force EU rule found requiring every app store to verify users' ages; the KIDS Act proposes age rules for stores."
   }
  ],
  "not_read": [
   {
    "topic": "nis2",
-   "tried": "National laws transposing NIS2, PSD2, consumer credit, AVMSD, accessibility and product liability; national penalties under the Data Act",
+   "tried": [
+    "National laws transposing NIS2, PSD2, consumer credit, AVMSD, accessibility and product liability; national penalties under the Data Act"
+   ],
    "why": "Not read for this file; thresholds, exemptions and sanctions can differ by country, and some countries may be late."
   },
   {
    "topic": "recurring-payments",
-   "tried": "Official Journal publication of the Payment Services Regulation and of the third Payment Services Directive (PE-CONS 73/26 and 72/26)",
+   "tried": [
+    "Official Journal publication of the Payment Services Regulation and of the third Payment Services Directive (PE-CONS 73/26 and 72/26)"
+   ],
    "why": "Not found by 29 December 2026: application dates cannot be computed. Of the directive only the final dates were read."
   },
   {
    "topic": "cyber-resilience",
-   "tried": "Commission guidance on the Cyber Resilience Act, C/2026/6013, and Commission FAQ on the Data Act",
+   "tried": [
+    "Commission guidance on the Cyber Resilience Act, C/2026/6013, and Commission FAQ on the Data Act"
+   ],
    "why": "Read around the points on apps, web apps, wearables, updates and reporting, not end to end."
   },
   {
    "topic": "platform-type",
-   "tried": "DSA delegated acts on independent audits and on data access for researchers",
+   "tried": [
+    "DSA delegated acts on independent audits and on data access for researchers"
+   ],
    "why": "Not read: they concern very large platforms."
   },
   {
    "topic": "ads-transparency",
-   "tried": "Political advertising Regulation (EU) 2024/900 and European Media Freedom Act (EU) 2024/1083",
+   "tried": [
+    "Political advertising Regulation (EU) 2024/900 and European Media Freedom Act (EU) 2024/1083"
+   ],
    "why": "Read only for the duties of platforms, advertisers and app publishers cited here."
   },
   {
    "topic": "video-platforms",
-   "tried": "Directive 2010/13/EU beyond Articles 1 and 28b",
+   "tried": [
+    "Directive 2010/13/EU beyond Articles 1 and 28b"
+   ],
    "why": "Only the definition and video-sharing platform duties were used."
   },
   {
    "topic": "app-stores",
-   "tried": "Full texts of the Digital Markets Act decisions on app stores, search and AI features; store terms in force today; appeals against the July 2026 decisions",
+   "tried": [
+    "Full texts of the Digital Markets Act decisions on app stores, search and AI features; store terms in force today; appeals against the July 2026 decisions"
+   ],
    "why": "Only the official summaries were read."
   },
   {
    "topic": "medical-device-or-not",
-   "tried": "Opposite views of named lawyers on the questions under opinions",
+   "tried": [
+    "Opposite views of named lawyers on the questions under opinions"
+   ],
    "why": "No web search was available during the review, so none was looked for beyond the pages cited."
   }
  ]

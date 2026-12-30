@@ -9,8 +9,8 @@ Authorities: [Arizona Attorney General](https://www.azag.gov/consumer) (attorney
 - No comprehensive privacy law, no biometric consent law, no general auto-renewal statute.
 - Health spa contracts: 3 operating days to cancel, 3-year cap, cancellation by email or website, $2,500 punitive damages per wilful violation.
 - Dance studios have their own act: $4,500 cap, two-year maximum, 15-day cancellation.
-- Gift card money never expires and no fees are allowed.
-- Breach notice in 45 days; only the attorney general enforces, capped at $500,000.
+- Late fees on periodic consumer services are capped; gift card money never expires.
+- Unlawful interception carries a private claim with $10,000 statutory damages; breach notice is due in 45 days.
 
 ## enforcer
 
@@ -21,22 +21,32 @@ Authorities: [Arizona Attorney General](https://www.azag.gov/consumer) (attorney
 
 ## comprehensive-privacy
 
-- No national rule found. No comprehensive consumer privacy act in the indexes of titles 18 and 44. Looked in: [1](https://www.azleg.gov/arsDetail/?title=18), [2](https://www.azleg.gov/arsDetail/?title=44)
+- No national rule found. No comprehensive consumer privacy act in the indexes of titles 18 and 44. Looked in: [1](https://www.azleg.gov/arsDetail/?title=18); [2](https://www.azleg.gov/arsDetail/?title=44).
 
 ## sensitive-data
 
-- A direct-to-consumer genetic testing company must publish a privacy overview and notice and get express consent to collect, use or disclose genetic data, with separate consent for transfer, secondary use, sample retention and marketing. `us/az/arizona-genetic-testing/44-8002(A)`
+- A direct-to-consumer genetic testing company must publish privacy notices, get express consent (separately for transfer, secondary use, sample retention, marketing), keep a security program and let consumers access and delete data and destroy samples. It may never give genetic data to insurers or employers. `us/az/arizona-genetic-testing/44-8002(A)`
   - Who: Companies offering genetic testing directly to consumers
   - Law: Arizona genetic testing companies, A.R.S. 44-8001 et seq., 44-8002(A) · [official text](https://www.azleg.gov/ars/44/08002.htm), read 2026-12-29
   - «Obtain a consumer's consent for collecting, using or disclosing the consumer's genetic data, including»
-- The attorney general enforces the genetic data rules: up to $2,500 per violation plus consumers' actual damages and fees. `us/az/arizona-genetic-testing/44-8004`
+- Only the attorney general sues over the genetic data rules: up to $2,500 per violation, plus consumers' actual damages and the attorney general's costs and fees. `us/az/arizona-genetic-testing/44-8004`
   - Who: Genetic testing companies
   - Law: Arizona genetic testing companies, A.R.S. 44-8001 et seq., 44-8004 · [official text](https://www.azleg.gov/ars/44/08004.htm), read 2026-12-29
   - «A civil penalty of up to $2,500 for each violation. 2. The payment of actual damages incurred by consumers»
+  - Note: 44-8003 excludes HIPAA protected health information, medical diagnostic data and universities.
+- A retailer may keep and use driver licence or state ID data only to verify age, identity, licensing or for listed purposes such as fraud prevention or collections, and may not pass it to others. Fines: $500, $1,000, then $5,000. `us/az/arizona-retailer-use-of/44-7701`
+  - Who: Retailers that scan or record a customer's ID
+  - Law: Arizona Retailer Use of Identification Information, A.R.S. 44-7701, 44-7701 · [official text](https://www.azleg.gov/ars/44/07701.htm), read 2026-12-29
+  - «A retailer may retain and use information from a customer's driver license or other state issued identification only for the purpose of verifying the customer's age»
+- Do not print a social security number on cards needed to get services, require it over an unsecured or unencrypted connection, or require it alone to log in to a website. `us/az/arizona-restricted-use-of/44-1373(A)`
+  - Who: Any person or entity, for Arizona residents
+  - Law: Arizona Restricted Use of Personal Identifying Information, A.R.S. 44-1373, 44-1373(A) · [official text](https://www.azleg.gov/ars/44/01373.htm), read 2026-12-29
+  - «Require the transmission of an individual's social security number over the internet unless the connection is secure or the social security number is encrypted.»
+  - Note: Uses begun before 2005 may continue on conditions (subsection B).
 
 ## minors-privacy
 
-- No national rule found. No general children's or teens' data privacy law found in titles 18 and 44; only the age-check duty under minors-online. Education titles (student data) were not searched. Looked in: [1](https://www.azleg.gov/arsDetail/?title=18), [2](https://www.azleg.gov/arsDetail/?title=44)
+- No national rule found. No general children's or teens' data privacy law found in titles 18 and 44; only the age-check duty under minors-online. Education titles (student data) were not searched. Looked in: [1](https://www.azleg.gov/arsDetail/?title=18); [2](https://www.azleg.gov/arsDetail/?title=44).
 
 ## minors-online
 
@@ -75,24 +85,24 @@ Authorities: [Arizona Attorney General](https://www.azag.gov/consumer) (attorney
 
 ## assessments-officer
 
-- No national rule found. No duty to do impact assessments, appoint a privacy officer or keep a written security program found for private businesses; record disposal duties exist (44-7601). Looked in: [1](https://www.azleg.gov/arsDetail/?title=18), [2](https://www.azleg.gov/arsDetail/?title=44)
+- No national rule found. No duty to do impact assessments, appoint a privacy officer or keep a written security program found for private businesses; record disposal duties exist (44-7601). Looked in: [1](https://www.azleg.gov/arsDetail/?title=18); [2](https://www.azleg.gov/arsDetail/?title=44).
 
 ## opt-out-signals
 
-- No national rule found. No duty to honour browser opt-out signals. Looked in: [1](https://www.azleg.gov/arsDetail/?title=18), [2](https://www.azleg.gov/arsDetail/?title=44)
+- No national rule found. No duty to honour browser opt-out signals. Looked in: [1](https://www.azleg.gov/arsDetail/?title=18); [2](https://www.azleg.gov/arsDetail/?title=44).
 
 ## breach
 
-- A business that determines a breach occurred must notify affected Arizona residents within 45 days. `us/az/arizona-data-breach-statute-a-r/18-552(A)-(B)`
-  - Who: Any person doing business in Arizona that owns or licenses computerized personal information
+- A business that determines a breach occurred must notify affected Arizona residents within 45 days. A security incident must first be investigated promptly. `us/az/arizona-data-breach-statute-a-r/18-552(A)-(B)`
+  - Who: Any person doing business in Arizona that owns or licenses unencrypted, unredacted computerized personal information; not GLBA-covered or HIPAA entities
   - Law: Arizona data breach statute, A.R.S. 18-551 and 18-552, 18-552(A)-(B) · [official text](https://www.azleg.gov/ars/18/00552.htm), read 2026-12-29
   - «the person that owns or licenses the computerized data, within forty-five days after the determination, shall»
 - If more than 1,000 individuals must be notified, also notify the three nationwide consumer reporting agencies, the attorney general and the director of the Arizona department of homeland security. `us/az/arizona-data-breach-statute-a-r/18-552(B)(2)`
   - Who: Data owners and licensees
   - Law: Arizona data breach statute, A.R.S. 18-551 and 18-552, 18-552(B)(2) · [official text](https://www.azleg.gov/ars/18/00552.htm), read 2026-12-29
   - «If the breach requires notification of more than one thousand individuals, notify both»
-- Covered data includes name plus SSN, licence, private signing key, account or card with code, health insurance ID, medical information, passport, taxpayer ID or login biometrics; also a username or email with its password or security answer. `us/az/arizona-data-breach-statute-a-r/18-551(7)-and-(11)`
-  - Who: Data owners, licensees and maintainers
+- Covered data is a name plus SSN, licence or ID number, private signing key, account or card number with its access code, health insurance ID, medical or mental health diagnosis or treatment by a health care professional, passport, taxpayer ID or login biometrics; also a username or email with its password or security answer. `us/az/arizona-data-breach-statute-a-r/18-551(7)-and-(11)`
+  - Who: Data owners, licensees and maintainers; not GLBA-covered institutions or HIPAA covered entities and business associates (18-552(N))
   - Law: Arizona data breach statute, A.R.S. 18-551 and 18-552, 18-551(7) and (11) · [official text](https://www.azleg.gov/ars/18/00551.htm), read 2026-12-29
   - «Unique biometric data generated from a measurement or analysis of human body characteristics to authenticate an individual when the individual accesses an online account.»
 - A service provider that holds data it does not own must tell the owner as soon as practicable. `us/az/arizona-data-breach-statute-a-r/18-552(C)`
@@ -118,16 +128,24 @@ Authorities: [Arizona Attorney General](https://www.azag.gov/consumer) (attorney
   - Who: Any person; the court of appeals held it does not reach retailers' email tracking pixels
   - Law: Arizona Telephone, Utility and Communication Service Records Act, 44-1376.01(A) · [official text](https://www.azleg.gov/ars/44/01376-01.htm), read 2026-12-29
   - «Knowingly procure, attempt to procure, solicit or conspire with another to procure a public utility record, a telephone record or communication service record of any resident of this state without the authorization of the customer»
-  - Note: Smith v. Target Corp. (Ariz. Ct. App., 13 November 2025) rejected the tracking-pixel theory; the opinion itself was not opened here (see the opinion entry). Whether review was sought from the supreme court was not checked.
+  - Note: Smith v. Target Corp., No. 1 CA-CV 25-0120 (Ariz. Ct. App., 13 November 2025), affirmed dismissal of a tracking-pixel claim; read on FindLaw (https://caselaw.findlaw.com/court/az-court-of-appeals/117930552.html), the court's own PDF refused the request. Whether the supreme court was asked to review it could not be established.
+- Anyone whose communication is unlawfully intercepted may sue: actual damages plus profits, or $100 a day, or $10,000 (the greatest), plus punitive damages and fees, within one year of when they could first discover it. `us/az/arizona-civil-interception/12-731`
+  - Who: Anyone who intercepts, discloses or uses a communication in breach of the wiretap chapter
+  - Law: Arizona civil interception remedy, A.R.S. 12-731, 12-731 · [official text](https://www.azleg.gov/ars/12/00731.htm), read 2026-12-29
+  - «any person whose wire, oral or electronic communication is intentionally intercepted, disclosed or used in violation of title 13, chapter 30 may bring a civil action»
+- A customer whose service or utility records were unlawfully procured, sold or received may sue: actual damages plus the violator's profits, at least $1,000, and fees, within two years of discovery. Also a class 1 misdemeanour. `us/az/arizona-telephone-utility-and/44-1376.04`
+  - Who: Violators of 44-1376.01(A)
+  - Law: Arizona Telephone, Utility and Communication Service Records Act, 44-1376.04 · [official text](https://www.azleg.gov/ars/44/01376-04.htm), read 2026-12-29
+  - «in no case shall a person entitled to recover receive less than one thousand dollars»
 - *Opinion, not law.* Do marketing email tracking pixels violate Arizona's communication service records act? Patrick Emerson McCormick (Womble Bond Dickinson, 2025-11-19): No: the court of appeals in Smith v. Target held the act reaches service providers' records, not retailers' engagement metrics; they expect remaining pixel cases to resolve, subject to further review. [Arizona Court of Appeals Affirms Dismissal of Arizona “Spy Pixel” Class Action](https://www.womblebonddickinson.com/us/insights/alerts/arizona-court-appeals-affirms-dismissal-arizona-spy-pixel-class-action)
 
 ## data-brokers
 
-- No national rule found. No data broker registration found. Looked in: [1](https://www.azleg.gov/arsDetail/?title=44), [2](https://www.azleg.gov/arsDetail/?title=18)
+- No national rule found. No data broker registration found. Looked in: [1](https://www.azleg.gov/arsDetail/?title=44); [2](https://www.azleg.gov/arsDetail/?title=18).
 
 ## auto-renewal
 
-- No national rule found. No general automatic renewal statute found in the title 44 index; the Consumer Fraud Act and federal law apply. Looked in: [1](https://www.azleg.gov/arsDetail/?title=44)
+- No national rule found. No general automatic renewal statute found in the title 44 index; the Consumer Fraud Act and federal law apply. Looked in: [1](https://www.azleg.gov/arsDetail/?title=44).
 
 ## memberships
 
@@ -140,7 +158,7 @@ Authorities: [Arizona Attorney General](https://www.azag.gov/consumer) (attorney
   - Who: Health spas
   - Law: Arizona health spa contracts, A.R.S. 44-1791 et seq., 44-1793(C) · [official text](https://www.azleg.gov/ars/44/01793.htm), read 2026-12-29
   - «Services to be rendered to the customer under the contract shall not extend for more than three years from the date the contract is signed by the customer.»
-- The contract must allow cancellation on death, permanent disability, or a move more than 25 miles from the spa and its affiliates; the spa may keep the value used plus expenses up to 25% of the price. `us/az/arizona-health-spa-contracts-a-r/44-1793(E)-(H)`
+- The contract must allow cancellation on death, permanent disability or a move more than 25 miles away from the spa and its affiliates, and cancellation or suspension for military deployment outside Arizona. After a death, disability, move or deployment cancellation the spa may keep the value used plus expenses up to 25% of the price. `us/az/arizona-health-spa-contracts-a-r/44-1793(E)-(H)`
   - Who: Health spas
   - Law: Arizona health spa contracts, A.R.S. 44-1791 et seq., 44-1793(E)-(H) · [official text](https://www.azleg.gov/ars/44/01793.htm), read 2026-12-29
   - «the health spa may retain the portion of the total contract price representing the services used plus reimbursement for the expenses incurred in an amount not to exceed twenty-five percent of the total contract price»
@@ -172,6 +190,10 @@ Authorities: [Arizona Attorney General](https://www.azag.gov/consumer) (attorney
   - Who: Dance studios
   - Law: Arizona dance studio contracts, A.R.S. 44-1741 et seq., 44-1746(A) · [official text](https://www.azleg.gov/ars/44/01746.htm), read 2026-12-29
   - «the customer or his estate shall be relieved from the obligation of making payment for lessons and other services other than those received prior to death or the onset of disability»
+- A health spa contract must be in writing, a copy given at signing, with the total payment obligation conspicuous at the top of page one and a bold notice of the three-day right to cancel by mail, in person or email. `us/az/arizona-health-spa-contracts-a-r/44-1793(A)-(B)`
+  - Who: Health spas taking prepayment beyond 31 days; see 44-1792 exemptions
+  - Law: Arizona Health Spa Contracts, A.R.S. 44-1791 et seq., 44-1793(A)-(B) · [official text](https://www.azleg.gov/ars/44/01793.htm), read 2026-12-29
+  - «A contract for health spa services shall specifically set forth in a conspicuous manner on the top of the first page of the contract the customer's total payment obligation»
 
 ## cooling-off
 
@@ -198,6 +220,12 @@ Authorities: [Arizona Attorney General](https://www.azag.gov/consumer) (attorney
   - Who: Sellers taking cash
   - Law: Arizona cash rounding, A.R.S. 44-7952, 44-7952 · [official text](https://www.azleg.gov/ars/44/07952.htm), read 2026-12-29
   - «the seller shall apply swedish rounding to a total transaction amount that rounds the total transaction amount to the nearest five-cent increment»
+  - Note: Laws 2026 ch. 5 (HB 2938), an emergency measure reported signed 13 March 2026 (search result of the session law; that page was not opened here).
+- A late fee on a periodic consumer service is allowed only with a bold notice at signup and a 10-day first-class-mail warning, charged 15 days after the due date, on balances over $10: at most $5 up to $25, else $10 or 5%, whichever is more. `us/az/arizona-consumer-service-fees-a/44-1366(A)`
+  - Who: Sellers of personal or household services paid by periodic charges (gyms, classes, subscriptions); not financial services or corporation-commission services
+  - Law: Arizona Consumer Service Fees, A.R.S. 44-1365 and 44-1366, 44-1366(A) · [official text](https://www.azleg.gov/ars/44/01366.htm), read 2026-12-29
+  - «a seller of consumer services may impose a delinquency fee on any consumer with an account that has an unpaid balance of more than ten dollars if the following conditions are met»
+  - Note: Applies unless another law prohibits a fee. A separate collection fee up to $10 is allowed only if someone is sent to the premises (subsection B).
 
 ## gift-cards
 
@@ -216,23 +244,23 @@ Authorities: [Arizona Attorney General](https://www.azag.gov/consumer) (attorney
   - Who: Sellers and solicitors and those acting for them
   - Law: Arizona telephone solicitations, A.R.S. 44-1271 et seq., 44-1282 · [official text](https://www.azleg.gov/ars/44/01282.htm), read 2026-12-29
   - «shall not initiate an outbound telephone solicitation call or text message to any telephone number if the telephone number is entered in the national do-not-call registry»
-- No unsolicited telephone sales calls to mobiles, no prerecorded calls to homes without prior express consent, no blocking caller ID; honour do-not-call requests and keep them at least ten years. `us/az/arizona-telephone-solicitations/44-1278(B)`
-  - Who: Sellers conducting telephone solicitations
+- No unsolicited telephone sales calls to mobiles or pagers, no prerecorded calls to homes without prior express consent, no blocking caller ID, and no calling someone who asked not to be called. The error defence needs written procedures, training and a do-not-call list kept at least ten years. `us/az/arizona-telephone-solicitations/44-1278(B)`
+  - Who: Anyone conducting telephone solicitations, including sellers exempt from registration under 44-1273
   - Law: Arizona telephone solicitations, A.R.S. 44-1271 et seq., 44-1278(B) · [official text](https://www.azleg.gov/ars/44/01278.htm), read 2026-12-29
   - «Intentionally make or cause to be made any unsolicited telephone sales call to any mobile or telephone paging device.»
 - A telephone seller must register with the state before soliciting; unregistered selling is a class 5 felony. Retailers with a real shop and others are exempt under 44-1273. `us/az/arizona-telephone-solicitations/44-1277`
   - Who: Telephone sellers
   - Law: Arizona telephone solicitations, A.R.S. 44-1271 et seq., 44-1277 · [official text](https://www.azleg.gov/ars/44/01277.htm), read 2026-12-29
   - «it is unlawful for a seller to engage in a telephone solicitation unless the seller is registered pursuant to section 44-1272»
-- Unsolicited commercial email must start its subject with "ADV:", offer free opt-out honoured within three business days, and not use false headers or subjects. `us/az/arizona-commercial-electronic/44-1372.01(B)`
-  - Who: Senders to Arizona residents or from Arizona
+- Arizona's text requires "ADV:" subject labels and a three-day opt-out for unsolicited commercial email, but federal CAN-SPAM overrides state email rules except those on falsity or deception. Follow CAN-SPAM; Arizona's ban on false headers and misleading subjects (44-1372.01(A)) still applies. `us/az/arizona-commercial-electronic/44-1372.01(B)`
+  - Who: Senders of commercial email to Arizona residents or from Arizona. "Unsolicited" means sent without consent and with no established business relationship (44-1372)
   - Law: Arizona commercial electronic mail, A.R.S. 44-1372 et seq., 44-1372.01(B) · [official text](https://www.azleg.gov/ars/44/01372-01.htm), read 2026-12-29
   - «Use the exact characters "ADV:" as the first four characters in the subject line of the unsolicited commercial electronic mail.»
-  - Note: Whether the federal CAN-SPAM Act preempts the label and opt-out rules was not analysed here; ask a lawyer before relying on or ignoring them.
+  - Note: Preemption: 15 U.S.C. 7707(b)(1), see the federal file. No Arizona court ruling on the point was found or searched.
 
 ## consumer-act
 
-- Any deception, deceptive or unfair act, fraud, misrepresentation or omission of a material fact in a sale or advertisement is unlawful, whether or not anyone was actually misled. `us/az/arizona-consumer-fraud-act-a-r-s/44-1522(A)`
+- Any deception, deceptive or unfair act, fraud or misrepresentation in a sale or advertisement is unlawful, as is omitting a material fact intending others to rely on it, whether or not anyone was misled. `us/az/arizona-consumer-fraud-act-a-r-s/44-1522(A)`
   - Who: Every seller or advertiser of goods, services, intangibles or real estate
   - Law: Arizona Consumer Fraud Act, A.R.S. 44-1521 et seq., 44-1522(A) · [official text](https://www.azleg.gov/ars/44/01522.htm), read 2026-12-29
   - «deception, deceptive or unfair act or practice, fraud, false pretense, false promise, misrepresentation, or concealment, suppression or omission of any material fact»
@@ -249,7 +277,12 @@ Authorities: [Arizona Attorney General](https://www.azag.gov/consumer) (attorney
   - Law: Arizona Consumer Fraud Act, A.R.S. 44-1521 et seq., 44-1522; Sellinger v. Freeway Mobile Home Sales · [court](https://www.govinfo.gov/content/pkg/USCOURTS-azd-2_25-cv-00461/pdf/USCOURTS-azd-2_25-cv-00461-2.pdf), read 2026-12-29
   - «A private right of action under the ACFA was recognized in Sellinger v.»
   - Note: Read in a federal district court order of 13 February 2026; the 1974 state supreme court opinion itself was not opened.
+- Lawsuits on a liability created by statute must start within one year after the claim accrues. `us/az/arizona-consumer-fraud-act-a-r-s/12-541(5)`
+  - Who: Private claims under Arizona statutes without their own period
+  - Law: Arizona Consumer Fraud Act, A.R.S. 44-1521 et seq., 12-541(5) · [official text](https://www.azleg.gov/ars/12/00541.htm), read 2026-12-29
+  - «Upon a liability created by statute, other than a penalty or forfeiture.»
+  - Note: That this period governs Consumer Fraud Act claims comes from case law not opened here.
 
 ## ai
 
-- No national rule found. No enacted consumer chatbot or automated-decision law found in titles 18 and 44. Looked in: [1](https://www.azleg.gov/arsDetail/?title=18), [2](https://www.azleg.gov/arsDetail/?title=44)
+- No national rule found. No enacted consumer chatbot or automated-decision law found in titles 18 and 44. Looked in: [1](https://www.azleg.gov/arsDetail/?title=18); [2](https://www.azleg.gov/arsDetail/?title=44).

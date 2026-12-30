@@ -1,16 +1,17 @@
 # Slovenia
 
-Checked on 2026-12-29. Generated from the data files: do not edit.
+Checked on 2026-12-30. Generated from the data files: do not edit.
 
 Authorities: [Informacijski pooblaščenec (IP)](https://www.ip-rs.si/) (data protection) · [Tržni inšpektorat Republike Slovenije](https://www.gov.si/drzavni-organi/organi-v-sestavi/trzni-inspektorat/) (consumer protection inspection)
 
 **What surprises here**
 
 - Online consent age is 15; a service's own higher age limit prevails.
-- DPO duty extends beyond GDPR to the whole public sector and large special-data processing (over 10,000 people).
-- Private biometrics need prior permission from the Information Commissioner and a non-biometric option for consumers.
-- Price reductions use the 30-day lowest price; online sales need a withdrawal button.
-- Prepayments bear interest owed to the consumer.
+- A DPO is also due for the whole public sector and for large special-data processing (over 10,000 people), which also brings security, DPIA and log duties.
+- Private biometrics need prior permission from the Information Commissioner and, for consumers, a non-biometric option.
+- Online sales need a withdrawal button; price reductions use the 30-day lowest price.
+- Prepayments earn interest for the consumer; services carry a two-year liability.
+- Traders must say on their website which dispute body they recognise, or that they recognise none.
 
 ## authorities
 
@@ -72,6 +73,7 @@ Authorities: [Informacijski pooblaščenec (IP)](https://www.ip-rs.si/) (data pr
   - Who: Social media and similar online services.
   - Law: Government of Slovenia, 190th regular session, press release · [official text](https://www.gov.si/en/news/2026-02-05-190th-regular-session-of-the-government-of-the-republic-of-slovenia/), read 2026-12-29
   - «instructs the Ministry for Digital Transformation, in cooperation with other competent departments, to prepare a proposal for legislative bases that will regulate the use of social networks»
+  - Note: February 2026 government mandate only; a search on 29.12.2026 found no draft law (press reports only).
 
 ## dpo
 
@@ -128,6 +130,52 @@ Authorities: [Informacijski pooblaščenec (IP)](https://www.ip-rs.si/) (data pr
   - Law: Zakon o varstvu osebnih podatkov (ZVOP-2), UL RS 163/22, amended 40/25, 10/26, 10(1) · [official text](https://pisrs.si/api/datoteke/integracije/463380378), read 2026-12-29
   - «Podatki o vpisu ali izbrisu v ali iz kazenskih evidenc in prekrškovnih evidenc ter prenosi teh podatkov se obravnavajo kot posebne vrste osebnih podatkov»
   - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
+- Data collections processed under the laws listed in Article 23(1) point 1 (among them health care and compulsory health insurance) may not be stored outside Slovenia. `europe/si/zakon-o-varstvu-osebnih-podatkov/23(1)-point-1-23(4)`
+  - Who: Whoever keeps such statutory collections, for example health-care records; not every app holding health-related data.
+  - Law: Zakon o varstvu osebnih podatkov (ZVOP-2), UL RS 163/22, amended 40/25, 10/26, 23(1) point 1, 23(4) · [official text](https://pisrs.si/api/datoteke/integracije/463380378), read 2026-12-29
+  - «Zbirk osebnih podatkov iz 1. točke prvega odstavka tega člena ni dovoljeno hraniti izven ozemlja Republike Slovenije.»
+  - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo). The text ties this to data defined in the listed sector laws; which records a private provider keeps under them was not checked. Fine EUR 4,000-12,000 (8,000-36,000 medium or large) under 98(1).
+- Public bodies and public service providers may not keep biometric, health or offence data of such systems where the physical storage location is not known at every stage. `europe/si/zakon-o-varstvu-osebnih-podatkov/23(3)`
+  - Who: State bodies, municipalities, public agencies, institutes and companies, public service providers.
+  - Law: Zakon o varstvu osebnih podatkov (ZVOP-2), UL RS 163/22, amended 40/25, 10/26, 23(3) · [official text](https://pisrs.si/api/datoteke/integracije/463380378), read 2026-12-29
+  - «je prepovedana hramba, pri kateri fizična lokacija hrambe teh podatkov ni znana v vseh fazah hrambe in obdelave»
+  - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
+- A patient must get access to and a copy of their health records immediately or at most five working days after the request, up to twice a month at the same provider. `europe/si/zakon-o-pacientovih-pravicah/41(1)-(3)`
+  - Who: Healthcare providers (public or private).
+  - Law: Zakon o pacientovih pravicah (ZPacP), UL RS 15/08, amended 55/17 and 177/20 (consolidated text no. 3), 41(1), (3) · [official text](https://pisrs.si/api/datoteke/integracije/685157578), read 2026-12-30
+  - «Izvajalec zdravstvene dejavnosti mora pravico iz prvega odstavka tega člena pacientu omogočiti takoj ali najpozneje pet delovnih dni po prejemu zahteve.»
+  - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo). Reproduction costs may be charged as data protection rules allow (art. 41(4)).
+- Using a patient's data outside medical treatment needs the patient's consent (or of those entitled to consent for them), unless a law provides otherwise. `europe/si/zakon-o-pacientovih-pravicah/44(4)-(6)`
+  - Who: Healthcare providers.
+  - Law: Zakon o pacientovih pravicah (ZPacP), UL RS 15/08, amended 55/17 and 177/20 (consolidated text no. 3), 44(4)-(6) · [official text](https://pisrs.si/api/datoteke/integracije/685157578), read 2026-12-30
+  - «Uporaba in druga obdelava pacientovih zdravstvenih in drugih osebnih podatkov izven postopkov zdravstvene obravnave je dovoljena le z njegovo privolitvijo»
+  - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo). Art. 44(6) lists cases without consent, for example where the patient is not identifiable.
+- Every found or reported unauthorised disclosure or processing of patient data must be investigated and documented, and the patient, the patients' rights representative and the Information Commissioner informed, whatever the patient wishes. `europe/si/zakon-o-pacientovih-pravicah/46`
+  - Who: Healthcare providers.
+  - Law: Zakon o pacientovih pravicah (ZPacP), UL RS 15/08, amended 55/17 and 177/20 (consolidated text no. 3), 46 · [official text](https://pisrs.si/api/datoteke/integracije/685157578), read 2026-12-30
+  - «Izvajalci zdravstvene dejavnosti morajo vsak ugotovljen ali sporočen primer nedovoljenega sporočanja ali druge nedovoljene obdelave osebnih podatkov o pacientu, ne glede na voljo pacienta, posebej raziskati»
+  - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo). This is on top of the GDPR breach duties.
+- A healthcare provider is the controller of its patients' basic health records (local IT system, may also be on paper) and keeps them 15 years after the end of the calendar year of the patient's death, then destroys them. `europe/si/zakon-o-digitalizaciji-zdravstva/26(1)-(4)-(7)`
+  - Who: Healthcare providers, including private ones.
+  - Law: Zakon o digitalizaciji zdravstva (ZDigZ), adopted 21 November 2025, in force since 19 December 2025, 26(1), (4), (7) · [official text](https://pisrs.si/api/datoteke/integracije/413907037), read 2026-12-30
+  - «Zdravstvena dokumentacija iz zbirke OZD se hrani 15 let po izteku koledarskega leta pacientove smrti, nato se uniči.»
+  - Note: Read in the text published on PISRS. Fines for legal persons: EUR 5,000 to 15,000 (art. 48). ZDigZ repealed the old health-data collections act (ZZPPZ), which still applies until the new national collections are set up (art. 66). Keeping them in a local electronic system becomes mandatory only from 31 December 2029 (art. 58(2)).
+- Healthcare providers must connect their local health IT system to the national infrastructure and use the central IT solutions within six months after the national technical principles take effect (art. 57), and record or send data to the national collections as it arises. `europe/si/zakon-o-digitalizaciji-zdravstva/3(2)-(5);-57`
+  - Who: Healthcare providers, and vendors of their software.
+  - Law: Zakon o digitalizaciji zdravstva (ZDigZ), adopted 21 November 2025, in force since 19 December 2025, 3(2), (5); 57 · [official text](https://pisrs.si/api/datoteke/integracije/413907037), read 2026-12-30
+  - «Vsi izvajalci zdravstvene dejavnosti v Republiki Sloveniji svoj lokalni zdravstveni informacijski sistem povežejo s centralno informacijsko-komunikacijsko infrastrukturo»
+  - Note: Read in the text published on PISRS. The connection deadline is six months after the uniform methodological principles take effect; providers already using similar systems of their own may use them for three years after the central solution is set up (art. 57). The principles were not read.
+- A healthcare provider not already covered by the information security act must still meet minimum information security requirements. `europe/si/zakon-o-digitalizaciji-zdravstva/44(2)`
+  - Who: Healthcare providers.
+  - Law: Zakon o digitalizaciji zdravstva (ZDigZ), adopted 21 November 2025, in force since 19 December 2025, 44(2) · [official text](https://pisrs.si/api/datoteke/integracije/413907037), read 2026-12-30
+  - «Izvajalci zdravstvene dejavnosti, ki niso zavezanci v skladu z zakonom, ki ureja informacijsko varnost, morajo izpolnjevati minimalne varnostne zahteve glede informacijske varnosti.»
+  - Note: Read in the text published on PISRS.
+- Whoever collects the personal registration number (EMŠO) must state the legal basis and purpose; if it is collected with written consent, the person must be told the purpose. `europe/si/zakon-o-centralnem-registru/9(3)`
+  - Who: Anyone asking customers, members or staff for EMŠO.
+  - Law: Zakon o centralnem registru prebivalstva (ZCRP), UL RS 1/99 as amended (consolidated text no. 4), 9(3) · [official text](https://pisrs.si/api/datoteke/integracije/690057307), read 2026-12-30
+  - «Kdor pridobiva EMŠO, je dolžan navesti zakonsko podlago in namen pridobivanja EMŠO, v primeru pisne privolitve pa posameznika seznaniti z namenom pridobivanja.»
+  - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo). Controllers of registers kept under a law in listed fields must use EMŠO (art. 9(1)). Art. 24 fines a legal person that does not state the basis or purpose.
+- **Not read.** The healthcare activity act (ZZDej), the rules and methodological principles under ZDigZ, and the old health-data act (ZZPPZ, still applied in part) were not read in full. No rule on where a private provider must host its own records was looked for beyond ZDigZ. Tried: [1](https://pisrs.si/api/datoteke/integracije/413907037); [2](https://pisrs.si/api/datoteke/integracije/685157578).
 
 ## dpia-list
 
@@ -174,7 +222,12 @@ Authorities: [Informacijski pooblaščenec (IP)](https://www.ip-rs.si/) (data pr
   - Law: Zakon o delovnih razmerjih (ZDR-1), consolidated text NPB14, 48 · [official text](https://pisrs.si/api/datoteke/integracije/358535676), read 2026-12-29
   - «Osebne podatke delavcev lahko zbira, obdeluje, uporablja in posreduje tretjim osebam samo delodajalec ali delavec, ki ga delodajalec za to posebej pooblasti.»
   - Note: Official PISRS unofficial consolidated text.
-- *Opinion, not law.* May an employer check a job applicant's social media? Sara Bagari (University of Ljubljana, Faculty of Law, undated): Collecting applicant data from social networks is at least legally questionable beyond job-relevant matters; limited use of public profiles may pass if proportionate. The Commissioner says the statute draws no clear limit. [Answers in the Slovenian Legal Framework to the Challenges Posed by Artificial Intelligence in Employment Relationships](https://hllj.hu/letolt/2023_2_a/07_SBagari_hllj_uj_2023_2.pdf)
+- An employer may ask a job applicant only for proof that job conditions are met, never about family or marital status, pregnancy or plans for a family, or other matters not directly linked to the job; the applicant need not answer such questions. `europe/si/zakon-o-delovnih-razmerjih-zdr-1/28(1)-(3)-29(2)`
+  - Who: Employers and recruitment tools.
+  - Law: Zakon o delovnih razmerjih (ZDR-1), consolidated text NPB14, 28(1)-(3), 29(2) · [official text](https://pisrs.si/api/datoteke/integracije/358535676), read 2026-12-29
+  - «Delodajalec pri sklepanju pogodbe o zaposlitvi ne sme od kandidata zahtevati podatkov o družinskem oziroma zakonskem stanu, o nosečnosti»
+  - Note: Official PISRS unofficial consolidated text.
+- *Opinion, not law.* May an employer check a job applicant's social media? Sara Bagari (University of Ljubljana, Faculty of Law, 2023): Collecting applicant data from social networks is at least legally questionable; checking professional history on a public job or business network profile may pass if proportionate, other networks not. The Commissioner says the law draws no clear line. [Answers in the Slovenian Legal Framework to the Challenges Posed by Artificial Intelligence in Employment Relationships](https://hllj.hu/letolt/2023_2_a/07_SBagari_hllj_uj_2023_2.pdf)
 
 ## deceased
 
@@ -215,12 +268,17 @@ Authorities: [Informacijski pooblaščenec (IP)](https://www.ip-rs.si/) (data pr
   - Who: Websites, apps, marketers.
   - Law: Zakon o elektronskih komunikacijah (ZEKom-2), UL RS 130/22, amended 18/23 and 40/25, 301(1) · [official text](https://pisrs.si/api/uradni-list/objava/u2022130.pdf), read 2026-12-29
   - «Z globo od 200 do 1.000 eurov se za prekršek kaznuje pravna oseba, z globo od 1.000 do 20.000 eurov pa pravna oseba, ki se po zakonu, ki ureja gospodarske družbe, šteje za srednjo ali veliko gospodarsko družbo»
-  - Note: Read in the original publication on PISRS; later amendments are by other acts and were not opened.
-- Publishing personal data processed by law or consent without a basis, hacking a database for data, or identity takeover are crimes (up to one year; identity takeover 3 months to 3 years; sensitive data up to two years). `europe/si/kazenski-zakonik-kz-1/143`
+  - Note: Read in the original publication on PISRS; on 2026-12-30 the same words were found in the consolidated text no. 2 (June 2025), https://pisrs.si/api/datoteke/integracije/358466642.
+- Crimes: publishing, without legal basis or consent, data held by law or consent, or breaking into a database for data (fine or up to 1 year; sensitive data: up to 2 years); exploiting someone by taking their identity or using their data, or publishing their sexual recordings or messages without consent, seriously harming privacy (3 months-3 years). `europe/si/kazenski-zakonik-kz-1/143(1)-(2)-(4)-(6)`
   - Who: Anyone.
-  - Law: Kazenski zakonik (KZ-1), 143 · [private copy of the text](https://zakonodaja.com/zakon/kz-1/143-clen-zloraba-osebnih-podatkov), read 2026-12-29
-  - «Kdor prevzame identiteto druge osebe ali z obdelavo njenih osebnih podatkov izkorišča njene pravice»
-  - Note: Private copy; the official consolidated KZ-1 was not opened.
+  - Law: Kazenski zakonik (KZ-1), consolidated text no. 15, 143(1)-(2), (4)-(6) · [official text](https://pisrs.si/api/datoteke/integracije/688978714), read 2026-12-30
+  - «Kdor brez podlage v zakonu ali v osebni privolitvi posameznika, na katerega se osebni podatki nanašajo, osebne podatke, ki se obdelujejo na podlagi zakona ali osebne privolitve posameznika, posreduje v javno objavo ali jih javno objavi»
+  - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo). Also covers publishing court-file data of victims and protected witnesses (art. 143(3)) and harsher penalty for officials (art. 143(7)).
+- Keeping CCTV footage more than a year, or filming in toilets, changing rooms and similar places, is fined EUR 8,000 to 20,000 (16,000 to 40,000 for medium or large companies). `europe/si/zakon-o-varstvu-osebnih-podatkov/101(1)`
+  - Who: Legal persons running CCTV (lower bands for sole traders and responsible persons).
+  - Law: Zakon o varstvu osebnih podatkov (ZVOP-2), UL RS 163/22, amended 40/25, 10/26, 101(1) · [official text](https://pisrs.si/api/datoteke/integracije/463380378), read 2026-12-29
+  - «če se posnetki videonadzora hranijo več kot eno leto od trenutka nastanka posnetka»
+  - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
 
 ## cookies
 
@@ -228,16 +286,21 @@ Authorities: [Informacijski pooblaščenec (IP)](https://www.ip-rs.si/) (data pr
   - Who: Websites and apps.
   - Law: Zakon o elektronskih komunikacijah (ZEKom-2), UL RS 130/22, amended 18/23 and 40/25, 225(1) · [official text](https://pisrs.si/api/uradni-list/objava/u2022130.pdf), read 2026-12-29
   - «dovoljeno samo pod pogojem, da je naročnik ali upo - rabnik v to privolil potem, ko je bil predhodno jasno in izčrpno obveščen o upravljavcu in namenih obdelave teh podatkov»
-  - Note: Read in the original publication on PISRS; later amendments are by other acts and were not opened.
+  - Note: Read in the original publication on PISRS; on 2026-12-30 the same words were found in the consolidated text no. 2 (June 2025), https://pisrs.si/api/datoteke/integracije/358466642.
 - No consent is needed for storage solely to transmit a communication or strictly necessary for a service the user explicitly requested. `europe/si/zakon-o-elektronskih/225(2)`
   - Who: Websites and apps.
   - Law: Zakon o elektronskih komunikacijah (ZEKom-2), UL RS 130/22, amended 18/23 and 40/25, 225(2) · [official text](https://pisrs.si/api/uradni-list/objava/u2022130.pdf), read 2026-12-29
   - «ali če je to nujno potrebno za zagotovitev storitve informacijske družbe, ki jo naročnik ali uporabnik izrecno zah- tevata.»
-  - Note: Read in the original publication on PISRS; later amendments are by other acts and were not opened.
+  - Note: Read in the original publication on PISRS; on 2026-12-30 the same words were found in the consolidated text no. 2 (June 2025), https://pisrs.si/api/datoteke/integracije/358466642.
 - The Information Commissioner says analytics cookies are never strictly necessary and always need prior consent. `europe/si/ip-guidelines-on-cookies-and/exceptions-section`
   - Who: Websites and apps.
   - Law: IP guidelines on cookies and tracking technologies, v2.0 of 15 December 2023, exceptions section · [authority](https://www.ip-rs.si/fileadmin/user_upload/Pdf/smernice/SMERNICE%20O%20UPORABI%20PI%C5%A0KOTKOV%20IN%20PODOBNIH%20SLEDILNIH%20TEHNOLOGIJ_2023.pdf), read 2026-12-29
   - «Analitični piškotki nikoli niso nujni, zato morajo upravljavci spletnih mest zanje vedno pridobiti predhodno privolitev.»
+- The Commissioner lists as invalid consent: no reject button on the first layer, pre-ticked boxes, a reject option less prominent than accept or hard to read, and no way to withdraw later. Withdrawal must be as easy as consent. `europe/si/ip-guidelines-on-cookies-and/cookie-banner-section`
+  - Who: Websites and apps.
+  - Law: IP guidelines on cookies and tracking technologies, v2.0 of 15 December 2023, cookie banner section · [authority](https://www.ip-rs.si/fileadmin/user_upload/Pdf/smernice/SMERNICE%20O%20UPORABI%20PI%C5%A0KOTKOV%20IN%20PODOBNIH%20SLEDILNIH%20TEHNOLOGIJ_2023.pdf), read 2026-12-29
+  - «Veljavna privolitev ni mogoča, kadar je možnost za zavrnitev podana z gumbom, kjer pa je kontrast med barvo gumba in tekstom tako majhen»
+  - Note: Guidance. It also says making a service conditional on accepting cookies (cookie wall) is as a rule not allowed.
 
 ## marketing
 
@@ -255,22 +318,33 @@ Authorities: [Informacijski pooblaščenec (IP)](https://www.ip-rs.si/) (data pr
   - Who: All marketers.
   - Law: Zakon o elektronskih komunikacijah (ZEKom-2), UL RS 130/22, amended 18/23 and 40/25, 226(1) · [official text](https://pisrs.si/api/uradni-list/objava/u2022130.pdf), read 2026-12-29
   - «telefaksov ali elektronske pošte za namene neposre - dnega trženja je dovoljena samo na podlagi naročnikovega ali uporabnikovega predhodnega soglasja»
-  - Note: Read in the original publication on PISRS; later amendments are by other acts and were not opened.
+  - Note: Read in the original publication on PISRS; on 2026-12-30 the same words were found in the consolidated text no. 2 (June 2025), https://pisrs.si/api/datoteke/integracije/358466642.
 - A seller may email a customer about its own similar products if a free, easy opt-out is offered at collection and in every message. `europe/si/zakon-o-elektronskih/226(2)`
   - Who: Sellers with customer emails.
   - Law: Zakon o elektronskih komunikacijah (ZEKom-2), UL RS 130/22, amended 18/23 and 40/25, 226(2) · [official text](https://pisrs.si/api/uradni-list/objava/u2022130.pdf), read 2026-12-29
   - «uporablja za neposredno trženje svojih podobnih izdelkov ali storitev pod pogojem, da kupcu ponuja jasno in izrecno mo - žnost, da brezplačno in enostavno zavrne takšno uporabo»
-  - Note: Read in the original publication on PISRS; later amendments are by other acts and were not opened.
+  - Note: Read in the original publication on PISRS; on 2026-12-30 the same words were found in the consolidated text no. 2 (June 2025), https://pisrs.si/api/datoteke/integracije/358466642.
 - Other electronic direct marketing needs consent; rules 1 and 3 protect natural-person subscribers, and marketing calls must respect the do-not-call marks in the public directory. `europe/si/zakon-o-elektronskih/226(3)-(4)-217(5)`
   - Who: All marketers.
   - Law: Zakon o elektronskih komunikacijah (ZEKom-2), UL RS 130/22, amended 18/23 and 40/25, 226(3)-(4), 217(5) · [official text](https://pisrs.si/api/uradni-list/objava/u2022130.pdf), read 2026-12-29
   - «Prvi in tretji odstavek tega člena se uporabljata za naročnike, ki so fizične osebe.»
-  - Note: Read in the original publication on PISRS; later amendments are by other acts and were not opened.
+  - Note: Read in the original publication on PISRS; on 2026-12-30 the same words were found in the consolidated text no. 2 (June 2025), https://pisrs.si/api/datoteke/integracije/358466642.
 - Commercial communications in information society services need the recipient's prior consent and must be recognisable and name the person behind them. `europe/si/zakon-o-elektronskem-poslovanju/6(1)`
   - Who: Online marketers.
   - Law: Zakon o elektronskem poslovanju na trgu (ZEPT-UPB2), UL RS 96/09, 6(1) · [official text](https://pisrs.si/api/uradni-list/objava/u2009096.pdf), read 2026-12-29
   - «prejemnik storitve vnaprej soglaša s pošiljanjem, – je komercialno sporočilo kot tako jasno razpoznavno»
   - Note: Read in the Uradni list original publication on PISRS.
+- Advertising must be clearly recognisable and marked as advertising; other paid posts are marked «plačana objava» with who ordered them. This binds any communication to the general public, media or not, including influencers; only purely private communication between individuals is outside. `europe/si/zakon-o-medijih-zmed-1-adopted-3/2(4)-3(15)-55(1)-(2)`
+  - Who: Media and any public communication, including influencers; not purely private communication between individuals.
+  - Law: Zakon o medijih (ZMed-1), adopted 3 September 2025, 2(4), 3(15), 55(1)-(2) · [official text](https://pisrs.si/api/datoteke/integracije/358528781), read 2026-12-30
+  - «Oglasi se označijo z navedbo, da gre za oglase. Druge vrste plačanih objav se označijo kot »plačana objava« in vsebujejo podatke o naročniku objave.»
+  - Note: Read in the text published on PISRS. Unpaid notices are marked as such with who ordered them (art. 55(3)). Art. 58 limits ads aimed at or showing children. Fines of EUR 2,000 to 20,000 for a legal person. The law counts as influencers those who post periodically and have at least 10,000 users or followers (art. 3(15)); a smaller account posting to the public is still covered by art. 2(4).
+- No advertising, sponsorship or product placement in media for alcohol, tobacco, e-cigarettes, medicines, medical devices, healthcare services or providers, unless a special law allows it. Art. 2(4) applies the advertising rules to any public communication, including influencers, even outside media. `europe/si/zakon-o-medijih-zmed-1-adopted-3/57-2(4)`
+  - Who: Media, influencers and others addressing the public; clinics, health and medical-device businesses that advertise.
+  - Law: Zakon o medijih (ZMed-1), adopted 3 September 2025, 57, 2(4) · [official text](https://pisrs.si/api/datoteke/integracije/358528781), read 2026-12-30
+  - «so v primeru alkoholnih pijač, tobaka in tobačnih izdelkov, elektronskih cigaret in posodic za njihovo polnjenje, zdravil, medicinskih pripomočkov, zdravstvene dejavnosti, zdravstvenih storitev in izvajalcev zdravstvene dejavnosti prepovedani»
+  - Note: Read in the text published on PISRS. Special laws on each product or service may allow some advertising; they were not read. Art. 57 itself and its fine speak of advertising «in media», so how far the ban reaches a business's own channels is uncertain.
+- **Not read.** The audiovisual media services act and the special advertising rules for medicines, medical devices and health services were not read. Drafts amending ZEKom-2 and ZMed-1 listed on PISRS were not opened. Tried: [1](https://pisrs.si/api/datoteke/integracije/358528781).
 
 ## consumer-definition
 
@@ -332,6 +406,11 @@ Authorities: [Informacijski pooblaščenec (IP)](https://www.ip-rs.si/) (data pr
   - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 146(1),(3) · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
   - «Pogodba je sklenjena, ko jo potrošnik podpiše ali pošlje pisno izjavo, da ponudbo sprejema.»
   - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
+- Just before an online order the key facts (features, total price, duration, minimum term) must be shown prominently; delivery limits and payment means at the latest when ordering starts; a durable-medium confirmation follows at the latest at delivery or service start. `europe/si/zakon-o-varstvu-potrosnikov/132(2)(5)-(6)`
+  - Who: Online sellers and apps.
+  - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 132(2),(5)-(6) · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
+  - «Podjetje v razumnem času po sklenitvi pogodbe na daljavo, vendar najpozneje ob dostavi blaga ali pred začetkom opravljanja storitve ali dobavo digitalne vsebine zagotovi potrošniku potrdilo»
+  - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
 
 ## withdrawal
 
@@ -340,9 +419,9 @@ Authorities: [Informacijski pooblaščenec (IP)](https://www.ip-rs.si/) (data pr
   - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 134 · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
   - «ima potrošnik pravico, da v 14 dneh obvesti podjetje, da odstopa od pogodbe, ne da bi mu bilo treba navesti razlog za svojo odločitev»
   - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
-- If the consumer was not told about the right of withdrawal, the period is extended by one year. `europe/si/zakon-o-varstvu-potrosnikov/137(1)`
+- If the consumer was not told about the right of withdrawal, the period runs one more year after the 14 days; if the information is given within that year, 14 days run from then. `europe/si/zakon-o-varstvu-potrosnikov/137(1)-(2)`
   - Who: Distance and off-premises sellers.
-  - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 137(1) · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
+  - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 137(1)-(2) · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
   - «je rok za odstop od pogodbe eno leto. Rok začne teči po izteku odstopnega roka iz 134. člena tega zakona.»
   - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
 - Contracts concluded through an online interface need a withdrawal button labelled "click here to withdraw from the contract" (or equivalent), permanently available and prominent throughout the withdrawal period. `europe/si/zakon-o-varstvu-potrosnikov/138.a(1)`
@@ -375,6 +454,21 @@ Authorities: [Informacijski pooblaščenec (IP)](https://www.ip-rs.si/) (data pr
   - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 129(2) · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
   - «Določbe tega poglavja se ne uporabljajo za pogodbe, sklenjene zunaj poslovnih prostorov, če vsota vseh plačil, ki jih mora plačati potrošnik na podlagi te pogodbe, ne presega 20 eurov.»
   - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
+- No withdrawal from a paid service once fully performed, if it began with the consumer's express prior consent and acknowledgement that the right is lost on full performance (unless the parties agreed otherwise). `europe/si/zakon-o-varstvu-potrosnikov/135(4)`
+  - Who: Service providers, including gyms, coaching and courses sold at a distance.
+  - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 135(4) · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
+  - «če podjetje pogodbo v celoti izpolni ter se je opravljanje storitve začelo na podlagi potrošnikovega izrecnega predhodnega soglasja in s privolitvijo, da izgubi pravico do odstopa od pogodbe»
+  - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
+- A consumer who asked a service to start in the withdrawal period and withdraws pays the share performed, on the contract total (market value if the price was excessive); nothing without the required information or an express request. `europe/si/zakon-o-varstvu-potrosnikov/141(3)-(4)`
+  - Who: Service providers.
+  - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 141(3)-(4) · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
+  - «plača podjetju znesek v sorazmerju z opravljeno storitvijo do dneva obvestitve podjetja o odstopu od pogodbe»
+  - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
+- The distance and off-premises chapter (and its 14-day withdrawal) does not apply to health care, financial services, gambling, package travel and several other listed contracts. `europe/si/zakon-o-varstvu-potrosnikov/129(1)`
+  - Who: Online health, finance and similar providers: check other laws.
+  - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 129(1) · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
+  - «o zdravstvenem varstvu, kot je opredeljeno v predpisih, ki urejajo pravice v zvezi z zdravstvenimi storitvami v državah članicah Evropske unije»
+  - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
 
 ## renewal
 
@@ -396,10 +490,20 @@ Authorities: [Informacijski pooblaščenec (IP)](https://www.ip-rs.si/) (data pr
   - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 121(1)-(2) · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
   - «Odškodninski zahtevki podjetja do potrošnika zaradi preklica privolitve za obdelavo osebnih podatkov so v primerih iz prejšnjega odstavka izključeni.»
   - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
-- Online interfaces must not be designed to make withdrawing harder than contracting, highlight choices, or repeatedly ask a choice already made. `europe/si/zakon-o-varstvu-potrosnikov/57.a(1)`
+- An online interface used to contract must not mislead or manipulate: no extra prominence for some choices, no repeated asking after a choice was made, and withdrawing must not be harder than contracting. `europe/si/zakon-o-varstvu-potrosnikov/57.a(1)`
   - Who: Online sellers and apps.
   - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 57.a(1) · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
   - «otežujejo postopek odstopa od pogodbe v primerjavi s postopkom sklenitve pogodbe»
+  - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
+- If the trader does not perform on time, the consumer sets a reasonable extra period and may then withdraw (no extra period if refused or the date was essential); all payments are returned without delay. `europe/si/zakon-o-varstvu-potrosnikov/27-29`
+  - Who: Sellers and service providers.
+  - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 27-29 · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
+  - «Če podjetje niti v dodatnem roku, ki mu ga določi potrošnik, ne izpolni svojih obveznosti, lahko potrošnik odstopi od pogodbe.»
+  - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
+- On request after withdrawal, the trader must give the consumer the non-personal content they created, free, in reasonable time and a common machine-readable format (with listed exceptions). `europe/si/zakon-o-varstvu-potrosnikov/144(2)-(4)`
+  - Who: Digital content and service providers.
+  - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 144(2)-(4) · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
+  - «Potrošnik lahko vsebino iz prejšnjega odstavka ponovno pridobi brezplačno, v razumnem roku in v obliki, ki je v splošni rabi in strojno berljiva»
   - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
 
 ## price-change
@@ -414,9 +518,9 @@ Authorities: [Informacijski pooblaščenec (IP)](https://www.ip-rs.si/) (data pr
   - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 23(4)(6) · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
   - «s katero se podjetju dovoljuje, da enostransko spremeni pogodbene pogoje, ki so bistveni za pogodbeno razmerje»
   - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
-- Prices must be shown in euros including VAT, and the trader must honour the marked price. `europe/si/zakon-o-varstvu-potrosnikov/14(1)-(3)`
+- Prices are shown in euros, including VAT where the trader is liable for it, and the trader must honour the marked price; online offers must say whether delivery costs are included. `europe/si/zakon-o-varstvu-potrosnikov/14(1)-(4)`
   - Who: All traders.
-  - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 14(1)-(3) · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
+  - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 14(1)-(4) · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
   - «Cena blaga, storitve ali digitalne vsebine je označena v eurih. (3) Podjetje upošteva označeno ceno.»
   - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
 
@@ -450,7 +554,7 @@ Authorities: [Informacijski pooblaščenec (IP)](https://www.ip-rs.si/) (data pr
   - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 23(1), 24 · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
   - «nasprotujejo načelu poštenja in vestnosti»
   - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
-- Listed unfair terms include excluding liability for intent or negligence, disproportionate penalties, shifting the burden of proof and limiting legal remedies. `europe/si/zakon-o-varstvu-potrosnikov/23(4)`
+- Listed unfair terms include excluding liability for intent or negligence, any contractual penalty in the trader's favour, disproportionately high compensation from the consumer, shifting the burden of proof and limiting legal remedies. `europe/si/zakon-o-varstvu-potrosnikov/23(4)`
   - Who: All consumer contracts.
   - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 23(4) · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
   - «ki od potrošnika zahteva plačilo nesorazmerno visokega nadomestila v primeru, ko potrošnik ne izpolni svojih pogodbenih obveznosti»
@@ -493,7 +597,7 @@ Authorities: [Informacijski pooblaščenec (IP)](https://www.ip-rs.si/) (data pr
   - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 86(1) · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
   - «vrne plačan znesek nemudoma, vendar najpozneje v osmih dneh po prejemu blaga ali dokazila, da je potrošnik blago poslal nazaj»
   - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
-- Services have a two-year liability period; defects must be notified within two months of discovery. `europe/si/zakon-o-varstvu-potrosnikov/99.a-100(2)`
+- Services have a two-year liability period; defects must be notified within two months of discovery. The consumer may ask for free correction or a repeat, a price reduction, or withdraw; correction is due within 30 days (15 more at most). `europe/si/zakon-o-varstvu-potrosnikov/99.a-100(2)`
   - Who: Gyms, courses, repairs and other services.
   - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 99.a, 100(2) · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
   - «če o nepravilnosti obvesti podjetje v dveh mesecih od dneva, ko je bila nepravilnost pri opravljeni storitvi ugotovljena»
@@ -502,6 +606,16 @@ Authorities: [Informacijski pooblaščenec (IP)](https://www.ip-rs.si/) (data pr
   - Who: Producers of listed goods.
   - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 94 · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
   - «s katerim določi blago, za katero proizvajalec izda garancijo za brezhibno delovanje za najmanj eno leto»
+  - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
+- For digital content or services supplied continuously, the trader is liable for non-conformity arising or appearing during the whole supply period and bears the burden of proof for it; for one-off supply, two years (burden in the first year). `europe/si/zakon-o-varstvu-potrosnikov/116(2)-(3)-117(2)-(3)`
+  - Who: Apps, streaming, software and other digital subscriptions.
+  - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 116(2)-(3), 117(2)-(3) · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
+  - «Če pogodba o dobavi digitalne vsebine ali digitalne storitve določa nepretrgano dobavo digitalne vsebine ali digitalne storitve v določenem obdobju, je podjetje»
+  - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo). The burden shifts back if the consumer's digital environment is incompatible or they refuse to cooperate, after clear prior information.
+- Manufacturers of goods covered by EU repairability rules must repair them free or at a reasonable price, in reasonable time, and keep parts and maintenance available for the period EU law sets. `europe/si/zakon-o-varstvu-potrosnikov/98.a-98.b`
+  - Who: Manufacturers, or their EU representative, importer or distributor.
+  - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 98.a-98.b · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
+  - «Proizvajalec blago, ki izpolnjuje zahteve glede popravljivosti, določene v pravnih aktih Evropske unije, potrošniku popravi v obsegu zahtev glede popravljivosti»
   - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
 
 ## unfair-practices
@@ -531,6 +645,16 @@ Authorities: [Informacijski pooblaščenec (IP)](https://www.ip-rs.si/) (data pr
   - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 40 · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
   - «Oglaševanje ne sme vsebovati sestavin, ki povzročajo ali bi lahko povzročile telesno, duševno ali drugačno škodo pri otrocih»
   - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
+- Always unfair: saying reviews come from real users without reasonable checks, fake or commissioned reviews, and paid ranking in search results that is not clearly disclosed. `europe/si/zakon-o-varstvu-potrosnikov/51-points-17-31-32`
+  - Who: All traders showing reviews or search results.
+  - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 51 points 17, 31-32 · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
+  - «poda lažne ocene ali priporočila potrošnikov oziroma naroča takšne ocene ali priporočila pri drugih pravnih ali fizičnih osebah»
+  - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
+- Always unfair: sustainability labels without a certification scheme or public authority, generic green claims without proven excellence, and climate-neutral or reduced-impact claims based on offsetting. `europe/si/zakon-o-varstvu-potrosnikov/51-points-3-6-8`
+  - Who: All traders.
+  - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 51 points 3, 6-8 · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
+  - «navaja trditev, ki temelji na izravnavi emisij toplogrednih plinov, da ima izdelek nevtralen, zmanjšan ali pozitiven vpliv na okolje»
+  - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
 
 ## complaints
 
@@ -554,6 +678,21 @@ Authorities: [Informacijski pooblaščenec (IP)](https://www.ip-rs.si/) (data pr
   - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 101 · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
   - «Če je obstoj nepravilnosti pri opravljeni storitvi sporen, podjetje o tem pisno obvesti potrošnika v osmih dneh od prejema zahtevka potrošnika.»
   - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
+- Before the contract, on the website and in the general terms, a trader must say clearly which out-of-court dispute body it recognises (at least name, email and phone), or specifically warn that it recognises none. `europe/si/zakon-o-izvensodnem-resevanju/32(1)-(3)`
+  - Who: Traders selling goods or services to consumers in Slovenia, including non-profit bodies that supply consumers (art. 4); not health services by health professionals, nor non-economic public services (art. 3).
+  - Law: Zakon o izvensodnem reševanju potrošniških sporov (ZIsRPS), UL RS 81/15, 32(1), (3) · [official text](https://pisrs.si/api/datoteke/integracije/357051459), read 2026-12-30
+  - «Ponudnik, ki ne priznava nobenega izvajalca IRPS, kot pristojnega za reševanje potrošniškega spora, ki ga potrošnik lahko sproži v skladu s tem zakonom, potrošnika na to posebej opozori na svoji spletni strani in v splošnih pogojih poslovanja»
+  - Note: Read in the text published on PISRS. A trader with no website or terms informs in another suitable way. Art. 39: fine of EUR 500 for a legal person (EUR 200 sole trader) for missing information under art. 32(1), (2) and (4). Art. 32(4) still asks online sellers to link the EU ODR platform, but Regulation (EU) 2024/3228 repealed Regulation 524/2013 from 20 July 2025 and discontinued the platform.
+- When a consumer complains directly and the internal complaint procedure does not grant the complaint, send the dispute-body information on a durable medium together with the reasons for refusal. `europe/si/zakon-o-izvensodnem-resevanju/32(2)`
+  - Who: Same traders.
+  - Law: Zakon o izvensodnem reševanju potrošniških sporov (ZIsRPS), UL RS 81/15, 32(2) · [official text](https://pisrs.si/api/datoteke/integracije/357051459), read 2026-12-30
+  - «mu ponudnik pošlje informacijo iz prejšnjega odstavka na trajnem nosilcu podatkov skupaj z razlogi za zavrnitev pritožbe»
+  - Note: Read in the text published on PISRS.
+- Taking part in out-of-court dispute resolution is voluntary for the trader, unless a special law or EU regulation expressly makes it mandatory. If the trader does not answer within eight days of the body's notice, consent counts as not given. `europe/si/zakon-o-izvensodnem-resevanju/8(1)-(3);-17(2)`
+  - Who: Same traders.
+  - Law: Zakon o izvensodnem reševanju potrošniških sporov (ZIsRPS), UL RS 81/15, 8(1), (3); 17(2) · [official text](https://pisrs.si/api/datoteke/integracije/357051459), read 2026-12-30
+  - «Potrošnik se prostovoljno odloči, ali bo vložil pobudo za začetek postopka pri izvajalcu IRPS, ponudnik pa se prostovoljno odloči, ali bo sodeloval v postopku.»
+  - Note: Read in the text published on PISRS. A trader that has recognised a body in advance (art. 32(1)) is not asked again for consent (art. 17(1)).
 
 ## language
 
@@ -593,7 +732,7 @@ Authorities: [Informacijski pooblaščenec (IP)](https://www.ip-rs.si/) (data pr
   - Law: Zakon o dostopnosti do proizvodov in storitev za invalide (ZDPSI), UL RS 14/23, amended by ZDPSI-A, UL RS 14/26, 9.a (added 2026) · [official text](https://pisrs.si/api/uradni-list/objava/u2026014.pdf), read 2026-12-29
   - «Pri zagotavljanju dostopa do storitev e-trgovine ponudnik te storitve zagotavlja: – informacije o dostopnosti proizvodov in storitev, ki so v prodaji»
   - Note: In force since 25 February 2026; read in the amending act.
-- An inaccessible e-commerce service carries fines of EUR 500-5,000 (EUR 1,000-10,000 for medium or large companies). `europe/si/zakon-o-dostopnosti-do/40(1)`
+- An inaccessible e-commerce service is fined EUR 500-5,000 (EUR 1,000-10,000 for medium or large companies); EUR 250-2,500 for sole traders. `europe/si/zakon-o-dostopnosti-do/40(1)`
   - Who: E-commerce providers.
   - Law: Zakon o dostopnosti do proizvodov in storitev za invalide (ZDPSI), UL RS 14/23, amended by ZDPSI-A, UL RS 14/26, 40(1) · [official text](https://pisrs.si/api/uradni-list/objava/u2023014.pdf), read 2026-12-29
   - «Z globo od 500 do 5.000 eurov se kaznuje za prekršek pravna oseba, z globo od 1.000 do 10.000 eurov pa pravna ose- ba»
@@ -601,11 +740,11 @@ Authorities: [Informacijski pooblaščenec (IP)](https://www.ip-rs.si/) (data pr
 
 ## memberships
 
-- No national rule found. No specific consumer rule on gym or club membership contracts found in ZVPot-1; general service, unfair-term and prepayment rules apply. Looked in: [1](https://pisrs.si/api/datoteke/integracije/662423161), [2](https://pisrs.si/api/uradni-list/objava/u2001083.pdf)
+- No national rule found. No specific consumer rule on gym or club membership contracts found in ZVPot-1; general service, unfair-term and prepayment rules apply. Looked in: [1](https://pisrs.si/api/datoteke/integracije/662423161); [2](https://pisrs.si/api/uradni-list/objava/u2001083.pdf).
 
 ## sector-duties
 
-- Video surveillance needs a written decision with reasons and a clearly visible notice allowing a person to avoid entering, with controller contact and purposes. `europe/si/zakon-o-varstvu-osebnih-podatkov/76(2)-(4)`
+- Video surveillance needs a written decision with reasons and a clearly visible notice (with controller contact, purposes and data protection officer) that lets a person avoid entering; part of the information may sit on a website named on the notice. `europe/si/zakon-o-varstvu-osebnih-podatkov/76(2)-(4)`
   - Who: Shops, gyms, any premises with cameras.
   - Law: Zakon o varstvu osebnih podatkov (ZVOP-2), UL RS 163/22, amended 40/25, 10/26, 76(2)-(4) · [official text](https://pisrs.si/api/datoteke/integracije/463380378), read 2026-12-29
   - «V pisni odločitvi morajo biti obrazloženi razlogi za uvedbo videonadzora.»
@@ -629,11 +768,46 @@ Authorities: [Informacijski pooblaščenec (IP)](https://www.ip-rs.si/) (data pr
   - Who: Gyms, courses, shops taking prepayments.
   - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 34(1) · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
   - «obračunati in plačati potrošniku obresti od plačanega predplačila po obrestni meri, po kakršni se obrestujejo hranilne vloge, vezane za tri mesece»
-  - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
+  - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo). Also not where the trader takes earnest money (ara) as the condition (34(4)); no interest if the price cut for prepaying is at least as large.
 - Performance is due without delay and at latest 30 days after contracting unless agreed otherwise. `europe/si/zakon-o-varstvu-potrosnikov/26(1)`
-  - Who: Sellers and service providers (not non-physical digital content).
+  - Who: Sellers and service providers (not utilities, digital content without a physical medium, or digital services).
   - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 26(1) · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
   - «najpozneje v 30 dneh po sklenitvi pogodbe, razen če sta se stranki dogovorili drugače»
+  - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
+- A controller doing large-scale special-data processing, regular and systematic monitoring, or with a risk found in an impact assessment (or where a law says so) must keep a processing log of who collected, changed, viewed, disclosed or deleted data, and when; keep it two years (five at most). `europe/si/zakon-o-varstvu-osebnih-podatkov/22(1)-(5)`
+  - Who: Health apps, tracking apps and other such controllers.
+  - Law: Zakon o varstvu osebnih podatkov (ZVOP-2), UL RS 163/22, amended 40/25, 10/26, 22(1)-(5) · [official text](https://pisrs.si/api/datoteke/integracije/463380378), read 2026-12-29
+  - «upravljavci po tem zakonu vodijo dnevnik obdelave, kadar se v avtomatiziranih sistemih obdelave osebnih podatkov izvajajo obsežne obdelave posebnih vrst osebnih podatkov»
+  - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
+- A controller whose core activity is large-scale special-data processing, or who holds special data of more than 10,000 people, must apply the information security law's risk and incident-notification duties for essential entities and do an impact assessment before starting. `europe/si/zakon-o-varstvu-osebnih-podatkov/23(1)-24(1)`
+  - Who: Large health or similar apps and providers (also other systems listed in 23(1)).
+  - Law: Zakon o varstvu osebnih podatkov (ZVOP-2), UL RS 163/22, amended 40/25, 10/26, 23(1), 24(1) · [official text](https://pisrs.si/api/datoteke/integracije/463380378), read 2026-12-29
+  - «se smiselno uporabljajo določbe o ukrepih za obvladovanje tveganj in priglasitvi incidentov iz zakona, ki ureja informacijsko varnost, ki se nanašajo na bistvene subjekte»
+  - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
+- A private company discloses personal data to others only on a written request showing a valid legal basis, answers within 15 days, and keeps for two years a trace of every disclosure (what, to whom, when, why), unless a law says otherwise. `europe/si/zakon-o-varstvu-osebnih-podatkov/40(1)-41(2)(6)-(7)`
+  - Who: Private controllers and contracted processors.
+  - Law: Zakon o varstvu osebnih podatkov (ZVOP-2), UL RS 163/22, amended 40/25, 10/26, 40(1), 41(2),(6)-(7) · [official text](https://pisrs.si/api/datoteke/integracije/463380378), read 2026-12-29
+  - «Upravljavec za vsako posredovanje osebnih podatkov zagotovi možnost poznejše ugotovitve, kateri osebni podatki so bili posredovani, komu, kdaj in na kateri pravni podlagi»
+  - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo). Data lawfully published or public are excepted from the trace duty (41(9)).
+- A business may look at an official ID document to identify a person, but copying or transcribing its data is for controllers performing a task prescribed by law. `europe/si/zakon-o-varstvu-osebnih-podatkov/94(1)-(2)`
+  - Who: Gyms, shops, rentals and apps checking identity.
+  - Law: Zakon o varstvu osebnih podatkov (ZVOP-2), UL RS 163/22, amended 40/25, 10/26, 94(1)-(2) · [official text](https://pisrs.si/api/datoteke/integracije/463380378), read 2026-12-29
+  - «Upravljavec, ki izvaja z zakonom predpisano nalogo, sme za namen identifikacije posameznika tudi prepisati, kopirati ali drugače obdelati podatke iz njegovih uradnih identifikacijskih dokumentov.»
+  - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
+- Each viewing, use or disclosure of CCTV footage must be traceable (which footage, who, when, why), and that log is kept two years after the year it arose. `europe/si/zakon-o-varstvu-osebnih-podatkov/76(12)`
+  - Who: Anyone running CCTV.
+  - Law: Zakon o varstvu osebnih podatkov (ZVOP-2), UL RS 163/22, amended 40/25, 10/26, 76(12) · [official text](https://pisrs.si/api/datoteke/integracije/463380378), read 2026-12-29
+  - «za vsak vpogled ali uporabo posnetkov zagotovi možnost naknadnega ugotavljanja, kateri posnetki so bili obdelani, kdaj in kako so bili uporabljeni ali komu so bili posredovani»
+  - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
+- Sales paid in instalments, services included, must be in writing with cash price, total, instalments and dates; the consumer may withdraw in writing within 15 days of signing. `europe/si/zakon-o-varstvu-potrosnikov/159-162-163-168(1)`
+  - Who: Traders selling goods or services on instalments (for example memberships delivered before fully paid).
+  - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 159, 162-163, 168(1) · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
+  - «Potrošnik lahko v vsakem primeru odstopi od pogodbe o prodaji blaga na obroke, če to pisno sporoči podjetju v 15 dneh po podpisu.»
+  - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
+- A phone line for consumers about a concluded contract may cost them no more than a normal call. `europe/si/zakon-o-varstvu-potrosnikov/13`
+  - Who: Traders offering a contract phone line.
+  - Law: Zakon o varstvu potrošnikov (ZVPot-1), UL RS 130/22, amended 2026 (ZVPot-1A, applies from 2026-12-12), 13 · [official text](https://pisrs.si/api/datoteke/integracije/662423161), read 2026-12-29
+  - «lahko potrošnika za klice na to številko bremeni le osnovna cena telefonskega pogovora»
   - Note: Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo).
 
 ## ai

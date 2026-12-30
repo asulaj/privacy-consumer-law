@@ -22,6 +22,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Colorado](../us/co.md) | Do not list a mobile number in a commercial directory unless its owner clearly agreed. An existing commercial relationship with the owner is an exception. | Anyone who lists phone numbers for a commercial purpose | 6-1-304(4) |
 | [Connecticut](../us/ct.md) | From 1 January 2027 no sale or licence of brokered data without registration with the Department of Consumer Protection; initial and renewal fee $2,500 each year. Businesses dealing with their own customers' data are exempt (s.7). **[adopted, applies 2027-01-01]** | Data brokers: businesses selling or licensing brokered personal data | s.2(a)-(b) |
 | [Connecticut](../us/ct.md) | The Commissioner must set up, by 1 July 2028, a single deletion mechanism reaching all registered data brokers. **[adopted, applies 2028-07-01]** | Registered data brokers | s.5(a) |
+| [Connecticut](../us/ct.md) | From 1 October 2028 each registered data broker checks the state deletion mechanism at least every 45 days and deletes matching data, with listed exceptions. From 2031 it needs an independent audit every three years. **[adopted, applies 2028-10-01]** | Registered data brokers | s.5(c)-(d), restated by P.A. 26-100 s.40 |
 | [Delaware](../us/de.md) | no national rule found | | |
 | [District of Columbia](../us/dc.md) | no national rule found | | |
 | [Florida](../us/fl.md) | no national rule found | | |
@@ -45,8 +46,9 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Nebraska](../us/ne.md) | no national rule found | | |
 | [Nevada](../us/nv.md) | Data brokers (main business: buying data on Nevadans they have no relationship with, and selling it) need a request address and must stop selling on request; answer within 60 days (30-day extension). No registry. | Data brokers | NRS 603A.323, 603A.346 |
 | [New Hampshire](../us/nh.md) | no national rule found | | |
-| [New Jersey](../us/nj.md) | Annual registration with the Division, fees $5,000 to $1,500,000 by number of consumers; registration duties apply from 27 March 2027. **[adopted, applies 2027-03-27]** | Data brokers and data collectors (businesses selling their own customers' data to brokers) | registration |
-| [New Jersey](../us/nj.md) | Would set a flat lower fee regime, let collectors sell sensitive data with consent, drop the ban for other controllers and cut the penalty to $500 per record. Awaits the Governor. **[proposal]** | Data brokers, collectors and sellers of sensitive data | passed 17 December 2026 |
+| [New Jersey](../us/nj.md) | Data brokers (selling data of people they have no direct relationship with) and data collectors (selling their own customers' data to brokers) register every year and pay $5,000 to $1,500,000 by number of consumers; $2,500 a day for failing. | Data brokers and data collectors; exemptions for some regulated data and incidental activities | ss 2(c), 4 |
+| [New Jersey](../us/nj.md) | Would, retroactively to 30 June 2026, replace the fee scale with a flat $5,000, remove the ban on controllers selling sensitive data, let data collectors sell it with opt-in consent from 1 July 2027 and cut the penalty to $500 per record. **[proposal]** | Data brokers, collectors and sellers of sensitive data | passed 17 December 2026 |
+| [New Jersey](../us/nj.md) | Daniel's Law: on written notice, stop disclosing the home address and unlisted number of covered judges, police and prosecutors within 10 business days; otherwise at least $1,000 damages per violation, without proof of fault. | Any person or business that discloses such information, apps with public profiles included | N.J.S.A. 56:8-166.1 |
 | [New Mexico](../us/nm.md) | no national rule found | | |
 | [New York](../us/ny.md) | no national rule found | | |
 | [North Carolina](../us/nc.md) | no national rule found | | |
@@ -71,5 +73,5 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Virginia](../us/va.md) | no national rule found | | |
 | [Washington](../us/wa.md) | Publishers of phone directories must check at least every 30 days whether a Washington number is a mobile number, and may list or sell a mobile number only with the subscriber's express opt-in consent given on a separate page. | Directory providers and mobile phone companies | 19.250.010; 19.250.020 |
 | [West Virginia](../us/wv.md) | no national rule found | | |
-| [Wisconsin](../us/wi.md) | no national rule found | | |
+| [Wisconsin](../us/wi.md) | **not read** | | |
 | [Wyoming](../us/wy.md) | no national rule found | | |

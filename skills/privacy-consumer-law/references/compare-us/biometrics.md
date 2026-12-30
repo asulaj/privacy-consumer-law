@@ -18,7 +18,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Colorado](../us/co.md) | Do not refuse a product or service because someone refuses biometrics, unless the biometrics are necessary to provide it. Do not charge more or give lower quality to people who use their privacy rights. | Controllers of biometric identifiers | 6-1-1314(4)(c) |
 | [Colorado](../us/co.md) | Employers may demand biometrics only for secure access, recording the start and end of the work day and long breaks, workplace safety, or public emergencies; never to track location or time on an app. Other uses need free consent, without reprisals. | Employers | 6-1-1314(6) |
 | [Connecticut](../us/ct.md) | Genetic or biometric data, or information derived from it, is sensitive data: processing needs consent. There is no separate biometric statute with a private right of action. | Controllers covered by the act | 42-515(39)(C) |
-| [Connecticut](../us/ct.md) | Facial recognition on premises may match only against a database the business keeps itself; post signs at entrances linking a facial recognition policy with Attorney General contact details. | Controllers using facial recognition on premises for security or fraud | P.A. 26-64, amending 42-524(f) |
+| [Connecticut](../us/ct.md) | Facial recognition on premises for security or fraud may match only against a database the business keeps itself, with entrance signs linking its policy and Attorney General contacts. Not required for a consumer who consented to it in a commercial transaction. | Controllers using facial recognition on premises for security or fraud | P.A. 26-100 s.45, amending 42-524 (replaces P.A. 26-64 s.16) |
 | [Delaware](../us/de.md) | no national rule found | | |
 | [District of Columbia](../us/dc.md) | no national rule found | | |
 | [Florida](../us/fl.md) | Biometric data means automatic measurements identifying a person (fingerprint, voiceprint, iris); photos and audio or video recordings are excluded. It is sensitive data for controllers. | Controllers | 501.702(4) |
@@ -37,16 +37,16 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Illinois](../us/il.md) | Since 2 August 2024, collecting the same person's biometric data repeatedly by the same method is one violation with at most one recovery. The same goes for repeated disclosures to the same recipient. | Any private entity | 740 ILCS 14/20(b)-(c) |
 | [Illinois](../us/il.md) | BIPA does not apply to a financial institution or affiliate subject to Title V of the federal Gramm-Leach-Bliley Act, nor to a contractor of a State agency or local government while it works for that body. State and local agencies are not private entities. | Financial institutions, government contractors | 740 ILCS 14/25(c) |
 | [Illinois](../us/il.md) | A face template extracted from a photo can be a biometric identifier, although photographs themselves are excluded. Treat face matching, tagging or identity checks on uploaded pictures as covered by the written notice and release. | Apps and services that match, tag or verify faces from photos | Doe v. Apple Inc., No. 3:20-cv-421 (S.D. Ill. 1 Aug 2022), on 740 ILCS 14/10 |
-| [Indiana](../us/in.md) | Identifying biometric data is sensitive data needing consent under the privacy act; no separate biometric statute was read. | controllers covered by the act | IC 24-15 (sensitive data) |
+| [Indiana](../us/in.md) | Biometric data means automatic measurements used to identify someone (fingerprint, voiceprint, retina, iris); photos, video, audio and data made from them are excluded. Identifying use needs consent under the privacy act. | controllers covered by the act | IC 24-15-2-4 |
 | [Iowa](../us/ia.md) | no national rule found | | |
-| [Kansas](../us/ks.md) | no national rule found | | |
+| [Kansas](../us/ks.md) | School districts may not collect students' biometric data, or assess physiological or emotional state, without written consent from the adult student or the minor's parent. No general biometric privacy law. | Kansas school districts | K.S.A. 72-6315 |
 | [Kentucky](../us/ky.md) | Outside the privacy act there is no biometric law: biometric data used to identify someone is sensitive data needing consent. | Controllers | 367.3611(3), (28)(b) |
 | [Louisiana](../us/la.md) | Biometric data used to log in, such as fingerprints, voice prints or retina scans, is personal information: protect it with reasonable security and report its breach. | Anyone doing business in Louisiana holding residents' data | 51:3073(4)(a)(v) |
 | [Maine](../us/me.md) | no national rule found | | |
 | [Maryland](../us/md.md) | Biometric data is data from automatic measurement that can uniquely authenticate a consumer; photos and recordings are excluded unless processed to identify someone. It is sensitive data. | Controllers | 14-4701(d) |
 | [Maryland](../us/md.md) | No facial recognition template of a job applicant at interview without a signed waiver. | Employers | 3-717(b)-(c) |
 | [Massachusetts](../us/ma.md) | no national rule found | | |
-| [Michigan](../us/mi.md) | No recording or observing device in a private place without consent of those entitled to privacy there. | anyone, including premises with cameras in private areas | MCL 750.539d(1)(a) |
+| [Michigan](../us/mi.md) | **not read** | | |
 | [Minnesota](../us/mn.md) | no national rule found | | |
 | [Mississippi](../us/ms.md) | no national rule found | | |
 | [Missouri](../us/mo.md) | no national rule found | | |

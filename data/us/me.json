@@ -595,32 +595,44 @@
  "none_found": [
   {
    "topic": "comprehensive-privacy",
-   "looked_in": "Title 10 chapter list; LD 1822 status page (legislature.maine.gov/LawMakerWeb)",
+   "looked_in": [
+    "Title 10 chapter list; LD 1822 status page (legislature.maine.gov/LawMakerWeb)"
+   ],
    "note": "LD 1822, the Maine Online Data Privacy Act, failed passage (April 2026). Only broadband providers have a data privacy statute (35-A M.R.S. 9301)."
   },
   {
    "topic": "biometrics",
-   "looked_in": "Title 10 chapter list; web search",
+   "looked_in": [
+    "Title 10 chapter list; web search"
+   ],
    "note": "No Maine biometric statute found; search, not a full code review."
   },
   {
    "topic": "assessments-officer",
-   "looked_in": "Title 10 chapter list; LD 1822 status",
+   "looked_in": [
+    "Title 10 chapter list; LD 1822 status"
+   ],
    "note": "No duty to run data assessments or name a privacy officer found, as no comprehensive law passed."
   },
   {
    "topic": "opt-out-signals",
-   "looked_in": "LD 1822 status page",
+   "looked_in": [
+    "LD 1822 status page"
+   ],
    "note": "No law requiring businesses to honour browser opt-out signals."
   },
   {
    "topic": "data-brokers",
-   "looked_in": "Title 10 chapter list and ch. 210-B",
+   "looked_in": [
+    "Title 10 chapter list and ch. 210-B"
+   ],
    "note": "No data broker registry found; 'information broker' matters only in the breach law."
   },
   {
    "topic": "minors-online",
-   "looked_in": "Title 10 chapter list (ch. 1055 minors marketing repealed); web search of 2026 acts",
+   "looked_in": [
+    "Title 10 chapter list (ch. 1055 minors marketing repealed); web search of 2026 acts"
+   ],
    "note": "No age verification, app store, social media or design code law found. LD 2162 (minors and AI chatbots) died at adjournment in April 2026 according to bill trackers (secondary), not checked on the legislature site."
   }
  ],

@@ -1,0 +1,249 @@
+{
+  "about": "Facts and their source. Unknowns are listed in unknown and are holes in the documents.",
+  "company": {
+    "name": "Bad Shop S.r.l.",
+    "address": "Via Inventata 1, 20100 Milano, Italy",
+    "email": "privacy@bad-shop.example",
+    "register_number": "Milano MI-0000000",
+    "vat": "IT00000000000",
+    "eu_representative": "not needed: established in Italy",
+    "data_protection_officer": "none",
+    "from": "what the owner told (company.txt)"
+  },
+  "product": {
+    "what": "online fitness programme with an AI coach chat, yearly membership",
+    "who_uses_it": "consumers in Italy and Germany",
+    "ages": "from 14",
+    "sells": "yearly membership, 120 euro, renews every year, first 14 days free",
+    "from": "what the owner told (company.txt)"
+  },
+  "countries": [
+    "IT",
+    "DE"
+  ],
+  "tags": [
+    "ai",
+    "consent",
+    "device",
+    "health",
+    "marketing",
+    "minors",
+    "personal-data",
+    "profiling",
+    "sells",
+    "subscription",
+    "tracking",
+    "vendors"
+  ],
+  "purposes": [
+    {
+      "id": "account",
+      "for": "open and run your account",
+      "data": "email address, password (stored only as a hash)",
+      "basis": "contract",
+      "interest": "",
+      "optional": false,
+      "keep": "not decided",
+      "from": "tests/bad-shop/prisma/schema.prisma:1-6"
+    },
+    {
+      "id": "payment",
+      "for": "take the payment for the membership and renew it",
+      "data": "email address, payment data handled by Stripe, subscription status",
+      "basis": "contract",
+      "interest": "",
+      "optional": false,
+      "keep": "not decided",
+      "from": "tests/bad-shop/src/checkout/Paywall.tsx:11; package.json"
+    },
+    {
+      "id": "invoices",
+      "for": "keep invoices",
+      "data": "name and invoice data",
+      "basis": "legal obligation",
+      "interest": "",
+      "optional": false,
+      "keep": "10 years",
+      "from": "what the owner told (company.txt)"
+    },
+    {
+      "id": "coach",
+      "for": "suggest exercises in the AI coach, taking your injuries and body weight into account",
+      "data": "chat messages, injury notes, body weight",
+      "basis": "explicit consent (GDPR 6(1)(a) and 9(2)(a))",
+      "interest": "",
+      "optional": true,
+      "keep": "not decided",
+      "from": "what the owner told (company.txt); tests/bad-shop/prisma/schema.prisma:7-12"
+    },
+    {
+      "id": "support",
+      "for": "answer you by email",
+      "data": "email address and what you write",
+      "basis": "contract",
+      "interest": "",
+      "optional": false,
+      "keep": "not decided",
+      "from": "what the owner told (company.txt)"
+    },
+    {
+      "id": "marketing",
+      "for": "send you news and offers by email",
+      "data": "email address",
+      "basis": "consent",
+      "interest": "",
+      "optional": true,
+      "keep": "not decided",
+      "from": "tests/bad-shop/prisma/schema.prisma:5; web/index.html:6"
+    },
+    {
+      "id": "analytics",
+      "for": "measure how the site and apps are used",
+      "data": "device and usage data, IP address",
+      "basis": "consent",
+      "interest": "",
+      "optional": true,
+      "keep": "not decided",
+      "from": "tests/bad-shop/package.json (mixpanel-browser); web/banner.html:5; web/index.html:2"
+    },
+    {
+      "id": "ads",
+      "for": "measure and show advertising",
+      "data": "cookie identifiers, pages visited, IP address",
+      "basis": "consent",
+      "interest": "",
+      "optional": true,
+      "keep": "not decided",
+      "from": "tests/bad-shop/web/index.html:3"
+    },
+    {
+      "id": "errors",
+      "for": "find and fix crashes and attacks",
+      "data": "technical error data, device data, IP address",
+      "basis": "legitimate interest",
+      "interest": "keeping the service working and secure",
+      "optional": false,
+      "keep": "not decided",
+      "from": "tests/bad-shop/package.json (@sentry/node)"
+    },
+    {
+      "id": "location",
+      "for": "show the courses closest to where you are",
+      "data": "location of the device",
+      "basis": "consent",
+      "interest": "",
+      "optional": true,
+      "keep": "not decided",
+      "from": "tests/bad-shop/ios/Info.plist:3"
+    }
+  ],
+  "vendors": [
+    {
+      "name": "Stripe",
+      "does": "takes payments",
+      "country": "unknown",
+      "protection": "unknown",
+      "contract": "unknown",
+      "from": "tests/bad-shop/package.json; docs/privacy-policy.md"
+    },
+    {
+      "name": "SendGrid",
+      "does": "sends our emails",
+      "country": "unknown",
+      "protection": "unknown",
+      "contract": "unknown",
+      "from": "tests/bad-shop/package.json"
+    },
+    {
+      "name": "OpenAI",
+      "does": "provides the model behind the AI coach",
+      "country": "unknown",
+      "protection": "unknown",
+      "contract": "unknown",
+      "from": "tests/bad-shop/package.json"
+    },
+    {
+      "name": "Sentry",
+      "does": "receives error reports",
+      "country": "unknown",
+      "protection": "unknown",
+      "contract": "unknown",
+      "from": "tests/bad-shop/package.json"
+    },
+    {
+      "name": "Mixpanel",
+      "does": "usage statistics",
+      "country": "unknown",
+      "protection": "unknown",
+      "contract": "unknown",
+      "from": "tests/bad-shop/package.json"
+    },
+    {
+      "name": "Google Analytics",
+      "does": "usage statistics on the website",
+      "country": "unknown",
+      "protection": "unknown",
+      "contract": "unknown",
+      "from": "tests/bad-shop/web/banner.html:5; web/index.html:2"
+    },
+    {
+      "name": "Meta",
+      "does": "advertising pixel on the website",
+      "country": "unknown",
+      "protection": "unknown",
+      "contract": "unknown",
+      "from": "tests/bad-shop/web/index.html:3"
+    }
+  ],
+  "not_vendors": [
+    {
+      "name": "Google Fonts",
+      "why": "to be removed: fonts must be served from our own server before publishing (software.md)"
+    }
+  ],
+  "numbers": [
+    {
+      "what": "price of the yearly membership",
+      "is": "120 euro",
+      "from": "what the owner told (company.txt)"
+    },
+    {
+      "what": "free trial",
+      "is": "14 days",
+      "from": "what the owner told (company.txt)"
+    },
+    {
+      "what": "invoices kept",
+      "is": "10 years",
+      "from": "what the owner told (company.txt)"
+    },
+    {
+      "what": "staff",
+      "is": "14 people",
+      "from": "what the owner told (company.txt)"
+    },
+    {
+      "what": "youngest user",
+      "is": "14 years",
+      "from": "what the owner told (company.txt)"
+    },
+    {
+      "what": "website hosts in the code",
+      "is": "api.badshop.io",
+      "from": "tests/bad-shop/src/auth/signup.ts:7"
+    }
+  ],
+  "unknown": [
+    "In which countries the vendors keep or can read the data, on which transfer ground, and whether a processing agreement is signed with each.",
+    "Which company hosts the service and the database, and which provides the support mailbox.",
+    "How long each kind of data other than invoices is kept: nobody ever decided.",
+    "Whether OpenAI trains on or keeps the chat content.",
+    "Whether the 120 euro include VAT, and on which day the first charge is taken.",
+    "What the camera permission is for, and whether the location and contacts permissions belong to a real feature.",
+    "What the travel insurance of 4.99 and the gift box in the checkout are, and who the insurer is.",
+    "Whether payment is by card only or also by direct debit (the seed file holds an IBAN).",
+    "Whether the addresses and the IBAN in seed/members.csv belong to real people.",
+    "The website address, a telephone number, the paid-up share capital and the legal representative of the company.",
+    "Whether any trainer or employee can read chats and injury notes."
+  ]
+}

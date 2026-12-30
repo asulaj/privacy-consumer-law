@@ -1,7 +1,7 @@
 {
  "id": "ia",
  "name": "Iowa",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "authorities": [
   {
    "role": "attorney general (consumer protection and privacy)",
@@ -27,7 +27,7 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/714.16.pdf",
    "quote": "the attorney general may request and the court may impose a civil penalty not to exceed forty thousand dollars per violation",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "consumer-act",
@@ -39,7 +39,7 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/714.16.pdf",
    "quote": "The act, use or employment by a person of an unfair practice, deception, fraud, false pretense, false promise, or misrepresentation, or the concealment, suppression, or omission of a material fact with intent that others rely upon the concealment",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "consumer-act",
@@ -51,11 +51,11 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/714.pdf",
    "quote": "the court may impose an additional civil penalty not to exceed five thousand dollars for each such violation.",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "consumer-act",
-   "rule": "A consumer with an ascertainable loss may sue for actual damages and fees; willful and wanton violations allow statutory damages up to three times actual damages; two-year limit. Some licensed professions and businesses are excluded.",
+   "rule": "A consumer with an ascertainable loss may sue for actual damages and fees; willful and wanton violations allow statutory damages up to three times actual damages. Two years from the last event or discovery. Class actions need attorney general approval. Banks, insurers, licensed health professionals and some conduct are excluded.",
    "applies_to": "Consumers",
    "law": "Private Right of Action for Consumer Frauds Act",
    "article": "714H.5",
@@ -63,7 +63,7 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/714H.pdf",
    "quote": "statutory damages up to three times the amount of actual damages may be awarded to a prevailing consumer",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "comprehensive-privacy",
@@ -75,19 +75,19 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/715D.pdf",
    "quote": "Controls or processes personal data of at least one hundred thousand consumers. … derives over fifty percent of gross revenue from the sale of personal data.",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "comprehensive-privacy",
-   "rule": "Public bodies, GLBA financial institutions, HIPAA-compliant persons, nonprofits and higher education are excluded.",
+   "rule": "Excluded: public bodies, GLBA financial institutions and data, HIPAA-compliant persons, nonprofits, higher education. Also exempt: health records, HIPAA health information, data handled under COPPA rules, and data about people in job or business roles.",
    "applies_to": "Exemptions",
    "law": "Iowa Consumer Data Protection Act, Iowa Code ch. 715D",
-   "article": "715D.2(2)",
+   "article": "715D.2(2)-(3)",
    "status": "in force",
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/715D.pdf",
    "quote": "persons who are subject to and comply with regulations promulgated pursuant to Tit. II, subtit. F",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "comprehensive-privacy",
@@ -99,7 +99,7 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/publications/iactc/90.1/CH0017.pdf",
    "quote": "This Act takes effect January 1, 2025.",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "comprehensive-privacy",
@@ -111,7 +111,7 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/715D.pdf",
    "quote": "To delete personal data provided by the consumer",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "comprehensive-privacy",
@@ -123,7 +123,7 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/715D.pdf",
    "quote": "but in all cases within ninety days of receipt of a request submitted pursuant to the methods described in this section. The response period may be extended once by forty-five additional days",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "comprehensive-privacy",
@@ -135,7 +135,7 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/715D.pdf",
    "quote": "sells a consumer’s personal data to third parties or engages in targeted advertising, the controller shall clearly and conspicuously disclose such activity",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "comprehensive-privacy",
@@ -147,7 +147,7 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/715D.pdf",
    "quote": "the attorney general shall provide a controller or processor ninety days’ written notice identifying the specific provisions of this chapter",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "tracking-notice",
@@ -159,7 +159,7 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/715D.pdf",
    "quote": "A controller shall provide consumers with a reasonably accessible, clear, and meaningful privacy notice that includes",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "tracking-notice",
@@ -171,7 +171,7 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/808B.pdf",
    "quote": "to intercept a wire, oral, or electronic communication if the person is a party to the communication or if one of the parties to the communication has given prior consent to the interception",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "tracking-notice",
@@ -183,7 +183,7 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/808B.pdf",
    "quote": "Actual damages, but not less than liquidated damages computed at the rate of one hundred dollars a day for each day of violation, or one thousand dollars, whichever is higher.",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "sensitive-data",
@@ -195,7 +195,7 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/715D.pdf",
    "quote": "without the consumer having been presented with clear notice and an opportunity to opt out of such processing",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "minors-privacy",
@@ -207,7 +207,7 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/715D.pdf",
    "quote": "“Child” means any natural person younger than thirteen years of age.",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "assessments-officer",
@@ -219,11 +219,11 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/715D.pdf",
    "quote": "A controller shall adopt and implement reasonable administrative, technical, and physical data security practices",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "breach",
-   "rule": "Notify affected Iowa consumers in the most expeditious manner and without unreasonable delay; covered data includes SSN, government ID, financial or card numbers with codes, and unique biometric data.",
+   "rule": "Notify affected Iowa consumers without unreasonable delay; covered data includes name plus SSN, government ID, financial or card numbers with codes, or biometrics. A vendor holding the data must tell its owner immediately. Violations are consumer fraud.",
    "applies_to": "Anyone holding computerized personal information for business or volunteer activity; GLBA and HIPAA compliant persons exempt",
    "law": "Iowa Code ch. 715C",
    "article": "715C.2(1)",
@@ -231,7 +231,7 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/715C.pdf",
    "quote": "The consumer notification shall be made in the most expeditious manner possible and without unreasonable delay",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "breach",
@@ -243,7 +243,7 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/715C.pdf",
    "quote": "Unique biometric data, such as a fingerprint, retina or iris image, or other unique physical representation or digital representation of biometric data.",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "breach",
@@ -255,7 +255,7 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/715C.pdf",
    "quote": "shall give written notice of the breach of security to the director of the consumer protection division of the office of the attorney general within five business days",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "breach",
@@ -267,7 +267,7 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/715C.pdf",
    "quote": "Such a determination must be documented in writing and the documentation must be maintained for five years.",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "ai",
@@ -279,7 +279,7 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/554J.pdf",
    "quote": "An operator shall clearly and conspicuously disclose to a minor account holder that the minor account holder is interacting with artificial intelligence",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "ai",
@@ -291,7 +291,7 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/554J.pdf",
    "quote": "An operator shall adopt protocols for the operator ’s conversational AI service for responding to user prompts regarding suicidal ideation or self -harm",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "ai",
@@ -303,7 +303,7 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/554J.pdf",
    "quote": "A civil penalty of one thousand dollars per violation, up to a maximum of five hundred thousand dollars per operator",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "minors-online",
@@ -315,8 +315,8 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/554K.pdf",
    "quote": "contains a substantial portion of content pornographic for minors unless the person uses reasonable age verification to prevent minors from accessing such content.",
-   "read": "2026-12-29",
-   "note": "Reported effective 1 July 2026 (usual Iowa date); no court order found. No social media or app store age law found for 2025-2026."
+   "read": "2026-12-30",
+   "note": "House File 864, approved in June 2026 and applying from 1 July 2026 (third-party report of the dates). No court order found. No social media or app store age law found for 2025-2026."
   },
   {
    "topic": "contract-capacity",
@@ -328,7 +328,7 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/599.pdf",
    "quote": "A minor is bound not only by contracts for necessaries, but also by the minor’s other contracts, unless the minor disaffirms them within a reasonable time after attaining majority",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "contract-capacity",
@@ -340,7 +340,7 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/599.pdf",
    "quote": "No contract can be thus disaffirmed in cases where, on account of the minor’s own misrepresentations as to the minor’s majority",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "memberships",
@@ -352,11 +352,11 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/552.pdf",
    "quote": "persons operating establishments whose primary purpose is the teaching of a particular form of self-defense or martial arts",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "memberships",
-   "rule": "The buyer may cancel within three business days of receiving the signed contract by written notice; refund of everything less $20 (within 45 days).",
+   "rule": "The buyer may cancel within three business days of receiving the signed contract by written notice; refund of everything less $20, within 45 days. The contract must say whether it can be cancelled on death or disability.",
    "applies_to": "Physical exercise clubs",
    "law": "Iowa physical exercise club law, Iowa Code ch. 552",
    "article": "552.4-.7",
@@ -364,7 +364,7 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/552.pdf",
    "quote": "The buyer is entitled to a refund of the entire consideration paid for the contract, if any, less twenty dollars.",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "memberships",
@@ -376,7 +376,7 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/552.pdf",
    "quote": "A physical exercise club contract shall not contain an automatic renewal clause.",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "memberships",
@@ -388,11 +388,11 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/552.pdf",
    "quote": "A physical exercise club contract or assignment of a contract that does not comply with this chapter is unenforceable as contrary to public policy.",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "memberships",
-   "rule": "Prepayments before opening go into escrow (or a $150,000 bond is posted); full refunds if the club does not open within the statutory period.",
+   "rule": "Prepayments before opening go into escrow, or a $150,000 bond is posted. If the club is not fully open before the 211th day after the first contract, or does not stay open 30 days, buyers get full refunds.",
    "applies_to": "Clubs taking prepayments",
    "law": "Iowa physical exercise club law, Iowa Code ch. 552",
    "article": "552.16",
@@ -400,11 +400,11 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/552.pdf",
    "quote": "may post a one hundred fifty thousand dollar bond with the office of the attorney general",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "memberships",
-   "rule": "On a violation the buyer may cancel, recover what was paid and get attorney fees; violations are consumer fraud.",
+   "rule": "On a violation the buyer may cancel and sue to recover what was paid; the court may award attorney fees. Violations are consumer fraud.",
    "applies_to": "Physical exercise clubs",
    "law": "Iowa physical exercise club law, Iowa Code ch. 552",
    "article": "552.13",
@@ -412,11 +412,11 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/552.pdf",
    "quote": "the buyer may cancel the physical exercise club contract. The buyer also has a right of action against the physical exercise club for recovery of the amount",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "cooling-off",
-   "rule": "Sales of $25 or more solicited away from the seller's place of business can be cancelled within three business days, with a prescribed notice; refund within ten business days. Courses of instruction are covered.",
+   "rule": "Sales of $25 or more personally solicited and agreed away from the seller's place of business can be cancelled within three business days with a prescribed notice; refund within ten business days. Sales made wholly by mail or phone, or negotiated first in a shop, are excluded. Courses are covered.",
    "applies_to": "Door-to-door sellers; dating and matching services wherever sold",
    "law": "Iowa Door-to-Door Sales Act, Iowa Code ch. 555A",
    "article": "555A.1-.4",
@@ -424,7 +424,7 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/555A.pdf",
    "quote": "including courses of instruction or training regardless of the purpose for which they are taken.",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "cooling-off",
@@ -436,7 +436,7 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/555A.pdf",
    "quote": "a service for a fee providing matching or introduction of individuals for the purpose of dating, matrimony, or general social contact",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "auto-renewal",
@@ -448,7 +448,7 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/714.16.pdf",
    "quote": "It is an unlawful practice for a person to make a free offer to a consumer, or impose a financial obligation on the consumer as a result of the consumer’s acceptance of a free offer, unless the person provides the consumer with clear and conspicuous information",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "auto-renewal",
@@ -460,11 +460,11 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/714.16.pdf",
    "quote": "It is an unlawful practice for a person to impose a financial obligation on a consumer as a result of the consumer’s acceptance of a free offer unless the consumer’s affirmative consent to the terms of the free offer",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "gift-cards",
-   "rule": "An issuer may not deduct a charge for late presentation from a gift certificate unless a valid written contract allows it and it is regularly imposed. Iowa sets no minimum validity; balances unpresented for five years are presumed abandoned.",
+   "rule": "An issuer may not deduct a late-presentation charge from a gift certificate unless a valid written contract allows it and it is regularly imposed. Balances unpresented for five years are presumed abandoned, except merchandise-only cards with no expiry and no fees. This section sets no minimum validity.",
    "applies_to": "Gift certificate and gift card issuers",
    "law": "Iowa Code 556.9",
    "article": "556.9(1)(c), (2)(a)",
@@ -472,7 +472,7 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/556.9.pdf",
    "quote": "An issuer of a gift certificate shall not deduct from the face value of the gift certificate any charge imposed due to the failure of the owner of the gift certificate to present the gift certificate in a timely manner",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "marketing",
@@ -484,7 +484,92 @@
    "source": "official",
    "url": "https://www.legis.iowa.gov/docs/code/716A.pdf",
    "quote": "Uses a computer or computer network with the intent to falsify or forge electronic mail transmission information or other routing information",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "Do not discriminate against consumers for using their rights (loyalty programs may differ). Contract terms waiving rights are void. Do not require a new account to make a request.",
+   "applies_to": "Controllers",
+   "law": "Iowa consumer fraud act, free offers",
+   "article": "715D.4(3), (4), (7)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.legis.iowa.gov/docs/code/715D.pdf",
+   "quote": "A controller shall not require a consumer to create a new account in order to exercise consumer rights",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "Put a contract in place with each processor: instructions, data types, duration, confidentiality, deletion or return, proof of compliance and written subcontractor terms. Processors must help with requests and breach duties.",
+   "applies_to": "Controllers and processors",
+   "law": "Iowa consumer fraud act, free offers",
+   "article": "715D.5",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.legis.iowa.gov/docs/code/715D.pdf",
+   "quote": "A contract between a controller and a processor shall govern the processor",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Before signing, tell the buyer of the three-day cancellation and give a written list of all plans and prices. Do not misrepresent staff, facilities, results, membership rights or offer periods, or claim state approval.",
+   "applies_to": "Physical exercise clubs",
+   "law": "Iowa consumer fraud act, free offers",
+   "article": "552.9, 552.14",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.legis.iowa.gov/docs/code/552.pdf",
+   "quote": "provide the buyer with a written list of all membership plans and their respective prices",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "For-profit courses must be advertised truthfully and follow FTC rules; no job guarantee without a 120-day employment contract. Sellers file a surety bond of up to $50,000. Exemptions include free courses, public schools and association seminars for members.",
+   "applies_to": "For-profit providers of educational courses, including online",
+   "law": "Iowa consumer fraud act, free offers",
+   "article": "714.17-714.19",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.legis.iowa.gov/docs/code/714.pdf",
+   "quote": "maintaining, advertising, or conducting in Iowa any educational course for profit, or for tuition charge",
+   "read": "2026-12-30",
+   "note": "Whether fitness classes count as an 'educational course' is not settled by the text read."
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Do not send software to another's computer that deceptively changes settings, logs keystrokes, collects personal data, blocks removal or tricks the user into installing it. Criminal penalties apply.",
+   "applies_to": "Anyone distributing software",
+   "law": "Iowa consumer fraud act, free offers",
+   "article": "715.4-715.7",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.legis.iowa.gov/docs/code/715.pdf",
+   "quote": "Collect, through intentionally deceptive means, personally identifiable information",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Using bots to beat ticket limits, queues or access controls for public events is an unfair practice.",
+   "applies_to": "Ticket buyers and resellers",
+   "law": "Iowa consumer fraud act, free offers",
+   "article": "554I.2, 554I.4",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.legis.iowa.gov/docs/code/554I.pdf",
+   "quote": "Purchase tickets in excess of the posted limit for any one internet ticket sale",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "ai",
+   "rule": "From 1 July 2027 a conversational AI service must not be made to appear to offer psychology or behavioral health services that would need an Iowa licence.",
+   "applies_to": "Operators of conversational AI services",
+   "law": "Iowa consumer fraud act, free offers",
+   "article": "554J.5",
+   "status": "adopted, applies 2027-07-01",
+   "source": "official",
+   "url": "https://www.legis.iowa.gov/docs/code/554J.pdf",
+   "quote": "designed to provide professional psychology or behavioral health services",
+   "read": "2026-12-30"
   }
  ],
  "opinions": [
@@ -497,7 +582,18 @@
    "title": "Iowa Consumer Data Protection Act (Part 3): Why It’s the Weakest",
    "url": "https://revisionlegal.com/internet-law/iowa-consumer-data-protection-act-part-3-weakest-law/",
    "date": "2024-09-23",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "question": "How demanding is the Iowa privacy act compared with other states?",
+   "view": "It sees the law as in line with the business-friendly state laws: no data protection assessments and no right to correct, with narrower reach than broader statutes.",
+   "author": "Cynthia Larose",
+   "firm": "Mintz (co-authors Michael Katz and Paty Garza Gonzalez)",
+   "title": "Just Around The Corner, Iowa's Consumer Privacy Law Taking Effect",
+   "url": "https://www.legal500.com/intelligence/united-states/privacy/just-around-the-corner-iowa's-consumer-privacy-law-taking-effect",
+   "date": "2024-11-25",
+   "read": "2026-12-30"
   }
  ],
  "none_found": [

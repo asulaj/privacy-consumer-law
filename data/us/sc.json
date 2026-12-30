@@ -18,13 +18,13 @@
   "No comprehensive privacy law, but a 2026 age-appropriate design code is already in force, with treble damages, personal liability for officers and yearly third-party audits; a court challenge is pending with no injunction found.",
   "From 1 January 2027, very large social platforms must estimate age and need parental consent under 16; a suit was filed in December 2026.",
   "Gyms, studios and fitness classes need a state certificate, a 3-business-day cancellation clause and a 24-month cap; automatic renewal is only month to month.",
-  "Breach law gives residents a private action and a fine of $1,000 per resident for knowing violations.",
+  "Breach law gives residents a private action, and knowing and wilful violations carry a $1,000 fine per resident.",
   "Telemarketing texts to South Carolina numbers carry $1,000 per violation, sued by the person."
  ],
  "entries": [
   {
    "topic": "enforcer",
-   "rule": "Unfair or deceptive practices are enforced by the Attorney General, who may sue for up to $5,000 per willful violation and $15,000 for breaking an injunction; people may also sue individually.",
+   "rule": "The Attorney General enforces unfair or deceptive practices and may seek up to $5,000 per wilful violation (knew or should have known) and $15,000 for breaking an injunction; people may also sue individually.",
    "applies_to": "Any person in trade or commerce",
    "law": "South Carolina Unfair Trade Practices Act",
    "article": "39-5-110",
@@ -48,7 +48,7 @@
   },
   {
    "topic": "sensitive-data",
-   "rule": "For minors, sensitive data includes precise location, health, genetic and biometric data and message contents; covered services may collect only the minimum needed for what the minor knowingly uses.",
+   "rule": "Collect, use or share only the minimum of a minor's data needed for what the minor knowingly uses, keep it no longer, do not reuse it, and delete age-check data after use. 'Sensitive' data includes precise location (1,180 feet), health, genetics, biometrics and message contents.",
    "applies_to": "Covered online services (see minors-privacy thresholds); users under 18",
    "law": "Age-Appropriate Code Design Act",
    "article": "39-80-10(18) and 39-80-40(A)",
@@ -60,7 +60,7 @@
   },
   {
    "topic": "minors-privacy",
-   "rule": "The design code covers an online service reasonably likely to be accessed by minors with over $25 million revenue, or data of 50,000 or more consumers, households or devices a year, or at least 50% of revenue from selling or sharing data.",
+   "rule": "The design code covers an online service that minors are reasonably likely to access (a known minor, or a child-directed service) with over $25 million revenue, data of 50,000 or more consumers, households or devices a year, or at least 50% of revenue from selling or sharing data.",
    "applies_to": "Legal entities doing business in South Carolina that decide how consumer data is processed",
    "law": "Age-Appropriate Code Design Act",
    "article": "39-80-10(4)",
@@ -230,6 +230,43 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "minors-online",
+   "rule": "Give parents, minors and schools a way to report harm, and do not facilitate ads to known minors for products banned for them, such as drugs, tobacco, gambling or alcohol.",
+   "applies_to": "Covered online services",
+   "law": "South Carolina Age-Appropriate Code Design Act (2026 Act No. 96)",
+   "article": "39-80-60(A)-(B)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.scstatehouse.gov/code/t39c080.php",
+   "quote": "Covered online services shall establish mechanisms for parents, minors, and schools to report harm to minors on covered online services",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-online",
+   "rule": "From 2027, estimate each account holder's age within 14 days of set usage triggers; treat them as under 16 unless 80% confident (later 90%) they are over 15.",
+   "applies_to": "Social platforms with $1 billion or more yearly advertising revenue",
+   "law": "Stop Harm from Addictive Social Media Act (2026 Act No. 237)",
+   "article": "39-5-920(A)-(C)",
+   "status": "adopted, applies 2027-01-01",
+   "source": "official",
+   "url": "https://www.scstatehouse.gov/code/t39c005.php",
+   "quote": "If the covered social media platform is able to conclude with eighty percent confidence that the account holder is over fifteen years of age",
+   "read": "2026-12-29",
+   "note": "Accounts held for at least seven years at the start date are excluded. NetChoice challenges the act (filed 17 December 2026)."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "From 2027, under-16 accounts are private by default, changes need parental consent, parents may require time controls, and termination requests must be honored (7 days from the child, 14 from a parent).",
+   "applies_to": "Same platforms",
+   "law": "Stop Harm from Addictive Social Media Act (2026 Act No. 237)",
+   "article": "39-5-930(B), 39-5-940",
+   "status": "adopted, applies 2027-01-01",
+   "source": "official",
+   "url": "https://www.scstatehouse.gov/code/t39c005.php",
+   "quote": "An account for a child must have all privacy settings set by default at the most private levels.",
+   "read": "2026-12-29"
+  },
+  {
    "topic": "contract-capacity",
    "rule": "References to minors in state law mean persons under 18, except alcohol laws.",
    "applies_to": "Everyone",
@@ -264,6 +301,18 @@
    "source": "official",
    "url": "https://www.scstatehouse.gov/code/t63c005.php",
    "quote": "Any minor who has reached the age of sixteen years may consent to any health services from a person authorized by law to render the particular health service for himself",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "From 2027, if a covered platform lets a child keep an account without consent sufficient for a binding contract, its terms, including arbitration and liability limits, are void.",
+   "applies_to": "Same platforms",
+   "law": "Stop Harm from Addictive Social Media Act (2026 Act No. 237)",
+   "article": "39-5-970",
+   "status": "adopted, applies 2027-01-01",
+   "source": "official",
+   "url": "https://www.scstatehouse.gov/code/t39c005.php",
+   "quote": "then any purported contract pertaining to such account is void and unenforceable as contrary to public policy",
    "read": "2026-12-29"
   },
   {
@@ -341,7 +390,7 @@
   },
   {
    "topic": "breach",
-   "rule": "Injured residents may sue: damages for wilful and knowing violations, actual damages for negligent ones, plus injunction and fees. Knowing and wilful violations also carry $1,000 per resident.",
+   "rule": "Injured residents may sue: damages for wilful and knowing violations, actual damages for negligent ones, plus injunction and fees. Knowing and wilful violations also carry an administrative fine of $1,000 per affected resident.",
    "applies_to": "Businesses",
    "law": "S.C. Code, breach notification",
    "article": "39-1-90(G)-(H)",
@@ -390,7 +439,7 @@
   },
   {
    "topic": "tracking-notice",
-   "rule": "Do not require a consumer to send six or more digits of a Social Security number over the internet unless the connection is secure or the number encrypted, nor publicly display it.",
+   "rule": "Do not require a consumer to send six or more digits of a Social Security number over the internet unless the connection is secure or the number encrypted, nor publicly display it. Exceptions include opening accounts and enrollment.",
    "applies_to": "Any person",
    "law": "S.C. Code, identity theft chapter",
    "article": "37-20-180(A)",
@@ -398,6 +447,18 @@
    "source": "official",
    "url": "https://www.scstatehouse.gov/code/t37c020.php",
    "quote": "require a consumer to transmit his social security number or a portion of it containing six digits or more over the Internet, unless the connection is secure or the social security number is encrypted",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "If the service allows or must provide parental monitoring, show the minor an obvious notice while being monitored.",
+   "applies_to": "Covered online services",
+   "law": "South Carolina Age-Appropriate Code Design Act (2026 Act No. 96)",
+   "article": "39-80-40(H)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.scstatehouse.gov/code/t39c080.php",
+   "quote": "If a covered online service allows parental monitoring or is required to provide parental monitoring by law, then it must provide obvious notice to the minor when they are being monitored.",
    "read": "2026-12-29"
   },
   {
@@ -427,7 +488,7 @@
   },
   {
    "topic": "memberships",
-   "rule": "Fitness contracts over 3 months or over $200 must be written and include a right to cancel before midnight of the third business day, by certified mail, with refund within 30 days less pro rata use.",
+   "rule": "Prepaid or credit fitness contracts over 3 months or over $200 must be written and include a right to cancel before midnight of the third business day, by certified mail, with refund within 30 days less pro rata use.",
    "applies_to": "Gyms, health spas, studios, classes, weight and sport clubs; non-profits and government exempt",
    "law": "Physical Fitness Services Act",
    "article": "44-79-30(A)",
@@ -439,7 +500,7 @@
   },
   {
    "topic": "memberships",
-   "rule": "The member or estate may cancel at any time for death, certified permanent disability, or moving over 50 miles away without an equivalent outlet.",
+   "rule": "The member or estate may cancel at any time for death, certified permanent disability, or moving over 50 miles away when the center cannot arrange an equivalent outlet.",
    "applies_to": "Same",
    "law": "Physical Fitness Services Act",
    "article": "44-79-30(A)(5)(b)",
@@ -575,7 +636,7 @@
   {
    "topic": "marketing",
    "rule": "No solicitation calls or texts before 8 a.m. or after 9 p.m. at the consumer's location without prior written consent.",
-   "applies_to": "Calls or texts to South Carolina homes or South Carolina area codes",
+   "applies_to": "Calls or texts to South Carolina homes or wireless numbers with South Carolina area codes; consented, existing-customer (18-month purchase, 3-month inquiry) and personal-relationship contacts are outside unless the person opted out",
    "law": "South Carolina Telephone Privacy Protection Act",
    "article": "37-21-30",
    "status": "in force",
@@ -586,7 +647,7 @@
   },
   {
    "topic": "marketing",
-   "rule": "Do not call or text numbers on the National Do Not Call Registry, and honour opt-outs for at least 5 years; consent or an 18-month purchase or 3-month inquiry relationship is excluded.",
+   "rule": "Do not call or text numbers on the National Do Not Call Registry, and honor opt-outs for at least 5 years. The chapter's consent and customer-relationship exclusions do not apply to this section. Reasonable, updated screening procedures are a defense.",
    "applies_to": "Same",
    "law": "South Carolina Telephone Privacy Protection Act",
    "article": "37-21-70",
@@ -595,7 +656,7 @@
    "url": "https://www.scstatehouse.gov/code/t37c021.php",
    "quote": "A telephone solicitor may not initiate, or cause to be initiated, a telephone solicitation to a telephone number on the National Do Not Call Registry",
    "read": "2026-12-29",
-   "note": "The exclusions are in 37-21-20(6)(b)."
+   "note": "37-21-20(6)(b) says its exclusions do not apply for the purposes of 37-21-70. Federal rules have their own exceptions; follow the stricter one."
   },
   {
    "topic": "marketing",
@@ -611,7 +672,7 @@
   },
   {
    "topic": "marketing",
-   "rule": "The person may sue for actual loss plus $1,000 per violation, up to $5,000 for wilful ones, with fees.",
+   "rule": "The person may sue for actual loss plus $1,000 per violation, up to $5,000 for wilful ones, with fees. An unintentional violation from a bona fide error is a defense.",
    "applies_to": "Telephone solicitors",
    "law": "South Carolina Telephone Privacy Protection Act",
    "article": "37-21-80",
@@ -621,6 +682,32 @@
    "quote": "A person who is aggrieved by a violation of this chapter is entitled to initiate an action to enjoin the violation and to recover actual losses in addition to damages in the amount of one thousand dollars for each violation.",
    "read": "2026-12-29",
    "note": "The code page cites United Resource Systems, Inc. v. Wilson, 614 F.Supp.3d 243 (2022) on the validity of 37-21-50 (caller ID); the opinion was not read."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Transmit the caller's number, and name where the carrier allows, giving a number that can take do-not-call requests in business hours.",
+   "applies_to": "Telephone solicitors",
+   "law": "South Carolina Telephone Privacy Protection Act",
+   "article": "37-21-50(C)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.scstatehouse.gov/code/t37c021.php",
+   "quote": "A telephone solicitor who makes a telephone solicitation shall transmit the telephone number",
+   "read": "2026-12-29",
+   "note": "The code page points to United Resource Systems, Inc. v. Wilson (2022) on the validity of 37-21-50; the opinion was not read."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Recorded-message autodialed sales calls are banned except on request, about an existing debt or contract, or with an existing or previous business relationship; allowed calls only between 8 a.m. and 7 p.m.",
+   "applies_to": "Users of automatic dialing and announcing devices",
+   "law": "South Carolina Code, automatically dialed announcing devices",
+   "article": "16-17-446",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.scstatehouse.gov/code/t16c017.php",
+   "quote": "Adad calls are prohibited except: (1) in response to an express request of the person called;",
+   "read": "2026-12-29",
+   "note": "The section cross-refers to 16-17-445, deleted in 2018, for definitions and penalties."
   },
   {
    "topic": "consumer-act",
@@ -636,7 +723,7 @@
   },
   {
    "topic": "consumer-act",
-   "rule": "A person with a loss may sue individually, not as a class; wilful or knowing violations give treble damages, and fees are awarded on any violation.",
+   "rule": "A person with a loss may sue individually, not as a class; wilful violations (knew or should have known) give treble damages, and fees are awarded on any violation.",
    "applies_to": "Consumers and businesses",
    "law": "South Carolina Unfair Trade Practices Act",
    "article": "39-5-140(a)",
@@ -648,7 +735,7 @@
   },
   {
    "topic": "consumer-act",
-   "rule": "The act does not apply to actions permitted under laws administered by state or federal regulators.",
+   "rule": "The act does not apply to actions permitted by state or federal regulators or other South Carolina law, or compliant with FTC-administered statutes; whoever claims the exemption must prove it.",
    "applies_to": "Regulated businesses",
    "law": "South Carolina Unfair Trade Practices Act",
    "article": "39-5-40(a)",

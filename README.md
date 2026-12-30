@@ -1,7 +1,5 @@
 # privacy-consumer-law
 
-> **Work in progress, 29 December 2026.** Do not rely on it yet. What is done and what is missing is in [Where we are](#where-we-are).
-
 An agent skill about privacy, consumer and AI law in the **27 EU countries, Iceland, Liechtenstein, Norway** and the **United States** (federal law, 50 states, DC).
 It finds the rules that apply, says what the software must do, writes the documents and checks the result strictly. It works with
 Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and any agent that reads [`SKILL.md`](https://agentskills.io) folders.
@@ -24,14 +22,17 @@ Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and any agent that reads 
 | [Artificial intelligence](skills/privacy-consumer-law/references/guides/ai.md) | what the AI Act asks of an ordinary company, today and later |
 | [Software](skills/privacy-consumer-law/references/software.md) | what the software must do, how to build it, when it is done |
 | [Documents](skills/privacy-consumer-law/references/documents.md) | how it writes a notice, terms or an AI policy, and the checker that reads them |
-| [The DPO](skills/privacy-consumer-law/references/dpo.md) | a strict auditor: scans the code and the site, asks up to 99 questions, blocks what is wrong |
+| [An example](examples/bad-shop/README.md) | the papers it wrote for an invented shop, with the holes nobody could fill and the questions for the lawyer |
+| [The DPO](skills/privacy-consumer-law/references/dpo.md) | a strict auditor: scans the code and the site, asks up to 100 questions, blocks what is wrong |
 | [Real cases](skills/privacy-consumer-law/references/cases.md) | who asked the authority first, who was fined and why, who did it right |
 | [What is coming](skills/privacy-consumer-law/references/coming.md) | what changes, by date |
 
 ## Where we are
 
-Every rule carries its article, a word-for-word quote, the official link and the day it was read. A script opens the link and checks that the words are there. A few official sites do not answer scripts: there the rule says so, and the words were copied by hand.
+Every rule carries its article, a word-for-word quote, the official link and the day it was read. A script opens the link and checks that the words are there. Some official sites refuse scripts: there the rule says so, and you should open the link and compare the words. For about 570 rules, in Alabama, Illinois, Indiana, Kentucky, Massachusetts, Michigan, Nebraska, Nevada, New Jersey, North Carolina, Ohio, Oregon and Wisconsin, the official site did not answer us or refused: the link goes to the Internet Archive's copy of the official page, and the rule says so.
 A second reader then plays the opposing lawyer and tries to prove the rule wrong. Both readers are AI agents, not lawyers.
+
+Today that is about 9,500 rules and 479 real cases, read between 29 and 30 December 2026. Laws change after that: open the link before you rely on a rule.
 
 | Part | Written | Second reading |
 |---|---|---|
@@ -41,8 +42,8 @@ A second reader then plays the opposing lawyer and tries to prove the rule wrong
 | Platforms, health, other EU acts | yes | done |
 | US federal law | yes | done |
 | Consent forms, codes and signatures | yes | done |
-| 30 European countries | yes | Austria, Belgium, Bulgaria, Czechia, Denmark, Finland, France, Germany, Hungary, Ireland, Italy, Luxembourg, Netherlands, Poland, Portugal, Romania, Slovakia, Spain, Sweden done; Croatia, Slovenia, Greece, Cyprus, Malta, Estonia, Latvia, Lithuania, Iceland, Liechtenstein, Norway in progress |
-| 50 US states and DC | yes | California, Colorado, Delaware, District of Columbia, Florida, Illinois, Maine, Maryland, Nevada, New Hampshire, Oregon, Rhode Island, Texas, Utah, Vermont, Virginia, Washington done; Alabama, Alaska, Arizona, Arkansas, Connecticut, Georgia, Hawaii, Idaho, Indiana, Iowa, Kansas, Kentucky, Louisiana, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Pennsylvania, South Carolina, South Dakota, Tennessee, West Virginia, Wisconsin, Wyoming in progress |
+| 30 European countries | yes | done |
+| 50 US states and DC | yes | done |
 | Software duties, documents, guides | yes | done |
 | DPO, document checker | yes, with tests | |
 | Real cases: answers of authorities, fines, good examples | 479 cases | done |
@@ -204,7 +205,13 @@ It sends only the law you ask for, to those sites. It reads and writes no files.
 
 ## Contribute
 
-Corrections are welcome, most of all from lawyers: open an issue with the rule, the article and the link. Rules in [AGENTS.md](AGENTS.md).
+Corrections are welcome, most of all from lawyers: [open an issue](https://github.com/asulaj/privacy-consumer-law/issues/new/choose) with the rule, the article and the link. How to change files: [CONTRIBUTING.md](CONTRIBUTING.md). Only the owner merges into `main`.
+
+## Sponsors
+
+- [Yeki](https://getyeki.com)
+
+Want to sponsor this work too? [Write in Discussions](https://github.com/asulaj/privacy-consumer-law/discussions).
 
 ## License
 

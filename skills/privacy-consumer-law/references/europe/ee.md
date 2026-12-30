@@ -7,10 +7,11 @@ Authorities: [Andmekaitse Inspektsioon (Data Protection Inspectorate)](https://w
 **What surprises here**
 
 - Children consent online from 13; consent survives 10 years after death (20 if the person died a minor).
-- No express cookie-consent rule in national law: the authority applies ePrivacy and GDPR.
-- Minors' contracts without a parent's consent are void unless approved, except pocket-money purchases.
-- Online withdrawal button required since 1 September 2026; information to consumers must be in Estonian unless they agreed otherwise.
-- B2B standard terms from the consumer blacklist are presumed unfair; automatic renewal beyond one year is void.
+- No express cookie rule in statute, but the authority requires prior consent for analytics, advertising and identifying cookies.
+- Minors’ contracts without a parent’s consent are void unless approved, except pocket-money purchases.
+- Online withdrawal button required since 1 September 2026; consumer information and contracts in Estonian unless agreed otherwise.
+- Consumer-blacklist terms are presumed unfair also between businesses; auto-renewal for more than one year by standard term is void.
+- Late or missing: repair directive and new consumer-credit rules not yet law; green-transition information duties start 1 February 2027.
 
 ## authorities
 
@@ -22,6 +23,10 @@ Authorities: [Andmekaitse Inspektsioon (Data Protection Inspectorate)](https://w
   - Who: All traders selling to consumers.
   - Law: Tarbijakaitseseadus (TKS), § 61(1) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026039/xml), read 2026-12-29
   - «Riiklikku järelevalvet käesoleva seaduse ja teiste õigusaktide alusel tarbijale antud õiguste tagamise üle teostab Tarbijakaitse ja Tehnilise Järelevalve Amet.»
+- The Consumer Protection and Technical Regulatory Authority (TTJA) is the Digital Services Act coordinator and supervises that regulation. `europe/ee/infouhiskonna-teenuse-seadus/§-12(3)-(4)`
+  - Who: Intermediary services and online platforms.
+  - Law: Infoühiskonna teenuse seadus (InfoTS), § 12(3)-(4) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/111072026089/xml), read 2026-12-29
+  - «Tarbijakaitse ja Tehnilise Järelevalve Amet on sõltumatu digiteenuste koordinaator»
 
 ## consent-age
 
@@ -59,7 +64,7 @@ Authorities: [Andmekaitse Inspektsioon (Data Protection Inspectorate)](https://w
 
 ## minors-online
 
-- Advertising aimed mainly at children (under 18) must not contain a direct or indirect appeal to the child to demand the product from another person, or directly urge the child to make transactions alone. `europe/ee/reklaamiseadus-reks/§-8(1)-and-(4)(6)-(7)`
+- Advertising aimed mainly at children (under 18) must not directly or indirectly urge the child to demand that someone else buy the goods or take the service, nor directly encourage the child to make transactions alone. `europe/ee/reklaamiseadus-reks/§-8(1)-and-(4)(6)-(7)`
   - Who: All advertisers; child = under 18.
   - Law: Reklaamiseadus (RekS), § 8(1) and (4)(6)-(7) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/106032026008/xml), read 2026-12-29
   - «sisaldada pöördumist lapse poole, millega teda otseselt või kaudselt kutsutakse üles nõudma teiselt isikult reklaamitava kauba omandamist või teenuse kasutamist;»
@@ -75,6 +80,7 @@ Authorities: [Andmekaitse Inspektsioon (Data Protection Inspectorate)](https://w
   - Who: Media service providers, video-sharing platforms.
   - Law: Meediateenuste seadus (MeeTS), § 19² · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/130062026097/xml), read 2026-12-29
   - «ei tohi töödelda käesoleva seaduse § 19 lõikes 5 ja § 191 lõikes 5 nimetatud tehniliste meetmete kasutamise käigus kogutud või muul viisil saadud alaealiste isikuandmeid ärilistel eesmärkidel»
+- No national rule found. No national social media age limit or age-verification law found. The Riigikogu EU Affairs Committee (12 October 2026) confirmed that Estonia does not support a blanket ban for children and prefers duties on platforms; the EU KIDS Act is only a Commission proposal. Looked in: [1](https://www.riigikogu.ee/en/pressiteated/banning-social-media-for-children-would-not-lead-to-desired-results/).
 
 ## dpo
 
@@ -99,7 +105,7 @@ Authorities: [Andmekaitse Inspektsioon (Data Protection Inspectorate)](https://w
   - Who: Scientific or historical research.
   - Law: Isikuandmete kaitse seadus (IKS), § 6(4) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/130062026052/xml), read 2026-12-29
   - «Kui teadus- või ajaloouuring põhineb eriliiki isikuandmetel, kontrollib seadusega või selle alusel moodustatud asjaomase valdkonna eetikakomitee enne uuringu tegemist»
-- Data on debts may not be passed for creditworthiness assessment if it is special-category or offence data, if under 30 days have passed since the breach, or over 5 years since it ended. `europe/ee/isikuandmete-kaitse-seadus-iks/§-10(2)`
+- Debt data may go to a third party to assess creditworthiness only after checking accuracy and legal basis and recording the transfer. Never if special-category or unjudged offence data, if it unduly harms the person, under 30 days after the breach, or over 5 years after it ended. `europe/ee/isikuandmete-kaitse-seadus-iks/§-10(2)`
   - Who: Credit checks and debt data sharing.
   - Law: Isikuandmete kaitse seadus (IKS), § 10(2) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/130062026052/xml), read 2026-12-29
   - «lepingu rikkumisest on möödunud vähem kui 30 päeva;»
@@ -118,11 +124,20 @@ Authorities: [Andmekaitse Inspektsioon (Data Protection Inspectorate)](https://w
 
 ## employees
 
-- The employer must process employee data as the law requires; no special national monitoring statute exists in the Employment Contracts Act beyond this general duty. `europe/ee/toolepingu-seadus-tls/§-41`
+- Employees may see the data collected about them and have wrong data removed or corrected; the employer must process their data as the law requires. `europe/ee/toolepingu-seadus-tls/§-41`
   - Who: Employers.
   - Law: Töölepingu seadus (TLS), § 41 · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/103072026035/xml), read 2026-12-29
   - «Tööandja peab tagama töötaja isikuandmete töötlemise vastavalt õigusaktides sätestatule.»
-  - Note: The Inspectorate publishes guidance on employment-context processing (under revision at reading).
+  - Note: Read with § 28(2)(11) (monitoring) and § 11 (recruitment). No national rule on employee biometrics or national ID numbers was found in the acts read.
+- The employer must respect the employee’s privacy and check how duties are performed only in a way that does not violate fundamental rights. `europe/ee/toolepingu-seadus-tls/§-28(2)-p-11`
+  - Who: Employers.
+  - Law: Töölepingu seadus (TLS), § 28(2) p 11 · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/103072026035/xml), read 2026-12-29
+  - «austama töötaja privaatsust ja kontrollima töökohustuste täitmist viisil, mis ei riku töötaja põhiõigusi;»
+- Recruiters may not ask for data without a legitimate interest (disproportionately private or unrelated questions), nor about current or past pay, and must give the pay or pay range in writing before the interview. `europe/ee/toolepingu-seadus-tls/§-11(1)-(2²)`
+  - Who: Employers recruiting.
+  - Law: Töölepingu seadus (TLS), § 11(1)-(2²) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/103072026035/xml), read 2026-12-29
+  - «Tööandja ei tohi küsida töölesoovija varasema või praeguse töötasu kohta.»
+  - Note: Pay questions and pay range duty in force since 13 July 2026.
 
 ## deceased
 
@@ -137,7 +152,7 @@ Authorities: [Andmekaitse Inspektsioon (Data Protection Inspectorate)](https://w
 
 ## privacy-sanctions
 
-- Breach of GDPR principles or consent conditions is a misdemeanour: fine up to EUR 20,000,000, or for a legal person up to 4 % of worldwide turnover if higher. `europe/ee/isikuandmete-kaitse-seadus-iks/§-65`
+- Breaking the GDPR principles or consent conditions is a misdemeanour: up to EUR 20,000,000; for a legal person up to EUR 20,000,000 or 4 % of last year’s worldwide turnover, whichever is higher. Same ceiling for data-subject rights (§ 66) and transfers (§ 67). `europe/ee/isikuandmete-kaitse-seadus-iks/§-65`
   - Who: Controllers and processors.
   - Law: Isikuandmete kaitse seadus (IKS), § 65 · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/130062026052/xml), read 2026-12-29
   - «karistatakse rahatrahviga kuni 20 000 000 eurot või kuni 4 protsenti tema eelmise majandusaasta ülemaailmsest aastasest kogukäibest»
@@ -145,19 +160,43 @@ Authorities: [Andmekaitse Inspektsioon (Data Protection Inspectorate)](https://w
   - Who: Anyone.
   - Law: Karistusseadustik (KarS), § 157¹ · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/109072026028/xml), read 2026-12-29
   - «Eriliiki isikuandmete, samuti enne kohtuistungit või õigusrikkumise asjas otsuse langetamist või asja menetluse lõpetamist süüteo toimepanemise või selle ohvriks langemise andmete ebaseadusliku avaldamise»
-- Collective representative actions are available for harm to data subjects' collective interests; the Data Protection Inspectorate is a listed qualified entity in its field. `europe/ee/tarbijakaitseseadus-tks/§-60¹-60²`
+- Collective representative actions can be brought when a trader’s breach harms the collective interests of consumers or data subjects, to stop it and to obtain remedies for the persons concerned. `europe/ee/tarbijakaitseseadus-tks/§-60¹-60²`
   - Who: Traders infringing data subjects' rights.
   - Law: Tarbijakaitseseadus (TKS), § 60¹-60² · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026039/xml), read 2026-12-29
   - «Kollektiivse esindushagi menetlust on võimalik kasutada juhtudel, kui kauplejapoolne õigusnormide rikkumine on kahjustanud või võib kahjustada tarbijate või andmesubjektide kollektiivseid huve.»
+- Breaking controller or processor duties (GDPR 8, 11, 25-39, 42, 43: child consent, security, breach notice, DPIA, DPO) is a misdemeanour: up to EUR 10,000,000; for a legal person up to EUR 10,000,000 or 2 % of turnover, whichever is higher. `europe/ee/isikuandmete-kaitse-seadus-iks/§-62`
+  - Who: Controllers and processors.
+  - Law: Isikuandmete kaitse seadus (IKS), § 62 · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/130062026052/xml), read 2026-12-29
+  - «karistatakse rahatrahviga kuni 10 000 000 eurot või kuni 2 protsenti tema eelmise majandusaasta ülemaailmsest aastasest kogukäibest»
+- Ignoring an order of the Inspectorate can cost a coercive penalty each time up to EUR 20,000,000 or, for a business, 4 % of worldwide turnover if higher, besides the misdemeanour fine. `europe/ee/isikuandmete-kaitse-seadus-iks/§-60-§-69`
+  - Who: Controllers and processors.
+  - Law: Isikuandmete kaitse seadus (IKS), § 60, § 69 · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/130062026052/xml), read 2026-12-29
+  - «sunniraha kohaldamise igakordne ülemmäär kuni 20 000 000 eurot või ettevõtja puhul kuni 4 protsenti»
+- Data-protection misdemeanours expire after three years; the Inspectorate itself imposes the fine. `europe/ee/isikuandmete-kaitse-seadus-iks/§-73`
+  - Who: Controllers and processors.
+  - Law: Isikuandmete kaitse seadus (IKS), § 73 · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/130062026052/xml), read 2026-12-29
+  - «Käesolevas peatükis sätestatud väärtegude aegumistähtaeg on kolm aastat.»
+- The Data Protection Inspectorate may itself bring domestic and cross-border collective actions to protect data subjects’ collective interests. `europe/ee/isikuandmete-kaitse-seadus-iks/§-2¹`
+  - Who: Traders infringing data subjects’ rights.
+  - Law: Isikuandmete kaitse seadus (IKS), § 2¹ · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/130062026052/xml), read 2026-12-29
+  - «võib pöörduda Eesti Vabariigi nimel andmesubjektide kollektiivsete huvide kaitseks riigisisese kollektiivse esindushagiga maakohtusse»
+- A company is liable for a misdemeanour or offence only if its body, senior employee or competent representative committed it in its interest, or someone did so on their order or because of poor organisation or supervision. `europe/ee/karistusseadustik-kars/§-14(1)`
+  - Who: Legal persons; misdemeanour fines including data and consumer ones.
+  - Law: Karistusseadustik (KarS), § 14(1) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/109072026028/xml), read 2026-12-29
+  - «mistahes isik käesoleva lõike punktis 1 nimetatud organi või isiku korraldusel või juriidilise isiku puuduliku töökorralduse või järelevalve tõttu.»
+- Using another person’s identifying data without consent to pose as them, causing harm or to hide a crime, is punishable by a fine-type criminal punishment or up to three years in prison. `europe/ee/karistusseadustik-kars/§-157²`
+  - Who: Anyone, e.g. fake profiles.
+  - Law: Karistusseadustik (KarS), § 157² · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/109072026028/xml), read 2026-12-29
+  - «eesmärgiga luua teise isikuna esinemise teel temast teadvalt ebaõige ettekujutus»
 
 ## cookies
 
-- Estonia has not expressly transposed the consent rule for non-essential cookies into national law; in practice the Data Protection Inspectorate enforces it relying on the ePrivacy Directive and GDPR. `europe/ee/sorainen-legal-publication-law/—`
-  - Who: Websites and apps.
-  - Law: Sorainen legal publication (law not found in ESS), — · [**secondary source, law not read**](https://www.sorainen.com/publications/what-are-the-legal-requirements-for-the-use-of-cookies/), read 2026-12-29
-  - «the requirement to obtain the user’s consent for the placing of cookies that are not strictly necessary for the functioning of the website is not expressly transposed into national law. However, this requirement is followed in practice»
-  - Note: Publication of 1 June 2022. The consolidated Electronic Communications Act (read 2026-12-29) was searched for terminal equipment and cookie wording and none was found.
-- *Opinion, not law.* Does Estonian law require consent for non-essential cookies? Mari-Liis Orav (TGS Baltic, undated): The consent rule was not properly implemented in national law; the authority has relied on the ePrivacy Directive and, where personal data is involved, GDPR, and issued compliance orders. [2022 and 2023 in Baltic data protection](https://www.inplp.com/publications/2022-and-2023-in-baltic-data-protection)
+- Cookies for analytics, advertising or identifying login need the user’s prior voluntary consent, informed also about cookie lifetime and third-party access. Strictly necessary cookies (session, language) do not. The authority takes this from the ePrivacy Directive; no express national cookie rule was found. `europe/ee/andmekaitse-inspektsiooni/küpsised-(regulator-FAQ)`
+  - Who: Websites; read the same way for app storage and SDKs under ePrivacy 5(3).
+  - Law: Andmekaitse Inspektsiooni korduma kippuvad küsimused: interneti- ja veebitegevused, küpsised (regulator FAQ) · [authority](https://www.aki.ee/isikuandmed/kkk/interneti-ja-veebitegevused), read 2026-12-29
+  - «seda tüüpi küpsiste paigaldamiseks peab olema kasutaja eelnev vabatahtlik nõusolek.»
+  - Note: Guidance, not statute. The Electronic Communications Act in force was searched for cookie and terminal-equipment wording: none.
+- *Opinion, not law.* Does Estonian law require consent for non-essential cookies? Mari-Liis Orav (TGS Baltic, 2023-04-17): The consent rule was not properly implemented in national law; the authority has relied on the ePrivacy Directive and, where personal data is involved, GDPR, and issued compliance orders. [2022 and 2023 in Baltic data protection](https://www.inplp.com/publications/2022-and-2023-in-baltic-data-protection)
 
 ## marketing
 
@@ -181,6 +220,15 @@ Authorities: [Andmekaitse Inspektsioon (Data Protection Inspectorate)](https://w
   - Who: Information society service providers.
   - Law: Infoühiskonna teenuse seadus (InfoTS), § 5(2) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/111072026089/xml), read 2026-12-29
   - «olema selgelt tuvastatav kommertsteadaandena;»
+- A consumer may be offered a distance contract by automated calling, fax, answering machine or e-mail only with prior consent; other individual means, such as a live call, only if the consumer has not expressly forbidden it. `europe/ee/volaoigusseadus-vos/§-60`
+  - Who: Distance offers to consumers.
+  - Law: Võlaõigusseadus (VÕS), § 60 · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026017/xml), read 2026-12-29
+  - «Pakkumise võib tarbijale teha inimsekkumist mittevajava automatiseeritud kõnevalimissüsteemi, faksi, telefoni automaatvastaja või elektronposti abil üksnes tarbija eelneval nõusolekul.»
+  - Note: Phone numbers are electronic contact data under ESS § 2 p 8¹, so SMS marketing also falls under § 103¹.
+- The Data Protection Inspectorate supervises the electronic direct-marketing rule and uses the enforcement powers of the Personal Data Protection Act. `europe/ee/elektroonilise-side-seadus-ess/§-133(4)`
+  - Who: All senders.
+  - Law: Elektroonilise side seadus (ESS), § 133(4) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026030/xml), read 2026-12-29
+  - «käesoleva seaduse §-s 1031 sätestatud elektrooniliste kontaktandmete kasutamise üle teostab ning haldussundi rakendab Andmekaitse Inspektsioon»
 
 ## consumer-definition
 
@@ -207,6 +255,23 @@ Authorities: [Andmekaitse Inspektsioon (Data Protection Inspectorate)](https://w
   - Who: All B2C contracts.
   - Law: Võlaõigusseadus (VÕS), § 28¹(1) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026017/xml), read 2026-12-29
   - «Tarbija tahet ei loeta sõnaselgelt väljendatuks, kui ettevõtja kasutab tarbija nõusoleku saamiseks selliseid eeltäidetud valikuid»
+- Just before an online consumer order with payment, show clearly the main features, total price, minimum duration and, for continuing or auto-renewing contracts, the term or how to end it. If you do not, the consumer is not bound. `europe/ee/volaoigusseadus-vos/§-62²(2)`
+  - Who: Online sales to consumers (not financial services).
+  - Law: Võlaõigusseadus (VÕS), § 62²(2) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026017/xml), read 2026-12-29
+  - «Teavitamiskohustuse rikkumisel ei ole tarbija lepingu ega tellimusega seotud.»
+- An online seller must let the customer spot and correct input errors before ordering, explain the technical steps and languages, confirm receipt of the order electronically at once, and give the terms in a form that can be saved. `europe/ee/volaoigusseadus-vos/§-62¹(1)-(6)`
+  - Who: Anyone contracting online, also with businesses; not by e-mail exchange.
+  - Law: Võlaõigusseadus (VÕS), § 62¹(1)-(6) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026017/xml), read 2026-12-29
+  - «Ettevõtja peab tellimuse saamist viivitamata elektrooniliselt kinnitama.»
+- From 1 February 2027 consumer sellers must also show, where the maker gives the data, how long software updates come and the repairability score (or spare parts and repair information), and for goods the EU harmonised legal-guarantee notice. **[adopted, applies 2027-02-01]** `europe/ee/volaoigusseadus-vos/§-14¹(1)-p-8¹-11-12-(1¹)`
+  - Who: All consumer contracts, including in-store.
+  - Law: Võlaõigusseadus (VÕS), § 14¹(1) p 8¹, 11-12, (1¹) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026019/xml), read 2026-12-29
+  - «digitaalse sisu, digitaalse teenuse ja digitaalse elemendiga asja puhul minimaalne ajavahemik, mille jooksul tootja või teenuse osutaja pakub uuendusi»
+  - Note: Estonia’s transposition of Directive 2024/825 information duties (RT I 17.11.2026, 15), later than the EU date of 27 September 2026. §§ 54 and 48 get the same items.
+- Publish the price list or how the price is calculated at the place of service and on your website where the consumer notices it. The price shown is the final price including VAT and other taxes. `europe/ee/kauba-ja-teenuse-hinna/§-6(1)-§-7(1)`
+  - Who: Traders offering services to consumers, e.g. gyms and course providers.
+  - Law: Kauba ja teenuse hinna avaldamise määrus, § 6(1), § 7(1) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/126042022004/xml), read 2026-12-29
+  - «peab pakutavate teenuste hinnakiri või teenuse hinna arvutamise aluseid kirjeldav muu dokument olema välja pandud teenuse osutamise kohas või kaupleja tegevuskohas, samuti kaupleja veebilehel»
 
 ## withdrawal
 
@@ -214,7 +279,7 @@ Authorities: [Andmekaitse Inspektsioon (Data Protection Inspectorate)](https://w
   - Who: B2C distance contracts.
   - Law: Võlaõigusseadus (VÕS), § 56(1), (1⁶) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026017/xml), read 2026-12-29
   - «Tarbija võib sidevahendi abil sõlmitud lepingust taganeda põhjust avaldamata 14 päeva jooksul.»
-- Refund all payments including delivery within 14 days of receiving the withdrawal (30 days for financial services). `europe/ee/volaoigusseadus-vos/§-56¹(1)-(2)`
+- Refund all payments, including standard delivery, without delay and within 14 days of the withdrawal (30 days for financial services), by the same payment method unless the consumer agrees otherwise. For goods you may wait until they or proof of dispatch arrive. `europe/ee/volaoigusseadus-vos/§-56¹(1)-(2)`
   - Who: Traders.
   - Law: Võlaõigusseadus (VÕS), § 56¹(1)-(2) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026017/xml), read 2026-12-29
   - «Ettevõtja tagastab taganemisavalduse kättesaamisel tarbijale viivitamata, kuid mitte hiljem kui 14 päeva möödumisel, kõik tarbijalt lepingu alusel saadud tasud»
@@ -235,10 +300,18 @@ Authorities: [Andmekaitse Inspektsioon (Data Protection Inspectorate)](https://w
   - Who: Telesales.
   - Law: Võlaõigusseadus (VÕS), § 54² · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026017/xml), read 2026-12-29
   - «on tarbija telefonikõne käigus võetud kohustustega seotud üksnes juhul, kui ettevõtja on telefonitsi edastatut kinnitanud püsival andmekandjal»
+- To start a paid service (course, membership) within the 14 days, get the consumer’s express request and acknowledgement that the right ends once fully performed. After withdrawal they pay only the proportional value; nothing if you skipped the information or the request. `europe/ee/volaoigusseadus-vos/§-55(3)-§-56²(5)-(6)`
+  - Who: Distance contracts for services.
+  - Law: Võlaõigusseadus (VÕS), § 55(3), § 56²(5)-(6) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026017/xml), read 2026-12-29
+  - «nõuab ettevõtja tarbijalt selle kohta sõnaselget avaldust ning kinnitust, et kui ettevõtja on lepingu täielikult täitnud, ei ole tarbijal enam taganemisõigust.»
+- A contract term that makes withdrawal harder, such as tying it to a deposit or penalty, is void. `europe/ee/volaoigusseadus-vos/§-56²(9)`
+  - Who: Distance contracts.
+  - Law: Võlaõigusseadus (VÕS), § 56²(9) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026017/xml), read 2026-12-29
+  - «Lepingutingimus, mis raskendab taganemisõiguse kasutamist, eelkõige kokkulepe, millega taganemine seotakse käsiraha või leppetrahvi maksmisega, on tühine.»
 
 ## renewal
 
-- A standard term is void in consumer contracts if a fixed-term contract renews automatically for more than one year unless the consumer asks otherwise. `europe/ee/volaoigusseadus-vos/§-42(3)-p-27`
+- In a consumer contract, a standard term is void if it makes a fixed-term contract renew automatically for more than one year unless the consumer asks for that. Shorter automatic renewals are judged by the other unfairness rules. `europe/ee/volaoigusseadus-vos/§-42(3)-p-27`
   - Who: Subscriptions with standard terms.
   - Law: Võlaõigusseadus (VÕS), § 42(3) p 27 · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026017/xml), read 2026-12-29
   - «nähakse ette, et tähtajaline leping pikeneb tähtaja lõppedes automaatselt enam kui üheks aastaks, kui teine lepingupool seda ei taotle;»
@@ -257,10 +330,14 @@ Authorities: [Andmekaitse Inspektsioon (Data Protection Inspectorate)](https://w
   - Who: Continuing contracts.
   - Law: Võlaõigusseadus (VÕS), § 196(1) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026017/xml), read 2026-12-29
   - «Kestvuslepingu võib kumbki lepingupool mõjuval põhjusel etteteatamistähtaega järgimata üles öelda»
-- Standard terms giving the consumer an unreasonably long notice period to terminate, or a much shorter one to the trader, are void. No maximum contract duration or cancellation button was found. `europe/ee/volaoigusseadus-vos/§-42(3)-p-31-32`
+- Standard terms are void if they give the consumer an unreasonably long notice period to terminate, or give the trader an unreasonably short one. No maximum contract duration or cancellation button was found. `europe/ee/volaoigusseadus-vos/§-42(3)-p-31-32`
   - Who: Consumer standard terms.
   - Law: Võlaõigusseadus (VÕS), § 42(3) p 31-32 · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026017/xml), read 2026-12-29
   - «nähakse lepingu lõpetamiseks teisele lepingupoolele ette ebamõistlikult pikk etteteatamistähtaeg;»
+- If a consumer paying with personal data withdraws consent, the provider of a continuing digital service may terminate for good cause, but the withdrawal is not a breach and allows no other remedy against the consumer. `europe/ee/volaoigusseadus-vos/§-62¹⁸`
+  - Who: Data-paid digital services.
+  - Law: Võlaõigusseadus (VÕS), § 62¹⁸ · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026017/xml), read 2026-12-29
+  - «Tarbija poolt isikuandmete töötlemise nõusoleku tagasivõtmist ei loeta lepingu rikkumiseks»
 
 ## price-change
 
@@ -272,10 +349,11 @@ Authorities: [Andmekaitse Inspektsioon (Data Protection Inspectorate)](https://w
   - Who: Consumer standard terms.
   - Law: Võlaõigusseadus (VÕS), § 42(3) p 15 · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026017/xml), read 2026-12-29
   - «või sel ajal hinda suurendada, ilma et teisel lepingupoolel oleks sel juhul õigust lepingut lõpetada, välja arvatud siis, kui tegemist on hinna indekseerimise õiguspäraste tingimustega»
-- Digital content or services supplied over time may be changed beyond what conformity requires only if the contract allows it for a valid reason, at no extra cost and with clear notice; a negative change gives a free 30-day exit. `europe/ee/volaoigusseadus-vos/§-62¹⁹`
+- You may change continuing digital content or services beyond keeping them conforming only if the contract allows it for a valid reason, free of charge, with clear notice. A change that more than slightly harms access or use gives a free 30-day exit, unless the old version stays available. `europe/ee/volaoigusseadus-vos/§-62¹⁹`
   - Who: B2C digital content and services.
   - Law: Võlaõigusseadus (VÕS), § 62¹⁹ · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026017/xml), read 2026-12-29
   - «Sel juhul on tarbijal õigus leping tasuta üles öelda 30 päeva jooksul alates teavituse saamisest»
+  - Note: For a harmful change the notice must come on a durable medium a reasonable time in advance (§ 62¹⁹(1) p 4).
 
 ## price-reduction
 
@@ -302,6 +380,14 @@ Authorities: [Andmekaitse Inspektsioon (Data Protection Inspectorate)](https://w
   - Who: Traders.
   - Law: Tarbijakaitseseadus (TKS), § 74¹ · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026039/xml), read 2026-12-29
   - «Võlaõigusseaduse § 42 lõikes 3 sätestatud ebamõistlikult kahjustava tüüptingimuse kasutamise eest»
+- Void standard terms also include: the trader alone may end the contract without reason; it keeps money for services not yet given when it ends the contract; an unreasonably high penalty; unreasonably high advance payment before performing. `europe/ee/volaoigusseadus-vos/§-42(3)-p-5-21-29-30`
+  - Who: Standard terms with consumers.
+  - Law: Võlaõigusseadus (VÕS), § 42(3) p 5, 21, 29-30 · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026017/xml), read 2026-12-29
+  - «antakse tingimuse kasutajale õigus lõpetada leping põhjust avaldamata, kui samasugust õigust ei anta teisele lepingupoolele;»
+- A standard term is void if silence or an act counts as the consumer’s declaration, unless the trader undertakes to tell them separately what it means and gives reasonable time to confirm. `europe/ee/volaoigusseadus-vos/§-42(3)-p-37`
+  - Who: Standard terms with consumers, e.g. accepting new prices by continuing to use.
+  - Law: Võlaõigusseadus (VÕS), § 42(3) p 37 · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026017/xml), read 2026-12-29
+  - «nähakse ette, et teatud teo tegemisel või tegemata jätmisel loetakse lepingupoole tahteavaldus tehtuks või tegemata jäetuks»
 
 ## guarantee
 
@@ -325,26 +411,39 @@ Authorities: [Andmekaitse Inspektsioon (Data Protection Inspectorate)](https://w
   - Who: B2C digital content and services.
   - Law: Võlaõigusseadus (VÕS), § 62¹²(2)-(3) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026017/xml), read 2026-12-29
   - «eeldatakse, et ühe aasta jooksul alates tarbijale digitaalse sisu üleandmisest või digitaalse teenuse osutamisest ilmnenud lepingutingimustele mittevastavus oli olemas»
+- If digital content or a service is faulty the consumer may demand a free fix within a reasonable time, then a price cut or termination (termination for paid supply only if the fault is not minor, which is presumed). Refunds are due within 14 days. `europe/ee/volaoigusseadus-vos/§-62¹⁴-§-62¹⁷`
+  - Who: B2C digital content and services.
+  - Law: Võlaõigusseadus (VÕS), § 62¹⁴, § 62¹⁷ · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026017/xml), read 2026-12-29
+  - «Ettevõtja teeb tarbijale hinna alandamisest või lepingu lõpetamisest tuleneva tagasimakse viivitamata, kuid hiljemalt 14 päeva möödumisel hinna alandamisest või lepingu lõpetamisest.»
+- **Not read.** Repair directive 2024/1799 (due 31 July 2026): no transposition is in the law of obligations in force or in its published future versions. A government draft is reported by a non-official page only; look for it in eelnoud.valitsus.ee. Tried: [1](https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX%3A32024L1799); [2](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026020/xml).
 
 ## unfair-practices
 
-- Misleading commercial practices include unfounded sustainability labels, and the 2026 amendments add rules on environmental claims; a label must rest on a certification scheme or public authority. `europe/ee/tarbijakaitseseadus-tks/§-16(8)-p-3¹`
+- Always banned: a sustainability label without a certification scheme or public authority; generic environmental claims without proven excellent performance; claims about a whole product or business that hold for only part; claiming neutral or positive climate impact based on emission offsets. `europe/ee/tarbijakaitseseadus-tks/§-16(8)-p-3¹`
   - Who: B2C marketing.
   - Law: Tarbijakaitseseadus (TKS), § 16(8) p 3¹ · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026039/xml), read 2026-12-29
   - «sellise kestlikkusmärgise kasutamine, mis ei põhine sertifitseerimisskeemil või mida ei ole kehtestanud avaliku sektori asutus;»
-  - Note: Amendment in force 27 September 2026.
+  - Note: Directive 2024/825 rules in this Act apply from 27 September 2026. Also see § 16(4) p 4 on claims about future performance.
 - Using a misleading or aggressive practice is a misdemeanour: up to 300 fine units (EUR 8 each) for persons, EUR 400,000 for legal persons; large-scale or EU-wide cases up to 4 % of turnover. `europe/ee/tarbijakaitseseadus-tks/§-70`
   - Who: Traders.
   - Law: Tarbijakaitseseadus (TKS), § 70 · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026039/xml), read 2026-12-29
   - «karistatakse rahatrahviga kuni neli protsenti juriidilise isiku majandus- ja kutsetegevusega seotud eelneva majandusaasta käibest, või kui see teave ei ole kättesaadav, siis rahatrahviga kuni kaks miljonit eurot.»
-- Advertising of healthcare services, including assisted reproduction, is banned, also for foreign providers targeting Estonia. `europe/ee/reklaamiseadus-reks/§-22(1)-(1¹)`
-  - Who: Clinics, health apps offering healthcare services.
+- Advertising healthcare services is banned, also for foreign providers targeting Estonia. Not advertising: the provider’s name, hours, location and specialty, staff names, degrees and contacts, the list of services and the price list. `europe/ee/reklaamiseadus-reks/§-22(1)-(1¹)`
+  - Who: Clinics, physiotherapy and health apps offering healthcare services.
   - Law: Reklaamiseadus (RekS), § 22(1)-(1¹) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/106032026008/xml), read 2026-12-29
   - «Tervishoiuteenuse, sealhulgas kunstliku viljastamise reklaam on keelatud.»
+- Banned: claiming reviews come from real users or buyers without reasonable checks; submitting or commissioning fake reviews or endorsements, or manipulating them. When showing reviews, say whether and how you verify them. `europe/ee/tarbijakaitseseadus-tks/§-16(8)-p-25-26-§-17(4)`
+  - Who: B2C traders, apps and marketplaces.
+  - Law: Tarbijakaitseseadus (TKS), § 16(8) p 25-26, § 17(4) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026039/xml), read 2026-12-29
+  - «tõele mittevastava tarbija arvustuse või toetusavalduse esitamine või selle teisele isikule ülesandeks tegemine või tarbija arvustuse või tehtud toetusavalduse väärkasutamine»
+- Search results must disclose paid advertising or payment for a higher ranking. Where consumers search offers of several sellers, explain the main ranking parameters and their weight on a page reachable from the results. `europe/ee/tarbijakaitseseadus-tks/§-16(8)-p-11¹-§-17(2¹)`
+  - Who: Marketplaces, directories, booking apps.
+  - Law: Tarbijakaitseseadus (TKS), § 16(8) p 11¹, § 17(2¹) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026039/xml), read 2026-12-29
+  - «selgelt avalikustamata makstud reklaami või makset, mis on tehtud kauba või teenuse kõrgema koha saavutamiseks otsingutulemuste järjestuses;»
 
 ## complaints
 
-- The trader must answer a written consumer complaint in the same form within 15 days, or explain the delay and set a new reasonable date; no timely solution counts as refusal. `europe/ee/tarbijakaitseseadus-tks/§-24(5)-(8)`
+- Confirm receipt of a written or web-form complaint and answer in writing within 15 days, or explain the delay and set a new reasonable date. A refusal must give written reasons. No answer in time counts as refusal. `europe/ee/tarbijakaitseseadus-tks/§-24(5)-(8)`
   - Who: All traders.
   - Law: Tarbijakaitseseadus (TKS), § 24(5)-(8) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026039/xml), read 2026-12-29
   - «teavitama tarbija nõude rahuldamisest või kaebuse võimalikust lahendusest 15 päeva jooksul arvates kaebuse saamisest»
@@ -352,7 +451,7 @@ Authorities: [Andmekaitse Inspektsioon (Data Protection Inspectorate)](https://w
   - Who: All traders.
   - Law: Tarbijakaitseseadus (TKS), § 26(2)-(4) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026039/xml), read 2026-12-29
   - «Kaupleja teavitab tarbijat käesoleva seaduse alusel tunnustatud vaidluste kohtuvälise lahendamise üksusest, kelle poole tarbija võib pöörduda»
-- The Consumer Disputes Committee decides within 90 days of accepting a claim; the trader has 30 days to comply or is listed publicly as non-compliant. It may refuse disputes under EUR 50. `europe/ee/tarbijakaitseseadus-tks/§-56-§-60(1)-(4)-§-47(3)`
+- The Consumer Disputes Committee decides within 90 days of accepting a claim (longer if complex). The trader has 30 days from publication to comply or be listed. It may refuse claims under EUR 50 that matter to no one else and are not about performance or nullity. `europe/ee/tarbijakaitseseadus-tks/§-56-§-60(1)-(4)-§-47(3)`
   - Who: Consumers vs Estonian-established traders.
   - Law: Tarbijakaitseseadus (TKS), § 56, § 60(1), (4), § 47(3) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026039/xml), read 2026-12-29
   - «Komisjoni otsuse järgimiseks on kauplejal 30 päeva arvates selle Tarbijakaitse ja Tehnilise Järelevalve Ameti veebilehel avaldamise päevale järgnevast päevast»
@@ -363,11 +462,15 @@ Authorities: [Andmekaitse Inspektsioon (Data Protection Inspectorate)](https://w
   - Who: All traders selling to consumers.
   - Law: Tarbijakaitseseadus (TKS), § 4(3) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026039/xml), read 2026-12-29
   - «Tarbijale antav teave peab olema eesti keeles, kui tarbija ei ole nõustunud selle esitamisega mõnes muus keeles.»
-- Consumers have a right to information and service in Estonian; non-consumers have a right to Estonian information on properties and conditions of use. **[in force, changes 2027-01-01]** `europe/ee/keeleseadus/§-17(1)-(2)`
+- Consumers have a right to information and service in Estonian; non-consumers have a right to Estonian information on properties and conditions of use. `europe/ee/keeleseadus/§-17(1)-(2)`
   - Who: Traders.
   - Law: Keeleseadus, § 17(1)-(2) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/109072026014/xml), read 2026-12-29
   - «Kaupade ja teenuste tarbijal on õigus eestikeelsele teabele ja teenindamisele tarbijakaitseseaduse alusel.»
-  - Note: A new consolidated version of the Language Act takes effect 1 January 2027.
+  - Note: The version from 1 January 2027 changes other sections (translation memories, coercive payments), not §§ 17 and 19.
+- A consumer contract (and an employment contract) is concluded in Estonian unless the parties agree on another language. `europe/ee/keeleseadus/§-19`
+  - Who: Contracts where one side acts outside business; employment.
+  - Law: Keeleseadus, § 19 · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/109072026014/xml), read 2026-12-29
+  - «sõlmitakse eesti keeles, kui osapooled ei lepi kokku mõne muu keele kasutamises.»
 
 ## imprint
 
@@ -379,6 +482,10 @@ Authorities: [Andmekaitse Inspektsioon (Data Protection Inspectorate)](https://w
   - Who: Providers of domain, IP, communication or data-storage services.
   - Law: Infoühiskonna teenuse seadus (InfoTS), § 4¹(1), (6) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/111072026089/xml), read 2026-12-29
   - «määrab või nimetab Euroopa Liidus end esindama vähemalt ühe seadusliku esindaja, tagamaks kriminaalmenetluses elektrooniliste tõendite kogumist»
+- Failing the provider-information or commercial-communication rules is a misdemeanour: up to 300 fine units for a person, up to EUR 400,000 for a legal person. `europe/ee/infouhiskonna-teenuse-seadus/§-15`
+  - Who: Information society service providers.
+  - Law: Infoühiskonna teenuse seadus (InfoTS), § 15 · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/111072026089/xml), read 2026-12-29
+  - «teenuse osutaja kohta antavale teabele, kommertsteadaandele ja selle edastamisele sätestatud nõuetele mittevastava infoühiskonna teenuse osutamise eest»
 
 ## accessibility
 
@@ -401,7 +508,7 @@ Authorities: [Andmekaitse Inspektsioon (Data Protection Inspectorate)](https://w
 
 ## memberships
 
-- No national rule found. No special statute for gyms, clubs or courses. General rules apply: standard-terms list (VÕS § 42(3)), termination §§ 195-196, distance withdrawal and its leisure-date exception (§ 53(4)). Looked in: [1](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026017/xml), [2](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026039/xml)
+- No national rule found. No special statute for gyms, clubs or courses. General rules apply: standard-terms list (VÕS § 42(3)), termination §§ 195-196, distance withdrawal and its leisure-date exception (§ 53(4)). Looked in: [1](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026017/xml); [2](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026039/xml).
 
 ## sector-duties
 
@@ -413,10 +520,27 @@ Authorities: [Andmekaitse Inspektsioon (Data Protection Inspectorate)](https://w
   - Who: Intermediary services, online platforms.
   - Law: Infoühiskonna teenuse seadus (InfoTS), § 15³ · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/111072026089/xml), read 2026-12-29
   - «karistatakse rahatrahviga kuni kuus protsenti tema eelmise majandusaasta ülemaailmsest käibest.»
+- After a consumer ends a digital contract for non-supply or a fault, give back on request, free and in a common machine-readable format, the non-personal content they created, with listed exceptions. `europe/ee/volaoigusseadus-vos/§-62¹⁵(3)-(4)`
+  - Who: Apps and digital services.
+  - Law: Võlaõigusseadus (VÕS), § 62¹⁵(3)-(4) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026017/xml), read 2026-12-29
+  - «Tarbijal on õigus saada kõnealune digitaalne sisu tagasi tasuta, ettevõtjapoolsete takistusteta, mõistliku aja jooksul ning üldkasutatavas ja masinloetavas vormingus.»
+- When filming or recording in a public place in order to publish, telling people so they understand and can avoid it replaces consent, unless a law says otherwise. No notice is needed at public events where publication can be expected. `europe/ee/isikuandmete-kaitse-seadus-iks/§-11`
+  - Who: Events, sports sessions and venues in public places.
+  - Law: Isikuandmete kaitse seadus (IKS), § 11 · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/130062026052/xml), read 2026-12-29
+  - «asendab avalikus kohas avalikustamise eesmärgil toimuva heli- või pildimaterjalina jäädvustamise puhul andmesubjekti nõusolekut tema teavitamine»
+- Draft, not law: bill 947 SE would transpose the consumer credit directive 2023/2225 and extend credit rules to free «buy now, pay later», with creditworthiness checks and pre-contract information. First reading completed. **[proposal]** `europe/ee/volaoigusseaduse-ja-teiste/bill-page`
+  - Who: Sellers and lenders offering instalments or deferred payment.
+  - Law: Võlaõigusseaduse ja teiste seaduste muutmise seadus, 947 SE, bill page · [official text](https://www.riigikogu.ee/en/eelnoud/c6c7b921-db8f-4006-82a1-a14aa03a317f/volaoigusseaduse-ja-teiste-seaduste-muutmise-seadus-uue-tarbijakrediidi-direktiivi-ulevotmine/), read 2026-12-29
+  - «Olulise muudatusena laieneb tarbijakrediidi regulatsioon ka nn „osta nüüd, maksa hiljem“ ehk tasuta krediidilepingutele.»
+  - Note: The EU start date is 20 November 2026; the current law of obligations does not contain the new rules.
 
 ## ai
 
-- No national rule found. No national AI statute located; the EU AI Act applies directly. The Inspectorate has AI guidance pages. Proposed national implementing measures were not checked in the Riigikogu register. Looked in: [1](https://www.riigiteataja.ee/public-api/api/v1/akt/130062026052/xml), [2](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026039/xml), [3](https://www.aki.ee/kupsised)
+- The consumer authority TTJA says it will in future be a competent authority supervising AI systems. No national AI Act implementing law in force was found; the EU AI Act applies directly. **[proposal]** `europe/ee/ttja-guidance-page-on-ai-systems/regulator-web-page`
+  - Who: Providers and users of AI systems.
+  - Law: TTJA guidance page on AI systems, regulator web page · [authority](https://ttja.ee/ariklient/ohutus/tooted-teenused/tehisintellektisusteemid), read 2026-12-29
+  - «Tarbijakaitse ja Tehnilise Järelevalve Amet (TTJA) hakkab tulevikus täitma pädeva asutuse rolli tehisintellektisüsteemide järelevalves.»
+  - Note: Third-party trackers mention a draft artificial intelligence act of 2026; the draft itself was not read.
 
 ## consumer-sanctions
 
@@ -424,11 +548,11 @@ Authorities: [Andmekaitse Inspektsioon (Data Protection Inspectorate)](https://w
   - Who: Misdemeanours.
   - Law: Karistusseadustik (KarS), § 47(1)-(2) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/109072026028/xml), read 2026-12-29
   - «Trahviühik on rahatrahvi baassumma, mille suurus on 8 eurot.»
-- Breaching specified VÕS consumer duties (information, order button, withdrawal and others) is punishable with up to EUR 400,000, or 4 % of turnover for large-scale or EU-wide breaches. `europe/ee/tarbijakaitseseadus-tks/§-74²`
+- Breaking the listed VÕS duties (pre-contract information, order button, paid extras, confirmations, refund after withdrawal and others) costs a legal person up to EUR 400,000, or up to 4 % of turnover for large-scale or EU-wide cases; a natural person up to 300 fine units. `europe/ee/tarbijakaitseseadus-tks/§-74²`
   - Who: Traders.
   - Law: Tarbijakaitseseadus (TKS), § 74² · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026039/xml), read 2026-12-29
   - «karistatakse rahatrahviga kuni neli protsenti juriidilise isiku majandus- ja kutsetegevusega seotud eelneva majandusaasta käibest, või kui see teave ei ole kättesaadav»
-  - Note: § 74²(1) lists the covered VÕS provisions.
+  - Note: § 74²(1) lists the provisions; § 56⁴ (the withdrawal button) is not among them. Authority: TTJA.
 - Consumer collective representative actions (domestic and cross-border) exist; qualified entities include consumer associations and the consumer authority. `europe/ee/tarbijakaitseseadus-tks/§-60¹(2)-60²(5)`
   - Who: Traders.
   - Law: Tarbijakaitseseadus (TKS), § 60¹(2), 60²(5) · [official text](https://www.riigiteataja.ee/public-api/api/v1/akt/104122026039/xml), read 2026-12-29

@@ -159,7 +159,7 @@ Authorities: [Tietosuojavaltuutettu](https://tietosuoja.fi/) (data protection) Â
 
 ## deceased
 
-- No national rule found. The data protection act has no rule on the data of deceased persons. Looked in: [1](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2018/1050/fin@20261219)
+- No national rule found. The data protection act has no rule on the data of deceased persons. Looked in: [1](https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2018/1050/fin@20261219).
 
 ## privacy-sanctions
 

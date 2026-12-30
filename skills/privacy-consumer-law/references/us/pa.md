@@ -25,7 +25,7 @@ Authorities: [Pennsylvania Office of Attorney General, Bureau of Consumer Protec
 
 ## comprehensive-privacy
 
-- No national rule found. No comprehensive privacy act. HB 78 passed the House on 1 October 2025, reached second consideration in the Senate on 25 June 2026 and shows no passage; it is not in the lists of 2025 and 2026 acts. Looked in: [1](https://www.palegis.us/legislation/bills/2025/hb78), [2](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0), [3](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0)
+- No national rule found. No comprehensive privacy act. HB 78 passed the House on 1 October 2025, reached second consideration in the Senate on 25 June 2026 and shows no passage; it is not in the lists of 2025 and 2026 acts. Looked in: [1](https://www.palegis.us/legislation/bills/2025/hb78); [2](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0); [3](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0).
 
 ## sensitive-data
 
@@ -37,11 +37,11 @@ Authorities: [Pennsylvania Office of Attorney General, Bureau of Consumer Protec
 
 ## minors-privacy
 
-- No national rule found. No children's or teens' privacy statute in the 2025 and 2026 act lists; federal COPPA applies. Looked in: [1](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0), [2](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0)
+- No national rule found. No children's or teens' privacy statute in the 2025 and 2026 act lists; federal COPPA applies. Looked in: [1](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0); [2](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0).
 
 ## minors-online
 
-- No national rule found. No social media, app store, age verification or design code law enacted. HB 1430 (parental consent under 16), HB 1513 stayed in committee; SB 603 (porn age checks) got only first consideration on 28 September 2026. A 2026 school phone policy act (not about online services) was listed. Looked in: [1](https://www.palegis.us/legislation/bills/2025/hb1430), [2](https://www.palegis.us/legislation/bills/2025/sb603), [3](https://www.palegis.us/legislation/bills/2025/hb1513), [4](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0), [5](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0)
+- No national rule found. No social media, app store, age verification or design code law enacted. HB 1430 (parental consent under 16), HB 1513 stayed in committee; SB 603 (porn age checks) got only first consideration on 28 September 2026. A 2026 school phone policy act (not about online services) was listed. Looked in: [1](https://www.palegis.us/legislation/bills/2025/hb1430); [2](https://www.palegis.us/legislation/bills/2025/sb603); [3](https://www.palegis.us/legislation/bills/2025/hb1513); [4](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0); [5](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0).
 
 ## contract-capacity
 
@@ -57,15 +57,15 @@ Authorities: [Pennsylvania Office of Attorney General, Bureau of Consumer Protec
 
 ## biometrics
 
-- No national rule found. No biometric statute. The breach act's definition of personal information does not list biometric data. Looked in: [1](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2005&ActNum=0094.&SessInd=0&iFrame=true), [2](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0), [3](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0)
+- No national rule found. No biometric statute. The breach act's definition of personal information does not list biometric data. Looked in: [1](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2005&ActNum=0094.&SessInd=0&iFrame=true); [2](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0); [3](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0).
 
 ## assessments-officer
 
-- No national rule found. No duty for private businesses to do data protection assessments, appoint an officer or keep a written security program was found (the breach act's encryption and storage policy duties apply to entities handling data for the Commonwealth; insurers have their own code). Looked in: [1](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2005&ActNum=0094.&SessInd=0&iFrame=true), [2](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0), [3](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0)
+- No national rule found. No duty for private businesses to do data protection assessments, appoint an officer or keep a written security program was found (the breach act's encryption and storage policy duties apply to entities handling data for the Commonwealth; insurers have their own code). Looked in: [1](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2005&ActNum=0094.&SessInd=0&iFrame=true); [2](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0); [3](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0).
 
 ## opt-out-signals
 
-- No national rule found. No duty to honour browser opt-out signals; HB 78 did not become law. Looked in: [1](https://www.palegis.us/legislation/bills/2025/hb78), [2](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0), [3](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0)
+- No national rule found. No duty to honour browser opt-out signals; HB 78 did not become law. Looked in: [1](https://www.palegis.us/legislation/bills/2025/hb78); [2](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0); [3](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0).
 
 ## breach
 
@@ -73,10 +73,11 @@ Authorities: [Pennsylvania Office of Attorney General, Bureau of Consumer Protec
   - Who: Businesses and other entities
   - Law: Breach of Personal Information Notification Act (Act 94 of 2005, as amended 2022 and 2024), s.2 "Personal information" · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2005&ActNum=0094.&SessInd=0&iFrame=true), read 2026-12-29
   - «(iv) Medical information in the possession of a State agency or State agency contractor. (v) Health insurance information. (vi) A user name or e-mail address, in combination with a password or security question and answer»
-- Notify residents without unreasonable delay after determining that a breach occurred (no fixed number of days for businesses). `us/pa/breach-of-personal-information/s.3(a)`
+- After determining that a breach occurred, notify affected residents without unreasonable delay (no fixed number of days for businesses). A "breach" is unauthorised access and acquisition that causes, or is reasonably believed to cause, loss or injury. `us/pa/breach-of-personal-information/s.3(a)`
   - Who: Entities doing business in Pennsylvania
   - Law: Breach of Personal Information Notification Act (Act 94 of 2005, as amended 2022 and 2024), s.3(a) · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2005&ActNum=0094.&SessInd=0&iFrame=true), read 2026-12-29
   - «the notice shall be made without unreasonable delay.»
+  - Note: Entities complying with HIPAA/HITECH security rules are deemed compliant (s.5.3).
 - Notify the Attorney General at the same time when more than 500 residents are affected. `us/pa/breach-of-personal-information/s.3(c.1)`
   - Who: Entities notifying more than 500 residents
   - Law: Breach of Personal Information Notification Act (Act 94 of 2005, as amended 2022 and 2024), s.3(c.1) · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2005&ActNum=0094.&SessInd=0&iFrame=true), read 2026-12-29
@@ -89,6 +90,14 @@ Authorities: [Pennsylvania Office of Attorney General, Bureau of Consumer Protec
   - Who: Entities notifying under s.5 where SSN, bank account or licence number was accessed
   - Law: Breach of Personal Information Notification Act (Act 94 of 2005, as amended 2022 and 2024), s.5.4 · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2005&ActNum=0094.&SessInd=0&iFrame=true), read 2026-12-29
   - «Access to credit monitoring services for a period of 12 months following notification.»
+- A vendor holding data for another entity must tell that entity of a breach on discovering it; the entity decides and notifies. `us/pa/breach-of-personal-information/s.3(c)`
+  - Who: Vendors and processors
+  - Law: Breach of Personal Information Notification Act (Act 94 of 2005, as amended 2022 and 2024), s.3(c) · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2005&ActNum=0094.&SessInd=0&iFrame=true), read 2026-12-29
+  - «shall provide notice of any breach of the security of the system following discovery by the vendor to the entity»
+- "Personal information" and the duty to notify reach encrypted data too when the key or encryption is compromised. `us/pa/breach-of-personal-information/s.3(b)`
+  - Who: Entities holding encrypted data
+  - Law: Breach of Personal Information Notification Act (Act 94 of 2005, as amended 2022 and 2024), s.3(b) · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2005&ActNum=0094.&SessInd=0&iFrame=true), read 2026-12-29
+  - «if the security breach is linked to a breach of the security of the encryption»
 
 ## tracking-notice
 
@@ -108,16 +117,17 @@ Authorities: [Pennsylvania Office of Attorney General, Bureau of Consumer Protec
   - Who: Websites using third-party tracking
   - Law: Thompson v. C. & J. Clark America, Inc. (Pa. Super.), interpreting 18 Pa.C.S. 5704(4), No. 74 WDA 2026, 23 October 2026 · [**secondary source, law not read**](https://blogs.duanemorris.com/classactiondefense/2026/11/07/pennsylvania-superior-court-shoes-in-consent-framework-for-state-wiretap-claims/), read 2026-12-29
   - «Superior Court vacated a lower court’s grant of summary judgment to footwear retailer C. & J. Clark America, Inc.»
-  - Note: The opinion itself was not opened; this is a law firm's account. Precedential status and further appeal not checked.
+  - Note: The opinion (2026 PA Super 236) was not opened: the site that publishes it refused. This is a law firm's account; further appeal not checked.
 - Knowingly making a false or misleading statement in a privacy policy about use of personal information is a deceptive business practice offence. `us/pa/crimes-code-deceptive-business/18-Pa.C.S.-4107(a)(10)`
   - Who: Businesses
   - Law: Crimes Code, deceptive business practices, 18 Pa.C.S. 4107(a)(10) · [official text](https://www.palegis.us/statutes/consolidated/view-statute?txtType=HTM&ttl=18&div=0&chapter=41&iFrame=true), read 2026-12-29
   - «knowingly makes a false or misleading statement in a privacy policy, published on the Internet or otherwise distributed or published, regarding the use of personal information submitted by members of the public»
+  - Note: Subsection (a.1) grades other deceptive-practice offences by amount and leaves (a)(10) out of that scale.
 - *Opinion, not law.* Can a website rely on its privacy policy as consent to third-party tracking under the Pennsylvania wiretap act? Gerald L. Maatman, Jr. (Duane Morris LLP, 2026-11-07): After Thompson, merely using a website is not consent. A reasonably conspicuous policy disclosing third-party tracking can support implied consent, but the business must prove the link was conspicuous, which the record there did not. [Pennsylvania Superior Court Shoes In Consent Framework For State Wiretap Claims](https://blogs.duanemorris.com/classactiondefense/2026/11/07/pennsylvania-superior-court-shoes-in-consent-framework-for-state-wiretap-claims/)
 
 ## data-brokers
 
-- No national rule found. No data broker registration act in the 2025 and 2026 act lists. Looked in: [1](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0), [2](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0)
+- No national rule found. No data broker registration act in the 2025 and 2026 act lists. Looked in: [1](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0); [2](https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2026&sessInd=0).
 
 ## auto-renewal
 
@@ -157,6 +167,26 @@ Authorities: [Pennsylvania Office of Attorney General, Bureau of Consumer Protec
   - Who: Buyers of non-complying contracts
   - Law: Health Club Act (Act 87 of 1989), s.7, s.15(a) · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1989&ActNum=0087.&SessInd=0&iFrame=true), read 2026-12-29
   - «A health club contract which does not comply with this act shall be voidable at the option of the buyer.»
+- Extend the term for a closure of 30 days or less. If the club closes longer and offers no comparable club within 10 miles, the buyer may cancel and be refunded pro rata. `us/pa/health-club-act-act-87-of-1989/s.3(a)(3)-(4)`
+  - Who: Health clubs
+  - Law: Health Club Act (Act 87 of 1989), s.3(a)(3)-(4) · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1989&ActNum=0087.&SessInd=0&iFrame=true), read 2026-12-29
+  - «closes for more than 30 days and the health club fails to provide a comparable facility within ten miles»
+- A disability lasting under six months that stops use of a third or more of the facilities lets the buyer extend the term at no cost, verified by a physician. `us/pa/health-club-act-act-87-of-1989/s.3(a)(5)`
+  - Who: Health clubs
+  - Law: Health Club Act (Act 87 of 1989), s.3(a)(5) · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1989&ActNum=0087.&SessInd=0&iFrame=true), read 2026-12-29
+  - «permitting the buyer to extend the membership term of the contract at no additional cost»
+- The contract must be written, signed and a copy handed over at signing; until the buyer has a fully compliant signed copy, they may cancel at any time. `us/pa/health-club-act-act-87-of-1989/s.3(a)(11)-(d)`
+  - Who: Health clubs
+  - Law: Health Club Act (Act 87 of 1989), s.3(a)(11), (d) · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1989&ActNum=0087.&SessInd=0&iFrame=true), read 2026-12-29
+  - «provided the buyer with a signed copy of a contract written in full compliance with this section, the buyer may cancel»
+- Have a CPR-certified employee on the premises during opening hours (more than one if open over 8 hours a day and 5 days a week). Unstaffed hours are allowed only with the listed safety equipment and conditions. `us/pa/health-club-act-act-87-of-1989/s.14`
+  - Who: Health clubs
+  - Law: Health Club Act (Act 87 of 1989), s.14 · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1989&ActNum=0087.&SessInd=0&iFrame=true), read 2026-12-29
+  - «every health club shall employ and have on the health club's premises during the club's hours of operation a person who is trained and certified to administer CPR»
+- Failing to register, or to keep the required financial security, is a second-degree misdemeanor; other violations are unfair trade practices with private action. `us/pa/health-club-act-act-87-of-1989/s.15`
+  - Who: Health clubs
+  - Law: Health Club Act (Act 87 of 1989), s.15 · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1989&ActNum=0087.&SessInd=0&iFrame=true), read 2026-12-29
+  - «A health club that fails to register under section 17 commits a misdemeanor of the second degree.»
 
 ## cooling-off
 
@@ -164,10 +194,15 @@ Authorities: [Pennsylvania Office of Attorney General, Bureau of Consumer Protec
   - Who: Sales of $25 or more from contact at the buyer's residence, in person or by telephone
   - Law: Unfair Trade Practices and Consumer Protection Law (Act 387 of 1968), s.7(a) · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1968&ActNum=0387.&SessInd=0&iFrame=true), read 2026-12-29
   - «sold or contracted to be sold to a buyer, as a result of, or in connection with, a contact with or call on the buyer or resident at his residence either in person or by telephone»
+  - Note: The period does not start until the buyer is told of the right and given the cancellation forms. Waiver only for a bona fide emergency on residential property the buyer asked to have fixed.
 - Give a receipt or contract in the language of the sales talk and in English, with a three-day notice in bold 10 point and a cancellation form. `us/pa/unfair-trade-practices-and/s.7(b)`
   - Who: Home and telephone sellers
   - Law: Unfair Trade Practices and Consumer Protection Law (Act 387 of 1968), s.7(b) · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1968&ActNum=0387.&SessInd=0&iFrame=true), read 2026-12-29
   - «which is in the same language (Spanish, English, etc.) as that principally used in the oral sales presentation, and also in English»
+- After a cancellation notice, refund all payments, return traded-in goods and cancel any negotiable instrument within 10 business days. `us/pa/unfair-trade-practices-and/s.7(g)`
+  - Who: Home and telephone sellers (sales of $25 or more)
+  - Law: Unfair Trade Practices and Consumer Protection Law (Act 387 of 1968), s.7(g) · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1968&ActNum=0387.&SessInd=0&iFrame=true), read 2026-12-29
+  - «within ten business days after the receipt of such notice, seller shall»
 
 ## pricing
 
@@ -176,10 +211,11 @@ Authorities: [Pennsylvania Office of Attorney General, Bureau of Consumer Protec
   - Law: Unfair Trade Practices and Consumer Protection Law (Act 387 of 1968), s.2(4)(xi) · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1968&ActNum=0387.&SessInd=0&iFrame=true), read 2026-12-29
   - «Making false or misleading statements of fact concerning the reasons for, existence of, or amounts of price reductions;»
   - Note: No statute on total price or junk fees was found.
-- No unconscionably excessive price in the affected area; 20% above the previous seven-day average is prima facie evidence. Attorney General, civil penalty up to $10,000 per violation. `us/pa/price-gouging-act-act-133-of-2006/s.4(a)-(b)-s.5`
+- During a declared disaster emergency and 30 days after, no unconscionably excessive price in the affected area; 20% above the previous seven-day average is prima facie evidence. Attorney General; up to $10,000 per violation. `us/pa/price-gouging-act-act-133-of-2006/s.4(a)-(b)-s.5`
   - Who: Sellers in the chain of distribution during and 30 days after a Governor's disaster emergency
   - Law: Price Gouging Act (Act 133 of 2006), s.4(a)-(b), s.5 · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2006&ActNum=0133.&SessInd=0&iFrame=true), read 2026-12-29
   - «charge a price that exceeds an amount equal to or in excess of 20% of the average price at which the same or similar consumer goods or services were obtainable»
+  - Note: Not gouging if the rise comes substantially from added costs in the chain of distribution, or for sales under an approved tariff or rate.
 
 ## gift-cards
 
@@ -202,6 +238,7 @@ Authorities: [Pennsylvania Office of Attorney General, Bureau of Consumer Protec
   - Who: Telemarketers and sellers
   - Law: Telemarketer Registration Act (Act 147 of 1996, amended by Act 47 of 2026), s.5(a)(1)-(2) · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1996&ActNum=0147.&SessInd=0&iFrame=true), read 2026-12-29
   - «Initiating or causing to be initiated a telephone solicitation on a Sunday or after 7 p.m. or before 9 a.m.»
+  - Note: Legal holidays are also excluded (s.5(a)(10), added 2026).
 - No solicitation to numbers on the do-not-call list (residential, wireless or business); obtain lists quarterly. `us/pa/telemarketer-registration-act/s.5.2(a)-(b)`
   - Who: Telemarketers
   - Law: Telemarketer Registration Act (Act 147 of 1996, amended by Act 47 of 2026), s.5.2(a)-(b) · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1996&ActNum=0147.&SessInd=0&iFrame=true), read 2026-12-29
@@ -210,6 +247,30 @@ Authorities: [Pennsylvania Office of Attorney General, Bureau of Consumer Protec
   - Who: Telemarketers not exempt under s.3(b.1) (retail businesses of two years and licensed businesses are exempt)
   - Law: Telemarketer Registration Act (Act 147 of 1996, amended by Act 47 of 2026), s.3(a)-(b), s.4 · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1996&ActNum=0147.&SessInd=0&iFrame=true), read 2026-12-29
   - «shall be required to register with the Office of Attorney General at least 30 days prior to offering for sale consumer goods or services through any medium»
+- No telephone solicitation on a legal holiday. `us/pa/telemarketer-registration-act/s.5(a)(10)`
+  - Who: Sellers and telemarketers
+  - Law: Telemarketer Registration Act (Act 147 of 1996, amended by Act 47 of 2026), s.5(a)(10) · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1996&ActNum=0147.&SessInd=0&iFrame=true), read 2026-12-29
+  - «Initiating or causing to be initiated a telephone solicitation on a legal holiday.»
+- No robocall without prior express written consent (emergencies and statutory exemptions aside). `us/pa/telemarketer-registration-act/s.5(a)(11)`
+  - Who: Sellers and telemarketers
+  - Law: Telemarketer Registration Act (Act 147 of 1996, amended by Act 47 of 2026), s.5(a)(11) · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1996&ActNum=0147.&SessInd=0&iFrame=true), read 2026-12-29
+  - «to any residential, business or wireless telephone line without the prior express written consent of a called party»
+- End a solicitation call or message when the person indicates they want it ended; say at first contact why you are calling, who you are and what you sell. `us/pa/telemarketer-registration-act/s.5(a)(5)-(8)`
+  - Who: Sellers and telemarketers
+  - Law: Telemarketer Registration Act (Act 147 of 1996, amended by Act 47 of 2026), s.5(a)(5), (8) · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1996&ActNum=0147.&SessInd=0&iFrame=true), read 2026-12-29
+  - «Failing to end a telephone solicitation when a called party indicates the called party wants to end the call or message.»
+- A sale made by telephone solicitation needs a written contract signed by the consumer, unless an exception applies (such as a disclosed full-refund policy or a catalogue sale). `us/pa/telemarketer-registration-act/s.5(a)(7)-(d)`
+  - Who: Sellers and telemarketers
+  - Law: Telemarketer Registration Act (Act 147 of 1996, amended by Act 47 of 2026), s.5(a)(7), (d) · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1996&ActNum=0147.&SessInd=0&iFrame=true), read 2026-12-29
+  - «Failing to reduce any sale of consumer goods or services made during a telephone solicitation to a written contract and obtaining the consumer's signature»
+- Robocalls must offer a key-press or voice opt-out at the start, within two seconds of naming the caller and the seller, usable throughout the call; no written consent may be required to opt out. `us/pa/telemarketer-registration-act/s.5.2(l)`
+  - Who: Telemarketers using robocalls
+  - Law: Telemarketer Registration Act (Act 147 of 1996, amended by Act 47 of 2026), s.5.2(l) · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1996&ActNum=0147.&SessInd=0&iFrame=true), read 2026-12-30
+  - «Immediate opt out shall be available through an automated, interactive voice-activated or key-press-activated opt-out mechanism»
+- Prior express written consent to sales calls or texts must name the number, clearly disclose the consent (including robocalls and texts), say it is not a condition of purchase, and be signed (electronic allowed). `us/pa/telemarketer-registration-act/s.2-"Prior-express-written-consent"`
+  - Who: Sellers relying on consent to call or text
+  - Law: Telemarketer Registration Act (Act 147 of 1996, amended by Act 47 of 2026), s.2 "Prior express written consent" · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1996&ActNum=0147.&SessInd=0&iFrame=true), read 2026-12-30
+  - «States that the consent is not a condition of purchasing property or consumer goods or services.»
 
 ## consumer-act
 
@@ -225,6 +286,28 @@ Authorities: [Pennsylvania Office of Attorney General, Bureau of Consumer Protec
   - Who: Buyers and lessees for personal, family or household use with ascertainable loss
   - Law: Unfair Trade Practices and Consumer Protection Law (Act 387 of 1968), s.9.2(a) · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1968&ActNum=0387.&SessInd=0&iFrame=true), read 2026-12-29
   - «may bring a private action to recover actual damages or one hundred dollars ($100), whichever is greater. The court may, in its discretion, award up to three times the actual damages sustained»
+  - Note: Only purchases or leases primarily for personal, family or household purposes.
+- Do not claim that goods or services have approval, characteristics, uses, benefits or quantities they do not have. `us/pa/unfair-trade-practices-and/s.2(4)(v)`
+  - Who: Any trade or commerce
+  - Law: Unfair Trade Practices and Consumer Protection Law (Act 387 of 1968), s.2(4)(v) · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1968&ActNum=0387.&SessInd=0&iFrame=true), read 2026-12-29
+  - «Representing that goods or services have sponsorship, approval, characteristics, ingredients, uses, benefits or quantities that they do not have»
+- Do not advertise goods or services you do not intend to sell as advertised. `us/pa/unfair-trade-practices-and/s.2(4)(ix)`
+  - Who: Any trade or commerce
+  - Law: Unfair Trade Practices and Consumer Protection Law (Act 387 of 1968), s.2(4)(ix) · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1968&ActNum=0387.&SessInd=0&iFrame=true), read 2026-12-29
+  - «Advertising goods or services with intent not to sell them as advertised»
+- Honour every written guarantee or warranty given before, at or after the sale. `us/pa/unfair-trade-practices-and/s.2(4)(xiv)`
+  - Who: Any trade or commerce
+  - Law: Unfair Trade Practices and Consumer Protection Law (Act 387 of 1968), s.2(4)(xiv) · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1968&ActNum=0387.&SessInd=0&iFrame=true), read 2026-12-29
+  - «Failing to comply with the terms of any written guarantee or warranty given to the buyer at, prior to or after a contract»
+- Online marketplaces must collect and verify (within 10 days) high-volume sellers' bank account, contact and tax details, ask at least yearly for updates, and suspend sellers that do not certify after a second notice. `us/pa/unfair-trade-practices-and/s.9.4(a)-(e)`
+  - Who: Online marketplaces; sellers with 200+ sales and $5,000+ over 12 months
+  - Law: Unfair Trade Practices and Consumer Protection Law (Act 387 of 1968), s.9.4(a)-(e) · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1968&ActNum=0387.&SessInd=0&iFrame=true), read 2026-12-30
+  - «the online marketplace shall suspend the future sales activity of the high-volume third-party seller until the high-volume third-party seller complies with subsection (b)(2)»
+- For sellers with $20,000+ a year, show buyers the seller's identity, address and contact in the order confirmation and transaction history, with a reporting mechanism on each product listing. `us/pa/unfair-trade-practices-and/s.9.4(h)-(l)`
+  - Who: Online marketplaces and their larger third-party sellers
+  - Law: Unfair Trade Practices and Consumer Protection Law (Act 387 of 1968), s.9.4(h)-(l) · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1968&ActNum=0387.&SessInd=0&iFrame=true), read 2026-12-30
+  - «disclose to a consumer on each product listing of a high-volume third-party seller a reporting mechanism that allows for electronic and telephonic reporting»
+  - Note: Partial disclosure is allowed for home addresses and personal phone numbers (s.9.4(j)). Civil penalty up to $1,000 per violation (s.9.4(o)).
 
 ## ai
 
@@ -232,6 +315,7 @@ Authorities: [Pennsylvania Office of Attorney General, Bureau of Consumer Protec
   - Who: Advertisers
   - Law: Artificial Intelligence Deceptive Advertising Act (Act 99 of 2026), s.4(a)-(b), s.6 · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2026&ActNum=0099.&SessInd=0&iFrame=true), read 2026-12-29
   - «A disclosure under this section must state that the advertisement contains content that was modified or generated using artificial intelligence.»
+  - Note: Signed 22 October 2026; in force since 21 December 2026.
 - Attorney General or district attorney enforce; civil fine up to $3,000 plus fees. `us/pa/artificial-intelligence/s.5`
   - Who: Violators
   - Law: Artificial Intelligence Deceptive Advertising Act (Act 99 of 2026), s.5 · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2026&ActNum=0099.&SessInd=0&iFrame=true), read 2026-12-29
@@ -240,3 +324,4 @@ Authorities: [Pennsylvania Office of Attorney General, Bureau of Consumer Protec
   - Who: Persons creating forged likenesses to defraud or injure
   - Law: Crimes Code, digital forgery (Act 35 of 2025), 18 Pa.C.S. 4101.1 · [official text](https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2025&ActNum=0035.&SessInd=0&iFrame=true), read 2026-12-29
   - «generates or creates and distributes a forged digital likeness as genuine»
+  - Note: Also excepted: constitutionally protected activity; affirmative defence if reasonable steps warned that the likeness was not genuine.

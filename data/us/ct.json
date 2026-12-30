@@ -1,7 +1,7 @@
 {
  "id": "ct",
  "name": "Connecticut",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "authorities": [
   {
    "role": "attorney general (privacy and consumer protection)",
@@ -19,7 +19,7 @@
   "No targeted ads and no sale for known 13 to 17 year olds, even with consent.",
   "Total advertised prices must include mandatory fees; annual auto-renewal reminders; health clubs have licence, guaranty fund and 24-month maximum.",
   "Recording a phone call needs all-party consent or notice (civil law); telemarketing texts need prior express written consent.",
-  "2026 acts add AI companion rules (2027), surveillance pricing limits, a data broker registry and limits on algorithmic feeds for under-18s (2028)."
+  "2026 acts: sale of precise location banned; AI companion rules (2027); data broker registry; surveillance pricing ban (July 2027); strict defaults for under-18s on social feeds (2028)."
  ],
  "entries": [
   {
@@ -60,7 +60,7 @@
   },
   {
    "topic": "comprehensive-privacy",
-   "rule": "Exempt: state bodies, nonprofits, higher education, HIPAA covered entities and business associates, insurers, air carriers, certain banks and securities firms, among others. The consumer health rules of 42-526 have a narrower exemption list.",
+   "rule": "Exempt: state bodies, nonprofits, political committees, higher education, HIPAA covered entities and business associates, insurers, air carriers, certain banks and securities firms, among others. The consumer health rules of 42-526 have a narrower exemption list.",
    "applies_to": "Exempt entities",
    "law": "Connecticut Data Privacy Act, Conn. Gen. Stat. 42-515 to 42-526",
    "article": "42-517(a)",
@@ -69,7 +69,7 @@
    "url": "https://www.cga.ct.gov/2026/sup/chap_743jj.htm",
    "quote": "(3) nonprofit organization; (4) candidate committee, national committee, party committee or political committee, as such terms are defined in section 9-601; (5) institution of higher education",
    "read": "2026-12-29",
-   "note": "Employees and B2B contacts are outside the definition of consumer (42-515)."
+   "note": "Employees and B2B contacts are outside the definition of consumer (42-515). 42-517(b) also exempts data: HIPAA protected health information and research data, consumer-report data under FCRA, GLBA, driver records, FERPA records, and job applicant, staff, emergency contact and benefits data."
   },
   {
    "topic": "comprehensive-privacy",
@@ -81,7 +81,8 @@
    "source": "official",
    "url": "https://www.cga.ct.gov/2026/sup/chap_743jj.htm",
    "quote": "A controller shall respond to the consumer without undue delay, but not later than forty-five days after receipt of the request. The controller may extend the response period by forty-five additional days when reasonably necessary",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "An appeal must be decided within 60 days. One free reply per 12 months. A reply never discloses Social Security, licence, account or biometric values themselves."
   },
   {
    "topic": "comprehensive-privacy",
@@ -109,7 +110,7 @@
   },
   {
    "topic": "sensitive-data",
-   "rule": "Sensitive data includes health condition or treatment, disability, sex life, transgender or nonbinary status, genetic or biometric data, child data, precise geolocation, neural data, financial account or card credentials and government ID numbers.",
+   "rule": "Sensitive data includes race or ethnicity, religion, health, sex life or sexual orientation, nonbinary or transgender status, citizenship or immigration, genetic or biometric data, child data, crime-victim status, precise geolocation, neural data, financial account credentials and government ID numbers.",
    "applies_to": "Controllers",
    "law": "Connecticut Data Privacy Act, Conn. Gen. Stat. 42-515 to 42-526",
    "article": "42-515(39)",
@@ -142,7 +143,8 @@
    "source": "official",
    "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00064-R00SB-00004-PA.PDF",
    "quote": "not process the personal data of a consumer for purposes of targeted advertising, or sell the consumer's personal data, under circumstances where a controller has actual knowledge, or wilfully disregards, that the con sumer is at least thirteen years of age but younger than eighteen years of age",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "The ban on 13-17s came with PA 25-113 s.9 (in force 1 July 2026) and is repeated in PA 26-64 s.14. No consent exception. Under 13: COPPA. Targeted advertising does not include ads based on the controller's own sites or apps, on the current search or visit, or sent on request, nor ad measurement (42-515(40)). Sharing with processors, affiliates or at the consumer's direction is not a sale (42-515(38))."
   },
   {
    "topic": "minors-privacy",
@@ -170,7 +172,7 @@
   },
   {
    "topic": "minors-online",
-   "rule": "Unpublish a minor's account within 15 business days and delete it within 45 business days of a request; under 16, a parent may ask.",
+   "rule": "Unpublish a minor's account within 15 business days and delete it within 45 business days of a request (one 45-day extension with notice); under 16, the parent asks. Describe how to request in the privacy notice; never require a parent to open an account.",
    "applies_to": "Social media platforms",
    "law": "Conn. Gen. Stat. 42-528 (minors' social media accounts)",
    "article": "42-528(b)",
@@ -178,7 +180,8 @@
    "source": "official",
    "url": "https://www.cga.ct.gov/2026/sup/chap_743jj.htm",
    "quote": "Not later than fifteen business days after a social media platform receives a request from a minor or, if the minor is younger than sixteen years of age, from such minor's parent or legal guardian to unpublish",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Email-only services, news, games, commerce and school platforms are outside the definition of social media platform."
   },
   {
    "topic": "minors-online",
@@ -221,16 +224,16 @@
   },
   {
    "topic": "biometrics",
-   "rule": "Facial recognition on premises may match only against a database the business keeps itself; post signs at entrances linking a facial recognition policy with Attorney General contact details.",
+   "rule": "Facial recognition on premises for security or fraud may match only against a database the business keeps itself, with entrance signs linking its policy and Attorney General contacts. Not required for a consumer who consented to it in a commercial transaction.",
    "applies_to": "Controllers using facial recognition on premises for security or fraud",
    "law": "Connecticut Data Privacy Act, Conn. Gen. Stat. 42-515 to 42-526",
-   "article": "P.A. 26-64, amending 42-524(f)",
+   "article": "P.A. 26-100 s.45, amending 42-524 (replaces P.A. 26-64 s.16)",
    "status": "in force",
    "source": "official",
-   "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00064-R00SB-00004-PA.PDF",
+   "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00100-R00HB-05222-PA.PDF",
    "quote": "(i) Exclusively use such facial recognition technology to match still images or video to a database maintained exclusively by such controller",
    "read": "2026-12-29",
-   "note": "Effective 1 October 2026."
+   "note": "PA 26-64 s.16 was repealed and re-enacted with the consent exception."
   },
   {
    "topic": "assessments-officer",
@@ -242,7 +245,8 @@
    "source": "official",
    "url": "https://www.cga.ct.gov/2026/sup/chap_743jj.htm",
    "quote": "For the purposes of this section, processing that presents a heightened risk of harm to a consumer includes: (1) The processing of personal data for the purposes of targeted advertising; (2) the sale of personal data",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Impact assessments for profiling apply to processing created or generated on or after 1 August 2026."
   },
   {
    "topic": "assessments-officer",
@@ -290,7 +294,8 @@
    "source": "official",
    "url": "https://www.cga.ct.gov/current/pub/chap_669.htm",
    "quote": "(ix) biometric information consisting of data generated by electronic measurements of an individual's unique physical characteristics used to authenticate or ascertain the individual's identity",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Also covered: passport and military ID numbers and IRS identity protection PINs. Encrypted or otherwise unreadable data is not personal information here."
   },
   {
    "topic": "breach",
@@ -338,7 +343,8 @@
    "source": "official",
    "url": "https://www.cga.ct.gov/current/pub/chap_925.htm",
    "quote": "No person shall use any instrument, device or equipment to record an oral private telephonic communication unless the use of such instrument, device or equipment (1) is preceded by consent of all parties",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Exceptions include recording calls that carry threats or extortion, or that come repeatedly or at very inconvenient hours."
   },
   {
    "topic": "tracking-notice",
@@ -354,6 +360,30 @@
    "note": "Whether these provisions reach website tracking tools was not found decided in any text opened."
   },
   {
+   "topic": "tracking-notice",
+   "rule": "Before a device with a camera or microphone is switched on, the first set-up must show the legal warning word for word and eight facts, such as what is recorded, who may receive it and how it is turned on, and must let the person refuse the camera or microphone unless the device would be useless.",
+   "applies_to": "Makers of internet-connected home appliances, televisions and toys with a camera or microphone, and partners that receive the recordings",
+   "law": "Conn. Gen. Stat. 42-531 (connected devices), P.A. 25-44 s.2",
+   "article": "42-531(b)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.cga.ct.gov/2026/sup/chap_743jj.htm",
+   "quote": "This device transmits audio and/or video back to the manufacturer and/or a third party and which may be recorded.",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "Recordings from the camera or microphone may be used or sold for targeted advertising only if the first owner opts in; what they collect must be kept secure. A violation is an unfair or deceptive trade practice.",
+   "applies_to": "Makers of internet-connected home appliances, televisions and toys with a camera or microphone, and partners that receive the recordings",
+   "law": "Conn. Gen. Stat. 42-531 (connected devices), P.A. 25-44 s.2",
+   "article": "42-531(c), (d), (g)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.cga.ct.gov/2026/sup/chap_743jj.htm",
+   "quote": "unless the initial consumer opts in to such use or sale for such purposes",
+   "read": "2026-12-30"
+  },
+  {
    "topic": "data-brokers",
    "rule": "From 1 January 2027 no sale or licence of brokered data without registration with the Department of Consumer Protection; initial and renewal fee $2,500 each year. Businesses dealing with their own customers' data are exempt (s.7).",
    "applies_to": "Data brokers: businesses selling or licensing brokered personal data",
@@ -363,7 +393,8 @@
    "source": "official",
    "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00064-R00SB-00004-PA.PDF",
    "quote": "no data broker shall sell or license brokered personal data in this state on or after January 1, 2027, unless the data broker is actively registered with the Department of Consumer Protection",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "PA 26-100 ss.39-43 changed definitions, exemptions and penalty ($200 per consumer for some violations); the registration duty stands. "
   },
   {
    "topic": "data-brokers",
@@ -375,7 +406,21 @@
    "source": "official",
    "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00064-R00SB-00004-PA.PDF",
    "quote": "Not later than July 1, 2028, the Commissioner of Consumer Protection shall establish an accessible deletion mechanism program",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Section 5 was restated by PA 26-100 s.40; the 1 July 2028 date is unchanged."
+  },
+  {
+   "topic": "data-brokers",
+   "rule": "From 1 October 2028 each registered data broker checks the state deletion mechanism at least every 45 days and deletes matching data, with listed exceptions. From 2031 it needs an independent audit every three years.",
+   "applies_to": "Registered data brokers",
+   "law": "Public Act 26-64 (S.B. 4), data brokers",
+   "article": "s.5(c)-(d), restated by P.A. 26-100 s.40",
+   "status": "adopted, applies 2028-10-01",
+   "source": "official",
+   "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00100-R00HB-05222-PA.PDF",
+   "quote": "access the accessible deletion mechanism at least once every forty-five days",
+   "read": "2026-12-30",
+   "note": "Exceptions include legal duties, legal claims, services the consumer asked for, contracts, security and fraud, and internal operations."
   },
   {
    "topic": "auto-renewal",
@@ -387,7 +432,8 @@
    "source": "official",
    "url": "https://www.cga.ct.gov/2026/sup/chap_742d.htm",
    "quote": "shall charge the consumer's credit card, debit card or third-party payment account for any automatic renewal or continuous consumer services, regardless of whether such renewal or continuous consumer services are offered or provided at a promotional or discounted price, unless such business has obtained such consumer's affirmative consent",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Excluded too: services regulated by the PURA, FCC or FERC and local franchises. Applies to agreements entered into or amended on or after 1 October 2023."
   },
   {
    "topic": "auto-renewal",
@@ -471,7 +517,8 @@
    "source": "official",
    "url": "https://www.cga.ct.gov/current/pub/chap_420.htm",
    "quote": "No health club contract shall have a term for a period longer than twenty-four months.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Each contract has the prices of all contracts printed on it."
   },
   {
    "topic": "memberships",
@@ -519,7 +566,8 @@
    "source": "official",
    "url": "https://www.cga.ct.gov/2026/sup/chap_740.htm",
    "quote": "including courses of instruction or training regardless of the purpose for which they are taken",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Also excluded: sales of 25 dollars or less (except magazines), personal emergencies with a signed waiver, and some home party plans."
   },
   {
    "topic": "cooling-off",
@@ -559,27 +607,29 @@
   },
   {
    "topic": "pricing",
-   "rule": "Online prices raised by a price setting device using the consumer's personal data must carry the notice \"THIS PRICE WAS INCREASED BY A PRICE SETTING DEVICE USING YOUR PERSONAL DATA\". Effective 1 October 2026.",
-   "applies_to": "Persons doing business in the state using personal-data price setting online (discounts excluded)",
-   "law": "Public Act 26-64 (S.B. 4), surveillance pricing",
+   "rule": "From 1 July 2027, an online price raised by surveillance pricing must carry \"THIS PRICE WAS INCREASED USING YOUR PERSONAL DATA\" and tell consumers their rights. Not needed at the normal public market price.",
+   "applies_to": "Persons doing business in the state (insurers and some credit decisions excluded)",
+   "law": "Public Act 26-130 (H.B. 5563), surveillance pricing",
    "article": "s.11(b)",
-   "status": "in force",
+   "status": "adopted, applies 2027-07-01",
    "source": "official",
-   "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00064-R00SB-00004-PA.PDF",
-   "quote": "shall include in such online advertisement, promotion, label, statement, display, image, offer or announcement the following disclosure",
-   "read": "2026-12-29"
+   "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00130-R00HB-05563-PA.PDF",
+   "quote": "THIS PRICE WAS INCREASED USING YOUR PERSONAL DATA",
+   "read": "2026-12-29",
+   "note": "Public Act 26-64 s.11 (due 1 October 2026) was repealed before it took effect by PA 26-100, whose own version was in turn repealed by PA 26-130."
   },
   {
    "topic": "pricing",
-   "rule": "Retailers and food delivery services may not set individual prices from personal data gathered by technology. Public uniform discounts and loyalty programmes are allowed. Attorney General only. Effective 1 October 2026.",
+   "rule": "From 1 July 2027, retailers and food delivery services may not set individual or group prices from personal data gathered by technology. Cost differences, public discounts open to all, broad groups and opt-in loyalty programmes are allowed. Attorney General only.",
    "applies_to": "Retail sellers of goods and third-party delivery services",
-   "law": "Public Act 26-64 (S.B. 4), surveillance pricing",
+   "law": "Public Act 26-130 (H.B. 5563), surveillance pricing",
    "article": "s.11(c), (e)",
-   "status": "in force",
+   "status": "adopted, applies 2027-07-01",
    "source": "official",
-   "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00064-R00SB-00004-PA.PDF",
-   "quote": "no retail seller or third -party delivery service doing business in the state shall engage in surveillance pricing",
-   "read": "2026-12-29"
+   "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00130-R00HB-05563-PA.PDF",
+   "quote": "delivery service doing business in the state shall engage in surveillance pricing",
+   "read": "2026-12-29",
+   "note": "Public Act 26-64 s.11 (due 1 October 2026) was repealed before it took effect by PA 26-100, whose own version was in turn repealed by PA 26-130."
   },
   {
    "topic": "pricing",
@@ -591,7 +641,33 @@
    "source": "official",
    "url": "https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00044-R00SB-00003-PA.PDF",
    "quote": "at an unconscionably excessive price at any location in an area which is the subject of any",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "The test compares with the price just before the emergency; a rise explained by the seller's added costs is not excessive."
+  },
+  {
+   "topic": "pricing",
+   "rule": "From 1 January 2027, a ticket's first displayed price is the total with all service charges, with the part that is service charges shown in dollars and less prominent than the total. It cannot rise until the purchase ends or times out. Only a reasonable delivery charge for a paper ticket may be added, if disclosed before purchase.",
+   "applies_to": "Anyone who advertises or facilitates the sale or resale of a ticket to an entertainment event; movies are not covered",
+   "law": "Conn. Gen. Stat. 53-289a, as amended by Public Act 26-100 (H.B. 5222)",
+   "article": "P.A. 26-100 s.32(d)(1), (3), (4)",
+   "status": "adopted, applies 2027-01-01",
+   "source": "official",
+   "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00100-R00HB-05222-PA.PDF",
+   "quote": "the displayed price shall not increase during the transaction period beginning when",
+   "read": "2026-12-30",
+   "note": "Dynamic pricing stays allowed between purchases, not during one. The text it replaces already asked for the total price in the ticket listing."
+  },
+  {
+   "topic": "pricing",
+   "rule": "From 1 January 2027, a resale site must say clearly that the ticket is a resale and may be priced differently from the organiser's.",
+   "applies_to": "Websites and platforms whose main purpose is reselling tickets",
+   "law": "Conn. Gen. Stat. 53-289a, as amended by Public Act 26-100 (H.B. 5222)",
+   "article": "P.A. 26-100 s.32(d)(2)",
+   "status": "adopted, applies 2027-01-01",
+   "source": "official",
+   "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00100-R00HB-05222-PA.PDF",
+   "quote": "that the ticket is a resale ticket that may be offered at a price that differs from the price of a ticket",
+   "read": "2026-12-30"
   },
   {
    "topic": "gift-cards",
@@ -615,7 +691,8 @@
    "source": "official",
    "url": "https://www.cga.ct.gov/current/pub/chap_743cc.htm",
    "quote": "the balance on the gift card is less than five dollars after such purchase, the person accepting the gift card as payment, if requested by the purchaser, shall provide the purchaser with a cash refund",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Excluded: general-use prepaid cards, paper-only certificates, loyalty cards given free, discounted or charity certificates, and sellers with no store in Connecticut."
   },
   {
    "topic": "marketing",
@@ -664,7 +741,8 @@
    "source": "official",
    "url": "https://www.cga.ct.gov/current/pub/chap_735a.htm",
    "quote": "may bring an action in the judicial district in which the plaintiff or defendant resides or has his principal place of business or is doing business, to recover actual damages.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "A private action must be brought within 3 years of the violation (42-110g(f))."
   },
   {
    "topic": "consumer-act",
@@ -677,6 +755,31 @@
    "url": "https://www.cga.ct.gov/current/pub/chap_735a.htm",
    "quote": "the Attorney General, upon petition to the court, may recover, on behalf of the state, a civil penalty of not more than five thousand dollars for each violation",
    "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "From 1 January 2027, if a live event is cancelled, refund the whole ticket price with service charges within thirty days, except a reasonable delivery charge for a paper ticket. Say so clearly before the purchase, in the form the Commissioner of Consumer Protection prescribes.",
+   "applies_to": "Anyone who sells or resells a ticket to a live entertainment event",
+   "law": "Conn. Gen. Stat. 53-289a, as amended by Public Act 26-100 (H.B. 5222)",
+   "article": "P.A. 26-100 s.32(e)",
+   "status": "adopted, applies 2027-01-01",
+   "source": "official",
+   "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00100-R00HB-05222-PA.PDF",
+   "quote": "not later than thirty days following cancellation of such live entertainment event",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "From 1 January 2027, a reseller must hold the ticket or have a written contract with the venue, and a ticket site's web address may not contain the name of the venue, event or artist, or one like it, without written consent.",
+   "applies_to": "Ticket resellers and ticket sites",
+   "law": "Public Act 26-100 (H.B. 5222), ticket sales",
+   "article": "ss.30(b), 31(b)",
+   "status": "adopted, applies 2027-01-01",
+   "source": "official",
+   "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00100-R00HB-05222-PA.PDF",
+   "quote": "Is in actual or constructive possession of the ticket",
+   "read": "2026-12-30",
+   "note": "Season ticket holders who do not resell as a business have a softer rule in s.30(b)(2)."
   },
   {
    "topic": "ai",
@@ -712,6 +815,204 @@
    "source": "official",
    "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF",
    "quote": "a deployer who, on or after October 1, 2027, deploys an automated employment-related decision technology to generate any output",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "No controller or third party may sell precise geolocation data, consent or not.",
+   "applies_to": "Controllers and third parties under the privacy act",
+   "law": "Public Act 26-64 (S.B. 4), amending 42-520",
+   "article": "s.14 (42-520(a)(3))",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00064-R00SB-00004-PA.PDF",
+   "quote": "No controller shall sell any consumer's precise geolocation data",
+   "read": "2026-12-29",
+   "note": "Effective 1 October 2026."
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Direct-to-consumer genetic testing companies need express consent before collecting, using or disclosing genetic data, and separate consent for transfers, new uses or keeping samples.",
+   "applies_to": "Direct-to-consumer genetic testing companies",
+   "law": "Public Act 26-64 (S.B. 4), genetic testing",
+   "article": "ss.17-19",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00064-R00SB-00004-PA.PDF",
+   "quote": "consumer's genetic data, obtain the consumer's express consent for such collection",
+   "read": "2026-12-29",
+   "note": "Effective 1 October 2026. Also: no disclosure of genetic data to the consumer's employer or to life, health or long-term care insurers; consumers can access and delete data, destroy samples and revoke research consent. Attorney General only."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Social media platforms must have an online safety center (help resources, reporting explanation) and a cyberbullying policy, by 1 October 2026.",
+   "applies_to": "Owners of social media platforms with users in the state",
+   "law": "Conn. Gen. Stat. 42-530 (P.A. 25-113)",
+   "article": "42-530(b)-(c)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.cga.ct.gov/2026/sup/chap_743jj.htm",
+   "quote": "shall incorporate an online safety center into the social media platform",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "minors-online",
+   "rule": "From 2028, by default for under-18s: one hour a day of personalised feed, no feed notifications 9 p.m. to 8 a.m., only connections can see or message them, sensitive content blocked. A parent can change this.",
+   "applies_to": "Covered platforms that recommend user content (not mainly sales)",
+   "law": "Public Act 26-15 (S.B. 5)",
+   "article": "s.39(d)",
+   "status": "adopted, applies 2028-01-01",
+   "source": "official",
+   "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF",
+   "quote": "limit the covered minor's access to any portion of such covered operator's covered p",
+   "read": "2026-12-29",
+   "note": "No court challenge found on 29 December 2026 (one search)."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "From 2028, show under-18s a full-screen health warning for 30 seconds at first use each day and again after three hours and each further hour.",
+   "applies_to": "Covered platforms that recommend user content",
+   "law": "Public Act 26-15 (S.B. 5)",
+   "article": "s.39(c)",
+   "status": "adopted, applies 2028-01-01",
+   "source": "official",
+   "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF",
+   "quote": "The Surgeon General has warned that while social media may have benefits for some young users",
+   "read": "2026-12-29",
+   "note": "Compelled warnings are challenged in other states; no case against this one was found."
+  },
+  {
+   "topic": "ai",
+   "rule": "Before a paid subscription starts or renews, disclose in writing any limits (tokens, images, transcription) and any right to cut or reduce features, and get written acceptance.",
+   "applies_to": "Makers of public generative AI systems with over 1 million monthly users who sell subscriptions",
+   "law": "Public Act 26-100 (H.B. 5222)",
+   "article": "s.46",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00100-R00HB-05222-PA.PDF",
+   "quote": "more than one million users per month, and (II) is publicly accessible to consumers for personal use",
+   "read": "2026-12-29",
+   "note": "Effective 1 October 2026. Replaces the wider PA 26-15 s.1, which was repealed. Attorney General only."
+  },
+  {
+   "topic": "ai",
+   "rule": "Put provenance data, hard to remove, in images, audio and video that your generative AI creates or materially changes. Business-to-business and game-only services are excluded.",
+   "applies_to": "Makers of public generative AI systems with over 1 million monthly users",
+   "law": "Public Act 26-15 (S.B. 5)",
+   "article": "s.15",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF",
+   "quote": "include provenance data in any audio, image or video content",
+   "read": "2026-12-29",
+   "note": "Effective 1 October 2026. Attorney General only."
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Safeguard any personal information you hold and destroy, erase or make it unreadable before disposal.",
+   "applies_to": "Anyone holding personal information of another person",
+   "law": "Conn. Gen. Stat. 42-471",
+   "article": "42-471(a)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.cga.ct.gov/current/pub/chap_743dd.htm",
+   "quote": "shall destroy, erase or make unreadable such data, computer files and documents prior to disposal",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "A person who suffered violence and proves the right to the vehicle can ask to cut the abuser's remote access. Act within two business days, without fees; tell the survivor at least three days before telling the abuser; keep the request confidential and dispose of it within ninety days.",
+   "applies_to": "Vehicle manufacturers, and those acting for them, that offer remote access to a vehicle, for example through an app",
+   "law": "Conn. Gen. Stat. 42-531a (connected vehicle services)",
+   "article": "42-531a(b)-(d)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.cga.ct.gov/2026/sup/chap_743jj.htm",
+   "quote": "Not later than two business days after a survivor submits a connected vehicle service request to a covered provider",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "auto-renewal",
+   "rule": "Before making a material change to an auto-renewal or continuous service, tell the consumer the change and how to cancel.",
+   "applies_to": "Businesses selling to residents with auto-renewal or continuous service",
+   "law": "Conn. Gen. Stat. 42-158ff (automatic renewal and continuous services, as amended by P.A. 25-44)",
+   "article": "42-158ff(b)(1)(D)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.cga.ct.gov/2026/sup/chap_742d.htm",
+   "quote": "If such business intends to make any material change in the terms of such automatic renewal provision or continuous services provision, such business discloses to the consumer",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Post prices and the three-day cancellation, disability and 25-mile moving terms where contracts are signed. For electronic-only contracts, give the cancellation and disability terms as a separate document that the consumer acknowledges.",
+   "applies_to": "Health clubs",
+   "law": "Conn. Gen. Stat. chapter 420 (health clubs)",
+   "article": "21a-219(c)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.cga.ct.gov/current/pub/chap_420.htm",
+   "quote": "Each health club shall post the prices and the three-day cancellation provisions, the disability provisions and the twenty-five mile moving provisions of all contracts in a conspicuous place",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "If you hold data you do not own, tell the owner or licensee of a breach immediately after discovering it.",
+   "applies_to": "Vendors and processors holding others' data",
+   "law": "Conn. Gen. Stat. 36a-701b (breach of security)",
+   "article": "36a-701b(c)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.cga.ct.gov/current/pub/chap_669.htm",
+   "quote": "shall notify the owner or licensee of the information of any breach of the security of the data immediately following its discovery",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "At the start of a sales call, ask whether the person wants to continue, end or be removed; end within 10 seconds when asked.",
+   "applies_to": "Telemarketers",
+   "law": "Conn. Gen. Stat. 42-284 to 42-289 (telemarketing)",
+   "article": "42-288a(e)-(f)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.cga.ct.gov/current/pub/chap_743m.htm",
+   "quote": "shall, at the beginning of such telephonic sales call, ask the consumer whether such consumer wishes to continue such telephonic sales call, end such telephonic sales call or be removed",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "A removal request means no further sales calls to any of that consumer's numbers, and no sale or sharing of their name, number or personal details.",
+   "applies_to": "Telemarketers",
+   "law": "Conn. Gen. Stat. 42-284 to 42-289 (telemarketing)",
+   "article": "42-288a(g)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.cga.ct.gov/current/pub/chap_743m.htm",
+   "quote": "refrain from making any additional telephonic sales calls to such consumer at any telephone number associated with such consumer",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Do not block or falsify caller ID.",
+   "applies_to": "Telemarketers",
+   "law": "Conn. Gen. Stat. 42-284 to 42-289 (telemarketing)",
+   "article": "42-288a(h)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.cga.ct.gov/current/pub/chap_743m.htm",
+   "quote": "No telemarketer may intentionally transmit inaccurate or misleading caller identification information.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Calling a number on the National Do Not Call Registry, or someone who asked not to be called, in breach of federal rules is also a Connecticut violation.",
+   "applies_to": "Telemarketers",
+   "law": "Conn. Gen. Stat. 42-284 to 42-289 (telemarketing)",
+   "article": "42-288a(b)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.cga.ct.gov/current/pub/chap_743m.htm",
+   "quote": "shall constitute a violation of sections 42-284 to 42-288b",
    "read": "2026-12-29"
   }
  ],

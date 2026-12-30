@@ -519,24 +519,32 @@
  "none_found": [
   {
    "topic": "opt-out-signals",
-   "looked_in": "Private copy of chapter 6-48.1",
+   "looked_in": [
+    "Private copy of chapter 6-48.1"
+   ],
    "note": "No duty to honour opt-out preference signals in that copy; 2026 amendments not checked."
   },
   {
    "topic": "minors-online",
-   "looked_in": "ACLU of Rhode Island page on S 2968, H 7746 and H 7953; web search for app store and age verification acts of 2026",
+   "looked_in": [
+    "ACLU of Rhode Island page on S 2968, H 7746 and H 7953; web search for app store and age verification acts of 2026"
+   ],
    "note": "The 2026 social media age bills died in committee; no app store or age verification law found. Secondary sources; official site unreachable."
   },
   {
    "topic": "data-brokers",
-   "looked_in": "Web search of 2026 bills (S 2766, Rhode Island Delete Act) on bill trackers",
+   "looked_in": [
+    "Web search of 2026 bills (S 2766, Rhode Island Delete Act) on bill trackers"
+   ],
    "note": "S 2766 was held for further study and not enacted; no data broker registry found. Secondary sources; official site unreachable."
   }
  ],
  "not_read": [
   {
    "topic": "ai",
-   "tried": "webserver.rilegislature.gov public law 2026 ch.376, bill text and 6-64-2 (timed out, curl and fetch tool); FindLaw 6-64-2 (404)",
+   "tried": [
+    "webserver.rilegislature.gov public law 2026 ch.376, bill text and 6-64-2 (timed out, curl and fetch tool); FindLaw 6-64-2 (404)"
+   ],
    "why": "AI companion chatbot law (S 2195 / H 7350, signed June 2026, chapters 375 and 376). A law firm alert says it starts 1 January 2027 with crisis protocols and a not-human notice every three hours; the act itself was not read."
   }
  ]

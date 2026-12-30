@@ -14,7 +14,12 @@
    "url": "https://www.njconsumeraffairs.gov/"
   }
  ],
- "summary": "Comprehensive privacy act in force since January 2025, with a ban on targeted ads and sale for ages 13-16 without consent and browser opt-out signals. 2026 added a data broker law (rewrite awaiting the Governor), a surveillance grocery pricing ban and a Kids Code with a private right of action from 2027. Consumer Fraud Act gives triple damages. One-party consent for recording. Law texts read in State Library copies of session laws; later amendments may exist.",
+ "summary": [
+  "Privacy act in force since January 2025; since 30 June 2026 no controller may sell sensitive data, at any size (a rewrite removing this ban awaits the Governor).",
+  "No targeted ads or sale for ages 13-16 without consent; honour browser opt-out signals.",
+  "From September 2027 a Kids Code with a private right of action; from August 2027 a grocery surveillance pricing ban.",
+  "Report breaches to State Police before customers. Telemarketing to mobile phones is banned. Consumer Fraud Act gives triple damages; one-party consent for recording."
+ ],
  "entries": [
   {
    "topic": "comprehensive-privacy",
@@ -122,16 +127,16 @@
   },
   {
    "topic": "sensitive-data",
-   "rule": "Since 30 June 2026 selling sensitive data is banned, consent or not. A bill awaiting the Governor would drop this ban for ordinary controllers.",
-   "applies_to": "Any seller of sensitive data, inside or outside the privacy act",
+   "rule": "Since 30 June 2026 no one acting as a controller may sell sensitive data, consent or not, whatever the number of consumers. Sensitive data includes health, financial account, sex life, sexual orientation, immigration, transgender status, biometrics, children's data and precise location.",
+   "applies_to": "Every controller, including those below the privacy act thresholds",
    "law": "Data broker act (P.L.2026, c.25) amending the privacy act",
-   "article": "NJDPA",
+   "article": "s 1 (C.56:8-166.12(a)(6))",
    "status": "in force",
-   "source": "secondary",
-   "url": "https://www.zwillgen.com/privacy/new-jersey-enacts-data-broker-registration-requirements-sensitive-data-restrictions/",
-   "quote": "the legislation also amends the NJDPA to prohibit the sale of sensitive data for all entities",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261012105319/https://pub.njleg.gov/bills/2026/PL26/25_.PDF",
+   "quote": "not sell sensitive data, which shall apply to all individuals or legal entities regardless of the number of consumers",
    "read": "2026-12-29",
-   "note": "Law text not opened (legislature site unreachable). See the A5828 entry under data-brokers."
+   "note": "A5828, passed on 17 December 2026 and awaiting the Governor, would strike this ban. Official chapter text read in the Internet Archive copy (the legislature site did not answer)."
   },
   {
    "topic": "sensitive-data",
@@ -161,42 +166,68 @@
   },
   {
    "topic": "minors-online",
-   "rule": "Design code for under-18s (child under 13, minor 13-17): highest privacy by default, data minimisation, no dark patterns. Compliance reported from 1 September 2027.",
-   "applies_to": "Over $25M revenue or data of 25,000+ consumers, with account-based interactive services likely used by minors",
+   "rule": "Set all privacy settings of known under-18s to the highest level: adults who are not parents cannot see their content or message them unless the young person chooses; location, contact list, indexing and like/comment counts are off.",
+   "applies_to": "Online services reasonably likely to be used by under-18s, doing business in New Jersey, with over $25M revenue or data of 25,000+ consumers or households a year (and affiliates with shared branding); not services that only offer direct messaging",
    "law": "New Jersey Kids Code Act (P.L.2026, c.73, A4015)",
-   "article": "covered providers",
+   "article": "ss 3, 4",
    "status": "adopted, applies 2027-09-01",
-   "source": "secondary",
-   "url": "https://staussfirm.com/2026/08/11/new-jersey-enacts-kids-privacy-law-with-private-right-of-action/",
-   "quote": "The law uses two age tiers: a “child” is under 13, and a “minor” is 13 to 17.",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260929211653/https://pub.njleg.state.nj.us/Bills/2026/A4500/4015_R3.PDF",
+   "quote": "default privacy settings for a covered child and covered minor to … the highest level of privacy",
    "read": "2026-12-29",
-   "note": "Law text not opened. Start date from search-reported summaries; verify against the act."
+   "note": "Child: under 13; minor: 13 to 17. \"Actual knowledge\" includes inferences such as ad or product profiles. Read in the third reprint (as passed 30 June 2026), Internet Archive copy of the legislature's file; the chapter law itself was not opened."
   },
   {
    "topic": "minors-online",
-   "rule": "No push notifications to minors by default, none 10 p.m.-6 a.m., none 8 a.m.-4 p.m. on school-year weekdays.",
+   "rule": "No notifications to under-18s by default; none 10 p.m. to 6 a.m., and none 8 a.m. to 4 p.m. on weekdays between Labor Day and Memorial Day. No ads to them for drugs, tobacco, gambling or alcohol, and no dark patterns.",
    "applies_to": "Covered providers",
-   "law": "New Jersey Kids Code Act",
-   "article": "notifications",
+   "law": "New Jersey Kids Code Act (P.L.2026, c.73, A4015)",
+   "article": "s 6",
    "status": "adopted, applies 2027-09-01",
-   "source": "secondary",
-   "url": "https://staussfirm.com/2026/08/11/new-jersey-enacts-kids-privacy-law-with-private-right-of-action/",
-   "quote": "between 10:00 p.m. and 6:00 a.m. at any time,",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260929211653/https://pub.njleg.state.nj.us/Bills/2026/A4500/4015_R3.PDF",
+   "quote": "send notifications to a covered child or covered minor … between 10:00 p.m. and 6:00 a.m.",
    "read": "2026-12-29",
-   "note": "Law text not opened."
+   "note": "Read in the third reprint (as passed 30 June 2026), Internet Archive copy of the legislature's file; the chapter law itself was not opened."
   },
   {
    "topic": "minors-online",
-   "rule": "Injured under-18s can sue; statutory damages $5,000 per violation reported. Parents and the Attorney General may also sue.",
+   "rule": "Use a young person's data only for the purpose collected, keep only the minimum, and recommend content only from their choices, searches, age or settings. Act reasonably against compulsive use.",
    "applies_to": "Covered providers",
-   "law": "New Jersey Kids Code Act",
-   "article": "remedies",
+   "law": "New Jersey Kids Code Act (P.L.2026, c.73, A4015)",
+   "article": "ss 7, 12",
    "status": "adopted, applies 2027-09-01",
-   "source": "secondary",
-   "url": "https://staussfirm.com/2026/08/11/new-jersey-enacts-kids-privacy-law-with-private-right-of-action/",
-   "quote": "a private right of action with $5,000 in statutory damages per violation.",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260929211653/https://pub.njleg.state.nj.us/Bills/2026/A4500/4015_R3.PDF",
+   "quote": "provider shall only process or … retain the minimum amount of a covered child",
    "read": "2026-12-29",
-   "note": "Law text not opened."
+   "note": "Read in the third reprint (as passed 30 June 2026), Internet Archive copy of the legislature's file; the chapter law itself was not opened."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Offer deletion in no more steps than sign-up (unpublish within 10 business days, delete within 45 days), a harm reporting tool and a live signal when location is used or activity monitored. Delete age-check data within 15 days.",
+   "applies_to": "Covered providers",
+   "law": "New Jersey Kids Code Act (P.L.2026, c.73, A4015)",
+   "article": "ss 5, 8, 9, 11",
+   "status": "adopted, applies 2027-09-01",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260929211653/https://pub.njleg.state.nj.us/Bills/2026/A4500/4015_R3.PDF",
+   "quote": "the same number or fewer steps than required for a covered child or",
+   "read": "2026-12-29",
+   "note": "Read in the third reprint (as passed 30 June 2026), Internet Archive copy of the legislature's file; the chapter law itself was not opened."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "An injured child, or a parent or the Attorney General for them, can sue: for negligent or worse violations the court may award $5,000 per violation or triple damages (whichever is more), punitive damages and fees.",
+   "applies_to": "Covered providers",
+   "law": "New Jersey Kids Code Act (P.L.2026, c.73, A4015)",
+   "article": "s 14",
+   "status": "adopted, applies 2027-09-01",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260929211653/https://pub.njleg.state.nj.us/Bills/2026/A4500/4015_R3.PDF",
+   "quote": "$5,000 per violation or treble damages, whichever",
+   "read": "2026-12-29",
+   "note": "No court challenge found on 29 December 2026 (one search). Read in the third reprint (as passed 30 June 2026), Internet Archive copy of the legislature's file; the chapter law itself was not opened."
   },
   {
    "topic": "minors-online",
@@ -209,7 +240,7 @@
    "url": "https://www.nj.gov/governor/news/2026/20260811a.shtml",
    "quote": "requires platforms to set their default privacy settings for children to the highest level of privacy,",
    "read": "2026-12-29",
-   "note": "Start date taken from secondary reports."
+   "note": "Start date (first day of the 13th month after signing) read in the bill, third reprint."
   },
   {
    "topic": "contract-capacity",
@@ -265,7 +296,7 @@
   },
   {
    "topic": "opt-out-signals",
-   "rule": "Since six months after the start date, honour a user-chosen universal opt-out mechanism.",
+   "rule": "Since 15 July 2025, honour a user-chosen universal opt-out mechanism for targeted advertising and sale.",
    "applies_to": "Controllers doing targeted ads or sales",
    "law": "Data privacy act (P.L.2023, c.266)",
    "article": "s 8(b)(1)",
@@ -273,6 +304,19 @@
    "source": "official",
    "url": "https://repo.njstatelib.org/server/api/core/bitstreams/49475bf3-9913-4dc9-a2cf-309b1defc4ac/content",
    "quote": "shall allow consumers to exercise the … right to opt -out of such processing through a user -selected universal … opt-out mechanism.",
+   "read": "2026-12-29",
+   "note": "Read in the State Library's copy of the session law; later amendments not checked."
+  },
+  {
+   "topic": "breach",
+   "rule": "Before telling customers, report the breach to the Division of State Police.",
+   "applies_to": "Businesses and public entities that must disclose a breach",
+   "law": "Identity Theft Prevention Act (P.L.2005, c.226)",
+   "article": "s 12(c)(1) (C.56:8-163)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://repo.njstatelib.org/server/api/core/bitstreams/820c7f4b-8299-462e-a92a-be4ddd0d453a/content",
+   "quote": "the breach of security to the Division of State Police in the Department of Law and Public Safety for investigation",
    "read": "2026-12-29",
    "note": "Read in the State Library's copy of the session law; later amendments not checked."
   },
@@ -286,6 +330,19 @@
    "source": "official",
    "url": "https://repo.njstatelib.org/server/api/core/bitstreams/820c7f4b-8299-462e-a92a-be4ddd0d453a/content",
    "quote": "shall be made in the most expedient tim e16 … possible and without unreasonable delay,",
+   "read": "2026-12-29",
+   "note": "Read in the State Library's copy of the session law; later amendments not checked."
+  },
+  {
+   "topic": "breach",
+   "rule": "A service provider that keeps records for another must tell that business immediately after discovering unauthorised access to personal information.",
+   "applies_to": "Processors and service providers",
+   "law": "Identity Theft Prevention Act (P.L.2005, c.226)",
+   "article": "s 12(b) (C.56:8-163)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://repo.njstatelib.org/server/api/core/bitstreams/820c7f4b-8299-462e-a92a-be4ddd0d453a/content",
+   "quote": "who shall notify its New Jersey customers, as",
    "read": "2026-12-29",
    "note": "Read in the State Library's copy of the session law; later amendments not checked."
   },
@@ -356,20 +413,20 @@
   },
   {
    "topic": "data-brokers",
-   "rule": "Annual registration with the Division, fees $5,000 to $1,500,000 by number of consumers; registration duties apply from 27 March 2027.",
-   "applies_to": "Data brokers and data collectors (businesses selling their own customers' data to brokers)",
+   "rule": "Data brokers (selling data of people they have no direct relationship with) and data collectors (selling their own customers' data to brokers) register every year and pay $5,000 to $1,500,000 by number of consumers; $2,500 a day for failing.",
+   "applies_to": "Data brokers and data collectors; exemptions for some regulated data and incidental activities",
    "law": "Data broker act (P.L.2026, c.25)",
-   "article": "registration",
-   "status": "adopted, applies 2027-03-27",
-   "source": "secondary",
-   "url": "https://www.zwillgen.com/privacy/new-jersey-enacts-data-broker-registration-requirements-sensitive-data-restrictions/",
-   "quote": "the data broker registration requirements are effective on March 27, 2027.",
+   "article": "ss 2(c), 4",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261012105319/https://pub.njleg.gov/bills/2026/PL26/25_.PDF",
+   "quote": "shall annually register with the division and pay to the division a registration fee",
    "read": "2026-12-29",
-   "note": "Law text not opened."
+   "note": "The act took effect on 30 June 2026; only the Division's public registry (s 2(b)) waits 270 days. A law firm reads registration as due from 27 March 2027. A5828, awaiting the Governor, would set a flat $5,000 fee. Official chapter text read in the Internet Archive copy (the legislature site did not answer)."
   },
   {
    "topic": "data-brokers",
-   "rule": "Would set a flat lower fee regime, let collectors sell sensitive data with consent, drop the ban for other controllers and cut the penalty to $500 per record. Awaits the Governor.",
+   "rule": "Would, retroactively to 30 June 2026, replace the fee scale with a flat $5,000, remove the ban on controllers selling sensitive data, let data collectors sell it with opt-in consent from 1 July 2027 and cut the penalty to $500 per record.",
    "applies_to": "Data brokers, collectors and sellers of sensitive data",
    "law": "A5828/S5045 (rewrite of P.L.2026, c.25)",
    "article": "passed 17 December 2026",
@@ -378,7 +435,7 @@
    "url": "https://www.troutmanprivacy.com/2026/12/new-jersey-legislature-passes-overhaul-of-data-broker-law/",
    "quote": "On December 17, 2026, the New Jersey Legislature passed A5828",
    "read": "2026-12-29",
-   "note": "Not signed as of 29 December 2026 on the sources seen."
+   "note": "Not signed as of 29 December 2026 on the sources seen. Details also checked against ppc.land of December 2026; the bill text itself was not opened."
   },
   {
    "topic": "auto-renewal",
@@ -408,7 +465,7 @@
   },
   {
    "topic": "memberships",
-   "rule": "Cancel for any reason before midnight of the third operating day after getting the contract; by phone, online (if signed online), mail or delivery; refund within 30 days.",
+   "rule": "Cancel for any reason before midnight of the third operating day after getting the contract; by phone to that location, online (if signed online), mail received in time or delivery; refund within 30 days.",
    "applies_to": "Health clubs",
    "law": "Health Club Services Act",
    "article": "C.56:8-42(e)",
@@ -417,11 +474,11 @@
    "url": "https://repo.njstatelib.org/server/api/core/bitstreams/e19ca71d-d372-47f3-aa79-2c32bec23e6c/content",
    "quote": "may be … cancelled by the buyer for any reason at any time before midnight of … the third operating day",
    "read": "2026-12-29",
-   "note": "Read in the State Library's copy of the session law; later amendments not checked."
+   "note": "An operating day is one open at least eight hours, not a holiday or Sunday. Read in the State Library's copy of the session law; later amendments not checked."
   },
   {
    "topic": "memberships",
-   "rule": "Contract must allow cancellation on death or physician-confirmed permanent disability (and, further on, on a move over 25 miles), with limited deductions.",
+   "rule": "The contract must allow cancellation on death or physician-confirmed permanent disability; the club may keep the value of services used plus expenses up to 10%.",
    "applies_to": "Health clubs",
    "law": "Health Club Services Act",
    "article": "C.56:8-42(f)",
@@ -433,8 +490,21 @@
    "note": "Read in the State Library's copy of the session law; later amendments not checked."
   },
   {
+   "topic": "memberships",
+   "rule": "The member may also cancel on moving more than 25 miles from the club and any affiliate offering similar services at no extra cost; the club may keep a pro-rata share plus expenses up to 10%.",
+   "applies_to": "Health clubs",
+   "law": "Health Club Services Act as amended by P.L.2023, c.241",
+   "article": "C.56:8-42(g)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://repo.njstatelib.org/server/api/core/bitstreams/e19ca71d-d372-47f3-aa79-2c32bec23e6c/content",
+   "quote": "change of permanent residence to a location more than 25 miles",
+   "read": "2026-12-29",
+   "note": "Read in the State Library's copy of the session law; later amendments not checked."
+  },
+  {
    "topic": "cooling-off",
-   "rule": "A consumer may cancel a home improvement contract for any reason until midnight of the third business day after receiving a copy; money refunded within 30 days.",
+   "rule": "A home improvement contract may be cancelled for any reason until midnight of the third business day after receiving a copy, in writing by registered or certified mail or personal delivery; refund within 30 days.",
    "applies_to": "Home improvement contractors",
    "law": "Home improvement contractors act (P.L.2023, c.237)",
    "article": "home improvement contract",
@@ -460,19 +530,6 @@
   },
   {
    "topic": "pricing",
-   "rule": "Bans personalised prices for groceries based on personal data; uniform discounts and opt-in loyalty programs allowed. Reported start 1 August 2027.",
-   "applies_to": "Retailers of groceries and foodstuffs",
-   "law": "Fair Price Protection Act (P.L.2026, c.65)",
-   "article": "surveillance pricing",
-   "status": "adopted, applies 2027-08-01",
-   "source": "secondary",
-   "url": "https://www.insideprivacy.com/state-privacy/new-jersey-enacts-ban-on-surveillance-pricing/",
-   "quote": "A bona fide discount offered as part of a loyalty program, provided that consumers opt in on a voluntary basis,",
-   "read": "2026-12-29",
-   "note": "Law text not opened; start date from law firm summaries relayed by search."
-  },
-  {
-   "topic": "pricing",
    "rule": "Retailers may not use personal data to set individualised grocery prices; one-year moratorium on new electronic shelf labels.",
    "applies_to": "Retailers of groceries",
    "law": "Fair Price Protection Act (Governor release)",
@@ -482,7 +539,7 @@
    "url": "https://www.nj.gov/governor/news/2026/20260723a.shtml",
    "quote": "prohibits retailers from using personal data to set individualized prices on groceries and other necessities",
    "read": "2026-12-29",
-   "note": "Start date from secondary reports."
+   "note": "Signed 23 July 2026. Detail in the entries from the third reprint of A4085."
   },
   {
    "topic": "gift-cards",
@@ -500,7 +557,7 @@
   {
    "topic": "gift-cards",
    "rule": "A balance under $5 is refunded in cash on request (exceptions: cards of $5 or less, refund-credit cards, multi-merchant cards).",
-   "applies_to": "Single-merchant cards",
+   "applies_to": "Single-merchant cards (not non-reloadable cards of $5 or less, or cards given instead of a refund)",
    "law": "Unclaimed property law as amended by P.L.2015, c.8",
    "article": "46:30B-42.1(h)",
    "status": "in force",
@@ -551,16 +608,16 @@
   },
   {
    "topic": "consumer-act",
-   "rule": "Unconscionable practices, deception, fraud, false promises and knowing omissions are unlawful, whether or not anyone was misled.",
+   "rule": "Unconscionable or abusive practices, deception, fraud, false promises and knowing omissions in selling or advertising are unlawful, whether or not anyone was misled.",
    "applies_to": "Sale and advertising of merchandise, including services",
-   "law": "Consumer Fraud Act (1971 amendment, P.L.1971, c.247)",
+   "law": "Consumer Fraud Act",
    "article": "N.J.S.A. 56:8-2",
    "status": "in force",
-   "source": "official",
-   "url": "https://repo.njstatelib.org/server/api/core/bitstreams/2be57278-e8f1-46af-8ca9-425dd792ecc8/content",
-   "quote": "whether or not … any person has in fact been misled, deceived or damaged thereby,",
+   "source": "regulator",
+   "url": "https://web.archive.org/web/20260715132830/https://www.njoag.gov/wp-content/uploads/2026/06/Junk-Fees-Enforcement-Statement.pdf",
+   "quote": "any commercial practice that is unconscionable or abusive, deception, fraud, false pretense, false promise, misrepresentation",
    "read": "2026-12-29",
-   "note": "Read in the State Library's copy of the session law; later amendments not checked."
+   "note": "Current wording as quoted in the Attorney General's Enforcement Statement on Junk Fees of 15 June 2026."
   },
   {
    "topic": "consumer-act",
@@ -587,6 +644,200 @@
    "quote": "actual damages, but not less than liquidated damages … computed at the rate of $1,000 for each",
    "read": "2026-12-29",
    "note": "Read in the State Library's copy of the session law; later amendments not checked."
+  },
+  {
+   "topic": "enforcer",
+   "rule": "Consumer Fraud Act civil penalties: up to $10,000 for a first offence and $20,000 for each later one. The privacy act and the Kids Code are enforced through it.",
+   "applies_to": "Anyone violating the Consumer Fraud Act",
+   "law": "Consumer Fraud Act",
+   "article": "N.J.S.A. 56:8-13",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://web.archive.org/web/20260715132830/https://www.njoag.gov/wp-content/uploads/2026/06/Junk-Fees-Enforcement-Statement.pdf",
+   "quote": "liable for potential civil penalties of up to $10,000 per violation for the first offense and up to $20,000",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "pricing",
+   "rule": "Hiding mandatory fees behind a low advertised price and adding them later (\"drip pricing\") may break the Consumer Fraud Act. Show the real total up front.",
+   "applies_to": "All sellers, online too",
+   "law": "Enforcement Statement on Junk Fees (15 June 2026)",
+   "article": "N.J.S.A. 56:8-2",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://web.archive.org/web/20260715132830/https://www.njoag.gov/wp-content/uploads/2026/06/Junk-Fees-Enforcement-Statement.pdf",
+   "quote": "hiding mandatory fees by luring the consumer in with a low advertised price and then tacking on fees later",
+   "read": "2026-12-29",
+   "note": "Guidance, not a new statute: it says the practice may be deceptive."
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "Collect only what is relevant and necessary for the disclosed purposes; other purposes need consent.",
+   "applies_to": "Controllers",
+   "law": "Data privacy act (P.L.2023, c.266)",
+   "article": "s 9(a)(1)-(2)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261012105319/https://pub.njleg.gov/bills/2026/PL26/25_.PDF",
+   "quote": "limit the collection of personal data to what is adequate, relevant, and reasonably necessary",
+   "read": "2026-12-29",
+   "note": "Official chapter text read in the Internet Archive copy (the legislature site did not answer)."
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "Give a way to withdraw consent as easy as giving it, and stop processing no later than 15 days after the request.",
+   "applies_to": "Controllers relying on consent",
+   "law": "Data privacy act (P.L.2023, c.266)",
+   "article": "s 9(a)(7)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261012105319/https://pub.njleg.gov/bills/2026/PL26/25_.PDF",
+   "quote": "effective mechanism for a consumer to revoke the consumer",
+   "read": "2026-12-29",
+   "note": "Official chapter text read in the Internet Archive copy (the legislature site did not answer)."
+  },
+  {
+   "topic": "marketing",
+   "rule": "No telemarketing sales call, text or picture message may be made to a customer's mobile phone. The only statutory exception is a mobile carrier calling its own customers at no cost to them about its services.",
+   "applies_to": "Telemarketers, including out-of-state ones",
+   "law": "Telemarketing do-not-call act (P.L.2003, c.76)",
+   "article": "s 12 (C.56:8-130)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://repo.njstatelib.org/server/api/core/bitstreams/caee031b-fef7-4b68-9278-55b9cb2cac16/content",
+   "quote": "any telemarketing sales call to a commercial mobile service d",
+   "read": "2026-12-29",
+   "note": "The text says \"any\" call; how it treats calls a customer asked for was not found. It covers numbers the Division can identify as mobile. Read in the State Library's copy of the session law; later amendments not checked."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Within the first 30 seconds of a telemarketing call, give the caller's name, on whose behalf and why.",
+   "applies_to": "Telemarketers",
+   "law": "Telemarketing do-not-call act (P.L.2003, c.76)",
+   "article": "C.56:8-128",
+   "status": "in force",
+   "source": "official",
+   "url": "https://repo.njstatelib.org/server/api/core/bitstreams/caee031b-fef7-4b68-9278-55b9cb2cac16/content",
+   "quote": "the first 30 seconds of the call, identify the telemarketer",
+   "read": "2026-12-29",
+   "note": "Read in the State Library's copy of the session law; later amendments not checked."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Put a health club contract in writing, give a copy at signing, show the total payment obligation on page one, and never oblige the buyer to renew.",
+   "applies_to": "Health clubs",
+   "law": "Health Club Services Act as amended by P.L.2023, c.241",
+   "article": "C.56:8-42(a), (b), (i)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://repo.njstatelib.org/server/api/core/bitstreams/e19ca71d-d372-47f3-aa79-2c32bec23e6c/content",
+   "quote": "contract for health club services shall be in writing. … A copy of the written contract shall be given to the buyer at the time",
+   "read": "2026-12-29",
+   "note": "Read in the State Library's copy of the session law; later amendments not checked."
+  },
+  {
+   "topic": "memberships",
+   "rule": "If the club closes for more than 30 days through no fault of the member, extend the contract by the closure or refund pro rata.",
+   "applies_to": "Health clubs",
+   "law": "Health Club Services Act as amended by P.L.2023, c.241",
+   "article": "C.56:8-42(h)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://repo.njstatelib.org/server/api/core/bitstreams/e19ca71d-d372-47f3-aa79-2c32bec23e6c/content",
+   "quote": "club facility is closed for a period longer than 30 days through no",
+   "read": "2026-12-29",
+   "note": "Read in the State Library's copy of the session law; later amendments not checked."
+  },
+  {
+   "topic": "data-brokers",
+   "rule": "Daniel's Law: on written notice, stop disclosing the home address and unlisted number of covered judges, police and prosecutors within 10 business days; otherwise at least $1,000 damages per violation, without proof of fault.",
+   "applies_to": "Any person or business that discloses such information, apps with public profiles included",
+   "law": "Daniel's Law",
+   "article": "N.J.S.A. 56:8-166.1",
+   "status": "in force",
+   "source": "court",
+   "url": "https://web.archive.org/web/20261111211256/https://www.njcourts.gov/system/files/court-opinions/2026/a_8_25.pdf",
+   "quote": "Daniel’ s Law provides that the trial court “shall award” actual damages of at least $1,000 for each violation",
+   "read": "2026-12-29",
+   "note": "Atlas Data Privacy v. We Inform, A-8-25 (N.J. Supreme Court, 12 August 2026). The constitutional challenge was before the Third Circuit; its outcome was not found. The statute was read only through the opinion; it also covers family members."
+  },
+  {
+   "topic": "ai",
+   "law": "N.J.A.C. 13:16, Disparate Impact Discrimination (Division on Civil Rights, R.2025 d.150)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261223164928id_/https://www.njoag.gov/wp-content/uploads/2025/12/N.J.A.C.-13-16-Disparate-Impact-Discrimination.pdf",
+   "read": "2026-12-29",
+   "note": "In force since 15 December 2025. The Attorney General's site answered 403; read in the Internet Archive capture of 23 December 2026. Not found: a court order against it (not searched in court dockets).",
+   "rule": "Hiring and employment tools that automate or assist decisions can break anti-discrimination law by disparate impact, without intent. Check advertising, screening, interviewing, hiring and pay tools for it.",
+   "applies_to": "Employers, labour organisations and employment agencies using automated employment decision tools",
+   "article": "13:16-3.2(c)",
+   "quote": "may have a disparate impact on applicants and employees based on their race, national origin, gender, disability, religion, and other protected characteristics"
+  },
+  {
+   "topic": "ai",
+   "law": "N.J.A.C. 13:16, Disparate Impact Discrimination (Division on Civil Rights, R.2025 d.150)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261223164928id_/https://www.njoag.gov/wp-content/uploads/2025/12/N.J.A.C.-13-16-Disparate-Impact-Discrimination.pdf",
+   "read": "2026-12-29",
+   "note": "In force since 15 December 2025. The Attorney General's site answered 403; read in the Internet Archive capture of 23 December 2026. Not found: a court order against it (not searched in court dockets).",
+   "rule": "Once a disparate impact is shown, the business must prove the practice is necessary for a substantial, legitimate, nondiscriminatory interest. This applies in employment, public accommodations and contracting.",
+   "applies_to": "Employers, public accommodations and contractors, including those using automated tools",
+   "article": "13:16-2.2(a)-(b)",
+   "quote": "the respondent has the burden of showing that the challenged practice or policy is necessary to achieve a substantial, legitimate, nondiscriminatory interest"
+  },
+  {
+   "topic": "pricing",
+   "rule": "Using personal data to set or vary the sale price of groceries, by surveillance pricing or any other strategy, is a consumer fraud violation. \"Groceries\" includes household, paper, health, beauty and pet items; restaurant food is excluded.",
+   "applies_to": "Any person pricing groceries and other foodstuffs",
+   "law": "Fair Price Protection Act (A4085/A4523, third reprint)",
+   "article": "s.2, s.3(a), s.6",
+   "status": "adopted, applies 2027-08-01",
+   "source": "private-consolidated",
+   "url": "http://web.archive.org/web/20261002190150/https://pub.njleg.state.nj.us/Bills/2026/A4500/4085_R3.HTM",
+   "quote": "pricing strategy that determines or varies the sale price of groceries and other foodstuffs based, in whole or in part, on personal data.",
+   "read": "2026-12-30",
+   "note": "Read from the Third Reprint of A4085/A4523 (Internet Archive capture of the legislature's page, 2 October 2026), not from the session law P.L.2026 c.65, which was not opened; later changes cannot be excluded. Signature date from the Governor's release."
+  },
+  {
+   "topic": "pricing",
+   "rule": "Allowed: cost-based differences (at most one change in 24 hours), disclosed and uniform discounts, and opt-in loyalty programmes with uniform terms and disclosed benefits and data practices. That data may not be used otherwise without consent.",
+   "applies_to": "Grocery sellers offering different prices",
+   "law": "Fair Price Protection Act (A4085/A4523, third reprint)",
+   "article": "s.3(b)-(c)",
+   "status": "adopted, applies 2027-08-01",
+   "source": "private-consolidated",
+   "url": "http://web.archive.org/web/20261002190150/https://pub.njleg.state.nj.us/Bills/2026/A4500/4085_R3.HTM",
+   "quote": "a price shall not be changed more than once in a 24-hour period",
+   "read": "2026-12-30",
+   "note": "Read from the Third Reprint of A4085/A4523 (Internet Archive capture of the legislature's page, 2 October 2026), not from the session law P.L.2026 c.65, which was not opened; later changes cannot be excluded. Signature date from the Governor's release."
+  },
+  {
+   "topic": "pricing",
+   "rule": "One-year moratorium on new electronic shelf labels, starting on the first day of the seventh month after signature (February 2027); replacing labels already in operation is allowed.",
+   "applies_to": "Stores",
+   "law": "Fair Price Protection Act (A4085/A4523, third reprint)",
+   "article": "s.4, s.9",
+   "status": "adopted, applies 2027-02-01",
+   "source": "private-consolidated",
+   "url": "http://web.archive.org/web/20261002190150/https://pub.njleg.state.nj.us/Bills/2026/A4500/4085_R3.HTM",
+   "quote": "there shall be a one-year moratorium on the new use of electronic shelf labels in this State",
+   "read": "2026-12-30",
+   "note": "Read from the Third Reprint of A4085/A4523 (Internet Archive capture of the legislature's page, 2 October 2026), not from the session law P.L.2026 c.65, which was not opened; later changes cannot be excluded. Signature date from the Governor's release."
+  },
+  {
+   "topic": "pricing",
+   "rule": "The Attorney General may sue for an injunction, actual damages for each negligent or worse violation, and other penalties or restitution, in addition to other consumer fraud remedies.",
+   "applies_to": "Violators of the act",
+   "law": "Fair Price Protection Act (A4085/A4523, third reprint)",
+   "article": "s.7",
+   "status": "adopted, applies 2027-08-01",
+   "source": "private-consolidated",
+   "url": "http://web.archive.org/web/20261002190150/https://pub.njleg.state.nj.us/Bills/2026/A4500/4085_R3.HTM",
+   "quote": "bring a civil action on behalf of the residents of this State in any court of competent jurisdiction",
+   "read": "2026-12-30",
+   "note": "Read from the Third Reprint of A4085/A4523 (Internet Archive capture of the legislature's page, 2 October 2026), not from the session law P.L.2026 c.65, which was not opened; later changes cannot be excluded. Signature date from the Governor's release."
   }
  ],
  "opinions": [
@@ -603,5 +854,22 @@
   }
  ],
  "none_found": [],
- "not_read": []
+ "not_read": [
+  {
+   "topic": "memberships",
+   "tried": [
+    "https://repo.njstatelib.org"
+   ],
+   "why": "Sections 2-3 of P.L.1987, c.238 (health club registration and bond or security) not opened; the amended contract section refers to such a bond."
+  },
+  {
+   "topic": "pricing",
+   "tried": [
+    "https://pub.njleg.state.nj.us/Bills/2026/PL26/65_.PDF",
+    "https://pub.njleg.gov/Bills/2026/PL26/65_.PDF",
+    "Internet Archive (no capture of either)"
+   ],
+   "why": "The session law P.L.2026 c.65 was not opened; the Fair Price Protection Act entries rest on the third reprint of the bill."
+  }
+ ]
 }

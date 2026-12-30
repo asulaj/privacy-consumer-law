@@ -75,7 +75,8 @@
    "source": "official",
    "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1968&ActNum=0387.&SessInd=0&iFrame=true",
    "quote": "may bring a private action to recover actual damages or one hundred dollars ($100), whichever is greater. The court may, in its discretion, award up to three times the actual damages sustained",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Only purchases or leases primarily for personal, family or household purposes."
   },
   {
    "topic": "sensitive-data",
@@ -129,7 +130,7 @@
   },
   {
    "topic": "breach",
-   "rule": "Notify residents without unreasonable delay after determining that a breach occurred (no fixed number of days for businesses).",
+   "rule": "After determining that a breach occurred, notify affected residents without unreasonable delay (no fixed number of days for businesses). A \"breach\" is unauthorised access and acquisition that causes, or is reasonably believed to cause, loss or injury.",
    "applies_to": "Entities doing business in Pennsylvania",
    "law": "Breach of Personal Information Notification Act (Act 94 of 2005, as amended 2022 and 2024)",
    "article": "s.3(a)",
@@ -137,7 +138,8 @@
    "source": "official",
    "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2005&ActNum=0094.&SessInd=0&iFrame=true",
    "quote": "the notice shall be made without unreasonable delay.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Entities complying with HIPAA/HITECH security rules are deemed compliant (s.5.3)."
   },
   {
    "topic": "breach",
@@ -222,7 +224,7 @@
    "url": "https://blogs.duanemorris.com/classactiondefense/2026/11/07/pennsylvania-superior-court-shoes-in-consent-framework-for-state-wiretap-claims/",
    "quote": "Superior Court vacated a lower court’s grant of summary judgment to footwear retailer C. & J. Clark America, Inc.",
    "read": "2026-12-29",
-   "note": "The opinion itself was not opened; this is a law firm's account. Precedential status and further appeal not checked."
+   "note": "The opinion (2026 PA Super 236) was not opened: the site that publishes it refused. This is a law firm's account; further appeal not checked."
   },
   {
    "topic": "tracking-notice",
@@ -234,7 +236,8 @@
    "source": "official",
    "url": "https://www.palegis.us/statutes/consolidated/view-statute?txtType=HTM&ttl=18&div=0&chapter=41&iFrame=true",
    "quote": "knowingly makes a false or misleading statement in a privacy policy, published on the Internet or otherwise distributed or published, regarding the use of personal information submitted by members of the public",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Subsection (a.1) grades other deceptive-practice offences by amount and leaves (a)(10) out of that scale."
   },
   {
    "topic": "memberships",
@@ -343,7 +346,8 @@
    "source": "official",
    "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1968&ActNum=0387.&SessInd=0&iFrame=true",
    "quote": "sold or contracted to be sold to a buyer, as a result of, or in connection with, a contact with or call on the buyer or resident at his residence either in person or by telephone",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "The period does not start until the buyer is told of the right and given the cancellation forms. Waiver only for a bona fide emergency on residential property the buyer asked to have fixed."
   },
   {
    "topic": "cooling-off",
@@ -372,7 +376,7 @@
   },
   {
    "topic": "pricing",
-   "rule": "No unconscionably excessive price in the affected area; 20% above the previous seven-day average is prima facie evidence. Attorney General, civil penalty up to $10,000 per violation.",
+   "rule": "During a declared disaster emergency and 30 days after, no unconscionably excessive price in the affected area; 20% above the previous seven-day average is prima facie evidence. Attorney General; up to $10,000 per violation.",
    "applies_to": "Sellers in the chain of distribution during and 30 days after a Governor's disaster emergency",
    "law": "Price Gouging Act (Act 133 of 2006)",
    "article": "s.4(a)-(b), s.5",
@@ -380,7 +384,8 @@
    "source": "official",
    "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2006&ActNum=0133.&SessInd=0&iFrame=true",
    "quote": "charge a price that exceeds an amount equal to or in excess of 20% of the average price at which the same or similar consumer goods or services were obtainable",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Not gouging if the rise comes substantially from added costs in the chain of distribution, or for sales under an approved tariff or rate."
   },
   {
    "topic": "gift-cards",
@@ -428,7 +433,8 @@
    "source": "official",
    "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1996&ActNum=0147.&SessInd=0&iFrame=true",
    "quote": "Initiating or causing to be initiated a telephone solicitation on a Sunday or after 7 p.m. or before 9 a.m.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Legal holidays are also excluded (s.5(a)(10), added 2026)."
   },
   {
    "topic": "marketing",
@@ -464,7 +470,8 @@
    "source": "official",
    "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2026&ActNum=0099.&SessInd=0&iFrame=true",
    "quote": "A disclosure under this section must state that the advertisement contains content that was modified or generated using artificial intelligence.",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "note": "Signed 22 October 2026; in force since 21 December 2026."
   },
   {
    "topic": "ai",
@@ -488,7 +495,237 @@
    "source": "official",
    "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2025&ActNum=0035.&SessInd=0&iFrame=true",
    "quote": "generates or creates and distributes a forged digital likeness as genuine",
+   "read": "2026-12-29",
+   "note": "Also excepted: constitutionally protected activity; affirmative defence if reasonable steps warned that the likeness was not genuine."
+  },
+  {
+   "topic": "breach",
+   "rule": "A vendor holding data for another entity must tell that entity of a breach on discovering it; the entity decides and notifies.",
+   "applies_to": "Vendors and processors",
+   "law": "Breach of Personal Information Notification Act (Act 94 of 2005, as amended 2022 and 2024)",
+   "article": "s.3(c)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2005&ActNum=0094.&SessInd=0&iFrame=true",
+   "quote": "shall provide notice of any breach of the security of the system following discovery by the vendor to the entity",
    "read": "2026-12-29"
+  },
+  {
+   "topic": "breach",
+   "rule": "\"Personal information\" and the duty to notify reach encrypted data too when the key or encryption is compromised.",
+   "applies_to": "Entities holding encrypted data",
+   "law": "Breach of Personal Information Notification Act (Act 94 of 2005, as amended 2022 and 2024)",
+   "article": "s.3(b)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2005&ActNum=0094.&SessInd=0&iFrame=true",
+   "quote": "if the security breach is linked to a breach of the security of the encryption",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Extend the term for a closure of 30 days or less. If the club closes longer and offers no comparable club within 10 miles, the buyer may cancel and be refunded pro rata.",
+   "applies_to": "Health clubs",
+   "law": "Health Club Act (Act 87 of 1989)",
+   "article": "s.3(a)(3)-(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1989&ActNum=0087.&SessInd=0&iFrame=true",
+   "quote": "closes for more than 30 days and the health club fails to provide a comparable facility within ten miles",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "A disability lasting under six months that stops use of a third or more of the facilities lets the buyer extend the term at no cost, verified by a physician.",
+   "applies_to": "Health clubs",
+   "law": "Health Club Act (Act 87 of 1989)",
+   "article": "s.3(a)(5)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1989&ActNum=0087.&SessInd=0&iFrame=true",
+   "quote": "permitting the buyer to extend the membership term of the contract at no additional cost",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "The contract must be written, signed and a copy handed over at signing; until the buyer has a fully compliant signed copy, they may cancel at any time.",
+   "applies_to": "Health clubs",
+   "law": "Health Club Act (Act 87 of 1989)",
+   "article": "s.3(a)(11), (d)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1989&ActNum=0087.&SessInd=0&iFrame=true",
+   "quote": "provided the buyer with a signed copy of a contract written in full compliance with this section, the buyer may cancel",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "After a cancellation notice, refund all payments, return traded-in goods and cancel any negotiable instrument within 10 business days.",
+   "applies_to": "Home and telephone sellers (sales of $25 or more)",
+   "law": "Unfair Trade Practices and Consumer Protection Law (Act 387 of 1968)",
+   "article": "s.7(g)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1968&ActNum=0387.&SessInd=0&iFrame=true",
+   "quote": "within ten business days after the receipt of such notice, seller shall",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "No telephone solicitation on a legal holiday.",
+   "applies_to": "Sellers and telemarketers",
+   "law": "Telemarketer Registration Act (Act 147 of 1996, amended by Act 47 of 2026)",
+   "article": "s.5(a)(10)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1996&ActNum=0147.&SessInd=0&iFrame=true",
+   "quote": "Initiating or causing to be initiated a telephone solicitation on a legal holiday.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "No robocall without prior express written consent (emergencies and statutory exemptions aside).",
+   "applies_to": "Sellers and telemarketers",
+   "law": "Telemarketer Registration Act (Act 147 of 1996, amended by Act 47 of 2026)",
+   "article": "s.5(a)(11)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1996&ActNum=0147.&SessInd=0&iFrame=true",
+   "quote": "to any residential, business or wireless telephone line without the prior express written consent of a called party",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "End a solicitation call or message when the person indicates they want it ended; say at first contact why you are calling, who you are and what you sell.",
+   "applies_to": "Sellers and telemarketers",
+   "law": "Telemarketer Registration Act (Act 147 of 1996, amended by Act 47 of 2026)",
+   "article": "s.5(a)(5), (8)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1996&ActNum=0147.&SessInd=0&iFrame=true",
+   "quote": "Failing to end a telephone solicitation when a called party indicates the called party wants to end the call or message.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "A sale made by telephone solicitation needs a written contract signed by the consumer, unless an exception applies (such as a disclosed full-refund policy or a catalogue sale).",
+   "applies_to": "Sellers and telemarketers",
+   "law": "Telemarketer Registration Act (Act 147 of 1996, amended by Act 47 of 2026)",
+   "article": "s.5(a)(7), (d)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1996&ActNum=0147.&SessInd=0&iFrame=true",
+   "quote": "Failing to reduce any sale of consumer goods or services made during a telephone solicitation to a written contract and obtaining the consumer's signature",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Do not claim that goods or services have approval, characteristics, uses, benefits or quantities they do not have.",
+   "applies_to": "Any trade or commerce",
+   "law": "Unfair Trade Practices and Consumer Protection Law (Act 387 of 1968)",
+   "article": "s.2(4)(v)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1968&ActNum=0387.&SessInd=0&iFrame=true",
+   "quote": "Representing that goods or services have sponsorship, approval, characteristics, ingredients, uses, benefits or quantities that they do not have",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Do not advertise goods or services you do not intend to sell as advertised.",
+   "applies_to": "Any trade or commerce",
+   "law": "Unfair Trade Practices and Consumer Protection Law (Act 387 of 1968)",
+   "article": "s.2(4)(ix)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1968&ActNum=0387.&SessInd=0&iFrame=true",
+   "quote": "Advertising goods or services with intent not to sell them as advertised",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Honour every written guarantee or warranty given before, at or after the sale.",
+   "applies_to": "Any trade or commerce",
+   "law": "Unfair Trade Practices and Consumer Protection Law (Act 387 of 1968)",
+   "article": "s.2(4)(xiv)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1968&ActNum=0387.&SessInd=0&iFrame=true",
+   "quote": "Failing to comply with the terms of any written guarantee or warranty given to the buyer at, prior to or after a contract",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Have a CPR-certified employee on the premises during opening hours (more than one if open over 8 hours a day and 5 days a week). Unstaffed hours are allowed only with the listed safety equipment and conditions.",
+   "applies_to": "Health clubs",
+   "law": "Health Club Act (Act 87 of 1989)",
+   "article": "s.14",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1989&ActNum=0087.&SessInd=0&iFrame=true",
+   "quote": "every health club shall employ and have on the health club's premises during the club's hours of operation a person who is trained and certified to administer CPR",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "memberships",
+   "rule": "Failing to register, or to keep the required financial security, is a second-degree misdemeanor; other violations are unfair trade practices with private action.",
+   "applies_to": "Health clubs",
+   "law": "Health Club Act (Act 87 of 1989)",
+   "article": "s.15",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1989&ActNum=0087.&SessInd=0&iFrame=true",
+   "quote": "A health club that fails to register under section 17 commits a misdemeanor of the second degree.",
+   "read": "2026-12-29"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Robocalls must offer a key-press or voice opt-out at the start, within two seconds of naming the caller and the seller, usable throughout the call; no written consent may be required to opt out.",
+   "applies_to": "Telemarketers using robocalls",
+   "law": "Telemarketer Registration Act (Act 147 of 1996, amended by Act 47 of 2026)",
+   "article": "s.5.2(l)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1996&ActNum=0147.&SessInd=0&iFrame=true",
+   "quote": "Immediate opt out shall be available through an automated, interactive voice-activated or key-press-activated opt-out mechanism",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "marketing",
+   "rule": "Prior express written consent to sales calls or texts must name the number, clearly disclose the consent (including robocalls and texts), say it is not a condition of purchase, and be signed (electronic allowed).",
+   "applies_to": "Sellers relying on consent to call or text",
+   "law": "Telemarketer Registration Act (Act 147 of 1996, amended by Act 47 of 2026)",
+   "article": "s.2 \"Prior express written consent\"",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1996&ActNum=0147.&SessInd=0&iFrame=true",
+   "quote": "States that the consent is not a condition of purchasing property or consumer goods or services.",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Online marketplaces must collect and verify (within 10 days) high-volume sellers' bank account, contact and tax details, ask at least yearly for updates, and suspend sellers that do not certify after a second notice.",
+   "applies_to": "Online marketplaces; sellers with 200+ sales and $5,000+ over 12 months",
+   "law": "Unfair Trade Practices and Consumer Protection Law (Act 387 of 1968)",
+   "article": "s.9.4(a)-(e)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1968&ActNum=0387.&SessInd=0&iFrame=true",
+   "quote": "the online marketplace shall suspend the future sales activity of the high-volume third-party seller until the high-volume third-party seller complies with subsection (b)(2)",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "For sellers with $20,000+ a year, show buyers the seller's identity, address and contact in the order confirmation and transaction history, with a reporting mechanism on each product listing.",
+   "applies_to": "Online marketplaces and their larger third-party sellers",
+   "law": "Unfair Trade Practices and Consumer Protection Law (Act 387 of 1968)",
+   "article": "s.9.4(h)-(l)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1968&ActNum=0387.&SessInd=0&iFrame=true",
+   "quote": "disclose to a consumer on each product listing of a high-volume third-party seller a reporting mechanism that allows for electronic and telephonic reporting",
+   "read": "2026-12-30",
+   "note": "Partial disclosure is allowed for home addresses and personal phone numbers (s.9.4(j)). Civil penalty up to $1,000 per violation (s.9.4(o))."
   }
  ],
  "opinions": [

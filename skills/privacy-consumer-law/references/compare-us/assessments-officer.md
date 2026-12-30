@@ -7,7 +7,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | Place | Rule | Who | Article |
 |---|---|---|---|
 | [Alabama](../us/al.md) | no national rule found | | |
-| [Alaska](../us/ak.md) | Businesses must adopt written policies for destroying records with personal information and take reasonable measures on disposal. | Businesses and government agencies | 45.48.530 |
+| [Alaska](../us/ak.md) | no national rule found | | |
 | [Arizona](../us/az.md) | no national rule found | | |
 | [Arkansas](../us/ar.md) | no national rule found | | |
 | [California](../us/ca.md) | Businesses that buy, receive, sell or share data of 10,000,000+ consumers in a year must publish, by 1 July each year, how many requests they got, granted and refused, and how fast they answered. | CCPA businesses | 11 CCR 7102 |
@@ -33,11 +33,11 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Hawaii](../us/hi.md) | no national rule found | | |
 | [Idaho](../us/id.md) | no national rule found | | |
 | [Illinois](../us/il.md) | **not read** | | |
-| [Indiana](../us/in.md) | **not read** | | |
+| [Indiana](../us/in.md) | Keep reasonable security procedures for Indiana residents' personal data and shred, erase or destroy it before disposal. Only the attorney general enforces: up to $5,000 per deceptive act. Some federal compliance plans excuse. | data base owners | IC 24-4.9-3-3.5 |
+| [Indiana](../us/in.md) | Document an impact assessment for targeted advertising, sale, risky profiling, sensitive data and other heightened-risk processing; give it to the attorney general on demand. The act does not require a privacy officer. | controllers | IC 24-15-6-1(b), 6-2 |
 | [Iowa](../us/ia.md) | Keep reasonable administrative, technical and physical data security. The chapter imposes no data protection assessment. | Controllers | 715D.4(1) |
 | [Kansas](../us/ks.md) | no national rule found | | |
-| [Kentucky](../us/ky.md) | Document an impact assessment for targeted advertising, sale, risky profiling, sensitive data and other heightened risks, for processing from 1 June 2026; the attorney general can demand it. | Controllers | 367.3621(1)-(3), (8) |
-| [Louisiana](../us/la.md) | Implement reasonable security procedures for personal information and destroy records no longer needed. | Any person doing business in Louisiana or owning or licensing computerized personal information | 51:3074(A)-(B) |
+| [Kentucky](../us/ky.md) | Document an impact assessment for targeted advertising, sale, risky profiling, sensitive data and other heightened risks, for processing from 1 June 2026; the attorney general can demand it. | Controllers within the privacy act | 367.3621(1)-(3), (8) |
 | [Louisiana](../us/la.md) | Document a data protection assessment for targeted advertising, sale, risky profiling, sensitive data and other heightened-risk processing, from 1 January 2027; not retroactive. **[adopted, applies 2027-01-01]** | Controllers within the privacy act | 51:1780.14(E) |
 | [Maine](../us/me.md) | no national rule found | | |
 | [Maryland](../us/md.md) | Regular data protection assessments, including for each algorithm, are required for targeted ads, sale, sensitive data and risky profiling (processing from October 1, 2025). No privacy officer is required. | Controllers | 14-4710(b), (h) |
@@ -68,7 +68,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [New York](../us/ny.md) | Small business: fewer than 50 employees, or under $3 million gross revenue in each of three years, or under $5 million year-end assets. | Small businesses | s 899-bb(1)(c) |
 | [New York](../us/ny.md) | A compliant security program names one or more employees to coordinate it and identifies foreseeable internal and external risks. | Anyone holding computerised private data | s 899-bb(2)(b)(ii)(A) |
 | [North Carolina](../us/nc.md) | **not read** | | |
-| [North Dakota](../us/nd.md) | Financial corporations regulated by the state (not banks or credit unions) need a written information security programme with a qualified person, risk assessment and notice to the commissioner. | Non-bank financial corporations | 13-01.2-02 and 03 |
+| [North Dakota](../us/nd.md) | Financial corporations regulated by the state (not banks or credit unions) need a written security programme with a qualified person, risk assessment and incident plan; events affecting 500 or more consumers go to the commissioner within 45 days. | Non-bank financial corporations | 13-01.2-02 and 03 |
 | [Ohio](../us/oh.md) | **not read** | | |
 | [Oklahoma](../us/ok.md) | Document data protection assessments for targeted advertising, sale, risky profiling, sensitive data and heightened-risk processing; give them to the Attorney General on demand. Applies to processing started on or after January 1, 2027. No privacy officer is required. **[adopted, applies 2027-01-01]** | controllers and processors over the thresholds | § 309 |
 | [Oregon](../us/or.md) | Assess targeted advertising, sensitive data, sale and risky profiling; keep assessments at least five years. The Attorney General can require them. | Controllers over thresholds | ORS 646A.586 |

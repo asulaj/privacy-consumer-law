@@ -111,7 +111,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Luxembourg](../europe/lu.md) | Once 18, a person who confirms a contract signed as a minor can no longer undo it. | Businesses whose customers may be under 18 | art. 1311 |
 | [Luxembourg](../europe/lu.md) | An emancipated minor signs contracts like an adult, but may not run a business. | Businesses whose customers may be under 18 | art. 481 |
 | [Malta](../europe/mt.md) | A minor is anyone under 18. | Anyone contracting with young people | 157 |
-| [Malta](../europe/mt.md) | Obligations entered into by a child under 14 are null; from age 9, what others undertake in the child's favour stays valid. | Anyone contracting with children | 969 |
+| [Malta](../europe/mt.md) | Obligations entered into by a child under 14 are null; from age 9, what others undertake in the child's favour stays valid. Contracts by under-7s are null. | Anyone contracting with children | 969 |
 | [Malta](../europe/mt.md) | The same nullity applies to minors aged 14 to 17 who are under parental authority or a curator, so their own contractual obligations are generally unenforceable. | Shops, subscriptions, apps, gyms, courses with users aged 14-17 | 970 |
 | [Malta](../europe/mt.md) | A minor aged 14+ with neither parental authority nor curator may enter other obligations, subject to rescission for lesion. | Emancipated-type minors | 971(2) |
 | [Malta](../europe/mt.md) | From 16 a minor may open and operate their own account with a bank or financial institution and is treated as an adult for that. | Banks, payment institutions | 971A |
@@ -120,8 +120,9 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Netherlands](../europe/nl.md) | A legal act by a person lacking capacity can be annulled. | All contracts | Art. 32(2) |
 | [Netherlands](../europe/nl.md) | From 16 a minor can enter a medical treatment contract alone. | Health services and health apps that treat | Art. 447(1) |
 | [Norway](../europe/no.md) | Persons under 18 are minors and cannot act legally or dispose of their money unless a specific rule allows it. | all sellers, subscriptions, gyms, apps: customers under 18 | §§ 8-9 |
-| [Norway](../europe/no.md) | From 15 a minor controls money earned by own work; at any age, money the guardian or others gave for the minor's own disposal. | sales to minors, pocket money, ages 15-17 | § 12 |
+| [Norway](../europe/no.md) | From 15 a minor controls money earned by own work; at any age, money the guardian or others gave for the minor's own use. The guardian can take this control away if the minor's interest requires it. | sales to minors, pocket money, ages 15-17 | § 12 |
 | [Norway](../europe/no.md) | A minor aged 15 or more may sign an employment contract alone; under 15 only with the guardian's consent. A minor of any age may give notice. | employers, ages under 18 | § 10 |
+| [Norway](../europe/no.md) | A contract paid with money the minor holds can be enforced even without the right to spend it, unless the seller knew or, with due care, should have known that. A seller who did not know the minor could not bind themself may withdraw. | sales to under-18s | § 14 |
 | [Poland](../europe/pl.md) | Majority is reached at 18; a minor who marries becomes an adult. | Everyone. | 10 |
 | [Poland](../europe/pl.md) | A child under 13 has no capacity to contract: the contract is void, except small everyday purchases, which become valid once performed unless grossly harmful to the child. | Children under 13. | 12, 14(2) |
 | [Poland](../europe/pl.md) | From 13 to 17 capacity is limited. | Minors aged 13 to 17. | 15 |

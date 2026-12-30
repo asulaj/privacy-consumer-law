@@ -434,7 +434,7 @@ Authorities: [Österreichische Datenschutzbehörde](https://dsb.gv.at) (data pro
 
 ## language
 
-- No national rule found. No general duty found to use German for consumer terms or information; FAGG only asks to state the languages for financial services. The transparency rule (KSchG § 6(3)) still applies. Looked in: [1](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002462), [2](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008847)
+- No national rule found. No general duty found to use German for consumer terms or information; FAGG only asks to state the languages for financial services. The transparency rule (KSchG § 6(3)) still applies. Looked in: [1](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002462); [2](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008847).
 
 ## imprint
 

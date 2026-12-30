@@ -1,7 +1,7 @@
 {
  "id": "ne",
  "name": "Nebraska",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "authorities": [
   {
    "role": "Attorney General (privacy, consumer protection)",
@@ -15,12 +15,12 @@
   }
  ],
  "summary": [
-  "Data Privacy Act (87-1101 to 87-1130), operative 1 January 2025: no number thresholds; small businesses (federal SBA) are outside, except that they need consent to sell sensitive data.",
-  "30-day cure with no end date in the text; up to $7,500 per violation; Attorney General only.",
-  "Age of majority is 19, but a non-ward of 18 can sign binding contracts.",
-  "Age-Appropriate Online Design Code (operative 18 July 2026): covered services must protect under-18s by default.",
-  "Social media law LB 383: age check and parental consent are preliminarily enjoined (27 June 2026); the rest may be enforced.",
-  "Chatbot law (LB 525) applies from 1 July 2027."
+  "Data Privacy Act: no size thresholds; small businesses (federal SBA) are outside, except they need consent to sell sensitive data. 30-day cure with no end date, $7,500 per violation, Attorney General only.",
+  "Majority is 19, but a non-ward of 18 can sign binding contracts.",
+  "Design Code protects under-18s by default on large online services; ages inferred for ads count as knowledge.",
+  "Social media law LB 383: age check and parental consent are blocked; parental supervision, private lawsuits and penalties are not.",
+  "Autodialled telemarketing to mobiles is banned; interception damages start at $10,000 and can be sued for.",
+  "Chatbot law applies from 1 July 2027."
  ],
  "entries": [
   {
@@ -33,7 +33,7 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20260909164117/https://www.nebraskalegislature.gov/laws/statutes.php?statute=87-1125",
    "quote": "shall not be construed as providing a basis for, or being subject to, a private right of action",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
@@ -46,7 +46,7 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20260909165005/https://www.nebraskalegislature.gov/laws/statutes.php?statute=87-1122",
    "quote": "Within the thirty-day period, the controller or processor cures the identified violation",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
@@ -59,7 +59,7 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261209000108/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1124",
    "quote": "liable for a civil penalty in an amount not to exceed seven thousand five hundred dollars for each violation",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
@@ -72,12 +72,12 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261031141008/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1103",
    "quote": "Is not a small business as determined under the federal Small Business Act, as such act existed on January 1, 2024",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine. Operative date: 2024 LB1074 sec. 100, slip law read via an Internet Archive copy."
   },
   {
    "topic": "comprehensive-privacy",
-   "rule": "Exempt entities include state agencies, GLBA financial institutions, HIPAA covered entities and business associates, nonprofits, higher education and utilities.",
+   "rule": "Outside the Act: state and local government, GLBA financial institutions, HIPAA covered entities and business associates, many nonprofits, higher education and energy utilities.",
    "applies_to": "associations and nonprofits, health providers, colleges, banks",
    "law": "Nebraska Data Privacy Act",
    "article": "87-1103(2)",
@@ -85,12 +85,12 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261031141008/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1103",
    "quote": "(d) Nonprofit organization; (e) Institution of higher education",
-   "read": "2026-12-29",
-   "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
+   "read": "2026-12-30",
+   "note": "«Nonprofit» is defined in 87-1102(19): Nebraska nonprofit corporations, 501(c)(3), (6), (12), some (4), certain cooperative affiliates; other bodies are not exempt. Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
    "topic": "comprehensive-privacy",
-   "rule": "Employment data is outside the Act, and a consumer never includes someone acting as employee or business contact.",
+   "rule": "A consumer is a Nebraska resident acting as an individual or household member, never someone acting as employee or business contact. Data on applicants, employees and contractors is outside the Act (87-1104(15)).",
    "applies_to": "employers, B2B",
    "law": "Nebraska Data Privacy Act",
    "article": "87-1102(7)",
@@ -98,12 +98,12 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261018220310/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1102",
    "quote": "Consumer does not include an individual acting in a commercial or employment context",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
    "topic": "comprehensive-privacy",
-   "rule": "Consumers may access, correct, delete, get a portable copy, and opt out of targeted advertising, sale and profiling for significant decisions.",
+   "rule": "Consumers may confirm and access, correct, delete, get a portable copy of data they provided (automated processing), and opt out of targeted advertising, sale and profiling for significant decisions. A parent acts for a known child.",
    "applies_to": "controllers",
    "law": "Nebraska Data Privacy Act",
    "article": "87-1107(2)",
@@ -111,7 +111,7 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261019144654/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1107",
    "quote": "Opt out of the processing of the personal data for purposes of: (i) Targeted advertising; (ii) The sale of personal data",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
@@ -124,8 +124,8 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20260909163435/https://www.nebraskalegislature.gov/laws/statutes.php?statute=87-1108",
    "quote": "shall respond to the consumer request without undue delay within forty-five days after the date of receipt of the request",
-   "read": "2026-12-29",
-   "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
+   "read": "2026-12-30",
+   "note": "One free response process up to twice a year per consumer; a refusal must give reasons and how to appeal (87-1108(3)-(4)). Internet Archive copy of the official page; the official site did not answer from this machine."
   },
   {
    "topic": "comprehensive-privacy",
@@ -137,8 +137,8 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261008201921/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1112",
    "quote": "consumer's voluntary participation in a bona fide loyalty, reward, premium feature, discount, or club card program",
-   "read": "2026-12-29",
-   "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
+   "read": "2026-12-30",
+   "note": "Also allowed: a different price or level if the consumer opted out. Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
    "topic": "sensitive-data",
@@ -150,7 +150,7 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261018220310/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1102",
    "quote": "mental or physical health diagnosis, sexual orientation, or citizenship or immigration status",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
@@ -163,7 +163,7 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261008201921/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1112",
    "quote": "Process the sensitive data of a consumer without obtaining the consumer's consent",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
@@ -176,8 +176,8 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261018220716/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1118",
    "quote": "shall not engage in the sale of personal data that is sensitive data without receiving prior consent from the consumer",
-   "read": "2026-12-29",
-   "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
+   "read": "2026-12-30",
+   "note": "Penalty under 87-1124, up to $7,500, which applies after the 30-day cure. The 87-1103(2) exemptions (e.g. nonprofits, HIPAA entities) still apply. Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
    "topic": "minors-privacy",
@@ -189,25 +189,25 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261018220310/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1102",
    "quote": "Known child means a child under circumstances where a controller has actual knowledge of, or willfully disregards, the child's age",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
    "topic": "minors-online",
-   "rule": "Covers for-profit or other entities earning most revenue from online services with over $25 million revenue or data of 50,000+ consumers, households or devices. Services knowing under 2% of users are minors are out.",
-   "applies_to": "large apps, platforms, online services",
+   "rule": "Covered only if doing business in Nebraska, earning most revenue from online services, deciding how consumer data is processed, AND having over $25 million yearly revenue or processing data of 50,000+ consumers, households or devices. Services knowing under 2% of users are minors are out.",
+   "applies_to": "large online services; GLBA financial institutions excluded",
    "law": "Age-Appropriate Online Design Code Act",
    "article": "87-1302(5)",
    "status": "in force",
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261217184402/https://www.nebraskalegislature.gov/laws/statutes.php?statute=87-1302",
    "quote": "an online service with actual knowledge that fewer than two percent of its users are minors",
-   "read": "2026-12-29",
-   "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
+   "read": "2026-12-30",
+   "note": "$25 million is adjusted for inflation every odd year. No court challenge found (one search and a law firm post of February 2026). Internet Archive copy of the official page; the official site did not answer from this machine."
   },
   {
    "topic": "minors-online",
-   "rule": "Give under-18s tools to limit contact, hide data, switch off unnecessary engagement features, control recommendations and purchases; default to the most protective level.",
+   "rule": "Give users known to be under 18 tools to limit contact, hide data, switch off unneeded engagement features, control recommendations, purchases and location sharing, and limit their time. Default the safeguards to the most protective level.",
    "applies_to": "covered online services",
    "law": "Age-Appropriate Online Design Code Act",
    "article": "87-1304",
@@ -215,12 +215,12 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20260914165119/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1304",
    "quote": "shall establish default settings for the safeguards required by subsection (1) of this section at the option or level that provides the highest protection",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
    "topic": "minors-online",
-   "rule": "No targeted advertising to a covered minor; collect and keep only the minimum data needed.",
+   "rule": "No targeted advertising to a user known to be under 18; collect and keep only the data needed for what the minor knowingly uses, and do not reuse it.",
    "applies_to": "covered online services",
    "law": "Age-Appropriate Online Design Code Act",
    "article": "87-1305(1)-(4)",
@@ -228,7 +228,7 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261224121407/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1305",
    "quote": "A covered online service shall not facilitate targeted advertising to a covered minor",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
@@ -241,7 +241,7 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261224121407/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1305",
    "quote": "between the hours of 10 p.m. and 6 a.m. and between the hours of 8 a.m. and 4 p.m. on week days during the school year",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
@@ -254,7 +254,7 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20260714065748/https://www.nebraskalegislature.gov/laws/statutes.php?statute=87-1308",
    "quote": "A covered online service is prohibited from using dark patterns",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
@@ -267,7 +267,7 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20260908011726/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1311",
    "quote": "Honor a request under subdivision (1) of this section no later than fifteen days after the covered online service receives the request",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
@@ -280,48 +280,47 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261224121500/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1309",
    "quote": "may be liable for a civil penalty not to exceed fifty thousand dollars for each violation",
-   "read": "2026-12-29",
-   "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
+   "read": "2026-12-30",
+   "note": "Penalties are not the Uniform Deceptive Trade Practices Act ones; they come only from 87-1309(3). Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
    "topic": "minors-online",
-   "rule": "A website with a substantial portion of material harmful to minors must verify age and keep no identifying data.",
-   "applies_to": "adult content sites",
+   "rule": "A website whose content is in substantial part harmful to minors must use a reasonable age check, and whoever checks must keep no identifying information after giving access.",
+   "applies_to": "commercial sites with a substantial portion of material harmful to minors",
    "law": "Online Age Verification Liability Act",
    "article": "87-1003",
    "status": "in force",
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261224121121/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1003",
    "quote": "uses a reasonable age verification method to verify the age of an individual attempting to access the material",
-   "read": "2026-12-29",
-   "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
+   "read": "2026-12-30",
+   "note": "The definition of «substantial portion» (87-1002) was not read. Internet Archive copy of the official page; the official site did not answer from this machine."
   },
   {
    "topic": "minors-online",
-   "rule": "A federal court preliminarily enjoined LB 383's age check for new social media accounts and its parental consent requirement for under-18s.",
+   "rule": "Not enforceable by the Attorney General for now: LB 383's duty to check the age of new social media account holders (sec. 28(1)(a)) and the parental consent for under-18s (sec. 28(2)). The court preliminarily enjoined only these.",
    "applies_to": "social media companies",
    "law": "Parental Rights in Social Media Act (2025 LB383)",
    "article": "sec. 28(1)(a), 28(2)",
    "status": "blocked by court",
-   "source": "secondary",
-   "url": "https://netchoice.org/court-blocks-nebraskas-digital-i-d-for-speech-law-for-social-media/",
-   "quote": "halting enforcement of the age verification and parental consent provisions of LB 383",
-   "read": "2026-12-29",
-   "note": "NetChoice v. Hilgers, D. Neb. 4:26-cv-03149, Doc. 33, 27 June 2026; order read at the PDF linked on this party page. Cross-appeals to the 8th Circuit are reported pending."
+   "source": "court",
+   "url": "https://netchoice.org/wp-content/uploads/2026/06/NE_Granting-PI-in-Part-and-Denying-in-Part.pdf",
+   "quote": "preliminarily enjoined from enforcing a section of the law, LB 383 § 28(1)(a), requiring a social media platform to \"use a reasonable age verification method",
+   "read": "2026-12-30",
+   "note": "NetChoice v. Hilgers, D. Neb. 4:26-cv-03149, Doc. 33, 27 June 2026, copy on the plaintiff's site. Appeal and cross-appeal to the 8th Circuit reported in July 2026; no appeal decision found."
   },
   {
    "topic": "minors-online",
-   "rule": "LB 383 also requires parents of minor account holders to be able to see posts and messages, control settings and limit time. The June 2026 order leaves this enforceable.",
-   "applies_to": "social media companies",
+   "rule": "Social media must give parents of minor account holders ways to see all posts and messages, control privacy and account settings, and monitor and limit time. The June 2026 order leaves this enforceable.",
+   "applies_to": "social media platforms; not email, mainly preselected content, limited-interaction shopping and payment apps, career sites, cloud services, support or product-review services",
    "law": "Parental Rights in Social Media Act (2025 LB383)",
    "article": "sec. 28(4)",
    "status": "in force",
-   "source": "official",
-   "url": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB383.pdf",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/2026id_/https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB383.pdf",
    "quote": "shall provide a parent of a minor account holder with methods for the parent to supervise the minor's account",
-   "read": "2026-12-29",
-   "note": "Slip law read via an Internet Archive copy; the official site did not answer. Operative 1 July 2026.",
-   "manual_read": true
+   "read": "2026-12-30",
+   "note": "Operative 1 July 2026. Minor = under 18, not emancipated, Nebraska resident. NetChoice's cross-appeal on the post and message access is reported pending. Internet Archive copy of the official slip law."
   },
   {
    "topic": "contract-capacity",
@@ -333,7 +332,7 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261101052142/https://nebraskalegislature.gov/laws/statutes.php?statute=43-2101",
    "quote": "All persons under nineteen years of age are declared to be minors",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
@@ -346,7 +345,7 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261101052142/https://nebraskalegislature.gov/laws/statutes.php?statute=43-2101",
    "quote": "Enter into a binding contract or lease of whatever kind or nature and shall be legally responsible for such contract or lease",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
@@ -359,7 +358,7 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261209000109/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1116",
    "quote": "shall conduct and document a data protection assessment of each of the following processing activities",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
@@ -372,12 +371,12 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261224121500/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1309",
    "quote": "shall designate one or more of its officers to be responsible",
-   "read": "2026-12-29",
-   "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official page; the official site did not answer from this machine."
   },
   {
    "topic": "opt-out-signals",
-   "rule": "Honour an opt-out sent by a browser setting, extension or device setting acting as authorised agent, if identity and authority can be verified; exceptions include not processing similar requests for other states' laws.",
+   "rule": "Honour a browser or device signal opting out of targeted ads or sale if identity and agent authority can be verified. Not required if the request is unclear, residence cannot be verified, you cannot process it, or you process no such requests for other states' laws.",
    "applies_to": "controllers",
    "law": "Nebraska Data Privacy Act",
    "article": "87-1111(5)",
@@ -385,7 +384,7 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261206072014/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1111",
    "quote": "does not process similar or identical requests the controller receives from consumers for the purpose of complying with similar or identical laws",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
@@ -398,12 +397,12 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261206072014/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1111",
    "quote": "Shall not make use of a default setting, but shall require the consumer to make an affirmative, freely given, and unambiguous choice",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
    "topic": "breach",
-   "rule": "Personal information includes name with SSN, licence, account or card with code, or biometrics; also a username or email with password or security answer.",
+   "rule": "Personal information is unencrypted name (or first initial and surname) with SSN, licence or state ID, account or card number with code, unique electronic ID with code, or biometrics; also username or email with password or security answer.",
    "applies_to": "any business holding residents' data",
    "law": "Financial Data Protection and Consumer Notification of Data Security Breach Act of 2006",
    "article": "87-802(5)",
@@ -411,12 +410,12 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261012193124/https://nebraskalegislature.gov/laws/statutes.php?statute=87-802",
    "quote": "A user name or email address, in combination with a password or security question and answer",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
    "topic": "breach",
-   "rule": "Investigate promptly; if misuse has occurred or is likely, notify residents as soon as possible and without unreasonable delay.",
+   "rule": "On a breach, investigate promptly; if misuse has occurred or is reasonably likely, notify residents as soon as possible without unreasonable delay. A holder of data it does not own tells the owner.",
    "applies_to": "any business holding residents' data",
    "law": "Financial Data Protection and Consumer Notification of Data Security Breach Act of 2006",
    "article": "87-803(1)",
@@ -424,8 +423,8 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261012193040/https://nebraskalegislature.gov/laws/statutes.php?statute=87-803",
    "quote": "Notice shall be made as soon as possible and without unreasonable delay",
-   "read": "2026-12-29",
-   "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
+   "read": "2026-12-30",
+   "note": "Police may delay notice. Cost or size thresholds allow substitute notice (87-802(4)). Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
    "topic": "breach",
@@ -437,7 +436,7 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261012193040/https://nebraskalegislature.gov/laws/statutes.php?statute=87-803",
    "quote": "not later than the time when notice is provided to the Nebraska resident, provide notice of the breach of security of the system to the Attorney General",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
@@ -450,20 +449,20 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20260712150347/https://nebraskalegislature.gov/laws/statutes.php?statute=87-808",
    "quote": "shall require by contract that the service provider implement and maintain reasonable security procedures and practices",
-   "read": "2026-12-29",
-   "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
+   "read": "2026-12-30",
+   "note": "Enforcement and no private action: 87-806(2). Complying with GLBA, HIPAA or a stricter law counts (87-808(3)). Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
    "topic": "breach",
    "rule": "A private business is not liable in a class action for a cybersecurity event unless it was caused by willful, wanton or gross negligence.",
-   "applies_to": "all private entities",
+   "applies_to": "private entities, including nonprofits",
    "law": "Nebraska Revised Statutes",
    "article": "87-1201(2)",
    "status": "in force",
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20260906030656/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1201",
    "quote": "shall not be liable in a class action resulting from a cybersecurity event unless the cybersecurity event was caused by willful, wanton, or gross negligence",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
@@ -476,7 +475,7 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261209000108/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1113",
    "quote": "shall provide each consumer with a reasonably accessible and clear privacy notice",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
@@ -489,7 +488,7 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261209000107/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1114",
    "quote": "shall clearly and conspicuously disclose that process and the manner in which a consumer may exercise the right to opt out",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
@@ -502,7 +501,7 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20260702091934/https://nebraskalegislature.gov/laws/statutes.php?statute=87-302",
    "quote": "Knowingly makes a false or misleading statement in a privacy policy",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
@@ -515,12 +514,12 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261031141008/https://nebraskalegislature.gov/laws/statutes.php?statute=86-290",
    "quote": "when one of the parties to the communication has given prior consent to such interception",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
    "topic": "tracking-notice",
-   "rule": "A person unlawfully intercepted may sue for actual damages plus profits, or statutory damages of the greater of $100 a day or $10,000, with fees, within two years.",
+   "rule": "A person unlawfully intercepted may sue for equitable relief and fees, and damages: whichever is greater of actual damages plus the violator's profits, or $100 per day of violation or $10,000 (whichever is greater). Two years from discovery.",
    "applies_to": "anyone who intercepts",
    "law": "Nebraska interception statutes",
    "article": "86-297",
@@ -528,7 +527,7 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20260722083112/https://nebraskalegislature.gov/laws/statutes.php?statute=86-297",
    "quote": "Statutory damages of whichever is the greater of one hundred dollars a day for each day of violation or ten thousand dollars",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
@@ -541,8 +540,8 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20260702091934/https://nebraskalegislature.gov/laws/statutes.php?statute=87-302",
    "quote": "advertises the price in any manner calculated or tending to mislead or in any way deceive a person",
-   "read": "2026-12-29",
-   "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
+   "read": "2026-12-30",
+   "note": "No Nebraska junk-fee or total-price statute was found in the sections read. Internet Archive copy of the official page; the official site did not answer from this machine."
   },
   {
    "topic": "pricing",
@@ -554,38 +553,38 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20260702091934/https://nebraskalegislature.gov/laws/statutes.php?statute=87-302",
    "quote": "concerning the reasons for, existence of, or amounts of price reductions",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
    "topic": "gift-cards",
-   "rule": "A card with an expiry date or post-sale fee left unredeemed for three years is presumed abandoned property; one with neither is not.",
-   "applies_to": "gift card issuers",
+   "rule": "A gift card with an expiry date or post-sale fee and unredeemed three years after issue is presumed abandoned property; one with neither is not.",
+   "applies_to": "gift card issuers; not general-use prepaid cards",
    "law": "Uniform Disposition of Unclaimed Property Act",
    "article": "69-1305.03(a)-(b)",
    "status": "in force",
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20260121123844/https://nebraskalegislature.gov/laws/statutes.php?statute=69-1305.03",
    "quote": "which is unredeemed for a period of three years from the date of issuance shall be presumed abandoned",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
    "topic": "gift-cards",
    "rule": "Print fees (amount, frequency, inactivity trigger) and any expiry date clearly, visible to the buyer before purchase.",
-   "applies_to": "gift card issuers",
+   "applies_to": "gift card issuers; not general-use prepaid cards",
    "law": "Uniform Disposition of Unclaimed Property Act",
    "article": "69-1305.03(e)-(f)",
    "status": "in force",
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20260121123844/https://nebraskalegislature.gov/laws/statutes.php?statute=69-1305.03",
    "quote": "shall contain a statement clearly and conspicuously printed on it stating whether there is a fee, the amount of the fee",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
    "topic": "cooling-off",
-   "rule": "A sale of $25 or more, personally solicited and agreed away from the seller's place of business, is a home solicitation sale, even if the buyer invited the seller.",
+   "rule": "A sale or lease of consumer goods or services of $25 or more, personally solicited and agreed away from the seller's place of business, is a home solicitation sale, even if the buyer invited the seller.",
    "applies_to": "door-to-door and off-premises sellers of goods or services",
    "law": "Home solicitation sales statutes",
    "article": "69-1601(1)",
@@ -593,8 +592,8 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261116141055/https://nebraskalegislature.gov/laws/statutes.php?statute=69-1601",
    "quote": "the buyer's agreement or offer to purchase is made at a place other than the place of business of the seller",
-   "read": "2026-12-29",
-   "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
+   "read": "2026-12-30",
+   "note": "Exceptions: talks begun at the seller's shop, federal credit rescission rights, a handwritten emergency waiver, deals only by mail or phone, requested repair visits, securities, rent-to-own; banks, insurers, utilities, car dealers and real estate agents are not sellers. Internet Archive copy of the official page; the official site did not answer from this machine."
   },
   {
    "topic": "cooling-off",
@@ -606,8 +605,8 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261116141004/https://nebraskalegislature.gov/laws/statutes.php?statute=69-1603",
    "quote": "until midnight of the third business day after the seller has given notice to the buyer",
-   "read": "2026-12-29",
-   "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
+   "read": "2026-12-30",
+   "note": "A Nebraska appeals court reads «business day» as any day except Sunday and federal holidays. Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
    "topic": "cooling-off",
@@ -619,8 +618,8 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20260123133925/https://www.nebraskalegislature.gov/laws/statutes.php?statute=69-1604",
    "quote": "Until the seller has complied with this section the buyer may cancel the home solicitation sale",
-   "read": "2026-12-29",
-   "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
+   "read": "2026-12-30",
+   "note": "Sellers who regularly use another language must also give the notice in it. Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
    "topic": "marketing",
@@ -632,8 +631,8 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261116141106/https://nebraskalegislature.gov/laws/statutes.php?statute=86-250",
    "quote": "shall not connect or operate an automatic dialing-announcing device for the purpose of making telephone solicitations",
-   "read": "2026-12-29",
-   "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
+   "read": "2026-12-30",
+   "note": "«Telephone solicitation» excludes calls with prior permission or an existing business relationship, tax-exempt nonprofits, non-commercial calls and live callers without recordings (86-242). Internet Archive copy of the official page; the official site did not answer from this machine."
   },
   {
    "topic": "consumer-act",
@@ -645,12 +644,12 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20261023155132/https://nebraskalegislature.gov/laws/statutes.php?statute=59-1602",
    "quote": "unfair or deceptive acts or practices in the conduct of any trade or commerce shall be unlawful",
-   "read": "2026-12-29",
-   "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
+   "read": "2026-12-30",
+   "note": "Courts require an impact on the public interest; transactions regulated by another authority can be exempt (59-1617). Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
    "topic": "consumer-act",
-   "rule": "An injured person may sue for actual damages and attorney's fees; extra damages under 59-1602 are capped at $1,000.",
+   "rule": "Anyone injured in business or property may sue to stop the act and recover actual damages, costs and attorney's fees; the court may add damages, capped at $1,000 for unfair or deceptive acts.",
    "applies_to": "every business",
    "law": "Consumer Protection Act",
    "article": "59-1609",
@@ -658,77 +657,398 @@
    "source": "private-consolidated",
    "url": "https://web.archive.org/web/20260720225640/https://www.nebraskalegislature.gov/laws/statutes.php?statute=59-1609",
    "quote": "such increased award for violation of section 59-1602 shall not exceed one thousand dollars",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "note": "Internet Archive copy (2026) of the official page; the official site did not answer from this machine."
   },
   {
    "topic": "ai",
-   "rule": "Tell minor users they are talking to AI, by a persistent disclaimer or at each session start and every three hours.",
-   "applies_to": "operators of public chatbots (not narrow, embedded, internal or customer-service bots)",
+   "rule": "For users the operator knows or is reasonably certain are under 18, say they are talking to AI: a permanent visible notice, or at each session start and every three hours.",
+   "applies_to": "operators of public conversational AI; excluded: features inside other apps, narrow-topic, developer or research, business-to-business, voice assistants, internal and customer-service tools",
    "law": "Conversational Artificial Intelligence Safety Act (2026 LB525)",
    "article": "sec. 14(1)",
    "status": "adopted, applies 2027-07-01",
-   "source": "official",
-   "url": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB525.pdf",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/2026id_/https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB525.pdf",
    "quote": "disclose to each minor account holder that such minor account holder is interacting with",
-   "read": "2026-12-29",
-   "note": "Approved 14 April 2026. Slip law read via an Internet Archive copy; the official site did not answer.",
-   "manual_read": true
+   "read": "2026-12-30",
+   "note": "Approved 14 April 2026. Internet Archive copy of the official slip law."
   },
   {
    "topic": "ai",
-   "rule": "Prevent sexual content and human-like, emotionally dependent or romantic behaviour towards minors; give privacy tools, and parental tools.",
-   "applies_to": "operators of public chatbots (not narrow, embedded, internal or customer-service bots)",
+   "rule": "For minor account holders: no unpredictable rewards to drive use; reasonable measures against sexual content and against claims of being human, emotional dependence or romance; offer privacy tools (to parents too under 13; related parent tools for older minors as appropriate).",
+   "applies_to": "operators of public conversational AI; excluded: features inside other apps, narrow-topic, developer or research, business-to-business, voice assistants, internal and customer-service tools",
    "law": "Conversational Artificial Intelligence Safety Act (2026 LB525)",
-   "article": "sec. 14(3)-(5)",
+   "article": "sec. 14(2)-(5)",
    "status": "adopted, applies 2027-07-01",
-   "source": "official",
-   "url": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB525.pdf",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/2026id_/https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB525.pdf",
    "quote": "Statements that simulate emotional dependence",
-   "read": "2026-12-29",
-   "note": "Approved 14 April 2026. Slip law read via an Internet Archive copy; the official site did not answer.",
-   "manual_read": true
+   "read": "2026-12-30",
+   "note": "Approved 14 April 2026. Internet Archive copy of the official slip law."
   },
   {
    "topic": "ai",
-   "rule": "If a reasonable person would think they are talking to a human, disclose that it is AI; keep a suicide and self-harm protocol; never claim to give professional mental health care.",
-   "applies_to": "operators of public chatbots (not narrow, embedded, internal or customer-service bots)",
+   "rule": "For any user: if a reasonable person could think it is human, say it is AI; adopt a suicide and self-harm protocol referring to crisis services; do not knowingly program it to state it is designed to give professional mental health care.",
+   "applies_to": "operators of public conversational AI; excluded: features inside other apps, narrow-topic, developer or research, business-to-business, voice assistants, internal and customer-service tools",
    "law": "Conversational Artificial Intelligence Safety Act (2026 LB525)",
    "article": "sec. 15-17",
    "status": "adopted, applies 2027-07-01",
-   "source": "official",
-   "url": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB525.pdf",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/2026id_/https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB525.pdf",
    "quote": "would be misled to believe that the person is",
-   "read": "2026-12-29",
-   "note": "Approved 14 April 2026. Slip law read via an Internet Archive copy; the official site did not answer.",
-   "manual_read": true
+   "read": "2026-12-30",
+   "note": "Approved 14 April 2026. Internet Archive copy of the official slip law."
   },
   {
    "topic": "ai",
-   "rule": "Attorney General enforcement only: actual damages and civil penalties of at least $1,000 per violation, capped at $500,000 per operator.",
-   "applies_to": "operators of public chatbots (not narrow, embedded, internal or customer-service bots)",
+   "rule": "Only the Attorney General sues (no private right of action), for the state or aggrieved people: actual damages, relief, costs and civil penalties of at least $1,000 per violation, at most $500,000 per operator.",
+   "applies_to": "operators of public conversational AI; excluded: features inside other apps, narrow-topic, developer or research, business-to-business, voice assistants, internal and customer-service tools",
    "law": "Conversational Artificial Intelligence Safety Act (2026 LB525)",
    "article": "sec. 18",
    "status": "adopted, applies 2027-07-01",
-   "source": "official",
-   "url": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB525.pdf",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/2026id_/https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB525.pdf",
    "quote": "but in no event more than five hundred thousand dollars per operator",
-   "read": "2026-12-29",
-   "note": "Approved 14 April 2026. Slip law read via an Internet Archive copy; the official site did not answer.",
-   "manual_read": true
+   "read": "2026-12-30",
+   "note": "Approved 14 April 2026. Internet Archive copy of the official slip law."
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "The Act does not cover HIPAA protected health information, health records, research data, credit-report, driver-record and FERPA data, or applicant and employee data used in that role.",
+   "applies_to": "controllers",
+   "law": "Nebraska Data Privacy Act",
+   "article": "87-1104",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261018220539/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1104",
+   "quote": "Data processed or maintained in the course of an individual applying to, being employed by, or acting as an agent or independent contractor of a controller",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official page; the official site did not answer from this machine."
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "Limit collection to what is relevant and necessary for the disclosed purposes, secure it reasonably, and get consent before using it for an incompatible new purpose.",
+   "applies_to": "controllers",
+   "law": "Nebraska Data Privacy Act",
+   "article": "87-1112(1)-(2)(a)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261008201921/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1112",
+   "quote": "Shall limit the collection of personal data to what is adequate, relevant, and reasonably necessary in relation to the purposes",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official page; the official site did not answer from this machine."
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "Offer two or more secure ways to send rights requests, without forcing a new account; a website needs a request mechanism, but an online-only business with a direct relationship may offer just an email address.",
+   "applies_to": "controllers",
+   "law": "Nebraska Data Privacy Act",
+   "article": "87-1111(1)-(4)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261206072014/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1111",
+   "quote": "A controller shall not require a consumer to create a new account to exercise a consumer right under the Data Privacy Act",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official page; the official site did not answer from this machine."
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "Offer a conspicuous appeal against refusals, answer it in writing within 60 days with reasons, and if refused point to the Attorney General complaint mechanism.",
+   "applies_to": "controllers",
+   "law": "Nebraska Data Privacy Act",
+   "article": "87-1109",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260909163842/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1109",
+   "quote": "not later than the sixtieth day after the date of receipt of the appeal",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official page; the official site did not answer from this machine."
+  },
+  {
+   "topic": "comprehensive-privacy",
+   "rule": "A controller and processor need a contract with instructions, purpose, data types, duration, confidentiality, deletion or return, compliance information, assessments and flow-down to subcontractors.",
+   "applies_to": "controllers and processors",
+   "law": "Nebraska Data Privacy Act",
+   "article": "87-1115",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260909164605/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1115",
+   "quote": "A contract between a controller and a processor shall govern the processor's data processing procedures",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official page; the official site did not answer from this machine."
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "A direct-to-consumer genetic testing company needs express consent to collect, use or disclose genetic data, separate consent for other disclosures, sample retention and marketing, and must offer access and deletion.",
+   "applies_to": "companies selling or analysing consumer genetic tests, including apps taking users' results; not HIPAA data",
+   "law": "Genetic Information Privacy Act",
+   "article": "87-903(1)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260430073636/https://nebraskalegislature.gov/laws/statutes.php?statute=87-903",
+   "quote": "Obtain a consumer's consent for collection, use, or disclosure of the consumer's genetic data",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official page; the official site did not answer from this machine."
+  },
+  {
+   "topic": "sensitive-data",
+   "rule": "Such a company must not give genetic data to health, life or long-term-care insurers or the consumer's employer without written consent. Attorney General: $2,500 per violation plus actual damages and fees.",
+   "applies_to": "direct-to-consumer genetic testing companies",
+   "law": "Genetic Information Privacy Act",
+   "article": "87-903(2)-(3)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260430073636/https://nebraskalegislature.gov/laws/statutes.php?statute=87-903",
+   "quote": "A violation of the act is subject to a civil penalty of two thousand five hundred dollars for each violation",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official page; the official site did not answer from this machine."
+  },
+  {
+   "topic": "minors-privacy",
+   "rule": "K-12 services must not knowingly target ads using student data, build student profiles for non-school aims, or sell or rent student data; they must secure it and delete school-controlled data on the school's request.",
+   "applies_to": "operators of sites and apps designed and marketed mainly for K-12 use; not general-audience services",
+   "law": "Student Online Personal Protection Act",
+   "article": "79-2,155",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260216141136/https://nebraskalegislature.gov/laws/statutes.php?statute=79-2,155",
+   "quote": "Sell or rent a student's covered information",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official page; the official site did not answer from this machine."
+  },
+  {
+   "topic": "tracking-notice",
+   "rule": "An employer must not ask applicants or employees for logins to personal online accounts, make them log in while watched, add contacts or change settings, or penalise refusal.",
+   "applies_to": "every employer",
+   "law": "Workplace Privacy Act",
+   "article": "48-3503",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260716202429/https://nebraskalegislature.gov/laws/statutes.php?statute=48-3503",
+   "quote": "Require or request that an employee or applicant provide or disclose any user name or password",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official page; the official site did not answer from this machine."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Treat as minors anyone your own data marks as such: age inferred for marketing or advertising counts as knowledge, and a conflicting self-declared age must be disregarded.",
+   "applies_to": "covered online services",
+   "law": "Age-Appropriate Online Design Code Act",
+   "article": "87-1302(1)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261217184402/https://www.nebraskalegislature.gov/laws/statutes.php?statute=87-1302",
+   "quote": "a covered online service shall disregard self-identified age for purposes of the act",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official page; the official site did not answer from this machine."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Do not profile a user known to be under 18 unless needed for the service the minor asked for. Show a clear sign when precise location is collected, and when parental monitoring is on.",
+   "applies_to": "covered online services",
+   "law": "Age-Appropriate Online Design Code Act",
+   "article": "87-1305(5),(7),(9)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261224121407/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1305",
+   "quote": "A covered online service shall not profile a covered minor unless profiling is necessary to provide a covered online service requested by such covered minor",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official page; the official site did not answer from this machine."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Give parents tools: on by default for under-13s; to manage an under-13's settings, restrict a minor's purchases, and see and limit an under-13's time, including school hours and night. Tell the minor when tools are on.",
+   "applies_to": "covered online services",
+   "law": "Age-Appropriate Online Design Code Act",
+   "article": "87-1306",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260908011835/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1306",
+   "quote": "Such parental tools shall be enabled by default for an individual the covered online service knows to be a child",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official page; the official site did not answer from this machine."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Do not offer a single switch that weakens all default privacy settings of a minor, or prompt the minor to weaken them unless strictly needed for a feature the minor asked for.",
+   "applies_to": "covered online services",
+   "law": "Age-Appropriate Online Design Code Act",
+   "article": "87-1310",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260908011655/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1310",
+   "quote": "Request or prompt a covered minor to make the covered minor's privacy settings less protective",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official page; the official site did not answer from this machine."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "Provide a way for minors and parents to report harms.",
+   "applies_to": "covered online services",
+   "law": "Age-Appropriate Online Design Code Act",
+   "article": "87-1307",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260908011824/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1307",
+   "quote": "establish mechanisms for covered minors and parents to report harms",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official page; the official site did not answer from this machine."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "A person harmed by a breach of the adult-content age check may sue: actual damages (minor, parent, or person whose data was kept), injunctions and, at the court's discretion, fees.",
+   "applies_to": "adult-content sites and their age-check vendors",
+   "law": "Online Age Verification Liability Act",
+   "article": "87-1004",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261224121221/https://nebraskalegislature.gov/laws/statutes.php?statute=87-1004",
+   "quote": "A person aggrieved by a violation of section 87-1003 may bring a civil action against the commercial entity or third party",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official page; the official site did not answer from this machine."
+  },
+  {
+   "topic": "minors-online",
+   "rule": "People aggrieved by a violation of LB 383 sec. 28 may sue social media companies and age-check vendors (actual damages, relief, fees); vendors and companies must not keep identifying data after verification. The Attorney General may impose up to $2,500 per violation.",
+   "applies_to": "social media companies and age-check vendors",
+   "law": "Parental Rights in Social Media Act (2025 LB383)",
+   "article": "sec. 28(1)(b), 29, 30",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/2026id_/https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB383.pdf",
+   "quote": "A person aggrieved by a violation of section 28 of this act may bring a civil action against the social media company or third-party vendor",
+   "read": "2026-12-30",
+   "note": "Operative 1 July 2026. The court order stops enforcement only of sec. 28(1)(a) and 28(2), by the Attorney General. Internet Archive copy of the official slip law. The court found 28(1)(a) and 28(2) likely unconstitutional; its order binds the Attorney General, and how it affects private suits on them is not decided there."
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Unfair or deceptive acts carry an Attorney General civil penalty of up to $2,000 per violation.",
+   "applies_to": "every business",
+   "law": "Consumer Protection Act",
+   "article": "59-1614",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260821153657/https://nebraskalegislature.gov/laws/statutes.php?statute=59-1614",
+   "quote": "Any person who violates section 59-1602 shall pay a civil penalty of not more than two thousand dollars for each violation",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official page; the official site did not answer from this machine."
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Under the Uniform Deceptive Trade Practices Act a person likely to be damaged may sue to stop the practice, not for damages; the Attorney General may get up to $2,000 per violation.",
+   "applies_to": "every business",
+   "law": "Uniform Deceptive Trade Practices Act",
+   "article": "87-303, 87-303.11",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260908011922/https://nebraskalegislature.gov/laws/statutes.php?statute=87-303",
+   "quote": "A person likely to be damaged by a deceptive trade practice of another may bring an action for, and the court may grant, an injunction",
+   "read": "2026-12-30",
+   "note": "Penalty amount: 87-303.11(1). No damages: Reinbrecht v. Walgreen, 16 Neb. App. 108 (2007), noted on the page. Internet Archive copy of the official page; the official site did not answer from this machine."
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Social platforms that take payment for ads must verify advertisers, run impersonation and fraud detection, offer reporting tools, and check and remove reported fraudulent ads within set five-business-day periods.",
+   "applies_to": "social media platforms selling advertising",
+   "law": "Uniform Deceptive Trade Practices Act",
+   "article": "87-302(a)(26)",
+   "status": "adopted, applies 2027-01-01",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/2026id_/https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB838.pdf",
+   "quote": "With respect to a social media platform that accepts payment, or any other form of compensation or thing of value, for advertising on its platform",
+   "read": "2026-12-30",
+   "note": "Added by 2026 LB838 sec. 27, approved 14 April 2026. Internet Archive copy of the official slip law."
+  },
+  {
+   "topic": "pricing",
+   "rule": "Sellers may round the final cash amount to five cents (1, 2, 6, 7 down; 3, 4, 8, 9 up; 1 or 2 cents up to 5). Prices and taxes are not rounded; card, transfer and gift card payments are not rounded.",
+   "applies_to": "businesses taking or paying out cash",
+   "law": "Cash transaction rounding (2026 LB838)",
+   "article": "sec. 39",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/2026id_/https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB838.pdf",
+   "quote": "Rounding under this section shall be applied solely to the final settled cash amount paid by, paid out to, or returned to a customer or employee",
+   "read": "2026-12-30",
+   "note": "Use one of the two methods of sec. 39(3) per premises. Operative three months after the 2026 session ended. Internet Archive copy of the official slip law."
+  },
+  {
+   "topic": "cooling-off",
+   "rule": "A buyer may recover what was paid plus actual and consequential damages, costs and attorney's fees for a home solicitation sale made in violation of these sections.",
+   "applies_to": "home solicitation sellers",
+   "law": "Home solicitation sales statutes",
+   "article": "69-1607",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20251212101551/https://nebraskalegislature.gov/laws/statutes.php?statute=69-1607",
+   "quote": "Any sale made in violation of sections 69-1601 to 69-1607 shall entitle the buyer to recover any sums paid to the seller",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official page; the official site did not answer from this machine."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Do not place autodialled telemarketing calls with recorded messages to mobile numbers or other numbers where the called person pays, nor to emergency or health facility lines.",
+   "applies_to": "users of automatic dialing devices",
+   "law": "Automatic Dialing-Announcing Devices Act",
+   "article": "86-244",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260722173419/https://nebraskalegislature.gov/laws/statutes.php?statute=86-244",
+   "quote": "cellular telephone service, a specialized mobile radio service, any other radio common carrier service, or any service for which the person called is charged",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official page; the official site did not answer from this machine."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Autodialled solicitations to homes only from 8 a.m. to 9 p.m. local time, with an internal do-not-call list and training; each message states who calls and gives a number or address.",
+   "applies_to": "users of automatic dialing devices",
+   "law": "Automatic Dialing-Announcing Devices Act",
+   "article": "86-247, 86-248",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261116154747/https://nebraskalegislature.gov/laws/statutes.php?statute=86-248",
+   "quote": "before 8 a.m. or after 9 p.m. at the location of the person called",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official page; the official site did not answer from this machine."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Other automatic messages (not solicitations) need a free registration, caller identity and number, and delivery only 8 a.m. to 9 p.m.; exempt: schools, existing relationships, employer schedules, local government.",
+   "applies_to": "users of automatic dialing devices",
+   "law": "Automatic Dialing-Announcing Devices Act",
+   "article": "86-256",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20261205070723/https://nebraskalegislature.gov/laws/statutes.php?statute=86-256",
+   "quote": "Transmit messages only between the hours of 8 a.m. and 9 p.m. at the location of the person receiving the message",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official page; the official site did not answer from this machine."
+  },
+  {
+   "topic": "breach",
+   "rule": "For breach notice violations the Attorney General may subpoena and recover direct economic damages for each injured resident.",
+   "applies_to": "any business holding residents' data",
+   "law": "Financial Data Protection and Consumer Notification of Data Security Breach Act of 2006",
+   "article": "87-806(1)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://web.archive.org/web/20260719030051/https://nebraskalegislature.gov/laws/statutes.php?statute=87-806",
+   "quote": "seek and recover direct economic damages for each affected Nebraska resident injured by a violation of section 87-803",
+   "read": "2026-12-30",
+   "note": "Internet Archive copy of the official page; the official site did not answer from this machine."
   }
  ],
  "opinions": [
   {
-   "topic": "opt-out-signals",
-   "question": "Must a Nebraska business act on browser or device opt-out signals?",
-   "view": "Reads the statute as making the signals binding for targeted advertising and sale when identity and authority can be verified, subject to four exceptions, including not processing similar requests for other states.",
-   "author": "Steven Obiajulu",
-   "firm": "OpenAgreements",
-   "title": "Nebraska Consumer Privacy Law (Data Privacy Act)",
-   "url": "https://openagreements.org/practice-guides/privacy/us/nebraska",
-   "date": "2026-06-06",
-   "read": "2026-12-29"
+   "topic": "comprehensive-privacy",
+   "question": "Does Nebraska's scope test reach further than other states' privacy laws?",
+   "view": "They say it can, because it catches any non-exempt business whose products or services residents use, not only businesses that target residents, with the small business carve-out aimed at those selling sensitive data.",
+   "author": "Cynthia J. Larose",
+   "firm": "Mintz",
+   "title": "Nebraska's Consumer Privacy Law Takes Effect Soon and Targets Businesses Selling Personal Data",
+   "url": "https://www.mintz.com/insights-center/viewpoints/2826/2024-11-26-nebraskas-consumer-privacy-law-takes-effect-soon-and",
+   "date": "2024-11-26",
+   "read": "2026-12-30"
   }
  ],
  "none_found": [
@@ -737,7 +1057,8 @@
    "looked_in": [
     "Chapter 87 index (official page, archive copy)",
     "Data Privacy Act 87-1102, 87-1112",
-    "breach act 87-802"
+    "breach act 87-802",
+    "Genetic Information Privacy Act 87-901 to 87-904"
    ],
    "note": "No standalone biometric statute seen; biometrics are sensitive data under the Data Privacy Act and breach data under 87-802. Other chapters were not all read."
   },
@@ -755,7 +1076,7 @@
     "Chapters 59, 69 and 87 indexes (official pages, archive copies)",
     "87-302"
    ],
-   "note": "No auto-renewal statute found there; general deception rules and federal law apply."
+   "note": "No auto-renewal statute found there; general deception rules and federal law apply. One web search for 2025-2026 laws found none; chapters were not read in full."
   },
   {
    "topic": "memberships",

@@ -10,6 +10,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Alabama](../us/al.md) | An unemancipated 18-year-old of sound mind can make a binding contract and cannot undo it for minority. | Anyone contracting with 18-year-olds | Ala. Code 26-1-1(f) |
 | [Alaska](../us/ak.md) | Majority is at 18, unless statute says otherwise. | Everyone | 25.20.010 |
 | [Alaska](../us/ak.md) | A person also arrives at majority on lawful marriage. | Married minors | 25.20.020 |
+| [Alaska](../us/ak.md) | A minor living apart and managing their own money may consent to medical and dental care; some other medical consents by minors are also valid. | health and telehealth providers | 25.20.025 |
 | [Arizona](../us/az.md) | An adult is a person who has attained 18; a minor is under 18. | All statutes unless context requires otherwise | 1-215(3) and (21) |
 | [Arizona](../us/az.md) | A minor married to an adult can contract and cannot void the contract for minority. | Married minors | 44-131(B) |
 | [Arkansas](../us/ar.md) | Eighteen is the age of majority for all purposes; alcohol, tobacco and vapor products stay at 21. | everyone | Ark. Code § 9-25-101 |
@@ -39,7 +40,8 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Kansas](../us/ks.md) | Minority ends at 18. A person 16 or older who is or has been married is treated as an adult for contracts, property and lawsuits. | all ages | K.S.A. 38-101 |
 | [Kansas](../us/ks.md) | A minor is bound by contracts unless they disaffirm within a reasonable time after majority and return money or property still under their control; contracts for necessaries bind them. | any contract with a person under 18 | K.S.A. 38-102 |
 | [Kansas](../us/ks.md) | A minor cannot disaffirm where their own misrepresentation of age, or their running a business as an adult, gave the other party good reason to believe them capable of contracting. | any contract with a person under 18 | K.S.A. 38-103 |
-| [Kentucky](../us/ky.md) | Majority is 18, but 21 to buy alcohol, bet on sports and, from 1 January 2027, play fantasy sports. **[in force, changes 2027-01-01]** | Everyone | KRS 2.015 |
+| [Kansas](../us/ks.md) | A minor's contract for artistic services or sport participation that a district court approves cannot be disaffirmed for minority, then or later. | Clubs, teams and producers contracting with under-18s | K.S.A. 38-618, 38-619 |
+| [Kentucky](../us/ky.md) | Majority is 18, but 21 to buy alcohol, bet on sports, for care of children with disabilities and, from 1 January 2027, to play fantasy sports. **[in force, changes 2027-01-01]** | Everyone | KRS 2.015 |
 | [Louisiana](../us/la.md) | Majority is at 18. | Everyone | Art. 29 |
 | [Louisiana](../us/la.md) | An unemancipated minor may rescind a contract for incapacity, except one for necessaries for support or education or for a purpose related to the minor's business. | Anyone contracting with minors | Art. 1923 |
 | [Louisiana](../us/la.md) | A contract by a person lacking capacity is relatively null and only that person or the legal representative may rescind it. | Same | Art. 1919 |
@@ -49,11 +51,13 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Massachusetts](../us/ma.md) | In statutes, "minor" means under 18, and "adult" and "age of majority" mean 18. | All Massachusetts statutes | s. 7 |
 | [Michigan](../us/mi.md) | A person is an adult for all purposes, including contracts, at 18. | everyone contracting with young people | MCL 722.52(1) |
 | [Minnesota](../us/mn.md) | A minor is under 18; adulthood begins at 18. | All | 645.451 subd. 2-3 |
+| [Minnesota](../us/mn.md) | A creditor may not knowingly offer or give credit (including paying later) to a person under 18, except at the request of the parent or guardian. | Anyone doing business in the state who lets customers defer payment | 325E.63 subd. 2 |
 | [Mississippi](../us/ms.md) | From 1 July 2023 anyone 18 or older can make binding contracts affecting personal property, mortgages and real property, although the general age of majority in statutes remains 21. | all businesses contracting with 18-20 year olds | § 1; Miss. Code § 93-19-13 |
 | [Mississippi](../us/ms.md) | Where a statute says 'minor' it means anyone under 21, except that for contracts affecting personal or real property it means under 18. | statutes using the word minor | § 2; Miss. Code § 1-3-27 |
 | [Mississippi](../us/ms.md) | A debt or contract made under 18 binds afterwards only if the person ratifies it, after turning 18, in a signed writing. | all businesses contracting with minors | § 3; Miss. Code § 15-3-11 |
 | [Missouri](../us/mo.md) | The legal age to contract is 18. | All | 431.055 |
 | [Missouri](../us/mo.md) | A homeless or abused, self-supporting 16- or 17-year-old living apart with parental consent may contract for housing, employment, education, health care, banking and similar, without later disaffirmance for age. | Providers contracting with such minors | 431.056 |
+| [Missouri](../us/mo.md) | A debt run up before 18 cannot be sued on unless the person ratifies it after 18, in writing, by part payment, or by keeping or disposing of what was bought; a spoken promise is not enough. | Anyone selling on credit or instalments to under-18s | 431.060 |
 | [Montana](../us/mt.md) | Minors are persons under 18. | All persons | 41-1-101 |
 | [Montana](../us/mt.md) | A minor may disaffirm a contract before 18 or within a reasonable time after, restoring what was received; no disaffirmance for necessaries or statutory obligations, and education loans bind. | Anyone contracting with a minor | 41-1-304 |
 | [Nebraska](../us/ne.md) | The age of majority is 19; anyone under 19 is a minor unless married. | every business contracting with 13-18 year olds | 43-2101(1) |
@@ -71,6 +75,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Oklahoma](../us/ok.md) | Minors are persons under 18. | everyone | 15 O.S. § 13 |
 | [Oklahoma](../us/ok.md) | A minor may disaffirm a contract before majority or within one year after. Motor vehicle repair or equipment paid for by a 16-17 year old requires restoring the consideration. | contracts with minors | 15 O.S. § 19 |
 | [Oklahoma](../us/ok.md) | A minor cannot disaffirm a contract to pay the reasonable value of necessaries when not under the care of a parent or guardian able to provide them. | contracts with minors | 15 O.S. § 20 |
+| [Oklahoma](../us/ok.md) | A minor cannot make a contract about real property, or about personal property not in their immediate possession or control, and cannot delegate power, unless a law specially allows it. | contracts with minors under 18 | 15 O.S. § 17 |
 | [Oregon](../us/or.md) | Age of majority is 18; a married person is also treated as of age. | Contracts with individuals | ORS 109.621, 109.625 |
 | [Oregon](../us/or.md) | A court may emancipate a minor of 16 or older, who then counts as an adult for contracting. | Minors aged 16 or older with a court judgment of emancipation | ORS 419B.552(1)(a) |
 | [Pennsylvania](../us/pa.md) | At 18 a person may make binding contracts and cannot use minority as a defence. | Individuals 18 and older | 5101(a) |
@@ -79,6 +84,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [South Carolina](../us/sc.md) | References to minors in state law mean persons under 18, except alcohol laws. | Everyone | 15-1-320(a) |
 | [South Carolina](../us/sc.md) | A debt or contract made while a minor binds only if ratified in signed writing after majority, except contracts for necessaries. | Traders contracting with minors | 63-5-310 |
 | [South Carolina](../us/sc.md) | A minor aged 16 or older may consent alone to health services, except operations not essential to health or life. | Health providers; 16 and over | 63-5-340 |
+| [South Carolina](../us/sc.md) | From 2027, if a covered platform lets a child keep an account without consent sufficient for a binding contract, its terms, including arbitration and liability limits, are void. **[adopted, applies 2027-01-01]** | Same platforms | 39-5-970 |
 | [South Dakota](../us/sd.md) | Minority ends at 18. | Everyone | 26-1-1 |
 | [South Dakota](../us/sd.md) | A contract made under age 16 may be disaffirmed before majority or within one year after. One made at 16 or 17 may be disaffirmed the same way only by returning the consideration or paying its value with interest. | Contracts with minors, except necessaries and statutory contracts | 26-2-6 |
 | [South Dakota](../us/sd.md) | A minor may not make a contract on real property or on personal property not in their immediate possession or control. | Minors under 18 | 26-2-1 |

@@ -234,7 +234,7 @@ Authorities: [Colorado Attorney General, Department of Law (with district attorn
   - Law: Over-the-counter diet pills, C.R.S. 6-28, 6-28-102 · [official text](https://olls.info/crs/crs2026-title-06.htm), read 2026-12-29
   - «A retail establishment shall not sell, transfer, or otherwise furnish over-the-counter diet pills to any person under eighteen years of age»
   - Note: More generally, selling any age-restricted product to someone under the age limit is a deceptive trade practice (6-1-105(1)(cccc)).
-- **Not read.** The end of the appeal in NetChoice v. Weiser (10th Cir. 25-1456) is known only from a private litigation tracker; the appeal court's docket was not opened.
+- **Not read.** The end of the appeal in NetChoice v. Weiser (10th Cir. 25-1456) is known only from a private litigation tracker; the appeal court's docket was not opened. Tried: [1](https://netchoice.org/netchoice-v-weiser-colorado/).
 
 ## contract-capacity
 
@@ -309,7 +309,7 @@ Authorities: [Colorado Attorney General, Department of Law (with district attorn
   - Who: Controllers and signal providers
   - Law: Colorado Privacy Act Rules, 4 CCR 904-3 (eff. 2025-12-01), Rule 5.04 · [official text](https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12259), read 2026-12-29
   - «a Universal Opt-Out Mechanism may not be the default setting for a tool that comes pre-installed with a device»
-- **Not read.** coag.gov answers automated reading with a bot challenge: the attorney general's guidance and the public list of recognised opt-out mechanisms were not read. The statutes and the rules themselves were read on other official sites.
+- **Not read.** coag.gov answers automated reading with a bot challenge: the attorney general's guidance and the public list of recognised opt-out mechanisms were not read. The statutes and the rules themselves were read on other official sites. Tried: [1](https://coag.gov/resources/colorado-privacy-act/); [2](https://coag.gov/ai/).
 
 ## breach
 
@@ -363,7 +363,7 @@ Authorities: [Colorado Attorney General, Department of Law (with district attorn
   - Who: Anyone who lists phone numbers for a commercial purpose
   - Law: Colorado Telemarketing Act, C.R.S. 6-1-301 ff, 6-1-304(4) · [official text](https://olls.info/crs/crs2026-title-06.htm), read 2026-12-29
   - «Lists a cellular telephone number in a directory for a commercial purpose unless the person whose number has been listed has given affirmative consent»
-- No national rule found. No registration or deletion law for data brokers in the 2026 text of title 6; the privacy rules only define the term (Rule 2.02). The general privacy act and the rule on mobile numbers in directories apply. Looked in: [1](https://olls.info/crs/crs2026-title-06.htm), [2](https://olls.info/crs/crs2026-title-13.htm), [3](https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12259)
+- No national rule found. No registration or deletion law for data brokers in the 2026 text of title 6; the privacy rules only define the term (Rule 2.02). The general privacy act and the rule on mobile numbers in directories apply. Looked in: [1](https://olls.info/crs/crs2026-title-06.htm); [2](https://olls.info/crs/crs2026-title-13.htm); [3](https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12259).
 
 ## auto-renewal
 
