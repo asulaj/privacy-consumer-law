@@ -85,7 +85,7 @@ Compare all by question (EU and EEA countries):
 - [Arkansas](us/ar.md): 57 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [California](us/ca.md): 232 rules, 3 opinions, 1 not read. Checked 2026-12-29
 - [Colorado](us/co.md): 134 rules, 2 opinions, 2 not read. Checked 2026-12-29
-- [Connecticut](us/ct.md): 73 rules, 1 opinions, 2 not read. Checked 2026-12-29
+- [Connecticut](us/ct.md): 80 rules, 1 opinions, 0 not read. Checked 2026-12-30
 - [Delaware](us/de.md): 68 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [District of Columbia](us/dc.md): 39 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Florida](us/fl.md): 74 rules, 1 opinions, 0 not read. Checked 2026-12-29

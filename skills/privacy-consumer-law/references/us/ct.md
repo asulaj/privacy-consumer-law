@@ -1,6 +1,6 @@
 # Connecticut
 
-Checked on 2026-12-29. Generated from the data files: do not edit.
+Checked on 2026-12-30. Generated from the data files: do not edit.
 
 Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.gov/ag) (attorney general (privacy and consumer protection)) · [Department of Consumer Protection](https://portal.ct.gov/dcp) (consumer protection, licensing, data broker registry)
 
@@ -74,6 +74,10 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
   - Who: Anyone holding personal information of another person
   - Law: Conn. Gen. Stat. 42-471, 42-471(a) · [official text](https://www.cga.ct.gov/current/pub/chap_743dd.htm), read 2026-12-29
   - «shall destroy, erase or make unreadable such data, computer files and documents prior to disposal»
+- A person who suffered violence and proves the right to the vehicle can ask to cut the abuser's remote access. Act within two business days, without fees; tell the survivor at least three days before telling the abuser; keep the request confidential and dispose of it within ninety days. `us/ct/conn-gen-stat-42-531a-connected/42-531a(b)-(d)`
+  - Who: Vehicle manufacturers, and those acting for them, that offer remote access to a vehicle, for example through an app
+  - Law: Conn. Gen. Stat. 42-531a (connected vehicle services), 42-531a(b)-(d) · [official text](https://www.cga.ct.gov/2026/sup/chap_743jj.htm), read 2026-12-30
+  - «Not later than two business days after a survivor submits a connected vehicle service request to a covered provider»
 
 ## minors-privacy
 
@@ -198,6 +202,14 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
   - Law: Conn. Penal Code, 53a-187(a)(1), 53a-189 · [official text](https://www.cga.ct.gov/current/pub/chap_952.htm), read 2026-12-29
   - «by a person other than a sender or receiver thereof, without the consent of either the sender or receiver»
   - Note: Whether these provisions reach website tracking tools was not found decided in any text opened.
+- Before a device with a camera or microphone is switched on, the first set-up must show the legal warning word for word and eight facts, such as what is recorded, who may receive it and how it is turned on, and must let the person refuse the camera or microphone unless the device would be useless. `us/ct/conn-gen-stat-42-531-connected/42-531(b)`
+  - Who: Makers of internet-connected home appliances, televisions and toys with a camera or microphone, and partners that receive the recordings
+  - Law: Conn. Gen. Stat. 42-531 (connected devices), P.A. 25-44 s.2, 42-531(b) · [official text](https://www.cga.ct.gov/2026/sup/chap_743jj.htm), read 2026-12-30
+  - «This device transmits audio and/or video back to the manufacturer and/or a third party and which may be recorded.»
+- Recordings from the camera or microphone may be used or sold for targeted advertising only if the first owner opts in; what they collect must be kept secure. A violation is an unfair or deceptive trade practice. `us/ct/conn-gen-stat-42-531-connected/42-531(c)-(d)-(g)`
+  - Who: Makers of internet-connected home appliances, televisions and toys with a camera or microphone, and partners that receive the recordings
+  - Law: Conn. Gen. Stat. 42-531 (connected devices), P.A. 25-44 s.2, 42-531(c), (d), (g) · [official text](https://www.cga.ct.gov/2026/sup/chap_743jj.htm), read 2026-12-30
+  - «unless the initial consumer opts in to such use or sale for such purposes»
 
 ## data-brokers
 
@@ -314,7 +326,15 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
   - Law: Conn. Gen. Stat. 42-230 (price gouging), as amended by P.A. 25-44, s.5 · [official text](https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00044-R00SB-00003-PA.PDF), read 2026-12-29
   - «at an unconscionably excessive price at any location in an area which is the subject of any»
   - Note: The test compares with the price just before the emergency; a rise explained by the seller's added costs is not excessive.
-- **Not read.** Ticket resale and total ticket price changes in PA 26-100 ss.30-32 were seen only in the legislature's summary book. Tried: [1](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00100-R00HB-05222-PA.PDF).
+- From 1 January 2027, a ticket's first displayed price is the total with all service charges, with the part that is service charges shown in dollars and less prominent than the total. It cannot rise until the purchase ends or times out. Only a reasonable delivery charge for a paper ticket may be added, if disclosed before purchase. **[adopted, applies 2027-01-01]** `us/ct/conn-gen-stat-53-289a-as-amended/P.A.-26-100-s.32(d)(1)-(3)-(4)`
+  - Who: Anyone who advertises or facilitates the sale or resale of a ticket to an entertainment event; movies are not covered
+  - Law: Conn. Gen. Stat. 53-289a, as amended by Public Act 26-100 (H.B. 5222), P.A. 26-100 s.32(d)(1), (3), (4) · [official text](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00100-R00HB-05222-PA.PDF), read 2026-12-30
+  - «the displayed price shall not increase during the transaction period beginning when»
+  - Note: Dynamic pricing stays allowed between purchases, not during one. The text it replaces already asked for the total price in the ticket listing.
+- From 1 January 2027, a resale site must say clearly that the ticket is a resale and may be priced differently from the organiser's. **[adopted, applies 2027-01-01]** `us/ct/conn-gen-stat-53-289a-as-amended/P.A.-26-100-s.32(d)(2)`
+  - Who: Websites and platforms whose main purpose is reselling tickets
+  - Law: Conn. Gen. Stat. 53-289a, as amended by Public Act 26-100 (H.B. 5222), P.A. 26-100 s.32(d)(2) · [official text](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00100-R00HB-05222-PA.PDF), read 2026-12-30
+  - «that the ticket is a resale ticket that may be offered at a price that differs from the price of a ticket»
 
 ## gift-cards
 
@@ -371,7 +391,15 @@ Authorities: [Office of the Attorney General of Connecticut](https://portal.ct.g
   - Who: Wilful violators
   - Law: Connecticut Unfair Trade Practices Act, 42-110o(b) · [official text](https://www.cga.ct.gov/current/pub/chap_735a.htm), read 2026-12-29
   - «the Attorney General, upon petition to the court, may recover, on behalf of the state, a civil penalty of not more than five thousand dollars for each violation»
-- **Not read.** Connected device (42-531) and connected vehicle (42-531a) rules in force since 1 July 2026 not recorded. Tried: [1](https://www.cga.ct.gov/2026/sup/chap_743jj.htm).
+- From 1 January 2027, if a live event is cancelled, refund the whole ticket price with service charges within thirty days, except a reasonable delivery charge for a paper ticket. Say so clearly before the purchase, in the form the Commissioner of Consumer Protection prescribes. **[adopted, applies 2027-01-01]** `us/ct/conn-gen-stat-53-289a-as-amended/P.A.-26-100-s.32(e)`
+  - Who: Anyone who sells or resells a ticket to a live entertainment event
+  - Law: Conn. Gen. Stat. 53-289a, as amended by Public Act 26-100 (H.B. 5222), P.A. 26-100 s.32(e) · [official text](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00100-R00HB-05222-PA.PDF), read 2026-12-30
+  - «not later than thirty days following cancellation of such live entertainment event»
+- From 1 January 2027, a reseller must hold the ticket or have a written contract with the venue, and a ticket site's web address may not contain the name of the venue, event or artist, or one like it, without written consent. **[adopted, applies 2027-01-01]** `us/ct/public-act-26-100-h-b-5222/ss.30(b)-31(b)`
+  - Who: Ticket resellers and ticket sites
+  - Law: Public Act 26-100 (H.B. 5222), ticket sales, ss.30(b), 31(b) · [official text](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00100-R00HB-05222-PA.PDF), read 2026-12-30
+  - «Is in actual or constructive possession of the ticket»
+  - Note: Season ticket holders who do not resell as a business have a softer rule in s.30(b)(2).
 
 ## ai
 
