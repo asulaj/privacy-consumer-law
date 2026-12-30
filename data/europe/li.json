@@ -308,6 +308,18 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "employees",
+   "rule": "The Pay Transparency Directive (2023/970) is not in the EEA Agreement yet: it is under scrutiny.",
+   "applies_to": "Employers",
+   "law": "Directive (EU) 2023/970",
+   "article": "EEA-Lex status",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.efta.int/eea-lex/32023L0970",
+   "quote": "EU legal act marked as EEA relevant by the EU and under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway",
+   "read": "2026-12-30"
+  },
+  {
    "topic": "deceased",
    "rule": "Liechtenstein made no rules on data of deceased persons; data protection ends at death. Personality rights may still protect the deceased and relatives.",
    "applies_to": "All controllers",

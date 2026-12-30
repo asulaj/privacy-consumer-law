@@ -136,6 +136,10 @@ Authorities: [Datenschutzstelle](https://www.datenschutzstelle.li) (data protect
   - Who: Employers: cameras, tracking, software logging
   - Law: Verordnung III zum Arbeitsgesetz (ArGV III), LGBl. 1998 Nr. 111, Art. 59 · [official text](https://www.gesetze.li/konso/html/1998111000?version=3), read 2026-12-29
   - «Überwachungs- und Kontrollsysteme, die ausschliesslich das Verhalten am Arbeitsplatz überwachen sollen, dürfen nicht eingesetzt werden.»
+- The Pay Transparency Directive (2023/970) is not in the EEA Agreement yet: it is under scrutiny. `europe/li/Pay-transparency/EEA-Lex-status`
+  - Who: Employers
+  - Law: Directive (EU) 2023/970, EEA-Lex status · [official text](https://www.efta.int/eea-lex/32023L0970), read 2026-12-30
+  - «EU legal act marked as EEA relevant by the EU and under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway»
 - *Opinion, not law.* Can a controller avoid GDPR damages liability by showing an employee ignored its instructions? Josef Bergt (Bergt Law (Rechtsanwaltskanzlei Bergt und Partner AG), 2026): Normally not: a written policy alone does not prove the controller is not responsible. Only an employee acting wholly outside assigned work, despite enforced safeguards, may become a separate controller, exceptionally. [Liechtenstein GDPR Update 2026: Why Employers Cannot Simply Blame Employees for Data Breaches and Why Private CCTV May Still Trigger the GDPR](https://www.bergt.law/en/publications/insights/liechtenstein-gdpr-update-2026-why-employers-cannot-simply-blame-employees-for-data-breaches-and-why-private-cctv-may-still-trigger-the-gdpr/)
 
 ## deceased

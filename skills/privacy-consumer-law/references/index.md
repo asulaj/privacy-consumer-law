@@ -6,7 +6,7 @@ Generated from the data files: do not edit.
 
 - [EU AI Act (Regulation (EU) 2024/1689, as amended in July 2026)](acts/eu-ai-act.md): 189 rules, 12 opinions, 9 not read. Checked 2026-12-29
 - [EU consumer law for businesses selling online (and in person)](acts/eu-consumer.md): 544 rules, 11 opinions, 3 not read. Checked 2026-12-29
-- [EU privacy law (GDPR, ePrivacy, EDPB guidance, case law)](acts/eu-privacy.md): 345 rules, 8 opinions, 8 not read. Checked 2026-12-29
+- [EU privacy law (GDPR, ePrivacy, EDPB guidance, case law)](acts/eu-privacy.md): 347 rules, 8 opinions, 8 not read. Checked 2026-12-29
 - [EU: platforms, app stores, minors, devices, data and health](acts/eu-platforms-ai-health.md): 446 rules, 6 opinions, 8 not read. Checked 2026-12-29
 - [Forms, consents and signatures: how each thing must be collected](acts/forms-signatures.md): 186 rules, 16 opinions, 8 not read. Checked 2026-12-29
 - [United States (federal)](acts/us-federal.md): 324 rules, 9 opinions, 8 not read. Checked 2026-12-29
@@ -15,7 +15,7 @@ Generated from the data files: do not edit.
 
 - [Austria](europe/at.md): 103 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Belgium](europe/be.md): 231 rules, 2 opinions, 2 not read. Checked 2026-12-29
-- [Bulgaria](europe/bg.md): 142 rules, 2 opinions, 2 not read. Checked 2026-12-30
+- [Bulgaria](europe/bg.md): 141 rules, 2 opinions, 2 not read. Checked 2026-12-30
 - [Croatia](europe/hr.md): 118 rules, 1 opinions, 2 not read. Checked 2026-12-30
 - [Cyprus](europe/cy.md): 84 rules, 2 opinions, 3 not read. Checked 2026-12-29
 - [Czechia](europe/cz.md): 92 rules, 1 opinions, 0 not read. Checked 2026-12-29
@@ -26,22 +26,22 @@ Generated from the data files: do not edit.
 - [Germany](europe/de.md): 278 rules, 2 opinions, 6 not read. Checked 2026-12-30
 - [Greece](europe/gr.md): 134 rules, 1 opinions, 2 not read. Checked 2026-12-30
 - [Hungary](europe/hu.md): 103 rules, 2 opinions, 0 not read. Checked 2026-12-29
-- [Iceland](europe/is.md): 119 rules, 1 opinions, 2 not read. Checked 2026-12-29
+- [Iceland](europe/is.md): 120 rules, 1 opinions, 2 not read. Checked 2026-12-29
 - [Ireland](europe/ie.md): 117 rules, 1 opinions, 1 not read. Checked 2026-12-29
 - [Italy](europe/it.md): 225 rules, 5 opinions, 6 not read. Checked 2026-12-29
 - [Latvia](europe/lv.md): 97 rules, 1 opinions, 1 not read. Checked 2026-12-29
-- [Liechtenstein](europe/li.md): 118 rules, 1 opinions, 0 not read. Checked 2026-12-29
+- [Liechtenstein](europe/li.md): 119 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Lithuania](europe/lt.md): 101 rules, 1 opinions, 3 not read. Checked 2026-12-29
 - [Luxembourg](europe/lu.md): 259 rules, 2 opinions, 0 not read. Checked 2026-12-29
 - [Malta](europe/mt.md): 121 rules, 1 opinions, 4 not read. Checked 2026-12-29
 - [Netherlands](europe/nl.md): 112 rules, 1 opinions, 1 not read. Checked 2026-12-29
-- [Norway](europe/no.md): 130 rules, 3 opinions, 1 not read. Checked 2026-12-29
+- [Norway](europe/no.md): 131 rules, 3 opinions, 1 not read. Checked 2026-12-29
 - [Poland](europe/pl.md): 119 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Portugal](europe/pt.md): 226 rules, 3 opinions, 3 not read. Checked 2026-12-30
 - [Romania](europe/ro.md): 146 rules, 1 opinions, 2 not read. Checked 2026-12-30
 - [Slovakia](europe/sk.md): 97 rules, 1 opinions, 1 not read. Checked 2026-12-29
 - [Slovenia](europe/si.md): 150 rules, 1 opinions, 2 not read. Checked 2026-12-30
-- [Spain](europe/es.md): 183 rules, 2 opinions, 4 not read. Checked 2026-12-29
+- [Spain](europe/es.md): 200 rules, 2 opinions, 4 not read. Checked 2026-12-30
 - [Sweden](europe/se.md): 91 rules, 1 opinions, 0 not read. Checked 2026-12-29
 
 Compare all by question (EU and EEA countries):

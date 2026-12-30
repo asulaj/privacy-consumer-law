@@ -1624,7 +1624,7 @@
   },
   {
    "topic": "price-reduction",
-   "rule": "The 30-day prior price is worked out per sales channel (shop and web shop separately if their prices differ) and per physical store. One-day offers count in the calculation.",
+   "rule": "Work out the 30-day lowest price separately for the web shop and the physical shop, and for each physical shop, where their prices differ. Short offers, even one day, count in the calculation.",
    "applies_to": "traders announcing price cuts on goods or services, in shops or online",
    "law": "Υ.Α. 19138/6.3.2025, Code of conduct for price-reduction announcements (ΦΕΚ Β 1140/12.3.2025)",
    "article": "Annex I, paras 17-18",
@@ -1637,7 +1637,7 @@
   },
   {
    "topic": "price-reduction",
-   "rule": "Loyalty programmes and truly personal discounts need no prior price. A discount offered or advertised to everyone or to many people does: a code in a site banner, or a card-holder offer when the card is easy to get, must show the 30-day lowest price.",
+   "rule": "Loyalty schemes and truly personal discounts (a birthday coupon, a paid member card) need no prior price. A discount open to all or many does: a code in a banner everyone sees, or a card offer when many hold an easy-to-get card, must show the 30-day lowest price.",
    "applies_to": "traders announcing price cuts on goods or services, in shops or online",
    "law": "Υ.Α. 19138/6.3.2025, Code of conduct for price-reduction announcements (ΦΕΚ Β 1140/12.3.2025)",
    "article": "Annex I, paras 35-36",
@@ -1676,7 +1676,7 @@
   },
   {
    "topic": "privacy-sanctions",
-   "rule": "For breaches of the e-privacy act (arts 1-17) within the data authority's remit, it may give a warning with a deadline, fine from 300,000 to 50,000,000 drachmas (the text gives no euro figure), withdraw a permit temporarily or for good, or order data destroyed or processing stopped. Fines follow a hearing and may be added to the last measures.",
+   "rule": "Breaking the e-privacy act (cookies, marketing and more, arts 1-17): the data authority may warn with a deadline, fine 300,000 to 50,000,000 drachmas (about EUR 880 to 146,700), withdraw a permit, or order data destroyed or processing stopped. A fine needs a prior hearing and may be added to the other measures.",
    "applies_to": "providers and others bound by ν. 3471/2006, including for cookie and marketing rules",
    "law": "ν. 2472/1997, kept in force for ν. 3471/2006 art. 13(4) by ν. 4624/2019 art. 84",
    "article": "art. 21(1)-(2)",
@@ -1685,7 +1685,7 @@
    "url": "https://www.dpa.gr/sites/default/files/2019-10/2472_97%20(SEPT2019).pdf",
    "quote": "β) Πρόστιμο ποσού από τριακόσιες χιλιάδες (300.000) έως πενήντα εκατομμύρια (50.000.000) δραχμές.",
    "read": "2026-12-30",
-   "note": "Read in the data authority's consolidated text of September 2019. The withdrawal and destruction measures are for especially serious or repeated breaches. Amounts may be adjusted by ministerial decision (art. 21(3)); no such decision was searched for."
+   "note": "Read in the data authority's consolidated text of September 2019; art. 84 of ν. 4624/2019 keeps art. 21 in force. Euro figures are our conversion at the fixed rate of 340.750 drachmas (Regulation (EC) 1478/2000, https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32000R1478). Withdrawal and destruction are for especially serious or repeated breaches. Amounts may be changed by ministerial decision (art. 21(3)); none was searched for."
   }
  ],
  "opinions": [

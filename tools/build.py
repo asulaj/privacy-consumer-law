@@ -43,7 +43,7 @@ SPOKEN = [
     ("market surveillance authorities under the AI", "AI-authorities"), ("2026/1744", "AI-Omnibus"), ("Payment Services Regulation", "PSR"), ("Digital Markets Act", "DMA"),
     ("Digital Fairness Act", "DFA-proposal"), ("EU KIDS Act", "EU-KIDS-proposal"), ("Council mandate 14756/26", "Omnibus-Council"), ("Digital Omnibus", "Omnibus-proposal"),
     ("on repair of goods", "Repair"), ("repair of goods", "Repair"), ("geo-blocking", "Geoblocking"), ("general product safety", "GPSR"), ("Product Liability", "PLD"), ("Audiovisual Media", "AVMSD"),
-    ("representative actions", "RAD"), ("2025/2647", "ADR-2025"), ("alternative dispute resolution", "ADR"), ("2023/2225", "CCD2"), ("2019/1152", "Working-conditions"),
+    ("representative actions", "RAD"), ("2025/2647", "ADR-2025"), ("alternative dispute resolution", "ADR"), ("2023/2225", "CCD2"), ("2019/1152", "Working-conditions"), ("2023/970", "Pay-transparency"),
     ("260/2012", "SEPA"), ("SEPA Direct Debit Core", "SDD-Core"), ("EPC Clarification Paper", "EPC132-17"), ("EBA Q&A", None),
     ("Berman v.", "Berman"), ("Chabolla v.", "Chabolla"), ("Oberstein v.", "Oberstein"), ("Meyer v. Uber", "Meyer"), ("Godun v.", "Godun"), ("Bradford v.", "Bradford"),
     ("Guidelines on Art. 28(4) DSA", "Guidelines-DSA28"), ("2026/2835", "GDPR-2026-2835"), ("2025/2518", "GDPR-procedure"),

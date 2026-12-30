@@ -159,9 +159,9 @@ Authorities: [Комисия за защита на личните данни (�
   - Law: Кодекс на труда (Labour Code), чл. 107з(10)-(12) · [private copy of the text](https://lex.bg/laws/ldoc/1594373121), read 2026-12-30
   - «работодателят осигурява на работника или служителя писмена информация за вида и обема на свързаните с работата данни, които се събират, обработват и съхраняват в нея»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
-- Remote work time may be recorded by an automated system; on request the employer must give the remote worker access to the data on their own hours. `europe/bg/labour-code/чл.-107л(6)`
+- Remote work: actual hours are recorded every month in a document set by the employer, and may also be tracked by an automated system. On request the employer must give the remote worker access to the system's data on their own hours. `europe/bg/labour-code/чл.-107л(5)-(6)`
   - Who: employers of remote workers; time-tracking software
-  - Law: Кодекс на труда (Labour Code), чл. 107л(6) · [private copy of the text](https://lex.bg/laws/ldoc/1594373121), read 2026-12-30
+  - Law: Кодекс на труда (Labour Code), чл. 107л(5)-(6) · [private copy of the text](https://lex.bg/laws/ldoc/1594373121), read 2026-12-30
   - «Работодателят е длъжен при поискване да предостави на работника или служителя, който извършва работа от разстояние, достъп до данните в системата за отработеното от него работно време.»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
 
@@ -333,11 +333,11 @@ Authorities: [Комисия за защита на личните данни (�
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 19(4) · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «Продажната цена и цената за единица мярка трябва да включват: 1.»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
-- Financial services sold at a distance: before the consumer is bound, give the listed information (who you are, total price with all fees and taxes, withdrawal right and where the online withdrawal function is, price personalised by automated decisions, term, complaints, law). In Bulgarian, or also in Bulgarian, when the contract is made or the service supplied in Bulgaria; on a durable medium. A phone call allows a shorter first set. A special law for the service prevails (чл. 59з). `europe/bg/consumer-protection-act/чл.-59в`
+- Financial services at a distance: before the consumer is bound, give the listed facts (trader, total price with fees and taxes, withdrawal right and online withdrawal function, pricing by automated decision, term, complaints, law), in Bulgarian if concluded or supplied in Bulgaria. Given under a day before? Send a withdrawal reminder 1-7 days after. `europe/bg/consumer-protection-act/чл.-59в`
   - Who: traders providing financial services to consumers at a distance (payments, credit, insurance, investment)
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 59в · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-30
   - «информацията по ал. 1 се предоставя на български език или и на български език.»
-  - Note: Consolidated text on a private site (lex.bg), not the State Gazette. In force since 24 September 2026 (State Gazette 87/2026). For repeated operations under a first agreement see чл. 59б(2)-(4).
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette. In force since 24 September 2026 (State Gazette 87/2026). On a phone call say who you are, the commercial purpose and any recording; a shorter first set of facts needs express consent, with the rest sent right after the contract. A special law for the service prevails (чл. 59з). Repeated operations: чл. 59б(2)-(4).
 
 ## withdrawal
 
@@ -391,11 +391,11 @@ Authorities: [Комисия за защита на личните данни (�
   - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 49(9) · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-29
   - «търговецът е длъжен да изиска от потребителя да направи изрично искане за това на траен носител и да потвърди, че след като договорът бъде изпълнен изцяло от търговеца»
   - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
-- Financial services at a distance: 14 days to withdraw, from conclusion or from receipt of the terms and information if later (30 days for voluntary supplementary pension with own contributions and life insurance). Without the terms and information: one year and 14 days; without notice of the right: 14 days from giving it. No right for price-fluctuating services (e.g. currency exchange, securities), travel, baggage and other insurance under one month, or contracts fully performed by both sides at the consumer's express request. After withdrawal the consumer owes only the value of the service actually supplied (чл. 59д(1)). `europe/bg/consumer-protection-act/чл.-59г(1)-(5)-59д(1)`
+- Financial services at a distance: 14 days to withdraw (30 for life insurance and voluntary pension with own contributions), from the contract or later receipt of the terms and information; one year and 14 days if those were never given. The consumer pays only for service used, and nothing if not warned of it or if it began without express consent. `europe/bg/consumer-protection-act/чл.-59г(1)-(5)-59д(1)-(4)`
   - Who: traders providing financial services to consumers at a distance
-  - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 59г(1)-(5), 59д(1) · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-30
+  - Law: Закон за защита на потребителите (Consumer Protection Act), чл. 59г(1)-(5), 59д(1)-(4) · [private copy of the text](https://lex.bg/laws/ldoc/2135513678), read 2026-12-30
   - «Потребителят има право да се откаже от договора за предоставяне на финансови услуги от разстояние, без да посочва причина, без да дължи неустойки или обезщетение»
-  - Note: Consolidated text on a private site (lex.bg), not the State Gazette. The online withdrawal function of чл. 52а applies too (чл. 59б(1)). A special law for the service prevails (чл. 59з).
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette. If only the notice of the right was missing: 14 days from giving it. No right for price-fluctuating services (currency exchange, securities), travel, baggage or other insurance under one month, or contracts both sides fully performed at the consumer's express request. Refund within 30 days. The online withdrawal function of чл. 52а applies too. A special law prevails (чл. 59з).
 
 ## renewal
 
@@ -707,16 +707,11 @@ Authorities: [Комисия за защита на личните данни (�
 
 ## memberships
 
-- A sports service (use of sports facilities or other conditions for physical activity, or coaching) is provided by a sports organisation or a registered trader, only: with safe conditions; coaching by a person entered in the ministry's coaches' register; with medical cover where the service needs it; in premises entered in the public register of public-use sites under the Health Act. Tell users the type, duration and price. No refusal or worse terms on discrimination grounds. `europe/bg/physical-education-and-sport-act/чл.-100-101`
-  - Who: gyms, sports clubs, studios and coaches offering sports services
-  - Law: Закон за физическото възпитание и спорта (Physical Education and Sport Act), чл. 100-101 · [private copy of the text](https://lex.bg/bg/laws/ldoc/2137187621), read 2026-12-30
+- Gyms and coaches: a sports service is sold only by a sports organisation or registered trader, safely, with medical cover where needed, in premises on the public-sites register. Training and coaching are given only by coaches or instructors in the sports ministry's coaches' register. Tell users the type, duration and price; no discrimination. `europe/bg/physical-education-and-sport-act/чл.-97(3)-(4)-100-101`
+  - Who: gyms, sports clubs, studios, coaches and instructors, and those who employ or list them
+  - Law: Закон за физическото възпитание и спорта (Physical Education and Sport Act), чл. 97(3)-(4), 100-101 · [private copy of the text](https://lex.bg/bg/laws/ldoc/2137187621), read 2026-12-30
   - «Ползвателите на спортна услуга се информират за вида, времетраенето и цената на услугата.»
-  - Note: Consolidated text on a private site (lex.bg), not the State Gazette. Other breaches of the act carry a fine or property sanction of 500 to 1000, 2000 for a repeat (чл. 152; the text gives the amounts in leva).
-- Training may be run and coaching services provided only by coaches and instructors entered in the register of coaching staff kept by the Minister of Youth and Sport. `europe/bg/physical-education-and-sport-act/чл.-97(3)-(4)`
-  - Who: coaches, instructors and those who employ or list them
-  - Law: Закон за физическото възпитание и спорта (Physical Education and Sport Act), чл. 97(3)-(4) · [private copy of the text](https://lex.bg/bg/laws/ldoc/2137187621), read 2026-12-30
-  - «Тренировъчна дейност се осъществява и треньорски услуги се предоставят само от лицата по ал. 3.»
-  - Note: Consolidated text on a private site (lex.bg), not the State Gazette.
+  - Note: Consolidated text on a private site (lex.bg), not the State Gazette. чл. 97(4): training and coaching only by the people in that register. A breach is fined 500 to 1000, 2000 if repeated (чл. 152; the text gives leva).
 - No national rule found. No rule specific to gym or club membership contracts (term, cancellation, refunds); the general renewal, terms and service rules apply. The sport act only sets conditions for providing sports services. Looked in: Consumer Protection Act (whole-act searches and contract chapters); [2](https://lex.bg/bg/laws/ldoc/2137187621).
 
 ## sector-duties

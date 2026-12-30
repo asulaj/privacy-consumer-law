@@ -495,6 +495,18 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "employees",
+   "rule": "The Pay Transparency Directive (2023/970) is not in the EEA Agreement yet: it is under scrutiny.",
+   "applies_to": "Employers",
+   "law": "EEA Agreement status (EFTA EEA-Lex factsheet)",
+   "article": "32023L0970",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.efta.int/eea-lex/32023L0970",
+   "quote": "EU legal act marked as EEA relevant by the EU and under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway",
+   "read": "2026-12-30"
+  },
+  {
    "topic": "privacy-sanctions",
    "rule": "Fines under GDPR art. 83(4) also apply to breaches of arts. 10 and 24, and public authorities can be fined.",
    "applies_to": "all controllers, including public bodies",

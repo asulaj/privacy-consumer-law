@@ -138,6 +138,10 @@ Authorities: [Persónuvernd](https://island.is/s/personuvernd) (Data protection 
   - Who: employers, gyms, shops
   - Law: Reglur nr. 50/2023 um rafræna vöktun, 8. gr. · [official text](https://api.stjornartidindi.is/api/v1/adverts/00ede50f-ff8e-4a44-9bb1-019e440b32e1), read 2026-12-29
   - «Ábyrgðaraðili rafrænnar vöktunar skal jafnframt kynna sérstaklega þeim hópum fólks sem að jafnaði fara um hið vaktaða svæði»
+- The Pay Transparency Directive (2023/970) is not in the EEA Agreement yet: it is under scrutiny. `europe/is/32023l0970/EEA-Lex`
+  - Who: Employers
+  - Law: 32023L0970, EEA-Lex · [official text](https://www.efta.int/eea-lex/32023L0970), read 2026-12-30
+  - «EU legal act marked as EEA relevant by the EU and under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway»
 
 ## deceased
 

@@ -184,12 +184,12 @@ Authorities: [Autoritatea Națională de Supraveghere a Prelucrării Datelor cu 
   - Who: employers; time-tracking and rota software
   - Law: Codul muncii (Labour Code, Legea nr. 53/2003), 119(1)-(2) · [official text](https://legislatie.just.ro/Public/DetaliiDocument/309240), read 2026-12-30
   - «evidența orelor de muncă prestate zilnic de fiecare salariat, cu evidențierea orelor de începere și de sfârșit ale programului de lucru»
-  - Note: Consolidated text of 27.04.2026, the latest listed on the official portal.
-- Pay is confidential and the employer must take measures to keep it so. It cannot be withheld from unions or staff representatives where strictly needed for employees' interests. `europe/ro/codul-muncii-labour-code-legea/163(1)-(2)`
+  - Note: Consolidated text of 27.04.2026, the latest listed on the official portal. Breaking art. 119 is fined 1,500 to 3,000 lei (art. 260(1)(m)).
+- Pay is confidential and the employer must take measures to keep it so. It cannot be withheld from unions or staff representatives where strictly needed for employees' interests. Do not read it as a ban on staff telling their own pay: EU law forbids such a ban. `europe/ro/codul-muncii-labour-code-legea/163(1)-(2)`
   - Who: employers; payroll and HR software
   - Law: Codul muncii (Labour Code, Legea nr. 53/2003), 163(1)-(2) · [official text](https://legislatie.just.ro/Public/DetaliiDocument/309240), read 2026-12-30
   - «Salariul este confidențial, angajatorul având obligația de a lua măsurile necesare pentru asigurarea confidențialității.»
-  - Note: Consolidated text of 27.04.2026, the latest listed on the official portal.
+  - Note: Consolidated text of 27.04.2026, the latest listed on the official portal. See Directive (EU) 2023/970 art. 7(5) in the EU privacy file; whether Romania has put it into national law was not checked.
 - Telework: the employer may check the teleworker's activity, mainly by IT, only under the conditions set in the employment contract, internal rules or collective agreement. The contract must state when the employer may check and how, how hours are recorded, and the employer's duty to inform the teleworker of the data protection rules. `europe/ro/legea-nr-81-2018-on-telework/4(3)-5(2)(d)-(e)-(h)`
   - Who: employers of teleworkers
   - Law: Legea nr. 81/2018 on telework, 4(3), 5(2)(d), (e), (h) · [official text](https://legislatie.just.ro/Public/DetaliiDocument/199418), read 2026-12-30
@@ -690,7 +690,7 @@ Authorities: [Autoritatea Națională de Supraveghere a Prelucrării Datelor cu 
   - Law: PL-x nr. 471/2023 on deepfake content, bill · [official text](https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?cam=2&idp=20853), read 2026-12-29
   - «trimis pentru raport suplimentar la comisiile permanente ale Camerei Deputatilor»
   - Note: The EU AI Act applies directly; its transparency duties need no national law.
-- No national law applying the AI Act was in force when ANCOM last reported: by a government memorandum ANCOM is only proposed as market surveillance authority and single contact point, and can check and penalise AI Act breaches only once that law is in force. **[proposal]** `europe/ro/ancom-statement-on-the-ai-act/memorandum-of-12-March-2026`
+- Romania had no national law to enforce the AI Act when the regulator ANCOM last reported (24 July 2026). The AI Act still applies. ANCOM is only proposed as supervisor and contact point, and says authorities can check and fine breaches only once the national law is in force. **[proposal]** `europe/ro/ancom-statement-on-the-ai-act/memorandum-of-12-March-2026`
   - Who: providers and deployers of AI systems in Romania
   - Law: ANCOM statement on the AI Act implementation framework, memorandum of 12 March 2026 · [authority](https://www.ancom.ro/en/about-us/media-en/press-releases/artificial-intelligence-act-in-romania-current-state-of-the-implementation-framework/), read 2026-12-30
   - «ANCOM has been proposed to act as the national market surveillance authority and the national single point of contact»

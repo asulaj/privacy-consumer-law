@@ -200,6 +200,10 @@ Authorities: [Datatilsynet (Norwegian Data Protection Authority)](https://www.da
   - Who: employers
   - Law: Arbeidsmiljøloven (Working Environment Act), LOV-2005-06-17-62, § 9-4 · [official text](https://lovdata.no/dokument/NL/lov/2005-06-17-62/KAPITTEL_10), read 2026-12-29
   - «Arbeidsgiver kan bare kreve at medisinske undersøkelser skal foretas»
+- The Pay Transparency Directive (2023/970) is not in the EEA Agreement yet: it is under scrutiny. `europe/no/eea-agreement-status-efta-eea/32023L0970`
+  - Who: Employers
+  - Law: EEA Agreement status (EFTA EEA-Lex factsheet), 32023L0970 · [official text](https://www.efta.int/eea-lex/32023L0970), read 2026-12-30
+  - «EU legal act marked as EEA relevant by the EU and under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway»
 
 ## deceased
 

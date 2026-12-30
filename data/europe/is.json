@@ -314,6 +314,18 @@
    "read": "2026-12-29"
   },
   {
+   "topic": "employees",
+   "rule": "The Pay Transparency Directive (2023/970) is not in the EEA Agreement yet: it is under scrutiny.",
+   "applies_to": "Employers",
+   "law": "32023L0970",
+   "article": "EEA-Lex",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.efta.int/eea-lex/32023L0970",
+   "quote": "EU legal act marked as EEA relevant by the EU and under scrutiny for incorporation into the EEA Agreement by Iceland, Liechtenstein and Norway",
+   "read": "2026-12-30"
+  },
+  {
    "topic": "deceased",
    "rule": "The Act protects data of dead people, as far as appropriate, for five years from death, or longer where it is reasonable to keep it confidential.",
    "applies_to": "all businesses",
