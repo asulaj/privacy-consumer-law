@@ -1,7 +1,5 @@
 # privacy-consumer-law
 
-> **Work in progress, 30 December 2026.** Do not rely on it yet. What is done and what is missing is in [Where we are](#where-we-are).
-
 An agent skill about privacy, consumer and AI law in the **27 EU countries, Iceland, Liechtenstein, Norway** and the **United States** (federal law, 50 states, DC).
 It finds the rules that apply, says what the software must do, writes the documents and checks the result strictly. It works with
 Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and any agent that reads [`SKILL.md`](https://agentskills.io) folders.
@@ -33,6 +31,8 @@ Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and any agent that reads 
 
 Every rule carries its article, a word-for-word quote, the official link and the day it was read. A script opens the link and checks that the words are there. Some official sites refuse scripts: there the rule says so, and you should open the link and compare the words. For about 570 rules, in Alabama, Illinois, Indiana, Kentucky, Massachusetts, Michigan, Nebraska, Nevada, New Jersey, North Carolina, Ohio, Oregon and Wisconsin, the official site did not answer us or refused: the link goes to the Internet Archive's copy of the official page, and the rule says so.
 A second reader then plays the opposing lawyer and tries to prove the rule wrong. Both readers are AI agents, not lawyers.
+
+Today that is about 9,500 rules and 479 real cases, read between 29 and 30 December 2026. Laws change after that: open the link before you rely on a rule.
 
 | Part | Written | Second reading |
 |---|---|---|

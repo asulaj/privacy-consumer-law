@@ -1,12 +1,12 @@
 {
   "name": "asulaj-privacy-consumer-law",
-  "description": "EU and US privacy and consumer law for coding agents",
+  "description": "EU, EEA and US privacy, consumer and AI law for coding agents",
   "owner": { "name": "asulaj" },
   "plugins": [
     {
       "name": "privacy-consumer-law",
       "source": "./",
-      "description": "EU and US privacy and consumer law, checked while you design or build, with the official text of each article"
+      "description": "Privacy, consumer and AI law of the EU, the EEA and the United States: finds the rules that apply with quote and official link, writes the documents, and audits the software like a strict DPO"
     }
   ]
 }
