@@ -34,6 +34,13 @@ LATE_ARTICLES = (
     (re.compile(r"/CRD/(5\(1\)\(e\)-\(ed\)|6\(1\)\((l|la|lb|lc|u)\))"), "32024L0825"),
     (re.compile(r"/UCPD/(2\(o\)|6\(2\)\([de]\)|7\(7\)|Annex-I-point-(2a|4[abc]|10a|23[d-j])$)"), "32024L0825"),
 )
+# The pages of the countries and those of the states name some subjects differently.
+IN_THE_STATES = {
+    "renewal": ("auto-renewal",), "cancellation": ("auto-renewal",), "price-change": ("auto-renewal",), "withdrawal": ("cooling-off",), "special-data": ("sensitive-data", "biometrics"),
+    "consent-age": ("minors-privacy",), "authorities": ("enforcer",), "privacy-sanctions": ("enforcer",), "unfair-practices": ("consumer-act",), "consumer-sanctions": ("consumer-act",),
+    "cookies": ("tracking-notice", "opt-out-signals"), "dpo": ("assessments-officer",), "dpia-list": ("assessments-officer",), "price-reduction": ("pricing",),
+}
+IN_EUROPE = {there: tuple(one for one, others in IN_THE_STATES.items() if there in others) for others in IN_THE_STATES.values() for there in others}
 CHECKS = {one["id"]: one for one in json.loads((SKILL / "dpo/checks.json").read_text(encoding="utf-8"))["checks"]}
 
 
@@ -85,11 +92,40 @@ def by_label(text):
     return [block for file in sorted((PAGES / "acts").glob("*.md")) for _, block in read(file) if ending.search(block.split("\n")[0])]
 
 
+@functools.lru_cache(maxsize=None)
+def subjects(folder):
+    """The subjects of the EU acts, of the countries or of the states."""
+    if folder == "acts":
+        return sorted({topic for file in (PAGES / folder).glob("*.md") for topic, _ in read(file) if topic})
+    return sorted(file.stem for file in (PAGES / f"compare-{folder}").glob("*.md"))
+
+
+def unknown(words, places):
+    """Stop at a word that is no subject anywhere: «nothing on this» would sound like «no such law»."""
+    everywhere = [one for folder in ("europe", "us", "acts") for one in subjects(folder)]
+    wrong = [word for word in words if word not in everywhere]
+    if not wrong:
+        return
+    lines = [f"Not a subject of our pages: {', '.join(wrong)}. This says nothing about the law."]
+    for word in wrong:
+        near = sorted({one for one in everywhere if word.lower().rstrip("s") in [part.rstrip("s") for part in one.split("-")]})
+        lines.append(f"- {word}: " + (f"perhaps {', '.join(near)}; " if near else "") + f"or look for the word: rules.py --find \"{word}\" --in {','.join(places)}")
+    lines += [f"Subjects, {title}: {', '.join(subjects(folder))}" for side, folder, title in (("eu", "europe", "Europe"), ("us", "us", "United States")) if side in sides(places)]
+    sys.exit("\n".join(lines))
+
+
 def show(file, wanted, short=False):
-    shown = [block.split("\n")[0] if short else block for topic, block in read(file) if topic in wanted]
+    folder = file.parent.name
+    names = {one: (one,) if one in subjects(folder) else {"us": IN_THE_STATES, "europe": IN_EUROPE}.get(folder, {}).get(one, ()) for one in wanted}
+    here = {name for found in names.values() for name in found}
+    shown = [block.split("\n")[0] if short else block for topic, block in read(file) if topic in here]
     title = file.read_text(encoding="utf-8").split("\n", 1)[0].lstrip("# ")
-    print(f"## {title}: {', '.join(wanted)}\n")
-    print("\n".join(shown) if shown else "Nothing on this in our pages. That is not proof that no rule exists.")
+    print(f"## {title}: {', '.join(one if found in ((one,), ()) else f'{one} (here: {chr(44).join(found)})' for one, found in names.items())}\n")
+    missing = [one for one, found in names.items() if not found]
+    if missing:
+        print(f"These pages have no subject called {', '.join(missing)}: look for the words with --find. That is not proof that no rule exists.\n")
+    if shown or here:
+        print("\n".join(shown) if shown else "Nothing on this in our pages. That is not proof that no rule exists.")
     print()
 
 
@@ -200,6 +236,7 @@ def main():
     if topics:
         if not places:
             parser.error("a topic needs --in, for example --in it,de,us-ca")
+        unknown(topics, places)
         for file in pages(places):
             show(file, topics, options.short)
 

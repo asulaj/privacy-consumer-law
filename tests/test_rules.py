@@ -2,6 +2,7 @@
 import json
 import pathlib
 import re
+import shlex
 import subprocess
 import sys
 import unittest
@@ -65,6 +66,37 @@ class OnlyTheCountriesPicked(unittest.TestCase):
             page = (ROOT / f"skills/privacy-consumer-law/references/europe/{place}.md").read_text(encoding="utf-8")
             already = {"32022L2555"} if place == "li" else set()  # NIS2 is national law in Liechtenstein, ahead of the EEA
             self.assertEqual({one for one in numbers if f"eea-lex/{one}" not in page}, already, place)
+
+
+class AWordThatIsNoSubject(unittest.TestCase):
+    def test_it_is_refused_and_never_answered_with_nothing(self):
+        text = rules("age", "--in", "us-ks,it")
+        self.assertIn("Not a subject of our pages: age", text)
+        self.assertIn("consent-age", text)
+        self.assertIn('--find "age"', text)
+        self.assertNotIn("Nothing on this", text)
+
+    def test_the_states_and_the_countries_understand_each_other(self):
+        self.assertRegex(rules("renewal", "--in", "us-ca"), r"renewal \(here: auto-renewal\)\n\n- ")
+        self.assertRegex(rules("auto-renewal", "--in", "de"), r"auto-renewal \(here: renewal,cancellation,price-change\)\n\n- ")
+
+    def test_a_subject_missing_on_one_side_is_said(self):
+        self.assertIn("These pages have no subject called gift-cards", rules("gift-cards", "--in", "it"))
+
+    def test_both_names_of_a_subject_exist(self):
+        source = RULES.read_text(encoding="utf-8")
+        table = eval(source[source.index("IN_THE_STATES = ") + 16:source.index("IN_EUROPE = ")])
+        subjects = json.loads((ROOT / "tools/topics.json").read_text(encoding="utf-8"))
+        self.assertLessEqual(set(table), set(subjects["europe"]))
+        self.assertLessEqual({one for found in table.values() for one in found}, set(subjects["us"]))
+
+    def test_the_commands_we_print_find_something(self):
+        for file in ("README.md", "skills/privacy-consumer-law/SKILL.md", "skills/privacy-consumer-law/references/documents.md", "skills/privacy-consumer-law/references/dpo.md"):
+            for command in re.findall(r"rules\.py ([^`#\n|]+)", (ROOT / file).read_text(encoding="utf-8")):
+                if re.search(r"[…<>]", command):
+                    continue
+                text = rules(*shlex.split(command))
+                self.assertNotRegex(text, r"Not a subject|NO RULE|No page|No cases|usage:|\n0 rules", f"{file}: {command}")
 
 
 if __name__ == "__main__":
