@@ -61,7 +61,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Michigan](../us/mi.md) | Before suing, the attorney general gives notice and a chance to stop or to confer, unless a court waives this for good cause. | businesses facing attorney general action | MCL 445.905(2) |
 | [Minnesota](../us/mn.md) | The attorney general investigates and sues for violations of state business, commerce and trade laws, and may obtain a civil penalty of up to $25,000 set by the court. | All businesses | 8.31 subd. 3 |
 | [Mississippi](../us/ms.md) | The Attorney General, through an office of consumer protection, enforces the Consumer Protection Act and may sue to stop prohibited practices. | all businesses | Miss. Code § 75-24-9 |
-| [Missouri](../us/mo.md) | The attorney general may sue for injunctions, restitution and a civil penalty of up to $1,000 per violation. | All businesses | 407.100.6 |
+| [Missouri](../us/mo.md) | The attorney general may sue for injunctions, restitution and a civil penalty of up to $1,000 per violation; no penalty if the business proves a good-faith error despite reasonable procedures. | All businesses | 407.100.6 |
 | [Montana](../us/mt.md) | Only the attorney general enforces the privacy act; no private right of action. | Controllers and processors | 30-14-2817(1) and (5) |
 | [Nebraska](../us/ne.md) | Only the Attorney General enforces the Data Privacy Act; it creates no private right of action. | any business under the Act | 87-1125 |
 | [Nebraska](../us/ne.md) | The Attorney General must give 30 days' written notice and may not sue if the business cures and gives a written statement. The text sets no end date for this cure period. | controllers and processors | 87-1122 |

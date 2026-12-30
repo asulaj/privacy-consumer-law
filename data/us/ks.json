@@ -1,7 +1,7 @@
 {
  "id": "ks",
  "name": "Kansas",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "authorities": [
   {
    "role": "Consumer protection and privacy enforcement",
@@ -10,11 +10,11 @@
   }
  ],
  "summary": [
-  "No comprehensive consumer privacy law found; privacy claims run mostly through the Consumer Protection Act.",
-  "KCPA: up to $10,000 per violation, extra $10,000 for protected consumers; consumers can sue.",
-  "Data holders must use reasonable security and destroy records; only the AG enforces that.",
-  "Adult-content sites must verify age 18; parents can sue for at least $50,000.",
-  "Gift cards: no expiry under five years. Door-to-door sales: three business days to cancel."
+  "No comprehensive consumer privacy or general biometric law found; privacy claims run mostly through the Consumer Protection Act.",
+  "KCPA: up to $10,000 per violation, extra $10,000 for protected consumers; consumers can sue; no implied-warranty disclaimers.",
+  "Data holders must use reasonable security and destroy records (AG only); breach notice has no fixed deadline.",
+  "Schools and ed-tech have student data duties; adult-content sites must verify age 18, parents can sue for at least $50,000.",
+  "Gift cards: no expiry under five years. Door-to-door sales: three business days to cancel. Contract age 18."
  ],
  "entries": [
   {
@@ -27,7 +27,7 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_006_0032.html",
    "quote": "The attorney general or any county or district attorney may bring an action: (1) To obtain a declaratory judgment that an act or practice violates this act",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "consumer-act",
@@ -39,7 +39,7 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_006_0024.html",
    "quote": "\"Consumer\" means an individual, husband and wife, sole proprietor, or family partnership who seeks or acquires property or services for personal, family, household, business or agricultural purposes.",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "consumer-act",
@@ -51,7 +51,7 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_006_0026.html",
    "quote": "the willful failure to state a material fact, or the willful concealment, suppression or omission of a material fact",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "consumer-act",
@@ -63,11 +63,11 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_006_0027.html",
    "quote": "An unconscionable act or practice violates this act whether it occurs before, during or after the transaction.",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "consumer-act",
-   "rule": "An aggrieved consumer may sue and recover damages or a civil penalty, whichever is greater, but not in a class action. Class damages are limited to specified violations.",
+   "rule": "An aggrieved consumer may sue and recover damages or a civil penalty, whichever is greater, but not in a class action. Class damages only for specified violations (deceptive, unconscionable, door-to-door or previously adjudged acts). The winner may get attorney fees.",
    "applies_to": "all suppliers",
    "law": "Kansas Consumer Protection Act",
    "article": "K.S.A. 50-634(b)-(d)",
@@ -75,11 +75,11 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_006_0034.html",
    "quote": "A consumer who is aggrieved by a violation of this act may recover, but not in a class action, damages or a civil penalty",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "consumer-act",
-   "rule": "Each violation carries a civil penalty of up to $10,000, recoverable by the consumer or the state. Wilful breach of a court order under the act costs up to $20,000 per violation.",
+   "rule": "Each violation carries a civil penalty of up to $10,000, recoverable by the consumer or the state; a continuing practice not tied to one sale counts again each day. Wilful breach of a court order: up to $20,000.",
    "applies_to": "all suppliers",
    "law": "Kansas Consumer Protection Act",
    "article": "K.S.A. 50-636(a)-(b)",
@@ -87,7 +87,7 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_006_0036.html",
    "quote": "in a sum set by the court of not more than $10,000 for each violation",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "consumer-act",
@@ -99,7 +99,7 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_006_0077.html",
    "quote": "such violation is committed against a protected consumer, in addition to any civil penalty otherwise provided by law, the court may impose an additional civil penalty not to exceed $10,000",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "pricing",
@@ -111,11 +111,11 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_006_0026.html",
    "quote": "making false or misleading representations, knowingly or with reason to know, of fact concerning the reason for, existence of or amounts of price reductions",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "pricing",
-   "rule": "A card surcharge (credit or debit) is allowed only if its amount is clearly disclosed at the point of entry or sale, before the transaction (in force since January 1, 2025). Card network rules and federal law may be stricter.",
+   "rule": "A surcharge for paying by credit card is allowed only if its amount is clearly disclosed at the point of entry or sale, before the transaction (since 1 January 2025). The text covers credit cards; card network rules and federal law may be stricter.",
    "applies_to": "all sellers accepting cards",
    "law": "Uniform Consumer Credit Code",
    "article": "K.S.A. 16a-2-403",
@@ -123,11 +123,11 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch16a/016a_002_0403.html",
    "quote": "No person or retailer doing business in any sales, service or lease transaction with a customer may impose a surcharge on a customer who elects to use a credit card as payment unless",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "gift-cards",
-   "rule": "A gift card or certificate sold may not expire less than five years after purchase; with no date it stays valid until redeemed or replaced. Cash redemption is not required.",
+   "rule": "A gift card or certificate may not expire less than five years after purchase; with no date it stays valid until redeemed or replaced. Cash redemption is not required. Exceptions are in the next rule.",
    "applies_to": "sellers of gift cards",
    "law": "Kansas Consumer Protection Act",
    "article": "K.S.A. 50-6,108(a)-(b)",
@@ -135,11 +135,11 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_006_0108.html",
    "quote": "no person, firm, partnership, association or corporation shall sell a gift certificate or gift card to a purchaser containing an expiration date which is less than five years from the date of purchase",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "gift-cards",
-   "rule": "No fees may be charged against a gift card balance within 12 months of issue, and all conditions and limits must be disclosed at purchase. Free or discounted fundraising cards are exempt if the expiry date is printed on the front.",
+   "rule": "No fees against a card balance within 12 months of issue; disclose all conditions at purchase. Cards given free, or sold below face value in volume to employers or charities for fundraising, are exempt from these rules if the expiry is on the front.",
    "applies_to": "sellers of gift cards",
    "law": "Kansas Consumer Protection Act",
    "article": "K.S.A. 50-6,108(c)-(e)",
@@ -147,11 +147,11 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_006_0108.html",
    "quote": "No fees may be charged against the balance of a gift card or gift certificate within 12 months from the date of issuance of the card.",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "cooling-off",
-   "rule": "A door-to-door sale of $25 or more (made away from the seller's place of business) can be cancelled until midnight of the third business day. Sunday and legal holidays are not business days.",
+   "rule": "A door-to-door sale of $25 or more, made away from the seller's place of business, can be cancelled until midnight of the third business day (not Sundays or holidays). Exempt: talks begun in a fixed store, phone or mail only sales, written emergency waivers, requested repairs.",
    "applies_to": "door-to-door and off-premises sellers, including services",
    "law": "Kansas Consumer Protection Act",
    "article": "K.S.A. 50-640(a), (c)",
@@ -159,11 +159,11 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_006_0040.html",
    "quote": "a consumer has the right to cancel a door-to-door sale made within this state until midnight of the third business day",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "cooling-off",
-   "rule": "The seller must give a dated contract copy with a bold cancellation statement and a duplicate detachable Notice of Cancellation, and tell the buyer orally; refunds are due within 10 business days of cancellation.",
+   "rule": "Give a dated contract copy with a bold cancellation statement and a duplicate detachable Notice of Cancellation, tell the buyer orally, refund within 10 business days of cancellation and do not sell the buyer's note before the fifth business day.",
    "applies_to": "door-to-door sellers",
    "law": "Kansas Consumer Protection Act",
    "article": "K.S.A. 50-640(b)",
@@ -171,7 +171,7 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_006_0040.html",
    "quote": "Fail to inform each consumer orally, at the time such consumer signs the contract or purchases the property or services, of such consumer's right to cancel.",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "auto-renewal",
@@ -183,11 +183,11 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_006_0017.html",
    "quote": "Property or services are not considered to have been affirmatively ordered or requested if a person fails to respond to a negative option invitation",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "marketing",
-   "rule": "Unsolicited sales calls to numbers on the national no-call list are banned; callers must scrub their lists at least every 30 days. Violations are unconscionable acts under the KCPA.",
+   "rule": "No unsolicited sales calls to residential or mobile numbers on the national no-call list; scrub lists at least every 30 days. Calls requested, about an open contract, or to customers of the last 18 months are not unsolicited. Violations are unconscionable acts.",
    "applies_to": "telemarketers, any business calling consumers",
    "law": "Kansas Consumer Protection Act",
    "article": "K.S.A. 50-670a",
@@ -195,7 +195,7 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_006_0070a.html",
    "quote": "No telephone solicitor may make or cause to be made any unsolicited consumer telephone calls to any consumer if the consumer's telephone number or numbers appear on the no-call list.",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "marketing",
@@ -207,11 +207,11 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_006_0070.html",
    "quote": "identify the purpose of the call immediately upon making contact by telephone with the person who is the object of the telephone solicitation",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "marketing",
-   "rule": "A telemarketer's verbal sale is not binding, and no card charge may be made, until the consumer returns a signed written confirmation with the full terms.",
+   "rule": "A telemarketer's verbal sale is not binding, and no card charge may be made, until the consumer returns a signed written confirmation. Exempt: existing customers (not telecoms), prior in-store talks, full-information ads or catalogues, and offers with a seven-day refund right.",
    "applies_to": "telemarketers as defined in K.S.A. 50-671",
    "law": "Kansas Consumer Protection Act",
    "article": "K.S.A. 50-672",
@@ -219,11 +219,11 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_006_0072.html",
    "quote": "Any verbal agreement made by a consumer to purchase any goods or services from a telemarketer shall not be considered valid and legally binding unless the telemarketer receives from the consumer a signed confirmation",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "marketing",
-   "rule": "Commercial e-mail to Kansas residents needs opt-out instructions and an honest subject line; without consent or an existing relationship it needs 'ADV:' first (unless under 500 recipients a month). Penalty $500 to $10,000 each.",
+   "rule": "Commercial e-mail to Kansas residents needs opt-out instructions, sender details and an honest subject line; without consent or an existing relationship it starts with 'ADV:' (unless under 500 recipients a month). Penalty $500-$10,000 each; recipients may sue.",
    "applies_to": "anyone sending promotional e-mail",
    "law": "Kansas Consumer Protection Act",
    "article": "K.S.A. 50-6,107(c), (j)",
@@ -231,7 +231,8 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_006_0107.html",
    "quote": "does not contain as the first four characters of the subject line \"ADV:\"; Provided, however, the characters \"ADV\" shall not be required in the subject line if the recipient has an established business relationship",
-   "read": "2026-12-29"
+   "read": "2026-12-30",
+   "note": "Federal CAN-SPAM (15 U.S.C. 7707(b)(1)) overrides state e-mail rules except on falsity or deception."
   },
   {
    "topic": "marketing",
@@ -243,11 +244,11 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_006_0105.html",
    "quote": "without the consumer's express authorization. The supplier obtaining or submitting the check, draft or other form of negotiable instrument or payment order for payment shall have the burden of proving the express authorization",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "breach",
-   "rule": "On a breach, investigate promptly; if misuse has occurred or is reasonably likely, notify affected Kansas residents as soon as possible and without unreasonable delay. No fixed deadline and no attorney general notice.",
+   "rule": "On a breach, investigate promptly; if misuse has occurred or is reasonably likely, notify affected Kansas residents as soon as possible and without unreasonable delay. No fixed deadline or attorney general notice. Own consistent procedures or a regulator's rules count as compliance.",
    "applies_to": "businesses and government holding computerized personal information",
    "law": "Kansas security breach statute",
    "article": "K.S.A. 50-7a02(a)",
@@ -255,7 +256,7 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_007a_0002.html",
    "quote": "If the investigation determines that the misuse of information has occurred or is reasonably likely to occur, the person or government, governmental subdivision or agency shall give notice as soon as possible to the affected Kansas resident.",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "breach",
@@ -267,7 +268,7 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_007a_0001.html",
    "quote": "\"Personal information\" means a consumer's first name or first initial and last name linked to any one or more of the following data elements",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "breach",
@@ -279,7 +280,7 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_007a_0002.html",
    "quote": "notification pursuant to this section of more than 1,000 consumers at one time, the person shall also notify, without unreasonable delay, all consumer reporting agencies",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "breach",
@@ -291,7 +292,7 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_007a_0002.html",
    "quote": "maintains computerized data that includes personal information that the individual or the commercial entity does not own or license shall give notice to the owner or licensee",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "sensitive-data",
@@ -303,7 +304,7 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_006_0139b.html",
    "quote": "Implement and maintain reasonable procedures and practices appropriate to the nature of the information, and exercise reasonable care to protect the personal information from unauthorized access",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "sensitive-data",
@@ -315,7 +316,7 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_006_0145.html",
    "quote": "A person shall not use, cause to be used, obtain, sell, transfer or disclose to another person without written authorization protected health information for the purpose of soliciting an individual for legal services.",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "tracking-notice",
@@ -327,7 +328,7 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch21/021_061_0001.html",
    "quote": "Intercepting, without the consent of the sender or receiver, a message by telephone, telegraph, letter or other means of private communication",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "tracking-notice",
@@ -339,7 +340,7 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch22/022_025_0018.html",
    "quote": "not less than liquidated damages computed at the rate of $100 a day for each day of violation or $1,000, whichever is greater",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "tracking-notice",
@@ -351,7 +352,7 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_006_0069a.html",
    "quote": "shall require the cardholder, as a condition to accepting the credit card, to: (1) Write any personal identification information upon the credit card transaction form or otherwise",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "contract-capacity",
@@ -363,7 +364,7 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch38/038_001_0001.html",
    "quote": "The period of minority extends in all persons to the age of eighteen (18) years",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "contract-capacity",
@@ -375,7 +376,7 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch38/038_001_0002.html",
    "quote": "unless the minor disaffirms them within a reasonable time after the minor attains the minor's majority and restores to the other party all money or property received",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "contract-capacity",
@@ -387,7 +388,7 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch38/038_001_0003.html",
    "quote": "on account of the minor's own misrepresentations as to his majority, or from his having engaged in business as an adult, the other party had good reasons to believe the minor capable of contracting",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "minors-online",
@@ -399,11 +400,12 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_006_0146.html",
    "quote": "shall verify that any person attempting to access such website, who is a resident of this state or who is located in this state at the time of such attempted access, is 18 years of age or older",
-   "read": "2026-12-29"
+   "read": "2026-12-30",
+   "note": "SB 372 (app store accountability) died in the 2026 session."
   },
   {
    "topic": "minors-online",
-   "rule": "A parent of a minor who got in without verification may sue for actual damages, at least $50,000 statutory damages and fees. Verifiers must not keep identifying information after access.",
+   "rule": "A parent of a minor who got in without verification may sue for actual damages, at least $50,000 statutory damages and fees. Verifiers must not keep identifying data after access; a site knowingly keeping it owes that person damages.",
    "applies_to": "adult content websites and age verifiers",
    "law": "Kansas Consumer Protection Act",
    "article": "K.S.A. 50-6,146(e)-(f)",
@@ -411,7 +413,7 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_006_0146.html",
    "quote": "statutory damages in an amount not less than $50,000",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
   },
   {
    "topic": "ai",
@@ -423,20 +425,127 @@
    "source": "official",
    "url": "https://www.ksrevisor.gov/statutes/chapters/ch21/021_061_0001.html",
    "quote": "This includes disseminating any image, video or other recording that has been created, in whole or in part, altered or modified by artificial intelligence or any digital means to appear to depict",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "In consumer sales of goods, sellers may not disclaim or limit implied warranties of merchantability or fitness, or the remedies; only known specific defects can be excluded. Such clauses are void.",
+   "applies_to": "Sellers of goods to consumers",
+   "law": "Kansas Consumer Protection Act",
+   "article": "K.S.A. 50-639(a), (c), (e)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_006_0039.html",
+   "quote": "Exclude, modify or otherwise attempt to limit the implied warranties of merchantability",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "consumer-act",
+   "rule": "Electronically printed card receipts may not show more than the last five digits of the card number or the expiry date.",
+   "applies_to": "Businesses taking credit or debit cards",
+   "law": "Kansas Consumer Protection Act",
+   "article": "K.S.A. 50-669b",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_006_0069b.html",
+   "quote": "shall print more than the last five digits of the credit card or debit card account number",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "pricing",
+   "rule": "Raising prices of necessary goods or services during a disaster without justification is unconscionable; more than 25% over the pre-disaster or local price is presumed gross excess, unless added costs explain it.",
+   "applies_to": "All suppliers",
+   "law": "Kansas Consumer Protection Act",
+   "article": "K.S.A. 50-6,106",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ksrevisor.gov/statutes/chapters/ch50/050_006_0106.html",
+   "quote": "an increase of more than 25% shall be prima facie evidence of gross excess",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "contract-capacity",
+   "rule": "A minor's contract for artistic services or sport participation that a district court approves cannot be disaffirmed for minority, then or later.",
+   "applies_to": "Clubs, teams and producers contracting with under-18s",
+   "law": "Kansas minor entertainers and athletes act, K.S.A. 38-615 to 38-622",
+   "article": "K.S.A. 38-618, 38-619",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ksrevisor.gov/statutes/chapters/ch38/038_006_0019.html",
+   "quote": "cannot be disaffirmed on that ground, either during the minority of the person entering into the contract or at any time thereafter",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "biometrics",
+   "rule": "School districts may not collect students' biometric data, or assess physiological or emotional state, without written consent from the adult student or the minor's parent. No general biometric privacy law.",
+   "applies_to": "Kansas school districts",
+   "law": "Kansas Student Data Privacy Act, K.S.A. 72-6312 to 72-6320",
+   "article": "K.S.A. 72-6315",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ksrevisor.gov/statutes/chapters/ch72/072_063_0015.html",
+   "quote": "No school district shall collect biometric data from a student",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "minors-privacy",
+   "rule": "Operators of school-purpose apps and sites may not target ads with student data, profile students for other purposes or sell their data; they must secure it and delete it on district request. AG or district attorney may enjoin.",
+   "applies_to": "Ed-tech operators (school-designed products)",
+   "law": "Kansas Student Online Personal Protection Act, K.S.A. 72-6331 to 72-6334",
+   "article": "K.S.A. 72-6333, 72-6334",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ksrevisor.gov/statutes/chapters/ch72/072_063_0033.html",
+   "quote": "Sell or rent student information to a third party",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "minors-privacy",
+   "rule": "Student data may go to a school's service provider only under a data-sharing agreement limiting purpose and use and requiring destruction; identifiable data otherwise needs written consent of the parent or adult student.",
+   "applies_to": "Schools, state agencies and their vendors",
+   "law": "Kansas Student Data Privacy Act, K.S.A. 72-6312 to 72-6320",
+   "article": "K.S.A. 72-6314(c)-(d)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ksrevisor.gov/statutes/chapters/ch72/072_063_0014.html",
+   "quote": "provided there is a data-sharing agreement between the educational agency and such other state agency or service provider",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "breach",
+   "rule": "A school, state education body or third party given student data must immediately notify affected adult students or parents of a breach or unauthorised disclosure and investigate.",
+   "applies_to": "Schools and vendors holding student data",
+   "law": "Kansas Student Data Privacy Act, K.S.A. 72-6312 to 72-6320",
+   "article": "K.S.A. 72-6318",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.ksrevisor.gov/statutes/chapters/ch72/072_063_0018.html",
+   "quote": "shall immediately notify each affected student, if an adult, or the parent or legal guardian of the student, if a minor",
+   "read": "2026-12-30"
   }
  ],
  "opinions": [
   {
    "topic": "consumer-act",
    "question": "Can a failure to give breach notice be brought as a private Consumer Protection Act claim, and do free services fall within the act?",
-   "view": "Calls private repackaging of a notice failure an open question, since the breach statute names only public enforcers but preserves other law, and says free ad-supported services fit the consumer transaction definition less well than paid ones.",
+   "view": "Calls private repackaging of a notice failure an open question, since the breach statute names only public enforcers but preserves other law, and says free ad-supported services fit the consumer transaction definition less well than paid ones. (The author is admitted in New York, not in Kansas.)",
    "author": "Steven Obiajulu",
    "firm": "OpenAgreements",
    "title": "Kansas Consumer Privacy Law",
    "url": "https://openagreements.org/practice-guides/privacy/us/kansas",
    "date": "2026-06-11",
-   "read": "2026-12-29"
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "breach",
+   "question": "Can consumers sue over a failure to give breach notice?",
+   "view": "Ambiguous: a private claim under the consumer protection law is conceivable, but the breach statute does not itself grant one.",
+   "author": "Bill Matthews",
+   "firm": "Foulston Siefkin",
+   "title": "Kansas' 20-year-old breach law leaves the state guessing",
+   "url": "https://www.citizenjournal.us/kansas-20-year-old-breach-law-leaves-the-state-guessing/",
+   "date": "2026-12-14",
+   "read": "2026-12-30"
   }
  ],
  "none_found": [
@@ -447,22 +556,6 @@
     "https://klrd.gov/wp-content/uploads/2026/11/Laws-Effective-July-1-2026.pdf"
    ],
    "note": "No general consumer privacy act in the Chapter 50 contents list or the Legislative Research Department list of 2026 laws effective July 1. 2025 session list not opened."
-  },
-  {
-   "topic": "minors-privacy",
-   "looked_in": [
-    "https://www.ksrevisor.gov/statutes/ksa_ch50.html",
-    "https://klrd.gov/wp-content/uploads/2026/11/Laws-Effective-July-1-2026.pdf"
-   ],
-   "note": "No general minors' data law in Chapter 50 or the 2026 list. School student data statutes (chapter 72) not reviewed."
-  },
-  {
-   "topic": "biometrics",
-   "looked_in": [
-    "https://www.ksrevisor.gov/statutes/ksa_ch50.html",
-    "https://www.ksrevisor.gov/statutes/chapters/ch50/050_007a_0001.html"
-   ],
-   "note": "No biometric privacy statute in Chapter 50; the breach definition of personal information lists no biometric data."
   },
   {
    "topic": "assessments-officer",

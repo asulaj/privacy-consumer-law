@@ -40,6 +40,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Kansas](../us/ks.md) | Minority ends at 18. A person 16 or older who is or has been married is treated as an adult for contracts, property and lawsuits. | all ages | K.S.A. 38-101 |
 | [Kansas](../us/ks.md) | A minor is bound by contracts unless they disaffirm within a reasonable time after majority and return money or property still under their control; contracts for necessaries bind them. | any contract with a person under 18 | K.S.A. 38-102 |
 | [Kansas](../us/ks.md) | A minor cannot disaffirm where their own misrepresentation of age, or their running a business as an adult, gave the other party good reason to believe them capable of contracting. | any contract with a person under 18 | K.S.A. 38-103 |
+| [Kansas](../us/ks.md) | A minor's contract for artistic services or sport participation that a district court approves cannot be disaffirmed for minority, then or later. | Clubs, teams and producers contracting with under-18s | K.S.A. 38-618, 38-619 |
 | [Kentucky](../us/ky.md) | Majority is 18, but 21 to buy alcohol, bet on sports, for care of children with disabilities and, from 1 January 2027, to play fantasy sports. **[in force, changes 2027-01-01]** | Everyone | KRS 2.015 |
 | [Louisiana](../us/la.md) | Majority is at 18. | Everyone | Art. 29 |
 | [Louisiana](../us/la.md) | An unemancipated minor may rescind a contract for incapacity, except one for necessaries for support or education or for a purpose related to the minor's business. | Anyone contracting with minors | Art. 1923 |
@@ -56,6 +57,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Mississippi](../us/ms.md) | A debt or contract made under 18 binds afterwards only if the person ratifies it, after turning 18, in a signed writing. | all businesses contracting with minors | § 3; Miss. Code § 15-3-11 |
 | [Missouri](../us/mo.md) | The legal age to contract is 18. | All | 431.055 |
 | [Missouri](../us/mo.md) | A homeless or abused, self-supporting 16- or 17-year-old living apart with parental consent may contract for housing, employment, education, health care, banking and similar, without later disaffirmance for age. | Providers contracting with such minors | 431.056 |
+| [Missouri](../us/mo.md) | A debt run up before 18 cannot be sued on unless the person ratifies it after 18, in writing, by part payment, or by keeping or disposing of what was bought; a spoken promise is not enough. | Anyone selling on credit or instalments to under-18s | 431.060 |
 | [Montana](../us/mt.md) | Minors are persons under 18. | All persons | 41-1-101 |
 | [Montana](../us/mt.md) | A minor may disaffirm a contract before 18 or within a reasonable time after, restoring what was received; no disaffirmance for necessaries or statutory obligations, and education loans bind. | Anyone contracting with a minor | 41-1-304 |
 | [Nebraska](../us/ne.md) | The age of majority is 19; anyone under 19 is a minor unless married. | every business contracting with 13-18 year olds | 43-2101(1) |

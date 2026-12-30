@@ -95,7 +95,7 @@ Compare all by question (EU and EEA countries):
 - [Illinois](us/il.md): 62 rules, 2 opinions, 5 not read. Checked 2026-12-29
 - [Indiana](us/in.md): 54 rules, 1 opinions, 5 not read. Checked 2026-12-30
 - [Iowa](us/ia.md): 46 rules, 2 opinions, 0 not read. Checked 2026-12-30
-- [Kansas](us/ks.md): 34 rules, 1 opinions, 0 not read. Checked 2026-12-29
+- [Kansas](us/ks.md): 42 rules, 2 opinions, 0 not read. Checked 2026-12-30
 - [Kentucky](us/ky.md): 53 rules, 1 opinions, 2 not read. Checked 2026-12-29
 - [Louisiana](us/la.md): 66 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Maine](us/me.md): 46 rules, 1 opinions, 0 not read. Checked 2026-12-29
@@ -104,9 +104,9 @@ Compare all by question (EU and EEA countries):
 - [Michigan](us/mi.md): 57 rules, 2 opinions, 8 not read. Checked 2026-12-29
 - [Minnesota](us/mn.md): 74 rules, 3 opinions, 0 not read. Checked 2026-12-29
 - [Mississippi](us/ms.md): 41 rules, 1 opinions, 0 not read. Checked 2026-12-29
-- [Missouri](us/mo.md): 30 rules, 1 opinions, 0 not read. Checked 2026-12-29
+- [Missouri](us/mo.md): 47 rules, 2 opinions, 0 not read. Checked 2026-12-30
 - [Montana](us/mt.md): 49 rules, 1 opinions, 0 not read. Checked 2026-12-29
-- [Nebraska](us/ne.md): 53 rules, 1 opinions, 0 not read. Checked 2026-12-29
+- [Nebraska](us/ne.md): 78 rules, 1 opinions, 0 not read. Checked 2026-12-30
 - [Nevada](us/nv.md): 57 rules, 2 opinions, 1 not read. Checked 2026-12-29
 - [New Hampshire](us/nh.md): 40 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [New Jersey](us/nj.md): 63 rules, 1 opinions, 2 not read. Checked 2026-12-29

@@ -42,7 +42,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Mississippi](../us/ms.md) | no national rule found | | |
 | [Missouri](../us/mo.md) | no national rule found | | |
 | [Montana](../us/mt.md) | Since 1 January 2025, honour browser or device opt-out preference signals for targeted advertising and sale. | Controllers within the thresholds | 30-14-2809(3)(b) |
-| [Nebraska](../us/ne.md) | Honour an opt-out sent by a browser setting, extension or device setting acting as authorised agent, if identity and authority can be verified; exceptions include not processing similar requests for other states' laws. | controllers | 87-1111(5) |
+| [Nebraska](../us/ne.md) | Honour a browser or device signal opting out of targeted ads or sale if identity and agent authority can be verified. Not required if the request is unclear, residence cannot be verified, you cannot process it, or you process no such requests for other states' laws. | controllers | 87-1111(5) |
 | [Nebraska](../us/ne.md) | The signal technology must need the consumer's own affirmative choice, not a default. | controllers | 87-1111(6) |
 | [Nevada](../us/nv.md) | no national rule found | | |
 | [New Hampshire](../us/nh.md) | If you sell data or target ads: put a clear opt-out link on the website, and since 1 January 2025 honour browser or device opt-out preference signals. | controllers over the 507-H:2 thresholds | 507-H:6 V(a) |

@@ -39,7 +39,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Illinois](../us/il.md) | A face template extracted from a photo can be a biometric identifier, although photographs themselves are excluded. Treat face matching, tagging or identity checks on uploaded pictures as covered by the written notice and release. | Apps and services that match, tag or verify faces from photos | Doe v. Apple Inc., No. 3:20-cv-421 (S.D. Ill. 1 Aug 2022), on 740 ILCS 14/10 |
 | [Indiana](../us/in.md) | Biometric data means automatic measurements used to identify someone (fingerprint, voiceprint, retina, iris); photos, video, audio and data made from them are excluded. Identifying use needs consent under the privacy act. | controllers covered by the act | IC 24-15-2-4 |
 | [Iowa](../us/ia.md) | no national rule found | | |
-| [Kansas](../us/ks.md) | no national rule found | | |
+| [Kansas](../us/ks.md) | School districts may not collect students' biometric data, or assess physiological or emotional state, without written consent from the adult student or the minor's parent. No general biometric privacy law. | Kansas school districts | K.S.A. 72-6315 |
 | [Kentucky](../us/ky.md) | Outside the privacy act there is no biometric law: biometric data used to identify someone is sensitive data needing consent. | Controllers | 367.3611(3), (28)(b) |
 | [Louisiana](../us/la.md) | Biometric data used to log in, such as fingerprints, voice prints or retina scans, is personal information: protect it with reasonable security and report its breach. | Anyone doing business in Louisiana holding residents' data | 51:3073(4)(a)(v) |
 | [Maine](../us/me.md) | no national rule found | | |

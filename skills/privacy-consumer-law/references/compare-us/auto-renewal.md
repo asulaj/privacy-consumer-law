@@ -129,7 +129,7 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Minnesota](../us/mn.md) | For continuous service, send a written reminder by mail or email at least once per calendar year, with the terms and how to terminate or manage it. | Sellers | 325G.57 subd. 5 |
 | [Minnesota](../us/mn.md) | Do not charge a card or account before the agreement is authorised and effective; a clause making the consumer let you match competing offers is void. | Sellers and clubs | 325G.58 subd. 2-3 |
 | [Mississippi](../us/ms.md) | no national rule found | | |
-| [Missouri](../us/mo.md) | no national rule found | | |
+| [Missouri](../us/mo.md) | Billing or collecting for goods the consumer never ordered or solicited is an unfair practice; unsolicited goods may be kept as a gift. No general auto-renewal statute exists. | All sellers | 15 CSR 60-8.060 |
 | [Montana](../us/mt.md) | no national rule found | | |
 | [Nebraska](../us/ne.md) | no national rule found | | |
 | [Nevada](../us/nv.md) | Covered gym and dance studio contracts must not contain any automatic renewal clause. | Gyms, health clubs, dance studios within the scope of NRS 598.942 | NRS 598.948 |
