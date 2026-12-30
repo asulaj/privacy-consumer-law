@@ -89,11 +89,11 @@ Compare all by question (EU and EEA countries):
 - [Delaware](us/de.md): 68 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [District of Columbia](us/dc.md): 39 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Florida](us/fl.md): 74 rules, 1 opinions, 0 not read. Checked 2026-12-29
-- [Georgia](us/ga.md): 62 rules, 0 opinions, 0 not read. Checked 2026-12-29
+- [Georgia](us/ga.md): 81 rules, 1 opinions, 0 not read. Checked 2026-12-30
 - [Hawaii](us/hi.md): 58 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Idaho](us/id.md): 40 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Illinois](us/il.md): 62 rules, 2 opinions, 5 not read. Checked 2026-12-29
-- [Indiana](us/in.md): 22 rules, 0 opinions, 11 not read. Checked 2026-12-29
+- [Indiana](us/in.md): 54 rules, 1 opinions, 5 not read. Checked 2026-12-30
 - [Iowa](us/ia.md): 46 rules, 2 opinions, 0 not read. Checked 2026-12-30
 - [Kansas](us/ks.md): 34 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Kentucky](us/ky.md): 53 rules, 1 opinions, 2 not read. Checked 2026-12-29

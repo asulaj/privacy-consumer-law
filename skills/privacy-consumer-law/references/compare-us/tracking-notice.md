@@ -53,7 +53,8 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Hawaii](../us/hi.md) | From 1 July 2026 smart home security device operators may not share user data with police without written consent, warrant or emergency, nor require consent to use the device; AG only. | operators of residential security cameras and similar devices | § 1 |
 | [Idaho](../us/id.md) | Wilfully intercepting electronic or oral communications is a felony; one party's prior consent makes it lawful. | Anyone, including website operators using third-party capture | 18-6702(2)(d) |
 | [Illinois](../us/il.md) | It is a crime to record or intercept a private conversation or private electronic communication secretly, by stealth or deception, without the consent of all parties. A clear notice before recording removes the secrecy. | Anyone | 720 ILCS 5/14-2(a) |
-| [Indiana](../us/in.md) | **not read** | | |
+| [Indiana](../us/in.md) | Interception of electronic communications needs the consent of the sender or receiver: a party may record. Capture by computer or fax counts. | anyone recording or capturing messages or calls, including session tools and vendors | IC 35-31.5-2-176 |
+| [Indiana](../us/in.md) | Unlawful interception gives a civil claim (greater of actual damages, $100 a day or $1,000, plus costs, fees, possible punitive damages; 2 years) and is a Level 5 felony if knowing or intentional. | anyone intercepting communications | IC 35-33.5-5-4, 5-5 |
 | [Iowa](../us/ia.md) | Provide a privacy notice with data categories, purposes, how to exercise rights and appeal, and what is shared with whom. | Controllers | 715D.4(5) |
 | [Iowa](../us/ia.md) | One party's consent makes interception lawful, unless done for a criminal or tortious purpose. | Anyone | 808B.2(2)(c) |
 | [Iowa](../us/ia.md) | A person unlawfully intercepted may sue for actual damages, at least $100 a day or $1,000, punitive damages and attorney fees. | Private claimants | 808B.8 |

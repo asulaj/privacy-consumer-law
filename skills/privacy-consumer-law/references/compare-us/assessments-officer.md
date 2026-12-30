@@ -33,7 +33,8 @@ Generated from the data files: do not edit. Open the place's own page for the qu
 | [Hawaii](../us/hi.md) | no national rule found | | |
 | [Idaho](../us/id.md) | no national rule found | | |
 | [Illinois](../us/il.md) | **not read** | | |
-| [Indiana](../us/in.md) | **not read** | | |
+| [Indiana](../us/in.md) | Keep reasonable security procedures for Indiana residents' personal data and shred, erase or destroy it before disposal. Only the attorney general enforces: up to $5,000 per deceptive act. Some federal compliance plans excuse. | data base owners | IC 24-4.9-3-3.5 |
+| [Indiana](../us/in.md) | Document an impact assessment for targeted advertising, sale, risky profiling, sensitive data and other heightened-risk processing; give it to the attorney general on demand. The act does not require a privacy officer. | controllers | IC 24-15-6-1(b), 6-2 |
 | [Iowa](../us/ia.md) | Keep reasonable administrative, technical and physical data security. The chapter imposes no data protection assessment. | Controllers | 715D.4(1) |
 | [Kansas](../us/ks.md) | no national rule found | | |
 | [Kentucky](../us/ky.md) | Document an impact assessment for targeted advertising, sale, risky profiling, sensitive data and other heightened risks, for processing from 1 June 2026; the attorney general can demand it. | Controllers within the privacy act | 367.3621(1)-(3), (8) |
