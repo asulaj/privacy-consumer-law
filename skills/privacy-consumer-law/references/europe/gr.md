@@ -1,6 +1,6 @@
 # Greece
 
-Checked on 2026-12-29. Generated from the data files: do not edit.
+Checked on 2026-12-30. Generated from the data files: do not edit.
 
 Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.gr) (data protection) · [Hellenic Authority for Communication Security and Privacy (ΑΔΑΕ)](https://www.adae.gr) (e-communications privacy) · [Independent Authority for Market Control and Consumer Protection (ν. 5255/2025)](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2025/20250100219.pdf) (consumer enforcement and out-of-court disputes) · [Hellenic Telecommunications and Post Commission (ΕΕΤΤ)](https://www.eett.gr) (Digital Services Coordinator)
 
@@ -126,7 +126,7 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Who: Private controllers
   - Law: ν. 4624/2019 (ΦΕΚ Α 137), art. 25(1) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2019/20190100137.pdf), read 2026-12-29
   - «Η επεξεργασία δεδομένων προσωπικού χαρακτήρα από ιδιωτικούς φορείς για σκοπό διαφορετικό από αυτόν για τον οποίο έχουν συλλεχθεί, επιτρέπεται, εφόσον είναι απαραίτητη»
-- **Not read.** No Greek rule limiting use of the AMKA or AFM numbers was searched out and read; ν. 4624/2019 was read and the DPIA list covers national ID numbers. Tried: [1](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2019/20190100137.pdf).
+- **Not read.** No Greek rule limiting private use of the AMKA or AFM numbers was found: a web search of 30 December 2026 showed only press on the new personal number (Προσωπικός Αριθμός), whose law and implementing decisions were not read. ν. 4624/2019 was read and the DPIA list covers national ID numbers. Tried: [1](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2019/20190100137.pdf).
 
 ## dpia-list
 
@@ -212,7 +212,11 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Who: Anyone breaching ν. 3471/2006
   - Law: ν. 3471/2006, art. 14(2) · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2006/20060100133.pdf), read 2026-12-29
   - «ορίζεται, κατ’ ελάχιστο, στο ποσό των δέκα χιλιάδων ευρώ (10.000 €), εκτός αν ζητηθεί από τον ενάγοντα μικρότερο ποσό»
-- **Not read.** ν. 3471/2006 art. 13(4) sends administrative fines to art. 21 of the repealed ν. 2472/1997; the amounts were not read. Tried: [1](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2006/20060100133.pdf); [2](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2019/20190100137.pdf).
+- For breaches of the e-privacy act (arts 1-17) within the data authority's remit, it may give a warning with a deadline, fine from 300,000 to 50,000,000 drachmas (the text gives no euro figure), withdraw a permit temporarily or for good, or order data destroyed or processing stopped. Fines follow a hearing and may be added to the last measures. `europe/gr/2472-1997-kept-in-force-for-3471/21(1)-(2)`
+  - Who: providers and others bound by ν. 3471/2006, including for cookie and marketing rules
+  - Law: ν. 2472/1997, kept in force for ν. 3471/2006 art. 13(4) by ν. 4624/2019 art. 84, art. 21(1)-(2) · [authority](https://www.dpa.gr/sites/default/files/2019-10/2472_97%20(SEPT2019).pdf), read 2026-12-30
+  - «β) Πρόστιμο ποσού από τριακόσιες χιλιάδες (300.000) έως πενήντα εκατομμύρια (50.000.000) δραχμές.»
+  - Note: Read in the data authority's consolidated text of September 2019. The withdrawal and destruction measures are for especially serious or repeated breaches. Amounts may be adjusted by ministerial decision (art. 21(3)); no such decision was searched for.
 
 ## cookies
 
@@ -424,7 +428,26 @@ Authorities: [Hellenic Data Protection Authority (ΑΠΔΠΧ)](https://www.dpa.g
   - Law: ν. 2251/1994 (consumer protection), art. 9ια(1), added by ν. 5111/2024 · [official text](https://www.eett.gr/wp-content/uploads/2024/06/N5111-2024.pdf), read 2026-12-29
   - «Αρμόδιες αρχές για την εφαρμογή του άρθρου 9ι και την επιβολή των κυρώσεων των άρθρων 13α, 13δ και 13ε»
   - Note: The authorities named there were replaced by the Independent Authority of ν. 5255/2025.
-- **Not read.** The code on price-reduction announcements (decision 19138/6.3.2025, ΦΕΚ Β 1140) is only cited by ν. 5255/2025; its text was not read. Tried: [1](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2025/20250100219.pdf).
+- The 30-day prior price is worked out per sales channel (shop and web shop separately if their prices differ) and per physical store. One-day offers count in the calculation. `europe/gr/19138-6-3-2025-code-of-conduct/Annex-I-paras-17-18`
+  - Who: traders announcing price cuts on goods or services, in shops or online
+  - Law: Υ.Α. 19138/6.3.2025, Code of conduct for price-reduction announcements (ΦΕΚ Β 1140/12.3.2025), Annex I, paras 17-18 · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2025/20250201140.pdf), read 2026-12-30
+  - «Η τιμή αναφοράς ισχύει ανά κανάλι πωλήσεων: αυτό σημαίνει ότι εάν ο έμπορος διαθέτει τόσο φυσικό όσο και ηλεκτρονικό κατάστημα στα οποία εφαρμόζει διαφορετικές τιμές»
+  - Note: The code is a ministerial decision giving guidance on art. 9ι ν. 2251/1994; in force since 12 March 2025, it repealed decision 66877/2024.
+- Loyalty programmes and truly personal discounts need no prior price. A discount offered or advertised to everyone or to many people does: a code in a site banner, or a card-holder offer when the card is easy to get, must show the 30-day lowest price. `europe/gr/19138-6-3-2025-code-of-conduct/Annex-I-paras-35-36`
+  - Who: traders announcing price cuts on goods or services, in shops or online
+  - Law: Υ.Α. 19138/6.3.2025, Code of conduct for price-reduction announcements (ΦΕΚ Β 1140/12.3.2025), Annex I, paras 35-36 · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2025/20250201140.pdf), read 2026-12-30
+  - «Εάν πράγματι προσφέρουν ή διαφημίζουν την «προσωπική» έκπτωση σε όλους ή σε μεγάλο αριθμό προσώπων, ισχύει η υποχρέωση παράθεσης της τιμής αναφοράς.»
+  - Note: The code is a ministerial decision giving guidance on art. 9ι ν. 2251/1994; in force since 12 March 2025, it repealed decision 66877/2024.
+- A recommended retail or list price may not be used as the prior price of a discount. It may be shown only as a plain comparison that does not look like a price cut. `europe/gr/19138-6-3-2025-code-of-conduct/Annex-I-paras-27-and-29`
+  - Who: traders announcing price cuts on goods or services, in shops or online
+  - Law: Υ.Α. 19138/6.3.2025, Code of conduct for price-reduction announcements (ΦΕΚ Β 1140/12.3.2025), Annex I, paras 27 and 29 · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2025/20250201140.pdf), read 2026-12-30
+  - «Η προτεινόμενη λιανική τιμή/ συνιστώμενη τιμή καταλόγου δεν μπορεί να χρησιμοποιηθεί ως προγενέστερη τιμή/τιμή αναφοράς για την ανακοίνωση μείωσης τιμής.»
+  - Note: The code is a ministerial decision giving guidance on art. 9ι ν. 2251/1994; in force since 12 March 2025, it repealed decision 66877/2024.
+- An «up to X%» claim is true only if a significant share of the products in the group carries that maximum discount. Name the products and each discount, and show each item's reduced and 30-day lowest price. `europe/gr/19138-6-3-2025-code-of-conduct/Annex-I-paras-64-66`
+  - Who: traders announcing price cuts on goods or services, in shops or online
+  - Law: Υ.Α. 19138/6.3.2025, Code of conduct for price-reduction announcements (ΦΕΚ Β 1140/12.3.2025), Annex I, paras 64-66 · [official text](https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2025/20250201140.pdf), read 2026-12-30
+  - «Ο ισχυρισμός μείωσης τιμής «έως και» είναι αληθής, αν ένα σημαντικό ποσοστό προϊόντων της εν λόγω ομάδας διατίθεται με την αναφερόμενη μέγιστη έκπτωση»
+  - Note: The code is a ministerial decision giving guidance on art. 9ι ν. 2251/1994; in force since 12 March 2025, it repealed decision 66877/2024.
 
 ## unfair-terms
 

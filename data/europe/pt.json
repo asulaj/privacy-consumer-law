@@ -1,7 +1,7 @@
 {
  "id": "pt",
  "name": "Portugal",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "authorities": [
   {
    "role": "data protection",
@@ -2652,7 +2652,7 @@
    "url": "https://files.diariodarepublica.pt/1s/2012/08/16600/0474804753.pdf",
    "quote": "As instalações desportivas onde decorram atividades abrangidas pela presente lei devem dispor de um seguro nos termos do disposto no artigo 14.º do Decreto-Lei n.º 10/2009, de 12 de janeiro",
    "read": "2026-12-29",
-   "note": "Changes by DL 102/2017 and DL 9/2021 were read too; no consolidated text could be opened. The cover is set in DL 10/2009, not opened here."
+   "note": "Changes by DL 102/2017 and DL 9/2021 were read too; no consolidated text could be opened. The cover is set in DL 10/2009 (see its entries)."
   },
   {
    "topic": "memberships",
@@ -2939,6 +2939,45 @@
    "quote": "De 1750 (euro) a 3750 (euro) ou de 3500 (euro) a 45 000 (euro), consoante o infrator seja pessoa singular ou coletiva",
    "read": "2026-12-29",
    "note": "For alcohol, medicines, testimonials and courses the amounts are still written in escudos (art. 34(1)(b)-(c))."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Whoever runs sports facilities open to the public, or provides sports services, must insure users or clients against sports accidents; they join when they register or sign. Organisers of public sports events take a temporary policy for participants not otherwise covered. No extra policy for officials, coaches and federated athletes already covered; travel is covered for federated athletes only under the service provider's policy. School sport is outside the decree.",
+   "applies_to": "gyms, studios, clubs, operators of sports facilities open to the public, event organisers",
+   "law": "Decreto-Lei n.º 10/2009 (compulsory sports insurance)",
+   "article": "2, 3, 14 and 15",
+   "status": "in force",
+   "source": "official",
+   "url": "https://files.diariodarepublica.pt/1s/2009/01/00700/0022000224.pdf",
+   "quote": "As entidades prestadoras de serviços desportivos, públicas ou privadas, celebram um contrato de seguro desportivo, com as coberturas mínimas previstas no n.º 2 do artigo 5.º, a favor dos utentes ou clientes desses serviços.",
+   "read": "2026-12-30",
+   "note": "Read in the 2009 text in Diário da República; no consolidated text was opened. DL 9/2021 was searched and does not mention this decree."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Without the insurance, the business answers for a sports accident as the insurer would have, and commits a very serious offence: a fine of EUR 500 to 3,000 for each uninsured person, halved for negligence.",
+   "applies_to": "entities that must take out the sports insurance",
+   "law": "Decreto-Lei n.º 10/2009 (compulsory sports insurance)",
+   "article": "20-21",
+   "status": "in force",
+   "source": "official",
+   "url": "https://files.diariodarepublica.pt/1s/2009/01/00700/0022000224.pdf",
+   "quote": "punida com coima mínima de € 500 e máxima de € 3000, por cada agente não segurado, a falta de contrato de seguro desportivo obrigatório",
+   "read": "2026-12-30",
+   "note": "Read in the 2009 text in Diário da República; no consolidated text was opened. DL 9/2021 was searched and does not mention this decree. IPDJ supervises (art. 22)."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Minimum cover in 2026: death EUR 33,197.57; funeral EUR 2,655.81; permanent disability, total or partial (weighted by degree), EUR 33,197.57; treatment and repatriation EUR 5,311.61. Amounts are updated each January; a deductible may apply to funeral and treatment costs. The policy may not carry exclusions that defeat its purpose.",
+   "applies_to": "sports insurance bought by gyms, federations and event organisers",
+   "law": "Decreto-Lei n.º 10/2009 (compulsory sports insurance), IPDJ page on sports insurance",
+   "article": "6, 16, 18 and 19 (amounts as published by IPDJ)",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://ipdj.gov.pt/desporto/desporto-federado/seguro-desportivo",
+   "quote": "Morte - € 33 197,57 Despesas de funeral - € 2 655,81 Invalidez permanente absoluta - € 33 197,57",
+   "read": "2026-12-30",
+   "note": "IPDJ figures updated 14 January 2026; check the new ones in January 2027. High-performance athletes have other minimums (art. 17)."
   }
  ],
  "opinions": [
@@ -3033,9 +3072,11 @@
    "tried": [
     "https://dre.tretas.org",
     "https://data.dre.pt (official PDF of DL 238/86)",
-    "https://www.pgdlisboa.pt"
+    "https://www.pgdlisboa.pt",
+    "https://dre.tretas.org/dre/3298/decreto-lei-238-86-de-19-de-agosto (403 on 30 December 2026)",
+    "https://ccp.pt/wp-content/uploads/2023/11/coletanea-legislacao.pdf"
    ],
-   "why": "DL 238/86, on the language of consumer information, could not be opened anywhere. Lei 24/96, art. 7(3), is relied on."
+   "why": "The text of DL 238/86, on the language of consumer information, could not be opened (30 December 2026: the copy site answered 403, the official gazette page needs scripts). A trade confederation's compilation says it was amended by DL 42/88 and extends Portuguese to contracts, invoices and receipts; that is not relied on. Lei 24/96, art. 7(3), is."
   },
   {
    "topic": "minors-online",
@@ -3049,14 +3090,7 @@
    "tried": [
     "https://diariodarepublica.pt (consolidated text of Lei 39/2012)"
    ],
-   "why": "The site needs a browser with scripts. The 2012 official text, DL 102/2017 and DL 9/2021 were read one by one; another amendment would not have been noticed."
-  },
-  {
-   "topic": "memberships",
-   "tried": [
-    "DL 10/2009 on sports insurance"
-   ],
-   "why": "Not opened. Lei 39/2012, art. 17, orders the insurance; the minimum cover is in DL 10/2009."
+   "why": "The site needs a browser with scripts. The 2012 official text, DL 102/2017 and DL 9/2021 were read one by one; a web search on 30 December 2026 showed no later amendment, but that is not proof."
   }
  ]
 }

@@ -1,6 +1,6 @@
 # Portugal
 
-Checked on 2026-12-29. Generated from the data files: do not edit.
+Checked on 2026-12-30. Generated from the data files: do not edit.
 
 Authorities: [Comissão Nacional de Proteção de Dados (CNPD)](https://www.cnpd.pt) (data protection) · [Direção-Geral do Consumidor (DGC)](https://www.consumidor.gov.pt) (consumer policy, opt-out list) · [Autoridade de Segurança Alimentar e Económica (ASAE)](https://www.asae.gov.pt) (economic enforcement) · [Autoridade Nacional de Comunicações (ANACOM)](https://www.anacom.pt) (e-commerce, telecoms, Digital Services Coordinator, accessibility of online shops) · [Instituto Português do Desporto e Juventude (IPDJ)](https://ipdj.gov.pt) (sports, fitness titles) · [Entidade Reguladora para a Comunicação Social (ERC)](https://www.erc.pt) (media, minors on online platforms)
 
@@ -1016,7 +1016,7 @@ Authorities: [Comissão Nacional de Proteção de Dados (CNPD)](https://www.cnpd
   - Law: Código da Publicidade (Decreto-Lei n.º 330/90), 7(3)-(4) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=390&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
   - «Só é permitida a utilização de línguas de outros países na mensagem publicitária, mesmo que em conjunto com a língua portuguesa, quando aquela tenha os estrangeiros por destinatários exclusivos ou principais»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- **Not read.** DL 238/86, on the language of consumer information, could not be opened anywhere. Lei 24/96, art. 7(3), is relied on. Tried: [1](https://dre.tretas.org); https://data.dre.pt (official PDF of DL 238/86); [3](https://www.pgdlisboa.pt).
+- **Not read.** The text of DL 238/86, on the language of consumer information, could not be opened (30 December 2026: the copy site answered 403, the official gazette page needs scripts). A trade confederation's compilation says it was amended by DL 42/88 and extends Portuguese to contracts, invoices and receipts; that is not relied on. Lei 24/96, art. 7(3), is. Tried: [1](https://dre.tretas.org); https://data.dre.pt (official PDF of DL 238/86); [3](https://www.pgdlisboa.pt); https://dre.tretas.org/dre/3298/decreto-lei-238-86-de-19-de-agosto (403 on 30 December 2026); [5](https://ccp.pt/wp-content/uploads/2023/11/coletanea-legislacao.pdf).
 
 ## imprint
 
@@ -1105,7 +1105,7 @@ Authorities: [Comissão Nacional de Proteção de Dados (CNPD)](https://www.cnpd
   - Who: Gyms, academies, health clubs
   - Law: Lei n.º 39/2012 (technical responsibility in gyms and health clubs), 17(1) · [official text](https://files.diariodarepublica.pt/1s/2012/08/16600/0474804753.pdf), read 2026-12-29
   - «As instalações desportivas onde decorram atividades abrangidas pela presente lei devem dispor de um seguro nos termos do disposto no artigo 14.º do Decreto-Lei n.º 10/2009, de 12 de janeiro»
-  - Note: Changes by DL 102/2017 and DL 9/2021 were read too; no consolidated text could be opened. The cover is set in DL 10/2009, not opened here.
+  - Note: Changes by DL 102/2017 and DL 9/2021 were read too; no consolidated text could be opened. The cover is set in DL 10/2009 (see its entries).
 - A gym may refuse entry or ask someone to leave if they refuse to pay without a good reason, behave badly, cause disturbance, steal or are violent. `europe/pt/lei-n-o-39-2012-technical/20`
   - Who: Gyms, academies, health clubs
   - Law: Lei n.º 39/2012 (technical responsibility in gyms and health clubs), 20 · [official text](https://files.diariodarepublica.pt/1s/2012/08/16600/0474804753.pdf), read 2026-12-29
@@ -1126,8 +1126,22 @@ Authorities: [Comissão Nacional de Proteção de Dados (CNPD)](https://www.cnpd
   - Law: Decreto-Lei n.º 141/2009 (instalações desportivas), 18(1), 18(4) and 19(1)(a) · [official text](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1532&tabela=leis&nversao=&so_miolo=S), read 2026-12-29
   - «deve apresentar uma mera comunicação prévia à câmara municipal, através do balcão único eletrónico dos serviços»
   - Note: Text read in the consolidated version of the Procuradoria-Geral Distrital de Lisboa.
-- **Not read.** The site needs a browser with scripts. The 2012 official text, DL 102/2017 and DL 9/2021 were read one by one; another amendment would not have been noticed. Tried: https://diariodarepublica.pt (consolidated text of Lei 39/2012).
-- **Not read.** Not opened. Lei 39/2012, art. 17, orders the insurance; the minimum cover is in DL 10/2009. Tried: DL 10/2009 on sports insurance.
+- Whoever runs sports facilities open to the public, or provides sports services, must insure users or clients against sports accidents; they join when they register or sign. Organisers of public sports events take a temporary policy for participants not otherwise covered. No extra policy for officials, coaches and federated athletes already covered; travel is covered for federated athletes only under the service provider's policy. School sport is outside the decree. `europe/pt/decreto-lei-n-o-10-2009/2-3-14-and-15`
+  - Who: gyms, studios, clubs, operators of sports facilities open to the public, event organisers
+  - Law: Decreto-Lei n.º 10/2009 (compulsory sports insurance), 2, 3, 14 and 15 · [official text](https://files.diariodarepublica.pt/1s/2009/01/00700/0022000224.pdf), read 2026-12-30
+  - «As entidades prestadoras de serviços desportivos, públicas ou privadas, celebram um contrato de seguro desportivo, com as coberturas mínimas previstas no n.º 2 do artigo 5.º, a favor dos utentes ou clientes desses serviços.»
+  - Note: Read in the 2009 text in Diário da República; no consolidated text was opened. DL 9/2021 was searched and does not mention this decree.
+- Without the insurance, the business answers for a sports accident as the insurer would have, and commits a very serious offence: a fine of EUR 500 to 3,000 for each uninsured person, halved for negligence. `europe/pt/decreto-lei-n-o-10-2009/20-21`
+  - Who: entities that must take out the sports insurance
+  - Law: Decreto-Lei n.º 10/2009 (compulsory sports insurance), 20-21 · [official text](https://files.diariodarepublica.pt/1s/2009/01/00700/0022000224.pdf), read 2026-12-30
+  - «punida com coima mínima de € 500 e máxima de € 3000, por cada agente não segurado, a falta de contrato de seguro desportivo obrigatório»
+  - Note: Read in the 2009 text in Diário da República; no consolidated text was opened. DL 9/2021 was searched and does not mention this decree. IPDJ supervises (art. 22).
+- Minimum cover in 2026: death EUR 33,197.57; funeral EUR 2,655.81; permanent disability, total or partial (weighted by degree), EUR 33,197.57; treatment and repatriation EUR 5,311.61. Amounts are updated each January; a deductible may apply to funeral and treatment costs. The policy may not carry exclusions that defeat its purpose. `europe/pt/decreto-lei-n-o-10-2009/6-16-18-and-19-(amounts-as-published-by-IPDJ)`
+  - Who: sports insurance bought by gyms, federations and event organisers
+  - Law: Decreto-Lei n.º 10/2009 (compulsory sports insurance), IPDJ page on sports insurance, 6, 16, 18 and 19 (amounts as published by IPDJ) · [authority](https://ipdj.gov.pt/desporto/desporto-federado/seguro-desportivo), read 2026-12-30
+  - «Morte - € 33 197,57 Despesas de funeral - € 2 655,81 Invalidez permanente absoluta - € 33 197,57»
+  - Note: IPDJ figures updated 14 January 2026; check the new ones in January 2027. High-performance athletes have other minimums (art. 17).
+- **Not read.** The site needs a browser with scripts. The 2012 official text, DL 102/2017 and DL 9/2021 were read one by one; a web search on 30 December 2026 showed no later amendment, but that is not proof. Tried: https://diariodarepublica.pt (consolidated text of Lei 39/2012).
 
 ## sector-duties
 

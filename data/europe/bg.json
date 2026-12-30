@@ -1,7 +1,7 @@
 {
  "id": "bg",
  "name": "Bulgaria",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "authorities": [
   {
    "role": "data protection",
@@ -1757,6 +1757,123 @@
    "quote": "е длъжен да осигури ясното и недвусмислено разпознаване на търговското съобщение като непоискано още с постъпването му",
    "read": "2026-12-29",
    "note": "Consolidated text on a private site (lex.bg), not the State Gazette."
+  },
+  {
+   "topic": "employees",
+   "rule": "Remote work: a monitoring system may be installed at the remote workplace only with the employee's written consent, at the employer's cost and respecting the employee's private space.",
+   "applies_to": "employers of remote workers under an employment contract",
+   "law": "Кодекс на труда (Labour Code)",
+   "article": "чл. 107и(3), т. 8",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://lex.bg/laws/ldoc/1594373121",
+   "quote": "система за наблюдение, ако такава се налага да бъде монтирана на работното място и е получено писмено съгласие на работника или служителя за това",
+   "read": "2026-12-30",
+   "note": "Consolidated text on a private site (lex.bg), not the State Gazette. The GDPR still governs whether that consent is a valid legal basis."
+  },
+  {
+   "topic": "employees",
+   "rule": "Remote work run through an information system: give the employee written information on the type and volume of work data collected, processed and kept; with algorithmic management, also on how decisions are taken. On written request a person must check the algorithm's decision and tell the employee the final decision.",
+   "applies_to": "employers of remote workers under an employment contract",
+   "law": "Кодекс на труда (Labour Code)",
+   "article": "чл. 107з(10)-(12)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://lex.bg/laws/ldoc/1594373121",
+   "quote": "работодателят осигурява на работника или служителя писмена информация за вида и обема на свързаните с работата данни, които се събират, обработват и съхраняват в нея",
+   "read": "2026-12-30",
+   "note": "Consolidated text on a private site (lex.bg), not the State Gazette."
+  },
+  {
+   "topic": "employees",
+   "rule": "Remote work time may be recorded by an automated system; on request the employer must give the remote worker access to the data on their own hours.",
+   "applies_to": "employers of remote workers; time-tracking software",
+   "law": "Кодекс на труда (Labour Code)",
+   "article": "чл. 107л(6)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://lex.bg/laws/ldoc/1594373121",
+   "quote": "Работодателят е длъжен при поискване да предостави на работника или служителя, който извършва работа от разстояние, достъп до данните в системата за отработеното от него работно време.",
+   "read": "2026-12-30",
+   "note": "Consolidated text on a private site (lex.bg), not the State Gazette."
+  },
+  {
+   "topic": "precontract",
+   "rule": "Financial services sold at a distance: before the consumer is bound, give the listed information (who you are, total price with all fees and taxes, withdrawal right and where the online withdrawal function is, price personalised by automated decisions, term, complaints, law). In Bulgarian, or also in Bulgarian, when the contract is made or the service supplied in Bulgaria; on a durable medium. A phone call allows a shorter first set. A special law for the service prevails (чл. 59з).",
+   "applies_to": "traders providing financial services to consumers at a distance (payments, credit, insurance, investment)",
+   "law": "Закон за защита на потребителите (Consumer Protection Act)",
+   "article": "чл. 59в",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://lex.bg/laws/ldoc/2135513678",
+   "quote": "информацията по ал. 1 се предоставя на български език или и на български език.",
+   "read": "2026-12-30",
+   "note": "Consolidated text on a private site (lex.bg), not the State Gazette. In force since 24 September 2026 (State Gazette 87/2026). For repeated operations under a first agreement see чл. 59б(2)-(4)."
+  },
+  {
+   "topic": "withdrawal",
+   "rule": "Financial services at a distance: 14 days to withdraw, from conclusion or from receipt of the terms and information if later (30 days for voluntary supplementary pension with own contributions and life insurance). Without the terms and information: one year and 14 days; without notice of the right: 14 days from giving it. No right for price-fluctuating services (e.g. currency exchange, securities), travel, baggage and other insurance under one month, or contracts fully performed by both sides at the consumer's express request. After withdrawal the consumer owes only the value of the service actually supplied (чл. 59д(1)).",
+   "applies_to": "traders providing financial services to consumers at a distance",
+   "law": "Закон за защита на потребителите (Consumer Protection Act)",
+   "article": "чл. 59г(1)-(5), 59д(1)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://lex.bg/laws/ldoc/2135513678",
+   "quote": "Потребителят има право да се откаже от договора за предоставяне на финансови услуги от разстояние, без да посочва причина, без да дължи неустойки или обезщетение",
+   "read": "2026-12-30",
+   "note": "Consolidated text on a private site (lex.bg), not the State Gazette. The online withdrawal function of чл. 52а applies too (чл. 59б(1)). A special law for the service prevails (чл. 59з)."
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Online interfaces for distance financial services must not deceive or manipulate. Banned: pushing some choices forward when the consumer decides, asking again after a choice was made (especially with pop-ups), and making it harder to leave the service than to subscribe.",
+   "applies_to": "traders selling financial services to consumers through a website or app",
+   "law": "Закон за защита на потребителите (Consumer Protection Act)",
+   "article": "чл. 59ж",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://lex.bg/laws/ldoc/2135513678",
+   "quote": "настройка на онлайн интерфейса, при която процедура та за отказ от услугата е по-трудна от процедура та за абонирането за нея.",
+   "read": "2026-12-30",
+   "note": "Consolidated text on a private site (lex.bg), not the State Gazette. In force since 24 September 2026."
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "Selling financial services at a distance: explain the offer free before the contract (fit with needs and finances, consequences of late or missed payment), and on an online channel provide a human on request before the contract and, where needed, after it, in the same language.",
+   "applies_to": "traders providing financial services to consumers at a distance, including by chatbot or app",
+   "law": "Закон за защита на потребителите (Consumer Protection Act)",
+   "article": "чл. 59е",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://lex.bg/laws/ldoc/2135513678",
+   "quote": "Когато търговецът използва онлайн средство за комуникация, потребителят има право да поиска и търговецът е длъжен да осигури човешка намеса преди сключване на договора",
+   "read": "2026-12-30",
+   "note": "Consolidated text on a private site (lex.bg), not the State Gazette."
+  },
+  {
+   "topic": "memberships",
+   "rule": "A sports service (use of sports facilities or other conditions for physical activity, or coaching) is provided by a sports organisation or a registered trader, only: with safe conditions; coaching by a person entered in the ministry's coaches' register; with medical cover where the service needs it; in premises entered in the public register of public-use sites under the Health Act. Tell users the type, duration and price. No refusal or worse terms on discrimination grounds.",
+   "applies_to": "gyms, sports clubs, studios and coaches offering sports services",
+   "law": "Закон за физическото възпитание и спорта (Physical Education and Sport Act)",
+   "article": "чл. 100-101",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://lex.bg/bg/laws/ldoc/2137187621",
+   "quote": "Ползвателите на спортна услуга се информират за вида, времетраенето и цената на услугата.",
+   "read": "2026-12-30",
+   "note": "Consolidated text on a private site (lex.bg), not the State Gazette. Other breaches of the act carry a fine or property sanction of 500 to 1000, 2000 for a repeat (чл. 152; the text gives the amounts in leva)."
+  },
+  {
+   "topic": "memberships",
+   "rule": "Training may be run and coaching services provided only by coaches and instructors entered in the register of coaching staff kept by the Minister of Youth and Sport.",
+   "applies_to": "coaches, instructors and those who employ or list them",
+   "law": "Закон за физическото възпитание и спорта (Physical Education and Sport Act)",
+   "article": "чл. 97(3)-(4)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://lex.bg/bg/laws/ldoc/2137187621",
+   "quote": "Тренировъчна дейност се осъществява и треньорски услуги се предоставят само от лицата по ал. 3.",
+   "read": "2026-12-30",
+   "note": "Consolidated text on a private site (lex.bg), not the State Gazette."
   }
  ],
  "opinions": [
@@ -1789,25 +1906,19 @@
   {
    "topic": "memberships",
    "looked_in": [
-    "Consumer Protection Act (whole-act searches and contract chapters)"
+    "Consumer Protection Act (whole-act searches and contract chapters)",
+    "https://lex.bg/bg/laws/ldoc/2137187621"
    ],
-   "note": "No rule specific to gyms, clubs or membership contracts; the general renewal, terms and service rules apply. Sports legislation was not read."
+   "note": "No rule specific to gym or club membership contracts (term, cancellation, refunds); the general renewal, terms and service rules apply. The sport act only sets conditions for providing sports services."
   }
  ],
  "not_read": [
   {
    "topic": "sector-duties",
    "tried": [
-    "https://lex.bg/laws/ldoc/2135513678"
+    "https://lex.bg/bg/laws/ldoc/2137187621"
    ],
-   "why": "Sports, childcare, education, gambling and dating laws were not opened. Also not read: financial services at a distance (ЗЗП чл. 59б-59з)."
-  },
-  {
-   "topic": "employees",
-   "tried": [
-    "https://lex.bg/laws/ldoc/2135426048"
-   ],
-   "why": "Labour Code rules on monitoring and staff data were not opened; only the data protection act was read."
+   "why": "Read: the sports services and coaching staff rules of the sport act, and financial services at a distance (ЗЗП чл. 59б-59з). Not read: the ordinance on the coaches' register, and childcare, education, gambling and dating laws."
   },
   {
    "topic": "minors-online",

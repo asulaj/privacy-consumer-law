@@ -15,7 +15,7 @@ Generated from the data files: do not edit.
 
 - [Austria](europe/at.md): 103 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [Belgium](europe/be.md): 231 rules, 2 opinions, 2 not read. Checked 2026-12-29
-- [Bulgaria](europe/bg.md): 133 rules, 2 opinions, 3 not read. Checked 2026-12-29
+- [Bulgaria](europe/bg.md): 142 rules, 2 opinions, 2 not read. Checked 2026-12-30
 - [Croatia](europe/hr.md): 108 rules, 1 opinions, 2 not read. Checked 2026-12-29
 - [Cyprus](europe/cy.md): 84 rules, 2 opinions, 3 not read. Checked 2026-12-29
 - [Czechia](europe/cz.md): 92 rules, 1 opinions, 0 not read. Checked 2026-12-29
@@ -24,7 +24,7 @@ Generated from the data files: do not edit.
 - [Finland](europe/fi.md): 101 rules, 1 opinions, 0 not read. Checked 2026-12-29
 - [France](europe/fr.md): 252 rules, 5 opinions, 4 not read. Checked 2026-12-29
 - [Germany](europe/de.md): 262 rules, 2 opinions, 6 not read. Checked 2026-12-29
-- [Greece](europe/gr.md): 129 rules, 1 opinions, 4 not read. Checked 2026-12-29
+- [Greece](europe/gr.md): 134 rules, 1 opinions, 2 not read. Checked 2026-12-30
 - [Hungary](europe/hu.md): 103 rules, 2 opinions, 0 not read. Checked 2026-12-29
 - [Iceland](europe/is.md): 119 rules, 1 opinions, 2 not read. Checked 2026-12-29
 - [Ireland](europe/ie.md): 117 rules, 1 opinions, 1 not read. Checked 2026-12-29
@@ -37,8 +37,8 @@ Generated from the data files: do not edit.
 - [Netherlands](europe/nl.md): 112 rules, 1 opinions, 1 not read. Checked 2026-12-29
 - [Norway](europe/no.md): 130 rules, 3 opinions, 1 not read. Checked 2026-12-29
 - [Poland](europe/pl.md): 119 rules, 1 opinions, 0 not read. Checked 2026-12-29
-- [Portugal](europe/pt.md): 223 rules, 3 opinions, 4 not read. Checked 2026-12-29
-- [Romania](europe/ro.md): 140 rules, 1 opinions, 4 not read. Checked 2026-12-29
+- [Portugal](europe/pt.md): 226 rules, 3 opinions, 3 not read. Checked 2026-12-30
+- [Romania](europe/ro.md): 146 rules, 1 opinions, 2 not read. Checked 2026-12-30
 - [Slovakia](europe/sk.md): 97 rules, 1 opinions, 1 not read. Checked 2026-12-29
 - [Slovenia](europe/si.md): 138 rules, 1 opinions, 4 not read. Checked 2026-12-29
 - [Spain](europe/es.md): 183 rules, 2 opinions, 4 not read. Checked 2026-12-29

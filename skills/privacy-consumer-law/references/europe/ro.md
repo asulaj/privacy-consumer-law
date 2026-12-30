@@ -1,6 +1,6 @@
 # Romania
 
-Checked on 2026-12-29. Generated from the data files: do not edit.
+Checked on 2026-12-30. Generated from the data files: do not edit.
 
 Authorities: [Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (ANSPDCP)](https://www.dataprotection.ro/) (data protection) · [Autoritatea Națională pentru Protecția Consumatorilor (ANPC)](https://anpc.ro/) (consumer protection) · [Autoritatea Națională pentru Administrare și Reglementare în Comunicații (ANCOM)](https://www.ancom.ro/) (digital services coordinator (DSA))
 
@@ -170,7 +170,31 @@ Authorities: [Autoritatea Națională de Supraveghere a Prelucrării Datelor cu 
   - Who: Employers using biometric access or clock-in
   - Law: ANSPDCP press release 25.09.2026, GDPR 5(1)(c), 9 · [authority](https://www.dataprotection.ro/?page=Comunicat_Presa_25_09_2026&lang=ro), read 2026-12-29
   - «operatorul a prelucrat date biometrice ale propriilor angajați, în scopul controlului accesului și al evidenței timpului de muncă, fără existența unui temei legal»
-- **Not read.** The Labour Code (Law 53/2003) rules on staff data and monitoring were not opened. Tried: [1](https://legislatie.just.ro/Public/DetaliiDocument/203151).
+- Ask a job applicant only for information that serves to judge fitness and professional skills for the post. Ask former employers only about duties and length of employment, and tell the applicant first. `europe/ro/codul-muncii-labour-code-legea/29(3)-(4)`
+  - Who: employers and recruiters; hiring forms and software
+  - Law: Codul muncii (Labour Code, Legea nr. 53/2003), 29(3)-(4) · [official text](https://legislatie.just.ro/Public/DetaliiDocument/309240), read 2026-12-30
+  - «nu pot avea un alt scop decât acela de a aprecia capacitatea de a ocupa postul respectiv, precum și aptitudinile profesionale»
+  - Note: Consolidated text of 27.04.2026, the latest listed on the official portal.
+- The employer must keep employees' personal data confidential. `europe/ro/codul-muncii-labour-code-legea/40(2)(i)`
+  - Who: employers
+  - Law: Codul muncii (Labour Code, Legea nr. 53/2003), 40(2)(i) · [official text](https://legislatie.just.ro/Public/DetaliiDocument/309240), read 2026-12-30
+  - «să asigure confidențialitatea datelor cu caracter personal ale salariaților»
+  - Note: Consolidated text of 27.04.2026, the latest listed on the official portal.
+- Keep a daily record of each employee's hours worked, with start and end times, at the workplace and show it to labour inspectors on request. For mobile and home workers the record is kept as agreed with them in writing. `europe/ro/codul-muncii-labour-code-legea/119(1)-(2)`
+  - Who: employers; time-tracking and rota software
+  - Law: Codul muncii (Labour Code, Legea nr. 53/2003), 119(1)-(2) · [official text](https://legislatie.just.ro/Public/DetaliiDocument/309240), read 2026-12-30
+  - «evidența orelor de muncă prestate zilnic de fiecare salariat, cu evidențierea orelor de începere și de sfârșit ale programului de lucru»
+  - Note: Consolidated text of 27.04.2026, the latest listed on the official portal.
+- Pay is confidential and the employer must take measures to keep it so. It cannot be withheld from unions or staff representatives where strictly needed for employees' interests. `europe/ro/codul-muncii-labour-code-legea/163(1)-(2)`
+  - Who: employers; payroll and HR software
+  - Law: Codul muncii (Labour Code, Legea nr. 53/2003), 163(1)-(2) · [official text](https://legislatie.just.ro/Public/DetaliiDocument/309240), read 2026-12-30
+  - «Salariul este confidențial, angajatorul având obligația de a lua măsurile necesare pentru asigurarea confidențialității.»
+  - Note: Consolidated text of 27.04.2026, the latest listed on the official portal.
+- Telework: the employer may check the teleworker's activity, mainly by IT, only under the conditions set in the employment contract, internal rules or collective agreement. The contract must state when the employer may check and how, how hours are recorded, and the employer's duty to inform the teleworker of the data protection rules. `europe/ro/legea-nr-81-2018-on-telework/4(3)-5(2)(d)-(e)-(h)`
+  - Who: employers of teleworkers
+  - Law: Legea nr. 81/2018 on telework, 4(3), 5(2)(d), (e), (h) · [official text](https://legislatie.just.ro/Public/DetaliiDocument/199418), read 2026-12-30
+  - «d) programul în cadrul căruia angajatorul este în drept să verifice activitatea telesalariatului și modalitatea concretă de realizare a controlului»
+  - Note: Leaving out the clauses of art. 5(2)(b)-(j) is fined 5,000 lei (art. 11(d)). The monitoring conditions of Legea 190/2018 art. 5 and the GDPR apply too.
 
 ## deceased
 
@@ -543,7 +567,7 @@ Authorities: [Autoritatea Națională de Supraveghere a Prelucrării Datelor cu 
   - Who: Service providers, such as gyms and courses
   - Law: OG nr. 21/1992 on consumer protection, 15(1)-(2) · [official text](https://legislatie.just.ro/Public/DetaliiDocument/269119), read 2026-12-29
   - «Refacerea serviciului sau, în cazul în care acest lucru nu este posibil, restituirea contravalorii serviciului prestat se face imediat»
-- **Not read.** Right to repair (directive 2024/1799, due 31 July 2026): press says Romania has not transposed it (ANPC drafts of January 2026). No adopted act found; drafts not opened. Tried: [1](https://legislatie.just.ro/Public/DetaliiDocument/303291).
+- **Not read.** Right to repair (directive 2024/1799, due 31 July 2026): no adopted act found by search; the ANPC drafts of January 2026 were not opened. A separate Senate bill on a reparability index is not the transposition. Tried: [1](https://legislatie.just.ro/Public/DetaliiDocument/303291); [2](https://www.senat.ro/legis/PDF/2026/26L063EM.PDF).
 
 ## unfair-practices
 
@@ -657,7 +681,7 @@ Authorities: [Autoritatea Națională de Supraveghere a Prelucrării Datelor cu 
   - Law: Legea nr. 50/2024 implementing Regulation (EU) 2022/2065, 14(1), 34(1)(a) · [official text](https://legislatie.just.ro/Public/DetaliiDocument/280106), read 2026-12-29
   - «se sancționează cu amendă de la 5.000 lei la maximum 6% din cifra de afaceri anuală la nivel mondial»
   - Note: Point 54 offences: up to 1%; in the first year of activity: 5,000-100,000 lei.
-- **Not read.** Consumer credit (directive 2023/2225, due 20 November 2026): only an ANPC draft ordinance found by search, not opened; no adopted act found. Also not read: sports, childcare, education, gambling and dating laws. Tried: [1](https://www.anpc.ro/uploads/article-attachments/OUG%20CREDIT%20final%202026_%20(002).docx).
+- **Not read.** Consumer credit (directive 2023/2225, due 20 November 2025, applies from 20 November 2026): an ANPC draft ordinance is online; on 30 December 2026 the site answered 503, so it was not opened. No adopted act found by search. Also not read: sports, childcare, education, gambling and dating laws. Tried: [1](https://www.anpc.ro/uploads/article-attachments/OUG%20CREDIT%20final%202026_%20(002).docx).
 
 ## ai
 
@@ -666,7 +690,11 @@ Authorities: [Autoritatea Națională de Supraveghere a Prelucrării Datelor cu 
   - Law: PL-x nr. 471/2023 on deepfake content, bill · [official text](https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?cam=2&idp=20853), read 2026-12-29
   - «trimis pentru raport suplimentar la comisiile permanente ale Camerei Deputatilor»
   - Note: The EU AI Act applies directly; its transparency duties need no national law.
-- **Not read.** Press reports a March 2026 government memorandum giving ANCOM the AI Act market-surveillance role; no law found, memorandum not opened. Tried: [1](https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?cam=2&idp=20853).
+- No national law applying the AI Act was in force when ANCOM last reported: by a government memorandum ANCOM is only proposed as market surveillance authority and single contact point, and can check and penalise AI Act breaches only once that law is in force. **[proposal]** `europe/ro/ancom-statement-on-the-ai-act/memorandum-of-12-March-2026`
+  - Who: providers and deployers of AI systems in Romania
+  - Law: ANCOM statement on the AI Act implementation framework, memorandum of 12 March 2026 · [authority](https://www.ancom.ro/en/about-us/media-en/press-releases/artificial-intelligence-act-in-romania-current-state-of-the-implementation-framework/), read 2026-12-30
+  - «ANCOM has been proposed to act as the national market surveillance authority and the national single point of contact»
+  - Note: The statement is dated 24 July 2026. The AI Act itself applies directly. The government's release of 12 March 2026 confirms the memorandum; the memorandum's own text was not read.
 
 ## consumer-sanctions
 
