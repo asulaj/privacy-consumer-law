@@ -1,7 +1,7 @@
 {
  "id": "de",
  "name": "Germany",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "authorities": [
   {
    "role": "data protection (private sector)",
@@ -3395,6 +3395,213 @@
    "quote": "mit einer Geldbuße bis zu 4 Prozent des Jahresumsatzes geahndet werden",
    "read": "2026-12-29",
    "note": "Only for the breaches of § 1(2) nos 1 to 14a and 15, and only within coordinated EU enforcement (§ 2(5))."
+  },
+  {
+   "topic": "marketing",
+   "rule": "In the German authorities' view, consent given electronically must be confirmed by double opt-in (the person confirms, for example by a link in an email), proven for the channel used to advertise; storing only an IP address is not enough.",
+   "applies_to": "Advertisers collecting consent online",
+   "law": "DSK guidance on direct marketing, February 2022",
+   "article": "3.3",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.datenschutzkonferenz-online.de/media/oh/OH-Werbung_Februar%202022_final.pdf",
+   "quote": "Für das elektronische Erklären einer Einwilligung ist zur Verifizierung der Willenserklärung der betroffenen Person das Double-Opt-In-Verfahren geboten",
+   "read": "2026-12-30",
+   "note": "Authority guidance, not a statute. It predates later case law and uses older act names."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Unsubscribing from advertising email should if possible take one click, asking for a reason must not be mandatory, and an objection sent another way, such as a reply, also counts.",
+   "applies_to": "Senders of advertising email",
+   "law": "DSK guidance on direct marketing, February 2022",
+   "article": "5.3",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.datenschutzkonferenz-online.de/media/oh/OH-Werbung_Februar%202022_final.pdf",
+   "quote": "Insbesondere dürfen Abfragen nach dem Grund der Abmeldung nicht verpflichtend sein.",
+   "read": "2026-12-30",
+   "note": "Authority guidance, not a statute."
+  },
+  {
+   "topic": "marketing",
+   "rule": "The German authorities say detailed automated profiling or behaviour prediction that yields new insights about a customer cannot rest on legitimate interest for advertising: explicit consent is needed first, and offering a right to object is not enough.",
+   "applies_to": "Businesses profiling customers for direct marketing",
+   "law": "DSK guidance on direct marketing, February 2022",
+   "article": "1.3.2(b)",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.datenschutzkonferenz-online.de/media/oh/OH-Werbung_Februar%202022_final.pdf",
+   "quote": "damit die Einholung einer ausdrücklichen Einwilligung (vgl. Art. 22 Abs. 2 lit. c DS-GVO) vor der Datenverarbeitung erforderlich macht",
+   "read": "2026-12-30",
+   "note": "Authority guidance, not a statute. Plain grouping of customers without new insights is treated as usually allowed (1.3.2(a))."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Recommend-a-friend emails triggered by a user are the business's advertising: the recipient's consent is needed unless the existing-customer exception applies.",
+   "applies_to": "Sites and apps with a tell-a-friend or invite-by-email feature",
+   "law": "DSK guidance on direct marketing, February 2022",
+   "article": "4.5",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.datenschutzkonferenz-online.de/media/oh/OH-Werbung_Februar%202022_final.pdf",
+   "quote": "Auch bei Empfehlungswerbung ist daher nach § 7 Abs. 2 Nr. 3 UWG eine Einwilligung des Empfängers erforderlich",
+   "read": "2026-12-30",
+   "note": "Authority guidance, not a statute."
+  },
+  {
+   "topic": "cookies",
+   "rule": "Authorities: if a banner blocks content, refusing must take no more clicks than accepting; «accept all» against only «settings» or «details» normally gives no valid consent. A banner that blocks nothing and can be ignored may not need a first-level reject button.",
+   "applies_to": "Websites and apps asking consent under section 25 TDDDG",
+   "law": "DSK guidance for providers of digital services, version 1.2, November 2024",
+   "article": "III.2(d), (48)-(50); V.2(b), (137)",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.datenschutzkonferenz-online.de/media/oh/OH_Digitale_Dienste.pdf",
+   "quote": "müssen Endnutzer:innen ihre Ablehnung zumindest ohne Mehraufwand an Klicks",
+   "read": "2026-12-30",
+   "note": "Authority guidance, not a statute. The exception is at V.1, (124)-(125) and is judged case by case; it must hold on small screens too. A button «settings or reject» leading to another layer is not enough (137)."
+  },
+  {
+   "topic": "cookies",
+   "rule": "While the consent banner is open, no script that needs consent may run and no content from other servers needing consent may load; the banner must not block the imprint or privacy notice.",
+   "applies_to": "Websites and apps with a consent banner",
+   "law": "DSK guidance for providers of digital services, version 1.2, November 2024",
+   "article": "V.1, (121)",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.datenschutzkonferenz-online.de/media/oh/OH_Digitale_Dienste.pdf",
+   "quote": "Der Zugriff auf Impressum und Datenschutzerklärung darf durch das Einwilligungsbanner nicht behindert werden.",
+   "read": "2026-12-30",
+   "note": "Authority guidance, not a statute."
+  },
+  {
+   "topic": "cookies",
+   "rule": "Visitor statistics are not automatically free of consent: the authorities say this can only be decided for an exactly defined setup and purpose, and even simple visitor counting is not automatically part of the service the user asked for.",
+   "applies_to": "Websites and apps using analytics",
+   "law": "DSK guidance for providers of digital services, version 1.2, November 2024",
+   "article": "III.3(c), (87)-(90)",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.datenschutzkonferenz-online.de/media/oh/OH_Digitale_Dienste.pdf",
+   "quote": "Selbst die einfache Messung von Besucherzahlen ist daher nicht per se als Bestandteil des Basisdienstes einzustufen",
+   "read": "2026-12-30",
+   "note": "Authority guidance, not a statute."
+  },
+  {
+   "topic": "ai",
+   "rule": "The German authorities say that where AI proposes a decision with legal effect on a person, the human deciding must have real room to decide; a merely formal sign-off is not enough.",
+   "applies_to": "Organisations using AI in decisions about people, including hiring",
+   "law": "DSK guidance on AI and data protection, 6 May 2024",
+   "article": "1.6",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.datenschutzkonferenz-online.de/media/oh/20240506_DSK_Orientierungshilfe_KI_und_Datenschutz.pdf",
+   "quote": "Eine lediglich formelle Beteiligung eines Menschen im Entscheidungsprozess ist nicht ausreichend.",
+   "read": "2026-12-30",
+   "note": "Authority guidance, not a statute. It applies GDPR art. 22, which allows fully automated decisions only in specific cases, such as with the person's consent."
+  },
+  {
+   "topic": "ai",
+   "rule": "Employers should give staff company devices and accounts for work use of AI tools; staff should not have to use private ones.",
+   "applies_to": "Employers allowing AI tools at work",
+   "law": "DSK guidance on AI and data protection, 6 May 2024",
+   "article": "2.4",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.datenschutzkonferenz-online.de/media/oh/20240506_DSK_Orientierungshilfe_KI_und_Datenschutz.pdf",
+   "quote": "nicht eigenständig und unter Verwendung privater Accounts und Geräte mit",
+   "read": "2026-12-30",
+   "note": "Authority guidance, not a statute. Worded as «should»."
+  },
+  {
+   "topic": "ai",
+   "rule": "The German authorities say: check whether an AI tool trains on inputs and outputs, inform people and offer a way to opt out; if training cannot be excluded and personal data is involved, a legal basis for training is needed.",
+   "applies_to": "Organisations using third-party AI tools with personal data",
+   "law": "DSK guidance on AI and data protection, 6 May 2024",
+   "article": "1.9",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.datenschutzkonferenz-online.de/media/oh/20240506_DSK_Orientierungshilfe_KI_und_Datenschutz.pdf",
+   "quote": "Sollte ein Ausschluss der Nutzung zu Trainingszwecken nicht möglich sein und sind personenbezogene Daten betroffen, ist für diesen Zweck eine Rechtsgrundlage erforderlich.",
+   "read": "2026-12-30",
+   "note": "Authority guidance, not a statute."
+  },
+  {
+   "topic": "special-data",
+   "rule": "The German authorities say a health app outside the reimbursed DiGA scheme must also work without cloud functions and without a user account, unless the cloud is strictly necessary for a therapeutic benefit and the user expressly wants it.",
+   "applies_to": "Makers and operators of health apps",
+   "law": "DSK position paper on cloud-based digital health applications, 6 November 2023",
+   "article": "II",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.datenschutzkonferenz-online.de/media/dskb/2023_11_06_Beschluss_cloudbasierte_digitale_Gesundheitsanwendungen.pdf",
+   "quote": "auch ohne Nutzung der Cloudfunktionen und ohne Verknüpfung mit einem Benutzerkonto möglich sein",
+   "read": "2026-12-30",
+   "note": "Authority guidance, not a statute."
+  },
+  {
+   "topic": "special-data",
+   "rule": "In the authorities' view, the usual built-in audience analysis and error tracking (telemetry) in health apps is in principle not compatible with the app's purpose.",
+   "applies_to": "Makers of health apps",
+   "law": "DSK position paper on cloud-based digital health applications, 6 November 2023",
+   "article": "III",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.datenschutzkonferenz-online.de/media/dskb/2023_11_06_Beschluss_cloudbasierte_digitale_Gesundheitsanwendungen.pdf",
+   "quote": "Diese Datenverarbeitung ist grundsätzlich nicht mit dem Zweck der Anwendung vereinbar.",
+   "read": "2026-12-30",
+   "note": "Authority guidance, not a statute."
+  },
+  {
+   "topic": "special-data",
+   "rule": "A genetic test for medical purposes, and taking its sample, needs the person's express written consent given to the responsible doctor; diagnostic tests are done only by doctors, predictive ones only by specially qualified doctors.",
+   "applies_to": "Anyone offering diagnostic or predictive genetic tests; research is outside the act",
+   "law": "Gendiagnostikgesetz (GenDG)",
+   "article": "2(1)-(2), 7(1), 8(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/gendg/__8.html",
+   "quote": "ausdrücklich und schriftlich gegenüber der verantwortlichen ärztlichen Person eingewilligt hat",
+   "read": "2026-12-30",
+   "note": "Parentage, insurance and work tests have their own rules. The act does not name lifestyle or fitness DNA tests; whether one counts as medical depends on its purpose (§ 3 nos 6-8). Testing without the required consent is a crime (§ 25, up to one year in prison, on complaint). The act was last changed on 22 October 2026; § 8(1) as served on 30 December 2026 still says written."
+  },
+  {
+   "topic": "employees",
+   "rule": "An employer may not ask job applicants or staff to have a genetic test, or ask for, accept or use results, and may not disadvantage them over genetic traits or a refusal.",
+   "applies_to": "Employers",
+   "law": "Gendiagnostikgesetz (GenDG)",
+   "article": "19, 21(1)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/gendg/__19.html",
+   "quote": "Der Arbeitgeber darf von Beschäftigten weder vor noch nach Begründung des Beschäftigungsverhältnisses",
+   "read": "2026-12-30",
+   "note": "Narrow exceptions for occupational health check-ups are in § 20(2)-(3)."
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "A reimbursed digital health app may process personal data only with the insured person's consent and only for the listed purposes (use, proof of benefit, billing, keeping it working and developing it, the last with separate consent); advertising use is excluded. Powers under other laws stay.",
+   "applies_to": "Makers of prescribed digital health apps (DiGA)",
+   "law": "Digitale Gesundheitsanwendungen-Verordnung (DiGAV)",
+   "article": "4(2), (4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/digav/__4.html",
+   "quote": "Eine Verarbeitung von personenbezogenen Daten zu anderen als den in Absatz 2 Satz 1 genannten Zwecken, insbesondere zu Werbezwecken, ist ausgeschlossen.",
+   "read": "2026-12-30"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "A DiGA and its processors may process the data only in Germany, the EU, a state treated as equal under social law, or a third country with an EU adequacy decision.",
+   "applies_to": "Makers of prescribed digital health apps (DiGA) and their processors",
+   "law": "Digitale Gesundheitsanwendungen-Verordnung (DiGAV)",
+   "article": "4(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://www.gesetze-im-internet.de/digav/__4.html",
+   "quote": "sofern ein Angemessenheitsbeschluss gemäß Artikel 45 der Verordnung (EU) 2016/679 vorliegt, in einem Drittstaat erfolgen",
+   "read": "2026-12-30",
+   "note": "§ 4(7)-(8) also require the data-security and data-protection criteria set by the BSI and BfArM, which were not read."
   }
  ],
  "opinions": [
@@ -3439,7 +3646,7 @@
     "https://www.gesetze-im-internet.de/heilmwerbg/__1.html",
     "https://www.zfu.de/zfu/aktuelles"
    ],
-   "why": "Rules of the Länder on gyms, sport and trainers, and the federal rules on prescribed health apps (DiGA), were not read. The text of the distance-teaching repeal bill as adopted by the cabinet on 2 December 2026 was not found, only the ministry draft."
+   "why": "Rules of the Länder on gyms, sport and trainers were not read, nor the BfArM and BSI criteria for prescribed health apps (DiGA). The text of the distance-teaching repeal bill as adopted by the cabinet on 2 December 2026 was not found, only the ministry draft."
   },
   {
    "topic": "special-data",
@@ -3447,7 +3654,7 @@
     "https://www.gesetze-im-internet.de/bdsg_2018/__22.html",
     "https://www.gesetze-im-internet.de/sgb_5/__393.html"
    ],
-   "why": "State hospital laws and the genetic diagnostics act were not read."
+   "why": "State hospital laws were not read."
   },
   {
    "topic": "minors-online",
@@ -3476,7 +3683,7 @@
    "tried": [
     "https://www.datenschutzkonferenz-online.de"
    ],
-   "why": "Several papers of the authorities were not opened: digital services, direct marketing (2022), general camera guidance (2020), health apps in the cloud (2023), customer data in asset deals (2024), AI (2024)."
+   "why": "Two papers of the authorities were not opened: general camera guidance (2020) and customer data in asset deals (2024)."
   }
  ]
 }

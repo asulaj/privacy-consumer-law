@@ -1,7 +1,7 @@
 {
  "id": "hr",
  "name": "Croatia",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "authorities": [
   {
    "role": "data protection",
@@ -1372,6 +1372,136 @@
    "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2025_06_89_1231.html",
    "quote": "Ugovori o uslugama sklopljeni prije 28. lipnja 2025. mogu se nastaviti primjenjivati bez izmjena do njihova isteka, ali ne dulje od pet godina od tog datuma.",
    "read": "2026-12-29"
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "Anyone with a Croatian OIB (personal identification number) must put their own OIB on documents used in their business activity (invoices, receipts and the like), on filings with public bodies, and use it in e-business and payments.",
+   "applies_to": "Holders of an OIB: Croatian citizens, legal persons seated in Croatia, and foreigners who have been given one.",
+   "law": "Zakon o osobnom identifikacijskom broju, NN 60/08",
+   "article": "6(1)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://www.zakon.hr/z/83/zakon-o-osobnom-identifikacijskom-broju",
+   "quote": "na ispravama koje koriste u obavljanju poslova svoje djelatnosti (računima, potvrdama i sličnim ispravama) te",
+   "read": "2026-12-30",
+   "note": "Read in the consolidated text on zakon.hr (private consolidation, showing NN 60/08 with no later amendment); the Narodne novine publications were not opened. Art. 17 sets a fine, still written in kuna (1,000 to 10,000). The text read has no rule limiting when a private business may ask a customer for their OIB; art. 6(2) requires another holder's OIB on invoices where special regulations say so. The general data protection rules apply to collecting it."
+  },
+  {
+   "topic": "special-data",
+   "rule": "Health documentation in healthcare is kept in electronic form; patients' medical documentation is stored in the national health information infrastructure and exchanged through its services.",
+   "applies_to": "Healthcare providers and other persons in healthcare.",
+   "law": "Zakon o podacima i informacijama u zdravstvu, NN 14/19",
+   "article": "20(1), 21(2)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://www.zakon.hr/z/1883/zakon-o-podacima-i-informacijama-u-zdravstvu",
+   "quote": "Medicinska dokumentacija pacijenata nastala u procesima pružanja zdravstvene zaštite pohranjuje se u zdravstvenoj informacijskoj infrastrukturi Republike Hrvatske i razmjenjuje se servisima zdravstvene informacijske infrastrukture.",
+   "read": "2026-12-30",
+   "note": "Read in the consolidated text on zakon.hr (private consolidation, updated to NN 142/26); the Narodne novine publications were not opened. The act read has no rule about cloud providers or the country of hosting."
+  },
+  {
+   "topic": "special-data",
+   "rule": "All healthcare providers must exchange health data through the central system CEZIH and appoint authorised users; CEZIH keeps medical documentation for ten years after the person's death, then it is handled under archive rules.",
+   "applies_to": "All healthcare providers.",
+   "law": "Zakon o podacima i informacijama u zdravstvu, NN 14/19",
+   "article": "28(2)-(4)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://www.zakon.hr/z/1883/zakon-o-podacima-i-informacijama-u-zdravstvu",
+   "quote": "Svi pružatelji zdravstvene zaštite u Republici Hrvatskoj obvezni su razmjenjivati zdravstvene podatke putem CEZIH-a.",
+   "read": "2026-12-30",
+   "note": "Read in the consolidated text on zakon.hr (private consolidation, updated to NN 142/26); the Narodne novine publications were not opened."
+  },
+  {
+   "topic": "special-data",
+   "rule": "Original health data may be collected and processed only by authorised controllers or processors, and not from secondary sources unless a special rule allows it; their responsible and authorised persons sign a confidentiality statement before being authorised to process.",
+   "applies_to": "Controllers and processors in the health system, and their software suppliers for CEZIH.",
+   "law": "Zakon o podacima i informacijama u zdravstvu, NN 14/19",
+   "article": "31(1), (3); 32(4)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://www.zakon.hr/z/1883/zakon-o-podacima-i-informacijama-u-zdravstvu",
+   "quote": "Nije dozvoljeno prikupljati zdravstvene podatke iz sekundarnih izvora, osim ako je takvo postupanje dopušteno posebnim propisom.",
+   "read": "2026-12-30",
+   "note": "Read in the consolidated text on zakon.hr (private consolidation, updated to NN 142/26); the Narodne novine publications were not opened. Art. 32(2) puts the same confidentiality duty on authorised CEZIH software makers and suppliers."
+  },
+  {
+   "topic": "complaints",
+   "rule": "A trader that commits, or is obliged by law, to use an out-of-court dispute body must say so clearly on its website and premises, with the body's postal and web address.",
+   "applies_to": "Traders seated in Croatia that commit or are obliged to use such a body. Not disputes about health services by health professionals, with universities or about non-economic services of general interest (art. 4).",
+   "law": "Zakon o alternativnom rješavanju potrošačkih sporova, NN 121/16, 32/19",
+   "article": "22(1)-(3)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://www.zakon.hr/z/897/zakon-o-alternativnom-rjesavanju-potrosackih-sporova",
+   "quote": "Obavijesti iz stavaka 1. i 2. ovoga članka moraju biti istaknute na način koji je za potrošača jasan, razumljiv i lako dostupan, na mrežnim stranicama i u poslovnim prostorijama trgovca",
+   "read": "2026-12-30",
+   "note": "Read in the consolidated text on zakon.hr (private consolidation, updated to NN 142/26); the Narodne novine publications were not opened."
+  },
+  {
+   "topic": "complaints",
+   "rule": "When a written complaint cannot resolve a dispute, the trader's reply must name the out-of-court dispute body with its addresses, explain in writing how to start a case there, and say whether the trader will take part.",
+   "applies_to": "Traders seated in Croatia. Not disputes about health services by health professionals, with universities or about non-economic services of general interest (art. 4).",
+   "law": "Zakon o alternativnom rješavanju potrošačkih sporova, NN 121/16, 32/19",
+   "article": "22(4)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://www.zakon.hr/z/897/zakon-o-alternativnom-rjesavanju-potrosackih-sporova",
+   "quote": "trgovac je u odgovoru na pisani prigovor dužan dati potrošaču obavijesti iz stavaka 1. i 2. ovoga članka uz pisanu izjavu o mogućnostima pokretanja postupka pred navedenim tijelima za ARPS te o tome hoće li se upustiti u postupak",
+   "read": "2026-12-30",
+   "note": "Read in the consolidated text on zakon.hr (private consolidation, updated to NN 142/26); the Narodne novine publications were not opened. Art. 31 sets fines for failing to inform (amounts still written in kuna). The act read does not say every trader must take part; art. 19(1) makes a clause agreed before the dispute not binding on the consumer."
+  },
+  {
+   "topic": "marketing",
+   "rule": "HAKOM tells traders to check the «Ne zovi» register before every marketing or sales call, and reads the ban as not applying where the consumer gave consent beforehand.",
+   "applies_to": "Traders promoting or selling to consumers by phone.",
+   "law": "Zakon o zaštiti potrošača art. 12; HAKOM guidance for operators and traders",
+   "article": "HAKOM guidance",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.hakom.hr/?id=2878",
+   "quote": "Prije svakog poziva trgovac mora provjeriti je li broj korisnika upisan u Registar",
+   "read": "2026-12-30",
+   "note": "HAKOM's own page for traders. Single numbers can be checked on the HAKOM portal without registration; bulk download needs a trader account and is free. The rulebook (NN 47/16) was not read. Art. 12(1) of the Consumer Protection Act itself states the ban without naming a consent exception."
+  },
+  {
+   "topic": "marketing",
+   "rule": "HAKOM says: a consumer registering in «Ne zovi» may withdraw all consents given earlier; then an older consent no longer counts, and the trader needs a new one dated after the registration before calling.",
+   "applies_to": "Traders that call consumers on the strength of earlier consent.",
+   "law": "Zakon o zaštiti potrošača art. 12; HAKOM questions and answers for traders (2025)",
+   "article": "question 12",
+   "status": "in force",
+   "source": "regulator",
+   "url": "https://www.hakom.hr/UserDocsImages/2025/zastita_korisnika/2025%20Registar%20Ne%20zovi%20-%20%C4%8Desta%20pitanja%20trgovci.pdf?vel=647222",
+   "quote": "Ako je potrošač povukao sve privole tada ni Vaša s datumom prije upisa ne vrijedi i ne smijete ga kontaktirati zbog promidžbe i prodaje.",
+   "read": "2026-12-30",
+   "note": "Regulator's answer to traders; the register shows whether all earlier consents were withdrawn and the date of registration."
+  },
+  {
+   "topic": "unfair-practices",
+   "rule": "Advertising in audio and video media must be recognisable at once as advertising; hidden advertising is banned.",
+   "applies_to": "Media service providers under the electronic media act; video-sharing platforms for their own advertising (art. 96(2)).",
+   "law": "Zakon o elektroničkim medijima, NN 111/21, 114/22, 27/26",
+   "article": "21(1)-(2)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://www.zakon.hr/z/196/zakon-o-elektronickim-medijima",
+   "quote": "(1) Audiovizualna komercijalna komunikacija mora biti odmah prepoznatljiva kao takva. (2) Nisu dopuštene prikrivene audiovizualne komercijalne komunikacije.",
+   "read": "2026-12-30",
+   "note": "Read in the consolidated text on zakon.hr (private consolidation, updated to NN 142/26); the Narodne novine publications were not opened. No article of this act names influencers."
+  },
+  {
+   "topic": "sector-duties",
+   "rule": "A video-sharing platform must take appropriate measures so that advertising in user videos follows the rules of art. 21(1)-(8); where appropriate these include a function for uploaders to declare that a video contains advertising.",
+   "applies_to": "Video-sharing platform providers under Croatian jurisdiction.",
+   "law": "Zakon o elektroničkim medijima, NN 111/21, 114/22, 27/26",
+   "article": "96(3), (7)",
+   "status": "in force",
+   "source": "private-consolidated",
+   "url": "https://www.zakon.hr/z/196/zakon-o-elektronickim-medijima",
+   "quote": "Pružatelji usluga platformi za razmjenu videozapisa dužni su poduzeti odgovarajuće mjere kako bi videozapisi koje je generirao korisnik, a koji sadrže audiovizualne komercijalne komunikacije, poštovali odredbe članka 21. stavaka 1. do 8.",
+   "read": "2026-12-30",
+   "note": "Read in the consolidated text on zakon.hr (private consolidation, updated to NN 142/26); the Narodne novine publications were not opened."
   }
  ],
  "opinions": [
@@ -1403,22 +1533,31 @@
     "https://croai.org/wp-content/uploads/2026/12/Desk-analiza_2026.docx.pdf"
    ],
    "note": "No national AI act was found adopted; reports say an implementing law is still being drafted. Only Article 77 fundamental-rights bodies (AZOP among them) have been named. The EU AI Act applies directly."
+  },
+  {
+   "topic": "sector-duties",
+   "looked_in": [
+    "https://www.zakon.hr/z/193/zakon-o-zastiti-potrosaca",
+    "https://www.zakon.hr/z/75/zakon-o-obveznim-odnosima"
+   ],
+   "note": "No rule on the expiry or refund of gift vouchers found in the consumer protection act or the obligations act (searched for voucher, coupon and gift words; art. 1158 ZOO only applies securities rules to vouchers that name no creditor). Tax voucher rules and the e-money act were not read."
   }
  ],
  "not_read": [
   {
    "topic": "sector-duties",
    "tried": [
-    "https://www.zakon.hr/z/424/zakon-o-osobnom-identifikacijskom-broju"
+    "https://www.zakon.hr/s/public/sitemap/sitemap.xml",
+    "https://narodne-novine.nn.hr/search.aspx"
    ],
-   "why": "Not read: the OIB (personal identification number) act and limits on collecting it; health-records and health-care data laws (storage, cloud, access); gift-card or voucher rules; the consumer ADR act (whether a trader must take part); national AI implementing act (only a working group found). Read these before handling OIB or health data."
+   "why": "No national AI implementing act appears among the laws listed on zakon.hr; the Narodne novine search needs JavaScript. Draft bills and the health-care act (zdravstvena zaštita) were not read."
   },
   {
    "topic": "marketing",
    "tried": [
-    "https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da"
+    "https://www.hakom.hr/hr/podzakonski-akti/296"
    ],
-   "why": "The HAKOM 'Ne zovi' rulebook (how often to check the register) and the electronic media act's influencer and commercial-communication articles were not read in full."
+   "why": "The «Ne zovi» rulebook (NN 47/16) itself was not opened; HAKOM's trader guidance was read instead."
   }
  ]
 }

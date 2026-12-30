@@ -1,6 +1,6 @@
 # Germany
 
-Checked on 2026-12-29. Generated from the data files: do not edit.
+Checked on 2026-12-30. Generated from the data files: do not edit.
 
 Authorities: [State (Länder) data protection authorities, coordinated in the Datenschutzkonferenz (DSK)](https://www.datenschutzkonferenz-online.de) (data protection (private sector)) · [Bundesbeauftragte für den Datenschutz und die Informationsfreiheit (BfDI)](https://www.bfdi.bund.de) (federal data protection) · [Bundesnetzagentur](https://www.bundesnetzagentur.de) (unsolicited calls, AI market surveillance) · [Bundesamt für Justiz](https://www.bundesjustizamt.de) (EU-wide consumer infringements and fines) · [Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin)](https://www.bafin.de) (AI in regulated financial services) · [Kommission für Jugendmedienschutz (KJM)](https://www.kjm-online.de) (youth protection in online media (Länder)) · [Bundeszentrale für Kinder- und Jugendmedienschutz (BzKJ)](https://www.bzkj.de) (minors on online platforms (DSA art. 28)) · [Staatliche Zentralstelle für Fernunterricht (ZFU)](https://www.zfu.de) (approval of distance courses)
 
@@ -232,7 +232,22 @@ Authorities: [State (Länder) data protection authorities, coordinated in the Da
   - Law: Sozialgesetzbuch V (SGB V), 393(1)-(4) · [official text](https://www.gesetze-im-internet.de/sgb_5/__393.html), read 2026-12-29
   - «ein aktuelles C5-Testat der datenverarbeitenden Stelle im Hinblick auf die C5-Basiskriterien»
   - Note: C5 type 2 since 1 July 2025; a new system may use type 1 for its first 18 months. Certain equivalent certificates are accepted. The sentence on gyms is our reading of who is named.
-- **Not read.** State hospital laws and the genetic diagnostics act were not read. Tried: [1](https://www.gesetze-im-internet.de/bdsg_2018/__22.html); [2](https://www.gesetze-im-internet.de/sgb_5/__393.html).
+- The German authorities say a health app outside the reimbursed DiGA scheme must also work without cloud functions and without a user account, unless the cloud is strictly necessary for a therapeutic benefit and the user expressly wants it. `europe/de/dsk-position-paper-on-cloud/II`
+  - Who: Makers and operators of health apps
+  - Law: DSK position paper on cloud-based digital health applications, 6 November 2023, II · [authority](https://www.datenschutzkonferenz-online.de/media/dskb/2023_11_06_Beschluss_cloudbasierte_digitale_Gesundheitsanwendungen.pdf), read 2026-12-30
+  - «auch ohne Nutzung der Cloudfunktionen und ohne Verknüpfung mit einem Benutzerkonto möglich sein»
+  - Note: Authority guidance, not a statute.
+- In the authorities' view, the usual built-in audience analysis and error tracking (telemetry) in health apps is in principle not compatible with the app's purpose. `europe/de/dsk-position-paper-on-cloud/III`
+  - Who: Makers of health apps
+  - Law: DSK position paper on cloud-based digital health applications, 6 November 2023, III · [authority](https://www.datenschutzkonferenz-online.de/media/dskb/2023_11_06_Beschluss_cloudbasierte_digitale_Gesundheitsanwendungen.pdf), read 2026-12-30
+  - «Diese Datenverarbeitung ist grundsätzlich nicht mit dem Zweck der Anwendung vereinbar.»
+  - Note: Authority guidance, not a statute.
+- A genetic test for medical purposes, and taking its sample, needs the person's express written consent given to the responsible doctor; diagnostic tests are done only by doctors, predictive ones only by specially qualified doctors. `europe/de/gendiagnostikgesetz-gendg/2(1)-(2)-7(1)-8(1)`
+  - Who: Anyone offering diagnostic or predictive genetic tests; research is outside the act
+  - Law: Gendiagnostikgesetz (GenDG), 2(1)-(2), 7(1), 8(1) · [official text](https://www.gesetze-im-internet.de/gendg/__8.html), read 2026-12-30
+  - «ausdrücklich und schriftlich gegenüber der verantwortlichen ärztlichen Person eingewilligt hat»
+  - Note: Parentage, insurance and work tests have their own rules. The act does not name lifestyle or fitness DNA tests; whether one counts as medical depends on its purpose (§ 3 nos 6-8). Testing without the required consent is a crime (§ 25, up to one year in prison, on complaint). The act was last changed on 22 October 2026; § 8(1) as served on 30 December 2026 still says written.
+- **Not read.** State hospital laws were not read. Tried: [1](https://www.gesetze-im-internet.de/bdsg_2018/__22.html); [2](https://www.gesetze-im-internet.de/sgb_5/__393.html).
 
 ## dpia-list
 
@@ -354,6 +369,11 @@ Authorities: [State (Länder) data protection authorities, coordinated in the Da
   - Law: Nachweisgesetz (NachwG), 2(1) · [official text](https://www.gesetze-im-internet.de/nachwg/__2.html), read 2026-12-29
   - «sofern das Dokument für den Arbeitnehmer zugänglich ist, gespeichert und ausgedruckt werden kann und der Arbeitgeber den Arbeitnehmer mit der Übermittlung auffordert, einen Empfangsnachweis zu erteilen»
   - Note: Deadlines: name, pay and hours on the first day of work, other main points within seven days, the rest within one month. Excluded sectors: § 2a(1) SchwarzArbG.
+- An employer may not ask job applicants or staff to have a genetic test, or ask for, accept or use results, and may not disadvantage them over genetic traits or a refusal. `europe/de/gendiagnostikgesetz-gendg/19-21(1)`
+  - Who: Employers
+  - Law: Gendiagnostikgesetz (GenDG), 19, 21(1) · [official text](https://www.gesetze-im-internet.de/gendg/__19.html), read 2026-12-30
+  - «Der Arbeitgeber darf von Beschäftigten weder vor noch nach Begründung des Beschäftigungsverhältnisses»
+  - Note: Narrow exceptions for occupational health check-ups are in § 20(2)-(3).
 - *Opinion, not law.* Does section 26(1) BDSG still apply after CJEU C-34/21? Maren Hoffmann (CMS, 2023-04-03): No: the judgment on the near-identical Hessian rule means section 26(1) no longer applies; employers should rely on Art. 6(1)(b) and (f) GDPR and update notices and records. Other paragraphs may survive. Written with Dr. Felix Glocker. [EuGH: keine Generalklauseln im Beschäftigtendatenschutz](https://cms.law/de/deu/legal-updates/eugh-keine-generalklauseln-im-beschaeftigtendatenschutz)
 
 ## deceased
@@ -444,6 +464,21 @@ Authorities: [State (Länder) data protection authorities, coordinated in the Da
   - Who: Digital service providers
   - Law: Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz (TDDDG), 19(1), (3)-(4) · [official text](https://www.gesetze-im-internet.de/ttdsg/__19.html), read 2026-12-29
   - «insbesondere die Anwendung eines als sicher anerkannten Verschlüsselungsverfahrens»
+- Authorities: if a banner blocks content, refusing must take no more clicks than accepting; «accept all» against only «settings» or «details» normally gives no valid consent. A banner that blocks nothing and can be ignored may not need a first-level reject button. `europe/de/dsk-guidance-for-providers-of/III.2(d)-(48)-(50);-V.2(b)-(137)`
+  - Who: Websites and apps asking consent under section 25 TDDDG
+  - Law: DSK guidance for providers of digital services, version 1.2, November 2024, III.2(d), (48)-(50); V.2(b), (137) · [authority](https://www.datenschutzkonferenz-online.de/media/oh/OH_Digitale_Dienste.pdf), read 2026-12-30
+  - «müssen Endnutzer:innen ihre Ablehnung zumindest ohne Mehraufwand an Klicks»
+  - Note: Authority guidance, not a statute. The exception is at V.1, (124)-(125) and is judged case by case; it must hold on small screens too. A button «settings or reject» leading to another layer is not enough (137).
+- While the consent banner is open, no script that needs consent may run and no content from other servers needing consent may load; the banner must not block the imprint or privacy notice. `europe/de/dsk-guidance-for-providers-of/V.1-(121)`
+  - Who: Websites and apps with a consent banner
+  - Law: DSK guidance for providers of digital services, version 1.2, November 2024, V.1, (121) · [authority](https://www.datenschutzkonferenz-online.de/media/oh/OH_Digitale_Dienste.pdf), read 2026-12-30
+  - «Der Zugriff auf Impressum und Datenschutzerklärung darf durch das Einwilligungsbanner nicht behindert werden.»
+  - Note: Authority guidance, not a statute.
+- Visitor statistics are not automatically free of consent: the authorities say this can only be decided for an exactly defined setup and purpose, and even simple visitor counting is not automatically part of the service the user asked for. `europe/de/dsk-guidance-for-providers-of/III.3(c)-(87)-(90)`
+  - Who: Websites and apps using analytics
+  - Law: DSK guidance for providers of digital services, version 1.2, November 2024, III.3(c), (87)-(90) · [authority](https://www.datenschutzkonferenz-online.de/media/oh/OH_Digitale_Dienste.pdf), read 2026-12-30
+  - «Selbst die einfache Messung von Besucherzahlen ist daher nicht per se als Bestandteil des Basisdienstes einzustufen»
+  - Note: Authority guidance, not a statute.
 
 ## marketing
 
@@ -486,7 +521,27 @@ Authorities: [State (Länder) data protection authorities, coordinated in the Da
   - Who: Websites and apps with promotions
   - Law: Digitale-Dienste-Gesetz (DDG), 6(1) · [official text](https://www.gesetze-im-internet.de/ddg/__6.html), read 2026-12-29
   - «Preisausschreiben oder Gewinnspiele mit Werbecharakter klar als solche erkennbar sein müssen und die Teilnahmebedingungen leicht zugänglich sein sowie klar und unzweideutig angegeben werden müssen»
-- **Not read.** Several papers of the authorities were not opened: digital services, direct marketing (2022), general camera guidance (2020), health apps in the cloud (2023), customer data in asset deals (2024), AI (2024). Tried: [1](https://www.datenschutzkonferenz-online.de).
+- In the German authorities' view, consent given electronically must be confirmed by double opt-in (the person confirms, for example by a link in an email), proven for the channel used to advertise; storing only an IP address is not enough. `europe/de/dsk-guidance-on-direct-marketing/3.3`
+  - Who: Advertisers collecting consent online
+  - Law: DSK guidance on direct marketing, February 2022, 3.3 · [authority](https://www.datenschutzkonferenz-online.de/media/oh/OH-Werbung_Februar%202022_final.pdf), read 2026-12-30
+  - «Für das elektronische Erklären einer Einwilligung ist zur Verifizierung der Willenserklärung der betroffenen Person das Double-Opt-In-Verfahren geboten»
+  - Note: Authority guidance, not a statute. It predates later case law and uses older act names.
+- Unsubscribing from advertising email should if possible take one click, asking for a reason must not be mandatory, and an objection sent another way, such as a reply, also counts. `europe/de/dsk-guidance-on-direct-marketing/5.3`
+  - Who: Senders of advertising email
+  - Law: DSK guidance on direct marketing, February 2022, 5.3 · [authority](https://www.datenschutzkonferenz-online.de/media/oh/OH-Werbung_Februar%202022_final.pdf), read 2026-12-30
+  - «Insbesondere dürfen Abfragen nach dem Grund der Abmeldung nicht verpflichtend sein.»
+  - Note: Authority guidance, not a statute.
+- The German authorities say detailed automated profiling or behaviour prediction that yields new insights about a customer cannot rest on legitimate interest for advertising: explicit consent is needed first, and offering a right to object is not enough. `europe/de/dsk-guidance-on-direct-marketing/1.3.2(b)`
+  - Who: Businesses profiling customers for direct marketing
+  - Law: DSK guidance on direct marketing, February 2022, 1.3.2(b) · [authority](https://www.datenschutzkonferenz-online.de/media/oh/OH-Werbung_Februar%202022_final.pdf), read 2026-12-30
+  - «damit die Einholung einer ausdrücklichen Einwilligung (vgl. Art. 22 Abs. 2 lit. c DS-GVO) vor der Datenverarbeitung erforderlich macht»
+  - Note: Authority guidance, not a statute. Plain grouping of customers without new insights is treated as usually allowed (1.3.2(a)).
+- Recommend-a-friend emails triggered by a user are the business's advertising: the recipient's consent is needed unless the existing-customer exception applies. `europe/de/dsk-guidance-on-direct-marketing/4.5`
+  - Who: Sites and apps with a tell-a-friend or invite-by-email feature
+  - Law: DSK guidance on direct marketing, February 2022, 4.5 · [authority](https://www.datenschutzkonferenz-online.de/media/oh/OH-Werbung_Februar%202022_final.pdf), read 2026-12-30
+  - «Auch bei Empfehlungswerbung ist daher nach § 7 Abs. 2 Nr. 3 UWG eine Einwilligung des Empfängers erforderlich»
+  - Note: Authority guidance, not a statute.
+- **Not read.** Two papers of the authorities were not opened: general camera guidance (2020) and customer data in asset deals (2024). Tried: [1](https://www.datenschutzkonferenz-online.de).
 
 ## consumer-definition
 
@@ -1238,7 +1293,16 @@ Authorities: [State (Länder) data protection authorities, coordinated in the Da
   - Law: Bundesdatenschutzgesetz (BDSG), 4 · [official text](https://www.gesetze-im-internet.de/bdsg_2018/__4.html), read 2026-12-29
   - «Der Umstand der Beobachtung und der Name und die Kontaktdaten des Verantwortlichen sind durch geeignete Maßnahmen zum frühestmöglichen Zeitpunkt erkennbar zu machen.»
   - Note: In large sports venues, protecting life, health and freedom counts as an especially important interest (§ 4(1)). The authorities test private cameras under GDPR art. 6(1)(f).
-- **Not read.** Rules of the Länder on gyms, sport and trainers, and the federal rules on prescribed health apps (DiGA), were not read. The text of the distance-teaching repeal bill as adopted by the cabinet on 2 December 2026 was not found, only the ministry draft. Tried: [1](https://www.gesetze-im-internet.de/heilmwerbg/__1.html); [2](https://www.zfu.de/zfu/aktuelles).
+- A reimbursed digital health app may process personal data only with the insured person's consent and only for the listed purposes (use, proof of benefit, billing, keeping it working and developing it, the last with separate consent); advertising use is excluded. Powers under other laws stay. `europe/de/digitale-gesundheitsanwendungen/4(2)-(4)`
+  - Who: Makers of prescribed digital health apps (DiGA)
+  - Law: Digitale Gesundheitsanwendungen-Verordnung (DiGAV), 4(2), (4) · [official text](https://www.gesetze-im-internet.de/digav/__4.html), read 2026-12-30
+  - «Eine Verarbeitung von personenbezogenen Daten zu anderen als den in Absatz 2 Satz 1 genannten Zwecken, insbesondere zu Werbezwecken, ist ausgeschlossen.»
+- A DiGA and its processors may process the data only in Germany, the EU, a state treated as equal under social law, or a third country with an EU adequacy decision. `europe/de/digitale-gesundheitsanwendungen/4(3)`
+  - Who: Makers of prescribed digital health apps (DiGA) and their processors
+  - Law: Digitale Gesundheitsanwendungen-Verordnung (DiGAV), 4(3) · [official text](https://www.gesetze-im-internet.de/digav/__4.html), read 2026-12-30
+  - «sofern ein Angemessenheitsbeschluss gemäß Artikel 45 der Verordnung (EU) 2016/679 vorliegt, in einem Drittstaat erfolgen»
+  - Note: § 4(7)-(8) also require the data-security and data-protection criteria set by the BSI and BfArM, which were not read.
+- **Not read.** Rules of the Länder on gyms, sport and trainers were not read, nor the BfArM and BSI criteria for prescribed health apps (DiGA). The text of the distance-teaching repeal bill as adopted by the cabinet on 2 December 2026 was not found, only the ministry draft. Tried: [1](https://www.gesetze-im-internet.de/heilmwerbg/__1.html); [2](https://www.zfu.de/zfu/aktuelles).
 - *Opinion, not law.* Will repealing the FernUSG revive coaching contracts concluded without approval? Jean Paul P. Bohne (ITMR Rechtsanwälte, 2026-10-06): No in the author firm's view: nullity attaches when the contract is made, and the August 2026 draft contains no rule curing old contracts. New offers until July 2027 need approval, a mainly advisory focus or a live, unrecorded format. [FernUSG vor dem Aus: Was für Coaching-Verträge gilt](https://itmr-legal.de/blog/fernusg-abschaffung)
 
 ## ai
@@ -1265,6 +1329,21 @@ Authorities: [State (Länder) data protection authorities, coordinated in the Da
   - Law: KI-Marktüberwachungsgesetz (KI-MIG), 15(3) · [official text](https://www.gesetze-im-internet.de/ki-mig/__15.html), read 2026-12-29
   - «Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu fünfzigtausend Euro geahndet werden.»
   - Note: Breaches listed in § 15(2). The fines of the EU AI Act itself are separate.
+- The German authorities say that where AI proposes a decision with legal effect on a person, the human deciding must have real room to decide; a merely formal sign-off is not enough. `europe/de/dsk-guidance-on-ai-and-data/1.6`
+  - Who: Organisations using AI in decisions about people, including hiring
+  - Law: DSK guidance on AI and data protection, 6 May 2024, 1.6 · [authority](https://www.datenschutzkonferenz-online.de/media/oh/20240506_DSK_Orientierungshilfe_KI_und_Datenschutz.pdf), read 2026-12-30
+  - «Eine lediglich formelle Beteiligung eines Menschen im Entscheidungsprozess ist nicht ausreichend.»
+  - Note: Authority guidance, not a statute. It applies GDPR art. 22, which allows fully automated decisions only in specific cases, such as with the person's consent.
+- Employers should give staff company devices and accounts for work use of AI tools; staff should not have to use private ones. `europe/de/dsk-guidance-on-ai-and-data/2.4`
+  - Who: Employers allowing AI tools at work
+  - Law: DSK guidance on AI and data protection, 6 May 2024, 2.4 · [authority](https://www.datenschutzkonferenz-online.de/media/oh/20240506_DSK_Orientierungshilfe_KI_und_Datenschutz.pdf), read 2026-12-30
+  - «nicht eigenständig und unter Verwendung privater Accounts und Geräte mit»
+  - Note: Authority guidance, not a statute. Worded as «should».
+- The German authorities say: check whether an AI tool trains on inputs and outputs, inform people and offer a way to opt out; if training cannot be excluded and personal data is involved, a legal basis for training is needed. `europe/de/dsk-guidance-on-ai-and-data/1.9`
+  - Who: Organisations using third-party AI tools with personal data
+  - Law: DSK guidance on AI and data protection, 6 May 2024, 1.9 · [authority](https://www.datenschutzkonferenz-online.de/media/oh/20240506_DSK_Orientierungshilfe_KI_und_Datenschutz.pdf), read 2026-12-30
+  - «Sollte ein Ausschluss der Nutzung zu Trainingszwecken nicht möglich sein und sind personenbezogene Daten betroffen, ist für diesen Zweck eine Rechtsgrundlage erforderlich.»
+  - Note: Authority guidance, not a statute.
 
 ## consumer-sanctions
 

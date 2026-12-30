@@ -1,6 +1,6 @@
 # Croatia
 
-Checked on 2026-12-29. Generated from the data files: do not edit.
+Checked on 2026-12-30. Generated from the data files: do not edit.
 
 Authorities: [Agencija za zaštitu osobnih podataka (AZOP)](https://azop.hr/) (data protection) · [Državni inspektorat](https://dirh.gov.hr/) (consumer protection (inspection)) · [Ministarstvo gospodarstva](https://mingo.gov.hr/) (consumer protection (ministry)) · [HAKOM](https://www.hakom.hr/) (electronic communications (cookies, marketing, do-not-call register))
 
@@ -101,6 +101,21 @@ Authorities: [Agencija za zaštitu osobnih podataka (AZOP)](https://azop.hr/) (d
   - Law: Kazneni zakon (consolidated), 146(3) · [private copy of the text](https://www.zakon.hr/z/98/Kazneni-zakon), read 2026-12-29
   - «tko protivno uvjetima određenima u zakonu prikuplja, obrađuje ili koristi osobne podatke fizičkih osoba koji se odnose na rasno ili etničko podrijetlo, politička stajališta, vjerska ili druga uvjerenja, sindikalno članstvo, zdravlje ili spolni život»
   - Note: Text read in the private consolidated version (zakon.hr, database updated 26.12.2026); the official Narodne novine publishes originals and amendments separately.
+- Health documentation in healthcare is kept in electronic form; patients' medical documentation is stored in the national health information infrastructure and exchanged through its services. `europe/hr/zakon-o-podacima-i-informacijama/20(1)-21(2)`
+  - Who: Healthcare providers and other persons in healthcare.
+  - Law: Zakon o podacima i informacijama u zdravstvu, NN 14/19, 20(1), 21(2) · [private copy of the text](https://www.zakon.hr/z/1883/zakon-o-podacima-i-informacijama-u-zdravstvu), read 2026-12-30
+  - «Medicinska dokumentacija pacijenata nastala u procesima pružanja zdravstvene zaštite pohranjuje se u zdravstvenoj informacijskoj infrastrukturi Republike Hrvatske i razmjenjuje se servisima zdravstvene informacijske infrastrukture.»
+  - Note: Read in the consolidated text on zakon.hr (private consolidation, updated to NN 142/26); the Narodne novine publications were not opened. The act read has no rule about cloud providers or the country of hosting.
+- All healthcare providers must exchange health data through the central system CEZIH and appoint authorised users; CEZIH keeps medical documentation for ten years after the person's death, then it is handled under archive rules. `europe/hr/zakon-o-podacima-i-informacijama/28(2)-(4)`
+  - Who: All healthcare providers.
+  - Law: Zakon o podacima i informacijama u zdravstvu, NN 14/19, 28(2)-(4) · [private copy of the text](https://www.zakon.hr/z/1883/zakon-o-podacima-i-informacijama-u-zdravstvu), read 2026-12-30
+  - «Svi pružatelji zdravstvene zaštite u Republici Hrvatskoj obvezni su razmjenjivati zdravstvene podatke putem CEZIH-a.»
+  - Note: Read in the consolidated text on zakon.hr (private consolidation, updated to NN 142/26); the Narodne novine publications were not opened.
+- Original health data may be collected and processed only by authorised controllers or processors, and not from secondary sources unless a special rule allows it; their responsible and authorised persons sign a confidentiality statement before being authorised to process. `europe/hr/zakon-o-podacima-i-informacijama/31(1)-(3);-32(4)`
+  - Who: Controllers and processors in the health system, and their software suppliers for CEZIH.
+  - Law: Zakon o podacima i informacijama u zdravstvu, NN 14/19, 31(1), (3); 32(4) · [private copy of the text](https://www.zakon.hr/z/1883/zakon-o-podacima-i-informacijama-u-zdravstvu), read 2026-12-30
+  - «Nije dozvoljeno prikupljati zdravstvene podatke iz sekundarnih izvora, osim ako je takvo postupanje dopušteno posebnim propisom.»
+  - Note: Read in the consolidated text on zakon.hr (private consolidation, updated to NN 142/26); the Narodne novine publications were not opened. Art. 32(2) puts the same confidentiality duty on authorised CEZIH software makers and suppliers.
 - *Opinion, not law.* May private businesses process biometrics on grounds other than a statute, given the “or” wording of article 22(1), and may employees be offered only biometric clocking? Maja Šutalo (Law Office Šutalo, 2018-05-31): The private-sector criteria are alternatives, unlike the “and” wording for public bodies; why they differ is not explained. Employee biometrics need either a legal basis or a non-biometric alternative plus explicit consent. [Croatian GDPR implementation law — main features and unanswered questions](https://iapp.org/news/a/croatian-gdpr-implementation-law-main-features-and-unanswered-questions)
 
 ## dpia-list
@@ -236,7 +251,17 @@ Authorities: [Agencija za zaštitu osobnih podataka (AZOP)](https://azop.hr/) (d
   - Law: Zakon o elektroničkim komunikacijama, NN 76/22, 14/24, 45/26, 170(1) points 13-15 · [private copy of the text](https://www.zakon.hr/z/182/Zakon-o-elektroni%C4%8Dkim-komunikacijama), read 2026-12-29
   - «upotrebljava pozivne ili komunikacijske sustave bez ljudskog posredovanja, telefaksne uređaje ili elektroničku poštu u svrhu izravne promidžbe ili prodaje bez prethodno pribavljene privole»
   - Note: The quote is the offence; the band is at the head of article 170.
-- **Not read.** The HAKOM 'Ne zovi' rulebook (how often to check the register) and the electronic media act's influencer and commercial-communication articles were not read in full. Tried: [1](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da).
+- HAKOM tells traders to check the «Ne zovi» register before every marketing or sales call, and reads the ban as not applying where the consumer gave consent beforehand. `europe/hr/zakon-o-zastiti-potrosaca-art-12/HAKOM-guidance`
+  - Who: Traders promoting or selling to consumers by phone.
+  - Law: Zakon o zaštiti potrošača art. 12; HAKOM guidance for operators and traders, HAKOM guidance · [authority](https://www.hakom.hr/?id=2878), read 2026-12-30
+  - «Prije svakog poziva trgovac mora provjeriti je li broj korisnika upisan u Registar»
+  - Note: HAKOM's own page for traders. Single numbers can be checked on the HAKOM portal without registration; bulk download needs a trader account and is free. The rulebook (NN 47/16) was not read. Art. 12(1) of the Consumer Protection Act itself states the ban without naming a consent exception.
+- HAKOM says: a consumer registering in «Ne zovi» may withdraw all consents given earlier; then an older consent no longer counts, and the trader needs a new one dated after the registration before calling. `europe/hr/zakon-o-zastiti-potrosaca-art-12/question-12`
+  - Who: Traders that call consumers on the strength of earlier consent.
+  - Law: Zakon o zaštiti potrošača art. 12; HAKOM questions and answers for traders (2025), question 12 · [authority](https://www.hakom.hr/UserDocsImages/2025/zastita_korisnika/2025%20Registar%20Ne%20zovi%20-%20%C4%8Desta%20pitanja%20trgovci.pdf?vel=647222), read 2026-12-30
+  - «Ako je potrošač povukao sve privole tada ni Vaša s datumom prije upisa ne vrijedi i ne smijete ga kontaktirati zbog promidžbe i prodaje.»
+  - Note: Regulator's answer to traders; the register shows whether all earlier consents were withdrawn and the date of registration.
+- **Not read.** The «Ne zovi» rulebook (NN 47/16) itself was not opened; HAKOM's trader guidance was read instead. Tried: [1](https://www.hakom.hr/hr/podzakonski-akti/296).
 
 ## consumer-definition
 
@@ -454,6 +479,11 @@ Authorities: [Agencija za zaštitu osobnih podataka (AZOP)](https://azop.hr/) (d
   - Who: All traders.
   - Law: Zakon o zaštiti potrošača, NN 19/22, 59/23, 59/26, 50(1)-(3) · [private copy of the text](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da), read 2026-12-29
   - «Isporuka robe ili pružanje usluge koje potrošač nije naručio, a za koje bi bio obvezan izvršiti bilo kakvo plaćanje, predstavlja nepoštenu poslovnu praksu»
+- Advertising in audio and video media must be recognisable at once as advertising; hidden advertising is banned. `europe/hr/zakon-o-elektronickim-medijima/21(1)-(2)`
+  - Who: Media service providers under the electronic media act; video-sharing platforms for their own advertising (art. 96(2)).
+  - Law: Zakon o elektroničkim medijima, NN 111/21, 114/22, 27/26, 21(1)-(2) · [private copy of the text](https://www.zakon.hr/z/196/zakon-o-elektronickim-medijima), read 2026-12-30
+  - «(1) Audiovizualna komercijalna komunikacija mora biti odmah prepoznatljiva kao takva. (2) Nisu dopuštene prikrivene audiovizualne komercijalne komunikacije.»
+  - Note: Read in the consolidated text on zakon.hr (private consolidation, updated to NN 142/26); the Narodne novine publications were not opened. No article of this act names influencers.
 
 ## complaints
 
@@ -469,6 +499,16 @@ Authorities: [Agencija za zaštitu osobnih podataka (AZOP)](https://azop.hr/) (d
   - Who: All traders.
   - Law: Zakon o zaštiti potrošača, NN 19/22, 59/23, 59/26, 46(1) point 15; 60(1) point 26 · [private copy of the text](https://www.zakon.hr/z/193/Zakon-o-za%C5%A1titi-potro%C5%A1a%C4%8Da), read 2026-12-29
   - «mehanizmima izvansudskog rješavanja sporova odnosno o sustavima za obeštećenje te načinu kako ih potrošač može koristiti»
+- A trader that commits, or is obliged by law, to use an out-of-court dispute body must say so clearly on its website and premises, with the body's postal and web address. `europe/hr/zakon-o-alternativnom-rjesavanju/22(1)-(3)`
+  - Who: Traders seated in Croatia that commit or are obliged to use such a body. Not disputes about health services by health professionals, with universities or about non-economic services of general interest (art. 4).
+  - Law: Zakon o alternativnom rješavanju potrošačkih sporova, NN 121/16, 32/19, 22(1)-(3) · [private copy of the text](https://www.zakon.hr/z/897/zakon-o-alternativnom-rjesavanju-potrosackih-sporova), read 2026-12-30
+  - «Obavijesti iz stavaka 1. i 2. ovoga članka moraju biti istaknute na način koji je za potrošača jasan, razumljiv i lako dostupan, na mrežnim stranicama i u poslovnim prostorijama trgovca»
+  - Note: Read in the consolidated text on zakon.hr (private consolidation, updated to NN 142/26); the Narodne novine publications were not opened.
+- When a written complaint cannot resolve a dispute, the trader's reply must name the out-of-court dispute body with its addresses, explain in writing how to start a case there, and say whether the trader will take part. `europe/hr/zakon-o-alternativnom-rjesavanju/22(4)`
+  - Who: Traders seated in Croatia. Not disputes about health services by health professionals, with universities or about non-economic services of general interest (art. 4).
+  - Law: Zakon o alternativnom rješavanju potrošačkih sporova, NN 121/16, 32/19, 22(4) · [private copy of the text](https://www.zakon.hr/z/897/zakon-o-alternativnom-rjesavanju-potrosackih-sporova), read 2026-12-30
+  - «trgovac je u odgovoru na pisani prigovor dužan dati potrošaču obavijesti iz stavaka 1. i 2. ovoga članka uz pisanu izjavu o mogućnostima pokretanja postupka pred navedenim tijelima za ARPS te o tome hoće li se upustiti u postupak»
+  - Note: Read in the consolidated text on zakon.hr (private consolidation, updated to NN 142/26); the Narodne novine publications were not opened. Art. 31 sets fines for failing to inform (amounts still written in kuna). The act read does not say every trader must take part; art. 19(1) makes a clause agreed before the dispute not binding on the consumer.
 
 ## language
 
@@ -562,7 +602,18 @@ Authorities: [Agencija za zaštitu osobnih podataka (AZOP)](https://azop.hr/) (d
   - Law: Zakon o provedbi Uredbe (EU) 2022/2065 (in force 18 April 2025), - · [authority](https://www.hakom.hr/hr/usvojen-zakon-o-provedbi-akta-o-digitalnim-uslugama/12067), read 2026-12-29
   - «O pritužbi odlučuje HAKOM kao koordinator za digitalne usluge»
   - Note: The act's text was not read; this is HAKOM's own notice.
-- **Not read.** Not read: the OIB (personal identification number) act and limits on collecting it; health-records and health-care data laws (storage, cloud, access); gift-card or voucher rules; the consumer ADR act (whether a trader must take part); national AI implementing act (only a working group found). Read these before handling OIB or health data. Tried: [1](https://www.zakon.hr/z/424/zakon-o-osobnom-identifikacijskom-broju).
+- Anyone with a Croatian OIB (personal identification number) must put their own OIB on documents used in their business activity (invoices, receipts and the like), on filings with public bodies, and use it in e-business and payments. `europe/hr/zakon-o-osobnom/6(1)`
+  - Who: Holders of an OIB: Croatian citizens, legal persons seated in Croatia, and foreigners who have been given one.
+  - Law: Zakon o osobnom identifikacijskom broju, NN 60/08, 6(1) · [private copy of the text](https://www.zakon.hr/z/83/zakon-o-osobnom-identifikacijskom-broju), read 2026-12-30
+  - «na ispravama koje koriste u obavljanju poslova svoje djelatnosti (računima, potvrdama i sličnim ispravama) te»
+  - Note: Read in the consolidated text on zakon.hr (private consolidation, showing NN 60/08 with no later amendment); the Narodne novine publications were not opened. Art. 17 sets a fine, still written in kuna (1,000 to 10,000). The text read has no rule limiting when a private business may ask a customer for their OIB; art. 6(2) requires another holder's OIB on invoices where special regulations say so. The general data protection rules apply to collecting it.
+- A video-sharing platform must take appropriate measures so that advertising in user videos follows the rules of art. 21(1)-(8); where appropriate these include a function for uploaders to declare that a video contains advertising. `europe/hr/zakon-o-elektronickim-medijima/96(3)-(7)`
+  - Who: Video-sharing platform providers under Croatian jurisdiction.
+  - Law: Zakon o elektroničkim medijima, NN 111/21, 114/22, 27/26, 96(3), (7) · [private copy of the text](https://www.zakon.hr/z/196/zakon-o-elektronickim-medijima), read 2026-12-30
+  - «Pružatelji usluga platformi za razmjenu videozapisa dužni su poduzeti odgovarajuće mjere kako bi videozapisi koje je generirao korisnik, a koji sadrže audiovizualne komercijalne komunikacije, poštovali odredbe članka 21. stavaka 1. do 8.»
+  - Note: Read in the consolidated text on zakon.hr (private consolidation, updated to NN 142/26); the Narodne novine publications were not opened.
+- No national rule found. No rule on the expiry or refund of gift vouchers found in the consumer protection act or the obligations act (searched for voucher, coupon and gift words; art. 1158 ZOO only applies securities rules to vouchers that name no creditor). Tax voucher rules and the e-money act were not read. Looked in: [1](https://www.zakon.hr/z/193/zakon-o-zastiti-potrosaca); [2](https://www.zakon.hr/z/75/zakon-o-obveznim-odnosima).
+- **Not read.** No national AI implementing act appears among the laws listed on zakon.hr; the Narodne novine search needs JavaScript. Draft bills and the health-care act (zdravstvena zaštita) were not read. Tried: [1](https://www.zakon.hr/s/public/sitemap/sitemap.xml); [2](https://narodne-novine.nn.hr/search.aspx).
 
 ## ai
 

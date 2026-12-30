@@ -1,7 +1,7 @@
 {
  "id": "si",
  "name": "Slovenia",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "authorities": [
   {
    "role": "data protection",
@@ -19,7 +19,8 @@
   "A DPO is also due for the whole public sector and for large special-data processing (over 10,000 people), which also brings security, DPIA and log duties.",
   "Private biometrics need prior permission from the Information Commissioner and, for consumers, a non-biometric option.",
   "Online sales need a withdrawal button; price reductions use the 30-day lowest price.",
-  "Prepayments earn interest for the consumer; services carry a two-year liability."
+  "Prepayments earn interest for the consumer; services carry a two-year liability.",
+  "Traders must say on their website which dispute body they recognise, or that they recognise none."
  ],
  "entries": [
   {
@@ -1237,7 +1238,7 @@
    "url": "https://pisrs.si/api/uradni-list/objava/u2022130.pdf",
    "quote": "dovoljeno samo pod pogojem, da je naročnik ali upo - rabnik v to privolil potem, ko je bil predhodno jasno in izčrpno obveščen o upravljavcu in namenih obdelave teh podatkov",
    "read": "2026-12-29",
-   "note": "Read in the original publication on PISRS; later amendments are by other acts and were not opened."
+   "note": "Read in the original publication on PISRS; on 2026-12-30 the same words were found in the consolidated text no. 2 (June 2025), https://pisrs.si/api/datoteke/integracije/358466642."
   },
   {
    "topic": "cookies",
@@ -1250,7 +1251,7 @@
    "url": "https://pisrs.si/api/uradni-list/objava/u2022130.pdf",
    "quote": "ali če je to nujno potrebno za zagotovitev storitve informacijske družbe, ki jo naročnik ali uporabnik izrecno zah- tevata.",
    "read": "2026-12-29",
-   "note": "Read in the original publication on PISRS; later amendments are by other acts and were not opened."
+   "note": "Read in the original publication on PISRS; on 2026-12-30 the same words were found in the consolidated text no. 2 (June 2025), https://pisrs.si/api/datoteke/integracije/358466642."
   },
   {
    "topic": "cookies",
@@ -1275,7 +1276,7 @@
    "url": "https://pisrs.si/api/uradni-list/objava/u2022130.pdf",
    "quote": "telefaksov ali elektronske pošte za namene neposre - dnega trženja je dovoljena samo na podlagi naročnikovega ali uporabnikovega predhodnega soglasja",
    "read": "2026-12-29",
-   "note": "Read in the original publication on PISRS; later amendments are by other acts and were not opened."
+   "note": "Read in the original publication on PISRS; on 2026-12-30 the same words were found in the consolidated text no. 2 (June 2025), https://pisrs.si/api/datoteke/integracije/358466642."
   },
   {
    "topic": "marketing",
@@ -1288,7 +1289,7 @@
    "url": "https://pisrs.si/api/uradni-list/objava/u2022130.pdf",
    "quote": "uporablja za neposredno trženje svojih podobnih izdelkov ali storitev pod pogojem, da kupcu ponuja jasno in izrecno mo - žnost, da brezplačno in enostavno zavrne takšno uporabo",
    "read": "2026-12-29",
-   "note": "Read in the original publication on PISRS; later amendments are by other acts and were not opened."
+   "note": "Read in the original publication on PISRS; on 2026-12-30 the same words were found in the consolidated text no. 2 (June 2025), https://pisrs.si/api/datoteke/integracije/358466642."
   },
   {
    "topic": "marketing",
@@ -1301,7 +1302,7 @@
    "url": "https://pisrs.si/api/uradni-list/objava/u2022130.pdf",
    "quote": "Prvi in tretji odstavek tega člena se uporabljata za naročnike, ki so fizične osebe.",
    "read": "2026-12-29",
-   "note": "Read in the original publication on PISRS; later amendments are by other acts and were not opened."
+   "note": "Read in the original publication on PISRS; on 2026-12-30 the same words were found in the consolidated text no. 2 (June 2025), https://pisrs.si/api/datoteke/integracije/358466642."
   },
   {
    "topic": "privacy-sanctions",
@@ -1314,7 +1315,7 @@
    "url": "https://pisrs.si/api/uradni-list/objava/u2022130.pdf",
    "quote": "Z globo od 200 do 1.000 eurov se za prekršek kaznuje pravna oseba, z globo od 1.000 do 20.000 eurov pa pravna oseba, ki se po zakonu, ki ureja gospodarske družbe, šteje za srednjo ali veliko gospodarsko družbo",
    "read": "2026-12-29",
-   "note": "Read in the original publication on PISRS; later amendments are by other acts and were not opened."
+   "note": "Read in the original publication on PISRS; on 2026-12-30 the same words were found in the consolidated text no. 2 (June 2025), https://pisrs.si/api/datoteke/integracije/358466642."
   },
   {
    "topic": "imprint",
@@ -1461,16 +1462,16 @@
   },
   {
    "topic": "privacy-sanctions",
-   "rule": "Publishing personal data processed by law or consent without a basis, hacking a database for data, or identity takeover are crimes (up to one year; identity takeover 3 months to 3 years; sensitive data up to two years).",
+   "rule": "Crimes: publishing, without legal basis or consent, data held by law or consent, or breaking into a database for data (fine or up to 1 year; sensitive data: up to 2 years); exploiting someone by taking their identity or using their data, or publishing their sexual recordings or messages without consent, seriously harming privacy (3 months-3 years).",
    "applies_to": "Anyone.",
-   "law": "Kazenski zakonik (KZ-1)",
-   "article": "143",
+   "law": "Kazenski zakonik (KZ-1), consolidated text no. 15",
+   "article": "143(1)-(2), (4)-(6)",
    "status": "in force",
-   "source": "private-consolidated",
-   "url": "https://zakonodaja.com/zakon/kz-1/143-clen-zloraba-osebnih-podatkov",
-   "quote": "Kdor prevzame identiteto druge osebe ali z obdelavo njenih osebnih podatkov izkorišča njene pravice",
-   "read": "2026-12-29",
-   "note": "Private copy; the official consolidated KZ-1 was not opened."
+   "source": "official",
+   "url": "https://pisrs.si/api/datoteke/integracije/688978714",
+   "quote": "Kdor brez podlage v zakonu ali v osebni privolitvi posameznika, na katerega se osebni podatki nanašajo, osebne podatke, ki se obdelujejo na podlagi zakona ali osebne privolitve posameznika, posreduje v javno objavo ali jih javno objavi",
+   "read": "2026-12-30",
+   "note": "Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo). Also covers publishing court-file data of victims and protected witnesses (art. 143(3)) and harsher penalty for officials (art. 143(7))."
   },
   {
    "topic": "minors-online",
@@ -1809,6 +1810,162 @@
    "quote": "Delodajalec pri sklepanju pogodbe o zaposlitvi ne sme od kandidata zahtevati podatkov o družinskem oziroma zakonskem stanu, o nosečnosti",
    "read": "2026-12-29",
    "note": "Official PISRS unofficial consolidated text."
+  },
+  {
+   "topic": "complaints",
+   "rule": "Before the contract, on the website and in the general terms, a trader must say clearly which out-of-court dispute body it recognises (at least name, email and phone), or specifically warn that it recognises none.",
+   "applies_to": "Traders selling goods or services to consumers in Slovenia, including non-profit bodies that supply consumers (art. 4); not health services by health professionals, nor non-economic public services (art. 3).",
+   "law": "Zakon o izvensodnem reševanju potrošniških sporov (ZIsRPS), UL RS 81/15",
+   "article": "32(1), (3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://pisrs.si/api/datoteke/integracije/357051459",
+   "quote": "Ponudnik, ki ne priznava nobenega izvajalca IRPS, kot pristojnega za reševanje potrošniškega spora, ki ga potrošnik lahko sproži v skladu s tem zakonom, potrošnika na to posebej opozori na svoji spletni strani in v splošnih pogojih poslovanja",
+   "read": "2026-12-30",
+   "note": "Read in the text published on PISRS. A trader with no website or terms informs in another suitable way. Art. 39: fine of EUR 500 for a legal person (EUR 200 sole trader) for missing information under art. 32(1), (2) and (4). Art. 32(4) still asks online sellers to link the EU ODR platform, but Regulation (EU) 2024/3228 repealed Regulation 524/2013 from 20 July 2025 and discontinued the platform."
+  },
+  {
+   "topic": "complaints",
+   "rule": "When a consumer complains directly and the internal complaint procedure does not grant the complaint, send the dispute-body information on a durable medium together with the reasons for refusal.",
+   "applies_to": "Same traders.",
+   "law": "Zakon o izvensodnem reševanju potrošniških sporov (ZIsRPS), UL RS 81/15",
+   "article": "32(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://pisrs.si/api/datoteke/integracije/357051459",
+   "quote": "mu ponudnik pošlje informacijo iz prejšnjega odstavka na trajnem nosilcu podatkov skupaj z razlogi za zavrnitev pritožbe",
+   "read": "2026-12-30",
+   "note": "Read in the text published on PISRS."
+  },
+  {
+   "topic": "complaints",
+   "rule": "Taking part in out-of-court dispute resolution is voluntary for the trader, unless a special law or EU regulation expressly makes it mandatory. If the trader does not answer within eight days of the body's notice, consent counts as not given.",
+   "applies_to": "Same traders.",
+   "law": "Zakon o izvensodnem reševanju potrošniških sporov (ZIsRPS), UL RS 81/15",
+   "article": "8(1), (3); 17(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://pisrs.si/api/datoteke/integracije/357051459",
+   "quote": "Potrošnik se prostovoljno odloči, ali bo vložil pobudo za začetek postopka pri izvajalcu IRPS, ponudnik pa se prostovoljno odloči, ali bo sodeloval v postopku.",
+   "read": "2026-12-30",
+   "note": "Read in the text published on PISRS. A trader that has recognised a body in advance (art. 32(1)) is not asked again for consent (art. 17(1))."
+  },
+  {
+   "topic": "special-data",
+   "rule": "A patient must get access to and a copy of their health records immediately or at most five working days after the request, up to twice a month at the same provider.",
+   "applies_to": "Healthcare providers (public or private).",
+   "law": "Zakon o pacientovih pravicah (ZPacP), UL RS 15/08, amended 55/17 and 177/20 (consolidated text no. 3)",
+   "article": "41(1), (3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://pisrs.si/api/datoteke/integracije/685157578",
+   "quote": "Izvajalec zdravstvene dejavnosti mora pravico iz prvega odstavka tega člena pacientu omogočiti takoj ali najpozneje pet delovnih dni po prejemu zahteve.",
+   "read": "2026-12-30",
+   "note": "Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo). Reproduction costs may be charged as data protection rules allow (art. 41(4))."
+  },
+  {
+   "topic": "special-data",
+   "rule": "Using a patient's data outside medical treatment needs the patient's consent (or of those entitled to consent for them), unless a law provides otherwise.",
+   "applies_to": "Healthcare providers.",
+   "law": "Zakon o pacientovih pravicah (ZPacP), UL RS 15/08, amended 55/17 and 177/20 (consolidated text no. 3)",
+   "article": "44(4)-(6)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://pisrs.si/api/datoteke/integracije/685157578",
+   "quote": "Uporaba in druga obdelava pacientovih zdravstvenih in drugih osebnih podatkov izven postopkov zdravstvene obravnave je dovoljena le z njegovo privolitvijo",
+   "read": "2026-12-30",
+   "note": "Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo). Art. 44(6) lists cases without consent, for example where the patient is not identifiable."
+  },
+  {
+   "topic": "special-data",
+   "rule": "Every found or reported unauthorised disclosure or processing of patient data must be investigated and documented, and the patient, the patients' rights representative and the Information Commissioner informed, whatever the patient wishes.",
+   "applies_to": "Healthcare providers.",
+   "law": "Zakon o pacientovih pravicah (ZPacP), UL RS 15/08, amended 55/17 and 177/20 (consolidated text no. 3)",
+   "article": "46",
+   "status": "in force",
+   "source": "official",
+   "url": "https://pisrs.si/api/datoteke/integracije/685157578",
+   "quote": "Izvajalci zdravstvene dejavnosti morajo vsak ugotovljen ali sporočen primer nedovoljenega sporočanja ali druge nedovoljene obdelave osebnih podatkov o pacientu, ne glede na voljo pacienta, posebej raziskati",
+   "read": "2026-12-30",
+   "note": "Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo). This is on top of the GDPR breach duties."
+  },
+  {
+   "topic": "special-data",
+   "rule": "A healthcare provider is the controller of its patients' basic health records (local IT system, may also be on paper) and keeps them 15 years after the end of the calendar year of the patient's death, then destroys them.",
+   "applies_to": "Healthcare providers, including private ones.",
+   "law": "Zakon o digitalizaciji zdravstva (ZDigZ), adopted 21 November 2025, in force since 19 December 2025",
+   "article": "26(1), (4), (7)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://pisrs.si/api/datoteke/integracije/413907037",
+   "quote": "Zdravstvena dokumentacija iz zbirke OZD se hrani 15 let po izteku koledarskega leta pacientove smrti, nato se uniči.",
+   "read": "2026-12-30",
+   "note": "Read in the text published on PISRS. Fines for legal persons: EUR 5,000 to 15,000 (art. 48). ZDigZ repealed the old health-data collections act (ZZPPZ), which still applies until the new national collections are set up (art. 66). Keeping them in a local electronic system becomes mandatory only from 31 December 2029 (art. 58(2))."
+  },
+  {
+   "topic": "special-data",
+   "rule": "Healthcare providers must connect their local health IT system to the national infrastructure and use the central IT solutions within six months after the national technical principles take effect (art. 57), and record or send data to the national collections as it arises.",
+   "applies_to": "Healthcare providers, and vendors of their software.",
+   "law": "Zakon o digitalizaciji zdravstva (ZDigZ), adopted 21 November 2025, in force since 19 December 2025",
+   "article": "3(2), (5); 57",
+   "status": "in force",
+   "source": "official",
+   "url": "https://pisrs.si/api/datoteke/integracije/413907037",
+   "quote": "Vsi izvajalci zdravstvene dejavnosti v Republiki Sloveniji svoj lokalni zdravstveni informacijski sistem povežejo s centralno informacijsko-komunikacijsko infrastrukturo",
+   "read": "2026-12-30",
+   "note": "Read in the text published on PISRS. The connection deadline is six months after the uniform methodological principles take effect; providers already using similar systems of their own may use them for three years after the central solution is set up (art. 57). The principles were not read."
+  },
+  {
+   "topic": "special-data",
+   "rule": "A healthcare provider not already covered by the information security act must still meet minimum information security requirements.",
+   "applies_to": "Healthcare providers.",
+   "law": "Zakon o digitalizaciji zdravstva (ZDigZ), adopted 21 November 2025, in force since 19 December 2025",
+   "article": "44(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://pisrs.si/api/datoteke/integracije/413907037",
+   "quote": "Izvajalci zdravstvene dejavnosti, ki niso zavezanci v skladu z zakonom, ki ureja informacijsko varnost, morajo izpolnjevati minimalne varnostne zahteve glede informacijske varnosti.",
+   "read": "2026-12-30",
+   "note": "Read in the text published on PISRS."
+  },
+  {
+   "topic": "special-data",
+   "rule": "Whoever collects the personal registration number (EMŠO) must state the legal basis and purpose; if it is collected with written consent, the person must be told the purpose.",
+   "applies_to": "Anyone asking customers, members or staff for EMŠO.",
+   "law": "Zakon o centralnem registru prebivalstva (ZCRP), UL RS 1/99 as amended (consolidated text no. 4)",
+   "article": "9(3)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://pisrs.si/api/datoteke/integracije/690057307",
+   "quote": "Kdor pridobiva EMŠO, je dolžan navesti zakonsko podlago in namen pridobivanja EMŠO, v primeru pisne privolitve pa posameznika seznaniti z namenom pridobivanja.",
+   "read": "2026-12-30",
+   "note": "Official PISRS unofficial consolidated text (neuradno prečiščeno besedilo). Controllers of registers kept under a law in listed fields must use EMŠO (art. 9(1)). Art. 24 fines a legal person that does not state the basis or purpose."
+  },
+  {
+   "topic": "marketing",
+   "rule": "Advertising must be clearly recognisable and marked as advertising; other paid posts are marked «plačana objava» with who ordered them. This binds any communication to the general public, media or not, including influencers; only purely private communication between individuals is outside.",
+   "applies_to": "Media and any public communication, including influencers; not purely private communication between individuals.",
+   "law": "Zakon o medijih (ZMed-1), adopted 3 September 2025",
+   "article": "2(4), 3(15), 55(1)-(2)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://pisrs.si/api/datoteke/integracije/358528781",
+   "quote": "Oglasi se označijo z navedbo, da gre za oglase. Druge vrste plačanih objav se označijo kot »plačana objava« in vsebujejo podatke o naročniku objave.",
+   "read": "2026-12-30",
+   "note": "Read in the text published on PISRS. Unpaid notices are marked as such with who ordered them (art. 55(3)). Art. 58 limits ads aimed at or showing children. Fines of EUR 2,000 to 20,000 for a legal person. The law counts as influencers those who post periodically and have at least 10,000 users or followers (art. 3(15)); a smaller account posting to the public is still covered by art. 2(4)."
+  },
+  {
+   "topic": "marketing",
+   "rule": "No advertising, sponsorship or product placement in media for alcohol, tobacco, e-cigarettes, medicines, medical devices, healthcare services or providers, unless a special law allows it. Art. 2(4) applies the advertising rules to any public communication, including influencers, even outside media.",
+   "applies_to": "Media, influencers and others addressing the public; clinics, health and medical-device businesses that advertise.",
+   "law": "Zakon o medijih (ZMed-1), adopted 3 September 2025",
+   "article": "57, 2(4)",
+   "status": "in force",
+   "source": "official",
+   "url": "https://pisrs.si/api/datoteke/integracije/358528781",
+   "quote": "so v primeru alkoholnih pijač, tobaka in tobačnih izdelkov, elektronskih cigaret in posodic za njihovo polnjenje, zdravil, medicinskih pripomočkov, zdravstvene dejavnosti, zdravstvenih storitev in izvajalcev zdravstvene dejavnosti prepovedani",
+   "read": "2026-12-30",
+   "note": "Read in the text published on PISRS. Special laws on each product or service may allow some advertising; they were not read. Art. 57 itself and its fine speak of advertising «in media», so how far the ban reaches a business's own channels is uncertain."
   }
  ],
  "opinions": [
@@ -1836,32 +1993,19 @@
  ],
  "not_read": [
   {
-   "topic": "complaints",
-   "tried": [
-    "https://pisrs.si/api/datoteke/integracije/463380378"
-   ],
-   "why": "The out-of-court consumer dispute act (whether a trader must take part or say so) was not read."
-  },
-  {
    "topic": "special-data",
    "tried": [
-    "https://pisrs.si/api/datoteke/integracije/463380378"
+    "https://pisrs.si/api/datoteke/integracije/413907037",
+    "https://pisrs.si/api/datoteke/integracije/685157578"
    ],
-   "why": "Health-record laws (patient rights, health databases, what a private provider must keep in Slovenia) and rules on the EMŠO personal number outside ZVOP-2 were not read."
+   "why": "The healthcare activity act (ZZDej), the rules and methodological principles under ZDigZ, and the old health-data act (ZZPPZ, still applied in part) were not read in full. No rule on where a private provider must host its own records was looked for beyond ZDigZ."
   },
   {
    "topic": "marketing",
    "tried": [
-    "https://pisrs.si/api/uradni-list/objava/u2022130.pdf"
+    "https://pisrs.si/api/datoteke/integracije/358528781"
    ],
-   "why": "ZEKom-2 was read in its 2022 publication; its later amendments by other acts and the pending 2026 draft amendment were not opened. The media act (influencer marketing) was not read."
-  },
-  {
-   "topic": "privacy-sanctions",
-   "tried": [
-    "https://zakonodaja.com/zakon/kz-1/143-clen-zloraba-osebnih-podatkov"
-   ],
-   "why": "The current official Criminal Code text (art. 143) was not read; the entry relies on a private copy of an older consolidation."
+   "why": "The audiovisual media services act and the special advertising rules for medicines, medical devices and health services were not read. Drafts amending ZEKom-2 and ZMed-1 listed on PISRS were not opened."
   }
  ]
 }
